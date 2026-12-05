@@ -11,7 +11,8 @@ try {
         }
     }
     if (-not $env:DB_PASSWORD -or -not $env:JWT_SECRET) { throw 'Cần DB_PASSWORD và JWT_SECRET trong backend/.env.local hoặc biến môi trường.' }
-    if ($Package) { & mvn -B -ntp package }
-    else { & mvn spring-boot:run }
+    $taskMaven = Join-Path $PSScriptRoot 'mvnw.cmd'
+    if ($Package) { & $taskMaven -B -ntp package }
+    else { & $taskMaven spring-boot:run }
     if ($LASTEXITCODE -ne 0) { throw "Maven kết thúc với mã $LASTEXITCODE" }
 } finally { Pop-Location }

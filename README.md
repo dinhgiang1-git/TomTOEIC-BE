@@ -4,7 +4,7 @@ Java 21, Spring Boot 3.5.13, Spring Security, JDBC, Flyway và PostgreSQL 16. ID
 
 ## Chạy local
 
-1. Cần JDK 21 và Maven 3.6.3 trở lên. Đặt `JAVA_HOME` trỏ vào JDK 21 nếu máy đang có nhiều Java.
+1. Cần JDK 21. Đặt `JAVA_HOME` trỏ vào JDK 21 nếu máy đang có nhiều Java. Dự án có Maven Wrapper, lần chạy đầu tự tải Maven nên không cần cài Maven riêng.
 2. Khởi động container PostgreSQL hiện có, cổng `localhost:5432`, database **`TomTOEIC`** (đúng chữ hoa/thường).
 3. Tạo `.env.local` tại thư mục chứa `pom.xml` theo `.env.example`. Điền mật khẩu PostgreSQL local. `JWT_SECRET` cần giá trị ngẫu nhiên ít nhất 32 byte; có thể tạo bằng `[Convert]::ToBase64String([System.Security.Cryptography.RandomNumberGenerator]::GetBytes(48))` trong PowerShell 7. Không commit file này.
 4. Từ thư mục chứa `pom.xml` chạy:
@@ -12,6 +12,23 @@ Java 21, Spring Boot 3.5.13, Spring Security, JDBC, Flyway và PostgreSQL 16. ID
 ```powershell
 ./run.ps1
 ```
+
+Hoặc chạy trực tiếp Maven Wrapper trên Windows PowerShell:
+
+```powershell
+./mvnw.cmd spring-boot:run
+```
+
+Trên Linux/macOS dùng `./mvnw spring-boot:run`. Ứng dụng đọc `.env.local` khi chạy từ thư mục chứa `pom.xml`; biến môi trường hệ thống có độ ưu tiên cao hơn file này.
+
+## Mã nguồn Java
+
+- `src/main/java/com/tomtoeic/BackendApplication.java`: điểm khởi động Spring Boot.
+- `src/main/java/com/tomtoeic/auth/AuthController.java`: các API đăng ký, đăng nhập, refresh, đăng xuất và tài khoản.
+- `src/main/java/com/tomtoeic/auth/AuthService.java`: xử lý tài khoản, phiên và cấp token.
+- `src/main/java/com/tomtoeic/auth/SecurityConfig.java`: xác thực JWT và bảo vệ API.
+- `src/main/java/com/tomtoeic/auth/GoogleIdentity.java`: xác minh Google ID token.
+- `src/main/resources/db/migration/V1__authentication.sql`: tạo bảng PostgreSQL.
 
 Backend chạy tại `http://localhost:8080`. Lần chạy đầu tự áp dụng migration. `GET /api/health` trả `{"status":"UP"}` khi truy vấn database thành công. Mật khẩu sai hoặc database không chạy sẽ làm ứng dụng khởi động thất bại.
 
@@ -53,13 +70,13 @@ Chưa thể kiểm thử đăng nhập với tài khoản Google thật khi chư
 ## Kiểm thử và đóng gói
 
 ```powershell
-mvn test
-mvn package
+./mvnw.cmd test
+./mvnw.cmd package
 ```
 
 Test tích hợp chạy H2 riêng, không đụng dữ liệu TomTOEIC; kiểm tra đăng ký, email trùng, mật khẩu sai, ULID, cookie, refresh rotation, đăng xuất thu hồi JWT, origin, phiên hết hạn và token giả. PostgreSQL/Flyway cần kiểm tra bằng chạy ứng dụng thật, vì H2 dùng schema test riêng.
 
-Từ thư mục chứa `pom.xml`, đóng gói với cấu hình local có thể dùng `./run.ps1 -Package`; chạy jar bằng `java -jar target/backend-0.0.1-SNAPSHOT.jar` sau khi export các biến môi trường (jar không tự đọc `.env.local`).
+Từ thư mục chứa `pom.xml`, đóng gói với cấu hình local có thể dùng `./run.ps1 -Package`; chạy jar bằng `java -jar target/backend-0.0.1-SNAPSHOT.jar`. Ứng dụng đọc `.env.local` tại thư mục làm việc hiện tại hoặc nhận cấu hình qua biến môi trường.
 
 Khi triển khai, dùng HTTPS, `COOKIE_SECURE=true`, secret riêng và `ALLOWED_ORIGINS` trỏ chính xác frontend. Cookie SameSite=Lax yêu cầu frontend và API cùng site (ví dụ app.example.com và api.example.com). Cần cấu hình giới hạn request đăng nhập ở reverse proxy và sao lưu database trước khi dùng công khai.
 
