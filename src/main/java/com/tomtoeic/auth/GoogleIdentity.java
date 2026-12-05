@@ -10,7 +10,9 @@ import static org.springframework.http.HttpStatus.*;
 public class GoogleIdentity {
     private final AuthProperties p;
     private final JwtDecoder decoder;
-    public record Identity(String subject, String email, String name) {}
+    public record Identity(String subject, String email, String name, String avatarUrl) {
+        public Identity(String subject, String email, String name) { this(subject, email, name, null); }
+    }
     @Autowired public GoogleIdentity(AuthProperties p) {
         this.p = p;
         NimbusJwtDecoder google = NimbusJwtDecoder.withJwkSetUri("https://www.googleapis.com/oauth2/v3/certs").build();
@@ -33,9 +35,17 @@ public class GoogleIdentity {
             if ((jwt.getAudience().size() > 1 && azp == null) || (azp != null && !azp.equals(p.googleClientId()))) throw new IllegalArgumentException();
             String name = jwt.getClaimAsString("name");
             if (name == null || name.isBlank()) name = email;
-            return new Identity(jwt.getSubject(), email, name.substring(0, Math.min(100, name.length())));
+            return new Identity(jwt.getSubject(), email, name.substring(0, Math.min(100, name.length())), avatarUrl(jwt.getClaimAsString("picture")));
         } catch (JwtException | IllegalArgumentException ex) {
             throw new ResponseStatusException(UNAUTHORIZED, "Thông tin đăng nhập Google không hợp lệ.");
         }
+    }
+    private static String avatarUrl(String value) {
+        if (value == null || value.length() > 2048) return null;
+        try {
+            var uri = java.net.URI.create(value);
+            String host = uri.getHost();
+            return "https".equals(uri.getScheme()) && host != null && (host.equals("googleusercontent.com") || host.endsWith(".googleusercontent.com")) && uri.getUserInfo() == null ? value : null;
+        } catch (IllegalArgumentException ex) { return null; }
     }
 }

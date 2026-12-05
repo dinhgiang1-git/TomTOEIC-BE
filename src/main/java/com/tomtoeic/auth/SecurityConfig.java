@@ -4,6 +4,7 @@ import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.List;
 import javax.crypto.spec.SecretKeySpec;
+import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.*;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
@@ -47,15 +48,15 @@ public class SecurityConfig {
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", c); return source;
     }
-    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p) throws Exception {
-        return http.cors(c -> {}).csrf(c -> c.disable())
+    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
+        return http.cors(c -> c.configurationSource(corsSource)).csrf(c -> c.disable())
             .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .requestCache(c -> c.disable())
             // All cookie-changing requests must originate from the configured frontend.
             // This also blocks login CSRF; CORS alone does not reject simple cross-origin POSTs.
             .addFilterBefore(new TrustedOriginFilter(p), AuthorizationFilter.class)
             .authorizeHttpRequests(a -> a
-                .requestMatchers("/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
+                .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
                 .anyRequest().authenticated())
             .oauth2ResourceServer(o -> o.jwt(j -> {}))
             .build();

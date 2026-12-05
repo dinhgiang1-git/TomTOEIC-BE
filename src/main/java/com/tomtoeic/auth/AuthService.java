@@ -39,8 +39,8 @@ public class AuthService {
     }
     @Transactional public Issued login(Login request) {
         checkPassword(request.password());
-        var rows = db.sql("SELECT id,email,display_name,password_hash FROM auth.users WHERE email=:email")
-            .param("email",email(request.email())).query((rs,n) -> new Credentials(new User(rs.getString("id"),rs.getString("email"),rs.getString("display_name")),rs.getString("password_hash"))).list();
+        var rows = db.sql("SELECT id,email,display_name,avatar_url,password_hash FROM auth.users WHERE email=:email")
+            .param("email",email(request.email())).query((rs,n) -> new Credentials(new User(rs.getString("id"),rs.getString("email"),rs.getString("display_name"),rs.getString("avatar_url")),rs.getString("password_hash"))).list();
         Credentials found = rows.isEmpty() ? null : rows.getFirst();
         boolean valid = passwords.matches(request.password(), found == null || found.hash()==null ? dummyHash : found.hash());
         if (!valid || found == null || found.hash()==null) throw new ResponseStatusException(UNAUTHORIZED,"Email hoặc mật khẩu không đúng.");
@@ -48,14 +48,17 @@ public class AuthService {
     }
     @Transactional public Issued google(String token) {
         GoogleIdentity.Identity identity = google.verify(token);
-        var existing = db.sql("SELECT id,email,display_name FROM auth.users WHERE google_subject=:sub").param("sub",identity.subject()).query(User.class).optional();
-        if (existing.isPresent()) return createSession(existing.get());
+        var existing = db.sql("SELECT id,email,display_name,avatar_url FROM auth.users WHERE google_subject=:sub").param("sub",identity.subject()).query(User.class).optional();
+        if (existing.isPresent()) {
+            db.sql("UPDATE auth.users SET avatar_url=:avatar WHERE id=:id").param("avatar",identity.avatarUrl(),java.sql.Types.VARCHAR).param("id",existing.get().id()).update();
+            return createSession(user(existing.get().id()));
+        }
         // Never link an existing password account solely by matching email.
         if (db.sql("SELECT count(*) FROM auth.users WHERE email=:email").param("email",email(identity.email())).query(Long.class).single() != 0)
             throw new ResponseStatusException(CONFLICT,"Email này đã có tài khoản. Hãy đăng nhập bằng mật khẩu.");
-        User user = new User(id(),email(identity.email()),identity.name());
-        db.sql("INSERT INTO auth.users(id,email,display_name,google_subject) VALUES(:id,:email,:name,:sub)")
-            .param("id",user.id()).param("email",user.email()).param("name",user.displayName()).param("sub",identity.subject()).update();
+        User user = new User(id(),email(identity.email()),identity.name(),identity.avatarUrl());
+        db.sql("INSERT INTO auth.users(id,email,display_name,google_subject,avatar_url) VALUES(:id,:email,:name,:sub,:avatar)")
+            .param("id",user.id()).param("email",user.email()).param("name",user.displayName()).param("sub",identity.subject()).param("avatar",user.avatarUrl(),java.sql.Types.VARCHAR).update();
         return createSession(user);
     }
     @Transactional public Issued refresh(String token) {
@@ -73,9 +76,23 @@ public class AuthService {
             .param("id",jwt.getClaimAsString("sid")).param("uid",jwt.getSubject()).update();
     }
     public User user(String id) {
-        return db.sql("SELECT id,email,display_name FROM auth.users WHERE id=:id").param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
+        return db.sql("SELECT id,email,display_name,avatar_url FROM auth.users WHERE id=:id").param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
+    }
+    @Transactional public void setPassword(String userId, Password request) {
+        checkPassword(request.password());
+        String stored = db.sql("SELECT COALESCE(password_hash,'') AS password_hash FROM auth.users WHERE id=:id").param("id",userId)
+            .query((rs,n) -> rs.getString("password_hash")).single();
+        if (!stored.isEmpty() && (request.currentPassword() == null || !passwords.matches(request.currentPassword(),stored)))
+            throw new ResponseStatusException(BAD_REQUEST,"Mật khẩu hiện tại không đúng.");
+        db.sql("UPDATE auth.users SET password_hash=:hash WHERE id=:id")
+            .param("hash",passwords.encode(request.password())).param("id",userId).update();
+    }
+    @Transactional public void deactivate(String userId) {
+        db.sql("UPDATE auth.users SET deactivated_at=CURRENT_TIMESTAMP WHERE id=:id").param("id",userId).update();
+        db.sql("UPDATE auth.sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=:id AND revoked_at IS NULL").param("id",userId).update();
     }
     private Issued createSession(User user) {
+        db.sql("UPDATE auth.users SET deactivated_at=NULL WHERE id=:id").param("id",user.id()).update();
         String sid=id(), token=refreshToken();
         db.sql("INSERT INTO auth.sessions(id,user_id,refresh_hash,expires_at) VALUES(:id,:uid,:hash,:expires)")
             .param("id",sid).param("uid",user.id()).param("hash",hash(token)).param("expires",Instant.now().plus(p.refreshTtl()).atOffset(ZoneOffset.UTC)).update();

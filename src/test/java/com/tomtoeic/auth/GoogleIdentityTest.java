@@ -40,4 +40,11 @@ class GoogleIdentityTest {
         assertThatThrownBy(() -> new GoogleIdentity(properties, value -> { throw new BadJwtException("signature mismatch"); }).verify("test"))
             .isInstanceOf(ResponseStatusException.class).hasMessageContaining("401");
     }
+    @Test void acceptsGoogleAvatarAndIgnoresUnsafePictureUrls() {
+        var identity=new GoogleIdentity(properties,value -> token(b -> b.claim("picture","https://lh3.googleusercontent.com/avatar"))).verify("test");
+        assertThat(identity.avatarUrl()).isEqualTo("https://lh3.googleusercontent.com/avatar");
+        for (String unsafe : List.of("http://lh3.googleusercontent.com/avatar","https://attacker.example/avatar","https://googleusercontent.com.attacker.example/avatar","javascript:alert(1)")) {
+            assertThat(new GoogleIdentity(properties,value -> token(b -> b.claim("picture",unsafe))).verify("test").avatarUrl()).isNull();
+        }
+    }
 }

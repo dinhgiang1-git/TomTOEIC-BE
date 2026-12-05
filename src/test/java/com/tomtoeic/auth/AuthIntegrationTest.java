@@ -30,6 +30,19 @@ class AuthIntegrationTest {
     private String token(MvcResult result) throws Exception { return json.readTree(result.getResponse().getContentAsString()).get("accessToken").asText(); }
     private Cookie cookie(MvcResult result) { return result.getResponse().getCookie("tomtoeic_refresh"); }
 
+    @Test void exposesOnlyPublicProviderConfigurationToFrontend() throws Exception {
+        mvc.perform(get("/api/auth/providers").header("Origin",ORIGIN))
+            .andExpect(status().isOk()).andExpect(header().string("Access-Control-Allow-Origin",ORIGIN))
+            .andExpect(header().string("Cache-Control","no-store"))
+            .andExpect(jsonPath("$.googleEnabled").value(true))
+            .andExpect(jsonPath("$.googleClientId").value("test-client-id"))
+            .andExpect(jsonPath("$.jwtSecret").doesNotExist());
+        mvc.perform(options("/api/auth/google").header("Origin",ORIGIN)
+                .header("Access-Control-Request-Method","POST").header("Access-Control-Request-Headers","content-type"))
+            .andExpect(status().isOk()).andExpect(header().string("Access-Control-Allow-Origin",ORIGIN))
+            .andExpect(header().string("Access-Control-Allow-Credentials","true"));
+    }
+
     @Test void registerLoginRefreshLogoutRevokesAccess() throws Exception {
         String email=UUID.randomUUID()+"@example.com";
         MvcResult registration=register(email);
@@ -45,6 +58,48 @@ class AuthIntegrationTest {
         mvc.perform(get("/api/auth/me").header("Authorization","Bearer "+token(rotated))).andExpect(status().isUnauthorized());
         mvc.perform(post("/api/auth/refresh").header("Origin",ORIGIN).cookie(cookie(rotated))).andExpect(status().isUnauthorized());
         mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON).content(payload(email))).andExpect(status().isOk());
+    }
+    @Test void passwordChangeRequiresCurrentPasswordAndAcceptsNewLogin() throws Exception {
+        String email=UUID.randomUUID()+"@example.com";
+        MvcResult account=register(email);
+        mvc.perform(post("/api/auth/password").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+            .content("{\"password\":\"new-password-123\"}")).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/password").header("Origin",ORIGIN).header("Authorization","Bearer "+token(account))
+            .contentType(MediaType.APPLICATION_JSON).content("{\"password\":\"new-password-123\",\"currentPassword\":\"wrong\"}"))
+            .andExpect(status().isBadRequest());
+        mvc.perform(post("/api/auth/password").header("Origin",ORIGIN).header("Authorization","Bearer "+token(account))
+            .contentType(MediaType.APPLICATION_JSON).content("{\"password\":\"new-password-123\",\"currentPassword\":\"password-123\"}"))
+            .andExpect(status().isNoContent());
+        mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON).content(payload(email))).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+            .content(payload(email).replace("password-123","new-password-123"))).andExpect(status().isOk());
+    }
+    @Test void googleAccountCanSetItsFirstPassword() throws Exception {
+        String email=UUID.randomUUID()+"@example.com";
+        MvcResult account=register(email);
+        db.sql("UPDATE auth.users SET password_hash=NULL,google_subject=:sub WHERE email=:email")
+            .param("sub",UUID.randomUUID().toString()).param("email",email).update();
+        mvc.perform(post("/api/auth/password").header("Origin",ORIGIN).header("Authorization","Bearer "+token(account))
+            .contentType(MediaType.APPLICATION_JSON).content("{\"password\":\"google-password-123\"}"))
+            .andExpect(status().isNoContent());
+        mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+            .content(payload(email).replace("password-123","google-password-123"))).andExpect(status().isOk());
+    }
+    @Test void deactivationRevokesAllSessionsAndLoginRestoresAccount() throws Exception {
+        String email=UUID.randomUUID()+"@example.com";
+        MvcResult first=register(email);
+        MvcResult second=mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+            .content(payload(email))).andExpect(status().isOk()).andReturn();
+        mvc.perform(post("/api/auth/deactivate").header("Origin",ORIGIN)).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/deactivate").header("Origin",ORIGIN).header("Authorization","Bearer "+token(first)))
+            .andExpect(status().isNoContent()).andExpect(org.springframework.test.web.servlet.result.MockMvcResultMatchers.cookie().maxAge("tomtoeic_refresh",0));
+        assertThat(db.sql("SELECT count(*) FROM auth.users WHERE email=:email AND deactivated_at IS NOT NULL").param("email",email).query(Long.class).single()).isEqualTo(1);
+        for (MvcResult session : new MvcResult[]{first,second}) {
+            mvc.perform(get("/api/auth/me").header("Authorization","Bearer "+token(session))).andExpect(status().isUnauthorized());
+            mvc.perform(post("/api/auth/refresh").header("Origin",ORIGIN).cookie(cookie(session))).andExpect(status().isUnauthorized());
+        }
+        mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON).content(payload(email))).andExpect(status().isOk());
+        assertThat(db.sql("SELECT count(*) FROM auth.users WHERE email=:email AND deactivated_at IS NULL").param("email",email).query(Long.class).single()).isEqualTo(1);
     }
     @Test void invalidCredentialsDuplicateAndValidation() throws Exception {
         String email=UUID.randomUUID()+"@example.com"; register(email);

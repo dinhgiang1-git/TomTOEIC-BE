@@ -15,6 +15,12 @@ public class AuthController {
     private final AuthService service;
     private final AuthProperties p;
     public AuthController(AuthService service, AuthProperties p) { this.service=service; this.p=p; }
+    @GetMapping("/providers")
+    Providers providers(HttpServletResponse res) {
+        res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");
+        String clientId = p.googleClientId() == null ? "" : p.googleClientId().strip();
+        return new Providers(!clientId.isBlank(), clientId);
+    }
     @PostMapping("/register") @ResponseStatus(HttpStatus.CREATED)
     Tokens register(@Valid @RequestBody Register body,HttpServletResponse res) { return respond(service.register(body),res); }
     @PostMapping("/login")
@@ -30,6 +36,15 @@ public class AuthController {
     }
     @GetMapping("/me")
     User me(@AuthenticationPrincipal Jwt jwt,HttpServletResponse res) { res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store"); return service.user(jwt.getSubject()); }
+    @PostMapping("/password") @ResponseStatus(HttpStatus.NO_CONTENT)
+    void password(@Valid @RequestBody Password body,@AuthenticationPrincipal Jwt jwt,HttpServletResponse res) {
+        service.setPassword(jwt.getSubject(),body); res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");
+    }
+    @PostMapping("/deactivate") @ResponseStatus(HttpStatus.NO_CONTENT)
+    void deactivate(@AuthenticationPrincipal Jwt jwt,HttpServletResponse res) {
+        service.deactivate(jwt.getSubject()); res.addHeader(HttpHeaders.SET_COOKIE,cookie("",0));
+        res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");
+    }
     private Tokens respond(Issued issued,HttpServletResponse res) {
         res.addHeader(HttpHeaders.SET_COOKIE,cookie(issued.refreshToken(),p.refreshTtl().toSeconds()));
         res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store"); return issued.body();

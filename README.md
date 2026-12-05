@@ -36,7 +36,6 @@ Frontend được quản lý riêng. File môi trường của frontend dùng:
 
 ```dotenv
 NEXT_PUBLIC_API_URL=http://localhost:8080
-NEXT_PUBLIC_GOOGLE_CLIENT_ID=
 ```
 
 Mở `http://localhost:3000/tai-khoan/` để đăng ký, đăng nhập và đăng xuất. Dùng cùng hostname `localhost` cho cả frontend và backend khi chạy local.
@@ -53,6 +52,9 @@ Tất cả POST bên dưới yêu cầu header `Origin` khớp `ALLOWED_ORIGINS`
 | POST | `/api/auth/refresh` | Không body; gửi refresh cookie |
 | POST | `/api/auth/logout` | Không body; gửi refresh cookie; HTTP 204 |
 | GET | `/api/auth/me` | `Authorization: Bearer <accessToken>` |
+| POST | `/api/auth/password` | Bearer token; `{ password, currentPassword }`; mật khẩu mới 8–72 ký tự, tối đa 72 byte UTF-8. Cần mật khẩu hiện tại nếu tài khoản đã đặt mật khẩu; HTTP 204 |
+| POST | `/api/auth/deactivate` | Bearer token; vô hiệu hoá tài khoản, thu hồi mọi phiên và xoá refresh cookie; HTTP 204. Đăng nhập thành công sẽ khôi phục tài khoản |
+| GET | `/api/auth/providers` | Công khai: `{ googleEnabled, googleClientId }`; FE dùng để hiển thị Google Sign-In |
 
 Register/login/google/refresh trả `{ accessToken, tokenType: "Bearer", expiresIn: 900, user: { id, email, displayName } }` và đặt cookie `tomtoeic_refresh` HttpOnly, SameSite=Lax, Path=/api/auth. Không trả refresh token trong JSON. Frontend giữ access token trong bộ nhớ, tải lại trang sẽ gọi refresh để khôi phục phiên. Refresh token là 32 byte ngẫu nhiên; database chỉ lưu SHA-256 và token được đổi mỗi lần refresh. Phiên có hạn tuyệt đối 30 ngày. JWT ký HS256, có issuer, subject (ULID người dùng), jti, sid, iat và exp.
 
@@ -61,8 +63,8 @@ API kiểm tra chữ ký, issuer, thời hạn JWT và trạng thái phiên tron
 ## Đăng nhập Google
 
 1. Trong Google Cloud tạo OAuth Client ID loại **Web application**, cấu hình consent screen và test users nếu ứng dụng đang ở chế độ Testing.
-2. Thêm `http://localhost:3000` vào **Authorized JavaScript origins**. Luồng Google Identity Services popup này không dùng redirect URI backend và không cần client secret.
-3. Điền cùng Client ID vào `GOOGLE_CLIENT_ID` trong `.env.local` của backend và `NEXT_PUBLIC_GOOGLE_CLIENT_ID` trong cấu hình frontend; khởi động lại hai ứng dụng. Nút Google chỉ hiện khi frontend có Client ID.
+2. Thêm `http://localhost` và `http://localhost:3000` vào **Authorized JavaScript origins**. Luồng Google Identity Services popup này không dùng redirect URI backend và không cần client secret.
+3. Điền Client ID vào `GOOGLE_CLIENT_ID` trong `.env.local` của backend rồi khởi động lại backend. FE lấy Client ID từ `GET /api/auth/providers` khi mở modal, không cần đặt Client ID trong biến môi trường frontend. API này chỉ trả Client ID công khai và trạng thái bật/tắt, không trả secret.
 4. Backend xác minh chữ ký RS256 bằng khóa Google, issuer, audience, azp, hạn token và `email_verified`. Nhận dạng tài khoản Google bằng `sub`. Không tự gộp tài khoản mật khẩu có email trùng; trường hợp này trả 409 và yêu cầu dùng mật khẩu.
 
 Chưa thể kiểm thử đăng nhập với tài khoản Google thật khi chưa có OAuth Client ID. Tài liệu chính thức: [xác minh Google ID token](https://developers.google.com/identity/gsi/web/guides/verify-google-id-token), [Spring Security JWT](https://docs.spring.io/spring-security/reference/servlet/oauth2/resource-server/jwt.html).
