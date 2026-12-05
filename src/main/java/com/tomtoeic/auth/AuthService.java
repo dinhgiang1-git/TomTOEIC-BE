@@ -39,8 +39,8 @@ public class AuthService {
     }
     @Transactional public Issued login(Login request) {
         checkPassword(request.password());
-        var rows = db.sql("SELECT id,email,display_name,avatar_url,password_hash FROM auth.users WHERE email=:email")
-            .param("email",email(request.email())).query((rs,n) -> new Credentials(new User(rs.getString("id"),rs.getString("email"),rs.getString("display_name"),rs.getString("avatar_url")),rs.getString("password_hash"))).list();
+        var rows = db.sql("SELECT id,email,display_name,avatar_url,role,password_hash FROM auth.users WHERE email=:email")
+            .param("email",email(request.email())).query((rs,n) -> new Credentials(new User(rs.getString("id"),rs.getString("email"),rs.getString("display_name"),rs.getString("avatar_url"),rs.getString("role")),rs.getString("password_hash"))).list();
         Credentials found = rows.isEmpty() ? null : rows.getFirst();
         boolean valid = passwords.matches(request.password(), found == null || found.hash()==null ? dummyHash : found.hash());
         if (!valid || found == null || found.hash()==null) throw new ResponseStatusException(UNAUTHORIZED,"Email hoặc mật khẩu không đúng.");
@@ -48,7 +48,7 @@ public class AuthService {
     }
     @Transactional public Issued google(String token) {
         GoogleIdentity.Identity identity = google.verify(token);
-        var existing = db.sql("SELECT id,email,display_name,avatar_url FROM auth.users WHERE google_subject=:sub").param("sub",identity.subject()).query(User.class).optional();
+        var existing = db.sql("SELECT id,email,display_name,avatar_url,role FROM auth.users WHERE google_subject=:sub").param("sub",identity.subject()).query(User.class).optional();
         if (existing.isPresent()) {
             db.sql("UPDATE auth.users SET avatar_url=:avatar WHERE id=:id").param("avatar",identity.avatarUrl(),java.sql.Types.VARCHAR).param("id",existing.get().id()).update();
             return createSession(user(existing.get().id()));
@@ -56,9 +56,12 @@ public class AuthService {
         // Never link an existing password account solely by matching email.
         if (db.sql("SELECT count(*) FROM auth.users WHERE email=:email").param("email",email(identity.email())).query(Long.class).single() != 0)
             throw new ResponseStatusException(CONFLICT,"Email này đã có tài khoản. Hãy đăng nhập bằng mật khẩu.");
-        User user = new User(id(),email(identity.email()),identity.name(),identity.avatarUrl());
-        db.sql("INSERT INTO auth.users(id,email,display_name,google_subject,avatar_url) VALUES(:id,:email,:name,:sub,:avatar)")
-            .param("id",user.id()).param("email",user.email()).param("name",user.displayName()).param("sub",identity.subject()).param("avatar",user.avatarUrl(),java.sql.Types.VARCHAR).update();
+        String verifiedEmail = email(identity.email());
+        String role = p.adminGoogleEmail() != null && verifiedEmail.equals(email(p.adminGoogleEmail())) ? "ADMIN" : "USER";
+        User user = new User(id(),verifiedEmail,identity.name(),identity.avatarUrl(),role);
+        db.sql("INSERT INTO auth.users(id,email,display_name,google_subject,avatar_url,role) VALUES(:id,:email,:name,:sub,:avatar,:role)")
+            .param("id",user.id()).param("email",user.email()).param("name",user.displayName()).param("sub",identity.subject())
+            .param("avatar",user.avatarUrl(),java.sql.Types.VARCHAR).param("role",user.role()).update();
         return createSession(user);
     }
     @Transactional public Issued refresh(String token) {
@@ -76,7 +79,7 @@ public class AuthService {
             .param("id",jwt.getClaimAsString("sid")).param("uid",jwt.getSubject()).update();
     }
     public User user(String id) {
-        return db.sql("SELECT id,email,display_name,avatar_url FROM auth.users WHERE id=:id").param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
+        return db.sql("SELECT id,email,display_name,avatar_url,role FROM auth.users WHERE id=:id").param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
     }
     @Transactional public void setPassword(String userId, Password request) {
         checkPassword(request.password());

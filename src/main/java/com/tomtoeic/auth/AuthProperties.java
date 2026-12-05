@@ -6,4 +6,4 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 
 @ConfigurationProperties("app.auth")
 public record AuthProperties(String issuer, String jwtSecret, Duration accessTtl, Duration refreshTtl,
-                             List<String> allowedOrigins, boolean cookieSecure, String googleClientId) {}
+                             List<String> allowedOrigins, boolean cookieSecure, String googleClientId, String adminGoogleEmail) {}

@@ -30,6 +30,25 @@ class AuthIntegrationTest {
     private String token(MvcResult result) throws Exception { return json.readTree(result.getResponse().getContentAsString()).get("accessToken").asText(); }
     private Cookie cookie(MvcResult result) { return result.getResponse().getCookie("tomtoeic_refresh"); }
 
+    @Test void adminOverviewRequiresCurrentDatabaseRole() throws Exception {
+        String email = "tomtoeic.work@gmail.com";
+        MvcResult account = register(email);
+        String bearer = "Bearer " + token(account);
+        assertThat(json.readTree(account.getResponse().getContentAsString()).at("/user/role").asText()).isEqualTo("USER");
+        mvc.perform(get("/api/admin/overview")).andExpect(status().isUnauthorized());
+        mvc.perform(get("/api/admin/overview").header("Authorization", bearer)).andExpect(status().isForbidden());
+
+        db.sql("UPDATE auth.users SET role='ADMIN' WHERE email=:email").param("email", email).update();
+        mvc.perform(get("/api/auth/me").header("Authorization", bearer)).andExpect(jsonPath("$.role").value("ADMIN"));
+        mvc.perform(get("/api/admin/overview").header("Authorization", bearer))
+            .andExpect(status().isOk()).andExpect(header().string("Cache-Control", "no-store"))
+            .andExpect(jsonPath("$.accounts.total").isNumber())
+            .andExpect(jsonPath("$.recent[0].email").value(email));
+
+        db.sql("UPDATE auth.users SET role='USER' WHERE email=:email").param("email", email).update();
+        mvc.perform(get("/api/admin/overview").header("Authorization", bearer)).andExpect(status().isForbidden());
+    }
+
     @Test void exposesOnlyPublicProviderConfigurationToFrontend() throws Exception {
         mvc.perform(get("/api/auth/providers").header("Origin",ORIGIN))
             .andExpect(status().isOk()).andExpect(header().string("Access-Control-Allow-Origin",ORIGIN))

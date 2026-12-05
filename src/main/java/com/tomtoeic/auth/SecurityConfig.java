@@ -7,6 +7,7 @@ import javax.crypto.spec.SecretKeySpec;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.context.annotation.*;
 import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.security.authorization.AuthorizationDecision;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
@@ -14,6 +15,7 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.oauth2.core.*;
 import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
 import org.springframework.security.oauth2.jwt.*;
+import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.access.intercept.AuthorizationFilter;
 import org.springframework.web.cors.*;
@@ -48,7 +50,7 @@ public class SecurityConfig {
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", c); return source;
     }
-    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
+    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, JdbcClient db, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
         return http.cors(c -> c.configurationSource(corsSource)).csrf(c -> c.disable())
             .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .requestCache(c -> c.disable())
@@ -57,6 +59,10 @@ public class SecurityConfig {
             .addFilterBefore(new TrustedOriginFilter(p), AuthorizationFilter.class)
             .authorizeHttpRequests(a -> a
                 .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
+                .requestMatchers("/api/admin", "/api/admin/**").access((authentication, request) -> new AuthorizationDecision(
+                    authentication.get() instanceof JwtAuthenticationToken jwt && db.sql("""
+                        SELECT COUNT(*) FROM auth.users WHERE id = :id AND role = 'ADMIN' AND deactivated_at IS NULL
+                        """).param("id", jwt.getToken().getSubject()).query(Long.class).single() == 1))
                 .anyRequest().authenticated())
             .oauth2ResourceServer(o -> o.jwt(j -> {}))
             .build();

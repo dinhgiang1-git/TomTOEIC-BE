@@ -6,3 +6,6 @@
 /.vscode/
 *.iml
 *.log
+/storage/
+__pycache__/
+*.pyc

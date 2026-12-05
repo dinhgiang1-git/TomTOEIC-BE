@@ -23,3 +23,4 @@ app:
     allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000}
     cookie-secure: ${COOKIE_SECURE:false}
     google-client-id: ${GOOGLE_CLIENT_ID:}
+    admin-google-email: ${ADMIN_GOOGLE_EMAIL:tomtoeic.work@gmail.com}

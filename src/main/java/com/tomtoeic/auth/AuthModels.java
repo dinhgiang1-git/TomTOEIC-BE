@@ -12,8 +12,8 @@ public final class AuthModels {
     public record Google(@NotBlank @Size(max=8192) String idToken) {}
     public record Password(@NotBlank @Size(min=8,max=72) String password, @Size(max=72) String currentPassword) {}
     public record Providers(boolean googleEnabled, String googleClientId) {}
-    public record User(String id, String email, String displayName, String avatarUrl) {
-        public User(String id, String email, String displayName) { this(id, email, displayName, null); }
+    public record User(String id, String email, String displayName, String avatarUrl, String role) {
+        public User(String id, String email, String displayName) { this(id, email, displayName, null, "USER"); }
     }
     public record Tokens(String accessToken, String tokenType, long expiresIn, User user) {}
     public record Issued(Tokens body, String refreshToken) {}

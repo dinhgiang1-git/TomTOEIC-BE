@@ -9,7 +9,7 @@ import org.springframework.web.server.ResponseStatusException;
 import static org.assertj.core.api.Assertions.*;
 
 class GoogleIdentityTest {
-    private final AuthProperties properties = new AuthProperties("tomtoeic", "secret", Duration.ofMinutes(15), Duration.ofDays(30), List.of("http://localhost:3000"), false, "client-id");
+    private final AuthProperties properties = new AuthProperties("tomtoeic", "secret", Duration.ofMinutes(15), Duration.ofDays(30), List.of("http://localhost:3000"), false, "client-id", "");
     private Jwt token(Consumer<Jwt.Builder> change) {
         var builder = Jwt.withTokenValue("test").header("alg","RS256").issuer("https://accounts.google.com")
             .subject("google-subject-123").audience(List.of("client-id")).issuedAt(Instant.now()).expiresAt(Instant.now().plusSeconds(300))

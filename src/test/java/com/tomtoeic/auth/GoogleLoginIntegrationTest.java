@@ -25,6 +25,16 @@ class GoogleLoginIntegrationTest {
     @MockitoBean GoogleIdentity google;
     private static final String ORIGIN="http://localhost:3000";
 
+    @Test void verifiedGoogleIdentityReceivesAdminRoleOnFirstSignIn() throws Exception {
+        when(google.verify("verified-admin")).thenReturn(new GoogleIdentity.Identity(UUID.randomUUID().toString(),
+            "tomtoeic.work@gmail.com", "TOEIC Tom"));
+        var result = mvc.perform(post("/api/auth/google").header("Origin", ORIGIN).contentType(MediaType.APPLICATION_JSON)
+                .content("{\"idToken\":\"verified-admin\"}"))
+            .andExpect(status().isOk()).andExpect(jsonPath("$.user.role").value("ADMIN")).andReturn();
+        String token = json.readTree(result.getResponse().getContentAsString()).get("accessToken").asText();
+        mvc.perform(get("/api/admin/overview").header("Authorization", "Bearer " + token)).andExpect(status().isOk());
+    }
+
     @Test void googleCredentialCreatesAccountReturnsUsableJwtAndRestoresSession() throws Exception {
         String email=UUID.randomUUID()+"@gmail.com", subject=UUID.randomUUID().toString();
         String avatar="https://lh3.googleusercontent.com/test-avatar";

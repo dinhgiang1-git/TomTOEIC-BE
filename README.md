@@ -71,6 +71,12 @@ Chưa thể kiểm thử đăng nhập với tài khoản Google thật khi chư
 
 ## Kiểm thử và đóng gói
 
+### Dashboard quản trị
+
+Migration `V5__admin_role.sql` cấp quyền `ADMIN` cho tài khoản `tomtoeic.work@gmail.com` hiện có nếu đã liên kết Google. Trên cơ sở dữ liệu mới, lần đăng nhập Google đầu tiên đã xác minh email này sẽ tạo tài khoản admin. Đăng ký bằng mật khẩu vẫn mang quyền `USER`. Menu tài khoản mở Dashboard tại `/admin/` và `GET /api/admin/overview` kiểm tra vai trò trong database trên mỗi yêu cầu.
+
+### Lệnh kiểm thử
+
 ```powershell
 ./mvnw.cmd test
 ./mvnw.cmd package
@@ -83,5 +89,11 @@ Từ thư mục chứa `pom.xml`, đóng gói với cấu hình local có thể 
 Khi triển khai, dùng HTTPS, `COOKIE_SECURE=true`, secret riêng và `ALLOWED_ORIGINS` trỏ chính xác frontend. Cookie SameSite=Lax yêu cầu frontend và API cùng site (ví dụ app.example.com và api.example.com). Cần cấu hình giới hạn request đăng nhập ở reverse proxy và sao lưu database trước khi dùng công khai.
 
 ## Phạm vi hiện tại
+
+Đã có [thiết kế database sổ tay từ vựng](docs/vocabulary-schema.md), migration V4 và script `import-vocabulary.ps1` để nhập metadata từ file JSON được cung cấp. Tài liệu phân biệt số từ nguồn công bố với số từ thực sự đã nhập; chưa thêm giao diện hoặc API từ vựng.
+
+File chi tiết từng quyển được nhập bằng `./import-vocabulary-book.ps1 -File '../data/Từ vựng TOEIC/A1.json'`. Xem [mapping và cách nhập TOEIC A1](docs/toeic-a1-import.md); migration V6 bổ sung nghĩa phụ, phiên âm nguồn, ảnh và waveform audio.
+
+[Tool Python tải ảnh sách](docs/book-image-download.md): `python tools/download_book_images.py --book toeic-a1`. Xuất ảnh và manifest/CSV ánh xạ trực tiếp ULID trong DB, hỗ trợ tải tiếp và kiểm tra file đã tải.
 
 Backend này cung cấp API xác thực. Frontend, đồng bộ tiến độ và chat không thuộc repository này. Các migration Supabase cũ không được đưa vào repository backend và không áp dụng vào TomTOEIC.
