@@ -1,0 +1,104 @@
+package com.tomtoeic.auth;
+
+import java.nio.charset.StandardCharsets;
+import java.security.*;
+import java.time.*;
+import java.util.*;
+import com.github.f4b6a3.ulid.UlidCreator;
+import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
+import org.springframework.security.oauth2.jwt.*;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+import org.springframework.web.server.ResponseStatusException;
+import static org.springframework.http.HttpStatus.*;
+import static com.tomtoeic.auth.AuthModels.*;
+
+@Service
+public class AuthService {
+    private final JdbcClient db;
+    private final PasswordEncoder passwords;
+    private final JwtEncoder encoder;
+    private final AuthProperties p;
+    private final GoogleIdentity google;
+    private final String dummyHash;
+    private final SecureRandom random = new SecureRandom();
+    public AuthService(JdbcClient db, PasswordEncoder passwords, JwtEncoder encoder, AuthProperties p, GoogleIdentity google) {
+        this.db=db; this.passwords=passwords; this.encoder=encoder; this.p=p; this.google=google;
+        this.dummyHash=passwords.encode(UUID.randomUUID().toString());
+    }
+    @Transactional public Issued register(Register request) {
+        checkPassword(request.password());
+        String name = request.displayName().strip();
+        if (name.isBlank()) throw new ResponseStatusException(BAD_REQUEST, "Tên không được để trống.");
+        User user = new User(id(), email(request.email()), name);
+        db.sql("INSERT INTO auth.users(id,email,display_name,password_hash) VALUES (:id,:email,:name,:hash)")
+            .param("id",user.id()).param("email",user.email()).param("name",user.displayName()).param("hash", passwords.encode(request.password())).update();
+        return createSession(user);
+    }
+    @Transactional public Issued login(Login request) {
+        checkPassword(request.password());
+        var rows = db.sql("SELECT id,email,display_name,password_hash FROM auth.users WHERE email=:email")
+            .param("email",email(request.email())).query((rs,n) -> new Credentials(new User(rs.getString("id"),rs.getString("email"),rs.getString("display_name")),rs.getString("password_hash"))).list();
+        Credentials found = rows.isEmpty() ? null : rows.getFirst();
+        boolean valid = passwords.matches(request.password(), found == null || found.hash()==null ? dummyHash : found.hash());
+        if (!valid || found == null || found.hash()==null) throw new ResponseStatusException(UNAUTHORIZED,"Email hoặc mật khẩu không đúng.");
+        return createSession(found.user());
+    }
+    @Transactional public Issued google(String token) {
+        GoogleIdentity.Identity identity = google.verify(token);
+        var existing = db.sql("SELECT id,email,display_name FROM auth.users WHERE google_subject=:sub").param("sub",identity.subject()).query(User.class).optional();
+        if (existing.isPresent()) return createSession(existing.get());
+        // Never link an existing password account solely by matching email.
+        if (db.sql("SELECT count(*) FROM auth.users WHERE email=:email").param("email",email(identity.email())).query(Long.class).single() != 0)
+            throw new ResponseStatusException(CONFLICT,"Email này đã có tài khoản. Hãy đăng nhập bằng mật khẩu.");
+        User user = new User(id(),email(identity.email()),identity.name());
+        db.sql("INSERT INTO auth.users(id,email,display_name,google_subject) VALUES(:id,:email,:name,:sub)")
+            .param("id",user.id()).param("email",user.email()).param("name",user.displayName()).param("sub",identity.subject()).update();
+        return createSession(user);
+    }
+    @Transactional public Issued refresh(String token) {
+        if (token == null || token.length() > 128) throw unauthorized();
+        var session = db.sql("SELECT id,user_id,expires_at,revoked_at FROM auth.sessions WHERE refresh_hash=:hash FOR UPDATE")
+            .param("hash",hash(token)).query((rs,n) -> new Session(rs.getString("id"),rs.getString("user_id"),rs.getTimestamp("expires_at").toInstant(),rs.getTimestamp("revoked_at") != null)).optional().orElseThrow(AuthService::unauthorized);
+        if (session.revoked() || !session.expires().isAfter(Instant.now())) throw unauthorized();
+        String next = refreshToken();
+        db.sql("UPDATE auth.sessions SET refresh_hash=:hash WHERE id=:id").param("hash",hash(next)).param("id",session.id()).update();
+        return issue(user(session.userId()),session.id(),next);
+    }
+    @Transactional public void logout(String refresh, Jwt jwt) {
+        if (refresh != null && refresh.length() <= 128) db.sql("UPDATE auth.sessions SET revoked_at=CURRENT_TIMESTAMP WHERE refresh_hash=:hash AND revoked_at IS NULL").param("hash",hash(refresh)).update();
+        if (jwt != null) db.sql("UPDATE auth.sessions SET revoked_at=CURRENT_TIMESTAMP WHERE id=:id AND user_id=:uid AND revoked_at IS NULL")
+            .param("id",jwt.getClaimAsString("sid")).param("uid",jwt.getSubject()).update();
+    }
+    public User user(String id) {
+        return db.sql("SELECT id,email,display_name FROM auth.users WHERE id=:id").param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
+    }
+    private Issued createSession(User user) {
+        String sid=id(), token=refreshToken();
+        db.sql("INSERT INTO auth.sessions(id,user_id,refresh_hash,expires_at) VALUES(:id,:uid,:hash,:expires)")
+            .param("id",sid).param("uid",user.id()).param("hash",hash(token)).param("expires",Instant.now().plus(p.refreshTtl()).atOffset(ZoneOffset.UTC)).update();
+        return issue(user,sid,token);
+    }
+    private Issued issue(User user, String sid, String refresh) {
+        Instant now=Instant.now();
+        JwtClaimsSet claims=JwtClaimsSet.builder().issuer(p.issuer()).subject(user.id()).issuedAt(now).expiresAt(now.plus(p.accessTtl()))
+            .id(id()).claim("sid",sid).build();
+        String access=encoder.encode(JwtEncoderParameters.from(JwsHeader.with(MacAlgorithm.HS256).build(),claims)).getTokenValue();
+        return new Issued(new Tokens(access,"Bearer",p.accessTtl().toSeconds(),user),refresh);
+    }
+    private String refreshToken() { byte[] bytes=new byte[32]; random.nextBytes(bytes); return Base64.getUrlEncoder().withoutPadding().encodeToString(bytes); }
+    private static String hash(String value) {
+        try { return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(value.getBytes(StandardCharsets.UTF_8))); }
+        catch (NoSuchAlgorithmException ex) { throw new IllegalStateException(ex); }
+    }
+    private static String email(String value) { return value.strip().toLowerCase(Locale.ROOT); }
+    private static String id() { return UlidCreator.getMonotonicUlid().toString(); }
+    private static void checkPassword(String password) {
+        if (password.getBytes(StandardCharsets.UTF_8).length > 72) throw new ResponseStatusException(BAD_REQUEST,"Mật khẩu tối đa 72 byte UTF-8.");
+    }
+    private static ResponseStatusException unauthorized() { return new ResponseStatusException(UNAUTHORIZED,"Phiên đăng nhập đã hết hạn."); }
+    private record Credentials(User user,String hash) {}
+    private record Session(String id,String userId,Instant expires,boolean revoked) {}
+}

@@ -1,0 +1,23 @@
+server:
+  port: ${SERVER_PORT:8080}
+spring:
+  application:
+    name: tomtoeic
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/TomTOEIC}
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD}
+  flyway:
+    schemas: auth
+    default-schema: auth
+  jackson:
+    default-property-inclusion: non_null
+app:
+  auth:
+    issuer: tomtoeic
+    jwt-secret: ${JWT_SECRET}
+    access-ttl: 15m
+    refresh-ttl: 30d
+    allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000}
+    cookie-secure: ${COOKIE_SECURE:false}
+    google-client-id: ${GOOGLE_CLIENT_ID:}

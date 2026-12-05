@@ -1,0 +1,15 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:auth;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password: ''
+  flyway:
+    enabled: false
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema-test.sql
+app:
+  auth:
+    jwt-secret: test-secret-at-least-32-bytes-long-for-auth
+    google-client-id: test-client-id

@@ -1,0 +1,63 @@
+package com.tomtoeic.auth;
+
+import java.nio.charset.StandardCharsets;
+import java.time.Instant;
+import java.util.List;
+import javax.crypto.spec.SecretKeySpec;
+import org.springframework.context.annotation.*;
+import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.security.config.annotation.web.builders.HttpSecurity;
+import org.springframework.security.config.http.SessionCreationPolicy;
+import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.security.oauth2.core.*;
+import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
+import org.springframework.security.oauth2.jwt.*;
+import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.access.intercept.AuthorizationFilter;
+import org.springframework.web.cors.*;
+
+@Configuration
+public class SecurityConfig {
+    @Bean SecretKeySpec jwtKey(AuthProperties p) {
+        byte[] bytes = p.jwtSecret().getBytes(StandardCharsets.UTF_8);
+        if (bytes.length < 32) throw new IllegalStateException("JWT_SECRET phải có ít nhất 32 byte.");
+        return new SecretKeySpec(bytes, "HmacSHA256");
+    }
+    @Bean PasswordEncoder passwordEncoder() { return new BCryptPasswordEncoder(12); }
+    @Bean JwtEncoder jwtEncoder(SecretKeySpec key) {
+        return new NimbusJwtEncoder(new com.nimbusds.jose.jwk.source.ImmutableSecret<>(key));
+    }
+    @Bean JwtDecoder jwtDecoder(SecretKeySpec key, AuthProperties p, JdbcClient db) {
+        NimbusJwtDecoder decoder = NimbusJwtDecoder.withSecretKey(key).macAlgorithm(MacAlgorithm.HS256).build();
+        OAuth2TokenValidator<Jwt> session = jwt -> {
+            String sid = jwt.getClaimAsString("sid");
+            boolean active = sid != null && jwt.getSubject() != null && db.sql("SELECT count(*) FROM auth.sessions WHERE id=:id AND user_id=:uid AND revoked_at IS NULL AND expires_at > :now")
+                .param("id", sid).param("uid", jwt.getSubject()).param("now", Instant.now().atOffset(java.time.ZoneOffset.UTC)).query(Long.class).single() == 1;
+            return active ? OAuth2TokenValidatorResult.success() : OAuth2TokenValidatorResult.failure(new OAuth2Error("invalid_token", "Phiên đã kết thúc.", null));
+        };
+        decoder.setJwtValidator(new DelegatingOAuth2TokenValidator<>(JwtValidators.createDefaultWithIssuer(p.issuer()), session));
+        return decoder;
+    }
+    @Bean CorsConfigurationSource cors(AuthProperties p) {
+        CorsConfiguration c = new CorsConfiguration();
+        c.setAllowedOrigins(p.allowedOrigins()); c.setAllowCredentials(true);
+        c.setAllowedMethods(List.of("GET", "POST", "OPTIONS"));
+        c.setAllowedHeaders(List.of("Authorization", "Content-Type"));
+        UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
+        source.registerCorsConfiguration("/**", c); return source;
+    }
+    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p) throws Exception {
+        return http.cors(c -> {}).csrf(c -> c.disable())
+            .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
+            .requestCache(c -> c.disable())
+            // All cookie-changing requests must originate from the configured frontend.
+            // This also blocks login CSRF; CORS alone does not reject simple cross-origin POSTs.
+            .addFilterBefore(new TrustedOriginFilter(p), AuthorizationFilter.class)
+            .authorizeHttpRequests(a -> a
+                .requestMatchers("/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
+                .anyRequest().authenticated())
+            .oauth2ResourceServer(o -> o.jwt(j -> {}))
+            .build();
+    }
+}
