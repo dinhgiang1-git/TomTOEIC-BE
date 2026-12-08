@@ -13,3 +13,7 @@ app:
   auth:
     jwt-secret: test-secret-at-least-32-bytes-long-for-auth
     google-client-id: test-client-id
+
+  grammar-ai:
+    enabled: false
+    provider: openai

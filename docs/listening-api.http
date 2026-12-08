@@ -1,0 +1,37 @@
+@baseUrl = http://localhost:8080
+@lessonId = REPLACE_LESSON_ULID
+@segmentId = REPLACE_SEGMENT_ULID
+@version = REPLACE_CONTENT_VERSION
+@token = REPLACE_ACCESS_TOKEN
+
+### Channels
+GET {{baseUrl}}/api/listening/channels
+
+### Catalog
+GET {{baseUrl}}/api/listening/lessons?channel=TOEIC&level=A1&page=0&size=20
+
+### Detail (no transcript)
+GET {{baseUrl}}/api/listening/lessons/{{lessonId}}
+
+### Explicit reveal for listen/shadow
+POST {{baseUrl}}/api/listening/lessons/{{lessonId}}/segments/{{segmentId}}/reveal
+Content-Type: application/json
+
+{"contentVersion":"{{version}}"}
+
+### Dictation submit
+POST {{baseUrl}}/api/listening/lessons/{{lessonId}}/segments/{{segmentId}}/check
+Content-Type: application/json
+
+{"contentVersion":"{{version}}","answer":"Type what you hear here."}
+
+### Resume
+GET {{baseUrl}}/api/listening/me/lessons/{{lessonId}}/progress
+Authorization: Bearer {{token}}
+
+### Save progress; use a new UUID for each logical write, same one for retry
+PUT {{baseUrl}}/api/listening/me/lessons/{{lessonId}}/progress
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"contentVersion":"{{version}}","expectedRevision":0,"requestId":"a53ff0ce-9fcf-42ad-88df-18bd6c53ba99","segmentId":"{{segmentId}}","mode":"dictation","completed":false}

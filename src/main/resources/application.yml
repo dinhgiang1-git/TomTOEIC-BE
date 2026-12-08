@@ -24,3 +24,10 @@ app:
     cookie-secure: ${COOKIE_SECURE:false}
     google-client-id: ${GOOGLE_CLIENT_ID:}
     admin-google-email: ${ADMIN_GOOGLE_EMAIL:tomtoeic.work@gmail.com}
+
+  grammar-ai:
+    provider: ${GRAMMAR_AI_PROVIDER:openai}
+    gemini-api-key: ${GEMINI_API_KEY:}
+    enabled: ${GRAMMAR_AI_ENABLED:false}
+    api-key: ${GRAMMAR_AI_API_KEY:${OPENAI_API_KEY:}}
+    model: ${GRAMMAR_AI_MODEL:}

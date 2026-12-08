@@ -1,0 +1,40 @@
+@baseUrl = http://localhost:8080
+@book = a1
+@lesson = a1-plural-nouns
+@pattern = add-s-es-ies-spelling
+
+### Danh sách sách ngữ pháp
+GET {{baseUrl}}/api/grammar/books
+
+### Sách A1: 33 bài, 185 mẫu, 173 mẫu có chi tiết
+GET {{baseUrl}}/api/grammar/books/{{book}}
+
+### Danh sách bài học
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons
+
+### Chi tiết bài
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}
+
+### Danh sách mẫu, mỗi mẫu có firstExample
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}/patterns
+
+### Mẫu ngữ pháp
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}/patterns/{{pattern}}
+
+### Ví dụ, audio
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}/patterns/{{pattern}}/examples
+
+### Bài tập cả hai chiều
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}/patterns/{{pattern}}/exercises?page=0&size=50
+
+### Anh sang Việt
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}/patterns/{{pattern}}/exercises?direction=en_to_vi&page=0&size=10
+
+### Việt sang Anh
+GET {{baseUrl}}/api/grammar/books/{{book}}/lessons/{{lesson}}/patterns/{{pattern}}/exercises?direction=vi_to_en&page=0&size=10
+
+### Mẫu mới có tóm tắt: detailsLoaded=false
+GET {{baseUrl}}/api/grammar/books/a1/lessons/a1-to-be/patterns/am-is-are-with-pronouns
+
+### Mẫu thiếu chi tiết: bài tập rỗng
+GET {{baseUrl}}/api/grammar/books/a1/lessons/a1-to-be/patterns/am-is-are-with-pronouns/exercises

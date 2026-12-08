@@ -1,0 +1,98 @@
+@baseUrl = http://localhost:8080
+@token = REPLACE_ACCESS_TOKEN
+@unitId = REPLACE_UNIT_ULID
+@wordId = REPLACE_WORD_ULID
+@notebookId = REPLACE_NOTEBOOK_ULID
+
+### IELTS A1: thông tin sách (16 chủ đề, 910 từ thực tế)
+GET {{baseUrl}}/api/vocabulary/books/ielts-a1
+
+### IELTS A1: danh sách chủ đề, lấy slug/id từ response
+GET {{baseUrl}}/api/vocabulary/books/ielts-a1/units
+
+### IELTS A1: chi tiết chủ đề
+GET {{baseUrl}}/api/vocabulary/books/ielts-a1/units/people-relationships
+
+### IELTS A1: đủ từ của một chủ đề để học
+GET {{baseUrl}}/api/vocabulary/books/ielts-a1/units/people-relationships/words?page=0&size=200
+
+### IELTS A1: tìm từ trong chủ đề
+GET {{baseUrl}}/api/vocabulary/books/ielts-a1/units/people-relationships/words?q=friend&page=0&size=50
+
+### IELTS A1: tiến độ cá nhân (JWT)
+GET {{baseUrl}}/api/vocabulary/me/books/ielts-a1/progress
+Authorization: Bearer {{token}}
+
+### Bộ TOEIC/IELTS và sách
+GET {{baseUrl}}/api/vocabulary/collections
+
+### Sách
+GET {{baseUrl}}/api/vocabulary/books/toeic-a1
+
+### Chủ đề
+GET {{baseUrl}}/api/vocabulary/books/toeic-a1/units
+
+### Từ của chủ đề
+GET {{baseUrl}}/api/vocabulary/books/toeic-a1/units/people-relationships/words?page=0&size=200
+
+### Tìm từ
+GET {{baseUrl}}/api/vocabulary/books/toeic-a1/units/people-relationships/words?q=friend
+
+### Chi tiết từ
+GET {{baseUrl}}/api/vocabulary/words/{{wordId}}
+
+### Tiến độ sách
+GET {{baseUrl}}/api/vocabulary/me/books/toeic-a1/progress
+Authorization: Bearer {{token}}
+
+### Các từ đã thuộc/đánh dấu trong chủ đề
+GET {{baseUrl}}/api/vocabulary/me/units/{{unitId}}/states
+Authorization: Bearer {{token}}
+
+### Đặt trạng thái
+PUT {{baseUrl}}/api/vocabulary/me/units/{{unitId}}/words/{{wordId}}/state
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"known":true,"flagged":false}
+
+### Danh sách sổ tay
+GET {{baseUrl}}/api/vocabulary/me/notebooks
+Authorization: Bearer {{token}}
+
+### Tạo thư mục
+POST {{baseUrl}}/api/vocabulary/me/notebooks
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"title":"Từ riêng","description":"Từ cần học"}
+
+### Thêm thẻ riêng
+POST {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}/words
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"term":"friend","meaning":"bạn bè","ipa":"/frend/","part":"n.","example":"My friend is here.","translation":"Bạn tôi ở đây."}
+
+### Sao chép từ sách
+POST {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}/words/{{wordId}}/copy
+Authorization: Bearer {{token}}
+
+### Từ trong sổ tay
+GET {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}/words?page=0&size=50
+Authorization: Bearer {{token}}
+
+### Sửa thẻ (dùng ID mới trong response cho lần thao tác tiếp theo)
+PUT {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}/words/{{wordId}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"term":"friend","meaning":"người bạn"}
+
+### Xóa thẻ khỏi sổ tay
+DELETE {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}/words/{{wordId}}
+Authorization: Bearer {{token}}
+
+### Xóa sổ tay
+DELETE {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}
+Authorization: Bearer {{token}}

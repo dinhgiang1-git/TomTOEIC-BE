@@ -90,6 +90,14 @@ Khi triển khai, dùng HTTPS, `COOKIE_SECURE=true`, secret riêng và `ALLOWED_
 
 ## Phạm vi hiện tại
 
+[API chấm bản dịch ngữ pháp](docs/grammar-grading-api.md): exact match hoạt động ngay; chấm theo ý nghĩa có adapter OpenAI/Gemini server-only, mặc định tắt trong repo; local có thể chọn provider/model/key riêng. Khi dịch vụ chưa sẵn sàng trả unavailable để tự đối chiếu, không đánh dấu sai.
+
+Shadowing & Dictation MVP: [hợp đồng Listening API](docs/listening-api.md), [request mẫu](docs/listening-api.http). Dùng audio câu ví dụ thật, check dictation theo token và lưu resume JWT với optimistic revision; migration V9. Chưa có nguồn video/timed transcript hay AI pronunciation scoring.
+
+Dữ liệu [ngữ pháp A1](docs/grammar-a1-data.md) nằm trong schema `grammar`, migration V8 và script `import-grammar.ps1`. Đã có [API đọc ngữ pháp](docs/grammar-api.md) và [request mẫu](docs/grammar-api.http); chưa ghép FE.
+
+API đọc catalog/từ vựng, trạng thái đã thuộc/ôn tập và CRUD sổ tay cá nhân: [hợp đồng API từ vựng](docs/vocabulary-api.md), [request mẫu cho IDE](docs/vocabulary-api.http). Migration V7 lưu trạng thái học theo tài khoản; chưa ghép vào frontend.
+
 Đã có [thiết kế database sổ tay từ vựng](docs/vocabulary-schema.md), migration V4 và script `import-vocabulary.ps1` để nhập metadata từ file JSON được cung cấp. Tài liệu phân biệt số từ nguồn công bố với số từ thực sự đã nhập; chưa thêm giao diện hoặc API từ vựng.
 
 File chi tiết từng quyển được nhập bằng `./import-vocabulary-book.ps1 -File '../data/Từ vựng TOEIC/A1.json'`. Xem [mapping và cách nhập TOEIC A1](docs/toeic-a1-import.md); migration V6 bổ sung nghĩa phụ, phiên âm nguồn, ảnh và waveform audio.
