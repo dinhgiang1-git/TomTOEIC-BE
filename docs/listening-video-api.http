@@ -1,0 +1,12 @@
+@base = http://localhost:2929
+@video = 01M9BC59QD64GSZ4XJZ6F5HQGY
+@token = replace-with-local-jwt
+
+GET {{base}}/api/listening/videos?channel=voa-learning-english&level=A1&page=0&size=20
+
+###
+GET {{base}}/api/listening/videos/{{video}}
+
+### JWT required
+GET {{base}}/api/listening/me/videos/{{video}}/progress
+Authorization: Bearer {{token}}

@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.http.converter.HttpMessageNotReadableException;
 
 @Order(0)
-@RestControllerAdvice(assignableTypes=VocabularyController.class)
+@RestControllerAdvice(assignableTypes={VocabularyController.class,VocabularyCheckController.class,VocabularyReviewController.class})
 public class VocabularyErrors {
     @ExceptionHandler({MethodArgumentNotValidException.class,HttpMessageNotReadableException.class})
     public ProblemDetail invalid(Exception ex) {

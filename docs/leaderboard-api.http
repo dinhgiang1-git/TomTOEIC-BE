@@ -1,0 +1,24 @@
+@baseUrl = http://localhost:2929
+@token = REPLACE_ACCESS_TOKEN
+@wordId = REPLACE_WORD_ULID
+
+### Top 10 points (guest)
+GET {{baseUrl}}/api/leaderboard?type=points
+
+### Top 10 streak + self
+GET {{baseUrl}}/api/leaderboard?type=streak
+Authorization: Bearer {{token}}
+
+### Server checks typing; once per word across all modes
+POST {{baseUrl}}/api/vocabulary/words/{{wordId}}/check
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"mode":"typing","answer":"friend"}
+
+### Choice submits option content, never an index or correct=true
+POST {{baseUrl}}/api/vocabulary/words/{{wordId}}/check
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"mode":"choice","answer":"bạn bè"}

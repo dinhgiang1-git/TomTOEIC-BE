@@ -50,6 +50,6 @@ public class AuthController {
         res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store"); return issued.body();
     }
     private String cookie(String value,long seconds) {
-        return ResponseCookie.from(COOKIE,value).httpOnly(true).secure(p.cookieSecure()).sameSite("Lax").path("/api/auth").maxAge(seconds).build().toString();
+        return ResponseCookie.from(COOKIE,value).httpOnly(true).secure(p.cookieSecure()).sameSite(p.cookieSameSite()).path("/api/auth").maxAge(seconds).build().toString();
     }
 }

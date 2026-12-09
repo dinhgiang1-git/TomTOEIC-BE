@@ -1,0 +1,5 @@
+@base = http://localhost:2929
+@token = replace-with-local-jwt
+
+GET {{base}}/api/analytics/me/summary?days=30
+Authorization: Bearer {{token}}

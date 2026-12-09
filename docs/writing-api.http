@@ -1,0 +1,41 @@
+@base = http://localhost:2929
+@jwt = REPLACE_WITH_ACCESS_TOKEN
+@slug = REPLACE_WITH_PUBLISHED_SLUG
+@attemptId = REPLACE_WITH_OWN_ATTEMPT_ULID
+
+### JWT catalog; gradingAvailable=false until provider + worker are implemented
+GET {{base}}/api/writing
+Authorization: Bearer {{jwt}}
+
+### Resume without creating an attempt
+GET {{base}}/api/writing/current?slug={{slug}}
+Authorization: Bearer {{jwt}}
+
+### Preserve UUID when retrying after network failure
+POST {{base}}/api/writing/{{slug}}/attempts
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"requestId":"246254a3-cad6-4a5c-96a0-2a6cb95cbe76"}
+
+### Full text replacement, use server revision
+PUT {{base}}/api/writing/attempts/{{attemptId}}
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"expectedRevision":0,"requestId":"671c7352-8464-4cb8-b52c-93779e64cb88","text":"My saved draft."}
+
+### HTTP202 means saved/submitted, NOT successfully AI graded
+POST {{base}}/api/writing/attempts/{{attemptId}}/submit
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"expectedRevision":1,"requestId":"26cfb86b-12e8-4d7f-aa77-87f12c12c563","text":"My submitted writing.","locale":"vi"}
+
+### Own history
+GET {{base}}/api/writing/history
+Authorization: Bearer {{jwt}}
+
+### Admin-only CMS; no production prompts seeded
+GET {{base}}/api/admin/writing/prompts
+Authorization: Bearer {{jwt}}

@@ -20,7 +20,7 @@ public final class ListeningModels {
     public record SegmentRow(String id,int position,String textEn,String textVi) {}
     public record AudioRow(String wordId,String id,String url,String gender,String locale) {}
     public record Content(LessonRow lesson,String version,List<SegmentRow> rows,List<Segment> segments) {}
-    public record CheckInput(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion,@NotNull @Size(max=2000) String answer) {}
+    public record CheckInput(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion,@NotNull @Size(max=2000) String answer,@Min(0) @Max(3600000) Integer durationMs) {}
     public record RevealInput(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion) {}
     public record Token(String operation,String expected,String actual) {}
     public record Check(String contentVersion,boolean correct,String referenceText,String translation,List<Token> tokens) {}

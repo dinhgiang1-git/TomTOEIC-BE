@@ -1,0 +1,12 @@
+@base = http://localhost:2929
+@jwt = replace-with-your-local-jwt
+
+GET {{base}}/api/support/messages?limit=30
+Authorization: Bearer {{jwt}}
+
+### requestId must be new for edited/new payload, retained for retry
+POST {{base}}/api/support/messages
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"body":"Tôi cần hỗ trợ đăng nhập.","requestId":"735a9f9a-33bd-4f19-9f2f-70688600aa3b"}

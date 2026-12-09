@@ -1,0 +1,17 @@
+@base = http://localhost:2929
+@token = replace-with-local-jwt
+@word = replace-with-word-ulid
+
+GET {{base}}/api/vocabulary/reviews/due?limit=20
+Authorization: Bearer {{token}}
+
+###
+POST {{base}}/api/vocabulary/reviews/{{word}}/enqueue
+Authorization: Bearer {{token}}
+
+### Use revision from latest due card, retain UUID/payload only when retrying
+POST {{base}}/api/vocabulary/reviews/{{word}}
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"rating":3,"durationMs":2400,"requestId":"25df3e82-75b7-4c85-81ba-e87c29be1ca1","expectedRevision":0}

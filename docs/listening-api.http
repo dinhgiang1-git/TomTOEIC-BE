@@ -1,4 +1,4 @@
-@baseUrl = http://localhost:8080
+@baseUrl = http://localhost:2929
 @lessonId = REPLACE_LESSON_ULID
 @segmentId = REPLACE_SEGMENT_ULID
 @version = REPLACE_CONTENT_VERSION

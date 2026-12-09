@@ -1,4 +1,4 @@
-@baseUrl = http://localhost:8080
+@baseUrl = http://localhost:2929
 @token = REPLACE_ACCESS_TOKEN
 @unitId = REPLACE_UNIT_ULID
 @wordId = REPLACE_WORD_ULID

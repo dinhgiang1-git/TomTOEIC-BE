@@ -1,5 +1,9 @@
 server:
-  port: ${SERVER_PORT:8080}
+  port: ${SERVER_PORT:2929}
+  forward-headers-strategy: ${FORWARD_HEADERS_STRATEGY:native}
+  tomcat:
+    remoteip:
+      internal-proxies: ${TRUSTED_PROXY_REGEX:127[.]0[.]0[.]1|::1|0:0:0:0:0:0:0:1}
 spring:
   config:
     import: optional:file:.env.local[.properties]
@@ -22,6 +26,7 @@ app:
     refresh-ttl: 30d
     allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000}
     cookie-secure: ${COOKIE_SECURE:false}
+    cookie-same-site: ${COOKIE_SAME_SITE:Lax}
     google-client-id: ${GOOGLE_CLIENT_ID:}
     admin-google-email: ${ADMIN_GOOGLE_EMAIL:tomtoeic.work@gmail.com}
 
@@ -31,3 +36,6 @@ app:
     enabled: ${GRAMMAR_AI_ENABLED:false}
     api-key: ${GRAMMAR_AI_API_KEY:${OPENAI_API_KEY:}}
     model: ${GRAMMAR_AI_MODEL:}
+
+  analytics:
+    strict: false

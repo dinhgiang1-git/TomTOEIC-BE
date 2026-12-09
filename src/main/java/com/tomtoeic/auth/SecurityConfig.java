@@ -59,7 +59,11 @@ public class SecurityConfig {
             // This also blocks login CSRF; CORS alone does not reject simple cross-origin POSTs.
             .addFilterBefore(new TrustedOriginFilter(p), AuthorizationFilter.class)
             .authorizeHttpRequests(a -> a
+                .requestMatchers(HttpMethod.GET,"/api/assessment/diagnostic/availability").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/leaderboard").permitAll()
                 .requestMatchers(HttpMethod.POST,"/api/grammar/exercises/*/grade").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/listening/videos","/api/listening/videos/*").permitAll()
+                .requestMatchers(HttpMethod.POST,"/api/listening/videos/*/cues/*/check","/api/listening/videos/*/cues/*/reveal").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/listening/channels","/api/listening/lessons","/api/listening/lessons/*").permitAll()
                 .requestMatchers(HttpMethod.POST,"/api/listening/lessons/*/segments/*/check","/api/listening/lessons/*/segments/*/reveal").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/grammar/books","/api/grammar/books/**").permitAll()

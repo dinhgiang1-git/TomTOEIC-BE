@@ -1,0 +1,47 @@
+@base = http://localhost:2929
+@jwt = REPLACE_WITH_ACCESS_TOKEN
+@slug = REPLACE_WITH_PUBLISHED_TEST_SLUG
+@attemptId = REPLACE_WITH_ATTEMPT_ULID
+
+### Own catalog/best totals; published bank initially empty
+GET {{base}}/api/exams
+Authorization: Bearer {{jwt}}
+
+### Own recent attempts
+GET {{base}}/api/exams/history
+Authorization: Bearer {{jwt}}
+
+### Resume (no attempt creation by GET)
+GET {{base}}/api/exams/current?slug={{slug}}
+Authorization: Bearer {{jwt}}
+
+### Start; preserve UUID on retry
+POST {{base}}/api/exams/{{slug}}/attempts
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"requestId":"ab1aa940-ac79-4a91-94eb-e9724bf0da23"}
+
+### Sparse autosave, replace revision after every successful mutation
+PUT {{base}}/api/exams/attempts/{{attemptId}}/answers
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"expectedRevision":0,"requestId":"16fa761f-7c09-4ef7-9f73-4eb5a8d60698","answers":[]}
+
+### Submit; never send isCorrect or score
+POST {{base}}/api/exams/attempts/{{attemptId}}/submit
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"expectedRevision":1,"requestId":"883600ed-bd8d-4190-8813-c470a118b9db","answers":[]}
+
+### Answer/explanation/transcript only available after submission
+GET {{base}}/api/exams/attempts/{{attemptId}}/review?incorrectOnly=true
+Authorization: Bearer {{jwt}}
+
+### Admin only: latest30 aggregates (draft/published)
+GET {{base}}/api/admin/exams
+Authorization: Bearer {{jwt}}
+
+### For import payload and publish validation see exams-api.md. No sample paper is seeded.

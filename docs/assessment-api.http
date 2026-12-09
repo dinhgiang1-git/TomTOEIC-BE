@@ -1,0 +1,44 @@
+@base = http://localhost:2929
+@jwt = REPLACE_WITH_ACCESS_TOKEN
+@attemptId = REPLACE_WITH_ATTEMPT_ULID
+@taskId = REPLACE_WITH_TASK_ULID
+
+### Public readiness (empty bank is ready=false)
+GET {{base}}/api/assessment/diagnostic/availability
+
+### Current own attempt
+GET {{base}}/api/assessment/diagnostic/current
+Authorization: Bearer {{jwt}}
+
+### Start only once ready; preserve UUID for network retry
+POST {{base}}/api/assessment/diagnostic/start
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"targetScore":650,"targetDays":90,"dailyMinutes":30,"requestId":"77df58f0-444a-45fc-bd60-49c443f98cd8"}
+
+### Save partial answers; replace expectedRevision with current server revision
+PUT {{base}}/api/assessment/diagnostic/{{attemptId}}/answers
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"expectedRevision":0,"requestId":"84560835-36cb-4f77-bea1-6524b694f63c","answers":[]}
+
+### Submit; after deadline only previously saved answers count
+POST {{base}}/api/assessment/diagnostic/{{attemptId}}/submit
+Authorization: Bearer {{jwt}}
+Content-Type: application/json
+
+{"expectedRevision":1,"requestId":"cd411b4a-a165-4673-ad9e-71481bb253fd","answers":[]}
+
+### Actual plan/tasks (plan:null until diagnostic submitted)
+GET {{base}}/api/roadmap/current
+Authorization: Bearer {{jwt}}
+
+### Self-reported checklist, no leaderboard points
+POST {{base}}/api/roadmap/tasks/{{taskId}}/complete
+Authorization: Bearer {{jwt}}
+
+### Admin only
+GET {{base}}/api/admin/assessment/questions?page=0&size=20
+Authorization: Bearer {{jwt}}
