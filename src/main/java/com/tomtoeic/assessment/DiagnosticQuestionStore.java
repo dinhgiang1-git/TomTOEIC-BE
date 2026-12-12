@@ -77,9 +77,35 @@ public class DiagnosticQuestionStore {
     public List<ObjectNode> pool() {return active().stream().filter(q -> {try {normalize(q);return true;}catch(org.springframework.web.server.ResponseStatusException invalid) {return false;}}).toList();}
     public ObjectNode safe(JsonNode question) {var out=json.object();for(String key:List.of("id","part","skillTag","difficulty","prompt","passage","audioUrl","imageUrl","options")) out.set(key,question.path(key));return out;}
     public ObjectNode availability() {return availability(pool());}
+    boolean fullReady(List<ObjectNode> pool) {
+        int[] counts=new int[8];Set<Integer> levels=new HashSet<>();
+        for(var q:pool) {counts[q.path("part").asInt()]++;levels.add(q.path("difficulty").asDouble()<=-1?-1:q.path("difficulty").asDouble()>=1?1:0);}
+        if(pool.size()<30 || levels.size()<3) return false;
+        for(int part=1;part<=7;part++) if(counts[part]<(part==1?2:3)) return false;
+        return true;
+    }
+    boolean readingReady(List<ObjectNode> pool) {
+        int[] counts=new int[8];Set<Integer> levels=new HashSet<>();
+        for(var q:pool) {
+            int p=q.path("part").asInt();
+            if(p>=5 && p<=7) {counts[p]++;levels.add(q.path("difficulty").asDouble()<=-1?-1:q.path("difficulty").asDouble()>=1?1:0);}
+        }
+        return pool.size()>=30 && levels.size()>=3 && counts[5]>=8 && counts[6]>=6 && counts[7]>=6;
+    }
     ObjectNode availability(List<ObjectNode> pool) {
         int[] counts=new int[8];Set<Integer> levels=new HashSet<>();for(var q:pool) {counts[q.path("part").asInt()]++;levels.add(q.path("difficulty").asDouble()<=-1?-1:q.path("difficulty").asDouble()>=1?1:0);}
-        var out=json.object().put("activeQuestions",pool.size()).put("requiredQuestions",30).put("estimatedMinutes",10).put("scoringNotice","Điểm ước lượng nội bộ để gợi ý học tập, không phải điểm ETS đã hiệu chuẩn.");var reasons=out.putArray("reasons");var byPart=out.putArray("byPart");
-        if(pool.size()<30) reasons.add("Cần ít nhất30 câu hỏi đã kiểm tra và bật sử dụng.");for(int part=1;part<=7;part++) {byPart.addObject().put("part",part).put("questionCount",counts[part]);if(counts[part]<(part==1?2:3)) reasons.add("Part"+part+" chưa đủ câu hỏi cho bài kiểm tra.");}if(levels.size()<3) reasons.add("Cần đủ3 mức độ khó.");out.put("ready",reasons.isEmpty());return out;
+        boolean full=fullReady(pool),readingOnly=!full && readingReady(pool);
+        String notice=readingOnly
+            ?"Bài đánh giá hiện chấm kỹ năng Đọc (Part 5–7) để ước lượng nội bộ khi tư liệu Nghe chưa bật; không phải điểm ETS đã hiệu chuẩn."
+            :"Điểm ước lượng nội bộ để gợi ý học tập, không phải điểm ETS đã hiệu chuẩn.";
+        var out=json.object().put("activeQuestions",pool.size()).put("requiredQuestions",30).put("estimatedMinutes",10).put("mode",full?"full":readingOnly?"reading_only":"unavailable").put("scoringNotice",notice);
+        var reasons=out.putArray("reasons");var byPart=out.putArray("byPart");
+        for(int part=1;part<=7;part++) byPart.addObject().put("part",part).put("questionCount",counts[part]);
+        if(!full && !readingOnly) {
+            if(pool.size()<30) reasons.add("Cần ít nhất30 câu hỏi đã kiểm tra và bật sử dụng.");
+            for(int part=1;part<=7;part++) if(counts[part]<(part==1?2:3)) reasons.add("Part"+part+" chưa đủ câu hỏi cho bài kiểm tra.");
+            if(levels.size()<3) reasons.add("Cần đủ3 mức độ khó.");
+        }
+        out.put("ready",full || readingOnly);return out;
     }
 }

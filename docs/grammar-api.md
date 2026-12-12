@@ -1,6 +1,10 @@
 # API ngữ pháp
 
-Base path: `/api/grammar/books`. Các endpoint dưới đây chỉ đọc dữ liệu công khai, không cần JWT. Chưa ghép API vào FE. Không thêm bảng/migration hoặc chỉnh dữ liệu nguồn trong bước làm API.
+Base path: `/api/grammar/books`. Các endpoint đọc công khai không cần JWT; FE đã ghép sách/bài/mẫu/ví dụ/bài tập qua API tổng quát. Không sửa file nguồn hoặc tự sinh nội dung dạy học.
+
+## Ngữ pháp A2
+
+Đã nhập đủ48 bài/238 mẫu có detail/1.428 ví dụ/4.760 bài tập (2.380 mỗi hướng). Mở /ngu-phap/a2/?book=a2. Đã đối chiếu toàn bộ dữ liệu qua DB/API đang chạy sẵn và actual FE adapter. Metadata sách lấy từ catalog nguồn thực do file A2 thiếu header. Chi tiết: [grammar-a2-data.md](grammar-a2-data.md).
 
 ## Endpoint
 
@@ -74,9 +78,9 @@ Pattern:
 
 Endpoint examples trả mảng cùng dạng `firstExample`; không nhân bản ví dụ đầu thành bản ghi khác. Danh sách patterns lấy các firstExample theo một truy vấn theo lô, không chạy riêng một truy vấn cho mỗi mẫu.
 
-Trường null có thể được bỏ khỏi JSON theo cấu hình backend. Với 12 mẫu chưa có response chi tiết, API vẫn trả cấu trúc, định nghĩa và ví dụ đầu tiên; `detailsLoaded=false`, `exampleCount=1`, `exerciseCount=0`. Examples trả đúng một ví dụ, exercises trả `{items:[],page:0,size:50,total:0}`. Đây là thiếu dữ liệu nguồn, không phải lỗi 404. FE sau này dùng cờ này để phân biệt với bài đã có nội dung đầy đủ, không suy diễn mọi mẫu đều có bài tập.
+Trường null có thể được bỏ khỏi JSON theo cấu hình backend. Với 12 mẫu chưa có response chi tiết, API vẫn trả cấu trúc, định nghĩa và ví dụ đầu tiên; `detailsLoaded=false`, `exampleCount=1`, `exerciseCount=0`. Examples trả đúng một ví dụ, exercises trả `{items:[],page:0,size:50,total:0}`. Đây là thiếu dữ liệu nguồn, không phải lỗi 404. FE dùng cờ này để phân biệt với bài đã có nội dung đầy đủ, không suy diễn mọi mẫu đều có bài tập.
 
-Audio dùng đúng URL nguồn trong DB, chưa phục vụ các file local và không tải về khi gọi API. `audioUrl` không được gán nhãn giọng nam hoặc Anh/Mỹ khi nguồn chưa xác nhận. Chưa xây API lưu tiến độ/điểm ngữ pháp hoặc chấm câu dịch.
+Audio dùng đúng URL nguồn trong DB, chưa phục vụ các file local và không tải về khi gọi API. `audioUrl` không được gán nhãn giọng nam hoặc Anh/Mỹ khi nguồn chưa xác nhận. Chấm câu dịch dùng endpoint riêng theo [grammar-grading-api.md](grammar-grading-api.md); không giả kết quả AI khi provider unavailable.
 
 ## Bài tập dịch và phân trang
 
@@ -123,3 +127,15 @@ Khởi động lại backend đang dùng để nạp code API mới. Request m�
 43 test backend đã qua, gồm 6 test tích hợp API ngữ pháp: số liệu thực so với số nguồn, thứ tự, mẫu trùng slug khác bài, nội dung chưa đủ chi tiết, audio, direction, phân trang, tham số sai, chuỗi parent không hợp lệ, GET công khai và CORS. Test dùng H2 riêng; không sửa DB TomTOEIC.
 
 Đã chạy backend tạm trên loopback với PostgreSQL thật, gọi API đọc đủ 33 bài, 185 mẫu, 1.050 ví dụ và 3.460 bài tập. Tất cả trường nội dung, nghĩa, phạm vi, ghi chú, URL audio và hướng dịch đã đối chiếu khớp file nguồn; 12 mẫu chưa có chi tiết trả đúng một ví dụ và không có bài tập. Đã dừng backend kiểm thử sau khi hoàn tất.
+
+## Ngữ pháp B1
+
+Đã nhập56 bài/307 mẫu đầy đủ/1.842 ví dụ/6.140 bài dịch; xem [báo cáo B1](grammar-b1-data.md). API slug b1 dùng cùng contract, FE /ngu-phap/b1/?book=b1. Không schema/endpoint riêng, không hardcode counts tại FE.
+
+## Ngữ pháp B2
+
+Đã nhập 42 bài/227 mẫu đầy đủ/1.362 ví dụ/4.540 bài dịch; xem [báo cáo B2](grammar-b2-data.md). Slug API b2, FE `/ngu-phap/b2/?book=b2`, dùng cùng contract và counts thực. Bộ nhập gộp tiêu đề lặp giống hệt và chặn bản xung đột; raw source được giữ nguyên.
+
+## Metadata tiến độ kệ sách
+
+Book DTO của GET `/api/grammar/books` và `/books/{slug}` thêm `progressLessons: {id,patternCount}[]`, batch các lesson hiện tại để FE whitelist tiến độ browser V2 mà không N+1 HTTP/SQL. Xem [contract](book-shelf-progress-api.md). Không trả tiến độ tài khoản hoặc thay đổi lưu trữ local.

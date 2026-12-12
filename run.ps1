@@ -1,4 +1,4 @@
-param([switch]$Package)
+param([switch]$Package,[switch]$Public)
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
@@ -9,6 +9,12 @@ try {
                 [Environment]::SetEnvironmentVariable($Matches[1], $Matches[2], 'Process')
             }
         }
+    }
+    if ($Public) {
+        # Same-origin HTTPS Cloudflare profile; local .env.local remains suitable for LAN HTTP.
+        $env:ALLOWED_ORIGINS='https://dinhgiang1.xyz'
+        $env:COOKIE_SECURE='true'
+        $env:COOKIE_SAME_SITE='Lax'
     }
     if (-not $env:DB_PASSWORD -or -not $env:JWT_SECRET) { throw 'Cần DB_PASSWORD và JWT_SECRET trong backend/.env.local hoặc biến môi trường.' }
     $taskMaven = Join-Path $PSScriptRoot 'mvnw.cmd'

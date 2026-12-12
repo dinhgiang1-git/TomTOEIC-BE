@@ -19,6 +19,7 @@ public final class VocabularyModels {
                        List<AdditionalMeaning> additionalMeanings,List<Audio> audio) {}
     public record State(@NotNull Boolean known,@NotNull Boolean flagged) {}
     public record WordState(String unitId,String wordId,boolean known,boolean flagged,OffsetDateTime updatedAt) {}
+    public record BookProgress(String bookId,String bookSlug,long wordCount,long knownCount,long flaggedCount,long topicCount,long completedTopicCount) {}
     public record UnitProgress(String unitId,long wordCount,long knownCount,long flaggedCount) {}
     public record Notebook(String id,String title,String description,long wordCount) {}
     public record NotebookInput(@NotBlank @Size(max=250) String title,@Size(max=5000) String description) {}

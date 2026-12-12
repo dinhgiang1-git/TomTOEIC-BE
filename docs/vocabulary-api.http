@@ -96,3 +96,92 @@ Authorization: Bearer {{token}}
 ### Xóa sổ tay
 DELETE {{baseUrl}}/api/vocabulary/me/notebooks/{{notebookId}}
 Authorization: Bearer {{token}}
+
+### TOEIC A2: 17 chủ đề,949 từ thực tế
+GET {{baseUrl}}/api/vocabulary/books/toeic-a2
+
+### TOEIC A2: lấy actual unit slug/id
+GET {{baseUrl}}/api/vocabulary/books/toeic-a2/units
+
+### TOEIC A2: chủ đề42 từ
+GET {{baseUrl}}/api/vocabulary/books/toeic-a2/units/people-relationships/words?page=0&size=200
+
+### TOEIC B1:17 chủ đề/909 từ
+GET {{baseUrl}}/api/vocabulary/books/toeic-b1
+
+### TOEIC B1: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/toeic-b1/units
+
+### TOEIC B1:67 từ chủ đề con người
+GET {{baseUrl}}/api/vocabulary/books/toeic-b1/units/people-relationships/words?page=0&size=200
+
+### TOEIC B2: 17 chủ đề/1.301 từ
+GET {{baseUrl}}/api/vocabulary/books/toeic-b2
+
+### TOEIC B2: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/toeic-b2/units
+
+### TOEIC B2: 64 từ chủ đề con người
+GET {{baseUrl}}/api/vocabulary/books/toeic-b2/units/people-relationships/words?page=0&size=200
+
+### TOEIC C1: 19 chủ đề/1.346 từ, FE route c1-c2
+GET {{baseUrl}}/api/vocabulary/books/toeic-c1
+
+### TOEIC C1: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/toeic-c1/units
+
+### TOEIC C1: 59 từ chủ đề luật pháp
+GET {{baseUrl}}/api/vocabulary/books/toeic-c1/units/law-justice/words?page=0&size=200
+
+### TOEIC C1: 47 từ chủ đề xung đột
+GET {{baseUrl}}/api/vocabulary/books/toeic-c1/units/war-conflict/words?page=0&size=200
+
+### IELTS A2: 17 chủ đề/960 từ, riêng với TOEIC A2
+GET {{baseUrl}}/api/vocabulary/books/ielts-a2
+
+### IELTS A2: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/ielts-a2/units
+
+### IELTS A2: 42 từ chủ đề con người
+GET {{baseUrl}}/api/vocabulary/books/ielts-a2/units/people-relationships/words?page=0&size=200
+
+### IELTS B1: 17 chủ đề/979 từ, riêng với TOEIC B1
+GET {{baseUrl}}/api/vocabulary/books/ielts-b1
+
+### IELTS B1: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/ielts-b1/units
+
+### IELTS B1: 69 từ chủ đề con người
+GET {{baseUrl}}/api/vocabulary/books/ielts-b1/units/people-relationships/words?page=0&size=200
+
+### IELTS B2: 17 chủ đề/1.562 từ, riêng với TOEIC B2
+GET {{baseUrl}}/api/vocabulary/books/ielts-b2
+
+### IELTS B2: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/ielts-b2/units
+
+### IELTS B2: 69 từ chủ đề con người
+GET {{baseUrl}}/api/vocabulary/books/ielts-b2/units/people-relationships/words?page=0&size=200
+
+### IELTS C1: 19 chủ đề/1.483 từ, FE route ielts-c1-c2
+GET {{baseUrl}}/api/vocabulary/books/ielts-c1
+
+### IELTS C1: chủ đề thực
+GET {{baseUrl}}/api/vocabulary/books/ielts-c1/units
+
+### IELTS C1: 69 từ chủ đề luật pháp
+GET {{baseUrl}}/api/vocabulary/books/ielts-c1/units/law-justice/words?page=0&size=200
+
+### IELTS C1: 47 từ chủ đề xung đột
+GET {{baseUrl}}/api/vocabulary/books/ielts-c1/units/war-conflict/words?page=0&size=200
+
+### Chấm từ và lưu đã thuộc trong đúng chủ đề; JWT bắt buộc
+POST {{baseUrl}}/api/vocabulary/words/{{wordId}}/check
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"mode":"typing","answer":"friend","unitId":"{{unitId}}","durationMs":1200}
+
+### Shelf: all vocabulary book progress (JWT; no-store)
+GET {{baseUrl}}/api/vocabulary/me/books/progress
+Authorization: Bearer {{accessToken}}

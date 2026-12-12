@@ -1,0 +1,60 @@
+package com.tomtoeic.billing;
+
+import com.tomtoeic.billing.BillingModels.*;
+import jakarta.servlet.http.HttpServletResponse;
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
+import org.springframework.security.core.annotation.AuthenticationPrincipal;
+import org.springframework.security.oauth2.jwt.Jwt;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api/billing")
+public class BillingController {
+    private final BillingService billing;
+
+    public BillingController(BillingService billing) {
+        this.billing = billing;
+    }
+
+    @ModelAttribute
+    void noStore(HttpServletResponse response) {
+        response.setHeader("Cache-Control", "no-store");
+    }
+
+    @GetMapping("/plans")
+    public PlansResponse plans() {
+        return billing.listPlans();
+    }
+
+    @GetMapping("/me")
+    public BillingMeResponse me(@AuthenticationPrincipal Jwt jwt) {
+        return billing.me(jwt.getSubject());
+    }
+
+    @PostMapping("/orders")
+    @ResponseStatus(HttpStatus.CREATED)
+    public OrderView createOrder(@AuthenticationPrincipal Jwt jwt, @Valid @RequestBody CreateOrderRequest request) {
+        return billing.createOrder(jwt.getSubject(), request.planCode());
+    }
+
+    @GetMapping("/orders/{id}")
+    public OrderView getOrder(@AuthenticationPrincipal Jwt jwt, @PathVariable String id) {
+        return billing.getOrder(jwt.getSubject(), id);
+    }
+
+    @PostMapping("/orders/{id}/simulate-pay")
+    public OrderView simulatePay(@AuthenticationPrincipal Jwt jwt, @PathVariable String id) {
+        return billing.simulatePay(jwt.getSubject(), id);
+    }
+
+    @PostMapping("/webhooks/payos")
+    public WebhookAck payOsWebhook(
+        @RequestBody(required = false) String rawBody,
+        @RequestHeader(value = "X-Webhook-Signature", required = false) String webhookSignature,
+        @RequestHeader(value = "X-PayOS-Signature", required = false) String payOsSignature
+    ) {
+        String headerSig = (webhookSignature != null && !webhookSignature.isBlank()) ? webhookSignature : payOsSignature;
+        return billing.handlePayOsWebhook(rawBody, headerSig);
+    }
+}

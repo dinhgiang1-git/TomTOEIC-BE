@@ -4,7 +4,9 @@ import com.fasterxml.jackson.databind.ObjectMapper;
 import com.github.f4b6a3.ulid.UlidCreator;
 import com.tomtoeic.analytics.*;
 import com.tomtoeic.common.DatabaseDialect;
+import com.tomtoeic.leaderboard.LeaderboardModels;
 import com.tomtoeic.leaderboard.LearningRewards;
+import java.math.BigDecimal;
 import java.time.*;
 import java.security.MessageDigest;
 import java.nio.charset.StandardCharsets;
@@ -22,10 +24,10 @@ import static com.tomtoeic.analytics.LearningEventModels.*;
 @Transactional
 public class VocabularyReviewService {
     private final JdbcClient db;private final VocabularyReviewQueue queue;private final VocabularyQueryService words;private final Clock clock;
-    private final LearningEventService events;private final ObjectMapper json;private final DatabaseDialect dialect;private final FsrsScheduler scheduler=new FsrsScheduler();
+    private final LearningEventService events;private final LearningRewards rewards;private final ObjectMapper json;private final DatabaseDialect dialect;private final FsrsScheduler scheduler=new FsrsScheduler();
     private static final String COLUMNS="c.id,c.word_id,c.revision,c.state,c.stability,c.difficulty,c.elapsed_days,c.scheduled_days,c.reps,c.lapses,c.due_at,c.last_reviewed_at";
-    public VocabularyReviewService(JdbcClient db,VocabularyReviewQueue queue,VocabularyQueryService words,@Qualifier("learningClock") Clock clock,LearningEventService events,ObjectMapper json,DatabaseDialect dialect) {
-        this.db=db;this.queue=queue;this.words=words;this.clock=clock;this.events=events;this.json=json;this.dialect=dialect;
+    public VocabularyReviewService(JdbcClient db,VocabularyReviewQueue queue,VocabularyQueryService words,@Qualifier("learningClock") Clock clock,LearningEventService events,LearningRewards rewards,ObjectMapper json,DatabaseDialect dialect) {
+        this.db=db;this.queue=queue;this.words=words;this.clock=clock;this.events=events;this.rewards=rewards;this.json=json;this.dialect=dialect;
     }
     public Due due(String user,int limit) {
         if(limit<1 || limit>100) throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"limit phải từ1 đến100.");
@@ -67,13 +69,16 @@ public class VocabularyReviewService {
         db.sql("UPDATE vocabulary.review_cards SET state=:state,stability=:stability,difficulty=:difficulty,elapsed_days=:elapsed,scheduled_days=:scheduled,reps=:reps,lapses=:lapses,revision=revision+1,due_at=:due,last_reviewed_at=:now,updated_at=:now WHERE id=:id AND user_id=:user")
             .param("state",next.state().name()).param("stability",next.stability()).param("difficulty",next.difficulty()).param("elapsed",next.elapsedDays()).param("scheduled",next.scheduledDays()).param("reps",next.reps()).param("lapses",next.lapses())
             .param("due",next.dueAt().atOffset(ZoneOffset.UTC)).param("now",time).param("id",before.id()).param("user",user).update();
-        db.sql("UPDATE vocabulary.word_learning_state SET known=:known,updated_at=:now WHERE user_id=:user AND word_id=:word").param("known",input.rating()>=3).param("now",time).param("user",user).param("word",word).update();
-        var current=card(user,word);var result=new Result(current,intervals(current,now),0);String snapshot;
+        boolean recalled=input.rating()>=3;
+        db.sql("UPDATE vocabulary.word_learning_state SET known=:known,updated_at=:now WHERE user_id=:user AND word_id=:word").param("known",recalled).param("now",time).param("user",user).param("word",word).update();
+        int pointsAwarded=recalled?rewards.verifiedCorrect(user,LeaderboardModels.Kind.VOCABULARY,word):0;
+        var current=card(user,word);Instant previewAt=current.dueAt().toInstant().isAfter(now)?current.dueAt().toInstant():now;
+        var result=new Result(current,intervals(current,previewAt),pointsAwarded);String snapshot;
         try {snapshot=json.writeValueAsString(result);}catch(Exception e) {throw new IllegalStateException("Cannot serialize review snapshot",e);}
         db.sql("INSERT INTO vocabulary.review_logs(id,card_id,user_id,rating,state_before,scheduled_days,duration_ms,request_id,request_hash,response_payload,reviewed_at) VALUES(:id,:card,:user,:rating,:before,:days,:duration,:request,:hash,"+(dialect.postgres()?"CAST(:response AS jsonb)":":response")+",:now)")
             .param("id",UlidCreator.getMonotonicUlid().toString()).param("card",before.id()).param("user",user).param("rating",input.rating()).param("before",before.state()).param("days",next.scheduledDays()).param("duration",input.durationMs(),java.sql.Types.INTEGER)
             .param("request",request).param("hash",hash).param("response",snapshot).param("now",time).update();
-        events.record(new EventInput(user,Type.VOCAB_REVIEW,Domain.VOCABULARY,word,"vocab_fsrs",null,null,input.durationMs(),Map.of("mode","fsrs","rating",input.rating())));
+        events.record(new EventInput(user,Type.VOCAB_REVIEW,Domain.VOCABULARY,word,"vocab_fsrs",recalled,BigDecimal.valueOf(input.rating()),input.durationMs(),Map.of("mode","fsrs","rating",input.rating())));
         return result;
     }
     private String hash(Object value) {try {return HexFormat.of().formatHex(MessageDigest.getInstance("SHA-256").digest(json.writeValueAsBytes(value)));}catch(Exception e) {throw new IllegalStateException(e);}}

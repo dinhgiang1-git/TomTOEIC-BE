@@ -93,3 +93,5 @@ SELECT * FROM grammar.exercises WHERE pattern_id='<ULID_MAU>' ORDER BY direction
 Đã áp dụng V8 qua Flyway và nhập PostgreSQL thật. Đối chiếu từng trường của 33 bài, 185 mẫu, 1.050 ví dụ và 3.460 bài tập với nguồn; kiểm tra cả 43 snapshot/checksum. Chưa có API ngữ pháp hay thay đổi FE.
 
 Đã nhập lại cùng folder: toàn bộ ULID của nguồn, file, sách, bài, mẫu, ví dụ và bài tập giữ nguyên; số lượng không tăng. Checksum các ULID từ vựng hiện có không đổi. PostgreSQL đã kiểm tra từ chối ULID sai, ví dụ đầu thuộc mẫu khác, ví dụ trùng và direction không hợp lệ; các thao tác thử được rollback trong khối kiểm tra.
+
+Cập nhật công cụ ở lượt A2 (10/12/2026): import-grammar.ps1 hiện chạy CLI thuần JDBC, không mở Spring Boot/cổng tạm/Flyway nữa. Folder A1 vẫn được hỗ trợ. [Hướng dẫn hiện tại](grammar-a2-data.md).

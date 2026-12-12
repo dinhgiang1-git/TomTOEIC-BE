@@ -31,8 +31,25 @@ public class GrammarQueryService {
         FROM grammar.patterns p JOIN grammar.lessons l ON l.id=p.lesson_id JOIN grammar.books b ON b.id=l.book_id
         """;
     private static final String EXAMPLE_SQL="SELECT id,pattern_id,position,example_en,example_vi,audio_url,audio_url_female FROM grammar.examples";
-    public List<Book> books() {return db.sql(BOOK_SQL+" ORDER BY position,id").query(Book.class).list();}
-    public Book book(String slug) {return db.sql(BOOK_SQL+" WHERE slug=:slug").param("slug",slug).query(Book.class).optional().orElseThrow(GrammarQueryService::missing);}
+    public List<Book> books() {return hydrateBooks(db.sql(BOOK_SQL+" ORDER BY position,id").query(BookRow.class).list());}
+    public Book book(String slug) {return hydrateBooks(List.of(db.sql(BOOK_SQL+" WHERE slug=:slug").param("slug",slug).query(BookRow.class).optional().orElseThrow(GrammarQueryService::missing))).getFirst();}
+    private List<Book> hydrateBooks(List<BookRow> rows) {
+        if(rows.isEmpty()) return List.of();
+        Map<String,List<ProgressLesson>> metadata=new HashMap<>();
+        db.sql("""
+            SELECT l.book_id,l.id,count(p.id) AS pattern_count
+            FROM grammar.lessons l LEFT JOIN grammar.patterns p ON p.lesson_id=l.id
+            WHERE l.book_id IN (:books)
+            GROUP BY l.id,l.book_id,l.position ORDER BY l.position,l.id
+            """).param("books",rows.stream().map(BookRow::id).toList()).query((rs,i)->{
+                metadata.computeIfAbsent(rs.getString("book_id"),key->new ArrayList<>())
+                    .add(new ProgressLesson(rs.getString("id"),rs.getLong("pattern_count")));
+                return true;
+            }).list();
+        return rows.stream().map(b->new Book(b.id(),b.slug(),b.title(),b.subtitle(),b.level(),b.description(),b.position(),
+            b.coverUrl(),b.premium(),b.freeLessonSlug(),b.sourceLessonCount(),b.lessonCount(),b.patternCount(),b.detailedPatternCount(),
+            List.copyOf(metadata.getOrDefault(b.id(),List.of())))).toList();
+    }
     public List<Lesson> lessons(String book) {
         book(book);
         return db.sql(LESSON_SQL+" WHERE b.slug=:book ORDER BY l.position,l.id").param("book",book).query(Lesson.class).list();

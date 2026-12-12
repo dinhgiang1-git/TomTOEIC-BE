@@ -31,6 +31,43 @@ public class GrammarFolderParser {
         }
         return parse(files);
     }
+    /** Read a standalone lesson/detail bundle using real book metadata from the supplied catalog. */
+    public Content readBookFile(Path file,Path catalogFile,String bookSlug) throws IOException {
+        require(Files.isRegularFile(file,LinkOption.NOFOLLOW_LINKS) && Files.size(file)<=10*1024*1024,"Invalid grammar file or size");
+        require(Files.isRegularFile(catalogFile,LinkOption.NOFOLLOW_LINKS) && Files.size(catalogFile)<=10*1024*1024,"Invalid catalog file or size");
+        byte[] bytes=Files.readAllBytes(file),catalogBytes=Files.readAllBytes(catalogFile);
+        return parseStandalone(new SourceFile(file.getFileName().toString(),hash(bytes),json.readTree(bytes)),
+            new SourceFile("catalog-"+catalogFile.getFileName(),hash(catalogBytes),json.readTree(catalogBytes)),bookSlug);
+    }
+    public Content parseStandalone(SourceFile input,SourceFile catalog,String bookSlug) {
+        require(input.payload()!=null && input.payload().isArray(),"Standalone grammar file must be an array");
+        require(catalog.payload()!=null && catalog.payload().isArray(),"Catalog must be an array");JsonNode metadata=null;
+        for(JsonNode response:catalog.payload()) {
+            require(response.path("success").asBoolean(false) && response.path("code").asInt()==200,"Failed catalog response");
+            for(JsonNode resource:response.path("data").path("resources")) if(resource.path("slug").asText().equals(bookSlug)) {
+                require(metadata==null,"Duplicate catalog book metadata");metadata=resource;
+            }
+        }
+        require(metadata!=null,"Book metadata absent from catalog: "+bookSlug);
+        var book=metadata.deepCopy();require(book.isObject(),"Invalid catalog book metadata");
+        var summaries=json.createArrayNode();boolean hasHeader=false;Map<String,JsonNode> standaloneLessons=new LinkedHashMap<>();
+        for(JsonNode response:input.payload()) {
+            JsonNode resource=response.path("data").path("resource");if(resource.has("lessons")) hasHeader=true;
+            if(!resource.has("patterns")) continue;
+            require(resource.path("slug").asText().startsWith(bookSlug+"-"),"Lesson does not belong to selected book");
+            JsonNode previous=standaloneLessons.putIfAbsent(resource.path("slug").asText(),resource);
+            if(previous!=null){require(previous.equals(resource),"Conflicting duplicate lesson: "+resource.path("slug").asText());continue;}
+            var summary=json.createObjectNode();for(String field:List.of("slug","position","titleVi","titleEn","topicVi","available","patternCount")) if(resource.has(field)) summary.set(field,resource.get(field));
+            var structures=summary.putArray("structures");for(JsonNode pattern:resource.path("patterns")) structures.add(pattern.path("structure"));summaries.add(summary);
+        }
+        require(integer(metadata,"lessonCount")==summaries.size(),"Standalone lesson count differs from catalog");
+        ((com.fasterxml.jackson.databind.node.ObjectNode)book).set("lessons",summaries);
+        var envelope=json.createObjectNode().put("success",true).put("code",200);envelope.putObject("data").set("resource",book);
+        var derived=new SourceFile("derived-book-catalog.json",hash(envelope.toString().getBytes(java.nio.charset.StandardCharsets.UTF_8)),envelope);
+        var parsed=parse(hasHeader?List.of(input):List.of(input,derived));
+        require(parsed.book().path("slug").asText().equals(bookSlug) && parsed.book().path("level").equals(metadata.path("level")),"Book metadata mismatch");
+        return new Content(parsed.book(),parsed.lessons(),hasHeader?List.of(input,catalog):List.of(input,catalog,derived),parsed.duplicateDetails());
+    }
     public Content parse(List<SourceFile> files) {
         JsonNode book=null;
         Map<String,JsonNode> lessons=new LinkedHashMap<>(),details=new LinkedHashMap<>();
@@ -44,7 +81,7 @@ public class GrammarFolderParser {
                 require(response.path("success").asBoolean(false) && response.path("code").asInt()==200,"Failed response: "+file.name());
                 JsonNode r=response.path("data").path("resource"); require(r.isObject(),"Missing resource: "+file.name());
                 if (r.has("lessons")) { require(book==null,"Duplicate book header");book=r; }
-                else if (r.has("patterns")) { String slug=text(r,"slug",150);require(lessons.putIfAbsent(slug,r)==null,"Duplicate lesson: "+slug); }
+                else if (r.has("patterns")) { String slug=text(r,"slug",150);JsonNode old=lessons.putIfAbsent(slug,r);require(old==null || old.equals(r),"Conflicting duplicate lesson: "+slug); }
                 else if (r.has("examples") && r.has("exercises")) {
                     String id=external(r); JsonNode old=details.putIfAbsent(id,r);
                     if (old!=null) {require(old.equals(r),"Conflicting duplicate pattern: "+id);duplicates++;}

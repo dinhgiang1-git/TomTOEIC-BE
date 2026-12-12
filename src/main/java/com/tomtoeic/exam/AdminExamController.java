@@ -9,7 +9,7 @@ public class AdminExamController {
     private final ExamStore store;
     public AdminExamController(ExamStore store) {this.store=store;}
     @ModelAttribute public void cache(HttpServletResponse response) {response.setHeader("Cache-Control","no-store");}
-    @GetMapping public ObjectNode list() {return store.list();}
+    @GetMapping public ObjectNode list(@RequestParam(defaultValue="0") int page,@RequestParam(defaultValue="30") int size) {return store.list(page,size);}
     @GetMapping("/{id}") public ObjectNode get(@PathVariable String id) {return store.get(id);}
     @PostMapping @ResponseStatus(HttpStatus.CREATED) public ObjectNode create(@RequestBody JsonNode input) {return store.create(input);}
     @PutMapping("/{id}") public ObjectNode update(@PathVariable String id,@RequestBody JsonNode input) {return store.update(id,input);}

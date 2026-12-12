@@ -56,15 +56,66 @@ public class ExamStore {
         return json.object().put("id",rs.getString("id")).put("slug",rs.getString("slug")).put("title",rs.getString("title")).put("testType",rs.getString("test_type")).put("durationMinutes",rs.getInt("duration_minutes")).put("isPremium",rs.getBoolean("is_premium")).put("published",rs.getBoolean("published")).put("sourceUrl",rs.getString("source_url")).put("rightsNote",rs.getString("rights_note")).put("mediaReviewed",rs.getBoolean("media_reviewed")).put("version",rs.getLong("version")).put("contentVersion",rs.getString("content_version")).put("createdAt",rs.getObject("created_at",OffsetDateTime.class).toString()).put("updatedAt",rs.getObject("updated_at",OffsetDateTime.class).toString());
     }
     public ObjectNode get(String id) {
-        var test=db.sql("SELECT * FROM exam.tests WHERE id=:id AND archived_at IS NULL").param("id",id).query(this::row).optional().orElseThrow(AssessmentJson::missing);var groups=test.putArray("groups");
-        var rows=db.sql("SELECT * FROM exam.question_groups WHERE test_id=:id AND content_version=:version ORDER BY part,position,id").param("id",id).param("version",test.path("contentVersion").asText()).query((rs,i) -> {
-            var g=json.object().put("id",rs.getString("id")).put("sourceKey",rs.getString("source_key")).put("part",rs.getInt("part")).put("position",rs.getInt("position"));for(String[] field:List.of(new String[]{"instructions","instructions"},new String[]{"passage","passage"},new String[]{"audioUrl","audio_url"},new String[]{"imageUrl","image_url"},new String[]{"transcript","transcript"})) g.put(field[0],rs.getString(field[1]));return g;
-        }).list();
-        for(var group:rows) {var questions=group.putArray("questions");db.sql("SELECT * FROM exam.questions WHERE group_id=:id ORDER BY question_number").param("id",group.path("id").asText()).query((rs,i)->{
-            var q=json.object().put("id",rs.getString("id")).put("questionNumber",rs.getInt("question_number")).put("skillTag",rs.getString("skill_tag")).put("prompt",rs.getString("prompt")).put("correctKey",rs.getString("correct_key")).put("explanationVi",rs.getString("explanation_vi"));q.set("options",json.parse(rs.getString("options")));return q;
-        }).list().forEach(questions::add);groups.add(group);}return test;
+        var test=db.sql("SELECT * FROM exam.tests WHERE id=:id AND archived_at IS NULL").param("id",id).query(this::row).optional().orElseThrow(AssessmentJson::missing);
+        hydrateGroups(List.of(test));
+        return test;
     }
-    public ObjectNode list() {var out=json.object();var items=out.putArray("items");db.sql("SELECT id FROM exam.tests WHERE archived_at IS NULL ORDER BY updated_at DESC,id DESC LIMIT 30").query(String.class).list().forEach(id->items.add(get(id)));return out;}
+    public ObjectNode list() {return list(0,30);}
+    public ObjectNode list(int page,int size) {
+        require(page>=0 && page<=100000 && size>=1 && size<=100,"page hoặc size không hợp lệ.");
+        long total=db.sql("SELECT count(*) FROM exam.tests WHERE archived_at IS NULL").query(Long.class).single();
+        var tests=db.sql("SELECT * FROM exam.tests WHERE archived_at IS NULL ORDER BY updated_at DESC,id DESC LIMIT :limit OFFSET :offset")
+            .param("limit",size).param("offset",(long)page*size).query(this::row).list();
+        hydrateGroups(tests);
+        var out=json.object().put("page",page).put("size",size).put("total",total);
+        var items=out.putArray("items");
+        tests.forEach(items::add);
+        return out;
+    }
+    private void hydrateGroups(List<ObjectNode> tests) {
+        if(tests.isEmpty()) return;
+        Map<String,ObjectNode> testById=new LinkedHashMap<>();
+        Map<String,ArrayNode> groupsByTest=new HashMap<>();
+        Map<String,Integer> questionCounts=new HashMap<>();
+        for(var t:tests) {
+            String tid=t.path("id").asText();
+            testById.put(tid,t);
+            groupsByTest.put(tid,t.putArray("groups"));
+            questionCounts.put(tid,0);
+        }
+        record GroupEntry(String testId,ObjectNode node) {}
+        var groupEntries=db.sql("""
+            SELECT g.* FROM exam.question_groups g
+            JOIN exam.tests t ON t.id=g.test_id AND t.content_version=g.content_version
+            WHERE g.test_id IN (:ids)
+            ORDER BY g.part,g.position,g.id
+            """).param("ids",new ArrayList<>(testById.keySet())).query((rs,i) -> {
+            var g=json.object().put("id",rs.getString("id")).put("sourceKey",rs.getString("source_key")).put("part",rs.getInt("part")).put("position",rs.getInt("position"));
+            for(String[] field:List.of(new String[]{"instructions","instructions"},new String[]{"passage","passage"},new String[]{"audioUrl","audio_url"},new String[]{"imageUrl","image_url"},new String[]{"transcript","transcript"})) g.put(field[0],rs.getString(field[1]));
+            return new GroupEntry(rs.getString("test_id"),g);
+        }).list();
+        Map<String,ArrayNode> questionsByGroup=new HashMap<>();
+        Map<String,String> testIdByGroup=new HashMap<>();
+        for(var entry:groupEntries) {
+            String gid=entry.node().path("id").asText();
+            questionsByGroup.put(gid,entry.node().putArray("questions"));
+            testIdByGroup.put(gid,entry.testId());
+            groupsByTest.get(entry.testId()).add(entry.node());
+        }
+        if(!questionsByGroup.isEmpty()) {
+            db.sql("SELECT * FROM exam.questions WHERE group_id IN (:gids) ORDER BY question_number")
+                .param("gids",new ArrayList<>(questionsByGroup.keySet())).query((rs,i) -> {
+                String gid=rs.getString("group_id");
+                var q=json.object().put("id",rs.getString("id")).put("questionNumber",rs.getInt("question_number")).put("skillTag",rs.getString("skill_tag")).put("prompt",rs.getString("prompt")).put("correctKey",rs.getString("correct_key")).put("explanationVi",rs.getString("explanation_vi"));
+                q.set("options",json.parse(rs.getString("options")));
+                questionsByGroup.get(gid).add(q);
+                String tid=testIdByGroup.get(gid);
+                questionCounts.put(tid,questionCounts.get(tid)+1);
+                return gid;
+            }).list();
+        }
+        for(var t:tests) t.put("questionCount",questionCounts.get(t.path("id").asText()));
+    }
     public ObjectNode published(String slug) {String id=db.sql("SELECT id FROM exam.tests WHERE slug=:slug AND published=true AND archived_at IS NULL").param("slug",slug).query(String.class).optional().orElseThrow(AssessmentJson::missing);return get(id);}
     public ObjectNode create(JsonNode input) {var n=normalize(input);if(db.sql("SELECT count(*) FROM exam.tests WHERE slug=:slug").param("slug",n.path("slug").asText()).query(Long.class).single()>0) throw conflict("slug đã tồn tại.");return save(null,n,0);}
     public ObjectNode update(String id,JsonNode input) {var old=get(id);var n=normalize(input);require(old.path("slug").asText().equals(n.path("slug").asText()),"Không đổi slug của đề đã tạo.");return save(old,n,revision(input,"expectedVersion"));}

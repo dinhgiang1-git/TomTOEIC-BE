@@ -27,7 +27,7 @@ public class VocabularyBookImporter {
         byte[] bytes=Files.readAllBytes(path);
         BookContent content=parser.parse(json.readTree(bytes));
         var book=content.book();
-        StoredBook stored=db.sql("SELECT b.id,b.level_code,c.code AS collection_code,b.source_item_count FROM vocabulary.books b JOIN vocabulary.collections c ON c.id=b.collection_id WHERE b.slug=:slug")
+        StoredBook stored=db.sql("SELECT b.id,b.level_code,c.code AS collection_code,b.source_item_count FROM vocabulary.books b JOIN vocabulary.collections c ON c.id=b.collection_id WHERE b.slug=:slug FOR UPDATE OF b")
             .param("slug",book.slug()).query(StoredBook.class).optional().orElseThrow(() -> new IllegalArgumentException("Import the catalog first: "+book.slug()));
         require(stored.levelCode().equals(book.level()) && stored.collectionCode().equals(book.collection()) && Objects.equals(stored.sourceItemCount(),book.itemCount()),"Book metadata differs from stored catalog");
         Map<String,StoredUnit> units=new HashMap<>();

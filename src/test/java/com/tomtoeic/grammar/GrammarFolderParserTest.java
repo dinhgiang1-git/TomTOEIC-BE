@@ -65,4 +65,39 @@ class GrammarFolderParserTest {
         var files=files();for (JsonNode response : files.get(2).payload()) ((ObjectNode)response.path("data").path("resource").path("examples").get(0)).put("id",999);
         assertThatThrownBy(() -> parser.parse(files)).hasMessageContaining("First example absent");
     }
+    @Test void standaloneBundleUsesActualCatalogMetadataAndPreservesSources() throws Exception {
+        var original=files();var bundle=json.createArrayNode().add(original.get(1).payload());original.get(2).payload().forEach(bundle::add);
+        var metadata=(ObjectNode)original.get(0).payload().path("data").path("resource").deepCopy();metadata.remove("lessons");metadata.put("lessonCount",1);
+        var catalog=json.createArrayNode();var response=catalog.addObject().put("success",true).put("code",200);response.putObject("data").putArray("resources").add(metadata);
+        var result=parser.parseStandalone(file("A1.json",bundle),file("catalog.json",catalog),"a1");
+        assertThat(result.book().path("title").asText()).isEqualTo("Ngữ pháp A1");assertThat(result.lessons()).hasSize(1);assertThat(result.lessons().getFirst().patterns()).hasSize(2);assertThat(result.duplicateDetails()).isEqualTo(1);assertThat(result.files()).extracting(GrammarFolderParser.SourceFile::name).containsExactly("A1.json","catalog.json","derived-book-catalog.json");
+        assertThat(result.files().getFirst().payload()).isEqualTo(bundle);assertThat(result.lessons().getFirst().patterns().getFirst().exercises()).hasSize(2);
+    }
+    @Test void standaloneRejectsMissingMetadataWrongBookAndCatalogCoverageMismatch() throws Exception {
+        var original=files();var bundle=json.createArrayNode().add(original.get(1).payload());original.get(2).payload().forEach(bundle::add);
+        var metadata=(ObjectNode)original.get(0).payload().path("data").path("resource").deepCopy();metadata.remove("lessons");metadata.put("lessonCount",2);var catalog=json.createArrayNode();catalog.addObject().put("success",true).put("code",200).putObject("data").putArray("resources").add(metadata);
+        assertThatThrownBy(()->parser.parseStandalone(file("data.json",bundle),file("catalog.json",catalog),"a2")).hasMessageContaining("absent");
+        assertThatThrownBy(()->parser.parseStandalone(file("data.json",bundle),file("catalog.json",catalog),"a1")).hasMessageContaining("count differs");metadata.put("slug","a2").put("level","A2").put("lessonCount",1);
+        assertThatThrownBy(()->parser.parseStandalone(file("data.json",bundle),file("catalog.json",catalog),"a2")).hasMessageContaining("does not belong");
+    }
+
+    @Test void standaloneDeduplicatesIdenticalLessonHeadersWithoutChangingRawSource() throws Exception {
+        var original=files();var bundle=json.createArrayNode().add(original.get(1).payload()).add(original.get(1).payload().deepCopy());original.get(2).payload().forEach(bundle::add);
+        var metadata=(ObjectNode)original.get(0).payload().path("data").path("resource").deepCopy();metadata.remove("lessons");metadata.put("lessonCount",1);
+        var catalog=json.createArrayNode();catalog.addObject().put("success",true).put("code",200).putObject("data").putArray("resources").add(metadata);
+        var result=parser.parseStandalone(file("B2.json",bundle),file("catalog.json",catalog),"a1");
+        assertThat(result.lessons()).hasSize(1);assertThat(result.lessons().getFirst().patterns()).hasSize(2);
+        assertThat(result.files().getFirst().payload()).isEqualTo(bundle);assertThat(result.files().getFirst().payload()).hasSize(4);
+        var folder=new ArrayList<>(original);folder.add(file("repeated.json",original.get(1).payload().deepCopy()));assertThat(parser.parse(folder).lessons()).hasSize(1);
+    }
+    @Test void rejectsConflictingDuplicateLessonHeadersInFolderAndStandalone() throws Exception {
+        var original=files();var changed=original.get(1).payload().deepCopy();((ObjectNode)changed.path("data").path("resource")).put("titleVi","Conflicting title");
+        var folder=new ArrayList<>(original);folder.add(file("conflicting.json",changed));
+        assertThatThrownBy(()->parser.parse(folder)).hasMessageContaining("Conflicting duplicate lesson");
+        var bundle=json.createArrayNode().add(original.get(1).payload()).add(changed);original.get(2).payload().forEach(bundle::add);
+        var metadata=(ObjectNode)original.get(0).payload().path("data").path("resource").deepCopy();metadata.remove("lessons");metadata.put("lessonCount",1);
+        var catalog=json.createArrayNode();catalog.addObject().put("success",true).put("code",200).putObject("data").putArray("resources").add(metadata);
+        assertThatThrownBy(()->parser.parseStandalone(file("B2.json",bundle),file("catalog.json",catalog),"a1")).hasMessageContaining("Conflicting duplicate lesson");
+    }
+
 }

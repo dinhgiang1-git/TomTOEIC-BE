@@ -28,12 +28,17 @@ class FsrsSchedulerTest {
     }
     @Test void learningAndRelearningGraduateWithoutRepeatedlyAddingLapses() {
         var current=new CardState(State.RELEARNING,.5,6,8,3,now.minusSeconds(60));assertThat(scheduler.schedule(current,1,now).lapses()).isEqualTo(3);
-        var good=scheduler.schedule(current,3,now);assertThat(good.state()).isEqualTo(State.REVIEW);assertThat(good.scheduledDays()).isEqualTo(1);assertThat(scheduler.schedule(current,4,now).scheduledDays()).isGreaterThan(good.scheduledDays());
+        var good=scheduler.schedule(current,3,now);assertThat(good.state()).isEqualTo(State.REVIEW);assertThat(good.scheduledDays()).isEqualTo(1);
+        var easy=scheduler.schedule(current,4,now);assertThat(easy.scheduledDays()).isGreaterThan(good.scheduledDays());assertThat(easy.stability()).isGreaterThan(current.stability());
     }
-    @Test void rejectsInvalidInputsAndCapsOverdueIntervals() {
+    @Test void rejectsInvalidInputsClampsNegativeClockSkewAndUsesFsrs45MeanReversion() {
         assertThatThrownBy(() -> scheduler.schedule(fresh(),0,now)).isInstanceOf(IllegalArgumentException.class);
         assertThatThrownBy(() -> scheduler.schedule(new CardState(State.REVIEW,0,5,1,0,now),3,now)).isInstanceOf(IllegalArgumentException.class);
-        assertThatThrownBy(() -> scheduler.schedule(new CardState(State.REVIEW,4,5,1,0,now.plusSeconds(1)),3,now)).isInstanceOf(IllegalArgumentException.class);
+        var skewed=scheduler.schedule(new CardState(State.REVIEW,4,5,1,0,now.plusSeconds(30)),3,now);
+        assertThat(skewed.elapsedDays()).isZero();assertThat(skewed.state()).isEqualTo(State.REVIEW);
+        // FSRS-4.5 mean reversion target is D0(4) = W[4] - W[5] (~3.932), so rating Good on D=5.1618 reverts downward.
+        var reverted=scheduler.schedule(new CardState(State.REVIEW,4,5.1618,1,0,now.minusSeconds(4*86400)),3,now);
+        assertThat(reverted.difficulty()).isLessThan(5.1618);
         assertThat(scheduler.schedule(new CardState(State.REVIEW,36500,1,100,0,Instant.parse("1900-01-01T00:00:00Z")),4,now).scheduledDays()).isLessThanOrEqualTo(MAXIMUM_INTERVAL);
     }
 }

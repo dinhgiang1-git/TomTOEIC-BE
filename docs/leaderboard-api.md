@@ -73,3 +73,7 @@ FE báo đã kiểm tra đăng nhập bằng tài khoản QA: khởi đầu 2 đ
 ## Quyết định người dùng
 
 Người dùng đã yêu cầu trực tiếp: **không xóa tài khoản QA**. Giữ nguyên tài khoản QA, điểm/ngày học/tiến độ/phiên và file login local ignored. Không xin lại hay thực hiện cleanup tự động. Các ghi chú chờ cleanup phía trên là lịch sử trước quyết định này.
+
+## Bổ sung tiến độ từ vựng (10/12/2026)
+
+Word check nhận thêm unitId optional và trả state/progress theo [vocabulary-api.md](vocabulary-api.md). Câu đúng lưu known=true đúng unit; điểm vẫn tối đa một lần/user/word gộp mọi mode, không cộng thêm vì cập nhật known. Không backfill hoặc tăng điểm khi chỉ kết thúc lượt.

@@ -1,5 +1,6 @@
 package com.tomtoeic.analytics;
 
+import java.util.List;
 import java.util.concurrent.atomic.AtomicLong;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
@@ -15,6 +16,17 @@ public class LearningEventService {
         // NESTED uses a savepoint on an existing JDBC transaction; otherwise starts a short new transaction.
         // One connection per learner, no afterCommit REQUIRES_NEW pool starvation. Outer rollback also removes the event.
         writeSafely(input);
+    }
+
+    public void recordBatch(List<EventInput> inputs) {
+        if(inputs==null || inputs.isEmpty()) return;
+        List<EventInput> valid=inputs.stream().filter(i -> i!=null && i.userId()!=null).toList();
+        if(valid.isEmpty()) return;
+        try {writer.writeBatch(valid);}catch(RuntimeException error) {
+            failures.incrementAndGet();
+            LoggerFactory.getLogger(getClass()).warn("Learning telemetry batch dropped: count={}, reason={}",valid.size(),error.getClass().getSimpleName());
+            if(strict) throw error;
+        }
     }
 
     private void writeSafely(EventInput input) {

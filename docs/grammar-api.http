@@ -38,3 +38,42 @@ GET {{baseUrl}}/api/grammar/books/a1/lessons/a1-to-be/patterns/am-is-are-with-pr
 
 ### Mẫu thiếu chi tiết: bài tập rỗng
 GET {{baseUrl}}/api/grammar/books/a1/lessons/a1-to-be/patterns/am-is-are-with-pronouns/exercises
+
+### A2: 48 bài/238 mẫu đầy đủ
+GET {{baseUrl}}/api/grammar/books/a2
+
+### A2: danh sách bài
+GET {{baseUrl}}/api/grammar/books/a2/lessons
+
+### A2: các mẫu và firstExample thực
+GET {{baseUrl}}/api/grammar/books/a2/lessons/a2-possessive-pronouns/patterns
+
+### A2: toàn bộ ví dụ
+GET {{baseUrl}}/api/grammar/books/a2/lessons/a2-possessive-pronouns/patterns/mine-yours-his-hers-ours-theirs/examples
+
+### A2: bài tập Anh sang Việt
+GET {{baseUrl}}/api/grammar/books/a2/lessons/a2-possessive-pronouns/patterns/mine-yours-his-hers-ours-theirs/exercises?direction=en_to_vi&page=0&size=10
+
+### A2: bài tập Việt sang Anh
+GET {{baseUrl}}/api/grammar/books/a2/lessons/a2-possessive-pronouns/patterns/mine-yours-his-hers-ours-theirs/exercises?direction=vi_to_en&page=0&size=10
+
+### Ngữ pháp B1:56 bài/307 mẫu
+GET {{baseUrl}}/api/grammar/books/b1
+
+### B1 lessons (lấy slug thật cho patterns/details)
+GET {{baseUrl}}/api/grammar/books/b1/lessons
+
+### B2: 42 bài/227 mẫu đầy đủ
+GET {{baseUrl}}/api/grammar/books/b2
+
+### B2: danh sách bài
+GET {{baseUrl}}/api/grammar/books/b2/lessons
+
+### B2: ví dụ đầy đủ
+GET {{baseUrl}}/api/grammar/books/b2/lessons/b2-articles-generic/patterns/a-an-for-any-member/examples
+
+### B2: bài tập Anh sang Việt
+GET {{baseUrl}}/api/grammar/books/b2/lessons/b2-articles-generic/patterns/a-an-for-any-member/exercises?direction=en_to_vi&page=0&size=10
+
+### B2: bài tập Việt sang Anh
+GET {{baseUrl}}/api/grammar/books/b2/lessons/b2-articles-generic/patterns/a-an-for-any-member/exercises?direction=vi_to_en&page=0&size=10

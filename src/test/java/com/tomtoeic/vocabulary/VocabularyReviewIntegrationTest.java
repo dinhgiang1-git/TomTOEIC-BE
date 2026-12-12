@@ -55,27 +55,33 @@ class VocabularyReviewIntegrationTest {
         review(word,user,input(3,0).put("requestId","invalid")).andExpect(status().isBadRequest());
         var noRevision=input(3,0);noRevision.remove("expectedRevision");review(word,user,noRevision).andExpect(status().isBadRequest());
     }
-    @Test void dueReviewRetryAndStaleTabsHaveExactlyOneEffectAndNoSelfRatingPoints() throws Exception {
+    @Test void dueReviewRetryAndStaleTabsHaveExactlyOneEffectAndAwardPointsOnRecall() throws Exception {
         enqueue(word,user);var initial=due(user);assertThat(initial.path("dueCount").asLong()).isEqualTo(1);assertThat(initial.path("newCount").asLong()).isEqualTo(1);
         var card=initial.path("items").get(0);assertThat(card.path("word").path("term").asText()).isEqualTo("friend");assertThat(card.path("nextIntervals").size()).isEqualTo(4);assertThat(card.path("nextIntervals").get(2).path("intervalSeconds").asLong()).isEqualTo(600);
-        var in=input(3,0);var first=body(review(word,user,in).andExpect(status().isOk()).andExpect(jsonPath("$.pointsAwarded").value(0)).andReturn());
+        var in=input(3,0);var first=body(review(word,user,in).andExpect(status().isOk()).andExpect(jsonPath("$.pointsAwarded").value(1)).andReturn());
         assertThat(first.path("card").path("revision").asLong()).isEqualTo(1);assertThat(first.path("card").path("state").asText()).isEqualTo("LEARNING");assertThat(due(user).path("dueCount").asLong()).isZero();
         assertThat(body(review(word,user,in).andExpect(status().isOk()).andReturn())).isEqualTo(first);
         review(word,user,in.deepCopy().put("rating",4)).andExpect(status().isConflict());review(word,user,input(3,0)).andExpect(status().isConflict());review(word,user,input(3,1)).andExpect(status().isConflict());
         enqueue(word,user);assertThat(due(user).path("dueCount").asLong()).isZero();
         assertThat(db.sql("SELECT count(*) FROM vocabulary.review_logs WHERE user_id=:u").param("u",user).query(Long.class).single()).isEqualTo(1);
-        assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE user_id=:u AND is_correct IS NULL").param("u",user).query(Long.class).single()).isEqualTo(1);
-        assertThat(db.sql("SELECT count(*) FROM leaderboard.awards WHERE user_id=:u").param("u",user).query(Long.class).single()).isZero();
+        assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE user_id=:u AND is_correct=true AND score_value=3").param("u",user).query(Long.class).single()).isEqualTo(1);
+        assertThat(db.sql("SELECT count(*) FROM leaderboard.awards WHERE user_id=:u AND kind='VOCABULARY'").param("u",user).query(Long.class).single()).isEqualTo(1);
         assertThat(due(user).path("reviewedToday").asLong()).isEqualTo(1);
     }
     @Test void graduatesThenLapsesAndRetrySnapshotSurvivesLaterReviews() throws Exception {
         enqueue(word,user);var old=input(3,0);var oldResponse=body(review(word,user,old).andExpect(status().isOk()).andReturn());
         now=now.plusSeconds(600);assertThat(due(user).path("dueCount").asLong()).isEqualTo(1);
         var graduated=body(review(word,user,input(3,1)).andExpect(status().isOk()).andReturn());assertThat(graduated.path("card").path("state").asText()).isEqualTo("REVIEW");
+        // Post-review nextIntervals are computed at nextDueAt so Hard/Good/Easy are distinct.
+        int hardDays=graduated.path("nextIntervals").get(1).path("scheduledDays").asInt();
+        int goodDays=graduated.path("nextIntervals").get(2).path("scheduledDays").asInt();
+        int easyDays=graduated.path("nextIntervals").get(3).path("scheduledDays").asInt();
+        assertThat(goodDays).isGreaterThan(hardDays);assertThat(easyDays).isGreaterThan(goodDays);
         now=OffsetDateTime.parse(graduated.path("card").path("dueAt").asText()).toInstant();
-        var lapse=body(review(word,user,input(1,2)).andExpect(status().isOk()).andReturn());assertThat(lapse.path("card").path("state").asText()).isEqualTo("RELEARNING");assertThat(lapse.path("card").path("lapses").asInt()).isEqualTo(1);
+        var lapse=body(review(word,user,input(1,2)).andExpect(status().isOk()).andExpect(jsonPath("$.pointsAwarded").value(0)).andReturn());assertThat(lapse.path("card").path("state").asText()).isEqualTo("RELEARNING");assertThat(lapse.path("card").path("lapses").asInt()).isEqualTo(1);
         assertThat(body(review(word,user,old).andExpect(status().isOk()).andReturn())).isEqualTo(oldResponse);
         assertThat(db.sql("SELECT count(*) FROM vocabulary.review_logs WHERE user_id=:u").param("u",user).query(Long.class).single()).isEqualTo(3);
+        assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE user_id=:u AND is_correct=false AND score_value=1").param("u",user).query(Long.class).single()).isEqualTo(1);
     }
     @Test void oldKnownFlaggedStatesAreBackfilledWithoutFakeEventsAndSyncPreservesFlag() throws Exception {
         db.sql("INSERT INTO vocabulary.word_learning_state(id,user_id,unit_id,word_id,known,flagged) VALUES(:id,:u,:unit,:w,true,true)").param("id",id()).param("u",user).param("unit",unit).param("w",word).update();

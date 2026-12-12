@@ -18,7 +18,10 @@ public class GrammarFolderImporter {
     public GrammarFolderImporter(JdbcClient db,GrammarFolderParser parser) {this.db=db;this.parser=parser;}
     @Transactional
     public Result importFolder(Path folder) throws IOException {
-        Content content=parser.read(folder); // Validate the whole folder before inserting any content.
+        return importContent(parser.read(folder));
+    }
+    @Transactional
+    public Result importContent(Content content) {
         JsonNode b=content.book();
         String source=db.sql("""
             INSERT INTO grammar.import_sources(id,source_name) VALUES(:id,:name)

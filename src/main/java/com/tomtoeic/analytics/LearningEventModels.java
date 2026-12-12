@@ -6,8 +6,8 @@ import java.util.*;
 
 public final class LearningEventModels {
     private LearningEventModels() {}
-    public enum Domain {VOCABULARY,GRAMMAR,LISTENING,DIAGNOSTIC,EXAM}
-    public enum Type {VOCAB_REVIEW,GRAMMAR_GRADE,LISTENING_CHECK,DIAGNOSTIC_ANSWER,EXAM_ANSWER,EXAM_COMPLETE}
+    public enum Domain {VOCABULARY,GRAMMAR,LISTENING,DIAGNOSTIC,EXAM,SPEAKING,WRITING}
+    public enum Type {VOCAB_REVIEW,GRAMMAR_GRADE,LISTENING_CHECK,DIAGNOSTIC_ANSWER,EXAM_ANSWER,EXAM_COMPLETE,SPEAKING_ATTEMPT,WRITING_SUBMIT}
     public record EventInput(String userId,Type eventType,Domain domain,String contentId,String skillTag,
                              Boolean isCorrect,BigDecimal scoreValue,Integer durationMs,Map<String,Object> payload) {
         public static EventInput graded(String user,Type type,Domain domain,String content,String skill,boolean correct,Integer duration,Map<String,Object> payload) {

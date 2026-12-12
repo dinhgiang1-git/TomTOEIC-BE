@@ -29,7 +29,7 @@ Từ thư mục backend:
 
 Cần nhập catalog trước bằng `import-vocabulary.ps1`. Import chi tiết yêu cầu sách và đủ các unit đã tồn tại, khớp ID nguồn, cấp độ và số từ. Input tối đa 64 MiB. Toàn bộ dữ liệu được kiểm tra trước khi ghi, và ghi trong một transaction.
 
-Script compile và xây dựng runtime classpath, không thay jar đang được backend sử dụng. Chạy tiến trình riêng trên loopback với cổng tạm, áp dụng Flyway đến V6, nhập rồi thoát. Đường dẫn tiếng Việt truyền qua biến môi trường để tránh mất ký tự trên Windows Java 21. File dữ liệu không được nhúng vào backend.
+Script hiện compile và xây runtime classpath, chạy VocabularyBookTool thuần JDBC; không khởi chạy Spring Boot/web server hoặc Flyway. Hỗ trợ -Mode inspect/verify/import, mặc định import. Chi tiết công cụ và đối soát mới tại toeic-a2-import.md. Đường dẫn tiếng Việt truyền qua biến môi trường để tránh mất ký tự trên Windows Java 21. File dữ liệu không được nhúng vào backend.
 
 Không có ID cho từng từ trong nguồn. Khóa nguồn được tạo từ ID chủ đề và SHA-256 của từ + loại từ (chuẩn hóa NFKC, chữ thường), thuộc nguồn `vocabulary-book-toeic-a1`. Sửa nghĩa/ví dụ hoặc đổi thứ tự không làm đổi ULID. Hai mục trùng từ + loại từ trong cùng chủ đề bị từ chối để tránh gộp nhầm. Sửa chính tả từ hoặc loại từ tạo bản ghi mới.
 

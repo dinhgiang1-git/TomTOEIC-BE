@@ -66,6 +66,8 @@ class ExamIntegrationTest {
         var edit=fixture("qa-snapshot").put("expectedVersion",0);for(var g:edit.path("groups")) ((ObjectNode)g.path("questions").get(0)).put("correctKey","B");store.update(adminTest.path("id").asText(),edit);store.archive(adminTest.path("id").asText());
         var submit=input(2);answer(submit,first,"A",true);answer(submit,second,"B",false);var result=body(send("POST",base+"/submit",user,submit).andExpect(status().isOk()).andReturn());assertThat(result.path("correctCount").asInt()).isEqualTo(1);assertThat(result.path("pointsAwarded").asInt()).isEqualTo(1);assertThat(result.path("officialScore").asBoolean()).isFalse();assertThat(result.path("groups").get(0).path("transcript").asText()).isEqualTo("Private test transcript");
         assertThat(body(send("POST",base+"/submit",user,submit).andExpect(status().isOk()).andReturn())).isEqualTo(result);send("POST",base+"/submit",user,input(2)).andExpect(status().isConflict());assertThat(count("exam.answers")).isEqualTo(2);assertThat(count("analytics.learning_events")).isEqualTo(3);assertThat(count("leaderboard.awards")).isEqualTo(1);
+        assertThat(db.sql("SELECT score_value FROM analytics.learning_events WHERE user_id=:u AND event_type='EXAM_COMPLETE'").param("u",user).query(java.math.BigDecimal.class).single()).isEqualByComparingTo(java.math.BigDecimal.valueOf(result.path("estimatedTotal").asInt()));
+        assertThat(db.sql("SELECT duration_ms FROM analytics.learning_events WHERE user_id=:u AND event_type='EXAM_COMPLETE'").param("u",user).query(Integer.class).single()).isNotNull();
         send("GET",base+"/review?incorrectOnly=true",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.review.length()").value(1)).andExpect(jsonPath("$.groups.length()").value(1)).andExpect(jsonPath("$.questionCount").value(2));send("GET","/api/exams/history",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items.length()").value(1));
     }
     @Test void expiredSubmissionIgnoresNewAnswersAndDoesNotRewardZeroCorrect() throws Exception {
@@ -77,7 +79,26 @@ class ExamIntegrationTest {
     @Test void partDrillMissingSectionScoresStayNullAndRepeatAttemptsCannotFarmPoints() throws Exception {
         var test=fixture("qa-drill").put("testType","PART_DRILL");((ArrayNode)test.path("groups")).remove(1);store.create(test);
         for(int i=0;i<2;i++) {var attempt=start("qa-drill");var submit=input(0);answer(submit,attempt.path("groups").get(0).path("questions").get(0).path("id").asText(),"A",false);send("POST","/api/exams/attempts/"+attempt.path("id").asText()+"/submit",user,submit).andExpect(status().isOk()).andExpect(jsonPath("$.estimatedReading").isEmpty()).andExpect(jsonPath("$.estimatedTotal").isEmpty()).andExpect(jsonPath("$.estimatedListening").value(495)).andExpect(jsonPath("$.pointsAwarded").value(i==0?1:0));now=now.plusSeconds(1);}
-        assertThat(count("leaderboard.awards")).isEqualTo(1);send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].bestEstimatedTotal").isEmpty());
+        assertThat(count("leaderboard.awards")).isEqualTo(1);send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].bestEstimatedTotal").isEmpty()).andExpect(jsonPath("$.items[0].questionCount").value(1));
+    }
+    @Test void adminListSupportsPaginationAndAggregateCatalogHandlesMultipleAttempts() throws Exception {
+        store.create(fixture("qa-page-1"));store.create(fixture("qa-page-2"));
+        send("GET","/api/admin/exams?page=0&size=1",admin,null).andExpect(status().isOk())
+            .andExpect(jsonPath("$.page").value(0)).andExpect(jsonPath("$.size").value(1))
+            .andExpect(jsonPath("$.total").value(2)).andExpect(jsonPath("$.items.length()").value(1))
+            .andExpect(jsonPath("$.items[0].questionCount").value(2));
+        for(int i=0;i<2;i++) {
+            var attempt=start("qa-page-1");var submit=input(0);
+            answer(submit,attempt.path("groups").get(0).path("questions").get(0).path("id").asText(),"A",false);
+            answer(submit,attempt.path("groups").get(1).path("questions").get(0).path("id").asText(),i==1?"A":"B",false);
+            send("POST","/api/exams/attempts/"+attempt.path("id").asText()+"/submit",user,submit).andExpect(status().isOk());
+            now=now.plusSeconds(10);
+        }
+        var cat=body(send("GET","/api/exams",user,null).andExpect(status().isOk()).andReturn());
+        var item=java.util.stream.StreamSupport.stream(cat.path("items").spliterator(),false).filter(n->n.path("slug").asText().equals("qa-page-1")).findFirst().orElseThrow();
+        assertThat(item.path("questionCount").asInt()).isEqualTo(2);
+        assertThat(item.path("parts").size()).isEqualTo(2);
+        assertThat(item.path("bestEstimatedTotal").asInt()).isEqualTo(990);
     }
     @Test void unknownDuplicateInvalidKeysAndMalformedNumbersCannotBeSaved() throws Exception {
         store.create(fixture("qa-validate"));var attempt=start("qa-validate");String base="/api/exams/attempts/"+attempt.path("id").asText(),question=attempt.path("groups").get(0).path("questions").get(0).path("id").asText();

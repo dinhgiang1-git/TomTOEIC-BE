@@ -66,8 +66,13 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.POST,"/api/listening/videos/*/cues/*/check","/api/listening/videos/*/cues/*/reveal").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/listening/channels","/api/listening/lessons","/api/listening/lessons/*").permitAll()
                 .requestMatchers(HttpMethod.POST,"/api/listening/lessons/*/segments/*/check","/api/listening/lessons/*/segments/*/reveal").permitAll()
-                .requestMatchers(HttpMethod.GET,"/api/grammar/books","/api/grammar/books/**").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/grammar/books","/api/grammar/books/**","/api/grammar/patterns/*/mcq").permitAll()
+                .requestMatchers(HttpMethod.POST,"/api/grammar/mcq/*/check").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/vocabulary/collections","/api/vocabulary/books/**","/api/vocabulary/words/*").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/billing/plans").permitAll()
+                .requestMatchers(HttpMethod.POST,"/api/billing/webhooks/payos").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/speaking/prompts","/api/speaking/prompts/*").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/workplace/scenarios").permitAll()
                 .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
                 .requestMatchers("/api/admin", "/api/admin/**").access((authentication, request) -> new AuthorizationDecision(
                     authentication.get() instanceof JwtAuthenticationToken jwt && db.sql("""

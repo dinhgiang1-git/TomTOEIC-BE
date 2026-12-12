@@ -40,6 +40,125 @@ class Phase0PostgresIntegrationTest {
             for(String name:created) {if(!name.matches("tomtoeic_phase0_[0-9a-z]{26}")) throw new IllegalStateException("Unexpected test DB name");sql.execute("DROP DATABASE "+name+" WITH (FORCE)");}
         }
     }
+    @Test void bookShelfProgressCountsMembershipsAndBatchesGrammarMetadata() throws Exception {
+        var ds=database();flyway(ds,null).migrate();var db=org.mockito.Mockito.spy(JdbcClient.create(ds));
+        String user=id(),other=id(),c=id(),book=id(),emptyBook=id(),unit=id(),second=id(),emptyUnit=id(),word=id();
+        for(String who:List.of(user,other)) db.sql("INSERT INTO auth.users(id,email,display_name,password_hash) VALUES(:id,:email,'Shelf test','test-only')")
+            .param("id",who).param("email",who.toLowerCase(Locale.ROOT)+"@example.com").update();
+        db.sql("INSERT INTO vocabulary.collections(id,code,title,sort_order) VALUES(:id,'SHELF','Shelf',0)").param("id",c).update();
+        for(String b:List.of(book,emptyBook))db.sql("INSERT INTO vocabulary.books(id,collection_id,slug,title,level_code,sort_order) VALUES(:id,:c,:slug,'Shelf','A1',0)")
+            .param("id",b).param("c",c).param("slug",b).update();
+        for(String u:List.of(unit,second,emptyUnit))db.sql("INSERT INTO vocabulary.units(id,book_id,slug,title,sort_order) VALUES(:id,:book,:slug,'Topic',0)").param("id",u).param("book",book).param("slug",u).update();
+        db.sql("INSERT INTO vocabulary.words(id,term,meaning_vi) VALUES(:id,'friend','Friend')").param("id",word).update();
+        for(String u:List.of(unit,second))db.sql("INSERT INTO vocabulary.unit_words(id,unit_id,word_id,sort_order) VALUES(:id,:unit,:word,0)").param("id",id()).param("unit",u).param("word",word).update();
+        db.sql("INSERT INTO vocabulary.word_learning_state(id,user_id,unit_id,word_id,known,flagged) VALUES(:id,:user,:unit,:word,true,true)")
+            .param("id",id()).param("user",user).param("unit",unit).param("word",word).update();
+        var learning=new VocabularyLearningService(db,null,null,null);
+        org.mockito.Mockito.clearInvocations(db);var rows=learning.booksProgress(user);org.mockito.Mockito.verify(db,org.mockito.Mockito.times(1)).sql(org.mockito.ArgumentMatchers.anyString());
+        var progress=rows.stream().filter(b->b.bookId().equals(book)).findFirst().orElseThrow();
+        assertThat(progress.wordCount()).isEqualTo(2);assertThat(progress.knownCount()).isEqualTo(1);assertThat(progress.flaggedCount()).isEqualTo(1);assertThat(progress.topicCount()).isEqualTo(3);assertThat(progress.completedTopicCount()).isEqualTo(1);
+        var empty=rows.stream().filter(b->b.bookId().equals(emptyBook)).findFirst().orElseThrow();assertThat(empty.wordCount()).isZero();assertThat(empty.knownCount()).isZero();assertThat(empty.topicCount()).isZero();assertThat(empty.completedTopicCount()).isZero();
+        assertThat(learning.booksProgress(other)).allMatch(b->b.knownCount()==0 && b.flaggedCount()==0 && b.completedTopicCount()==0);
+        db.sql("INSERT INTO vocabulary.word_learning_state(id,user_id,unit_id,word_id,known,flagged) VALUES(:id,:user,:unit,:word,true,false)").param("id",id()).param("user",user).param("unit",second).param("word",word).update();
+        var complete=learning.booksProgress(user).stream().filter(b->b.bookId().equals(book)).findFirst().orElseThrow();assertThat(complete.knownCount()).isEqualTo(2);assertThat(complete.completedTopicCount()).isEqualTo(2);
+        String source=id(),gbook=id(),gempty=id(),lesson=id(),gpattern=id();
+        db.sql("INSERT INTO grammar.import_sources(id,source_name) VALUES(:id,'shelf-fixture')").param("id",source).update();
+        for(String b:List.of(gbook,gempty)) db.sql("INSERT INTO grammar.books(id,import_source_id,slug,title,level_code,position,premium,source_lesson_count) VALUES(:id,:source,:slug,'Grammar','B2',0,false,99)").param("id",b).param("source",source).param("slug",b).update();
+        db.sql("INSERT INTO grammar.lessons(id,book_id,slug,title_vi,available,position,source_pattern_count) VALUES(:id,:book,'lesson','Lesson',true,0,99)").param("id",lesson).param("book",gbook).update();
+        db.sql("INSERT INTO grammar.patterns(id,lesson_id,source_id,slug,position,structure,short_meaning,definition,details_loaded) VALUES(:id,:lesson,'1','pattern',0,'S + V','Meaning','Definition',false)").param("id",gpattern).param("lesson",lesson).update();
+        var grammar=new com.tomtoeic.grammar.GrammarQueryService(db);org.mockito.Mockito.clearInvocations(db);var books=grammar.books();org.mockito.Mockito.verify(db,org.mockito.Mockito.times(2)).sql(org.mockito.ArgumentMatchers.anyString());
+        var current=books.stream().filter(b->b.id().equals(gbook)).findFirst().orElseThrow();assertThat(current.progressLessons()).containsExactly(new com.tomtoeic.grammar.GrammarModels.ProgressLesson(lesson,1));
+        assertThat(books.stream().filter(b->b.id().equals(gempty)).findFirst().orElseThrow().progressLessons()).isEmpty();
+        assertThat(grammar.book(gbook).progressLessons()).isEqualTo(current.progressLessons());
+    }
+    @Test void vocabularyCheckPersistsScopedKnownWithConcurrentRetriesAndRollback() throws Exception {
+        var ds=database();flyway(ds,null).migrate();var db=JdbcClient.create(ds);
+        String user=id(),other=id(),rollbackUser=id(),c=id(),book=id(),unit=id(),second=id(),word=id();
+        for(String who:List.of(user,other,rollbackUser)) db.sql("INSERT INTO auth.users(id,email,display_name,password_hash) VALUES(:id,:email,'Check progress test','test-only')")
+            .param("id",who).param("email",who.toLowerCase(Locale.ROOT)+"@example.com").update();
+        db.sql("INSERT INTO vocabulary.collections(id,code,title,sort_order) VALUES(:id,'TOEIC','TOEIC',0)").param("id",c).update();
+        db.sql("INSERT INTO vocabulary.books(id,collection_id,slug,title,level_code,sort_order) VALUES(:id,:c,'progress-a1','A1','A1',0)").param("id",book).param("c",c).update();
+        for(String u:List.of(unit,second)) db.sql("INSERT INTO vocabulary.units(id,book_id,slug,title,sort_order) VALUES(:id,:b,:slug,'People',0)").param("id",u).param("b",book).param("slug",u.toLowerCase(Locale.ROOT)).update();
+        db.sql("INSERT INTO vocabulary.words(id,term,meaning_vi,example_en) VALUES(:id,'friend','bạn bè','My friend is here.')").param("id",word).update();
+        for(String u:List.of(unit,second)) db.sql("INSERT INTO vocabulary.unit_words(id,unit_id,word_id,sort_order) VALUES(:id,:u,:w,0)").param("id",id()).param("u",u).param("w",word).update();
+        db.sql("INSERT INTO vocabulary.word_learning_state(id,user_id,unit_id,word_id,known,flagged) VALUES(:id,:user,:unit,:word,false,true)")
+            .param("id",id()).param("user",user).param("unit",unit).param("word",word).update();
+        try(var context=new org.springframework.context.annotation.AnnotationConfigApplicationContext()) {
+            context.register(TransactionConfiguration.class);
+            context.registerBean(DataSource.class,() -> ds);context.registerBean(JdbcClient.class,() -> db);
+            context.registerBean("transactionManager",org.springframework.transaction.PlatformTransactionManager.class,() -> new DataSourceTransactionManager(ds));
+            Instant now=Instant.parse("2026-12-10T01:00:00Z");
+            context.registerBean("learningClock",Clock.class,() -> Clock.fixed(now,ZoneOffset.UTC));
+            context.registerBean("leaderboardClock",Clock.class,() -> Clock.fixed(now,ZoneOffset.UTC));
+            context.registerBean(com.fasterxml.jackson.databind.ObjectMapper.class,() -> new com.fasterxml.jackson.databind.ObjectMapper().findAndRegisterModules());
+            context.registerBean(DatabaseDialect.class);context.registerBean(com.tomtoeic.analytics.LearningEventWriter.class);
+            context.registerBean(com.tomtoeic.analytics.LearningEventService.class);context.registerBean(LearningRewards.class);
+            context.registerBean(VocabularyReviewQueue.class);context.registerBean(VocabularyLearningService.class);context.registerBean(VocabularyCheckController.class);context.refresh();
+            var controller=context.getBean(VocabularyCheckController.class);
+            var jwt=org.springframework.security.oauth2.jwt.Jwt.withTokenValue("test-only").header("alg","HS256").subject(user).build();
+            var input=new VocabularyCheckController.Input("typing","friend",1000,unit);
+            assertThatThrownBy(() -> controller.check(word,new VocabularyCheckController.Input("typing","friend",1000,null),jwt,new org.springframework.mock.web.MockHttpServletResponse()))
+                .isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
+            try(var pool=Executors.newFixedThreadPool(4);var locked=ds.getConnection()) {
+                locked.setAutoCommit(false);
+                try(var statement=locked.prepareStatement("SELECT id FROM vocabulary.unit_words WHERE unit_id=? AND word_id=? FOR SHARE")) {
+                    statement.setString(1,unit);statement.setString(2,word);statement.executeQuery().close();
+                }
+                List<Future<VocabularyCheckController.Result>> calls=new ArrayList<>();
+                for(int i=0;i<8;i++) calls.add(pool.submit(() -> controller.check(word,input,jwt,new org.springframework.mock.web.MockHttpServletResponse())));
+                int points=0;
+                try {
+                    for(var call:calls) {
+                        var result=call.get(10,TimeUnit.SECONDS);points+=result.pointsAwarded();
+                        assertThat(result.correct()).isTrue();assertThat(result.state().known()).isTrue();assertThat(result.state().flagged()).isTrue();
+                        assertThat(result.progress().knownCount()).isEqualTo(1);
+                    }
+                } finally {locked.rollback();}
+                assertThat(points).isEqualTo(1);
+            }
+            assertThat(db.sql("SELECT count(*) FROM vocabulary.word_learning_state WHERE user_id=:u").param("u",user).query(Long.class).single()).isEqualTo(1);
+            var wrong=controller.check(word,new VocabularyCheckController.Input("typing","wrong",1000,unit),jwt,new org.springframework.mock.web.MockHttpServletResponse());
+            assertThat(wrong.state().known()).isTrue();assertThat(wrong.state().flagged()).isTrue();
+            var secondWrong=controller.check(word,new VocabularyCheckController.Input("typing","wrong",1000,second),jwt,new org.springframework.mock.web.MockHttpServletResponse());
+            assertThat(secondWrong.state()).isNull();assertThat(secondWrong.progress().knownCount()).isZero();
+            var secondCorrect=controller.check(word,new VocabularyCheckController.Input("choice","bạn bè",1000,second),jwt,new org.springframework.mock.web.MockHttpServletResponse());
+            assertThat(secondCorrect.pointsAwarded()).isZero();assertThat(secondCorrect.state().flagged()).isFalse();
+            assertThat(context.getBean(VocabularyLearningService.class).progress(other,"progress-a1")).allMatch(p -> p.knownCount()==0);
+            var tx=new TransactionTemplate(context.getBean(org.springframework.transaction.PlatformTransactionManager.class));
+            var rollbackJwt=org.springframework.security.oauth2.jwt.Jwt.withTokenValue("test-only").header("alg","HS256").subject(rollbackUser).build();
+            assertThatThrownBy(() -> tx.execute(status -> {
+                controller.check(word,input,rollbackJwt,new org.springframework.mock.web.MockHttpServletResponse());
+                throw new IllegalStateException("rollback test");
+            })).isInstanceOf(IllegalStateException.class);
+            for(String table:List.of("vocabulary.word_learning_state","leaderboard.awards","vocabulary.review_cards","analytics.learning_events"))
+                assertThat(db.sql("SELECT count(*) FROM "+table+" WHERE user_id=:u").param("u",rollbackUser).query(Long.class).single()).isZero();
+            assertThat(context.getBean(com.tomtoeic.analytics.LearningEventService.class).failureCount()).isZero();
+        }
+    }
+    @Test void smartDistractorPoolAndReviewedMcqWorkOnPostgres() throws Exception {
+        var ds=database();flyway(ds,null).migrate();var db=JdbcClient.create(ds);
+        String c=id(),book=id(),unit=id(),other=id(),word=id();
+        db.sql("INSERT INTO vocabulary.collections(id,code,title,sort_order) VALUES(:id,'TOEIC','TOEIC',0)").param("id",c).update();
+        db.sql("INSERT INTO vocabulary.books(id,collection_id,slug,title,level_code,sort_order) VALUES(:id,:c,'sde-a1','A1','A1',0)").param("id",book).param("c",c).update();
+        for(String u:List.of(unit,other)) db.sql("INSERT INTO vocabulary.units(id,book_id,slug,title,sort_order) VALUES(:id,:book,:slug,'Unit',0)").param("id",u).param("book",book).param("slug",u.toLowerCase(Locale.ROOT)).update();
+        db.sql("INSERT INTO vocabulary.words(id,term,meaning_vi,part_of_speech) VALUES(:id,'teacher','giáo viên','n.')").param("id",word).update();
+        db.sql("INSERT INTO vocabulary.unit_words(id,unit_id,word_id,sort_order) VALUES(:id,:unit,:word,0)").param("id",id()).param("unit",other).param("word",word).update();
+        db.sql("INSERT INTO vocabulary.word_additional_meanings(id,word_id,meaning_vi,sort_order) VALUES(:id,:word,'người dạy',0)").param("id",id()).param("word",word).update();
+        var pool=new DistractorPoolController.Pool(db,new VocabularyQueryService(db));
+        assertThat(pool.candidates("sde-a1",unit.toLowerCase(Locale.ROOT))).singleElement().satisfies(w -> {assertThat(w.id()).isEqualTo(word);assertThat(w.additionalMeanings()).hasSize(1);});
+        String gb=id(),lesson=id(),pattern=id(),example=id(),source=id();
+        db.sql("INSERT INTO grammar.import_sources(id,source_name) VALUES(:id,'sde-test')").param("id",source).update();
+        db.sql("INSERT INTO grammar.books(id,import_source_id,slug,title,level_code,position,premium,source_lesson_count) VALUES(:id,:source,'sde-grammar','A1','A1',1,false,1)").param("id",gb).param("source",source).update();
+        db.sql("INSERT INTO grammar.lessons(id,book_id,slug,title_vi,available,position,source_pattern_count) VALUES(:id,:book,'be','Be',true,1,1)").param("id",lesson).param("book",gb).update();
+        db.sql("INSERT INTO grammar.patterns(id,lesson_id,source_id,slug,position,structure,short_meaning,definition,details_loaded) VALUES(:id,:lesson,'be','be',1,'S+be','be','be',true)").param("id",pattern).param("lesson",lesson).update();
+        db.sql("INSERT INTO grammar.examples(id,pattern_id,source_id,position,example_en,example_vi) VALUES(:id,:pattern,'be-example',1,'I am here.','Tôi ở đây.')").param("id",example).param("pattern",pattern).update();
+        var controller=new com.tomtoeic.grammar.GrammarMcqController(db,new com.fasterxml.jackson.databind.ObjectMapper());
+        var draft=controller.suggestions(pattern).getFirst();assertThat(draft.reviewed()).isFalse();assertThat(controller.list(pattern)).isEmpty();
+        var publish=new com.tomtoeic.grammar.GrammarMcqController.Input(null,0,pattern,example,draft.blankStart(),draft.blankEnd(),draft.options(),draft.correctIndex(),draft.explanations(),draft.trap(),true,true);
+        var jwt=org.springframework.security.oauth2.jwt.Jwt.withTokenValue("test-only").header("alg","HS256").subject(id()).build();
+        var saved=controller.save(publish,jwt);assertThat(controller.list(pattern)).hasSize(1);
+        assertThat(controller.check(saved.id(),new com.tomtoeic.grammar.GrammarMcqController.Check(0,0)).correct()).isTrue();
+    }
     @Test void migrationsWorkFromEmptyAndUpgradeFromV11() throws Exception {
         var fresh=database();flyway(fresh,null).migrate();assertThat(flyway(fresh,null).info().pending()).isEmpty();
         var upgrade=database();flyway(upgrade,"11").migrate();assertThat(flyway(upgrade,"11").info().current().getVersion().toString()).isEqualTo("11");
@@ -85,9 +204,10 @@ class Phase0PostgresIntegrationTest {
             context.registerBean(DataSource.class,() -> ds);context.registerBean(JdbcClient.class,() -> db);
             context.registerBean("transactionManager",org.springframework.transaction.PlatformTransactionManager.class,() -> new DataSourceTransactionManager(ds));
             context.registerBean("learningClock",Clock.class,() -> Clock.fixed(now,ZoneOffset.UTC));
+            context.registerBean("leaderboardClock",Clock.class,() -> Clock.fixed(now,ZoneOffset.UTC));
             context.registerBean(com.fasterxml.jackson.databind.ObjectMapper.class,() -> new com.fasterxml.jackson.databind.ObjectMapper().findAndRegisterModules().disable(com.fasterxml.jackson.databind.SerializationFeature.WRITE_DATES_AS_TIMESTAMPS));
             context.registerBean(DatabaseDialect.class);context.registerBean(com.tomtoeic.analytics.LearningEventWriter.class);
-            context.registerBean(com.tomtoeic.analytics.LearningEventService.class);context.registerBean(VocabularyReviewQueue.class);context.registerBean(VocabularyQueryService.class);context.registerBean(VocabularyReviewService.class);context.registerBean(VocabularyLearningService.class);context.refresh();
+            context.registerBean(com.tomtoeic.analytics.LearningEventService.class);context.registerBean(LearningRewards.class);context.registerBean(VocabularyReviewQueue.class);context.registerBean(VocabularyQueryService.class);context.registerBean(VocabularyReviewService.class);context.registerBean(VocabularyLearningService.class);context.refresh();
             var real=context.getBean(VocabularyLearningService.class);real.state(a,unit,word,new VocabularyModels.State(true,false));
             assertThat(db.sql("SELECT count(*) FROM analytics.learning_events").query(Long.class).single()).isEqualTo(1);
             db.sql("ALTER TABLE analytics.learning_events RENAME TO learning_events_offline").update();
@@ -104,7 +224,7 @@ class Phase0PostgresIntegrationTest {
                 for(var result:results) assertThat(result.get(10,TimeUnit.SECONDS).card().revision()).isEqualTo(1);
             }
             assertThat(db.sql("SELECT count(*) FROM vocabulary.review_logs WHERE user_id=:u").param("u",a).query(Long.class).single()).isEqualTo(1);
-            assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE user_id=:u AND payload->>'mode'='fsrs' AND is_correct IS NULL").param("u",a).query(Long.class).single()).isEqualTo(1);
+            assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE user_id=:u AND payload->>'mode'='fsrs' AND is_correct=true AND score_value=3").param("u",a).query(Long.class).single()).isEqualTo(1);
             assertThat(reviews.due(a,20).dueCount()).isZero();
             assertThatThrownBy(() -> reviews.review(a,word,new VocabularyReviewModels.Input(4,1000,UUID.randomUUID().toString(),0L))).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
             assertThat(db.sql("SELECT count(*) FROM leaderboard.awards WHERE user_id=:u").param("u",a).query(Long.class).single()).isEqualTo(1);
@@ -158,7 +278,8 @@ class Phase0PostgresIntegrationTest {
             assertThat(db.sql("SELECT count(*) FROM assessment.diagnostic_answers").query(Long.class).single()).isEqualTo(20);
             assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE event_type='DIAGNOSTIC_ANSWER'").query(Long.class).single()).isEqualTo(20);
             assertThat(db.sql("SELECT count(*) FROM assessment.study_plans WHERE active=true").query(Long.class).single()).isEqualTo(1);
-            assertThat(db.sql("SELECT count(*) FROM assessment.daily_tasks").query(Long.class).single()).isZero();
+            assertThat(db.sql("SELECT count(*) FROM assessment.daily_tasks").query(Long.class).single()).isEqualTo(1);
+            assertThat(db.sql("SELECT task_type FROM assessment.daily_tasks").query(String.class).single()).isEqualTo("MINI_TEST");
             assertThat(context.getBean(com.tomtoeic.analytics.LearningEventService.class).failureCount()).isZero();
         }
     }
@@ -170,36 +291,88 @@ class Phase0PostgresIntegrationTest {
             context.register(TransactionConfiguration.class);context.registerBean(DataSource.class,()->ds);context.registerBean(JdbcClient.class,()->db);
             context.registerBean("transactionManager",org.springframework.transaction.PlatformTransactionManager.class,()->new DataSourceTransactionManager(ds));
             var clock=Clock.fixed(Instant.parse("2026-12-09T17:00:01Z"),ZoneOffset.UTC);context.registerBean("learningClock",Clock.class,()->clock);context.registerBean("leaderboardClock",Clock.class,()->clock);
-            context.registerBean(com.fasterxml.jackson.databind.ObjectMapper.class,()->new com.fasterxml.jackson.databind.ObjectMapper().findAndRegisterModules());context.registerBean(DatabaseDialect.class);context.registerBean(com.tomtoeic.analytics.LearningEventWriter.class);context.registerBean(com.tomtoeic.analytics.LearningEventService.class);context.registerBean(VocabularyReviewQueue.class);context.registerBean(LearningRewards.class);context.registerBean(com.tomtoeic.assessment.AssessmentJson.class);context.registerBean(com.tomtoeic.exam.ExamStore.class);context.registerBean(com.tomtoeic.exam.ExamService.class);context.refresh();
+            context.registerBean(com.fasterxml.jackson.databind.ObjectMapper.class,()->new com.fasterxml.jackson.databind.ObjectMapper().findAndRegisterModules());context.registerBean(DatabaseDialect.class);context.registerBean(com.tomtoeic.analytics.LearningEventWriter.class);context.registerBean(com.tomtoeic.analytics.LearningEventService.class);context.registerBean(VocabularyReviewQueue.class);context.registerBean(LearningRewards.class);context.registerBean(com.tomtoeic.billing.BillingProperties.class,()->new com.tomtoeic.billing.BillingProperties(null,null,null,null,null,true,null,null,30,5));context.registerBean(com.tomtoeic.billing.EntitlementService.class);context.registerBean(com.tomtoeic.assessment.AssessmentJson.class);context.registerBean(com.tomtoeic.exam.ExamStore.class);context.registerBean(com.tomtoeic.exam.ExamService.class);context.refresh();
             var json=context.getBean(com.fasterxml.jackson.databind.ObjectMapper.class);var store=context.getBean(com.tomtoeic.exam.ExamStore.class);var engine=context.getBean(com.tomtoeic.exam.ExamService.class);
             var test=json.createObjectNode().put("slug","pg-exam").put("title","Synthetic isolated test").put("testType","PART_DRILL").put("durationMinutes",5).put("isPremium",false).put("published",true).put("mediaReviewed",false).put("sourceUrl","https://example.com/source").put("rightsNote","Synthetic test only");
             var group=test.putArray("groups").addObject().put("sourceKey","reading").put("part",5).put("position",0);var q=group.putArray("questions").addObject().put("questionNumber",1).put("skillTag","part5_tense").put("prompt","Synthetic").put("correctKey","A").put("explanationVi","Synthetic explanation");var options=q.putArray("options");for(String k:List.of("A","B","C","D")) options.addObject().put("key",k).put("text",k);
             var created=store.create(test);assertThat(store.imports(test).path("outcome").asText()).isEqualTo("unchanged");String testId=created.path("id").asText();
             var start=json.createObjectNode().put("requestId",UUID.randomUUID().toString());var attempt=engine.start(user,"pg-exam",start);String attemptId=attempt.path("id").asText();assertThat(attempt.toString()).doesNotContain("correctKey","explanationVi");
             String question=attempt.path("groups").get(0).path("questions").get(0).path("id").asText();var save=json.createObjectNode().put("requestId",UUID.randomUUID().toString()).put("expectedRevision",0);save.putArray("answers").addObject().put("questionId",question).put("selectedKey","A").put("flagged",true).put("durationMs",700);assertThat(engine.save(user,attemptId,save).path("revision").asLong()).isEqualTo(1);
-            test.put("expectedVersion",0);q.put("correctKey","B");store.update(testId,test);assertThat(db.sql("SELECT count(*) FROM exam.questions").query(Long.class).single()).isEqualTo(2);
+            test.put("expectedVersion",0);q.put("correctKey","B");store.update(testId,test);assertThat(db.sql("SELECT count(*) FROM exam.questions WHERE group_id IN (SELECT id FROM exam.question_groups WHERE test_id=:t)").param("t",testId).query(Long.class).single()).isEqualTo(2);
             var submit=json.createObjectNode().put("requestId",UUID.randomUUID().toString()).put("expectedRevision",1);submit.putArray("answers");
             try(var pool=Executors.newFixedThreadPool(4)) {
                 List<Future<com.fasterxml.jackson.databind.node.ObjectNode>> results=new ArrayList<>();for(int i=0;i<4;i++) results.add(pool.submit(()->engine.submit(user,attemptId,submit)));
                 for(var result:results) {var receipt=result.get(10,TimeUnit.SECONDS);assertThat(receipt.path("correctCount").asInt()).isEqualTo(1);assertThat(receipt.path("pointsAwarded").asInt()).isEqualTo(1);assertThat(receipt.path("estimatedTotal").isNull()).isTrue();}
             }
             assertThat(db.sql("SELECT count(*) FROM exam.answers").query(Long.class).single()).isEqualTo(1);assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE domain='EXAM'").query(Long.class).single()).isEqualTo(2);assertThat(db.sql("SELECT count(*) FROM leaderboard.awards WHERE kind='EXAM'").query(Long.class).single()).isEqualTo(1);
-            assertThat(engine.review(user,attemptId,true).path("review").isEmpty()).isTrue();assertThat(engine.history(user).path("items").size()).isEqualTo(1);assertThat(engine.catalog(user).path("items").size()).isEqualTo(1);assertThat(context.getBean(com.tomtoeic.analytics.LearningEventService.class).failureCount()).isZero();
+            assertThat(engine.review(user,attemptId,true).path("review").isEmpty()).isTrue();assertThat(engine.history(user).path("items").size()).isEqualTo(1);assertThat(engine.catalog(user).path("items").size()).isEqualTo(3);assertThat(context.getBean(com.tomtoeic.analytics.LearningEventService.class).failureCount()).isZero();
         }
     }
 
-    @Test void writingJsonbAutosaveAndConcurrentSubmissionCreateOneBlockedJob() throws Exception {
+    @Test void writingJsonbAutosaveAndConcurrentSubmissionCreateOneGradedJob() throws Exception {
         var ds=database();flyway(ds,null).migrate();var db=JdbcClient.create(ds);String user=id();db.sql("INSERT INTO auth.users(id,email,display_name,password_hash) VALUES(:id,:email,'Writing test','test-only')").param("id",user).param("email",user.toLowerCase(Locale.ROOT)+"@example.com").update();
         try(var context=new org.springframework.context.annotation.AnnotationConfigApplicationContext()) {
-            context.register(TransactionConfiguration.class);context.registerBean(DataSource.class,()->ds);context.registerBean(JdbcClient.class,()->db);context.registerBean("transactionManager",org.springframework.transaction.PlatformTransactionManager.class,()->new DataSourceTransactionManager(ds));context.registerBean("learningClock",Clock.class,()->Clock.fixed(Instant.parse("2026-12-09T17:00:01Z"),ZoneOffset.UTC));context.registerBean(com.fasterxml.jackson.databind.ObjectMapper.class,()->new com.fasterxml.jackson.databind.ObjectMapper().findAndRegisterModules());context.registerBean(DatabaseDialect.class);context.registerBean(VocabularyReviewQueue.class);context.registerBean(com.tomtoeic.assessment.AssessmentJson.class);context.registerBean(com.tomtoeic.writing.WritingPromptStore.class);context.registerBean(com.tomtoeic.writing.WritingService.class);context.refresh();
+            var txManager=new DataSourceTransactionManager(ds);
+            var clock=Clock.fixed(Instant.parse("2026-12-09T17:00:01Z"),ZoneOffset.UTC);
+            var mapper=new com.fasterxml.jackson.databind.ObjectMapper().findAndRegisterModules();
+            context.register(TransactionConfiguration.class);context.registerBean(DataSource.class,()->ds);context.registerBean(JdbcClient.class,()->db);
+            context.registerBean("transactionManager",org.springframework.transaction.PlatformTransactionManager.class,()->txManager);
+            context.registerBean(TransactionTemplate.class,()->new TransactionTemplate(txManager));
+            context.registerBean("learningClock",Clock.class,()->clock);context.registerBean("leaderboardClock",Clock.class,()->clock);
+            context.registerBean(com.fasterxml.jackson.databind.ObjectMapper.class,()->mapper);context.registerBean(DatabaseDialect.class);
+            context.registerBean(com.tomtoeic.analytics.LearningEventWriter.class);context.registerBean(com.tomtoeic.analytics.LearningEventService.class);
+            context.registerBean(LearningRewards.class);context.registerBean(VocabularyReviewQueue.class);
+            context.registerBean(com.tomtoeic.billing.BillingProperties.class,()->new com.tomtoeic.billing.BillingProperties(null,null,null,null,null,true,null,null,30,5));
+            context.registerBean(com.tomtoeic.billing.EntitlementService.class);context.registerBean(com.tomtoeic.grammar.GrammarAiBudget.class);
+            context.registerBean(com.tomtoeic.writing.WritingAiGrader.class,()->new com.tomtoeic.writing.WritingAiGrader(mapper,false,"openai","","",""));
+            context.registerBean(com.tomtoeic.assessment.AssessmentJson.class);context.registerBean(com.tomtoeic.writing.WritingPromptStore.class);context.registerBean(com.tomtoeic.writing.WritingService.class);context.refresh();
             var json=context.getBean(com.fasterxml.jackson.databind.ObjectMapper.class);var store=context.getBean(com.tomtoeic.writing.WritingPromptStore.class);var engine=context.getBean(com.tomtoeic.writing.WritingService.class);
             var prompt=json.createObjectNode().put("slug","isolated-writing").put("title","Synthetic fixture").put("taskType","OPINION").put("instructions","Synthetic test instructions").put("minWords",50).put("maxWords",150).put("timeLimitSeconds",60).put("published",true).put("sourceUrl","https://example.com/source").put("rightsNote","Synthetic isolated test only");prompt.putArray("rubric").addObject().put("key","meaning").put("label","Meaning").put("weight",100).put("description","Fixture rubric");var created=store.create(prompt);assertThat(store.imports(prompt).path("outcome").asText()).isEqualTo("unchanged");
             var a=engine.start(user,"isolated-writing",json.createObjectNode().put("requestId",UUID.randomUUID().toString()));String attempt=a.path("id").asText();var save=json.createObjectNode().put("requestId",UUID.randomUUID().toString()).put("expectedRevision",0).put("text","A private draft.");assertThat(engine.save(user,attempt,save).path("revision").asLong()).isEqualTo(1);assertThat(engine.save(user,attempt,save).path("revision").asLong()).isEqualTo(1);
             prompt.put("expectedVersion",0).put("instructions","Changed");store.update(created.path("id").asText(),prompt);assertThat(engine.get(user,attempt).path("prompt").path("instructions").asText()).isEqualTo("Synthetic test instructions");
-            var submit=json.createObjectNode().put("requestId",UUID.randomUUID().toString()).put("expectedRevision",1).put("text","My submitted text.").put("locale","en");Set<String> jobs=new HashSet<>();
-            try(var pool=Executors.newFixedThreadPool(4)) {List<Future<com.fasterxml.jackson.databind.node.ObjectNode>> results=new ArrayList<>();for(int i=0;i<4;i++) results.add(pool.submit(()->engine.submit(user,attempt,submit)));for(var result:results) {var receipt=result.get(10,TimeUnit.SECONDS);jobs.add(receipt.path("job").path("id").asText());assertThat(receipt.path("job").path("status").asText()).isEqualTo("WAITING_PROVIDER");assertThat(receipt.path("job").path("result").isNull()).isTrue();}}
-            assertThat(jobs).hasSize(1);assertThat(db.sql("SELECT count(*) FROM writing.jobs").query(Long.class).single()).isEqualTo(1);assertThat(db.sql("SELECT count(*) FROM analytics.learning_events").query(Long.class).single()).isZero();assertThat(db.sql("SELECT count(*) FROM leaderboard.awards").query(Long.class).single()).isZero();assertThat(engine.history(user).path("items").size()).isEqualTo(1);
+            var submit=json.createObjectNode().put("requestId",UUID.randomUUID().toString()).put("expectedRevision",1).put("text","In my opinion, remote work improves employee productivity because workers save commuting time and can focus deeply on important project deliverables every morning.").put("locale","en");Set<String> jobs=new HashSet<>();
+            try(var pool=Executors.newFixedThreadPool(4)) {List<Future<com.fasterxml.jackson.databind.node.ObjectNode>> results=new ArrayList<>();for(int i=0;i<4;i++) results.add(pool.submit(()->engine.submit(user,attempt,submit)));for(var result:results) {var receipt=result.get(10,TimeUnit.SECONDS);jobs.add(receipt.path("job").path("id").asText());assertThat(receipt.path("job").path("status").asText()).isEqualTo("COMPLETED");assertThat(receipt.path("job").path("result").isObject()).isTrue();}}
+            assertThat(jobs).hasSize(1);assertThat(db.sql("SELECT count(*) FROM writing.jobs").query(Long.class).single()).isEqualTo(1);assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE domain='WRITING'").query(Long.class).single()).isEqualTo(1);assertThat(engine.history(user).path("items").size()).isEqualTo(1);
         }
+    }
+
+    @Test void vocabularyA2ImportIsScopedIdempotentAndPagedWithMedia(@org.junit.jupiter.api.io.TempDir java.nio.file.Path folder) throws Exception {
+        var ds=database();flyway(ds,null).migrate();var db=JdbcClient.create(ds);var tx=new TransactionTemplate(new DataSourceTransactionManager(ds));var json=new com.fasterxml.jackson.databind.ObjectMapper();var catalogParser=new VocabularyCatalogParser();var bookParser=new VocabularyBookParser(catalogParser);
+        var catalog=json.createArrayNode();Map<String,java.nio.file.Path> files=new HashMap<>();
+        for(String level:List.of("A1","A2")) {
+            String slug="toeic-"+level.toLowerCase(Locale.ROOT);var root=json.createArrayNode();var header=json.createObjectNode().put("id",slug).put("type","vocab_book");var a=header.putObject("attributes").put("slug",slug).put("title",level).put("level",level).put("position",0).put("premium",false).put("units_count",1).put("items_count",2).put("free_unit_slug","people");a.putArray("units").addObject().put("id",17).put("slug","people").put("title","People").put("position",1).put("items_count",2);
+            var envelope=root.addObject().put("success",true).put("code",200);envelope.putObject("data").putObject("resource").set("data",header);
+            var catalogEnvelope=catalog.addObject().put("success",true).put("code",200);catalogEnvelope.putObject("data").putObject("resource").putArray("data").add(header.deepCopy());
+            var unit=json.createObjectNode().put("id","17").put("type","vocab_book_unit");var attributes=unit.putObject("attributes").put("id",17).put("slug","people").put("title","People").put("position",1).put("items_count",2);attributes.putObject("book").put("slug",slug).put("level",level);var items=attributes.putArray("items");
+            for(String term:List.of("stress","partner")) {var word=items.addObject().put("word",term).put("pos","n.").put("meaning",level+" meaning").put("reading","/test/").put("example","Test example.").put("example_meaning","Test translation.").put("image","https://example.com/image.webp");word.putArray("extra_meanings").addObject().put("pos","v.").put("meaning","Extra");for(String field:List.of("audio","audio_female","audio_example","audio_example_female")) word.put(field,"https://example.com/"+field+".mp3");for(String field:List.of("audio_waveform","audio_waveform_female","audio_example_waveform","audio_example_waveform_female")) word.putArray(field).add(0).add(.5).add(1);}
+            root.addObject().put("success",true).put("code",200).putObject("data").putObject("resource").set("data",unit);var file=folder.resolve(slug+".json");json.writeValue(file.toFile(),root);files.put(slug,file);
+        }
+        var catalogFile=folder.resolve("catalog.json");json.writeValue(catalogFile.toFile(),catalog);var catalogs=new VocabularyCatalogImporter(db,json,catalogParser);tx.execute(status->{try{return catalogs.importFile(catalogFile,"isolated-a2-test");}catch(Exception e){throw new RuntimeException(e);}});
+        var importer=new VocabularyBookImporter(db,json,bookParser);for(String slug:List.of("toeic-a1","toeic-a2")) tx.execute(status->{try{return importer.importFile(files.get(slug));}catch(Exception e){throw new RuntimeException(e);}});
+        var queries=new VocabularyQueryService(db);assertThat(queries.book("toeic-a2").wordCount()).isEqualTo(2);var first=queries.words("toeic-a2","people",0,1,"");assertThat(first.total()).isEqualTo(2);assertThat(first.items()).hasSize(1);var word=first.items().getFirst();assertThat(word.audio()).hasSize(4);assertThat(word.additionalMeanings()).hasSize(1);assertThat(word.ipa()).isEqualTo("/test/");assertThat(word.meaning()).isEqualTo("A2 meaning");assertThat(queries.words("toeic-a2","people",1,1,"").items().getFirst().term()).isEqualTo("partner");assertThat(queries.words("toeic-a2","people",0,200,"partner").total()).isEqualTo(1);
+        String a1=queries.words("toeic-a1","people",0,200,"").items().getFirst().id(),a2=word.id();assertThat(a2).isNotEqualTo(a1);
+        try(var pool=Executors.newFixedThreadPool(2)) {List<Future<?>> imports=new ArrayList<>();for(int i=0;i<2;i++) imports.add(pool.submit(()->tx.execute(status->{try{return importer.importFile(files.get("toeic-a2"));}catch(Exception e){throw new RuntimeException(e);}})));for(var result:imports) result.get(20,TimeUnit.SECONDS);}
+        assertThat(queries.words("toeic-a2","people",0,200,"").items().getFirst().id()).isEqualTo(a2);assertThat(queries.words("toeic-a1","people",0,200,"").items().getFirst().id()).isEqualTo(a1);assertThat(queries.words("toeic-a1","people",0,200,"").items().getFirst().meaning()).isEqualTo("A1 meaning");assertThat(db.sql("SELECT count(*) FROM vocabulary.words").query(Long.class).single()).isEqualTo(4);assertThat(db.sql("SELECT count(*) FROM vocabulary.word_audio").query(Long.class).single()).isEqualTo(16);
+    }
+
+    @Test void grammarStandaloneImportKeepsA1A2SeparateExamplesExercisesAndIds(@org.junit.jupiter.api.io.TempDir java.nio.file.Path folder) throws Exception {
+        var ds=database();flyway(ds,null).migrate();var db=JdbcClient.create(ds);var tx=new TransactionTemplate(new DataSourceTransactionManager(ds));var json=new com.fasterxml.jackson.databind.ObjectMapper();var parser=new com.tomtoeic.grammar.GrammarFolderParser(json);var importer=new com.tomtoeic.grammar.GrammarFolderImporter(db,parser);
+        var catalog=json.createArrayNode();var metas=catalog.addObject().put("success",true).put("code",200).putObject("data").putArray("resources");Map<String,java.nio.file.Path> files=new HashMap<>();
+        for(String level:List.of("A1","A2")) {
+            String slug=level.toLowerCase(Locale.ROOT);metas.addObject().put("slug",slug).put("title","Ngữ pháp "+level).put("level",level).put("position",level.equals("A1")?1:2).put("premium",false).put("lessonCount",1);
+            var input=json.createArrayNode();var lesson=json.createObjectNode().put("slug",slug+"-fixture").put("position",1).put("titleVi","Test-only "+level).put("titleEn","Test-only").put("topicVi","Fixture").put("available",true).put("patternCount",1);
+            var pattern=json.createObjectNode().put("id",7).put("slug","fixture-pattern").put("position",1).put("structure","S + test").put("shortMeaning","Fixture").put("definition",level+" definition");var example=json.createObjectNode().put("id",11).put("position",1).put("examEn",level+" example.").put("examVi","Test translation").put("audioUrl","https://example.com/a.mp3").put("audioUrlFemale","https://example.com/f.mp3");pattern.set("firstExample",example);lesson.putArray("patterns").add(pattern.deepCopy());input.addObject().put("success",true).put("code",200).putObject("data").set("resource",lesson);
+            var detail=pattern.deepCopy().put("scope","Test scope").put("note","Test note");detail.putArray("examples").add(example).add(example.deepCopy().put("id",12).put("position",2).put("examEn","Second example."));var exercises=detail.putObject("exercises");for(String group:List.of("enToVi","viToEn")) {var items=exercises.putArray(group);for(int i=1;i<=2;i++)items.addObject().put("id",(group.equals("enToVi")?100:200)+i).put("position",i).put("direction",group.equals("enToVi")?"en_to_vi":"vi_to_en").put("exeEn","Test sentence "+i).put("exeVi","Bản dịch "+i).put("hint","Test hint");}input.addObject().put("success",true).put("code",200).putObject("data").set("resource",detail);
+            var file=folder.resolve(level+".json");json.writeValue(file.toFile(),input);files.put(slug,file);
+        }
+        var catalogFile=folder.resolve("catalog.json");json.writeValue(catalogFile.toFile(),catalog);
+        for(String slug:List.of("a1","a2")){var content=parser.readBookFile(files.get(slug),catalogFile,slug);tx.execute(status->importer.importContent(content));}
+        var q=new com.tomtoeic.grammar.GrammarQueryService(db);assertThat(q.book("a2").patternCount()).isEqualTo(1);assertThat(q.examples("a2","a2-fixture","fixture-pattern")).hasSize(2);assertThat(q.exercises("a2","a2-fixture","fixture-pattern",0,1,"en_to_vi").total()).isEqualTo(2);assertThat(q.exercises("a2","a2-fixture","fixture-pattern",0,200,null).total()).isEqualTo(4);
+        String a1=q.pattern("a1","a1-fixture","fixture-pattern").id(),a2=q.pattern("a2","a2-fixture","fixture-pattern").id();var examples=q.examples("a2","a2-fixture","fixture-pattern");var exercises=q.exercises("a2","a2-fixture","fixture-pattern",0,200,null).items();assertThat(a1).isNotEqualTo(a2);assertThat(examples.getFirst().audioUrlFemale()).isEqualTo("https://example.com/f.mp3");assertThat(q.pattern("a2","a2-fixture","fixture-pattern").firstExample().id()).isEqualTo(examples.getFirst().id());
+        var content=parser.readBookFile(files.get("a2"),catalogFile,"a2");try(var pool=Executors.newFixedThreadPool(2)){List<Future<?>> results=new ArrayList<>();for(int i=0;i<2;i++)results.add(pool.submit(()->tx.execute(status->importer.importContent(content))));for(var r:results)r.get(20,TimeUnit.SECONDS);}
+        assertThat(q.pattern("a2","a2-fixture","fixture-pattern").id()).isEqualTo(a2);assertThat(q.examples("a2","a2-fixture","fixture-pattern")).isEqualTo(examples);assertThat(q.exercises("a2","a2-fixture","fixture-pattern",0,200,null).items()).isEqualTo(exercises);assertThat(q.pattern("a1","a1-fixture","fixture-pattern").id()).isEqualTo(a1);assertThat(q.pattern("a1","a1-fixture","fixture-pattern").definition()).isEqualTo("A1 definition");
+        assertThatThrownBy(()->q.pattern("a1","a2-fixture","fixture-pattern")).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
+        assertThat(db.sql("SELECT count(*) FROM grammar.exercises").query(Long.class).single()).isEqualTo(8);
     }
 
 }

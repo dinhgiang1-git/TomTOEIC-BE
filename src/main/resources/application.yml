@@ -39,3 +39,15 @@ app:
 
   analytics:
     strict: false
+
+  billing:
+    payos-client-id: ${PAYOS_CLIENT_ID:}
+    payos-api-key: ${PAYOS_API_KEY:}
+    payos-checksum-key: ${PAYOS_CHECKSUM_KEY:}
+    payos-base-url: ${PAYOS_BASE_URL:https://api-merchant.payos.vn}
+    webhook-secret: ${BILLING_WEBHOOK_SECRET:}
+    stub-mode: ${BILLING_STUB_MODE:}
+    return-url: ${BILLING_RETURN_URL:http://localhost:3000/nang-cap?status=success}
+    cancel-url: ${BILLING_CANCEL_URL:http://localhost:3000/nang-cap?status=cancel}
+    order-expiry-minutes: ${BILLING_ORDER_EXPIRY_MINUTES:30}
+    free-ai-daily-limit: ${BILLING_FREE_AI_DAILY_LIMIT:5}

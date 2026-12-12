@@ -85,4 +85,52 @@ class GrammarApiIntegrationTest {
         mvc.perform(post(path())).andExpect(status().isUnauthorized());
         mvc.perform(get("/api/vocabulary/me/notebooks")).andExpect(status().isUnauthorized());
     }
+
+    @Test @Sql("/grammar-mcq-test.sql") void reviewedMcqRequiresAdminAndHumanReviewHidesAnswersAndRejectsStaleSource() throws Exception {
+        String admin=id();db.sql("INSERT INTO auth.users(id,email,display_name,role) VALUES(:id,:email,'Editor','ADMIN')").param("id",admin).param("email",admin+"@example.com").update();
+        var mapper=new com.fasterxml.jackson.databind.ObjectMapper();
+        var input=new GrammarMcqController.Input(null,0,pattern,example,2,4,java.util.List.of("am","is","are","be"),0,java.util.List.of("I đi với am","is đi với he/she/it","are đi với you/we/they","be chưa chia"),GrammarMcqController.Trap.SV_AGREEMENT,true,false);
+        String endpoint="/api/admin/grammar/mcq";
+        var duplicate=new GrammarMcqController.Input(null,0,pattern,example,2,4,java.util.List.of("am","ａｍ","are","be"),0,input.explanations(),input.trap(),false,false);
+        mvc.perform(post(endpoint+"/validate").with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.jwt().jwt(j -> j.subject(admin)))
+            .contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(duplicate))).andExpect(status().isBadRequest());
+
+        mvc.perform(get(endpoint+"/suggestions").param("patternId",pattern)).andExpect(status().isUnauthorized());
+        mvc.perform(get(endpoint+"/suggestions").param("patternId",pattern).with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.jwt().jwt(j -> j.subject(id())))).andExpect(status().isForbidden());
+        mvc.perform(get(endpoint+"/suggestions").param("patternId",pattern).with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.jwt().jwt(j -> j.subject(admin))))
+            .andExpect(status().isOk()).andExpect(jsonPath("$[0].options[0]").value("am")).andExpect(jsonPath("$[0].reviewed").value(false)).andExpect(jsonPath("$[0].published").value(false));
+
+        mvc.perform(post(endpoint).contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(input))).andExpect(status().isUnauthorized());
+        mvc.perform(post(endpoint).with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.jwt().jwt(j -> j.subject(admin)))
+            .contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(input))).andExpect(status().isBadRequest());
+        input=new GrammarMcqController.Input(null,0,pattern,example,2,4,input.options(),0,input.explanations(),input.trap(),true,true);
+        var saved=mapper.readTree(mvc.perform(post(endpoint).with(org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.jwt().jwt(j -> j.subject(admin)))
+            .contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(input))).andExpect(status().isOk()).andReturn().getResponse().getContentAsString());
+        String id=saved.path("id").asText();String list="/api/grammar/patterns/"+pattern+"/mcq";
+        mvc.perform(get(list)).andExpect(status().isOk()).andExpect(jsonPath("$[0].before").value("I ")).andExpect(jsonPath("$[0].correctIndex").doesNotExist()).andExpect(jsonPath("$[0].explanations").doesNotExist());
+        mvc.perform(post("/api/grammar/mcq/"+id+"/check").contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(java.util.Map.of("revision",0,"selectedIndex",1))))
+            .andExpect(status().isOk()).andExpect(jsonPath("$.correct").value(false)).andExpect(jsonPath("$.correctIndex").value(0));
+        mvc.perform(post("/api/grammar/mcq/"+id+"/check").contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(java.util.Map.of("revision",1,"selectedIndex",0)))).andExpect(status().isConflict());
+        db.sql("UPDATE grammar.examples SET example_en='I am elsewhere.' WHERE id=:id").param("id",example).update();
+        mvc.perform(get(list)).andExpect(jsonPath("$.length()").value(0));
+        mvc.perform(post("/api/grammar/mcq/"+id+"/check").contentType(org.springframework.http.MediaType.APPLICATION_JSON).content(mapper.writeValueAsString(java.util.Map.of("revision",0,"selectedIndex",0)))).andExpect(status().isConflict());
+    }
+    @Test void batchesCurrentProgressLessonsWithActualCountsAndEmptyBooks() throws Exception {
+        String emptyBook=id(),emptyLesson=id();db.sql("INSERT INTO grammar.books(id,slug,title,level_code,position,premium,source_lesson_count) VALUES(:id,:slug,'Empty','B2',2,false,100)")
+            .param("id",emptyBook).param("slug",slug+"-empty").update();
+        db.sql("INSERT INTO grammar.lessons(id,book_id,slug,title_vi,available,position,source_pattern_count) VALUES(:id,:book,'empty','Empty',true,3,99)")
+            .param("id",emptyLesson).param("book",book).update();
+        mvc.perform(get(path())).andExpect(status().isOk()).andExpect(jsonPath("$.progressLessons.length()").value(3))
+            .andExpect(jsonPath("$.progressLessons[0].id").value(lesson)).andExpect(jsonPath("$.progressLessons[0].patternCount").value(1))
+            .andExpect(jsonPath("$.progressLessons[1].id").value(partialLesson)).andExpect(jsonPath("$.progressLessons[2].id").value(emptyLesson))
+            .andExpect(jsonPath("$.progressLessons[2].patternCount").value(0));
+        mvc.perform(get("/api/grammar/books")).andExpect(status().isOk()).andExpect(header().string("Cache-Control","no-store"))
+            .andExpect(jsonPath("$[0].progressLessons.length()").value(3)).andExpect(jsonPath("$[1].progressLessons.length()").value(0));
+        // Removing catalog patterns changes denominator immediately; old local records cannot supply IDs.
+        db.sql("DELETE FROM grammar.exercises WHERE pattern_id=:id").param("id",pattern).update();
+        db.sql("DELETE FROM grammar.examples WHERE pattern_id=:id").param("id",pattern).update();
+        db.sql("DELETE FROM grammar.patterns WHERE id=:id").param("id",pattern).update();
+        mvc.perform(get(path())).andExpect(jsonPath("$.patternCount").value(1)).andExpect(jsonPath("$.progressLessons[0].patternCount").value(0));
+    }
+
 }

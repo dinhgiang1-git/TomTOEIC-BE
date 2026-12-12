@@ -95,7 +95,7 @@ class AnalyticsIntegrationTest {
         mvc.perform(get("/api/analytics/me/summary")).andExpect(status().isUnauthorized());
         for(String days:List.of("0","366","bad")) mvc.perform(get("/api/analytics/me/summary").param("days",days).with(jwt().jwt(j -> j.subject(user)))).andExpect(status().isBadRequest());
         events.record(EventInput.graded(other,Type.VOCAB_REVIEW,Domain.VOCABULARY,word,"vocab_typing",true,60000,Map.of("mode","typing")));
-        var empty=summary(30);assertThat(empty.path("eventCount").asLong()).isZero();assertThat(empty.path("domains").size()).isEqualTo(5);assertThat(empty.path("accuracyPercent").isMissingNode() || empty.path("accuracyPercent").isNull()).isTrue();
+        var empty=summary(30);assertThat(empty.path("eventCount").asLong()).isZero();assertThat(empty.path("domains").size()).isEqualTo(7);assertThat(empty.path("accuracyPercent").isMissingNode() || empty.path("accuracyPercent").isNull()).isTrue();
         events.record(EventInput.graded(user,Type.VOCAB_REVIEW,Domain.VOCABULARY,word,"vocab_typing",false,null,Map.of("mode","typing")));
         var result=summary(30);assertThat(result.path("eventCount").asLong()).isEqualTo(1);assertThat(result.path("trackedDurationMs").asLong()).isZero();assertThat(result.path("studyMinutes").asDouble()).isZero();assertThat(result.path("durationCoveragePercent").asDouble()).isZero();
         for(int duration:List.of(-1,3600001)) postAnswer("/api/vocabulary/words/"+word+"/check",json.createObjectNode().put("mode","typing").put("answer","friend").put("durationMs",duration),true).andExpect(status().isBadRequest());
@@ -142,5 +142,16 @@ class AnalyticsIntegrationTest {
         var invalid=new EventInput(user,Type.VOCAB_REVIEW,Domain.VOCABULARY,word,"vocab_typing",true,null,null,Map.of("answer","must not persist"));
         assertThatCode(() -> events.record(invalid)).doesNotThrowAnyException();
         assertThatThrownBy(() -> new LearningEventService(writer,true).record(invalid)).isInstanceOf(IllegalArgumentException.class);
+    }
+    @Test void recordBatchPersistsMultipleEventsUnderSingleSavepointAndIsolatesFailures() {
+        events.recordBatch(List.of(
+            EventInput.graded(user,Type.EXAM_ANSWER,Domain.EXAM,"q1","part5_tense",true,500,Map.of("mode","exam","source","server")),
+            EventInput.graded(user,Type.EXAM_ANSWER,Domain.EXAM,"q2","part5_tense",false,800,Map.of("mode","exam","source","server")),
+            new EventInput(user,Type.EXAM_COMPLETE,Domain.EXAM,"test1",null,null,java.math.BigDecimal.valueOf(650),12000,Map.of("mode","exam","source","server"))
+        ));
+        assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE user_id=:u AND domain='EXAM'").param("u",user).query(Long.class).single()).isEqualTo(3);
+        var badBatch=List.of(new EventInput(user,Type.EXAM_ANSWER,Domain.EXAM,"q3","part5_tense",true,null,null,Map.of("answer","forbidden")));
+        assertThatCode(() -> events.recordBatch(badBatch)).doesNotThrowAnyException();
+        assertThatThrownBy(() -> new LearningEventService(writer,true).recordBatch(badBatch)).isInstanceOf(IllegalArgumentException.class);
     }
 }
