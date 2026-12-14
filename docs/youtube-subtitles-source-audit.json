@@ -1,0 +1,451 @@
+{
+  "observedOn": "2026-12-14",
+  "pilot": [
+    {
+      "youtubeId": "m2UD0-IC7iY",
+      "sourceUrl": "https://www.youtube.com/watch?v=m2UD0-IC7iY",
+      "timingVerified": false,
+      "captionsObtained": false,
+      "httpStatus": 200,
+      "playerStatus": "OK",
+      "tracks": [
+        {
+          "languageCode": "en-GB",
+          "kind": "manual",
+          "name": "Tiếng Anh (Vương quốc Anh)",
+          "isTranslatable": true
+        }
+      ],
+      "durationSeconds": "623",
+      "playerMetadataFound": true,
+      "trackProbe": {
+        "httpStatus": 200,
+        "sampleBytes": 0,
+        "hasTimedTextMarkup": false
+      },
+      "blocker": "Caption probe is empty or not usable; no bypass attempted"
+    },
+    {
+      "youtubeId": "bq6GBbh3uhU",
+      "sourceUrl": "https://www.youtube.com/watch?v=bq6GBbh3uhU",
+      "timingVerified": false,
+      "captionsObtained": false,
+      "httpStatus": 200,
+      "playerStatus": "OK",
+      "tracks": [
+        {
+          "languageCode": "en-GB",
+          "kind": "manual",
+          "name": "Tiếng Anh (Vương quốc Anh)",
+          "isTranslatable": true
+        }
+      ],
+      "durationSeconds": "297",
+      "playerMetadataFound": true,
+      "trackProbe": {
+        "httpStatus": 200,
+        "sampleBytes": 0,
+        "hasTimedTextMarkup": false
+      },
+      "blocker": "Caption probe is empty or not usable; no bypass attempted"
+    },
+    {
+      "youtubeId": "YAsDeXcYyTg",
+      "sourceUrl": "https://www.youtube.com/watch?v=YAsDeXcYyTg",
+      "timingVerified": false,
+      "captionsObtained": false,
+      "httpStatus": 200,
+      "playerStatus": "OK",
+      "tracks": [
+        {
+          "languageCode": "en-GB",
+          "kind": "manual",
+          "name": "Tiếng Anh (Vương quốc Anh)",
+          "isTranslatable": true
+        }
+      ],
+      "durationSeconds": "408",
+      "playerMetadataFound": true,
+      "trackProbe": {
+        "httpStatus": 200,
+        "sampleBytes": 0,
+        "hasTimedTextMarkup": false
+      },
+      "blocker": "Caption probe is empty or not usable; no bypass attempted"
+    },
+    {
+      "youtubeId": "TjPFZaMe2yw",
+      "sourceUrl": "https://www.youtube.com/watch?v=TjPFZaMe2yw",
+      "timingVerified": false,
+      "captionsObtained": false,
+      "httpStatus": 200,
+      "playerStatus": "OK",
+      "tracks": [
+        {
+          "languageCode": "ar",
+          "kind": "manual",
+          "name": "Tiếng Ả Rập",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "en",
+          "kind": "manual",
+          "name": "Tiếng Anh",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "en",
+          "kind": "asr",
+          "name": "Tiếng Anh (được tạo tự động)",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "pl",
+          "kind": "manual",
+          "name": "Tiếng Ba Lan",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "fa",
+          "kind": "manual",
+          "name": "Tiếng Ba Tư",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "pt-PT",
+          "kind": "manual",
+          "name": "Tiếng Bồ Đào Nha (Bồ Đào Nha)",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "iw",
+          "kind": "manual",
+          "name": "Tiếng Do Thái",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "de",
+          "kind": "manual",
+          "name": "Tiếng Đức",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "nl",
+          "kind": "manual",
+          "name": "Tiếng Hà Lan",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "ko",
+          "kind": "manual",
+          "name": "Tiếng Hàn",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "el",
+          "kind": "manual",
+          "name": "Tiếng Hy Lạp",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "id",
+          "kind": "manual",
+          "name": "Tiếng Indonesia",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "kk",
+          "kind": "manual",
+          "name": "Tiếng Kazakh",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "ckb",
+          "kind": "manual",
+          "name": "Tiếng Kurd Miền Trung",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "ms",
+          "kind": "manual",
+          "name": "Tiếng Mã Lai",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "my",
+          "kind": "manual",
+          "name": "Tiếng Miến Điện",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "no",
+          "kind": "manual",
+          "name": "Tiếng Na Uy",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "ru",
+          "kind": "manual",
+          "name": "Tiếng Nga",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "ja",
+          "kind": "manual",
+          "name": "Tiếng Nhật",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "fr",
+          "kind": "manual",
+          "name": "Tiếng Pháp",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "fi",
+          "kind": "manual",
+          "name": "Tiếng Phần Lan",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "ro",
+          "kind": "manual",
+          "name": "Tiếng Romania",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "cs",
+          "kind": "manual",
+          "name": "Tiếng Séc",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "sr",
+          "kind": "manual",
+          "name": "Tiếng Serbia",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "sk",
+          "kind": "manual",
+          "name": "Tiếng Slovak",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "es",
+          "kind": "manual",
+          "name": "Tiếng Tây Ban Nha",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "th",
+          "kind": "manual",
+          "name": "Tiếng Thái",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "tr",
+          "kind": "manual",
+          "name": "Tiếng Thổ Nhĩ Kỳ",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "zh-CN",
+          "kind": "manual",
+          "name": "Tiếng Trung (Trung Quốc)",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "zh-TW",
+          "kind": "manual",
+          "name": "Tiếng Trung (Đài Loan)",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "uk",
+          "kind": "manual",
+          "name": "Tiếng Ukraina",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "uz",
+          "kind": "manual",
+          "name": "Tiếng Uzbek",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "vi",
+          "kind": "manual",
+          "name": "Tiếng Việt",
+          "isTranslatable": true
+        },
+        {
+          "languageCode": "it",
+          "kind": "manual",
+          "name": "Tiếng Ý",
+          "isTranslatable": true
+        }
+      ],
+      "durationSeconds": "308",
+      "playerMetadataFound": true,
+      "trackProbe": {
+        "httpStatus": 200,
+        "sampleBytes": 0,
+        "hasTimedTextMarkup": false
+      },
+      "blocker": "Caption probe is empty or not usable; no bypass attempted"
+    }
+  ],
+  "replacementCandidates": [
+    {
+      "youtubeId": "O6h8qq5rBi0",
+      "sourceUrl": "https://www.youtube.com/watch?v=O6h8qq5rBi0",
+      "captionsObtained": false,
+      "timingVerified": false,
+      "httpStatus": 200,
+      "title": "Talking about the office 💻👨‍💼🖇 Real Easy English",
+      "author": "BBC Learning English",
+      "channelId": "UCHaHD477h-FeBbVh9Sh7syA",
+      "durationSeconds": "317",
+      "tracks": [
+        {
+          "languageCode": "en-GB",
+          "kind": "manual"
+        }
+      ]
+    },
+    {
+      "youtubeId": "TL61VKkme14",
+      "sourceUrl": "https://www.youtube.com/watch?v=TL61VKkme14",
+      "captionsObtained": false,
+      "timingVerified": false,
+      "httpStatus": 200,
+      "title": "Talking about meetings 🗓️🤝👔 Real Easy English",
+      "author": "BBC Learning English",
+      "channelId": "UCHaHD477h-FeBbVh9Sh7syA",
+      "durationSeconds": "351",
+      "tracks": [
+        {
+          "languageCode": "en-GB",
+          "kind": "manual"
+        }
+      ]
+    }
+  ],
+  "catalogActiveTarget": 20,
+  "catalogRowsIncludingRetirementStubs": 22,
+  "appliedToApplicationDatabase": false,
+  "full20TrackInventoryReverified": false,
+  "sourceFetchStatus": "Official watch metadata accessible; exact timedtext baseURLs returned200with0bytes for4pilot; no workaround attempted. UIexport on1video is integer-start text only.",
+  "ipa": {
+    "accent": "us",
+    "sourceLicenseNotices": [
+      {
+        "kind": "vocabulary",
+        "sha256": "f033cb75ff56e831e910cff061a781f951758a1a5ce4df6f6a2ef9d94a25338a",
+        "entries": 11309,
+        "source": "local vocabulary.words public book membership; existing imported source references",
+        "license": "Existing project data; external upstream rights not re-verified. No CMU data included.",
+        "sourceUrl": "urn:tomtoeic:public-vocabulary-export"
+      },
+      {
+        "kind": "dictionary",
+        "sha256": "9b22160048bd98451005f8759d116f16057133b764c901703fbe12e762dd1192",
+        "entries": 110314,
+        "source": "Kaikki viwiktionary English",
+        "license": "CC-BY-SA / GFDL (Wiktionary; https://kaikki.org/viwiktionary/)",
+        "sourceUrl": "https://kaikki.org/viwiktionary/rawdata.html",
+        "attribution": "Vietnamese Wiktionary contributors; extracted by Wiktextract/Kaikki. Each entry links to Wiktionary page history. Adapted: English only, first eligible Vietnamese gloss, field bounds, regional IPA only when explicitly tagged. Retain CC-BY-SA/GFDL notice when distributing adapted corpus.",
+        "upstreamSourceChecksum": "1f0abd21982660b5fc2eff5eb3fbacbed2d9fe8f476af794dbed0d927ffb8187"
+      },
+      {
+        "kind": "ipa-dict",
+        "sha256": "2af6f154a5c363275f052d1f85acedef38ed185ca9745aa4314be77f6b70de67",
+        "entries": 135009,
+        "source": "open-dict-data/ipa-dict regional lexicon",
+        "license": "MIT; full notice retained in root provenance.sources[].licenseNotice",
+        "sourceUrl": "https://raw.githubusercontent.com/open-dict-data/ipa-dict/master/data/en_US.txt",
+        "attribution": "Copyright (c) 2016 dohliam",
+        "licenseNotice": "The MIT License (MIT)\n\nCopyright (c) 2016 dohliam\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in all\ncopies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE\nSOFTWARE.",
+        "licenseSha256": "2c6a7e4c71f834a8fc0114fa4f65ca85e80bc4b4dc7ed08746963a09a7b0d177"
+      }
+    ],
+    "entries": 124999,
+    "singlePronunciationEntries": 116656,
+    "variantEntries": 8343,
+    "knownHeteronymsSuppressed": [
+      "lead",
+      "live",
+      "present",
+      "read",
+      "record"
+    ],
+    "contextPronunciationVerified": false,
+    "sourceArtifacts": "backend/target/video-subtitles (reproducible inputs/commands in pipeline report)"
+  },
+  "pilotTextMeasurement": {
+    "youtubeId": "m2UD0-IC7iY",
+    "sourceKind": "public_ui_transcript_text_only",
+    "sourceSha256": "5490dd802a49e3a8cc69b17511b14d1d8b9d71f54f117ed5f209504930ab9b8f",
+    "sourceLines": 179,
+    "totalWords": 1740,
+    "withIpa": 1732,
+    "coveragePercent": 99.54,
+    "timingVerified": false,
+    "usableTimedCueCount": 0,
+    "contextPronunciationVerified": false,
+    "variantPolicy": "all_attested_US_variants",
+    "note": "Integer starts only; no cue ends/interpolation. Other3pilot coverage unmeasured. Punctuation stays in words.text; only lookup keys strip enclosing quotes."
+  },
+  "testsH2": [
+    {
+      "class": "ListeningApiIntegrationTest",
+      "tests": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "VideoApiIntegrationTest",
+      "tests": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "VideoBundleFilesTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "ListeningWordsTest",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    {
+      "class": "DictationDiffTest",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0
+    }
+  ],
+  "pythonTests": 53,
+  "postgresGate": {
+    "tests": 1,
+    "failures": 0,
+    "errors": 0,
+    "scope": "Disposable PostgreSQL database only; V31 migration/retirement/content identity/wordflags/audio checks."
+  },
+  "pending": [
+    "approved local VTT/SRT/timedXML with real start/end for4pilot",
+    "complete exact-key reviewedVItranslations",
+    "actual4video timing+seek/playeralignment review",
+    "real timed-corpus coverage measurement",
+    "operator-controlled migration/import and live UI review"
+  ]
+}

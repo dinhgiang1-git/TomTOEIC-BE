@@ -33,3 +33,7 @@ Every changed aggregate creates a new contentVersion and immutable rows for grou
 ## Final verification — 2026-12-09
 
 BE full suite:130 tests passed,0 failures/errors/skips, including5 PostgreSQL opt-in scenarios using disposable test databases. FE:44 Node tests passed, TypeScript passed, root build197 pages/staging passed. Snapshot/CAS/retry/deadline/ownership/CMS and publication validation covered. No application service started, no migration applied to TomTOEIC, no production question seed, QA retained. Live browser acceptance with real licensed content remains pending. Payments deferred.
+
+
+## Full-test content pipeline / additive catalog metadata (2026-12-14)
+GET /api/exams additionally returns owner-only `attemptCount` and optional `latestAttempt: {id,status,contentVersion,contentChanged,startedAt,expiresAt}`. Deadline expiry is computed without a catalog write. `contentChanged` compares the immutable attempt snapshot against current published content; old attempts remain resumable using their own snapshots. Unsubmitted drafts do not appear in learner catalog. No answer key/transcript/explanation is included. Existing autosave/revision/requestId/entitlement APIs remain unchanged. See [exam-content-tools.md](exam-content-tools.md) and [exam-content-implementation.md](exam-content-implementation.md) for CLI and readiness.

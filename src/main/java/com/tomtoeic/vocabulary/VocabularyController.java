@@ -25,6 +25,7 @@ public class VocabularyController {
     @GetMapping("/books/{book}/units/{unit}") public Unit unit(@PathVariable String book,@PathVariable String unit) { return queries.unit(book,unit); }
     @GetMapping("/books/{book}/units/{unit}/words") public Page<Word> words(@PathVariable String book,@PathVariable String unit,
         @RequestParam(defaultValue="0") int page,@RequestParam(defaultValue="50") int size,@RequestParam(defaultValue="") String q) { return queries.words(book,unit,page,size,q); }
+    @GetMapping("/lookup") public List<Word> lookup(@RequestParam String term){return queries.lookup(term);}
     @GetMapping("/words/{id}") public Word word(@PathVariable String id) { return queries.word(id); }
     @GetMapping("/me/books/progress") public List<BookProgress> booksProgress(@AuthenticationPrincipal Jwt jwt) { return learning.booksProgress(jwt.getSubject()); }
     @GetMapping("/me/books/{book}/progress") public List<UnitProgress> progress(@AuthenticationPrincipal Jwt jwt,@PathVariable String book) { return learning.progress(jwt.getSubject(),book); }

@@ -169,4 +169,9 @@ class VocabularyApiIntegrationTest {
         assertThat(finished.path("knownCount").asLong()).isEqualTo(3);assertThat(finished.path("completedTopicCount").asLong()).isEqualTo(2);
     }
 
+    @Test void lookupIsExactPublicOnlyAndNeverLeaksPrivateWords()throws Exception{
+        db.sql("INSERT INTO vocabulary.words(id,term,meaning_vi) VALUES(:id,'privateword','Private')").param("id",id()).update();mvc.perform(get("/api/vocabulary/lookup").param("term"," FRIEND ")).andExpect(status().isOk()).andExpect(jsonPath("$[0].id").value(word)).andExpect(header().string("Cache-Control","no-store"));
+        mvc.perform(get("/api/vocabulary/lookup").param("term","fri")).andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(0));mvc.perform(get("/api/vocabulary/lookup").param("term","privateword")).andExpect(status().isOk()).andExpect(jsonPath("$.length()").value(0));mvc.perform(get("/api/vocabulary/lookup").param("term"," ")).andExpect(status().isBadRequest());
+    }
+
 }

@@ -14,3 +14,6 @@ CREATE OR REPLACE VIEW vocabulary.book_catalog AS
  (SELECT count(*) FROM vocabulary.units u WHERE u.book_id=b.id) AS loaded_unit_count,
  (SELECT count(*) FROM vocabulary.unit_words uw JOIN vocabulary.units u ON u.id=uw.unit_id WHERE u.book_id=b.id) AS loaded_item_count
  FROM vocabulary.books b JOIN vocabulary.collections c ON c.id=b.collection_id;
+
+CREATE SCHEMA IF NOT EXISTS listening;
+CREATE TABLE IF NOT EXISTS listening.audio_segment_words(word_id varchar(26) PRIMARY KEY,source_text text,words_json text,provenance text,updated_at timestamp with time zone DEFAULT CURRENT_TIMESTAMP);

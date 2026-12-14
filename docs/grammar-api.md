@@ -139,3 +139,11 @@ Khởi động lại backend đang dùng để nạp code API mới. Request m�
 ## Metadata tiến độ kệ sách
 
 Book DTO của GET `/api/grammar/books` và `/books/{slug}` thêm `progressLessons: {id,patternCount}[]`, batch các lesson hiện tại để FE whitelist tiến độ browser V2 mà không N+1 HTTP/SQL. Xem [contract](book-shelf-progress-api.md). Không trả tiến độ tài khoản hoặc thay đổi lưu trữ local.
+
+## Ngữ pháp C1–C2
+
+Đã nhập20 bài/104 mẫu đầy đủ/624 ví dụ/2.080 bài dịch. API slug `c1`, FE `/ngu-phap/c1-c2/?book=c1`; không tạo sách C2 riêng. Xem [báo cáo C1–C2](grammar-c1-c2-data.md).
+
+## Grammar Mastery Studio
+
+Source-grounded blueprint, Smart Cloze, Error Spotting và full-coverage Boss Quiz: [contract](grammar-studio-api.md), [kết quả pilot](grammar-studio-implementation.md). Nguồn ví dụ/bài dịch giữ nguyên. CLI export/validate/import/status không khởi chạy ứng dụng hoặc gọi AI.

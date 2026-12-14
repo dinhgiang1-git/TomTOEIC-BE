@@ -60,6 +60,11 @@ public class VocabularyQueryService {
             .param("id",id).query(WordRow.class).optional().orElseThrow(VocabularyQueryService::missing);
         return hydrate(List.of(row)).getFirst();
     }
+    public List<Word> lookup(String term){
+        if(term==null||term.isBlank()||term.length()>120)throw new ResponseStatusException(HttpStatus.BAD_REQUEST,"Lookup term must be1..120 characters.");
+        String normalized=java.text.Normalizer.normalize(term,java.text.Normalizer.Form.NFKC).strip().toLowerCase(Locale.ROOT);
+        return hydrate(db.sql("SELECT "+WORD_COLUMNS+" FROM vocabulary.words w WHERE lower(trim(w.term))=:term AND EXISTS(SELECT 1 FROM vocabulary.unit_words u WHERE u.word_id=w.id) ORDER BY w.id LIMIT 10").param("term",normalized).query(WordRow.class).list());
+    }
     public List<Word> hydrate(List<WordRow> rows) {
         if (rows.isEmpty()) return List.of();
         List<String> ids=rows.stream().map(WordRow::id).toList();

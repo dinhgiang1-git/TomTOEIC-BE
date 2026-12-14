@@ -19,7 +19,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.assertj.core.api.Assertions.*;
 
 @SpringBootTest @AutoConfigureMockMvc @ActiveProfiles("test")
-@Sql({"/vocabulary-api-test.sql","/listening-api-test.sql"}) @Transactional
+@Sql({"/vocabulary-api-test.sql","/listening-api-test.sql","/listening-studio-test.sql"}) @Transactional
 class ListeningApiIntegrationTest {
     @Autowired MockMvc mvc;
     @Autowired ObjectMapper json;
@@ -116,4 +116,21 @@ class ListeningApiIntegrationTest {
         mvc.perform(options(segmentPath()+"/check").header("Origin","http://localhost:3000").header("Access-Control-Request-Method","POST"))
             .andExpect(status().isOk()).andExpect(header().string("Access-Control-Allow-Origin","http://localhost:3000"));
     }
+    @Test void audioStudioTranscriptHasNoFakeTimelineAndPreparedWordsInvalidateVersion()throws Exception{
+        String initial=version();var transcript=body(mvc.perform(get("/api/listening/lessons/"+unit+"/transcript")).andExpect(status().isOk()).andReturn());assertThat(transcript.path("cues").get(0).path("words").size()).isEqualTo(4);assertThat(transcript.toString()).doesNotContain("startMs","endMs","durationMs");
+        db.sql("INSERT INTO listening.audio_segment_words(word_id,source_text,words_json,provenance) VALUES(:id,'My friend is here.',:words,'local exact dictionary')").param("id",word).param("words","[{\"text\":\"My\"},{\"text\":\"friend\",\"ipa\":\"frend\"},{\"text\":\"is\"},{\"text\":\"here.\"}]").update();String next=version();assertThat(next).isNotEqualTo(initial);
+        mvc.perform(get("/api/listening/lessons/"+unit)).andExpect(status().isOk()).andExpect(content().string(org.hamcrest.Matchers.not(org.hamcrest.Matchers.containsString("frend"))));
+        mvc.perform(get("/api/listening/lessons/"+unit+"/transcript")).andExpect(status().isOk()).andExpect(jsonPath("$.cues[0].words[1].ipa").value("frend"));
+        mvc.perform(post(segmentPath()+"/reveal").contentType(MediaType.APPLICATION_JSON).content(json.writeValueAsString(Map.of("contentVersion",initial)))).andExpect(status().isConflict());
+        db.sql("UPDATE vocabulary.words SET example_en='My friend was here.' WHERE id=:id").param("id",word).update();mvc.perform(get("/api/listening/lessons/"+unit+"/transcript")).andExpect(status().isOk()).andExpect(content().string(org.hamcrest.Matchers.not(org.hamcrest.Matchers.containsString("frend"))));
+    }
+    @Test void audioFlagsAreUserScopedAndRejectForeignSegments()throws Exception{
+        String token=login(),url="/api/listening/me/lessons/"+unit+"/flags";var in=json.createObjectNode().put("contentVersion",version()).put("cueId",word);mvc.perform(get(url)).andExpect(status().isUnauthorized());
+        for(int n=0;n<2;n++)mvc.perform(put(url).header("Authorization",token).contentType(MediaType.APPLICATION_JSON).content(in.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(1));
+        mvc.perform(get(url).header("Authorization",login())).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(0));in.put("cueId",id());mvc.perform(put(url).header("Authorization",token).contentType(MediaType.APPLICATION_JSON).content(in.toString())).andExpect(status().isNotFound());in.put("cueId",word);
+        mvc.perform(delete(url).header("Authorization",token).contentType(MediaType.APPLICATION_JSON).content(in.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(0));
+    }
+
+    @Test void hintIsOneWordNoReferenceAndValidatesContentVersionMembership()throws Exception{String v=version();var request=json.createObjectNode().put("contentVersion",v).put("answer","My wrong");String url=segmentPath()+"/hint";var hint=body(mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isOk()).andReturn());assertThat(hint.path("position").asInt()).isEqualTo(1);assertThat(hint.path("nextWord").asText()).isEqualTo("friend");assertThat(hint.toString()).doesNotContain("referenceText","translation","words","My friend is here");request.put("answer","My friend is here.");mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.nextWord").doesNotExist());request.put("contentVersion","0".repeat(64));mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isConflict());request.put("contentVersion",v);mvc.perform(post("/api/listening/lessons/"+otherUnit+"/segments/"+word+"/hint").contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isNotFound());}
+
 }

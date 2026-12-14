@@ -17,10 +17,14 @@ import com.github.f4b6a3.ulid.UlidCreator;
 @RestController
 public class GrammarMcqController {
     public enum Trap {WORD_FAMILY,SV_AGREEMENT,TENSE_VOICE,PRONOUN_CASE,DETERMINER,PREPOSITION,CONJ_VS_PREP,RELATIVE_CLAUSE}
-    public record Input(String id,@Min(0) long revision,@NotBlank @jakarta.validation.constraints.Pattern(regexp="[0-7][0-9A-HJKMNP-TV-Z]{25}") String patternId,@NotBlank @jakarta.validation.constraints.Pattern(regexp="[0-7][0-9A-HJKMNP-TV-Z]{25}") String exampleId,
+    public record Input(String id,@Min(0) long revision,@NotBlank @jakarta.validation.constraints.Pattern(regexp="[0-7][0-9A-HJKMNP-TV-Z]{25}") String patternId,@jakarta.validation.constraints.Pattern(regexp="[0-7][0-9A-HJKMNP-TV-Z]{25}") String exampleId,
         @Min(0) int blankStart,@Min(1) int blankEnd,@NotNull @Size(min=4,max=4) List<@NotBlank @Size(max=150) String> options,
         @Min(0) @Max(3) int correctIndex,@NotNull @Size(min=4,max=4) List<@NotBlank @Size(max=1000) String> explanations,
-        @NotNull Trap trap,boolean published,boolean reviewed) {}
+        @NotNull Trap trap,boolean published,boolean reviewed,String exerciseId,String sourceKey) {
+        public Input(String id,long revision,String patternId,String exampleId,int blankStart,int blankEnd,List<String> options,int correctIndex,List<String> explanations,Trap trap,boolean published,boolean reviewed) {
+            this(id,revision,patternId,exampleId,blankStart,blankEnd,options,correctIndex,explanations,trap,published,reviewed,null,null);
+        }
+    }
     public record Option(int index,String text) {}
     public record Question(String id,String patternId,long revision,String before,String after,List<Option> options,Trap trap) {}
     public record Check(@Min(0) long revision,@Min(0) @Max(3) int selectedIndex) {}
@@ -38,11 +42,15 @@ public class GrammarMcqController {
         return db.sql("SELECT example_en FROM grammar.examples WHERE id=:id AND pattern_id=:pattern").param("id",example).param("pattern",pattern)
             .query(String.class).optional().orElseThrow(() -> error(404,"Ví dụ không thuộc mẫu ngữ pháp."));
     }
-    private boolean current(Stored row) {return source(row.patternId(),row.exampleId()).equals(row.sourceSentence());}
+    private boolean current(Stored row) {
+        if(row.exampleId()!=null) return source(row.patternId(),row.exampleId()).equals(row.sourceSentence());
+        return db.sql("SELECT count(*) FROM grammar.mcq_questions q JOIN grammar.exercises e ON e.id=q.exercise_id AND e.pattern_id=q.pattern_id WHERE q.id=:id AND q.source_sentence=e.sentence_en")
+            .param("id",row.id()).query(Long.class).single()==1;
+    }
     @GetMapping("/api/grammar/patterns/{pattern}/mcq")
     public List<Question> list(@PathVariable String pattern) {
         if(db.sql("SELECT count(*) FROM grammar.patterns WHERE id=:id").param("id",pattern).query(Long.class).single()==0)throw error(404,"Không tìm thấy mẫu.");
-        return db.sql("SELECT q.id,q.pattern_id,q.example_id,q.source_sentence,q.document,q.revision,q.published FROM grammar.mcq_questions q JOIN grammar.examples e ON e.id=q.example_id AND e.pattern_id=q.pattern_id WHERE q.pattern_id=:pattern AND q.published=true AND q.source_sentence=e.example_en ORDER BY q.id LIMIT 200")
+        return db.sql("SELECT q.id,q.pattern_id,q.example_id,q.source_sentence,q.document,q.revision,q.published FROM grammar.mcq_questions q LEFT JOIN grammar.examples e ON e.id=q.example_id AND e.pattern_id=q.pattern_id LEFT JOIN grammar.exercises x ON x.id=q.exercise_id AND x.pattern_id=q.pattern_id WHERE q.pattern_id=:pattern AND q.published=true AND (q.source_sentence=e.example_en OR q.source_sentence=x.sentence_en) ORDER BY q.id LIMIT 200")
             .param("pattern",pattern).query(Stored.class).list().stream().map(row -> {var d=data(row);return new Question(row.id(),row.patternId(),row.revision(),row.sourceSentence().substring(0,d.blankStart()),row.sourceSentence().substring(d.blankEnd()),java.util.stream.IntStream.range(0,4).mapToObj(i -> new Option(i,d.options().get(i))).toList(),d.trap());}).toList();
     }
     @PostMapping("/api/grammar/mcq/{id}/check")
@@ -83,8 +91,10 @@ public class GrammarMcqController {
     }
     @PostMapping("/api/admin/grammar/mcq/validate")
     public Map<String,Object> validate(@Valid @RequestBody Input input) {validateInput(input);return Map.of("valid",true,"linguisticUniqueness","requires_human_review");}
-    private String validateInput(Input input) {
-        String sentence=source(input.patternId(),input.exampleId());
+    String validateInput(Input input) {
+        if((input.exampleId()==null)==(input.exerciseId()==null))throw error(400,"Choose exactly one exampleId or exerciseId.");
+        String sentence=input.exampleId()!=null?source(input.patternId(),input.exampleId()):db.sql("SELECT sentence_en FROM grammar.exercises WHERE id=:id AND pattern_id=:pattern")
+            .param("id",input.exerciseId()).param("pattern",input.patternId()).query(String.class).optional().orElseThrow(()->error(404,"Exercise does not belong to pattern."));
         if(input.blankStart()>=input.blankEnd() || input.blankEnd()>sentence.length())throw error(400,"Vị trí chỗ trống không hợp lệ.");
         if((input.blankStart()>0 && Character.isLetterOrDigit(sentence.charAt(input.blankStart()-1))) || (input.blankEnd()<sentence.length() && Character.isLetterOrDigit(sentence.charAt(input.blankEnd()))))throw error(400,"Chỗ trống phải bao trọn từ hoặc cụm từ.");
         if(input.id()!=null && !input.id().matches("[0-7][0-9A-HJKMNP-TV-Z]{25}"))throw error(400,"ID không hợp lệ.");
@@ -96,6 +106,7 @@ public class GrammarMcqController {
     }
     @PostMapping("/api/admin/grammar/mcq") @Transactional
     public Stored save(@Valid @RequestBody Input input,@AuthenticationPrincipal Jwt jwt) {
+        if(input.exerciseId()!=null || input.sourceKey()!=null)throw error(400,"Use Studio pack import for exercise-backed content.");
         String sentence=validateInput(input);String document;
         try {document=json.writeValueAsString(input);}catch(Exception e) {throw error(400,"Nội dung không hợp lệ.");}
         String id=input.id();
@@ -104,7 +115,7 @@ public class GrammarMcqController {
             db.sql("INSERT INTO grammar.mcq_questions(id,pattern_id,example_id,source_sentence,document,published,reviewer_id) VALUES(:id,:pattern,:example,:source,:document,:published,:reviewer)")
                 .param("id",id).param("pattern",input.patternId()).param("example",input.exampleId()).param("source",sentence).param("document",document).param("published",input.published()).param("reviewer",jwt.getSubject()).update();
         } else {
-            if(db.sql("UPDATE grammar.mcq_questions SET pattern_id=:pattern,example_id=:example,source_sentence=:source,document=:document,published=:published,reviewer_id=:reviewer,revision=revision+1,updated_at=now() WHERE id=:id AND revision=:revision")
+            if(db.sql("UPDATE grammar.mcq_questions SET pattern_id=:pattern,example_id=:example,source_sentence=:source,document=:document,published=:published,reviewer_id=:reviewer,origin='manual',pack_validated=false,revision=revision+1,updated_at=now() WHERE id=:id AND revision=:revision")
                 .param("id",id).param("pattern",input.patternId()).param("example",input.exampleId()).param("source",sentence).param("document",document).param("published",input.published()).param("reviewer",jwt.getSubject()).param("revision",input.revision()).update()!=1)throw error(409,"Câu hỏi đã thay đổi hoặc bị xóa.");
         }
         return find(id);

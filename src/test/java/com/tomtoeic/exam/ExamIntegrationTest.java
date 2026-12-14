@@ -105,14 +105,42 @@ class ExamIntegrationTest {
         var in=input(0);answer(in,question,"D",false);send("PUT",base+"/answers",user,in).andExpect(status().isBadRequest());in=input(0);answer(in,question,"A",false);answer(in,question,"A",false);send("PUT",base+"/answers",user,in).andExpect(status().isBadRequest());
         in=input(0);answer(in,AssessmentJson.id(),"A",false);send("PUT",base+"/answers",user,in).andExpect(status().isBadRequest());in=input(0).put("expectedRevision",0.5);send("PUT",base+"/answers",user,in).andExpect(status().isBadRequest());assertThat(count("exam.answers")).isZero();
     }
-    @Test void fullTestRequiresExactTwoHundredQuestionDistributionAndReviewedMedia() {
+    @Test void fullTestRequiresExactTwoHundredQuestionDistributionAndReviewedMedia() throws Exception {
         var full=fixture("qa-full").put("testType","FULL_TEST").put("durationMinutes",120);var groups=(ArrayNode)full.path("groups");groups.removeAll();int number=0;int[] counts={0,6,25,39,30,30,16,54};
         for(int part=1;part<=7;part++) {int perGroup=part==3||part==4||part==7?3:part==6?4:1;for(int position=0;position<counts[part]/perGroup;position++) {
             var g=groups.addObject().put("sourceKey","part_"+part+"_"+position).put("part",part).put("position",position).put("audioUrl","https://example.com/audio.mp3").put("imageUrl","https://example.com/image.png").put("passage","Synthetic passage");var qs=g.putArray("questions");
             for(int i=0;i<perGroup;i++) {var q=qs.addObject().put("questionNumber",++number).put("skillTag","part_"+part).put("prompt","Test-only question").put("correctKey","A").put("explanationVi","Test-only explanation");var options=q.putArray("options");for(String k:part==2?List.of("A","B","C"):List.of("A","B","C","D")) options.addObject().put("key",k).put("text",k);}
         }}assertThat(number).isEqualTo(200);assertThat(store.normalize(full).path("published").asBoolean()).isTrue();
+        store.create(full);var active=start("qa-full");assertThat(active.toString()).doesNotContain("correctKey","explanationVi","transcript");var completed=input(0);
+        for(var g:active.path("groups"))for(var item:g.path("questions"))answer(completed,item.path("id").asText(),"A",false);
+        send("POST","/api/exams/attempts/"+active.path("id").asText()+"/submit",user,completed).andExpect(status().isOk()).andExpect(jsonPath("$.correctCount").value(200)).andExpect(jsonPath("$.estimatedTotal").value(990));
+
         var reordered=full.deepCopy();((ObjectNode)reordered.path("groups").get(0).path("questions").get(0)).put("questionNumber",7);((ObjectNode)reordered.path("groups").get(6).path("questions").get(0)).put("questionNumber",1);assertThatThrownBy(()->store.normalize(reordered)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
         full.put("durationMinutes",119);assertThatThrownBy(()->store.normalize(full)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);full.put("durationMinutes",120).put("mediaReviewed",false);assertThatThrownBy(()->store.normalize(full)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
+    }
+
+    @Test void catalogResumeIsOwnerScopedVersionAwareAndReadOnlyOnExpiry() throws Exception {
+        var created=store.create(fixture("qa-resume"));
+        send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].attemptCount").value(0)).andExpect(jsonPath("$.items[0].latestAttempt").doesNotExist());
+        var active=start("qa-resume");String id=active.path("id").asText();
+        send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(header().string("Cache-Control",org.hamcrest.Matchers.containsString("no-store"))).andExpect(jsonPath("$.items[0].attemptCount").value(1)).andExpect(jsonPath("$.items[0].latestAttempt.id").value(id)).andExpect(jsonPath("$.items[0].latestAttempt.status").value("IN_PROGRESS")).andExpect(jsonPath("$.items[0].latestAttempt.contentChanged").value(false));
+        send("GET","/api/exams",other,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].attemptCount").value(0)).andExpect(jsonPath("$.items[0].latestAttempt").doesNotExist());
+        var edited=fixture("qa-resume").put("expectedVersion",0).put("title","Changed title");store.update(created.path("id").asText(),edited);
+        var catalog=body(send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].latestAttempt.contentChanged").value(true)).andReturn());
+        assertThat(catalog.toString()).doesNotContain("correctKey","transcript","explanationVi","answers","Private test");
+        now=now.plusSeconds(301);send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].latestAttempt.status").value("EXPIRED"));
+        assertThat(db.sql("SELECT status FROM exam.attempts WHERE id=:id").param("id",id).query(String.class).single()).isEqualTo("IN_PROGRESS");
+        send("POST","/api/exams/attempts/"+id+"/submit",user,input(0)).andExpect(status().isOk());
+        send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].latestAttempt.status").value("SUBMITTED"));
+    }
+
+    @Test void originalPilotImportsOnlyAsUnpublishedDraftWithStableIdsAndRollback() throws Exception {
+        var draft=(ObjectNode)json.readTree(java.nio.file.Path.of("content/exams/toeic-full-test-01/exam.draft.json").toFile());draft.put("slug","qa-original-pilot");
+        assertThat(draft.path("published").asBoolean()).isFalse();assertThat(draft.path("mediaReviewed").asBoolean()).isFalse();
+        var first=store.imports(draft);assertThat(first.path("outcome").asText()).isEqualTo("inserted");assertThat(store.imports(draft).path("outcome").asText()).isEqualTo("unchanged");
+        assertThat(count("exam.questions")).isEqualTo(200);send("GET","/api/exams",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.items.length()").value(0));
+        var invalid=draft.deepCopy().put("expectedVersion",0);((ObjectNode)invalid.path("groups").get(0).path("questions").get(0)).put("correctKey","Z");assertThatThrownBy(()->store.imports(invalid)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);assertThat(count("exam.questions")).isEqualTo(200);
+        var attemptPublish=draft.deepCopy().put("published",true);assertThatThrownBy(()->store.normalize(attemptPublish)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
     }
 
 }

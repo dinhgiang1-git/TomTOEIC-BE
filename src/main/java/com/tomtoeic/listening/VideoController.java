@@ -25,6 +25,7 @@ public class VideoController {
         var result=content.check(video,cue,input);if(result.correct()) rewards.verifiedCorrect(jwt==null?null:jwt.getSubject(),LeaderboardModels.Kind.VIDEO,cue);
         events.record(EventInput.graded(jwt==null?null:jwt.getSubject(),Type.LISTENING_CHECK,Domain.LISTENING,cue,"video_dictation",result.correct(),input.durationMs(),Map.of("mode","dictation","videoId",video)));return result;
     }
+    @GetMapping("/me/videos/progress") public Map<String,Object> batch(@RequestParam(required=false)String ids,@AuthenticationPrincipal Jwt jwt){return Map.of("items",progress.batch(jwt.getSubject(),ids));}
     @GetMapping("/me/videos/{video}/progress") public VideoModels.Progress get(@PathVariable String video,@AuthenticationPrincipal Jwt jwt) {return progress.get(jwt.getSubject(),video);}
     @PutMapping("/me/videos/{video}/progress") public VideoModels.Progress put(@PathVariable String video,@AuthenticationPrincipal Jwt jwt,@Valid @RequestBody VideoModels.Input input) {return progress.put(jwt.getSubject(),video,input);}
 }

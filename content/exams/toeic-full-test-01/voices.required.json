@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "examSlug": "toeic-full-test-01",
+  "voices": {
+    "p1_01_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p1_01",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p1_02_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p1_02",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p1_03_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p1_03",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p1_04_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p1_04",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p1_05_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p1_05",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p1_06_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p1_06",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_01_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_01",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_01_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_01",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_02_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_02",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_02_4b1b22952559": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_02",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_03_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_03",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_03_2846d26485c6": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_03",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_04_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_04",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_04_ac60d60ee504": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_04",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_05_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_05",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_05_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_05",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_06_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_06",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_06_4b1b22952559": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_06",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_07_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_07",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_07_2846d26485c6": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_07",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_08_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_08",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_08_ac60d60ee504": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_08",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_09_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_09",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_09_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_09",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_10_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_10",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_10_4b1b22952559": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_10",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_11_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_11",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_11_2846d26485c6": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_11",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_12_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_12",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_12_ac60d60ee504": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_12",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_13_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_13",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_13_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_13",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_14_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_14",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_14_4b1b22952559": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_14",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_15_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_15",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_15_2846d26485c6": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_15",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_16_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_16",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_16_ac60d60ee504": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_16",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_17_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_17",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_17_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_17",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_18_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_18",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_18_4b1b22952559": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_18",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_19_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_19",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_19_2846d26485c6": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_19",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_20_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_20",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_20_ac60d60ee504": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_20",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_21_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_21",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_21_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_21",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_22_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_22",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p2_22_4b1b22952559": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_22",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_23_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_23",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p2_23_2846d26485c6": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_23",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_24_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_24",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p2_24_ac60d60ee504": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_24",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_25_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p2_25",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p2_25_bd2c5057b6df": {
+      "speaker": "responder",
+      "groupSourceKey": "p2_25",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_01_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_01",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_01_9746066e20e1": {
+      "speaker": "Lena",
+      "groupSourceKey": "p3_01",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_01_174b60c35d71": {
+      "speaker": "Omar",
+      "groupSourceKey": "p3_01",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_02_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_02",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_02_3aaeb51a42ec": {
+      "speaker": "Receptionist",
+      "groupSourceKey": "p3_02",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_02_2b9904175381": {
+      "speaker": "Trainer",
+      "groupSourceKey": "p3_02",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_03_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_03",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_03_cb7faacb290a": {
+      "speaker": "Nia",
+      "groupSourceKey": "p3_03",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_03_0ea19d15e282": {
+      "speaker": "Ben",
+      "groupSourceKey": "p3_03",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_03_2ed87fc055ef": {
+      "speaker": "Sara",
+      "groupSourceKey": "p3_03",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_04_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_04",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_04_1cd404b883d6": {
+      "speaker": "Guest",
+      "groupSourceKey": "p3_04",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_04_50b0844716e9": {
+      "speaker": "Clerk",
+      "groupSourceKey": "p3_04",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_05_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_05",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_05_c0c9e2d3728a": {
+      "speaker": "Manager",
+      "groupSourceKey": "p3_05",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_05_bfaeedec27c7": {
+      "speaker": "Employee",
+      "groupSourceKey": "p3_05",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_06_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_06",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_06_bb55c940ad00": {
+      "speaker": "Coordinator",
+      "groupSourceKey": "p3_06",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_06_7e343cb51142": {
+      "speaker": "Assistant",
+      "groupSourceKey": "p3_06",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_07_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_07",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_07_252b1ba6713b": {
+      "speaker": "Buyer",
+      "groupSourceKey": "p3_07",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_07_79f5cef00923": {
+      "speaker": "Designer",
+      "groupSourceKey": "p3_07",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_08_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_08",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_08_818b482215a3": {
+      "speaker": "Supervisor",
+      "groupSourceKey": "p3_08",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_08_468b4483f490": {
+      "speaker": "Driver",
+      "groupSourceKey": "p3_08",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_09_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_09",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_09_fb06a827b214": {
+      "speaker": "Editor",
+      "groupSourceKey": "p3_09",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_09_33fcdf9c9c68": {
+      "speaker": "Photographer",
+      "groupSourceKey": "p3_09",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_10_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_10",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_10_69d200148eb4": {
+      "speaker": "Customer",
+      "groupSourceKey": "p3_10",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p3_10_a1417f820366": {
+      "speaker": "Agent",
+      "groupSourceKey": "p3_10",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_11_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_11",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_11_f3f813efc881": {
+      "speaker": "Coordinator",
+      "groupSourceKey": "p3_11",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p3_11_273ea1c3dc55": {
+      "speaker": "Assistant",
+      "groupSourceKey": "p3_11",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_12_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_12",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_12_da3fe867eb08": {
+      "speaker": "Analyst",
+      "groupSourceKey": "p3_12",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p3_12_dbee685315ad": {
+      "speaker": "Technician",
+      "groupSourceKey": "p3_12",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_13_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p3_13",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_13_66fd746122ed": {
+      "speaker": "Chef",
+      "groupSourceKey": "p3_13",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p3_13_c2b39671abc5": {
+      "speaker": "Host",
+      "groupSourceKey": "p3_13",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_01_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_01",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p4_01_a8bfccee7ccf": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_01",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_02_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_02",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_02_daba53a457ff": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_02",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p4_03_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_03",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p4_03_8b4f8abf8f84": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_03",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p4_04_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_04",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p4_04_6664296a454a": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_04",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p4_05_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_05",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p4_05_a8bfccee7ccf": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_05",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_06_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_06",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_06_daba53a457ff": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_06",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p4_07_f0a8f2775bec": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_07",
+      "locale": "en-AU",
+      "voice": null
+    },
+    "p4_07_8b4f8abf8f84": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_07",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p4_08_2fd775f21d9c": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_08",
+      "locale": "en-CA",
+      "voice": null
+    },
+    "p4_08_6664296a454a": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_08",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p4_09_dc8fb6250b72": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_09",
+      "locale": "en-US",
+      "voice": null
+    },
+    "p4_09_a8bfccee7ccf": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_09",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_10_1be5368b24fc": {
+      "speaker": "narrator",
+      "groupSourceKey": "p4_10",
+      "locale": "en-GB",
+      "voice": null
+    },
+    "p4_10_daba53a457ff": {
+      "speaker": "speaker",
+      "groupSourceKey": "p4_10",
+      "locale": "en-AU",
+      "voice": null
+    }
+  }
+}

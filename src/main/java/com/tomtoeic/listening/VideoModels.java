@@ -8,7 +8,7 @@ import java.util.List;
 public final class VideoModels {
     private VideoModels() {}
     public record Row(String id,String metadata,String contentVersion) {}
-    public record Cue(String id,int position,int startMs,int endMs,String textEn,String textVi) {}
+    public record Cue(String id,int position,int startMs,int endMs,String textEn,String textVi,String wordsJson) {}
     public record Content(Row row,ObjectNode metadata,List<Cue> cues) {}
     public record Input(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion,
         @NotNull @Min(0) Long expectedRevision,

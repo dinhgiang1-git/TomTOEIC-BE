@@ -59,22 +59,22 @@ public class ExamService {
     public ObjectNode catalog(String user) {
         boolean canAccessPremium=entitlements.of(user).canAccessPremiumExams();
         var out=json.object();var items=out.putArray("items");
-        record CatalogRow(String id,String slug,String title,String testType,int durationMinutes,boolean isPremium,String contentVersion,long questionCount,Integer bestScore) {}
+        record CatalogRow(String id,String slug,String title,String testType,int durationMinutes,boolean isPremium,String contentVersion,long questionCount,Integer bestScore,long attemptCount) {}
         var rows=db.sql("""
             SELECT t.id,t.slug,t.title,t.test_type,t.duration_minutes,t.is_premium,t.content_version,
                    COUNT(DISTINCT q.id) AS question_count,
-                   MAX(a.total_score) AS best_score
+                   MAX(CASE WHEN a.status='SUBMITTED' THEN a.total_score ELSE NULL END) AS best_score,COUNT(DISTINCT a.id) AS attempt_count
             FROM exam.tests t
             LEFT JOIN exam.question_groups g ON g.test_id=t.id AND g.content_version=t.content_version
             LEFT JOIN exam.questions q ON q.group_id=g.id
-            LEFT JOIN exam.attempts a ON a.test_id=t.id AND a.user_id=:user AND a.status='SUBMITTED'
+            LEFT JOIN exam.attempts a ON a.test_id=t.id AND a.user_id=:user
             WHERE t.published=true AND t.archived_at IS NULL
             GROUP BY t.id,t.slug,t.title,t.test_type,t.duration_minutes,t.is_premium,t.content_version,t.created_at
             ORDER BY t.created_at DESC,t.id DESC
             """).param("user",user).query((rs,i) -> new CatalogRow(
                 rs.getString("id"),rs.getString("slug"),rs.getString("title"),rs.getString("test_type"),
                 rs.getInt("duration_minutes"),rs.getBoolean("is_premium"),rs.getString("content_version"),
-                rs.getLong("question_count"),rs.getObject("best_score",Integer.class)
+                rs.getLong("question_count"),rs.getObject("best_score",Integer.class),rs.getLong("attempt_count")
             )).list();
         Map<String,Set<Integer>> partsByTest=new HashMap<>();
         if(!rows.isEmpty()) {
@@ -89,11 +89,16 @@ public class ExamService {
                 return null;
             }).list();
         }
+        // One thin owner-scoped window query for latest attempt metadata, never per-card HTTP or answer content.
+        Map<String,ObjectNode> latest=new HashMap<>();String attemptVersion=postgres?"a.content_snapshot->>'contentVersion'":"a.content_snapshot";
+        if(!rows.isEmpty())db.sql("SELECT * FROM (SELECT a.id,a.test_id,a.status,a.started_at,a.expires_at,"+attemptVersion+" AS attempt_version,row_number() OVER(PARTITION BY a.test_id ORDER BY a.started_at DESC,a.id DESC) AS order_rank FROM exam.attempts a JOIN exam.tests t ON t.id=a.test_id WHERE a.user_id=:user AND t.published=true AND t.archived_at IS NULL) x WHERE order_rank=1")
+            .param("user",user).query((rs,i)->{String version=rs.getString("attempt_version");if(!postgres)version=json.parse(version).path("contentVersion").asText();var expires=rs.getObject("expires_at",OffsetDateTime.class);String status=rs.getString("status");if(status.equals("IN_PROGRESS")&&!clock.instant().isBefore(expires.toInstant()))status="EXPIRED";latest.put(rs.getString("test_id"),json.object().put("id",rs.getString("id")).put("status",status).put("contentVersion",version).put("startedAt",rs.getObject("started_at",OffsetDateTime.class).toString()).put("expiresAt",expires.toString()));return true;}).list();
         for(var r:rows) {
             var item=items.addObject()
                 .put("id",r.id()).put("slug",r.slug()).put("title",r.title()).put("testType",r.testType())
                 .put("durationMinutes",r.durationMinutes()).put("isPremium",r.isPremium()).put("contentVersion",r.contentVersion())
-                .put("questionCount",(int)r.questionCount()).put("locked",r.isPremium() && !canAccessPremium);
+                .put("questionCount",(int)r.questionCount()).put("locked",r.isPremium() && !canAccessPremium).put("attemptCount",r.attemptCount());
+            if(latest.containsKey(r.id())){var checkpoint=latest.get(r.id());checkpoint.put("contentChanged",!checkpoint.path("contentVersion").asText().equals(r.contentVersion()));item.set("latestAttempt",checkpoint);}
             var p=item.putArray("parts");
             partsByTest.getOrDefault(r.id(),Set.of()).forEach(p::add);
             if(r.bestScore()==null) item.putNull("bestEstimatedTotal");else item.put("bestEstimatedTotal",r.bestScore());

@@ -16,6 +16,16 @@ public class VideoProgressService {
         .param("u",user).param("v",video).query(Stored.class).optional();}
     private Progress response(Content c,Stored s) {return new Progress(c.row().id(),s.contentVersion(),s.revision(),s.positionMs(),s.cueId(),s.mode(),s.completed(),!c.row().contentVersion().equals(s.contentVersion()),s.updatedAt());}
     @Transactional(readOnly=true) public Progress get(String user,String video) {var c=content.content(video);return stored(user,video).map(s -> response(c,s)).orElseGet(() -> new Progress(video,c.row().contentVersion(),0,0,null,"listen",false,false,null));}
+    @Transactional(readOnly=true) public List<Progress> batch(String user,String ids){
+        if(ids==null||ids.isBlank())return List.of();if(ids.length()>1400)throw bad("At most 50 video IDs.");String[] raw=ids.split(",",-1);if(raw.length>50)throw bad("At most 50 video IDs.");LinkedHashSet<String> selected=new LinkedHashSet<>();for(String id:raw){if(!id.matches("[0-7][0-9A-HJKMNP-TV-Z]{25}"))throw bad("Invalid video ID.");selected.add(id);}
+        var rows=db.sql("""
+            SELECT p.video_id,p.content_version,p.revision,p.position_ms,p.cue_id,p.mode,p.completed,
+                   CASE WHEN p.content_version<>v.content_version THEN true ELSE false END AS content_changed,p.updated_at
+            FROM listening.video_progress p JOIN listening.videos v ON v.id=p.video_id
+            WHERE p.user_id=:user AND p.video_id IN (:ids)
+            """).param("user",user).param("ids",selected).query(Progress.class).list();
+        Map<String,Progress> byId=new HashMap<>();rows.forEach(row->byId.put(row.videoId(),row));return selected.stream().map(byId::get).filter(Objects::nonNull).toList();
+    }
     @Transactional public Progress put(String user,String video,Input input) {
         if(db.sql("SELECT id FROM auth.users WHERE id=:id AND deactivated_at IS NULL FOR UPDATE").param("id",user).query(String.class).optional().isEmpty()) throw missing();
         var c=content.content(video);VideoContentService.version(c,input.contentVersion());

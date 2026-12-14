@@ -12,14 +12,15 @@ import org.slf4j.LoggerFactory;
 @Component
 @ConditionalOnProperty(name="app.listening.video-import-file")
 public class VideoImportRunner implements ApplicationRunner {
-    private final VideoImporter importer;private final ObjectMapper json;private final ConfigurableApplicationContext context;private final String file;private final boolean exit;
+    private final VideoImporter importer;private final ObjectMapper json;private final ConfigurableApplicationContext context;private final String file;private final boolean exit;private final boolean replaceCatalog;
     public VideoImportRunner(VideoImporter importer,ObjectMapper json,ConfigurableApplicationContext context,
-        @Value("${app.listening.video-import-file}") String file,@Value("${app.listening.import-and-exit:false}") boolean exit) {
-        this.importer=importer;this.json=json;this.context=context;this.file=file;this.exit=exit;
+        @Value("${app.listening.video-import-file}") String file,@Value("${app.listening.import-and-exit:false}") boolean exit,
+        @Value("${app.listening.replace-catalog:false}") boolean replaceCatalog) {
+        this.importer=importer;this.json=json;this.context=context;this.file=file;this.exit=exit;this.replaceCatalog=replaceCatalog;
     }
     @Override public void run(ApplicationArguments args) throws Exception {
-        Path source=Path.of(file);if(Files.size(source)>10000000) throw new IllegalArgumentException("Bundle exceeds 10 MB");
-        int count=importer.importBundle(json.readTree(Files.readString(source)));
-        LoggerFactory.getLogger(getClass()).info("Imported {} curated listening videos",count);if(exit) context.close();
+        Path source=Path.of(file);
+        int count=importer.importBundle(VideoBundleFiles.read(source,json),replaceCatalog);
+        LoggerFactory.getLogger(getClass()).info("Imported {} curated listening videos (replaceCatalog={})",count,replaceCatalog);if(exit) context.close();
     }
 }

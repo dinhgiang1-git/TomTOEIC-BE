@@ -1,0 +1,1764 @@
+{
+  "schemaVersion": 1,
+  "examSlug": "toeic-full-test-01",
+  "status": "DRAFT_TEXT_AUTHORED_MEDIA_PENDING",
+  "independentReview": false,
+  "difficultyCalibrated": false,
+  "rights": {
+    "sourceUrl": null,
+    "rightsNote": "Original TomTOEIC project draft authored for this pilot; no licensed third-party test material supplied. Independent editorial, image, audio and rights review remain pending. Not affiliated with or endorsed by ETS."
+  },
+  "imageBriefs": [
+    {
+      "groupSourceKey": "p1_01",
+      "brief": "Ảnh gốc tại quầy cà phê: một phụ nữ đang đặt cốc lên khay có ba cốc khác. Không khăn bàn, cửa sổ đang lau hay va-li."
+    },
+    {
+      "groupSourceKey": "p1_02",
+      "brief": "Ảnh gốc ngoài trời: bốn xe đạp tựa vào lan can cạnh đường đi bộ. Không người, tàu, cầu, ô tô."
+    },
+    {
+      "groupSourceKey": "p1_03",
+      "brief": "Ảnh gốc kho: sáu thùng carton đóng kín xếp trên xe đẩy hai bánh; kệ sau vẫn có hàng. Không người, thang."
+    },
+    {
+      "groupSourceKey": "p1_04",
+      "brief": "Ảnh gốc văn phòng: hai người cùng nhìn bản vẽ mặt bằng trải trên bàn; một người chỉ bản vẽ. Không xe buýt, biển cửa, rèm."
+    },
+    {
+      "groupSourceKey": "p1_05",
+      "brief": "Ảnh gốc phòng họp trống: bàn tròn, sáu ghế quanh bàn, đèn đã lắp; không thảm cuộn, người, đĩa."
+    },
+    {
+      "groupSourceKey": "p1_06",
+      "brief": "Ảnh gốc sân trong: ba ghế dài quay mặt vào đài phun nước ở giữa. Cây đã trồng, không người, tàu hay cổng đang sửa."
+    },
+    {
+      "groupSourceKey": "p3_06",
+      "brief": "Original graphic: table headed CITY COURIER TODAY. Columns Service / Collection / Delivery by / Price. Swift / 10:30 a.m. / 12:30 p.m. / $18; Direct / 11:00 a.m. / 1:00 p.m. / $15; Economy / 12:00 noon / 4:00 p.m. / $8; Standard / 10:30 a.m. / 5:00 p.m. / $6. Fictional services; preserve exact labels and times. Pending creation."
+    },
+    {
+      "groupSourceKey": "p3_11",
+      "brief": "Original OLD printed program headed CUSTOMER CARE WORKSHOP — ORIGINAL PROGRAM. 8:30–9:00 Registration; 9:00–9:45 Guest talk; 9:45–10:15 Networking break; 10:15–11:00 Practical session; 11:00–11:15 Closing remarks. Do not replace labels with the revised Q&A. Spoken update replaces 9:45 break with Q&A and moves coffee until after closing, 11:15. Image pending."
+    },
+    {
+      "groupSourceKey": "p4_05",
+      "brief": "Original market map, north at top. Top centered INFORMATION DESK. Middle row three equal rectangles left to right: STALL 11 FLORIST | STALL 12 VACANT | STALL 13 BAKERY. Bottom row STALL 14 POTTERY | STALL 15 BOOKS. OAK STREET GATE arrow at bottom; PINE STREET EMERGENCY ACCESS lane on right, no stalls. Stall12 directly opposite information desk. Fictional map; image pending."
+    },
+    {
+      "groupSourceKey": "p4_08",
+      "brief": "Original route chart. Columns Route / Symbol / Stops. A / circle / Community kitchen, Riverside apartments; B / square / School, Sports hall; C / triangle / Clinic, Retirement center; D / star / Youth center, Museum. Draw visible symbols with text labels for accessibility. No geographic distance implied. Pending image creation."
+    }
+  ],
+  "audioScripts": [
+    {
+      "groupSourceKey": "p1_01",
+      "part": 1,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 1. Look at the picture marked number 1.",
+          "pauseAfterMs": 1500
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "A. A woman is folding a tablecloth.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "B. A woman is arranging cups on a tray.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "C. A woman is washing a window.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "D. A woman is carrying a suitcase.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p1_02",
+      "part": 1,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 2. Look at the picture marked number 2.",
+          "pauseAfterMs": 1500
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "A. Several bicycles are leaning against a railing.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "B. Some boats are passing under a bridge.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "C. A worker is painting a fence.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "D. Some cars are entering a garage.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p1_03",
+      "part": 1,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 3. Look at the picture marked number 3.",
+          "pauseAfterMs": 1500
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "A. The shelves are being emptied.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "B. A ladder has fallen onto the floor.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "C. The boxes are being opened.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "D. Cartons have been stacked on a handcart.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p1_04",
+      "part": 1,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 4. Look at the picture marked number 4.",
+          "pauseAfterMs": 1500
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "A. Two people are boarding a bus.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "B. A man is hanging a sign above a door.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "C. Two people are examining a floor plan.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "D. A woman is closing some curtains.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p1_05",
+      "part": 1,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 5. Look at the picture marked number 5.",
+          "pauseAfterMs": 1500
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "A. Chairs have been placed around a circular table.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "B. Some plates are being removed from a counter.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "C. A carpet is being rolled up.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "D. The lights are being installed in the ceiling.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p1_06",
+      "part": 1,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 6. Look at the picture marked number 6.",
+          "pauseAfterMs": 1500
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "A. A train is stopping beside a platform.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "B. Some trees are being planted in a row.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "C. A gate is being repaired.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "D. Benches face a fountain in a courtyard.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_01",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 7. Where should I leave these signed forms?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. The supplier signed them yesterday.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. In the blue tray by reception.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. We leave at five.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_02",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 8. Has the maintenance team fixed the elevator yet?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "A. Yes, it reopened this morning.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "B. The meeting is on the sixth floor.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "C. About six meters high.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_03",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 9. Who is leading the safety workshop on Friday?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "A. It will last two hours.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "B. Please keep the door closed.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "C. Our new warehouse supervisor.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_04",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 10. Could you help me move this display?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "A. I saw it in the catalog.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "B. Sure, let me put these files down.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "C. The store moves next month.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_05",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 11. Why was the afternoon delivery delayed?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. There was an accident on the highway.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. Next to the loading dock.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. Three cartons of paper.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_06",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 12. Would you prefer a window seat or an aisle seat?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "A. The train was on time.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "B. Please open the window.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "C. Whichever is farther from the engine.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_07",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 13. When do we have to renew the parking permits?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "A. Before the end of August.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "B. At the visitor entrance.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "C. I parked on the upper level.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_08",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 14. The printer keeps putting a line across every page.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "A. The queue is getting shorter.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "B. I can call the service technician.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "C. The paper costs less in bulk.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_09",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 15. Did you order lunch for the visitors?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. They visited last winter.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. The restaurant is upstairs.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. Maya said she would take care of it.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_10",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 16. How many badges do we need for the tour?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "A. One for each of the twelve guests.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "B. The guide is waiting outside.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "C. The building has four floors.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_11",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 17. Is this the latest version of the price list?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "A. The price includes delivery.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "B. No, use the file I sent this morning.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "C. It was listed under office supplies.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_12",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 18. Which room is available for our client call?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "A. About thirty minutes.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "B. The clients are in Singapore.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "C. Room B is empty until two.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_13",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 19. Shall I reserve a taxi for you?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. Yes, for six thirty, please.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. The reservation was canceled.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. You can drive on this road.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_14",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 20. Why not send the samples by courier?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "A. We sampled the soup already.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "B. Good idea; they have to arrive within an hour.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "C. The address is printed on the box.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_15",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 21. How often is the air filter replaced?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "A. It fits above the door.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "B. The replacement is in storage.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "C. Every three months.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_16",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 22. I thought the presentation started at ten.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "A. They moved it back half an hour.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "B. Yes, I like that presenter.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "C. The projector is expensive.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_17",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 23. Can customers return items without a receipt?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. The receipt is in my wallet.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. Only if they have the original packaging.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. They returned from a conference.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_18",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 24. Who should review the translated brochure?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "A. The brochure is free.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "B. There are three pages.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "C. Ask Elena; she speaks both languages.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_19",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 25. Would Thursday afternoon work for the inspection?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "A. I will be away all day Thursday.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "B. The inspectors work carefully.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "C. There are no afternoon trains.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_20",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 26. Where can I find the expense claim form?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "A. I claimed it last week.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "B. On the staff portal, under Finance.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "C. The train fare was reasonable.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_21",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 27. We are nearly out of envelopes.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. The letter arrived this morning.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. Nearly twenty people attended.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. I will add some to our supply order.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_22",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Number 28. Did the client approve the revised layout?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "A. She asked for one more change.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "B. It is on the top shelf.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-AU",
+          "text": "C. The office was renovated recently.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_23",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Number 29. How long will the software installation take?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "A. The installer is from our local branch.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "B. Around twenty minutes on this computer.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-CA",
+          "text": "C. Click the green icon.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_24",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Number 30. Should we ask the hotel to store our luggage?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "A. Our flight landed early.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "B. There are stairs near reception.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-US",
+          "text": "C. Good idea; check-in is not until three.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p2_25",
+      "part": 2,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Number 31. Is there enough space for another desk?",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "A. Not unless we move that cabinet.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "B. The desk was delivered yesterday.",
+          "pauseAfterMs": 1000
+        },
+        {
+          "speaker": "responder",
+          "locale": "en-GB",
+          "text": "C. A larger computer screen.",
+          "pauseAfterMs": 1000
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_01",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 32 through 34 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Lena",
+          "locale": "en-US",
+          "text": "Our paper supplier says the recycled stock will not arrive until Monday. Can we move the brochure printing to next week?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Omar",
+          "locale": "en-GB",
+          "text": "The trade fair starts on Saturday, so that is too late. Does the supplier have the regular stock?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Lena",
+          "locale": "en-US",
+          "text": "Yes, and it is ten percent cheaper. The design team approved the same paper for last year's flyers.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Omar",
+          "locale": "en-GB",
+          "text": "Then use that stock for this order. Please send me the revised estimate before you confirm it.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Lena",
+          "locale": "en-US",
+          "text": "I will have it in your inbox by eleven. We can keep the Friday collection time.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_02",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Questions 35 through 37 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Receptionist",
+          "locale": "en-GB",
+          "text": "Good morning. I am calling about your booking for the Cedar Room next Tuesday. Our projector there has failed, and a replacement will not arrive in time.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Trainer",
+          "locale": "en-AU",
+          "text": "We need a projector for the product training. Is another room available?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Receptionist",
+          "locale": "en-GB",
+          "text": "The Maple Room is free. It holds twenty people instead of thirty, but your booking is for eighteen.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Trainer",
+          "locale": "en-AU",
+          "text": "That should work. Could you keep the tables in a U-shape?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Receptionist",
+          "locale": "en-GB",
+          "text": "Of course. I will update the booking and email you a new confirmation. The room rate will stay the same.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_03",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Questions 38 through 40 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Nia",
+          "locale": "en-AU",
+          "text": "The customer survey closes tonight. We have eighty responses, but very few from people who shop in the evening.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Ben",
+          "locale": "en-CA",
+          "text": "Then the results may overrepresent our morning customers. I can put the survey code on receipts after five today.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Sara",
+          "locale": "en-US",
+          "text": "Could the checkout team mention it as well? We should not offer a discount, though; the survey budget has already been spent.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Ben",
+          "locale": "en-CA",
+          "text": "I will brief the team before the evening shift. Nia, can you check whether the code still works?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Nia",
+          "locale": "en-AU",
+          "text": "I tested it just now. It goes straight to the survey, with no login required.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_04",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Questions 41 through 43 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Guest",
+          "locale": "en-CA",
+          "text": "My flight leaves at eleven tomorrow morning. Does your airport shuttle run at eight?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Clerk",
+          "locale": "en-US",
+          "text": "Yes, but that departure is fully booked. There are seats at seven thirty and eight thirty.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Guest",
+          "locale": "en-CA",
+          "text": "The airline advises arriving two hours before departure. How long is the drive?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Clerk",
+          "locale": "en-US",
+          "text": "Usually forty minutes, but roadworks may add twenty. I would choose the earlier shuttle.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Guest",
+          "locale": "en-CA",
+          "text": "Please book me on the seven thirty service. Can I get breakfast before then?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Clerk",
+          "locale": "en-US",
+          "text": "The dining room opens at seven, or we can prepare a breakfast box at reception from six thirty.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_05",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 44 through 46 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Manager",
+          "locale": "en-US",
+          "text": "I saw your request for a new office chair. Is the current one damaged?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Employee",
+          "locale": "en-GB",
+          "text": "No, the chair itself is fine, but I cannot adjust it low enough for this desk. My feet do not rest comfortably on the floor.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Manager",
+          "locale": "en-US",
+          "text": "Before we buy anything, let us ask Workplace Services to check your setup. They may be able to fit a shorter cylinder or provide a footrest.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Employee",
+          "locale": "en-GB",
+          "text": "That sounds sensible. I am free after my client call at two.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Manager",
+          "locale": "en-US",
+          "text": "I will ask them to visit at two thirty. Please keep the chair here until they have inspected it.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_06",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Questions 47 through 49 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Coordinator",
+          "locale": "en-GB",
+          "text": "We need to choose a courier service for the signed contract. It is ten o'clock now, and the client needs the envelope by one.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Assistant",
+          "locale": "en-AU",
+          "text": "The service board lists four options. The standard service is too slow, and the economy service does not collect until noon.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Coordinator",
+          "locale": "en-GB",
+          "text": "Use the service that collects at ten thirty and delivers by twelve thirty. I do not want to risk the one o'clock deadline.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Assistant",
+          "locale": "en-AU",
+          "text": "That is listed at eighteen dollars. I will book it now and put the client's mobile number on the label.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_07",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Questions 50 through 52 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Buyer",
+          "locale": "en-AU",
+          "text": "The prototype desk lamp looks good, but the switch is hard to reach when I am sitting down.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Designer",
+          "locale": "en-CA",
+          "text": "We placed it behind the base to keep the front clean. Would moving it to the side solve that?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Buyer",
+          "locale": "en-AU",
+          "text": "Yes, as long as it works equally well for left-handed users. Could you make a sample with a switch on each side?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Designer",
+          "locale": "en-CA",
+          "text": "We can, although it may raise the production cost. I will ask our engineer for a price comparison.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Buyer",
+          "locale": "en-AU",
+          "text": "Please do. We need to decide before the design is frozen next Wednesday.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_08",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Questions 53 through 55 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Supervisor",
+          "locale": "en-CA",
+          "text": "The north entrance will be closed for repairs tomorrow. Delivery drivers must use the east gate.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Driver",
+          "locale": "en-US",
+          "text": "Is that the gate beside the staff parking area? My truck needs quite a wide turning space.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Supervisor",
+          "locale": "en-CA",
+          "text": "No, that is the west gate. The east gate is opposite the fuel station and opens directly onto the loading yard.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Driver",
+          "locale": "en-US",
+          "text": "Understood. I normally arrive at six. Will someone be there?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Supervisor",
+          "locale": "en-CA",
+          "text": "Security will open it from five thirty. Please call the number on your delivery sheet if you have any trouble.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_09",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 56 through 58 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Editor",
+          "locale": "en-US",
+          "text": "We still need a photograph for the front page of the staff newsletter. The team portrait from the picnic is too dark.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Photographer",
+          "locale": "en-GB",
+          "text": "I can take a new one, but several people are working remotely today.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Editor",
+          "locale": "en-US",
+          "text": "Then let us use the volunteer garden project instead. Do you have a picture showing the new planters?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Photographer",
+          "locale": "en-GB",
+          "text": "Yes. Everyone in that image has already signed a release. I will crop out the parked van and send a high-resolution copy.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Editor",
+          "locale": "en-US",
+          "text": "Great. Please include a short caption naming the project, but do not list individual staff members.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_10",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Questions 59 through 61 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Customer",
+          "locale": "en-GB",
+          "text": "I received the modular shelves, but the small connectors were missing. Can you send them separately?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Agent",
+          "locale": "en-AU",
+          "text": "Certainly. I can see your order here. How many sections did you receive?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Customer",
+          "locale": "en-GB",
+          "text": "Four, and each needs two connectors. The instruction sheet shows where they go.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Agent",
+          "locale": "en-AU",
+          "text": "I will send eight connectors by express post today, at no charge. You should receive them tomorrow.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Customer",
+          "locale": "en-GB",
+          "text": "Thank you. Do I need to return any packaging?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Agent",
+          "locale": "en-AU",
+          "text": "No. Please keep the boxes until the shelves are fully assembled, just in case.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_11",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Questions 62 through 64 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Coordinator",
+          "locale": "en-AU",
+          "text": "The workshop speaker has agreed to stay for questions after her talk. We need to move the networking break.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Assistant",
+          "locale": "en-CA",
+          "text": "The printed schedule has the talk at nine, the break at nine forty-five, and the practical session at ten fifteen.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Coordinator",
+          "locale": "en-AU",
+          "text": "Keep the talk at nine and the practical session where it is. Change the slot immediately after the talk to questions and answers.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Assistant",
+          "locale": "en-CA",
+          "text": "Then the coffee break can run from eleven fifteen, after the closing remarks. I will put an updated schedule at the door.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Coordinator",
+          "locale": "en-AU",
+          "text": "Good. Tell the catering team to bring the coffee at eleven fifteen rather than nine forty-five.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_12",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Questions 65 through 67 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Analyst",
+          "locale": "en-CA",
+          "text": "The inventory report lists twenty returned tablets, but the inspection log records only eighteen.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Technician",
+          "locale": "en-US",
+          "text": "Two arrived after yesterday's cutoff. They are still sealed in the intake area, so I have not assessed them yet.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Analyst",
+          "locale": "en-CA",
+          "text": "That explains it. Please keep them separate from the units already cleared for resale.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Technician",
+          "locale": "en-US",
+          "text": "I have attached orange labels. The cleared units have green ones.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Analyst",
+          "locale": "en-CA",
+          "text": "Once you have tested the two late arrivals, update the log and let Finance know whether they can be resold.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Technician",
+          "locale": "en-US",
+          "text": "I can finish the tests before lunch.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p3_13",
+      "part": 3,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 68 through 70 refer to the following conversation.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "Chef",
+          "locale": "en-US",
+          "text": "The lunch reservation for Weston Design has increased from twelve people to sixteen. Can the private room handle that?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Host",
+          "locale": "en-GB",
+          "text": "It seats eighteen comfortably, so space is not a problem. But we only have twelve vegetarian meals on the advance order.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Chef",
+          "locale": "en-US",
+          "text": "Call their organizer and check the choices for the four additional guests. I can prepare extra meals if I know by ten thirty.",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Host",
+          "locale": "en-GB",
+          "text": "I will call now. Should I offer the regular menu as well?",
+          "pauseAfterMs": 250
+        },
+        {
+          "speaker": "Chef",
+          "locale": "en-US",
+          "text": "Yes, but explain that the set-menu service will be faster. They told us they must leave by one fifteen.",
+          "pauseAfterMs": 250
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_01",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 71 through 73 refer to the following announcement.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-GB",
+          "text": "Good morning, everyone. This is a reminder that the west stairwell will be closed from ten until noon today while new handrails are fitted. Please use the central stairs or the elevators during that time. The east stairwell remains available as an emergency exit, but its ground-floor door cannot be used to enter the building. If you are expecting visitors, meet them at the main reception desk rather than the west entrance. The maintenance team expects to finish by noon, and we will send an email when the west stairs reopen. Thank you for helping us keep the work area clear.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_02",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Questions 74 through 76 refer to the following telephone message.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-AU",
+          "text": "Hello, Ms. Patel. This is Joel from Harbor Appliance Service about the refrigerator in your break room. Our technician has inspected it and found that the fan motor needs replacing. The part is covered by your service plan, so there will be no charge for either the part or the labor. We can return tomorrow between nine and eleven, but someone will need to let us into the staff area. Please call me before four today to confirm that someone can be there. If that window is inconvenient, our next available appointment is Friday afternoon. My number is on the service report we left with reception.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_03",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Questions 77 through 79 refer to the following talk.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-CA",
+          "text": "Welcome to the Riverbend Small Business Forum. I am pleased to introduce our first speaker, Dana Ortiz, founder of a neighborhood delivery cooperative. Dana began the service with two bicycles and now coordinates thirty riders serving more than forty local shops. Today she will discuss how small retailers can share transport costs without losing control of customer service. Her talk will run for twenty-five minutes, followed by ten minutes of questions. Please keep questions until the end so she can cover the case studies first. A link to her slides will be included in the email we send to all registered attendees tomorrow.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_04",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Questions 80 through 82 refer to the following announcement.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-US",
+          "text": "Attention, passengers waiting for the eight twenty service to Brookdale. Because of a signal fault near East Junction, this train will leave from platform five instead of platform two. Please use the footbridge to reach the new platform; the underpass is closed for cleaning. Staff wearing yellow vests are available at both ends of the bridge to assist anyone with heavy luggage. The departure time remains eight twenty, but please allow a few extra minutes to reach platform five. If you need step-free access, speak to the station assistant beside the ticket machines. Thank you for your patience.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_05",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 83 through 85 refer to the following telephone message.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-GB",
+          "text": "Hi, Morgan. It is Imani at the community market. We have moved your stall because the entrance on Pine Street will be used for an emergency vehicle access lane. Your new space is directly opposite the information desk, between the florist and the bakery. On the map we sent yesterday, that is the only empty space in the middle row. The stall is the same size, and your electricity connection will still be available. Please unload from the Oak Street gate before eight on Saturday. Call me if you need help finding the new space; a volunteer will be at the gate from seven.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_06",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Questions 86 through 88 refer to the following talk.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-AU",
+          "text": "Before you use the new label printer, please check the roll size shown on the order sheet. The machine accepts two widths, but the wide labels are reserved for shipping cartons. For product samples, use the narrow roll stored in the drawer below the printer. Feed the strip under the blue guide with the labels facing upward, then press the test button once. If the test label is crooked, do not pull the strip out by force. Lift the guide and realign it. A short video is available on the staff portal, and the facilities team can help if the warning light stays on.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_07",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-AU",
+          "text": "Questions 89 through 91 refer to the following broadcast.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-CA",
+          "text": "This is your local business update. Linden Electronics will open a repair counter inside the Central Library next month. The counter will operate on Wednesday afternoons and Saturday mornings, offering free assessments of small household devices. Parts and repair work may cost extra, but customers will receive a written quote before any paid work begins. The pilot will run for three months, after which the library will review demand. Large appliances such as washing machines cannot be accepted. To reserve a slot, visit the library website from Monday. Telephone bookings are not available during the pilot.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_08",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-CA",
+          "text": "Questions 92 through 94 refer to the following announcement.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-US",
+          "text": "Good afternoon, volunteers. Please check the route chart on the wall before selecting your team. We still need two people on the route that visits the clinic and the retirement center. That route is marked with a triangle on the chart. The square route, which serves the school and sports hall, is already fully staffed. All teams will leave the depot at one thirty and should return their insulated bags by four. If you are driving your own car, collect a mileage form from me before you leave. We will have a brief safety check outside in ten minutes.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_09",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-US",
+          "text": "Questions 95 through 97 refer to the following telephone message.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-GB",
+          "text": "Hello, Mr. Lee. This is Asha from Northbank Training. Thank you for sending the participant list for next week's spreadsheet course. We can accommodate all fourteen people, but the room has only twelve desktop computers. We can lend two laptops at no extra cost, or two participants may bring their own. Please let me know which option you prefer by Thursday so I can prepare the software. Also, one participant requested large-print materials; those are ready. Everyone should arrive fifteen minutes before the nine o'clock start to sign in. I will send the building access instructions once you confirm the equipment arrangements.",
+          "pauseAfterMs": 500
+        }
+      ]
+    },
+    {
+      "groupSourceKey": "p4_10",
+      "part": 4,
+      "turns": [
+        {
+          "speaker": "narrator",
+          "locale": "en-GB",
+          "text": "Questions 98 through 100 refer to the following talk.",
+          "pauseAfterMs": 1200
+        },
+        {
+          "speaker": "speaker",
+          "locale": "en-AU",
+          "text": "Welcome to the Elm Street Food Cooperative. During today's tour, please stay with the group and do not photograph the packing area, where customer addresses may be visible. We will begin at the dry-goods shelves, then visit the refrigerated storage room. The tasting session will take place last, in the upstairs meeting room, not in the shop. If you have a food allergy, speak to my colleague in the green apron before you try any samples. We expect to finish at eleven thirty. Afterward, you are welcome to browse the shop, and the cashier can explain how membership discounts work.",
+          "pauseAfterMs": 500
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Image briefs are production requirements, not existing photographs/graphics. Part1 answers remain conditional on actual approved images.",
+    "Locales and pauses are planned only, not measured media or accent certification. Operator must choose concrete voices and review synthesis/source rights.",
+    "Draft can be imported unpublished after operator decision; release validation must fail until actual HTTPS media and review are supplied."
+  ]
+}

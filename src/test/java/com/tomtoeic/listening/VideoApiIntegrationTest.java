@@ -20,7 +20,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.assertj.core.api.Assertions.*;
 
 @SpringBootTest @AutoConfigureMockMvc @ActiveProfiles("test")
-@Sql({"/leaderboard-test.sql","/listening-video-test.sql"}) @Transactional
+@Sql({"/leaderboard-test.sql","/listening-video-test.sql","/listening-studio-test.sql"}) @Transactional
 class VideoApiIntegrationTest {
     @Autowired MockMvc mvc;@Autowired ObjectMapper json;@Autowired JdbcClient db;@Autowired VideoImporter importer;
     ArrayNode bundle;String video,user;
@@ -94,4 +94,66 @@ class VideoApiIntegrationTest {
         ((ObjectNode)n.path("cues").get(0)).put("endMs",2500).put("textEn","!!!");assertThatThrownBy(() -> importer.importBundle(bundle)).isInstanceOf(IllegalArgumentException.class);
         assertThat(detail().path("contentVersion").asText()).isEqualTo(version);
     }
+    @Test void studioTranscriptIsExplicitAndFlagsArePrivateIdempotentAndMembershipChecked()throws Exception{
+        mvc.perform(get("/api/listening/videos/"+video+"/transcript")).andExpect(status().isUnprocessableEntity());String cue=timed();
+        ((ObjectNode)bundle.get(0)).put("durationMs",5000);var w=((ObjectNode)bundle.get(0).path("cues").get(0)).putArray("words");w.addObject().put("text","My").put("ipa","maɪ");w.addObject().put("text","friend");w.addObject().put("text","is");w.addObject().put("text","here.");importer.importBundle(bundle);
+        var d=detail();String version=d.path("contentVersion").asText();assertThat(d.toString()).doesNotContain("maɪ","words","My friend");
+        mvc.perform(get("/api/listening/videos/"+video+"/transcript")).andExpect(status().isOk()).andExpect(header().string("Cache-Control","no-store")).andExpect(jsonPath("$.durationMs").value(5000)).andExpect(jsonPath("$.cues[0].words[0].ipa").value("maɪ"));
+        mvc.perform(post("/api/listening/videos/"+video+"/cues/"+cue+"/reveal").contentType(MediaType.APPLICATION_JSON).content(json.writeValueAsString(Map.of("contentVersion",version)))).andExpect(status().isOk()).andExpect(jsonPath("$.words[0].text").value("My"));
+        String flags="/api/listening/me/videos/"+video+"/flags";mvc.perform(get(flags)).andExpect(status().isUnauthorized());var input=json.createObjectNode().put("contentVersion",version).put("cueId",cue);
+        for(int n=0;n<2;n++)mvc.perform(put(flags).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(input.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(1));
+        mvc.perform(get(flags).with(jwt().jwt(j->j.subject(id())))).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(0));input.put("cueId",id());mvc.perform(put(flags).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(input.toString())).andExpect(status().isNotFound());input.put("cueId",cue).put("contentVersion","0".repeat(64));mvc.perform(put(flags).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(input.toString())).andExpect(status().isConflict());input.put("contentVersion",version);
+        for(int n=0;n<2;n++)mvc.perform(delete(flags).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(input.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(0));
+        assertThat(db.sql("SELECT count(*) FROM leaderboard.awards WHERE user_id=:id").param("id",user).query(Long.class).single()).isZero();
+        w.get(0).deepCopy();((ObjectNode)w.get(0)).put("ipa","changed");importer.importBundle(bundle);assertThat(detail().path("contentVersion").asText()).isNotEqualTo(version);
+    }
+    @Test void importerRejectsWordTextAndUnverifiedOrOutOfCueTiming()throws Exception{timed();var cue=(ObjectNode)bundle.get(0).path("cues").get(0);cue.putArray("words").addObject().put("text","wrong");assertThatThrownBy(()->importer.importBundle(bundle)).hasMessageContaining("reproduce");cue.remove("words");((ObjectNode)bundle.get(0)).put("durationMs",1200);assertThatThrownBy(()->importer.importBundle(bundle)).hasMessageContaining("duration");}
+
+    @Test void videoHintDisclosesOneTokenAndRetiredFlagsDisappear()throws Exception{String cue=timed(),version=detail().path("contentVersion").asText(),url="/api/listening/videos/"+video+"/cues/"+cue+"/hint";var request=json.createObjectNode().put("contentVersion",version).put("answer","My");mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.nextWord").value("friend")).andExpect(jsonPath("$.referenceText").doesNotExist()).andExpect(jsonPath("$.words").doesNotExist());
+        var flag=json.createObjectNode().put("contentVersion",version).put("cueId",cue);String flags="/api/listening/me/videos/"+video+"/flags";mvc.perform(put(flags).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(flag.toString())).andExpect(status().isOk());((ObjectNode)bundle.get(0)).putArray("cues");importer.importBundle(bundle);mvc.perform(get(flags).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isOk()).andExpect(jsonPath("$.cueIds.length()").value(0));mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isConflict());}
+
+    @Test void catalogCheckpointBatchIsPrivateBoundedAndMarksStaleContent()throws Exception{
+        String url="/api/listening/me/videos/progress";mvc.perform(get(url).param("ids",video)).andExpect(status().isUnauthorized());mvc.perform(get(url).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isOk()).andExpect(header().string("Cache-Control","no-store")).andExpect(jsonPath("$.items.length()").value(0));
+        var checkpoint=checkpoint(0,detail().path("contentVersion").asText());mvc.perform(put(progress()).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(checkpoint.toString())).andExpect(status().isOk());
+        mvc.perform(get(url).param("ids",video+","+id()).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isOk()).andExpect(jsonPath("$.items.length()").value(1)).andExpect(jsonPath("$.items[0].positionMs").value(12000)).andExpect(jsonPath("$.items[0].contentChanged").value(false));
+        mvc.perform(get(url).param("ids",video).with(jwt().jwt(j->j.subject(id())))).andExpect(status().isOk()).andExpect(jsonPath("$.items.length()").value(0));
+        ((ObjectNode)bundle.get(0)).put("description","Changed content");importer.importBundle(bundle);mvc.perform(get(url).param("ids",video).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isOk()).andExpect(jsonPath("$.items[0].contentChanged").value(true));
+        mvc.perform(get(url).param("ids","invalid").with(jwt().jwt(j->j.subject(user)))).andExpect(status().isBadRequest());mvc.perform(get(url).param("ids",String.join(",",Collections.nCopies(51,video))).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isBadRequest());mvc.perform(get(url).param("ids",String.join(",",Collections.nCopies(50,video))).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isOk()).andExpect(jsonPath("$.items.length()").value(1));
+    }
+
+    @Test void curatedMultiChannelBundleReplacesLegacyVoaCatalogCleanly() throws Exception {
+        var curated = json.readTree(getClass().getResourceAsStream("/listening/curated-videos.json"));
+        int imported = importer.importBundle(curated, true);
+        assertThat(imported).isEqualTo(20);
+        mvc.perform(get("/api/listening/videos").param("size", "50"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(20))
+            .andExpect(jsonPath("$.items[0].media.youtubeId").value("m2UD0-IC7iY"))
+            .andExpect(jsonPath("$.items[0].channel.code").value("workplace-office"));
+        mvc.perform(get("/api/listening/videos").param("channel", "voa-learning-english"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(0));
+        mvc.perform(get("/api/listening/videos").param("channel", "workplace-office"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(5));
+        mvc.perform(get("/api/listening/videos").param("channel", "everyday-conversations"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(5));
+        mvc.perform(get("/api/listening/videos").param("channel", "bbc-6-minute-english"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(5));
+        mvc.perform(get("/api/listening/videos").param("channel", "ted-ed-ideas"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(5));
+    }
+
+    @Test void retiringCatalogEntryPreservesVideoIdentityCueAndOwnerProgress() throws Exception {
+        String cue=timed();String version=detail().path("contentVersion").asText();mvc.perform(put(progress()).with(jwt().jwt(j->j.subject(user))).contentType(MediaType.APPLICATION_JSON).content(checkpoint(0,version).toString())).andExpect(status().isOk());
+        ((ObjectNode)bundle.get(0)).put("catalogActive",false).putArray("cues");importer.importBundle(bundle,false);
+        mvc.perform(get("/api/listening/videos")).andExpect(status().isOk()).andExpect(jsonPath("$.total").value(3));
+        assertThat(db.sql("SELECT id FROM listening.videos WHERE youtube_id='WR9_nsLyaEY'").query(String.class).single()).isEqualTo(video);assertThat(db.sql("SELECT id FROM listening.video_cues WHERE video_id=:v AND active=true").param("v",video).query(String.class).single()).isEqualTo(cue);
+        mvc.perform(get(progress()).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isOk()).andExpect(jsonPath("$.positionMs").value(12000)).andExpect(jsonPath("$.contentChanged").value(false));
+        assertThat(detail().path("media").path("youtubeId").asText()).isEqualTo("WR9_nsLyaEY");
+    }
+
 }

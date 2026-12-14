@@ -77,3 +77,18 @@ GET {{baseUrl}}/api/grammar/books/b2/lessons/b2-articles-generic/patterns/a-an-f
 
 ### B2: bài tập Việt sang Anh
 GET {{baseUrl}}/api/grammar/books/b2/lessons/b2-articles-generic/patterns/a-an-for-any-member/exercises?direction=vi_to_en&page=0&size=10
+
+### Ngữ pháp C1–C2: catalog slug c1
+GET {{baseUrl}}/api/grammar/books/c1
+
+### C1–C2 lessons
+GET {{baseUrl}}/api/grammar/books/c1/lessons
+
+### C1–C2 full examples
+GET {{baseUrl}}/api/grammar/books/c1/lessons/c1-past-perfect-advanced/patterns/by-then-had-v3/examples
+
+### C1–C2 exercises en_to_vi
+GET {{baseUrl}}/api/grammar/books/c1/lessons/c1-past-perfect-advanced/patterns/by-then-had-v3/exercises?direction=en_to_vi&page=0&size=10
+
+### C1–C2 exercises vi_to_en
+GET {{baseUrl}}/api/grammar/books/c1/lessons/c1-past-perfect-advanced/patterns/by-then-had-v3/exercises?direction=vi_to_en&page=0&size=10

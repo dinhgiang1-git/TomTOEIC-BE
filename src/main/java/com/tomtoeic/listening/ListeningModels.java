@@ -23,8 +23,8 @@ public final class ListeningModels {
     public record CheckInput(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion,@NotNull @Size(max=2000) String answer,@Min(0) @Max(3600000) Integer durationMs) {}
     public record RevealInput(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion) {}
     public record Token(String operation,String expected,String actual) {}
-    public record Check(String contentVersion,boolean correct,String referenceText,String translation,List<Token> tokens) {}
-    public record Reveal(String contentVersion,String referenceText,String translation) {}
+    public record Check(String contentVersion,boolean correct,String referenceText,String translation,List<Token> tokens,List<ListeningWords.Word> words) {}
+    public record Reveal(String contentVersion,String referenceText,String translation,List<ListeningWords.Word> words) {}
     public record ProgressInput(@NotBlank @Pattern(regexp="[0-9a-f]{64}") String contentVersion,
         @Min(0) long expectedRevision,@NotBlank @Pattern(regexp="[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}") String requestId,
         @NotBlank @Pattern(regexp="[0-7][0-9A-HJKMNP-TV-Z]{25}") String segmentId,

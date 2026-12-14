@@ -1,0 +1,36 @@
+{
+  "entries": 110314,
+  "importMs": 7065,
+  "lookup": [
+    {
+      "p90Ms": 7.0169,
+      "medianMs": 1.6935,
+      "query": "postpone"
+    },
+    {
+      "p90Ms": 2.013,
+      "medianMs": 1.664,
+      "query": "postponed"
+    },
+    {
+      "p90Ms": 2.636,
+      "medianMs": 1.8007,
+      "query": "companies"
+    },
+    {
+      "p90Ms": 5.5945,
+      "medianMs": 3.8134,
+      "query": "hoãn"
+    },
+    {
+      "p90Ms": 2.7897,
+      "medianMs": 1.7246,
+      "query": "zzzxxyyunlikely"
+    }
+  ],
+  "isolated": true,
+  "englishExactExplain": "[Limit  (cost=25.35..25.35 rows=2 width=1614) (actual time=0.099..0.101 rows=2 loops=1),   Buffers: shared hit=9,   ->  Sort  (cost=25.35..25.35 rows=2 width=1614) (actual time=0.098..0.100 rows=2 loops=1),         Sort Key: (CASE WHEN (d.term_lower = 'postpone'::text) THEN 0 WHEN (d.term_lower = 'postpone'::text) THEN 1 ELSE 2 END), (CASE WHEN (d.source = 'tomtoeic'::text) THEN 0 ELSE 1 END), (length((d.term)::text)), d.term, d.id,         Sort Method: quicksort  Memory: 25kB,         Buffers: shared hit=9,         ->  Subquery Scan on d  (cost=4.30..25.34 rows=2 width=1614) (actual time=0.076..0.084 rows=2 loops=1),               Buffers: shared hit=9,               ->  Append  (cost=4.30..25.30 rows=2 width=1666) (actual time=0.073..0.081 rows=2 loops=1),                     Buffers: shared hit=9,                     ->  Nested Loop Semi Join  (cost=4.30..16.84 rows=1 width=2150) (actual time=0.034..0.035 rows=0 loops=1),                           Buffers: shared hit=4,                           ->  Index Scan using dictionary_public_term_idx on words w  (cost=0.14..8.15 rows=1 width=2410) (actual time=0.012..0.013 rows=1 loops=1),                                 Index Cond: (lower(TRIM(BOTH FROM term)) = 'postpone'::text),                                 Buffers: shared hit=2,                           ->  Bitmap Heap Scan on unit_words u  (cost=4.16..9.50 rows=2 width=32) (actual time=0.016..0.017 rows=0 loops=1),                                 Recheck Cond: ((w.id)::text = (word_id)::text),                                 Buffers: shared hit=2,                                 ->  Bitmap Index Scan on unit_words_word_idx  (cost=0.00..4.16 rows=2 width=0) (actual time=0.003..0.003 rows=0 loops=1),                                       Index Cond: ((word_id)::text = (w.id)::text),                                       Buffers: shared hit=2,                     ->  Subquery Scan on \"*SELECT* 2\"  (cost=0.42..8.45 rows=1 width=451) (actual time=0.038..0.044 rows=2 loops=1),                           Buffers: shared hit=5,                           ->  Index Scan using dictionary_headword_idx on entries  (cost=0.42..8.44 rows=1 width=1430) (actual time=0.036..0.042 rows=2 loops=1),                                 Index Cond: ((headword_lower)::text = 'postpone'::text),                                 Buffers: shared hit=5, Planning:,   Buffers: shared hit=5, Planning Time: 0.280 ms, Execution Time: 0.219 ms]",
+  "connectionReuse": true,
+  "englishPrefixExplain": "[Limit  (cost=25.94..25.96 rows=8 width=1614) (actual time=0.015..0.016 rows=0 loops=1),   Buffers: shared hit=4,   ->  Sort  (cost=25.94..25.97 rows=12 width=1614) (actual time=0.014..0.015 rows=0 loops=1),         Sort Key: (CASE WHEN (d.term_lower = 'zzzxxyyunlikely'::text) THEN 0 WHEN (d.term_lower = 'zzzxxyyunlikely'::text) THEN 1 ELSE 2 END), (CASE WHEN (d.source = 'tomtoeic'::text) THEN 0 ELSE 1 END), (length((d.term)::text)), d.term, d.id,         Sort Method: quicksort  Memory: 25kB,         Buffers: shared hit=4,         ->  Subquery Scan on d  (cost=4.30..25.73 rows=12 width=1614) (actual time=0.010..0.011 rows=0 loops=1),               Buffers: shared hit=4,               ->  Append  (cost=4.30..25.49 rows=12 width=1666) (actual time=0.010..0.010 rows=0 loops=1),                     Buffers: shared hit=4,                     ->  Nested Loop Semi Join  (cost=4.30..16.85 rows=1 width=2150) (actual time=0.004..0.005 rows=0 loops=1),                           Buffers: shared hit=1,                           ->  Index Scan using dictionary_public_term_idx on words w  (cost=0.14..8.16 rows=1 width=2410) (actual time=0.004..0.004 rows=0 loops=1),                                 Index Cond: ((lower(TRIM(BOTH FROM term)) ~>=~ 'zzzxxyyunlikely'::text) AND (lower(TRIM(BOTH FROM term)) ~<~ 'zzzxxyyunlikelz'::text)),                                 Filter: (lower(TRIM(BOTH FROM term)) ~~ 'zzzxxyyunlikely%'::text),                                 Buffers: shared hit=1,                           ->  Bitmap Heap Scan on unit_words u  (cost=4.16..9.50 rows=2 width=32) (never executed),                                 Recheck Cond: ((w.id)::text = (word_id)::text),                                 ->  Bitmap Index Scan on unit_words_word_idx  (cost=0.00..4.16 rows=2 width=0) (never executed),                                       Index Cond: ((word_id)::text = (w.id)::text),                     ->  Subquery Scan on \"*SELECT* 2\"  (cost=0.42..8.58 rows=11 width=451) (actual time=0.005..0.005 rows=0 loops=1),                           Buffers: shared hit=3,                           ->  Index Scan using dictionary_headword_idx on entries  (cost=0.42..8.47 rows=11 width=1430) (actual time=0.005..0.005 rows=0 loops=1),                                 Index Cond: (((headword_lower)::text ~>=~ 'zzzxxyyunlikely'::text) AND ((headword_lower)::text ~<~ 'zzzxxyyunlikelz'::text)),                                 Filter: ((headword_lower)::text ~~ 'zzzxxyyunlikely%'::text),                                 Buffers: shared hit=3, Planning:,   Buffers: shared hit=5, Planning Time: 0.233 ms, Execution Time: 0.047 ms]",
+  "reverseExplain": "[Bitmap Heap Scan on entries  (cost=438.11..480.69 rows=11 width=27),   Recheck Cond: (lower((meaning_vi)::text) ~~ '%hoãn%'::text),   ->  Bitmap Index Scan on dictionary_meaning_trgm_idx  (cost=0.00..438.10 rows=11 width=0),         Index Cond: (lower((meaning_vi)::text) ~~ '%hoãn%'::text)]"
+}

@@ -12,7 +12,7 @@ import org.springframework.web.server.ResponseStatusException;
 import static com.tomtoeic.listening.ListeningModels.*;
 
 @Service
-@Transactional(readOnly=true)
+@Transactional(readOnly=true,isolation=org.springframework.transaction.annotation.Isolation.REPEATABLE_READ)
 public class ListeningContentService {
     private final JdbcClient db;
     private final ObjectMapper json;
@@ -69,7 +69,8 @@ public class ListeningContentService {
         audios.forEach(a -> grouped.computeIfAbsent(a.wordId(),key -> new ArrayList<>()).add(new Audio(a.id(),a.url(),a.gender(),a.locale())));
         List<Segment> segments=new ArrayList<>();
         for (int i=0;i<rows.size();i++) segments.add(new Segment(rows.get(i).id(),i,List.copyOf(grouped.get(rows.get(i).id()))));
-        return new Content(lesson,hash(List.of(rows,segments)),rows,List.copyOf(segments));
+        var prepared=db.sql("SELECT word_id,source_text,words_json FROM listening.audio_segment_words WHERE word_id IN (:ids) ORDER BY word_id").param("ids",ids).query((rs,i)->List.of(rs.getString("word_id"),rs.getString("source_text"),rs.getString("words_json"))).list();
+        return new Content(lesson,hash(List.of(rows,segments,prepared)),rows,List.copyOf(segments));
     }
     public Lesson summary(Content c) {
         var l=c.lesson();return new Lesson(l.id(),l.slug(),l.title(),l.channel(),l.level(),l.bookSlug(),c.rows().size(),new Media("audio_sentence"),new Capabilities(false,true,true,false),c.version());
@@ -78,14 +79,18 @@ public class ListeningContentService {
         Content c=content(id);var l=summary(c);return new Detail(l.id(),l.slug(),l.title(),l.channel(),l.level(),l.bookSlug(),l.segmentCount(),l.media(),l.capabilities(),l.contentVersion(),c.segments());
     }
     public Reveal reveal(String lesson,String segment,String version) {
-        var c=content(lesson);version(c,version);var s=segment(c,segment);return new Reveal(c.version(),s.textEn(),s.textVi());
+        var c=content(lesson);version(c,version);var s=segment(c,segment);return new Reveal(c.version(),s.textEn(),s.textVi(),words(s));
     }
     public Check check(String lesson,String segment,CheckInput input) {
         var c=content(lesson);version(c,input.contentVersion());var s=segment(c,segment);
         List<Token> diff;
         try {diff=DictationDiff.compare(s.textEn(),input.answer());}
         catch (IllegalArgumentException e) {throw bad(e.getMessage());}
-        return new Check(c.version(),diff.stream().allMatch(t -> t.operation().equals("equal")),s.textEn(),s.textVi(),diff);
+        return new Check(c.version(),diff.stream().allMatch(t -> t.operation().equals("equal")),s.textEn(),s.textVi(),diff,words(s));
+    }
+    public List<ListeningWords.Word> words(SegmentRow row){
+        String stored=db.sql("SELECT words_json FROM listening.audio_segment_words WHERE word_id=:id AND source_text=:text").param("id",row.id()).param("text",row.textEn()).query(String.class).optional().orElse(null);
+        return new ListeningWords(json).parse(row.textEn(),stored,null,null);
     }
     static SegmentRow segment(Content c,String id) {return c.rows().stream().filter(s -> s.id().equals(id)).findFirst().orElseThrow(ListeningContentService::missing);}
     static void version(Content c,String version) {if (!c.version().equals(version)) throw conflict("Nội dung bài đã thay đổi. Tải lại bài học.");}

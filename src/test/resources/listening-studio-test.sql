@@ -1,0 +1,2 @@
+CREATE TABLE IF NOT EXISTS listening.video_cue_flags(user_id varchar(26) NOT NULL,video_id varchar(26) NOT NULL,cue_id varchar(26) NOT NULL,created_at timestamp with time zone DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(user_id,cue_id));
+CREATE TABLE IF NOT EXISTS listening.audio_cue_flags(user_id varchar(26) NOT NULL,lesson_id varchar(26) NOT NULL,cue_id varchar(26) NOT NULL,created_at timestamp with time zone DEFAULT CURRENT_TIMESTAMP,PRIMARY KEY(user_id,lesson_id,cue_id));
