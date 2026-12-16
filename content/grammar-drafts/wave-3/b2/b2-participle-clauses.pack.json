@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-participle-clauses",
+  "lessonId": "01M9N7YH610HDJVAG5ZVB1YN3S",
+  "sourceSha256": "c0776111f9f58228d43b0c09afb645035cc922be317c5a2c543ed9cd62ad8881",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YH610HDJVAG5ZVB1YN3T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH610HDJVAG5ZVB1YN3T-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH627YWEZHR6TGH0ZN54",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "the into meeting",
+            "into meeting the",
+            "into the meeting",
+            "meeting into the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «into» trước «the» trong cụm «into the meeting».",
+            "«meeting» đứng sau «the» theo trật tự «into the meeting».",
+            "Trong câu này dùng «into the meeting». Khi chủ ngữ của câu tự làm thêm một việc phụ, bạn có thể gói việc đó vào một cụm bắt đầu bằng V-ing ở đầu câu. Cách lập: bỏ từ nối và chủ ngữ, đổi động từ sang V-ing, rồi đặt dấu phẩy trước mệnh đề chính. Ví dụ: Because Lan felt nervous, she practised again thành Feeling nervous, Lan practised her presentation again. Cụm này có thể nói việc xảy ra cùng lúc (như while), việc xảy ra ngay trước rồi nối liền (mở cửa rồi thấy), hoặc lý do (như because).",
+            "«meeting» ở cuối cụm «into the meeting», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH610HDJVAG5ZVB1YN3T-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH63N6CNE3RG84385Q9X",
+          "blankStart": 16,
+          "blankEnd": 29,
+          "options": [
+            "left Linh the",
+            "the Linh left",
+            "Linh left the",
+            "Linh the left"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Linh» trước «left» trong cụm «Linh left the».",
+            "«the» ở cuối cụm «Linh left the», sau «left».",
+            "Trong câu này dùng «Linh left the». Khi chủ ngữ của câu tự làm thêm một việc phụ, bạn có thể gói việc đó vào một cụm bắt đầu bằng V-ing ở đầu câu. Cách lập: bỏ từ nối và chủ ngữ, đổi động từ sang V-ing, rồi đặt dấu phẩy trước mệnh đề chính. Ví dụ: Because Lan felt nervous, she practised again thành Feeling nervous, Lan practised her presentation again. Cụm này có thể nói việc xảy ra cùng lúc (như while), việc xảy ra ngay trước rồi nối liền (mở cửa rồi thấy), hoặc lý do (như because).",
+            "«the» đứng sau «left» theo trật tự «Linh left the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH610HDJVAG5ZVB1YN3T-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH63N6CNE3RG84385Q9Y",
+          "tokens": [
+            "Opening",
+            "the",
+            "parcel,",
+            "customer",
+            "the",
+            "found",
+            "that",
+            "two",
+            "items",
+            "were",
+            "missing."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the customer found",
+            "found the customer",
+            "the found customer"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «customer» trong cụm «the customer found». Khi chủ ngữ của câu tự làm thêm một việc phụ, bạn có thể gói việc đó vào một cụm bắt đầu bằng V-ing ở đầu câu. Cách lập: bỏ từ nối và chủ ngữ, đổi động từ sang V-ing, rồi đặt dấu phẩy trước mệnh đề chính. Ví dụ: Because Lan felt nervous, she practised again thành Feeling nervous, Lan practised her presentation again. Cụm này có thể nói việc xảy ra cùng lúc (như while), việc xảy ra ngay trước rồi nối liền (mở cửa rồi thấy), hoặc lý do (như because)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V-ing (+ O / …), S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH627YWEZHR6TGH0ZN54",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ của câu tự làm thêm một việc phụ, bạn có thể gói việc đó vào một cụm bắt đầu bằng V-ing ở đầu câu. Cách lập: bỏ từ nối và chủ ngữ, đổi động từ sang V-ing, rồi đặt dấu phẩy trước mệnh đề chính. Ví dụ: Because Lan felt nervous, she practised again thành Feeling nervous, Lan practised her presentation again. Cụm này có thể nói việc xảy ra cùng lúc (như while), việc xảy ra ngay trước rồi nối liền (mở cửa rồi thấy), hoặc lý do (như because).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V-ing (+ O / …), S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH627YWEZHR6TGH0ZN54": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH63N6CNE3RG84385Q9X": [
+            {
+              "start": 16,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH63N6CNE3RG84385Q9Y": [
+            {
+              "start": 20,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH6G8R4DDTRRK3YJBDS9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH6G8R4DDTRRK3YJBDS9-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YH6Q3H3VSD01VCN68G8P",
+          "blankStart": 47,
+          "blankEnd": 58,
+          "options": [
+            "to by reach",
+            "by to reach",
+            "reach to by",
+            "to reach by"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«by» đứng sau «reach» theo trật tự «to reach by».",
+            "«by» ở cuối cụm «to reach by», sau «reach».",
+            "Đặt «to» trước «reach» trong cụm «to reach by».",
+            "Trong câu này dùng «to reach by». Khi chủ ngữ của mệnh đề chính không tự làm mà bị hoặc được làm, cụm phân từ bắt đầu bằng V3 (quá khứ phân từ). Cụm này giống câu bị động đã bỏ chủ ngữ và be: The report was written in a hurry thành Written in a hurry, the report had several mistakes. V3 cũng dùng để tả trạng thái của chủ ngữ lúc đó, như dressed in a suit (mặc vest) hay seated at the front (ngồi ở hàng đầu)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH6G8R4DDTRRK3YJBDS9-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH6HJJ9D4JXR8DF5FEJ5",
+          "blankStart": 15,
+          "blankEnd": 34,
+          "options": [
+            "this rarely printer",
+            "printer this rarely",
+            "rarely this printer",
+            "this printer rarely"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«rarely» đứng sau «printer» theo trật tự «this printer rarely».",
+            "Đặt «this» trước «printer» trong cụm «this printer rarely».",
+            "«rarely» ở cuối cụm «this printer rarely», sau «printer».",
+            "Trong câu này dùng «this printer rarely». Khi chủ ngữ của mệnh đề chính không tự làm mà bị hoặc được làm, cụm phân từ bắt đầu bằng V3 (quá khứ phân từ). Cụm này giống câu bị động đã bỏ chủ ngữ và be: The report was written in a hurry thành Written in a hurry, the report had several mistakes. V3 cũng dùng để tả trạng thái của chủ ngữ lúc đó, như dressed in a suit (mặc vest) hay seated at the front (ngồi ở hàng đầu)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH6G8R4DDTRRK3YJBDS9-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH6J9VXCB39PAG5QR9Y9",
+          "tokens": [
+            "Delayed",
+            "by",
+            "heavy",
+            "traffic,",
+            "delivery",
+            "the",
+            "van",
+            "arrived",
+            "after",
+            "lunch."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "the van delivery",
+            "the delivery van",
+            "van the delivery"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «delivery» trong cụm «the delivery van». Khi chủ ngữ của mệnh đề chính không tự làm mà bị hoặc được làm, cụm phân từ bắt đầu bằng V3 (quá khứ phân từ). Cụm này giống câu bị động đã bỏ chủ ngữ và be: The report was written in a hurry thành Written in a hurry, the report had several mistakes. V3 cũng dùng để tả trạng thái của chủ ngữ lúc đó, như dressed in a suit (mặc vest) hay seated at the front (ngồi ở hàng đầu)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V3 (+ by / …), S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH6HJJ9D4JXR8DF5FEJ5",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ của mệnh đề chính không tự làm mà bị hoặc được làm, cụm phân từ bắt đầu bằng V3 (quá khứ phân từ). Cụm này giống câu bị động đã bỏ chủ ngữ và be: The report was written in a hurry thành Written in a hurry, the report had several mistakes. V3 cũng dùng để tả trạng thái của chủ ngữ lúc đó, như dressed in a suit (mặc vest) hay seated at the front (ngồi ở hàng đầu).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V3 (+ by / …), S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH6HJJ9D4JXR8DF5FEJ5": [
+            {
+              "start": 15,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH6J9VXCB39PAG5QR9Y9": [
+            {
+              "start": 26,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH6Z8MR5JSPS8B46V8C6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH6Z8MR5JSPS8B46V8C6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH6Z8MR5JSPS8B46V8C7",
+          "blankStart": 7,
+          "blankEnd": 26,
+          "options": [
+            "the checked figures",
+            "checked figures the",
+            "figures checked the",
+            "checked the figures"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «checked» trước «the» trong cụm «checked the figures».",
+            "«figures» đứng sau «the» theo trật tự «checked the figures».",
+            "«figures» ở cuối cụm «checked the figures», sau «the».",
+            "Trong câu này dùng «checked the figures». Muốn nói rõ việc ở cụm đã xong hẳn trước khi việc ở mệnh đề chính bắt đầu, bạn mở đầu cụm bằng Having rồi đến V3. Chủ ngữ của mệnh đề chính vẫn là người tự làm việc đó. Ví dụ: Having checked the figures twice, Quan sent the report to his manager (kiểm tra xong rồi mới gửi). Cụm này cũng hay nói lý do, nghĩa là vì đã làm việc gì."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH6Z8MR5JSPS8B46V8C6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH70NCN0D44K05CF0H2M",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "worked for abroad",
+            "worked abroad for",
+            "abroad worked for",
+            "for worked abroad"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«for» đứng sau «abroad» theo trật tự «worked abroad for».",
+            "Trong câu này dùng «worked abroad for». Muốn nói rõ việc ở cụm đã xong hẳn trước khi việc ở mệnh đề chính bắt đầu, bạn mở đầu cụm bằng Having rồi đến V3. Chủ ngữ của mệnh đề chính vẫn là người tự làm việc đó. Ví dụ: Having checked the figures twice, Quan sent the report to his manager (kiểm tra xong rồi mới gửi). Cụm này cũng hay nói lý do, nghĩa là vì đã làm việc gì.",
+            "Đặt «worked» trước «abroad» trong cụm «worked abroad for».",
+            "«for» ở cuối cụm «worked abroad for», sau «abroad»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH6Z8MR5JSPS8B46V8C6-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH70NCN0D44K05CF0H2N",
+          "tokens": [
+            "Having",
+            "lost",
+            "her",
+            "keys,",
+            "had",
+            "Sophie",
+            "to",
+            "wait",
+            "outside",
+            "for",
+            "her",
+            "husband."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "to Sophie had",
+            "Sophie had to",
+            "Sophie to had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Sophie» trước «had» trong cụm «Sophie had to». Muốn nói rõ việc ở cụm đã xong hẳn trước khi việc ở mệnh đề chính bắt đầu, bạn mở đầu cụm bằng Having rồi đến V3. Chủ ngữ của mệnh đề chính vẫn là người tự làm việc đó. Ví dụ: Having checked the figures twice, Quan sent the report to his manager (kiểm tra xong rồi mới gửi). Cụm này cũng hay nói lý do, nghĩa là vì đã làm việc gì."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Having + V3 (+ O), S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH6Z8MR5JSPS8B46V8C7",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói rõ việc ở cụm đã xong hẳn trước khi việc ở mệnh đề chính bắt đầu, bạn mở đầu cụm bằng Having rồi đến V3. Chủ ngữ của mệnh đề chính vẫn là người tự làm việc đó. Ví dụ: Having checked the figures twice, Quan sent the report to his manager (kiểm tra xong rồi mới gửi). Cụm này cũng hay nói lý do, nghĩa là vì đã làm việc gì.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Having + V3 (+ O), S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH6Z8MR5JSPS8B46V8C7": [
+            {
+              "start": 7,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH70NCN0D44K05CF0H2M": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH70NCN0D44K05CF0H2N": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH7D3ASYCAJHD0B5KGWT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH7D3ASYCAJHD0B5KGWT-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YH7HTM4WD30CM5JRWCAB",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "having received the",
+            "having the received",
+            "the having received",
+            "received having the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «having received the». Cụm phân từ không có động từ chia theo thì, nên không dùng don't hay didn't. Muốn phủ định, bạn đặt not ngay trước V-ing: Not wanting to wake the baby, Hai spoke very quietly. Với Having, not thường đứng đầu cụm: Not having seen the email, I missed the meeting (vì chưa xem email nên lỡ họp).",
+            "«the» đứng sau «received» theo trật tự «having received the».",
+            "«the» ở cuối cụm «having received the», sau «received».",
+            "Đặt «having» trước «received» trong cụm «having received the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH7D3ASYCAJHD0B5KGWT-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YH7M533F8W63T88RXGRJ",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "booked having a",
+            "having a booked",
+            "a having booked",
+            "having booked a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «having» trước «booked» trong cụm «having booked a».",
+            "«a» đứng sau «booked» theo trật tự «having booked a».",
+            "«a» ở cuối cụm «having booked a», sau «booked».",
+            "Trong câu này dùng «having booked a». Cụm phân từ không có động từ chia theo thì, nên không dùng don't hay didn't. Muốn phủ định, bạn đặt not ngay trước V-ing: Not wanting to wake the baby, Hai spoke very quietly. Với Having, not thường đứng đầu cụm: Not having seen the email, I missed the meeting (vì chưa xem email nên lỡ họp)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH7D3ASYCAJHD0B5KGWT-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YH7PVKFJVRRN5M7NQYHC",
+          "tokens": [
+            "Not",
+            "studied",
+            "having",
+            "the",
+            "report,",
+            "I",
+            "couldn't",
+            "answer",
+            "the",
+            "director's",
+            "questions."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the having studied",
+            "having the studied",
+            "having studied the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «having» trước «studied» trong cụm «having studied the». Cụm phân từ không có động từ chia theo thì, nên không dùng don't hay didn't. Muốn phủ định, bạn đặt not ngay trước V-ing: Not wanting to wake the baby, Hai spoke very quietly. Với Having, not thường đứng đầu cụm: Not having seen the email, I missed the meeting (vì chưa xem email nên lỡ họp)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Not + V-ing …, S + V · Not having + V3 …, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH7D3ASYCAJHD0B5KGWV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cụm phân từ không có động từ chia theo thì, nên không dùng don't hay didn't. Muốn phủ định, bạn đặt not ngay trước V-ing: Not wanting to wake the baby, Hai spoke very quietly. Với Having, not thường đứng đầu cụm: Not having seen the email, I missed the meeting (vì chưa xem email nên lỡ họp).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Not + V-ing …, S + V · Not having + V3 …, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH7HTM4WD30CM5JRWCAB": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH7XF0J1EXBF3ZF1DPDF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH7XF0J1EXBF3ZF1DPDF-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YH7YD9HY3H3QD2FVCBBH",
+          "blankStart": 25,
+          "blankEnd": 38,
+          "options": [
+            "realised I my",
+            "my I realised",
+            "I realised my",
+            "I my realised"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «I» trước «realised» trong cụm «I realised my».",
+            "«my» ở cuối cụm «I realised my», sau «realised».",
+            "Trong câu này dùng «I realised my». Cụm phân từ không có chủ ngữ riêng, nên người đọc luôn hiểu chủ ngữ của cụm chính là chủ ngữ của mệnh đề chính. Vì vậy chủ ngữ đó phải là người tự làm việc ở cụm V-ing, hoặc người, vật chịu tác động ở cụm V3. Câu Arriving at the airport, my phone died thành ra chiếc điện thoại đến sân bay, nên sai. Sửa thành Arriving at the airport, I found that my phone had died, hoặc dùng mệnh đề đầy đủ: When I arrived at the airport, my phone died.",
+            "«my» đứng sau «realised» theo trật tự «I realised my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH7XF0J1EXBF3ZF1DPDF-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YH7YD9HY3H3QD2FVCBBJ",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "at I arrived",
+            "I at arrived",
+            "arrived I at",
+            "I arrived at"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«at» ở cuối cụm «I arrived at», sau «arrived».",
+            "«at» đứng sau «arrived» theo trật tự «I arrived at».",
+            "Đặt «I» trước «arrived» trong cụm «I arrived at».",
+            "Trong câu này dùng «I arrived at». Cụm phân từ không có chủ ngữ riêng, nên người đọc luôn hiểu chủ ngữ của cụm chính là chủ ngữ của mệnh đề chính. Vì vậy chủ ngữ đó phải là người tự làm việc ở cụm V-ing, hoặc người, vật chịu tác động ở cụm V3. Câu Arriving at the airport, my phone died thành ra chiếc điện thoại đến sân bay, nên sai. Sửa thành Arriving at the airport, I found that my phone had died, hoặc dùng mệnh đề đầy đủ: When I arrived at the airport, my phone died."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH7XF0J1EXBF3ZF1DPDF-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YH7ZT2KHRHTK8SECSDN6",
+          "tokens": [
+            "Walking",
+            "into",
+            "the",
+            "shop,",
+            "saw",
+            "Lan",
+            "a",
+            "long",
+            "queue",
+            "at",
+            "the",
+            "till."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "Lan saw a",
+            "Lan a saw",
+            "a Lan saw"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Lan» trước «saw» trong cụm «Lan saw a». Cụm phân từ không có chủ ngữ riêng, nên người đọc luôn hiểu chủ ngữ của cụm chính là chủ ngữ của mệnh đề chính. Vì vậy chủ ngữ đó phải là người tự làm việc ở cụm V-ing, hoặc người, vật chịu tác động ở cụm V3. Câu Arriving at the airport, my phone died thành ra chiếc điện thoại đến sân bay, nên sai. Sửa thành Arriving at the airport, I found that my phone had died, hoặc dùng mệnh đề đầy đủ: When I arrived at the airport, my phone died."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V-ing / V3 …, S (người/vật mà cụm nói tới) + V ↔ as / when / because + S1 + V, S2 + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH7YD9HY3H3QD2FVCBBH",
+        "anchorSpans": [
+          {
+            "start": 25,
+            "end": 38,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cụm phân từ không có chủ ngữ riêng, nên người đọc luôn hiểu chủ ngữ của cụm chính là chủ ngữ của mệnh đề chính. Vì vậy chủ ngữ đó phải là người tự làm việc ở cụm V-ing, hoặc người, vật chịu tác động ở cụm V3. Câu Arriving at the airport, my phone died thành ra chiếc điện thoại đến sân bay, nên sai. Sửa thành Arriving at the airport, I found that my phone had died, hoặc dùng mệnh đề đầy đủ: When I arrived at the airport, my phone died.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V-ing / V3 …, S (người/vật mà cụm nói tới) + V ↔ as / when / because + S1 + V, S2 + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH7YD9HY3H3QD2FVCBBH": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH7YD9HY3H3QD2FVCBBJ": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH7ZT2KHRHTK8SECSDN6": [
+            {
+              "start": 23,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YH610HDJVAG5ZVB1YN3T",
+        "sourceKey": "mixed-01M9N7YH610HDJVAG5ZVB1YN3T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH610HDJVAG5ZVB1YN3T",
+        "sourceKey": "mixed-01M9N7YH610HDJVAG5ZVB1YN3T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH6G8R4DDTRRK3YJBDS9",
+        "sourceKey": "mixed-01M9N7YH6G8R4DDTRRK3YJBDS9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH6G8R4DDTRRK3YJBDS9",
+        "sourceKey": "mixed-01M9N7YH6G8R4DDTRRK3YJBDS9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH6Z8MR5JSPS8B46V8C6",
+        "sourceKey": "mixed-01M9N7YH6Z8MR5JSPS8B46V8C6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH6Z8MR5JSPS8B46V8C6",
+        "sourceKey": "mixed-01M9N7YH6Z8MR5JSPS8B46V8C6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH7D3ASYCAJHD0B5KGWT",
+        "sourceKey": "mixed-01M9N7YH7D3ASYCAJHD0B5KGWT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH7D3ASYCAJHD0B5KGWT",
+        "sourceKey": "mixed-01M9N7YH7D3ASYCAJHD0B5KGWT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH7XF0J1EXBF3ZF1DPDF",
+        "sourceKey": "mixed-01M9N7YH7XF0J1EXBF3ZF1DPDF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH7XF0J1EXBF3ZF1DPDF",
+        "sourceKey": "mixed-01M9N7YH7XF0J1EXBF3ZF1DPDF-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

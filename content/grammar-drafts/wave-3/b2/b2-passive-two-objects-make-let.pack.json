@@ -1,0 +1,1052 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-passive-two-objects-make-let",
+  "lessonId": "01M9N7YGM9SG09XQC0HBT9RSNV",
+  "sourceSha256": "aadef570af2ff2367e0617df3ea550d0cf14bcfbea8f459d1d762186dac12738",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGM9SG09XQC0HBT9RSNW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGM9SG09XQC0HBT9RSNW-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGMCJ8XZVQG8QKNCQXT2",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "given will be",
+            "will be given",
+            "be will given",
+            "will given be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«given» ở cuối cụm «will be given», sau «be».",
+            "Trong câu này dùng «will be given». Với give, send, show, tell, offer, câu chủ động thường có hai tân ngữ: người nhận đứng trước, vật đứng sau (They offered me a job). Khi đổi sang bị động, bạn có thể đưa người nhận lên làm chủ ngữ, còn vật đứng ngay sau quá khứ phân từ V3: I was offered a job. Be chia theo chủ ngữ mới và theo thì của câu: is, was, has been, will be.",
+            "Đặt «will» trước «be» trong cụm «will be given».",
+            "«given» đứng sau «be» theo trật tự «will be given»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGM9SG09XQC0HBT9RSNW-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGMHYR0E3V70JVDWRBKF",
+          "blankStart": 15,
+          "blankEnd": 28,
+          "options": [
+            "will be given",
+            "will given be",
+            "be will given",
+            "given will be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will be given». Với give, send, show, tell, offer, câu chủ động thường có hai tân ngữ: người nhận đứng trước, vật đứng sau (They offered me a job). Khi đổi sang bị động, bạn có thể đưa người nhận lên làm chủ ngữ, còn vật đứng ngay sau quá khứ phân từ V3: I was offered a job. Be chia theo chủ ngữ mới và theo thì của câu: is, was, has been, will be.",
+            "«given» đứng sau «be» theo trật tự «will be given».",
+            "Đặt «will» trước «be» trong cụm «will be given».",
+            "«given» ở cuối cụm «will be given», sau «be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGM9SG09XQC0HBT9RSNW-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGMN4HCH6WX4J5YXH51J",
+          "tokens": [
+            "You",
+            "be",
+            "will",
+            "sent",
+            "a",
+            "reminder",
+            "the",
+            "day",
+            "before."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "will be sent",
+            "sent will be",
+            "will sent be"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «will» trước «be» trong cụm «will be sent». Với give, send, show, tell, offer, câu chủ động thường có hai tân ngữ: người nhận đứng trước, vật đứng sau (They offered me a job). Khi đổi sang bị động, bạn có thể đưa người nhận lên làm chủ ngữ, còn vật đứng ngay sau quá khứ phân từ V3: I was offered a job. Be chia theo chủ ngữ mới và theo thì của câu: is, was, has been, will be."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (người nhận) + be + V3 + O (vật) · give, send, show, tell, offer",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGMA3HRMC6PRVNN8WXSZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với give, send, show, tell, offer, câu chủ động thường có hai tân ngữ: người nhận đứng trước, vật đứng sau (They offered me a job). Khi đổi sang bị động, bạn có thể đưa người nhận lên làm chủ ngữ, còn vật đứng ngay sau quá khứ phân từ V3: I was offered a job. Be chia theo chủ ngữ mới và theo thì của câu: is, was, has been, will be.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (người nhận) + be + V3 + O (vật) · give, send, show, tell, offer."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGMCJ8XZVQG8QKNCQXT2": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGMRCRAJEWPFQTDFHQV5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGMRCRAJEWPFQTDFHQV5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGMVW93VE25K303SBX48",
+          "blankStart": 16,
+          "blankEnd": 27,
+          "options": [
+            "given be to",
+            "to be given",
+            "be to given",
+            "be given to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «be» trước «given» trong cụm «be given to».",
+            "«to» ở cuối cụm «be given to», sau «given».",
+            "«to» đứng sau «given» theo trật tự «be given to».",
+            "Trong câu này dùng «be given to». Với cùng nhóm give, send, show, offer, bạn cũng có thể đưa vật lên làm chủ ngữ. Khi đó người nhận chuyển ra sau V3 và phải có to đứng trước, vì to cho thấy vật đi tới người nhận: The invoice was sent to the customer. Hai cách (người nhận hay vật làm chủ ngữ) đều đúng và cùng nghĩa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGMRCRAJEWPFQTDFHQV5-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGMW54633BWCG9XHZQR0",
+          "blankStart": 22,
+          "blankEnd": 33,
+          "options": [
+            "to be given",
+            "be to given",
+            "be given to",
+            "given be to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «be given to», sau «given».",
+            "«to» đứng sau «given» theo trật tự «be given to».",
+            "Trong câu này dùng «be given to». Với cùng nhóm give, send, show, offer, bạn cũng có thể đưa vật lên làm chủ ngữ. Khi đó người nhận chuyển ra sau V3 và phải có to đứng trước, vì to cho thấy vật đi tới người nhận: The invoice was sent to the customer. Hai cách (người nhận hay vật làm chủ ngữ) đều đúng và cùng nghĩa.",
+            "Đặt «be» trước «given» trong cụm «be given to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGMRCRAJEWPFQTDFHQV5-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGN0BBW2HJTA8X2FFV5S",
+          "tokens": [
+            "The",
+            "new",
+            "schedule",
+            "will",
+            "sent",
+            "be",
+            "to",
+            "you",
+            "by",
+            "email."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "be to sent",
+            "be sent to",
+            "to be sent"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «be» trước «sent» trong cụm «be sent to». Với cùng nhóm give, send, show, offer, bạn cũng có thể đưa vật lên làm chủ ngữ. Khi đó người nhận chuyển ra sau V3 và phải có to đứng trước, vì to cho thấy vật đi tới người nhận: The invoice was sent to the customer. Hai cách (người nhận hay vật làm chủ ngữ) đều đúng và cùng nghĩa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (vật) + be + V3 + to + người · give, send, show, tell, offer",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGMSZNFRBCQZZ8TPZ8RZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với cùng nhóm give, send, show, offer, bạn cũng có thể đưa vật lên làm chủ ngữ. Khi đó người nhận chuyển ra sau V3 và phải có to đứng trước, vì to cho thấy vật đi tới người nhận: The invoice was sent to the customer. Hai cách (người nhận hay vật làm chủ ngữ) đều đúng và cùng nghĩa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (vật) + be + V3 + to + người · give, send, show, tell, offer."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGMVW93VE25K303SBX48": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGN69CTMV313T98G09DT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGN69CTMV313T98G09DT-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGN9CQGEZGZ2Y42RZFMG",
+          "blankStart": 17,
+          "blankEnd": 30,
+          "options": [
+            "bought be for",
+            "be bought for",
+            "be for bought",
+            "for be bought"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «be» trước «bought» trong cụm «be bought for».",
+            "Trong câu này dùng «be bought for». Với buy, make, cook, find, việc được làm vì ai, để ai được hưởng, nên người nhận đứng sau for chứ không phải to. Ở câu bị động, bạn đưa vật lên làm chủ ngữ, rồi thêm for + người ở sau V3: A table has been found for us. Giới từ này cũng chính là giới từ trong câu chủ động: She cooked dinner for us.",
+            "«for» đứng sau «bought» theo trật tự «be bought for».",
+            "«for» ở cuối cụm «be bought for», sau «bought»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGN69CTMV313T98G09DT-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGNF64T7PKGNB98D0FA7",
+          "blankStart": 18,
+          "blankEnd": 30,
+          "options": [
+            "found be for",
+            "be for found",
+            "be found for",
+            "for be found"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «be» trước «found» trong cụm «be found for».",
+            "«for» đứng sau «found» theo trật tự «be found for».",
+            "Trong câu này dùng «be found for». Với buy, make, cook, find, việc được làm vì ai, để ai được hưởng, nên người nhận đứng sau for chứ không phải to. Ở câu bị động, bạn đưa vật lên làm chủ ngữ, rồi thêm for + người ở sau V3: A table has been found for us. Giới từ này cũng chính là giới từ trong câu chủ động: She cooked dinner for us.",
+            "«for» ở cuối cụm «be found for», sau «found»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGN69CTMV313T98G09DT-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGNKTWH74FE5SEYY6A9A",
+          "tokens": [
+            "Some",
+            "flowers",
+            "will",
+            "bought",
+            "be",
+            "for",
+            "Mai."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "be bought for",
+            "be for bought",
+            "for be bought"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «be» trước «bought» trong cụm «be bought for». Với buy, make, cook, find, việc được làm vì ai, để ai được hưởng, nên người nhận đứng sau for chứ không phải to. Ở câu bị động, bạn đưa vật lên làm chủ ngữ, rồi thêm for + người ở sau V3: A table has been found for us. Giới từ này cũng chính là giới từ trong câu chủ động: She cooked dinner for us."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (vật) + be + V3 + for + người · buy, make, cook, find",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGN73MNKREQAHMFD3SFQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với buy, make, cook, find, việc được làm vì ai, để ai được hưởng, nên người nhận đứng sau for chứ không phải to. Ở câu bị động, bạn đưa vật lên làm chủ ngữ, rồi thêm for + người ở sau V3: A table has been found for us. Giới từ này cũng chính là giới từ trong câu chủ động: She cooked dinner for us.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (vật) + be + V3 + for + người · buy, make, cook, find."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGN9CQGEZGZ2Y42RZFMG": [
+            {
+              "start": 17,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGNPWF23Q7D0FBBHTR8R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGNPWF23Q7D0FBBHTR8R-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGNW4C553KKSB4T4Q3P7",
+          "blankStart": 20,
+          "blankEnd": 35,
+          "options": [
+            "to be explained",
+            "be explained to",
+            "explained be to",
+            "be to explained"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «be explained to», sau «explained».",
+            "Trong câu này dùng «be explained to». Explain, suggest, describe nghe giống give nhưng không có hai tân ngữ: người nghe luôn đi sau to (She explained the plan to us). Vì vậy ở câu bị động, chỉ điều được giải thích, gợi ý hay mô tả mới lên làm chủ ngữ, còn người nghe vẫn đứng sau to: The plan was explained to us. Nếu không cần nói ai nghe thì bỏ luôn phần to + người.",
+            "Đặt «be» trước «explained» trong cụm «be explained to».",
+            "«to» đứng sau «explained» theo trật tự «be explained to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGNPWF23Q7D0FBBHTR8R-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGP2AWATCWRET4FNHEYE",
+          "blankStart": 23,
+          "blankEnd": 38,
+          "options": [
+            "be explained to",
+            "explained be to",
+            "to be explained",
+            "be to explained"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «be explained to». Explain, suggest, describe nghe giống give nhưng không có hai tân ngữ: người nghe luôn đi sau to (She explained the plan to us). Vì vậy ở câu bị động, chỉ điều được giải thích, gợi ý hay mô tả mới lên làm chủ ngữ, còn người nghe vẫn đứng sau to: The plan was explained to us. Nếu không cần nói ai nghe thì bỏ luôn phần to + người.",
+            "Đặt «be» trước «explained» trong cụm «be explained to».",
+            "«to» ở cuối cụm «be explained to», sau «explained».",
+            "«to» đứng sau «explained» theo trật tự «be explained to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGNPWF23Q7D0FBBHTR8R-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGNPWF23Q7D0FBBHTR8S",
+          "tokens": [
+            "The",
+            "new",
+            "policy",
+            "was",
+            "to",
+            "explained",
+            "all",
+            "staff."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "explained to all",
+            "explained all to",
+            "all explained to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «explained» trước «to» trong cụm «explained to all». Explain, suggest, describe nghe giống give nhưng không có hai tân ngữ: người nghe luôn đi sau to (She explained the plan to us). Vì vậy ở câu bị động, chỉ điều được giải thích, gợi ý hay mô tả mới lên làm chủ ngữ, còn người nghe vẫn đứng sau to: The plan was explained to us. Nếu không cần nói ai nghe thì bỏ luôn phần to + người."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (điều) + be + V3 (+ to + người) · explain, suggest, describe",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGNPWF23Q7D0FBBHTR8S",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Explain, suggest, describe nghe giống give nhưng không có hai tân ngữ: người nghe luôn đi sau to (She explained the plan to us). Vì vậy ở câu bị động, chỉ điều được giải thích, gợi ý hay mô tả mới lên làm chủ ngữ, còn người nghe vẫn đứng sau to: The plan was explained to us. Nếu không cần nói ai nghe thì bỏ luôn phần to + người.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (điều) + be + V3 (+ to + người) · explain, suggest, describe."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGNPWF23Q7D0FBBHTR8S": [
+            {
+              "start": 19,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGP3ZP5YCEFZRAFTNSNF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGP3ZP5YCEFZRAFTNSNF-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGP4KY7Q76JJ4JNT0NBA",
+          "blankStart": 20,
+          "blankEnd": 33,
+          "options": [
+            "be dealt with",
+            "be with dealt",
+            "dealt be with",
+            "with be dealt"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «be dealt with». Nhiều động từ phải đi với giới từ mới đủ nghĩa: look after (chăm sóc), deal with (xử lý), laugh at (cười nhạo), listen to, pay for, look into (xem xét). Khi đổi sang bị động, người hoặc vật đứng sau giới từ lên làm chủ ngữ, còn giới từ ở lại ngay sau V3: Your complaint will be dealt with soon. Bỏ giới từ đi thì câu sai nghĩa hoặc sai ngữ pháp.",
+            "«with» đứng sau «dealt» theo trật tự «be dealt with».",
+            "Đặt «be» trước «dealt» trong cụm «be dealt with».",
+            "«with» ở cuối cụm «be dealt with», sau «dealt»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGP3ZP5YCEFZRAFTNSNF-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGP4KY7Q76JJ4JNT0NBB",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "after looked by",
+            "looked after by",
+            "looked by after",
+            "by looked after"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «looked» trước «after» trong cụm «looked after by».",
+            "Trong câu này dùng «looked after by». Nhiều động từ phải đi với giới từ mới đủ nghĩa: look after (chăm sóc), deal with (xử lý), laugh at (cười nhạo), listen to, pay for, look into (xem xét). Khi đổi sang bị động, người hoặc vật đứng sau giới từ lên làm chủ ngữ, còn giới từ ở lại ngay sau V3: Your complaint will be dealt with soon. Bỏ giới từ đi thì câu sai nghĩa hoặc sai ngữ pháp.",
+            "«by» đứng sau «after» theo trật tự «looked after by».",
+            "«by» ở cuối cụm «looked after by», sau «after»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGP3ZP5YCEFZRAFTNSNF-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGP5KYKWNQ9BQH61YPRT",
+          "tokens": [
+            "He",
+            "was",
+            "at",
+            "laughed",
+            "by",
+            "his",
+            "classmates",
+            "because",
+            "of",
+            "his",
+            "old",
+            "shoes."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "laughed by at",
+            "laughed at by",
+            "by laughed at"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «laughed» trước «at» trong cụm «laughed at by». Nhiều động từ phải đi với giới từ mới đủ nghĩa: look after (chăm sóc), deal with (xử lý), laugh at (cười nhạo), listen to, pay for, look into (xem xét). Khi đổi sang bị động, người hoặc vật đứng sau giới từ lên làm chủ ngữ, còn giới từ ở lại ngay sau V3: Your complaint will be dealt with soon. Bỏ giới từ đi thì câu sai nghĩa hoặc sai ngữ pháp."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + V3 + giới từ (+ by + O) · be looked after · be laughed at · be dealt with",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGP4KY7Q76JJ4JNT0NBA",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Nhiều động từ phải đi với giới từ mới đủ nghĩa: look after (chăm sóc), deal with (xử lý), laugh at (cười nhạo), listen to, pay for, look into (xem xét). Khi đổi sang bị động, người hoặc vật đứng sau giới từ lên làm chủ ngữ, còn giới từ ở lại ngay sau V3: Your complaint will be dealt with soon. Bỏ giới từ đi thì câu sai nghĩa hoặc sai ngữ pháp.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + V3 + giới từ (+ by + O) · be looked after · be laughed at · be dealt with."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGP4KY7Q76JJ4JNT0NBA": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGP4KY7Q76JJ4JNT0NBB": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGP5KYKWNQ9BQH61YPRT": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGPHRYYH24QC3G22G6BP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGPHRYYH24QC3G22G6BP-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YGPRCGK33XKA9RCN0W4Y",
+          "blankStart": 20,
+          "blankEnd": 30,
+          "options": [
+            "made be to",
+            "be made to",
+            "be to made",
+            "to be made"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «be» trước «made» trong cụm «be made to».",
+            "Trong câu này dùng «be made to». Câu chủ động The boss made us stay late nói về người bắt. Muốn kể từ phía người phải làm, ta đưa người ấy lên làm chủ ngữ và dùng be made to + động từ nguyên thể, nghĩa là bị bắt phải làm gì: We were made to stay late. Be chia theo chủ ngữ và thì như mọi câu bị động: is made to, was made to, will be made to, has been made to.",
+            "«to» đứng sau «made» theo trật tự «be made to».",
+            "«to» ở cuối cụm «be made to», sau «made»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGPHRYYH24QC3G22G6BP-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YGPYY2RJF9PQCHPWYVFM",
+          "blankStart": 17,
+          "blankEnd": 27,
+          "options": [
+            "made be to",
+            "be made to",
+            "to be made",
+            "be to made"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «be» trước «made» trong cụm «be made to».",
+            "Trong câu này dùng «be made to». Câu chủ động The boss made us stay late nói về người bắt. Muốn kể từ phía người phải làm, ta đưa người ấy lên làm chủ ngữ và dùng be made to + động từ nguyên thể, nghĩa là bị bắt phải làm gì: We were made to stay late. Be chia theo chủ ngữ và thì như mọi câu bị động: is made to, was made to, will be made to, has been made to.",
+            "«to» ở cuối cụm «be made to», sau «made».",
+            "«to» đứng sau «made» theo trật tự «be made to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGPHRYYH24QC3G22G6BP-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YGPHRYYH24QC3G22G6BQ",
+          "tokens": [
+            "We",
+            "made",
+            "were",
+            "to",
+            "wait",
+            "for",
+            "two",
+            "hours",
+            "at",
+            "passport",
+            "control."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "were to made",
+            "to were made",
+            "were made to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «were» trước «made» trong cụm «were made to». Câu chủ động The boss made us stay late nói về người bắt. Muốn kể từ phía người phải làm, ta đưa người ấy lên làm chủ ngữ và dùng be made to + động từ nguyên thể, nghĩa là bị bắt phải làm gì: We were made to stay late. Be chia theo chủ ngữ và thì như mọi câu bị động: is made to, was made to, will be made to, has been made to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + made to + V (chủ động: make + O + V)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGPHRYYH24QC3G22G6BQ",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu chủ động The boss made us stay late nói về người bắt. Muốn kể từ phía người phải làm, ta đưa người ấy lên làm chủ ngữ và dùng be made to + động từ nguyên thể, nghĩa là bị bắt phải làm gì: We were made to stay late. Be chia theo chủ ngữ và thì như mọi câu bị động: is made to, was made to, will be made to, has been made to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + made to + V (chủ động: make + O + V)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGPHRYYH24QC3G22G6BQ": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGQ0WC9A32EVXT8FKWGE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGQ0WC9A32EVXT8FKWGE-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YGQ15MMRXN5M7HJQ88J5",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "was seen to",
+            "was to seen",
+            "to was seen",
+            "seen was to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was seen to». Câu chủ động Someone saw him leave nói về người nhìn thấy. Khi người thấy không quan trọng, ta đưa người bị thấy lên làm chủ ngữ, và động từ nguyên thể phải thêm to: He was seen to leave. Dạng này nói người ta thấy hay nghe trọn cả việc từ đầu đến cuối, và hay gặp trong tin tức, lời khai của nhân chứng.",
+            "«to» đứng sau «seen» theo trật tự «was seen to».",
+            "«to» ở cuối cụm «was seen to», sau «seen».",
+            "Đặt «was» trước «seen» trong cụm «was seen to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGQ0WC9A32EVXT8FKWGE-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YGQ15MMRXN5M7HJQ88J6",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "heard was to",
+            "to was heard",
+            "was heard to",
+            "was to heard"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «was» trước «heard» trong cụm «was heard to».",
+            "«to» ở cuối cụm «was heard to», sau «heard».",
+            "Trong câu này dùng «was heard to». Câu chủ động Someone saw him leave nói về người nhìn thấy. Khi người thấy không quan trọng, ta đưa người bị thấy lên làm chủ ngữ, và động từ nguyên thể phải thêm to: He was seen to leave. Dạng này nói người ta thấy hay nghe trọn cả việc từ đầu đến cuối, và hay gặp trong tin tức, lời khai của nhân chứng.",
+            "«to» đứng sau «heard» theo trật tự «was heard to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGQ0WC9A32EVXT8FKWGE-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YGQ22STKGG54C25MK9R3",
+          "tokens": [
+            "Two",
+            "men",
+            "seen",
+            "were",
+            "to",
+            "climb",
+            "over",
+            "the",
+            "warehouse",
+            "fence."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to were seen",
+            "were seen to",
+            "were to seen"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «were» trước «seen» trong cụm «were seen to». Câu chủ động Someone saw him leave nói về người nhìn thấy. Khi người thấy không quan trọng, ta đưa người bị thấy lên làm chủ ngữ, và động từ nguyên thể phải thêm to: He was seen to leave. Dạng này nói người ta thấy hay nghe trọn cả việc từ đầu đến cuối, và hay gặp trong tin tức, lời khai của nhân chứng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + seen / heard + to V (chủ động: see / hear + O + V)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGQ15MMRXN5M7HJQ88J5",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu chủ động Someone saw him leave nói về người nhìn thấy. Khi người thấy không quan trọng, ta đưa người bị thấy lên làm chủ ngữ, và động từ nguyên thể phải thêm to: He was seen to leave. Dạng này nói người ta thấy hay nghe trọn cả việc từ đầu đến cuối, và hay gặp trong tin tức, lời khai của nhân chứng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + seen / heard + to V (chủ động: see / hear + O + V)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGQ15MMRXN5M7HJQ88J5": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGQ15MMRXN5M7HJQ88J6": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGQ22STKGG54C25MK9R3": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGQF5T4QPK4KXRE0TK26",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGQF5T4QPK4KXRE0TK26-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGQJ0JMGYYHTGZMZ1GKK",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "heard could be",
+            "could be heard",
+            "could heard be",
+            "be could heard"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«heard» ở cuối cụm «could be heard», sau «be».",
+            "Trong câu này dùng «could be heard». Nếu câu chủ động dùng V-ing (Someone heard her crying), khi đổi sang bị động ta giữ nguyên V-ing và không thêm to: She was heard crying. Dạng này nói người ta thấy hay nghe việc đang diễn ra lúc đó, có thể chỉ một đoạn chứ không phải cả việc. Nó rất hay gặp khi kể lại, như was last seen walking.",
+            "«heard» đứng sau «be» theo trật tự «could be heard».",
+            "Đặt «could» trước «be» trong cụm «could be heard»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGQF5T4QPK4KXRE0TK26-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGQGYCMQ9YTB1G6SFFJB",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "was seen walking",
+            "was walking seen",
+            "walking was seen",
+            "seen was walking"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was seen walking». Nếu câu chủ động dùng V-ing (Someone heard her crying), khi đổi sang bị động ta giữ nguyên V-ing và không thêm to: She was heard crying. Dạng này nói người ta thấy hay nghe việc đang diễn ra lúc đó, có thể chỉ một đoạn chứ không phải cả việc. Nó rất hay gặp khi kể lại, như was last seen walking.",
+            "«walking» đứng sau «seen» theo trật tự «was seen walking».",
+            "«walking» ở cuối cụm «was seen walking», sau «seen».",
+            "Đặt «was» trước «seen» trong cụm «was seen walking»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGQF5T4QPK4KXRE0TK26-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGQGYCMQ9YTB1G6SFFJC",
+          "tokens": [
+            "She",
+            "heard",
+            "was",
+            "crying",
+            "in",
+            "the",
+            "toilets",
+            "after",
+            "the",
+            "meeting."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was heard crying",
+            "was crying heard",
+            "crying was heard"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «heard» trong cụm «was heard crying». Nếu câu chủ động dùng V-ing (Someone heard her crying), khi đổi sang bị động ta giữ nguyên V-ing và không thêm to: She was heard crying. Dạng này nói người ta thấy hay nghe việc đang diễn ra lúc đó, có thể chỉ một đoạn chứ không phải cả việc. Nó rất hay gặp khi kể lại, như was last seen walking."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + seen / heard + V-ing (chủ động: see / hear + O + V-ing)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGQGYCMQ9YTB1G6SFFJB",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Nếu câu chủ động dùng V-ing (Someone heard her crying), khi đổi sang bị động ta giữ nguyên V-ing và không thêm to: She was heard crying. Dạng này nói người ta thấy hay nghe việc đang diễn ra lúc đó, có thể chỉ một đoạn chứ không phải cả việc. Nó rất hay gặp khi kể lại, như was last seen walking.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + seen / heard + V-ing (chủ động: see / hear + O + V-ing)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGQJ0JMGYYHTGZMZ1GKK": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGQGYCMQ9YTB1G6SFFJB": [
+            {
+              "start": 16,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGQGYCMQ9YTB1G6SFFJC": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGQYACWDES06J6XH5DNB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGQYACWDES06J6XH5DNB-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YGR0H5EWK76X7F5F4VG4",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "be to allowed",
+            "allowed be to",
+            "be allowed to",
+            "to be allowed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «allowed» theo trật tự «be allowed to».",
+            "Đặt «be» trước «allowed» trong cụm «be allowed to».",
+            "Trong câu này dùng «be allowed to». Khi let nghĩa là cho phép (My manager let me leave early), câu này không đổi sang bị động bằng let được. Muốn nói từ phía người được phép, ta dùng be allowed to + động từ nguyên thể: I was allowed to leave early. Be chia theo chủ ngữ và thì: am / is / are allowed to, was / were allowed to, will be allowed to, has been allowed to.",
+            "«to» ở cuối cụm «be allowed to», sau «allowed»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGQYACWDES06J6XH5DNB-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YGR3BA4HPD705W0ND1JJ",
+          "blankStart": 10,
+          "blankEnd": 24,
+          "options": [
+            "to not allowed",
+            "allowed not to",
+            "not to allowed",
+            "not allowed to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «not allowed to», sau «allowed».",
+            "Đặt «not» trước «allowed» trong cụm «not allowed to».",
+            "«to» đứng sau «allowed» theo trật tự «not allowed to».",
+            "Trong câu này dùng «not allowed to». Khi let nghĩa là cho phép (My manager let me leave early), câu này không đổi sang bị động bằng let được. Muốn nói từ phía người được phép, ta dùng be allowed to + động từ nguyên thể: I was allowed to leave early. Be chia theo chủ ngữ và thì: am / is / are allowed to, was / were allowed to, will be allowed to, has been allowed to."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGQYACWDES06J6XH5DNB-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YGR4TM7AQGYCBSC9C62W",
+          "tokens": [
+            "You",
+            "won't",
+            "allowed",
+            "be",
+            "to",
+            "enter",
+            "the",
+            "building",
+            "without",
+            "your",
+            "pass."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "be allowed to",
+            "be to allowed",
+            "to be allowed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «be» trước «allowed» trong cụm «be allowed to». Khi let nghĩa là cho phép (My manager let me leave early), câu này không đổi sang bị động bằng let được. Muốn nói từ phía người được phép, ta dùng be allowed to + động từ nguyên thể: I was allowed to leave early. Be chia theo chủ ngữ và thì: am / is / are allowed to, was / were allowed to, will be allowed to, has been allowed to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be (not) + allowed to + V (chủ động: let + O + V)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGQYACWDES06J6XH5DNC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi let nghĩa là cho phép (My manager let me leave early), câu này không đổi sang bị động bằng let được. Muốn nói từ phía người được phép, ta dùng be allowed to + động từ nguyên thể: I was allowed to leave early. Be chia theo chủ ngữ và thì: am / is / are allowed to, was / were allowed to, will be allowed to, has been allowed to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be (not) + allowed to + V (chủ động: let + O + V)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGR0H5EWK76X7F5F4VG4": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGM9SG09XQC0HBT9RSNW",
+        "sourceKey": "mixed-01M9N7YGM9SG09XQC0HBT9RSNW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGM9SG09XQC0HBT9RSNW",
+        "sourceKey": "mixed-01M9N7YGM9SG09XQC0HBT9RSNW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGMRCRAJEWPFQTDFHQV5",
+        "sourceKey": "mixed-01M9N7YGMRCRAJEWPFQTDFHQV5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGMRCRAJEWPFQTDFHQV5",
+        "sourceKey": "mixed-01M9N7YGMRCRAJEWPFQTDFHQV5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGN69CTMV313T98G09DT",
+        "sourceKey": "mixed-01M9N7YGN69CTMV313T98G09DT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGN69CTMV313T98G09DT",
+        "sourceKey": "mixed-01M9N7YGN69CTMV313T98G09DT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGNPWF23Q7D0FBBHTR8R",
+        "sourceKey": "mixed-01M9N7YGNPWF23Q7D0FBBHTR8R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGNPWF23Q7D0FBBHTR8R",
+        "sourceKey": "mixed-01M9N7YGNPWF23Q7D0FBBHTR8R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGP3ZP5YCEFZRAFTNSNF",
+        "sourceKey": "mixed-01M9N7YGP3ZP5YCEFZRAFTNSNF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGP3ZP5YCEFZRAFTNSNF",
+        "sourceKey": "mixed-01M9N7YGP3ZP5YCEFZRAFTNSNF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGPHRYYH24QC3G22G6BP",
+        "sourceKey": "mixed-01M9N7YGPHRYYH24QC3G22G6BP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGPHRYYH24QC3G22G6BP",
+        "sourceKey": "mixed-01M9N7YGPHRYYH24QC3G22G6BP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGQ0WC9A32EVXT8FKWGE",
+        "sourceKey": "mixed-01M9N7YGQ0WC9A32EVXT8FKWGE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGQ0WC9A32EVXT8FKWGE",
+        "sourceKey": "mixed-01M9N7YGQ0WC9A32EVXT8FKWGE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGQF5T4QPK4KXRE0TK26",
+        "sourceKey": "mixed-01M9N7YGQF5T4QPK4KXRE0TK26-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGQF5T4QPK4KXRE0TK26",
+        "sourceKey": "mixed-01M9N7YGQF5T4QPK4KXRE0TK26-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGQYACWDES06J6XH5DNB",
+        "sourceKey": "mixed-01M9N7YGQYACWDES06J6XH5DNB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGQYACWDES06J6XH5DNB",
+        "sourceKey": "mixed-01M9N7YGQYACWDES06J6XH5DNB-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

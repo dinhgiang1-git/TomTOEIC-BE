@@ -1,0 +1,593 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-make-let",
+  "lessonId": "01M9EYZ3M1W7NEGKQRYC2MSNMC",
+  "sourceSha256": "6142a0ad5bf8d8cc1435465fb2ce844b85731d922d0f4784b5dac6e831c96687",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3M2NE4DK314PZJP1DPK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3M2NE4DK314PZJP1DPK-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3M5VRN4XMFRF6BESA51",
+          "blankStart": 5,
+          "blankEnd": 27,
+          "options": [
+            "make meetings everyone",
+            "everyone meetings make",
+            "meetings everyone make",
+            "meetings make everyone"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «meetings» trước «make» trong cụm «meetings make everyone».",
+            "«everyone» ở cuối cụm «meetings make everyone», sau «make».",
+            "«everyone» đứng sau «make» theo trật tự «meetings make everyone».",
+            "Trong câu này dùng «meetings make everyone». Make + người + động từ có hai nghĩa gần nhau: bắt ai làm một việc dù họ không muốn, hoặc khiến ai làm gì (khóc, cười, nghĩ…) mà không ai ép. Người đứng sau make là tân ngữ nên dùng me, him, her, us, them. Động từ theo sau ở dạng gốc, không có to."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3M2NE4DK314PZJP1DPK-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3M8E2GHFFSDVW83HT2C",
+          "blankStart": 22,
+          "blankEnd": 34,
+          "options": [
+            "want to stay",
+            "to want stay",
+            "stay want to",
+            "want stay to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «want to stay». Make + người + động từ có hai nghĩa gần nhau: bắt ai làm một việc dù họ không muốn, hoặc khiến ai làm gì (khóc, cười, nghĩ…) mà không ai ép. Người đứng sau make là tân ngữ nên dùng me, him, her, us, them. Động từ theo sau ở dạng gốc, không có to.",
+            "Đặt «want» trước «to» trong cụm «want to stay».",
+            "«stay» ở cuối cụm «want to stay», sau «to».",
+            "«stay» đứng sau «to» theo trật tự «want to stay»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3M2NE4DK314PZJP1DPK-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3M9YR4PN0ET796WRDNM",
+          "tokens": [
+            "Her",
+            "jokes",
+            "make",
+            "always",
+            "us",
+            "laugh."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "us always make",
+            "always make us",
+            "always us make"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «always» trước «make» trong cụm «always make us». Make + người + động từ có hai nghĩa gần nhau: bắt ai làm một việc dù họ không muốn, hoặc khiến ai làm gì (khóc, cười, nghĩ…) mà không ai ép. Người đứng sau make là tân ngữ nên dùng me, him, her, us, them. Động từ theo sau ở dạng gốc, không có to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + make + O + V (không to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3M2NE4DK314PZJP1DPM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Make + người + động từ có hai nghĩa gần nhau: bắt ai làm một việc dù họ không muốn, hoặc khiến ai làm gì (khóc, cười, nghĩ…) mà không ai ép. Người đứng sau make là tân ngữ nên dùng me, him, her, us, them. Động từ theo sau ở dạng gốc, không có to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + make + O + V (không to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3M5VRN4XMFRF6BESA51": [
+            {
+              "start": 5,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3MK7XR87CPQGJGH68DK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3MK7XR87CPQGJGH68DK-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3MMPHYPXWE5QCETJ01H",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "let parents my",
+            "my parents let",
+            "parents let my",
+            "parents my let"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «parents» trước «let» trong cụm «parents let my».",
+            "«my» ở cuối cụm «parents let my», sau «let».",
+            "Trong câu này dùng «parents let my». Let + người + động từ nghĩa là cho phép ai làm việc họ muốn làm. Kiểu câu giống hệt make: người sau let là tân ngữ (me, him, her, us, them), động từ theo sau ở dạng gốc, không có to. Ở hiện tại đơn, chủ ngữ ngôi thứ ba số ít dùng lets.",
+            "«my» đứng sau «let» theo trật tự «parents let my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3MK7XR87CPQGJGH68DK-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3MT5X25CRM0P3KYASK1",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "let parents her",
+            "her parents let",
+            "parents let her",
+            "parents her let"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «parents» trước «let» trong cụm «parents let her».",
+            "«her» ở cuối cụm «parents let her», sau «let».",
+            "Trong câu này dùng «parents let her». Let + người + động từ nghĩa là cho phép ai làm việc họ muốn làm. Kiểu câu giống hệt make: người sau let là tân ngữ (me, him, her, us, them), động từ theo sau ở dạng gốc, không có to. Ở hiện tại đơn, chủ ngữ ngôi thứ ba số ít dùng lets.",
+            "«her» đứng sau «let» theo trật tự «parents let her»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3MK7XR87CPQGJGH68DK-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3MXRY43P822TTNZAPTW",
+          "tokens": [
+            "Her",
+            "let",
+            "parents",
+            "her",
+            "travel",
+            "alone."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "parents let her",
+            "her parents let",
+            "parents her let"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «parents» trước «let» trong cụm «parents let her». Let + người + động từ nghĩa là cho phép ai làm việc họ muốn làm. Kiểu câu giống hệt make: người sau let là tân ngữ (me, him, her, us, them), động từ theo sau ở dạng gốc, không có to. Ở hiện tại đơn, chủ ngữ ngôi thứ ba số ít dùng lets."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + let + O + V (không to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3MK7XR87CPQGJGH68DM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Let + người + động từ nghĩa là cho phép ai làm việc họ muốn làm. Kiểu câu giống hệt make: người sau let là tân ngữ (me, him, her, us, them), động từ theo sau ở dạng gốc, không có to. Ở hiện tại đơn, chủ ngữ ngôi thứ ba số ít dùng lets.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + let + O + V (không to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3MMPHYPXWE5QCETJ01H": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3N3DZT1Z54F5JDH741N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3N3DZT1Z54F5JDH741N-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3N4J9D60MS4V84PYTY7",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "made manager me",
+            "me manager made",
+            "manager me made",
+            "manager made me"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «manager» trước «made» trong cụm «manager made me».",
+            "«me» ở cuối cụm «manager made me», sau «made».",
+            "«me» đứng sau «made» theo trật tự «manager made me».",
+            "Trong câu này dùng «manager made me». Make và let là động từ bất quy tắc. Trong câu khẳng định ở quá khứ, chỉ make hoặc let được chia quá khứ: make → made, còn let giữ nguyên là let (không có letted). Động từ đứng sau người vẫn giữ dạng gốc: My boss made me rewrite the report."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3N3DZT1Z54F5JDH741N-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3N4J9D60MS4V84PYTY8",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "everyone news made",
+            "news everyone made",
+            "news made everyone",
+            "made news everyone"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«everyone» ở cuối cụm «news made everyone», sau «made».",
+            "«everyone» đứng sau «made» theo trật tự «news made everyone».",
+            "Trong câu này dùng «news made everyone». Make và let là động từ bất quy tắc. Trong câu khẳng định ở quá khứ, chỉ make hoặc let được chia quá khứ: make → made, còn let giữ nguyên là let (không có letted). Động từ đứng sau người vẫn giữ dạng gốc: My boss made me rewrite the report.",
+            "Đặt «news» trước «made» trong cụm «news made everyone»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3N3DZT1Z54F5JDH741N-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3N5PGN0N30K6VHK7C1G",
+          "tokens": [
+            "Last",
+            "week",
+            "the",
+            "let",
+            "hotel",
+            "us",
+            "check",
+            "out",
+            "at",
+            "two",
+            "o'clock."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "us hotel let",
+            "hotel let us",
+            "hotel us let"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «hotel» trước «let» trong cụm «hotel let us». Make và let là động từ bất quy tắc. Trong câu khẳng định ở quá khứ, chỉ make hoặc let được chia quá khứ: make → made, còn let giữ nguyên là let (không có letted). Động từ đứng sau người vẫn giữ dạng gốc: My boss made me rewrite the report."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + made + O + V · S + let + O + V (quá khứ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3N4J9D60MS4V84PYTY7",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Make và let là động từ bất quy tắc. Trong câu khẳng định ở quá khứ, chỉ make hoặc let được chia quá khứ: make → made, còn let giữ nguyên là let (không có letted). Động từ đứng sau người vẫn giữ dạng gốc: My boss made me rewrite the report.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + made + O + V · S + let + O + V (quá khứ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3N4J9D60MS4V84PYTY7": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3N4J9D60MS4V84PYTY8": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3N5PGN0N30K6VHK7C1G": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3NQKG62C3HKXSAVQCWQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3NQKG62C3HKXSAVQCWQ-0",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9EYZ3P1T9BEM0WCRJ45JXDE",
+          "blankStart": 20,
+          "blankEnd": 30,
+          "options": [
+            "do make us",
+            "us make do",
+            "make do us",
+            "make us do"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«do» ở cuối cụm «make us do», sau «us».",
+            "Đặt «make» trước «us» trong cụm «make us do».",
+            "«do» đứng sau «us» theo trật tự «make us do».",
+            "Trong câu này dùng «make us do». Make và let là động từ thường nên câu phủ định và câu hỏi Yes / No cần trợ động từ: don't / Do với I, you, we, they; doesn't / Does với ngôi thứ ba số ít; didn't / Did cho quá khứ với mọi chủ ngữ. Khi đã có do, does, did thì make và let về dạng gốc, và động từ sau người cũng vẫn ở dạng gốc."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3NQKG62C3HKXSAVQCWQ-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3NRVDDH5GS9FZB6RAFV",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "let don't me",
+            "don't me let",
+            "me don't let",
+            "don't let me"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «don't» trước «let» trong cụm «don't let me».",
+            "«me» đứng sau «let» theo trật tự «don't let me».",
+            "«me» ở cuối cụm «don't let me», sau «let».",
+            "Trong câu này dùng «don't let me». Make và let là động từ thường nên câu phủ định và câu hỏi Yes / No cần trợ động từ: don't / Do với I, you, we, they; doesn't / Does với ngôi thứ ba số ít; didn't / Did cho quá khứ với mọi chủ ngữ. Khi đã có do, does, did thì make và let về dạng gốc, và động từ sau người cũng vẫn ở dạng gốc."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3NQKG62C3HKXSAVQCWQ-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3NSZBCT6D379CBYEHMS",
+          "tokens": [
+            "Our",
+            "manager",
+            "make",
+            "doesn't",
+            "us",
+            "work",
+            "at",
+            "weekends."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "doesn't make us",
+            "doesn't us make",
+            "us doesn't make"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «doesn't» trước «make» trong cụm «doesn't make us». Make và let là động từ thường nên câu phủ định và câu hỏi Yes / No cần trợ động từ: don't / Do với I, you, we, they; doesn't / Does với ngôi thứ ba số ít; didn't / Did cho quá khứ với mọi chủ ngữ. Khi đã có do, does, did thì make và let về dạng gốc, và động từ sau người cũng vẫn ở dạng gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't/doesn't/didn't + make/let + O + V · Do/Does/Did + S + make/let + O + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3NRVDDH5GS9FZB6RAFV",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Make và let là động từ thường nên câu phủ định và câu hỏi Yes / No cần trợ động từ: don't / Do với I, you, we, they; doesn't / Does với ngôi thứ ba số ít; didn't / Did cho quá khứ với mọi chủ ngữ. Khi đã có do, does, did thì make và let về dạng gốc, và động từ sau người cũng vẫn ở dạng gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't/doesn't/didn't + make/let + O + V · Do/Does/Did + S + make/let + O + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3NRVDDH5GS9FZB6RAFV": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3NSZBCT6D379CBYEHMS": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3P9GXHGQT92M7DDGK96",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3P9GXHGQT92M7DDGK96-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ3PCK56QTZCH0SN7GERR",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "her Let finish",
+            "Let finish her",
+            "finish Let her",
+            "Let her finish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «Let» trước «her» trong cụm «Let her finish».",
+            "«finish» đứng sau «her» theo trật tự «Let her finish».",
+            "«finish» ở cuối cụm «Let her finish», sau «her».",
+            "Trong câu này dùng «Let her finish». Let còn đứng đầu câu mệnh lệnh. Let me + động từ nghĩa là \"để tôi…\", dùng khi đề nghị làm giúp ai một việc hoặc xin được làm gì. Sau Let cũng có thể là người khác: Let him rest. Muốn bảo đừng để ai làm gì thì dùng Don't let + người + động từ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3P9GXHGQT92M7DDGK96-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ3PFYQSWF7D5G0VSFF34",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "me let know",
+            "let me know",
+            "know let me",
+            "let know me"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «let» trước «me» trong cụm «let me know».",
+            "Trong câu này dùng «let me know». Let còn đứng đầu câu mệnh lệnh. Let me + động từ nghĩa là \"để tôi…\", dùng khi đề nghị làm giúp ai một việc hoặc xin được làm gì. Sau Let cũng có thể là người khác: Let him rest. Muốn bảo đừng để ai làm gì thì dùng Don't let + người + động từ.",
+            "«know» ở cuối cụm «let me know», sau «me».",
+            "«know» đứng sau «me» theo trật tự «let me know»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3P9GXHGQT92M7DDGK96-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ3PA51XXPCJG4T3BVAXR",
+          "tokens": [
+            "Let",
+            "check",
+            "me",
+            "the",
+            "schedule."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the me check",
+            "me the check",
+            "me check the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «me» trước «check» trong cụm «me check the». Let còn đứng đầu câu mệnh lệnh. Let me + động từ nghĩa là \"để tôi…\", dùng khi đề nghị làm giúp ai một việc hoặc xin được làm gì. Sau Let cũng có thể là người khác: Let him rest. Muốn bảo đừng để ai làm gì thì dùng Don't let + người + động từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Let + me / him / her … + V · Don't let + O + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3PA51XXPCJG4T3BVAXR",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Let còn đứng đầu câu mệnh lệnh. Let me + động từ nghĩa là \"để tôi…\", dùng khi đề nghị làm giúp ai một việc hoặc xin được làm gì. Sau Let cũng có thể là người khác: Let him rest. Muốn bảo đừng để ai làm gì thì dùng Don't let + người + động từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Let + me / him / her … + V · Don't let + O + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3PCK56QTZCH0SN7GERR": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3PFYQSWF7D5G0VSFF34": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3PA51XXPCJG4T3BVAXR": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3M2NE4DK314PZJP1DPK",
+        "sourceKey": "mixed-01M9EYZ3M2NE4DK314PZJP1DPK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3M2NE4DK314PZJP1DPK",
+        "sourceKey": "mixed-01M9EYZ3M2NE4DK314PZJP1DPK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3MK7XR87CPQGJGH68DK",
+        "sourceKey": "mixed-01M9EYZ3MK7XR87CPQGJGH68DK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3MK7XR87CPQGJGH68DK",
+        "sourceKey": "mixed-01M9EYZ3MK7XR87CPQGJGH68DK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3N3DZT1Z54F5JDH741N",
+        "sourceKey": "mixed-01M9EYZ3N3DZT1Z54F5JDH741N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3N3DZT1Z54F5JDH741N",
+        "sourceKey": "mixed-01M9EYZ3N3DZT1Z54F5JDH741N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3NQKG62C3HKXSAVQCWQ",
+        "sourceKey": "mixed-01M9EYZ3NQKG62C3HKXSAVQCWQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3NQKG62C3HKXSAVQCWQ",
+        "sourceKey": "mixed-01M9EYZ3NQKG62C3HKXSAVQCWQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3P9GXHGQT92M7DDGK96",
+        "sourceKey": "mixed-01M9EYZ3P9GXHGQT92M7DDGK96-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3P9GXHGQT92M7DDGK96",
+        "sourceKey": "mixed-01M9EYZ3P9GXHGQT92M7DDGK96-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

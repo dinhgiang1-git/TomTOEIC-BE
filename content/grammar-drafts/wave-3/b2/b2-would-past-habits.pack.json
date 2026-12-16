@@ -1,0 +1,652 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-would-past-habits",
+  "lessonId": "01M9N7YEVHT9P1AT5CH6DP7MK4",
+  "sourceSha256": "e752d9a4a466d7fbbeb6b986b804bc354ab97807ac0a0013b1d06238782b2a52",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YEVKKF4NP9M76PB4NS25",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEVKKF4NP9M76PB4NS25-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEVMR7WF7JWFA49NTPV5",
+          "blankStart": 23,
+          "blankEnd": 45,
+          "options": [
+            "tell grandmother would",
+            "grandmother would tell",
+            "grandmother tell would",
+            "would grandmother tell"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«tell» ở cuối cụm «grandmother would tell», sau «would».",
+            "Trong câu này dùng «grandmother would tell». Khi nhớ lại chuyện cũ, ta dùng would + động từ nguyên thể để kể một việc ngày trước làm đi làm lại nhiều lần. Ở đây would không có nghĩa là sẽ, mà gần với hồi đó hay…, lần nào cũng…. Would giống nhau với mọi chủ ngữ, khi nói thường rút gọn thành 'd: When I worked in Da Nang, I'd swim before work.",
+            "«tell» đứng sau «would» theo trật tự «grandmother would tell».",
+            "Đặt «grandmother» trước «would» trong cụm «grandmother would tell»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEVKKF4NP9M76PB4NS25-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEVN2EG0DJ0HB6DYX6DZ",
+          "blankStart": 18,
+          "blankEnd": 35,
+          "options": [
+            "family rent would",
+            "rent family would",
+            "would family rent",
+            "family would rent"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«rent» đứng sau «would» theo trật tự «family would rent».",
+            "«rent» ở cuối cụm «family would rent», sau «would».",
+            "Đặt «family» trước «would» trong cụm «family would rent».",
+            "Trong câu này dùng «family would rent». Khi nhớ lại chuyện cũ, ta dùng would + động từ nguyên thể để kể một việc ngày trước làm đi làm lại nhiều lần. Ở đây would không có nghĩa là sẽ, mà gần với hồi đó hay…, lần nào cũng…. Would giống nhau với mọi chủ ngữ, khi nói thường rút gọn thành 'd: When I worked in Da Nang, I'd swim before work."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEVKKF4NP9M76PB4NS25-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEVP28931CVZPYQFY20H",
+          "tokens": [
+            "On",
+            "Friday",
+            "afternoons,",
+            "the",
+            "whole",
+            "would",
+            "team",
+            "order",
+            "bubble",
+            "tea",
+            "and",
+            "chat",
+            "about",
+            "the",
+            "week."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "team would order",
+            "team order would",
+            "order team would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «team» trước «would» trong cụm «team would order». Khi nhớ lại chuyện cũ, ta dùng would + động từ nguyên thể để kể một việc ngày trước làm đi làm lại nhiều lần. Ở đây would không có nghĩa là sẽ, mà gần với hồi đó hay…, lần nào cũng…. Would giống nhau với mọi chủ ngữ, khi nói thường rút gọn thành 'd: When I worked in Da Nang, I'd swim before work."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(When… / Every…), S + would ('d) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEVMR7WF7JWFA49NTPV5",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 45,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nhớ lại chuyện cũ, ta dùng would + động từ nguyên thể để kể một việc ngày trước làm đi làm lại nhiều lần. Ở đây would không có nghĩa là sẽ, mà gần với hồi đó hay…, lần nào cũng…. Would giống nhau với mọi chủ ngữ, khi nói thường rút gọn thành 'd: When I worked in Da Nang, I'd swim before work.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (When… / Every…), S + would ('d) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEVMR7WF7JWFA49NTPV5": [
+            {
+              "start": 23,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEVN2EG0DJ0HB6DYX6DZ": [
+            {
+              "start": 18,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEVP28931CVZPYQFY20H": [
+            {
+              "start": 32,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEW28N8SRC4XHZGBYC19",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEW28N8SRC4XHZGBYC19-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEW28N8SRC4XHZGBYC1A",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "dad used to",
+            "to dad used",
+            "used dad to",
+            "dad to used"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «dad used to». Khi kể một chuỗi thói quen cũ, người ta thường dùng used to ở câu đầu để báo rằng đang nói về ngày trước, rồi chuyển sang would ở các câu sau cho đỡ lặp. Sau cả hai đều là động từ nguyên thể. Ví dụ: We used to go to Da Lat every April. We'd stay in a little guesthouse.",
+            "«to» ở cuối cụm «dad used to», sau «used».",
+            "Đặt «dad» trước «used» trong cụm «dad used to».",
+            "«to» đứng sau «used» theo trật tự «dad used to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEW28N8SRC4XHZGBYC19-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEW30JVACXE3TZ3B19RB",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "to used work",
+            "used work to",
+            "used to work",
+            "work used to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «used» trước «to» trong cụm «used to work».",
+            "«work» đứng sau «to» theo trật tự «used to work».",
+            "Trong câu này dùng «used to work». Khi kể một chuỗi thói quen cũ, người ta thường dùng used to ở câu đầu để báo rằng đang nói về ngày trước, rồi chuyển sang would ở các câu sau cho đỡ lặp. Sau cả hai đều là động từ nguyên thể. Ví dụ: We used to go to Da Lat every April. We'd stay in a little guesthouse.",
+            "«work» ở cuối cụm «used to work», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEW28N8SRC4XHZGBYC19-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEW30JVACXE3TZ3B19RC",
+          "tokens": [
+            "Our",
+            "used",
+            "team",
+            "to",
+            "meet",
+            "every",
+            "Monday",
+            "morning.",
+            "The",
+            "manager",
+            "would",
+            "read",
+            "out",
+            "the",
+            "sales",
+            "figures",
+            "and",
+            "everyone",
+            "would",
+            "try",
+            "to",
+            "look",
+            "busy."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "team to used",
+            "team used to",
+            "to team used"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «team» trước «used» trong cụm «team used to». Khi kể một chuỗi thói quen cũ, người ta thường dùng used to ở câu đầu để báo rằng đang nói về ngày trước, rồi chuyển sang would ở các câu sau cho đỡ lặp. Sau cả hai đều là động từ nguyên thể. Ví dụ: We used to go to Da Lat every April. We'd stay in a little guesthouse."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + used to + V… · S + would ('d) + V…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEW28N8SRC4XHZGBYC1A",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể một chuỗi thói quen cũ, người ta thường dùng used to ở câu đầu để báo rằng đang nói về ngày trước, rồi chuyển sang would ở các câu sau cho đỡ lặp. Sau cả hai đều là động từ nguyên thể. Ví dụ: We used to go to Da Lat every April. We'd stay in a little guesthouse.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + used to + V… · S + would ('d) + V…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEW28N8SRC4XHZGBYC1A": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEW30JVACXE3TZ3B19RB": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEW30JVACXE3TZ3B19RC": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEWHQSPC3NG6MCWV5K6R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEWHQSPC3NG6MCWV5K6R-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEWMGMC49137WZXDN1BF",
+          "blankStart": 3,
+          "blankEnd": 25,
+          "options": [
+            "grandfather walk would",
+            "would grandfather walk",
+            "grandfather would walk",
+            "walk grandfather would"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«walk» đứng sau «would» theo trật tự «grandfather would walk».",
+            "Đặt «grandfather» trước «would» trong cụm «grandfather would walk».",
+            "Trong câu này dùng «grandfather would walk». Would kể thói quen nên chỉ dùng cho việc lặp lại nhiều lần mà không đếm tổng. Nếu việc chỉ xảy ra một lần, hoặc câu nói rõ tổng cộng mấy lần trong một khoảng đã qua, phải dùng quá khứ đơn. So sánh: Every summer we'd go to Phu Quoc nhưng Last summer we went to Phu Quoc twice.",
+            "«walk» ở cuối cụm «grandfather would walk», sau «would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEWHQSPC3NG6MCWV5K6R-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEWQMREDJNCTQ34Q1161",
+          "blankStart": 31,
+          "blankEnd": 47,
+          "options": [
+            "do workers would",
+            "workers would do",
+            "workers do would",
+            "would workers do"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«do» ở cuối cụm «workers would do», sau «would».",
+            "Trong câu này dùng «workers would do». Would kể thói quen nên chỉ dùng cho việc lặp lại nhiều lần mà không đếm tổng. Nếu việc chỉ xảy ra một lần, hoặc câu nói rõ tổng cộng mấy lần trong một khoảng đã qua, phải dùng quá khứ đơn. So sánh: Every summer we'd go to Phu Quoc nhưng Last summer we went to Phu Quoc twice.",
+            "«do» đứng sau «would» theo trật tự «workers would do».",
+            "Đặt «workers» trước «would» trong cụm «workers would do»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEWHQSPC3NG6MCWV5K6R-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEWQMREDJNCTQ34Q1163",
+          "tokens": [
+            "During",
+            "my",
+            "internship,",
+            "my",
+            "would",
+            "mentor",
+            "check",
+            "my",
+            "reports",
+            "every",
+            "afternoon."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "mentor would check",
+            "mentor check would",
+            "check mentor would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «mentor» trước «would» trong cụm «mentor would check». Would kể thói quen nên chỉ dùng cho việc lặp lại nhiều lần mà không đếm tổng. Nếu việc chỉ xảy ra một lần, hoặc câu nói rõ tổng cộng mấy lần trong một khoảng đã qua, phải dùng quá khứ đơn. So sánh: Every summer we'd go to Phu Quoc nhưng Last summer we went to Phu Quoc twice."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "would + V (lặp lại, không đếm) ↔ V2 (một lần / tổng số lần)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEWJ5F07CKZGE9B0T641",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Would kể thói quen nên chỉ dùng cho việc lặp lại nhiều lần mà không đếm tổng. Nếu việc chỉ xảy ra một lần, hoặc câu nói rõ tổng cộng mấy lần trong một khoảng đã qua, phải dùng quá khứ đơn. So sánh: Every summer we'd go to Phu Quoc nhưng Last summer we went to Phu Quoc twice.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc would + V (lặp lại, không đếm) ↔ V2 (một lần / tổng số lần)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEWMGMC49137WZXDN1BF": [
+            {
+              "start": 3,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEX1FD56V2XYC1TRM3QM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEX1FD56V2XYC1TRM3QM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEX2HA5GNCD4HG2FG8TY",
+          "blankStart": 11,
+          "blankEnd": 21,
+          "options": [
+            "used to be",
+            "used be to",
+            "be used to",
+            "to used be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «used to be». Trạng thái là điều đúng suốt một thời gian chứ không làm đi làm lại: một người thế nào, có gì, sống ở đâu, biết gì, thích gì. Would kể việc theo từng lần nên không dùng cho trạng thái; khi đó dùng used to hoặc quá khứ đơn. Ví dụ: She used to live in Hue, không nói She would live in Hue.",
+            "«be» đứng sau «to» theo trật tự «used to be».",
+            "«be» ở cuối cụm «used to be», sau «to».",
+            "Đặt «used» trước «to» trong cụm «used to be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEX1FD56V2XYC1TRM3QM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEX2HA5GNCD4HG2FG8TZ",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "have used to",
+            "used to have",
+            "used have to",
+            "to used have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» ở cuối cụm «used to have», sau «to».",
+            "Trong câu này dùng «used to have». Trạng thái là điều đúng suốt một thời gian chứ không làm đi làm lại: một người thế nào, có gì, sống ở đâu, biết gì, thích gì. Would kể việc theo từng lần nên không dùng cho trạng thái; khi đó dùng used to hoặc quá khứ đơn. Ví dụ: She used to live in Hue, không nói She would live in Hue.",
+            "«have» đứng sau «to» theo trật tự «used to have».",
+            "Đặt «used» trước «to» trong cụm «used to have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEX1FD56V2XYC1TRM3QM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEX3GDMH2EX1WY8C0MAH",
+          "tokens": [
+            "Hoa",
+            "to",
+            "used",
+            "know",
+            "every",
+            "customer",
+            "by",
+            "name."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "know used to",
+            "used to know",
+            "used know to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to know». Trạng thái là điều đúng suốt một thời gian chứ không làm đi làm lại: một người thế nào, có gì, sống ở đâu, biết gì, thích gì. Would kể việc theo từng lần nên không dùng cho trạng thái; khi đó dùng used to hoặc quá khứ đơn. Ví dụ: She used to live in Hue, không nói She would live in Hue."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + used to + be / have / live / know / like ↔ S + would + V hành động",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEX2HA5GNCD4HG2FG8TY",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trạng thái là điều đúng suốt một thời gian chứ không làm đi làm lại: một người thế nào, có gì, sống ở đâu, biết gì, thích gì. Would kể việc theo từng lần nên không dùng cho trạng thái; khi đó dùng used to hoặc quá khứ đơn. Ví dụ: She used to live in Hue, không nói She would live in Hue.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + used to + be / have / live / know / like ↔ S + would + V hành động."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEX2HA5GNCD4HG2FG8TY": [
+            {
+              "start": 11,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEX2HA5GNCD4HG2FG8TZ": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEX3GDMH2EX1WY8C0MAH": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEXG0VWMDSNNPCMZMY9R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEXG0VWMDSNNPCMZMY9R-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEXG0VWMDSNNPCMZMY9S",
+          "blankStart": 24,
+          "blankEnd": 33,
+          "options": [
+            "took so I",
+            "I so took",
+            "so I took",
+            "so took I"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«took» ở cuối cụm «so I took», sau «I».",
+            "Đặt «so» trước «I» trong cụm «so I took».",
+            "Trong câu này dùng «so I took». Khi kể chuyện đã qua, wouldn't thường mang nghĩa không chịu: có người muốn hay đã cố, nhưng người kia nhất định không làm. Với đồ vật như xe, cửa, máy tính, wouldn't nghĩa là đã thử mà nó vẫn không chạy. Nghĩa này dùng được cho cả một lần cụ thể: The printer wouldn't work this morning.",
+            "«took» đứng sau «I» theo trật tự «so I took»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEXG0VWMDSNNPCMZMY9R-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEXHQRR9HVRJ4M60XG1V",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "him asked three",
+            "three asked him",
+            "asked him three",
+            "asked three him"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «asked» trước «him» trong cụm «asked him three».",
+            "«three» ở cuối cụm «asked him three», sau «him».",
+            "Trong câu này dùng «asked him three». Khi kể chuyện đã qua, wouldn't thường mang nghĩa không chịu: có người muốn hay đã cố, nhưng người kia nhất định không làm. Với đồ vật như xe, cửa, máy tính, wouldn't nghĩa là đã thử mà nó vẫn không chạy. Nghĩa này dùng được cho cả một lần cụ thể: The printer wouldn't work this morning.",
+            "«three» đứng sau «him» theo trật tự «asked him three»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEXG0VWMDSNNPCMZMY9R-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEXJGAT9YE47DE5ZMXBH",
+          "tokens": [
+            "The",
+            "wouldn't",
+            "customer",
+            "accept",
+            "a",
+            "refund;",
+            "she",
+            "wanted",
+            "a",
+            "new",
+            "phone."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "customer wouldn't accept",
+            "customer accept wouldn't",
+            "accept customer wouldn't"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «customer» trước «wouldn't» trong cụm «customer wouldn't accept». Khi kể chuyện đã qua, wouldn't thường mang nghĩa không chịu: có người muốn hay đã cố, nhưng người kia nhất định không làm. Với đồ vật như xe, cửa, máy tính, wouldn't nghĩa là đã thử mà nó vẫn không chạy. Nghĩa này dùng được cho cả một lần cụ thể: The printer wouldn't work this morning."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wouldn't + V (không chịu) ↔ S + didn't + V (không xảy ra)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEXG0VWMDSNNPCMZMY9S",
+        "anchorSpans": [
+          {
+            "start": 24,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện đã qua, wouldn't thường mang nghĩa không chịu: có người muốn hay đã cố, nhưng người kia nhất định không làm. Với đồ vật như xe, cửa, máy tính, wouldn't nghĩa là đã thử mà nó vẫn không chạy. Nghĩa này dùng được cho cả một lần cụ thể: The printer wouldn't work this morning.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wouldn't + V (không chịu) ↔ S + didn't + V (không xảy ra)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEXG0VWMDSNNPCMZMY9S": [
+            {
+              "start": 24,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEXHQRR9HVRJ4M60XG1V": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEXJGAT9YE47DE5ZMXBH": [
+            {
+              "start": 4,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YEVKKF4NP9M76PB4NS25",
+        "sourceKey": "mixed-01M9N7YEVKKF4NP9M76PB4NS25-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEVKKF4NP9M76PB4NS25",
+        "sourceKey": "mixed-01M9N7YEVKKF4NP9M76PB4NS25-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEW28N8SRC4XHZGBYC19",
+        "sourceKey": "mixed-01M9N7YEW28N8SRC4XHZGBYC19-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEW28N8SRC4XHZGBYC19",
+        "sourceKey": "mixed-01M9N7YEW28N8SRC4XHZGBYC19-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEWHQSPC3NG6MCWV5K6R",
+        "sourceKey": "mixed-01M9N7YEWHQSPC3NG6MCWV5K6R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEWHQSPC3NG6MCWV5K6R",
+        "sourceKey": "mixed-01M9N7YEWHQSPC3NG6MCWV5K6R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEX1FD56V2XYC1TRM3QM",
+        "sourceKey": "mixed-01M9N7YEX1FD56V2XYC1TRM3QM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEX1FD56V2XYC1TRM3QM",
+        "sourceKey": "mixed-01M9N7YEX1FD56V2XYC1TRM3QM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEXG0VWMDSNNPCMZMY9R",
+        "sourceKey": "mixed-01M9N7YEXG0VWMDSNNPCMZMY9R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEXG0VWMDSNNPCMZMY9R",
+        "sourceKey": "mixed-01M9N7YEXG0VWMDSNNPCMZMY9R-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

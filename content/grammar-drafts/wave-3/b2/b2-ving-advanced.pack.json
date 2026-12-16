@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-ving-advanced",
+  "lessonId": "01M9N7YGA130HP96WYKV6YARWN",
+  "sourceSha256": "4e8682d19d203c6736fdf54f737ec760828182179e8b6aad19d9895a057446c0",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGA3A6W8P64KFT1YGHNJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGA3A6W8P64KFT1YGHNJ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGA3A6W8P64KFT1YGHNK",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "for not replying",
+            "replying for not",
+            "not for replying",
+            "for replying not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «for not replying». Sau những động từ như regret, admit, mind, suggest và sau giới từ, động từ thứ hai luôn ở dạng -ing. Muốn nói việc đó không xảy ra, bạn chỉ cần đặt not ngay trước dạng -ing, động từ vẫn giữ đuôi -ing: I'm sorry for not calling you back. Dạng -ing không có trợ động từ đi kèm, nên ở đây không có chỗ cho don't hay didn't.",
+            "«replying» ở cuối cụm «for not replying», sau «not».",
+            "Đặt «for» trước «not» trong cụm «for not replying».",
+            "«replying» đứng sau «not» theo trật tự «for not replying»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGA3A6W8P64KFT1YGHNJ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGA44P8D1Q1HVYQ8D903",
+          "blankStart": 14,
+          "blankEnd": 31,
+          "options": [
+            "about not getting",
+            "about getting not",
+            "not about getting",
+            "getting about not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «about not getting». Sau những động từ như regret, admit, mind, suggest và sau giới từ, động từ thứ hai luôn ở dạng -ing. Muốn nói việc đó không xảy ra, bạn chỉ cần đặt not ngay trước dạng -ing, động từ vẫn giữ đuôi -ing: I'm sorry for not calling you back. Dạng -ing không có trợ động từ đi kèm, nên ở đây không có chỗ cho don't hay didn't.",
+            "«getting» đứng sau «not» theo trật tự «about not getting».",
+            "Đặt «about» trước «not» trong cụm «about not getting».",
+            "«getting» ở cuối cụm «about not getting», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGA3A6W8P64KFT1YGHNJ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGA44P8D1Q1HVYQ8D904",
+          "tokens": [
+            "We",
+            "saved",
+            "a",
+            "lot",
+            "of",
+            "money",
+            "not",
+            "by",
+            "taking",
+            "a",
+            "taxi",
+            "to",
+            "the",
+            "airport."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "by not taking",
+            "taking by not",
+            "by taking not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «by» trước «not» trong cụm «by not taking». Sau những động từ như regret, admit, mind, suggest và sau giới từ, động từ thứ hai luôn ở dạng -ing. Muốn nói việc đó không xảy ra, bạn chỉ cần đặt not ngay trước dạng -ing, động từ vẫn giữ đuôi -ing: I'm sorry for not calling you back. Dạng -ing không có trợ động từ đi kèm, nên ở đây không có chỗ cho don't hay didn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V / giới từ + not + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGA3A6W8P64KFT1YGHNK",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau những động từ như regret, admit, mind, suggest và sau giới từ, động từ thứ hai luôn ở dạng -ing. Muốn nói việc đó không xảy ra, bạn chỉ cần đặt not ngay trước dạng -ing, động từ vẫn giữ đuôi -ing: I'm sorry for not calling you back. Dạng -ing không có trợ động từ đi kèm, nên ở đây không có chỗ cho don't hay didn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V / giới từ + not + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGA3A6W8P64KFT1YGHNK": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGA44P8D1Q1HVYQ8D903": [
+            {
+              "start": 14,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGA44P8D1Q1HVYQ8D904": [
+            {
+              "start": 24,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGAGR7KJZWSFFJHTSPNA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGAGR7KJZWSFFJHTSPNA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGAHVS5GM4AR1JVN49V2",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "taking regret not",
+            "regret not taking",
+            "regret taking not",
+            "not regret taking"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«taking» ở cuối cụm «regret not taking», sau «not».",
+            "Trong câu này dùng «regret not taking». Not đặt trước dạng -ing là phủ định việc ở dạng -ing; don't, doesn't, didn't đặt trước động từ chính là phủ định động từ chính. Hai câu có thể nói hai chuyện ngược nhau: I regret not going nghĩa là đã không đi và giờ thấy tiếc, còn I don't regret going nghĩa là đã đi và không hề tiếc.",
+            "«taking» đứng sau «not» theo trật tự «regret not taking».",
+            "Đặt «regret» trước «not» trong cụm «regret not taking»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGAGR7KJZWSFFJHTSPNA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGAJ5BH523TR28D5YH19",
+          "blankStart": 6,
+          "blankEnd": 27,
+          "options": [
+            "locking remembers not",
+            "remembers not locking",
+            "not remembers locking",
+            "remembers locking not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«locking» ở cuối cụm «remembers not locking», sau «not».",
+            "Trong câu này dùng «remembers not locking». Not đặt trước dạng -ing là phủ định việc ở dạng -ing; don't, doesn't, didn't đặt trước động từ chính là phủ định động từ chính. Hai câu có thể nói hai chuyện ngược nhau: I regret not going nghĩa là đã không đi và giờ thấy tiếc, còn I don't regret going nghĩa là đã đi và không hề tiếc.",
+            "Đặt «remembers» trước «not» trong cụm «remembers not locking».",
+            "«locking» đứng sau «not» theo trật tự «remembers not locking»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGAGR7KJZWSFFJHTSPNA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGAK1E2CZJFW7S9PKA48",
+          "tokens": [
+            "Hoa",
+            "not",
+            "enjoys",
+            "having",
+            "any",
+            "meetings",
+            "on",
+            "Fridays."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "enjoys not having",
+            "enjoys having not",
+            "having enjoys not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «enjoys» trước «not» trong cụm «enjoys not having». Not đặt trước dạng -ing là phủ định việc ở dạng -ing; don't, doesn't, didn't đặt trước động từ chính là phủ định động từ chính. Hai câu có thể nói hai chuyện ngược nhau: I regret not going nghĩa là đã không đi và giờ thấy tiếc, còn I don't regret going nghĩa là đã đi và không hề tiếc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + not + V-ing ↔ don't / doesn't / didn't + V + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGAHVS5GM4AR1JVN49V2",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Not đặt trước dạng -ing là phủ định việc ở dạng -ing; don't, doesn't, didn't đặt trước động từ chính là phủ định động từ chính. Hai câu có thể nói hai chuyện ngược nhau: I regret not going nghĩa là đã không đi và giờ thấy tiếc, còn I don't regret going nghĩa là đã đi và không hề tiếc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + not + V-ing ↔ don't / doesn't / didn't + V + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGAHVS5GM4AR1JVN49V2": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGAJ5BH523TR28D5YH19": [
+            {
+              "start": 6,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGAK1E2CZJFW7S9PKA48": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGAZHRQYM1ZTFNYWTWNF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGAZHRQYM1ZTFNYWTWNF-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGB30DH65W4DJ1ZTMBTP",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "my your using",
+            "using your my",
+            "your using my",
+            "your my using"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«my» ở cuối cụm «your using my», sau «using».",
+            "Đặt «your» trước «using» trong cụm «your using my».",
+            "Trong câu này dùng «your using my». Khi trước dạng -ing không có gì, người làm việc đó chính là chủ ngữ: I don't mind waiting nghĩa là tôi chờ. Muốn nói người khác làm việc đó, bạn đặt tính từ sở hữu hoặc tên người thêm 's ngay trước dạng -ing, giống như trước một danh từ: Do you mind my opening the window? Ở câu này tôi là người mở cửa sổ, còn bạn là người có thể thấy phiền.",
+            "«my» đứng sau «using» theo trật tự «your using my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGAZHRQYM1ZTFNYWTWNF-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGB30DH65W4DJ1ZTMBTS",
+          "blankStart": 22,
+          "blankEnd": 42,
+          "options": [
+            "forgetting his their",
+            "his forgetting their",
+            "their his forgetting",
+            "his their forgetting"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «his» trước «forgetting» trong cụm «his forgetting their».",
+            "Trong câu này dùng «his forgetting their». Khi trước dạng -ing không có gì, người làm việc đó chính là chủ ngữ: I don't mind waiting nghĩa là tôi chờ. Muốn nói người khác làm việc đó, bạn đặt tính từ sở hữu hoặc tên người thêm 's ngay trước dạng -ing, giống như trước một danh từ: Do you mind my opening the window? Ở câu này tôi là người mở cửa sổ, còn bạn là người có thể thấy phiền.",
+            "«their» ở cuối cụm «his forgetting their», sau «forgetting».",
+            "«their» đứng sau «forgetting» theo trật tự «his forgetting their»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGAZHRQYM1ZTFNYWTWNF-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGBBC2KE5BH5VQBXZC2J",
+          "tokens": [
+            "We",
+            "look",
+            "forward",
+            "to",
+            "visiting",
+            "your",
+            "our",
+            "new",
+            "office."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "our your visiting",
+            "your visiting our",
+            "your our visiting"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «your» trước «visiting» trong cụm «your visiting our». Khi trước dạng -ing không có gì, người làm việc đó chính là chủ ngữ: I don't mind waiting nghĩa là tôi chờ. Muốn nói người khác làm việc đó, bạn đặt tính từ sở hữu hoặc tên người thêm 's ngay trước dạng -ing, giống như trước một danh từ: Do you mind my opening the window? Ở câu này tôi là người mở cửa sổ, còn bạn là người có thể thấy phiền."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V / giới từ + my / your / his / her / our / their / Tom's + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGAZHRQYM1ZTFNYWTWNG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi trước dạng -ing không có gì, người làm việc đó chính là chủ ngữ: I don't mind waiting nghĩa là tôi chờ. Muốn nói người khác làm việc đó, bạn đặt tính từ sở hữu hoặc tên người thêm 's ngay trước dạng -ing, giống như trước một danh từ: Do you mind my opening the window? Ở câu này tôi là người mở cửa sổ, còn bạn là người có thể thấy phiền.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V / giới từ + my / your / his / her / our / their / Tom's + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9N7YGBCD9KEJ3KM51V7CHTA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGBCD9KEJ3KM51V7CHTA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGBDYJANT2FYXQ400R9Z",
+          "blankStart": 8,
+          "blankEnd": 27,
+          "options": [
+            "wearing imagine Tom",
+            "imagine Tom wearing",
+            "imagine wearing Tom",
+            "Tom imagine wearing"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«wearing» ở cuối cụm «imagine Tom wearing», sau «Tom».",
+            "Trong câu này dùng «imagine Tom wearing». Khi nói chuyện hằng ngày, người ta thường dùng đại từ tân ngữ me, you, him, her, us, them hoặc tên không có 's trước dạng -ing, thay cho my hay Tom's: Do you mind me sitting here? Nghĩa không đổi, chỉ là nghe tự nhiên, thân mật hơn. Với danh từ chỉ vật như the bus, the printer, the flight thì gần như luôn dùng dạng không có 's.",
+            "«wearing» đứng sau «Tom» theo trật tự «imagine Tom wearing».",
+            "Đặt «imagine» trước «Tom» trong cụm «imagine Tom wearing»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGBCD9KEJ3KM51V7CHTA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGBE182EGA9PTM0TT6G4",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "about flight the",
+            "the about flight",
+            "about the flight",
+            "flight about the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«flight» đứng sau «the» theo trật tự «about the flight».",
+            "Đặt «about» trước «the» trong cụm «about the flight».",
+            "Trong câu này dùng «about the flight». Khi nói chuyện hằng ngày, người ta thường dùng đại từ tân ngữ me, you, him, her, us, them hoặc tên không có 's trước dạng -ing, thay cho my hay Tom's: Do you mind me sitting here? Nghĩa không đổi, chỉ là nghe tự nhiên, thân mật hơn. Với danh từ chỉ vật như the bus, the printer, the flight thì gần như luôn dùng dạng không có 's.",
+            "«flight» ở cuối cụm «about the flight», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGBCD9KEJ3KM51V7CHTA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGBE182EGA9PTM0TT6G5",
+          "tokens": [
+            "My",
+            "parents",
+            "me",
+            "hate",
+            "working",
+            "so",
+            "late."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "hate working me",
+            "hate me working",
+            "working hate me"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «hate» trước «me» trong cụm «hate me working». Khi nói chuyện hằng ngày, người ta thường dùng đại từ tân ngữ me, you, him, her, us, them hoặc tên không có 's trước dạng -ing, thay cho my hay Tom's: Do you mind me sitting here? Nghĩa không đổi, chỉ là nghe tự nhiên, thân mật hơn. Với danh từ chỉ vật như the bus, the printer, the flight thì gần như luôn dùng dạng không có 's."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V / giới từ + me / him / them / Tom / the bus + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGBDYJANT2FYXQ400R9Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói chuyện hằng ngày, người ta thường dùng đại từ tân ngữ me, you, him, her, us, them hoặc tên không có 's trước dạng -ing, thay cho my hay Tom's: Do you mind me sitting here? Nghĩa không đổi, chỉ là nghe tự nhiên, thân mật hơn. Với danh từ chỉ vật như the bus, the printer, the flight thì gần như luôn dùng dạng không có 's.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V / giới từ + me / him / them / Tom / the bus + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGBDYJANT2FYXQ400R9Z": [
+            {
+              "start": 8,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGBE182EGA9PTM0TT6G4": [
+            {
+              "start": 16,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGBE182EGA9PTM0TT6G5": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGBS0P2FCR1RB9E42TYM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGBS0P2FCR1RB9E42TYM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGBTPP62WSQ52VGF6155",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "regret having not",
+            "having regret not",
+            "not regret having",
+            "regret not having"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«having» đứng sau «not» theo trật tự «regret not having».",
+            "«having» ở cuối cụm «regret not having», sau «not».",
+            "Đặt «regret» trước «not» trong cụm «regret not having».",
+            "Trong câu này dùng «regret not having». Khi muốn nói rõ việc ở dạng -ing đã xảy ra trước việc của động từ chính, bạn dùng having + V3 (quá khứ phân từ, như taken, seen, broken). Having không đổi theo chủ ngữ hay theo thì của câu: She denied having seen the email. Muốn phủ định, đặt not trước having: I regret not having asked for a receipt."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGBS0P2FCR1RB9E42TYM-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGBYV5TD2QK9SY65ZMFJ",
+          "blankStart": 5,
+          "blankEnd": 23,
+          "options": [
+            "having regrets not",
+            "regrets having not",
+            "not regrets having",
+            "regrets not having"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«having» ở cuối cụm «regrets not having», sau «not».",
+            "«having» đứng sau «not» theo trật tự «regrets not having».",
+            "Đặt «regrets» trước «not» trong cụm «regrets not having».",
+            "Trong câu này dùng «regrets not having». Khi muốn nói rõ việc ở dạng -ing đã xảy ra trước việc của động từ chính, bạn dùng having + V3 (quá khứ phân từ, như taken, seen, broken). Having không đổi theo chủ ngữ hay theo thì của câu: She denied having seen the email. Muốn phủ định, đặt not trước having: I regret not having asked for a receipt."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGBS0P2FCR1RB9E42TYM-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGC0KYE4GZ606NARMRQB",
+          "tokens": [
+            "We",
+            "were",
+            "criticised",
+            "not",
+            "for",
+            "having",
+            "informed",
+            "customers",
+            "about",
+            "the",
+            "delay."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "having for not",
+            "for having not",
+            "for not having"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «for» trước «not» trong cụm «for not having». Khi muốn nói rõ việc ở dạng -ing đã xảy ra trước việc của động từ chính, bạn dùng having + V3 (quá khứ phân từ, như taken, seen, broken). Having không đổi theo chủ ngữ hay theo thì của câu: She denied having seen the email. Muốn phủ định, đặt not trước having: I regret not having asked for a receipt."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V / giới từ + (not) having + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGBTPP62WSQ52VGF6153",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói rõ việc ở dạng -ing đã xảy ra trước việc của động từ chính, bạn dùng having + V3 (quá khứ phân từ, như taken, seen, broken). Having không đổi theo chủ ngữ hay theo thì của câu: She denied having seen the email. Muốn phủ định, đặt not trước having: I regret not having asked for a receipt.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V / giới từ + (not) having + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGBTPP62WSQ52VGF6155": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGA3A6W8P64KFT1YGHNJ",
+        "sourceKey": "mixed-01M9N7YGA3A6W8P64KFT1YGHNJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGA3A6W8P64KFT1YGHNJ",
+        "sourceKey": "mixed-01M9N7YGA3A6W8P64KFT1YGHNJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGAGR7KJZWSFFJHTSPNA",
+        "sourceKey": "mixed-01M9N7YGAGR7KJZWSFFJHTSPNA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGAGR7KJZWSFFJHTSPNA",
+        "sourceKey": "mixed-01M9N7YGAGR7KJZWSFFJHTSPNA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGAZHRQYM1ZTFNYWTWNF",
+        "sourceKey": "mixed-01M9N7YGAZHRQYM1ZTFNYWTWNF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGAZHRQYM1ZTFNYWTWNF",
+        "sourceKey": "mixed-01M9N7YGAZHRQYM1ZTFNYWTWNF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGBCD9KEJ3KM51V7CHTA",
+        "sourceKey": "mixed-01M9N7YGBCD9KEJ3KM51V7CHTA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGBCD9KEJ3KM51V7CHTA",
+        "sourceKey": "mixed-01M9N7YGBCD9KEJ3KM51V7CHTA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGBS0P2FCR1RB9E42TYM",
+        "sourceKey": "mixed-01M9N7YGBS0P2FCR1RB9E42TYM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGBS0P2FCR1RB9E42TYM",
+        "sourceKey": "mixed-01M9N7YGBS0P2FCR1RB9E42TYM-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

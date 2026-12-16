@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-remember-forget-stop-try",
+  "lessonId": "01M9M3J5PZX7WNPSC44JN4JZK7",
+  "sourceSha256": "2c076060e752b217a16835f2c3904e8a8d51b47553d1375725a6bf1bff3811b8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5PZX7WNPSC44JN4JZK8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5PZX7WNPSC44JN4JZK8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5PZX7WNPSC44JN4JZKE",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "didn't stop to",
+            "didn't to stop",
+            "stop didn't to",
+            "to didn't stop"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «didn't stop to». Stop + V-ing nghĩa là thôi, không làm việc đó nữa. Việc đứng ngay sau stop chính là việc chấm dứt: I stopped drinking coffee là tôi đã bỏ cà phê. Stop + to V nghĩa là dừng việc đang làm lại để làm một việc mới, to ở đây mang nghĩa để: We stopped to buy some water. Việc bị dừng thường không nói ra, ví dụ đang lái xe, đang đi bộ hay đang làm việc.",
+            "«to» đứng sau «stop» theo trật tự «didn't stop to».",
+            "Đặt «didn't» trước «stop» trong cụm «didn't stop to».",
+            "«to» ở cuối cụm «didn't stop to», sau «stop»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5PZX7WNPSC44JN4JZK8-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5Q4FM01VBDR26PV8E0X",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "you stop to",
+            "to you stop",
+            "you to stop",
+            "stop you to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you stop to». Stop + V-ing nghĩa là thôi, không làm việc đó nữa. Việc đứng ngay sau stop chính là việc chấm dứt: I stopped drinking coffee là tôi đã bỏ cà phê. Stop + to V nghĩa là dừng việc đang làm lại để làm một việc mới, to ở đây mang nghĩa để: We stopped to buy some water. Việc bị dừng thường không nói ra, ví dụ đang lái xe, đang đi bộ hay đang làm việc.",
+            "«to» ở cuối cụm «you stop to», sau «stop».",
+            "«to» đứng sau «stop» theo trật tự «you stop to».",
+            "Đặt «you» trước «stop» trong cụm «you stop to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5PZX7WNPSC44JN4JZK8-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5QA7Z06GEPT91DHGRFD",
+          "tokens": [
+            "We",
+            "stop",
+            "didn't",
+            "to",
+            "rest",
+            "because",
+            "it",
+            "was",
+            "getting",
+            "dark."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "didn't stop to",
+            "didn't to stop",
+            "to didn't stop"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «didn't» trước «stop» trong cụm «didn't stop to». Stop + V-ing nghĩa là thôi, không làm việc đó nữa. Việc đứng ngay sau stop chính là việc chấm dứt: I stopped drinking coffee là tôi đã bỏ cà phê. Stop + to V nghĩa là dừng việc đang làm lại để làm một việc mới, to ở đây mang nghĩa để: We stopped to buy some water. Việc bị dừng thường không nói ra, ví dụ đang lái xe, đang đi bộ hay đang làm việc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "stop + V-ing (thôi làm) ↔ stop + to V (dừng lại để làm)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5PZX7WNPSC44JN4JZK9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Stop + V-ing nghĩa là thôi, không làm việc đó nữa. Việc đứng ngay sau stop chính là việc chấm dứt: I stopped drinking coffee là tôi đã bỏ cà phê. Stop + to V nghĩa là dừng việc đang làm lại để làm một việc mới, to ở đây mang nghĩa để: We stopped to buy some water. Việc bị dừng thường không nói ra, ví dụ đang lái xe, đang đi bộ hay đang làm việc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc stop + V-ing (thôi làm) ↔ stop + to V (dừng lại để làm)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5PZX7WNPSC44JN4JZKE": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5QA7Z06GEPT91DHGRFG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5QA7Z06GEPT91DHGRFG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5QDCTWKEWX9A7YWE6EP",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "take forget to",
+            "forget to take",
+            "forget take to",
+            "to forget take"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«take» ở cuối cụm «forget to take», sau «to».",
+            "Trong câu này dùng «forget to take». Remember to V là nhớ ra việc cần làm rồi làm; forget to V là quên mất việc cần làm nên không làm: I forgot to lock the door. Remember V-ing là nhớ lại một việc mình đã làm từ trước: I remember locking the door. Mẹo dễ nhớ: với to, nhớ hay quên đến trước, việc làm đến sau; với V-ing, việc đã xảy ra trước, rồi mới nhớ lại hay quên đi.",
+            "«take» đứng sau «to» theo trật tự «forget to take».",
+            "Đặt «forget» trước «to» trong cụm «forget to take»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5QA7Z06GEPT91DHGRFG-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5QDCTWKEWX9A7YWE6ES",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "remember you to",
+            "you to remember",
+            "you remember to",
+            "to you remember"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «you» trước «remember» trong cụm «you remember to».",
+            "«to» đứng sau «remember» theo trật tự «you remember to».",
+            "Trong câu này dùng «you remember to». Remember to V là nhớ ra việc cần làm rồi làm; forget to V là quên mất việc cần làm nên không làm: I forgot to lock the door. Remember V-ing là nhớ lại một việc mình đã làm từ trước: I remember locking the door. Mẹo dễ nhớ: với to, nhớ hay quên đến trước, việc làm đến sau; với V-ing, việc đã xảy ra trước, rồi mới nhớ lại hay quên đi.",
+            "«to» ở cuối cụm «you remember to», sau «remember»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5QA7Z06GEPT91DHGRFG-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5QDCTWKEWX9A7YWE6EW",
+          "tokens": [
+            "Please",
+            "to",
+            "remember",
+            "switch",
+            "off",
+            "the",
+            "lights",
+            "when",
+            "you",
+            "leave."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "remember switch to",
+            "switch remember to",
+            "remember to switch"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «remember» trước «to» trong cụm «remember to switch». Remember to V là nhớ ra việc cần làm rồi làm; forget to V là quên mất việc cần làm nên không làm: I forgot to lock the door. Remember V-ing là nhớ lại một việc mình đã làm từ trước: I remember locking the door. Mẹo dễ nhớ: với to, nhớ hay quên đến trước, việc làm đến sau; với V-ing, việc đã xảy ra trước, rồi mới nhớ lại hay quên đi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "remember / forget + to V (việc cần làm) ↔ remember / forget + V-ing (việc đã qua)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5QCMT0RYZ72NBGCHDDX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Remember to V là nhớ ra việc cần làm rồi làm; forget to V là quên mất việc cần làm nên không làm: I forgot to lock the door. Remember V-ing là nhớ lại một việc mình đã làm từ trước: I remember locking the door. Mẹo dễ nhớ: với to, nhớ hay quên đến trước, việc làm đến sau; với V-ing, việc đã xảy ra trước, rồi mới nhớ lại hay quên đi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc remember / forget + to V (việc cần làm) ↔ remember / forget + V-ing (việc đã qua)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5QDCTWKEWX9A7YWE6EP": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5QKF3BDHPVQHW5N2R67",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5QKF3BDHPVQHW5N2R67-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5QXM8FF5R58Z0PRGFSC",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "reply try to",
+            "to try reply",
+            "try reply to",
+            "try to reply"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«reply» ở cuối cụm «try to reply», sau «to».",
+            "Đặt «try» trước «to» trong cụm «try to reply».",
+            "«reply» đứng sau «to» theo trật tự «try to reply».",
+            "Trong câu này dùng «try to reply». Try to V nghĩa là cố gắng, bỏ công sức để làm cho được một việc, có khi vẫn không làm được: I tried to fix the printer, but I couldn't. Try V-ing nghĩa là làm thử một cách để xem nó thế nào, hay xem nó có giải quyết được vấn đề không: Try turning the printer off and on again."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5QKF3BDHPVQHW5N2R67-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5QYAN9PHFF1R9HRHXRH",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "to try deliver",
+            "try deliver to",
+            "try to deliver",
+            "deliver try to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «try» trước «to» trong cụm «try to deliver».",
+            "«deliver» đứng sau «to» theo trật tự «try to deliver».",
+            "Trong câu này dùng «try to deliver». Try to V nghĩa là cố gắng, bỏ công sức để làm cho được một việc, có khi vẫn không làm được: I tried to fix the printer, but I couldn't. Try V-ing nghĩa là làm thử một cách để xem nó thế nào, hay xem nó có giải quyết được vấn đề không: Try turning the printer off and on again.",
+            "«deliver» ở cuối cụm «try to deliver», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5QKF3BDHPVQHW5N2R67-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5QS14V6TBEZMSPDNKG0",
+          "tokens": [
+            "Please",
+            "not",
+            "try",
+            "to",
+            "be",
+            "late",
+            "for",
+            "the",
+            "interview."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to try not",
+            "try to not",
+            "try not to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «try» trước «not» trong cụm «try not to». Try to V nghĩa là cố gắng, bỏ công sức để làm cho được một việc, có khi vẫn không làm được: I tried to fix the printer, but I couldn't. Try V-ing nghĩa là làm thử một cách để xem nó thế nào, hay xem nó có giải quyết được vấn đề không: Try turning the printer off and on again."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "try + to V (cố gắng) ↔ try + V-ing (thử xem sao)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5QKF3BDHPVQHW5N2R68",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Try to V nghĩa là cố gắng, bỏ công sức để làm cho được một việc, có khi vẫn không làm được: I tried to fix the printer, but I couldn't. Try V-ing nghĩa là làm thử một cách để xem nó thế nào, hay xem nó có giải quyết được vấn đề không: Try turning the printer off and on again.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc try + to V (cố gắng) ↔ try + V-ing (thử xem sao)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5QS14V6TBEZMSPDNKG0": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5R19T4X5DVWNGDQ87AR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5R19T4X5DVWNGDQ87AR-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5R19T4X5DVWNGDQ87AT",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "regret inform to",
+            "inform regret to",
+            "regret to inform",
+            "to regret inform"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«inform» đứng sau «to» theo trật tự «regret to inform».",
+            "«inform» ở cuối cụm «regret to inform», sau «to».",
+            "Trong câu này dùng «regret to inform». Regret + V-ing là hối tiếc vì một việc mình đã làm, việc đó đã xảy ra rồi: I regret buying this phone. Regret + to V là lấy làm tiếc phải báo một tin không vui ngay lúc nói, thường chỉ đi với say, tell, inform (thông báo): We regret to inform you that the hotel is full.",
+            "Đặt «regret» trước «to» trong cụm «regret to inform»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5R19T4X5DVWNGDQ87AR-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5R19T4X5DVWNGDQ87AX",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "to regret say",
+            "regret say to",
+            "regret to say",
+            "say regret to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «regret» trước «to» trong cụm «regret to say».",
+            "«say» đứng sau «to» theo trật tự «regret to say».",
+            "Trong câu này dùng «regret to say». Regret + V-ing là hối tiếc vì một việc mình đã làm, việc đó đã xảy ra rồi: I regret buying this phone. Regret + to V là lấy làm tiếc phải báo một tin không vui ngay lúc nói, thường chỉ đi với say, tell, inform (thông báo): We regret to inform you that the hotel is full.",
+            "«say» ở cuối cụm «regret to say», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5R19T4X5DVWNGDQ87AR-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5R6SZ8A1Y4J22EQ6W17",
+          "tokens": [
+            "We",
+            "to",
+            "regret",
+            "tell",
+            "you",
+            "that",
+            "the",
+            "museum",
+            "is",
+            "closed",
+            "today."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "regret to tell",
+            "tell regret to",
+            "regret tell to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «regret» trước «to» trong cụm «regret to tell». Regret + V-ing là hối tiếc vì một việc mình đã làm, việc đó đã xảy ra rồi: I regret buying this phone. Regret + to V là lấy làm tiếc phải báo một tin không vui ngay lúc nói, thường chỉ đi với say, tell, inform (thông báo): We regret to inform you that the hotel is full."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "regret + V-ing (tiếc việc đã làm) ↔ regret + to say / tell / inform (tiếc phải báo)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5R19T4X5DVWNGDQ87AS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Regret + V-ing là hối tiếc vì một việc mình đã làm, việc đó đã xảy ra rồi: I regret buying this phone. Regret + to V là lấy làm tiếc phải báo một tin không vui ngay lúc nói, thường chỉ đi với say, tell, inform (thông báo): We regret to inform you that the hotel is full.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc regret + V-ing (tiếc việc đã làm) ↔ regret + to say / tell / inform (tiếc phải báo)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5R19T4X5DVWNGDQ87AT": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5R19T4X5DVWNGDQ87AX": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5RFP9A0P5NXPW4PGDKN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5RFP9A0P5NXPW4PGDKN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5RHAQ3X9ZKQZX98XY3T",
+          "blankStart": 9,
+          "blankEnd": 23,
+          "options": [
+            "mean didn't to",
+            "didn't to mean",
+            "didn't mean to",
+            "to didn't mean"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «didn't» trước «mean» trong cụm «didn't mean to».",
+            "«to» đứng sau «mean» theo trật tự «didn't mean to».",
+            "Trong câu này dùng «didn't mean to». Mean to V là định làm một việc, còn didn't mean to V là không cố ý: Sorry, I didn't mean to wake you. Mean V-ing là kéo theo, tức là sẽ phải làm việc đó: The new job means travelling a lot. Go on V-ing là cứ tiếp tục chính việc đang làm; go on to V là làm xong một việc rồi chuyển sang việc mới: After university, she went on to work for a bank.",
+            "«to» ở cuối cụm «didn't mean to», sau «mean»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5RFP9A0P5NXPW4PGDKN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5RK1GF87E6Z3H62P80X",
+          "blankStart": 49,
+          "blankEnd": 59,
+          "options": [
+            "went on to",
+            "went to on",
+            "to went on",
+            "on went to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «went on to». Mean to V là định làm một việc, còn didn't mean to V là không cố ý: Sorry, I didn't mean to wake you. Mean V-ing là kéo theo, tức là sẽ phải làm việc đó: The new job means travelling a lot. Go on V-ing là cứ tiếp tục chính việc đang làm; go on to V là làm xong một việc rồi chuyển sang việc mới: After university, she went on to work for a bank.",
+            "«to» đứng sau «on» theo trật tự «went on to».",
+            "«to» ở cuối cụm «went on to», sau «on».",
+            "Đặt «went» trước «on» trong cụm «went on to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5RFP9A0P5NXPW4PGDKN-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5RNEHRRB6W4ZVAW2K5J",
+          "tokens": [
+            "Mark",
+            "studied",
+            "engineering",
+            "and",
+            "on",
+            "went",
+            "to",
+            "start",
+            "his",
+            "own",
+            "company."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "went on to",
+            "to went on",
+            "went to on"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «went» trước «on» trong cụm «went on to». Mean to V là định làm một việc, còn didn't mean to V là không cố ý: Sorry, I didn't mean to wake you. Mean V-ing là kéo theo, tức là sẽ phải làm việc đó: The new job means travelling a lot. Go on V-ing là cứ tiếp tục chính việc đang làm; go on to V là làm xong một việc rồi chuyển sang việc mới: After university, she went on to work for a bank."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "mean + to V ↔ mean + V-ing · go on + V-ing ↔ go on + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5RHAQ3X9ZKQZX98XY3S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mean to V là định làm một việc, còn didn't mean to V là không cố ý: Sorry, I didn't mean to wake you. Mean V-ing là kéo theo, tức là sẽ phải làm việc đó: The new job means travelling a lot. Go on V-ing là cứ tiếp tục chính việc đang làm; go on to V là làm xong một việc rồi chuyển sang việc mới: After university, she went on to work for a bank.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc mean + to V ↔ mean + V-ing · go on + V-ing ↔ go on + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5RHAQ3X9ZKQZX98XY3T": [
+            {
+              "start": 9,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5RK1GF87E6Z3H62P80X": [
+            {
+              "start": 49,
+              "end": 59,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5PZX7WNPSC44JN4JZK8",
+        "sourceKey": "mixed-01M9M3J5PZX7WNPSC44JN4JZK8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5PZX7WNPSC44JN4JZK8",
+        "sourceKey": "mixed-01M9M3J5PZX7WNPSC44JN4JZK8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5QA7Z06GEPT91DHGRFG",
+        "sourceKey": "mixed-01M9M3J5QA7Z06GEPT91DHGRFG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5QA7Z06GEPT91DHGRFG",
+        "sourceKey": "mixed-01M9M3J5QA7Z06GEPT91DHGRFG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5QKF3BDHPVQHW5N2R67",
+        "sourceKey": "mixed-01M9M3J5QKF3BDHPVQHW5N2R67-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5QKF3BDHPVQHW5N2R67",
+        "sourceKey": "mixed-01M9M3J5QKF3BDHPVQHW5N2R67-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5R19T4X5DVWNGDQ87AR",
+        "sourceKey": "mixed-01M9M3J5R19T4X5DVWNGDQ87AR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5R19T4X5DVWNGDQ87AR",
+        "sourceKey": "mixed-01M9M3J5R19T4X5DVWNGDQ87AR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5RFP9A0P5NXPW4PGDKN",
+        "sourceKey": "mixed-01M9M3J5RFP9A0P5NXPW4PGDKN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5RFP9A0P5NXPW4PGDKN",
+        "sourceKey": "mixed-01M9M3J5RFP9A0P5NXPW4PGDKN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

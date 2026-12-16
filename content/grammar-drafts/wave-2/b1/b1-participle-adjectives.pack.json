@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-participle-adjectives",
+  "lessonId": "01M9M3J42CV4NZEF4X6WFGB2DE",
+  "sourceSha256": "98fe7a4e8e2e8ffdb19809975be94445b9be40c370ee6f6b3754712c837679e9",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J42CV4NZEF4X6WFGB2DF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J42CV4NZEF4X6WFGB2DF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J42CV4NZEF4X6WFGB2DG",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "closed bank is",
+            "bank closed is",
+            "is bank closed",
+            "bank is closed"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«closed» ở cuối cụm «bank is closed», sau «is».",
+            "«closed» đứng sau «is» theo trật tự «bank is closed».",
+            "Đặt «bank» trước «is» trong cụm «bank is closed».",
+            "Trong câu này dùng «bank is closed». Một số quá khứ phân từ (V3) như closed, broken, married, lost, locked đứng sau am, is, are để tả trạng thái hiện tại của chủ ngữ, giống tính từ. Trạng thái ấy là kết quả của một việc đã xảy ra: ai đó đã khoá cửa nên bây giờ The door is locked. Be chia theo chủ ngữ và thường viết gọn khi nói: it's broken, I'm lost."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J42CV4NZEF4X6WFGB2DF-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J42F9C81EF0KBGD81WEG",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "broken printer is",
+            "printer broken is",
+            "printer is broken",
+            "is printer broken"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«broken» ở cuối cụm «printer is broken», sau «is».",
+            "«broken» đứng sau «is» theo trật tự «printer is broken».",
+            "Trong câu này dùng «printer is broken». Một số quá khứ phân từ (V3) như closed, broken, married, lost, locked đứng sau am, is, are để tả trạng thái hiện tại của chủ ngữ, giống tính từ. Trạng thái ấy là kết quả của một việc đã xảy ra: ai đó đã khoá cửa nên bây giờ The door is locked. Be chia theo chủ ngữ và thường viết gọn khi nói: it's broken, I'm lost.",
+            "Đặt «printer» trước «is» trong cụm «printer is broken»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J42CV4NZEF4X6WFGB2DF-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J42F9C81EF0KBGD81WEH",
+          "tokens": [
+            "My",
+            "is",
+            "manager",
+            "married",
+            "with",
+            "two",
+            "children."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "manager is married",
+            "manager married is",
+            "married manager is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «manager» trước «is» trong cụm «manager is married». Một số quá khứ phân từ (V3) như closed, broken, married, lost, locked đứng sau am, is, are để tả trạng thái hiện tại của chủ ngữ, giống tính từ. Trạng thái ấy là kết quả của một việc đã xảy ra: ai đó đã khoá cửa nên bây giờ The door is locked. Be chia theo chủ ngữ và thường viết gọn khi nói: it's broken, I'm lost."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + V3: closed, broken, married, lost, locked",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J42CV4NZEF4X6WFGB2DG",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số quá khứ phân từ (V3) như closed, broken, married, lost, locked đứng sau am, is, are để tả trạng thái hiện tại của chủ ngữ, giống tính từ. Trạng thái ấy là kết quả của một việc đã xảy ra: ai đó đã khoá cửa nên bây giờ The door is locked. Be chia theo chủ ngữ và thường viết gọn khi nói: it's broken, I'm lost.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + V3: closed, broken, married, lost, locked."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J42CV4NZEF4X6WFGB2DG": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J42F9C81EF0KBGD81WEG": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J42F9C81EF0KBGD81WEH": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J42ZX5DGXW46WSZ5GY0P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J42ZX5DGXW46WSZ5GY0P-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J42ZX5DGXW46WSZ5GY0Q",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "is of made",
+            "is made of",
+            "of is made",
+            "made is of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«of» đứng sau «made» theo trật tự «is made of».",
+            "Trong câu này dùng «is made of». Made là quá khứ phân từ của make. Be made of + vật liệu nói một vật làm bằng gì: made of wood, glass, leather, plastic. Be made in + nơi chốn nói vật đó được sản xuất ở đâu: made in Vietnam, made in Japan. Be đứng trước made và chia am, is, are theo chủ ngữ.",
+            "«of» ở cuối cụm «is made of», sau «made».",
+            "Đặt «is» trước «made» trong cụm «is made of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J42ZX5DGXW46WSZ5GY0P-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4308AB1F2P29T1N4M7D",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "are of made",
+            "are made of",
+            "of are made",
+            "made are of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«of» đứng sau «made» theo trật tự «are made of».",
+            "Trong câu này dùng «are made of». Made là quá khứ phân từ của make. Be made of + vật liệu nói một vật làm bằng gì: made of wood, glass, leather, plastic. Be made in + nơi chốn nói vật đó được sản xuất ở đâu: made in Vietnam, made in Japan. Be đứng trước made và chia am, is, are theo chủ ngữ.",
+            "«of» ở cuối cụm «are made of», sau «made».",
+            "Đặt «are» trước «made» trong cụm «are made of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J42ZX5DGXW46WSZ5GY0P-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4308AB1F2P29T1N4M7E",
+          "tokens": [
+            "Our",
+            "phones",
+            "made",
+            "are",
+            "in",
+            "Vietnam."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "are made in",
+            "are in made",
+            "in are made"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «are» trước «made» trong cụm «are made in». Made là quá khứ phân từ của make. Be made of + vật liệu nói một vật làm bằng gì: made of wood, glass, leather, plastic. Be made in + nơi chốn nói vật đó được sản xuất ở đâu: made in Vietnam, made in Japan. Be đứng trước made và chia am, is, are theo chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be made of + vật liệu · be made in + nước / thành phố",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J42ZX5DGXW46WSZ5GY0Q",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Made là quá khứ phân từ của make. Be made of + vật liệu nói một vật làm bằng gì: made of wood, glass, leather, plastic. Be made in + nơi chốn nói vật đó được sản xuất ở đâu: made in Vietnam, made in Japan. Be đứng trước made và chia am, is, are theo chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be made of + vật liệu · be made in + nước / thành phố."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J42ZX5DGXW46WSZ5GY0Q": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4308AB1F2P29T1N4M7D": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4308AB1F2P29T1N4M7E": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J43G13QETPNKMAXZ96Q3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J43G13QETPNKMAXZ96Q3-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J43G13QETPNKMAXZ96Q6",
+          "blankStart": 11,
+          "blankEnd": 29,
+          "options": [
+            "the replace broken",
+            "broken replace the",
+            "replace the broken",
+            "replace broken the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «replace» trước «the» trong cụm «replace the broken».",
+            "«broken» ở cuối cụm «replace the broken», sau «the».",
+            "Trong câu này dùng «replace the broken». Quá khứ phân từ cũng đứng được ngay trước danh từ, đúng chỗ của tính từ. Nghĩa vẫn là việc đã xảy ra và để lại trạng thái, thường là việc ai đó hay cái gì đó đã làm với danh từ ấy: ai đó làm vỡ cái cốc → a broken cup. Dạng dùng chính là V3 như sau have; động từ bất quy tắc giữ dạng riêng: broken, frozen, stolen, lost.",
+            "«broken» đứng sau «the» theo trật tự «replace the broken»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J43G13QETPNKMAXZ96Q3-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J43G13QETPNKMAXZ96Q9",
+          "blankStart": 18,
+          "blankEnd": 31,
+          "options": [
+            "up the broken",
+            "the up broken",
+            "up broken the",
+            "broken up the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «up the broken». Quá khứ phân từ cũng đứng được ngay trước danh từ, đúng chỗ của tính từ. Nghĩa vẫn là việc đã xảy ra và để lại trạng thái, thường là việc ai đó hay cái gì đó đã làm với danh từ ấy: ai đó làm vỡ cái cốc → a broken cup. Dạng dùng chính là V3 như sau have; động từ bất quy tắc giữ dạng riêng: broken, frozen, stolen, lost.",
+            "Đặt «up» trước «the» trong cụm «up the broken».",
+            "«broken» đứng sau «the» theo trật tự «up the broken».",
+            "«broken» ở cuối cụm «up the broken», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J43G13QETPNKMAXZ96Q3-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J43QZA78Z0KD83QH4H1B",
+          "tokens": [
+            "Don't",
+            "the",
+            "touch",
+            "broken",
+            "glass."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "touch the broken",
+            "touch broken the",
+            "broken touch the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «touch» trước «the» trong cụm «touch the broken». Quá khứ phân từ cũng đứng được ngay trước danh từ, đúng chỗ của tính từ. Nghĩa vẫn là việc đã xảy ra và để lại trạng thái, thường là việc ai đó hay cái gì đó đã làm với danh từ ấy: ai đó làm vỡ cái cốc → a broken cup. Dạng dùng chính là V3 như sau have; động từ bất quy tắc giữ dạng riêng: broken, frozen, stolen, lost."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(a / the) + V3 + N: a broken window, a lost dog, boiled eggs",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J43G13QETPNKMAXZ96Q4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Quá khứ phân từ cũng đứng được ngay trước danh từ, đúng chỗ của tính từ. Nghĩa vẫn là việc đã xảy ra và để lại trạng thái, thường là việc ai đó hay cái gì đó đã làm với danh từ ấy: ai đó làm vỡ cái cốc → a broken cup. Dạng dùng chính là V3 như sau have; động từ bất quy tắc giữ dạng riêng: broken, frozen, stolen, lost.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (a / the) + V3 + N: a broken window, a lost dog, boiled eggs."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J43G13QETPNKMAXZ96Q6": [
+            {
+              "start": 11,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J43G13QETPNKMAXZ96Q9": [
+            {
+              "start": 18,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J441EKR8XVX3KHW3Y5D2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J441EKR8XVX3KHW3Y5D2-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4447EWHS600ANYH5SKG",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "the onto moving",
+            "onto moving the",
+            "moving onto the",
+            "onto the moving"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «onto» trước «the» trong cụm «onto the moving».",
+            "«moving» đứng sau «the» theo trật tự «onto the moving».",
+            "«moving» ở cuối cụm «onto the moving», sau «the».",
+            "Trong câu này dùng «onto the moving». Động từ thêm -ing đứng trước danh từ cho biết danh từ ấy đang làm gì vào lúc đó, giống nghĩa đang của thì hiện tại tiếp diễn: The phone is ringing → a ringing phone. Trong các cụm này, danh từ chính là người hay vật thực hiện hành động. Cách viết -ing giống thì tiếp diễn: smile → smiling, run → running."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J441EKR8XVX3KHW3Y5D2-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J44D67F1XGY5DH3QQGRF",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "helped the crying",
+            "crying helped the",
+            "the helped crying",
+            "helped crying the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «helped the crying». Động từ thêm -ing đứng trước danh từ cho biết danh từ ấy đang làm gì vào lúc đó, giống nghĩa đang của thì hiện tại tiếp diễn: The phone is ringing → a ringing phone. Trong các cụm này, danh từ chính là người hay vật thực hiện hành động. Cách viết -ing giống thì tiếp diễn: smile → smiling, run → running.",
+            "«crying» ở cuối cụm «helped the crying», sau «the».",
+            "Đặt «helped» trước «the» trong cụm «helped the crying».",
+            "«crying» đứng sau «the» theo trật tự «helped the crying»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J441EKR8XVX3KHW3Y5D2-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J44D67F1XGY5DH3QQGRG",
+          "tokens": [
+            "Don't",
+            "stand",
+            "the",
+            "near",
+            "moving",
+            "machine."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "moving near the",
+            "near moving the",
+            "near the moving"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «near» trước «the» trong cụm «near the moving». Động từ thêm -ing đứng trước danh từ cho biết danh từ ấy đang làm gì vào lúc đó, giống nghĩa đang của thì hiện tại tiếp diễn: The phone is ringing → a ringing phone. Trong các cụm này, danh từ chính là người hay vật thực hiện hành động. Cách viết -ing giống thì tiếp diễn: smile → smiling, run → running."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(a / the) + V-ing + N: a crying baby, a moving train",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J441EKR8XVX3KHW3Y5D3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ thêm -ing đứng trước danh từ cho biết danh từ ấy đang làm gì vào lúc đó, giống nghĩa đang của thì hiện tại tiếp diễn: The phone is ringing → a ringing phone. Trong các cụm này, danh từ chính là người hay vật thực hiện hành động. Cách viết -ing giống thì tiếp diễn: smile → smiling, run → running.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (a / the) + V-ing + N: a crying baby, a moving train."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J44F7EHR1FCW66J8K55W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J44F7EHR1FCW66J8K55W-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J44JG2WCFSMYZ35PCCQW",
+          "blankStart": 11,
+          "blankEnd": 27,
+          "options": [
+            "falling the snow",
+            "snow the falling",
+            "the falling snow",
+            "the snow falling"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «falling» trong cụm «the falling snow».",
+            "«snow» ở cuối cụm «the falling snow», sau «falling».",
+            "Trong câu này dùng «the falling snow». Một số động từ như fall, boil, melt, freeze đứng trước danh từ được ở cả hai dạng nhưng nghĩa khác nhau. Dạng -ing cho biết việc đang diễn ra: boiling water là nước đang sôi. Quá khứ phân từ cho biết việc đã xong, chỉ còn kết quả: boiled water là nước đã đun sôi (có thể đã nguội).",
+            "«snow» đứng sau «falling» theo trật tự «the falling snow»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J44F7EHR1FCW66J8K55W-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J44PM2PSG65FQ2JRS6WR",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "the trees fallen",
+            "the fallen trees",
+            "fallen the trees",
+            "trees the fallen"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«trees» đứng sau «fallen» theo trật tự «the fallen trees».",
+            "Trong câu này dùng «the fallen trees». Một số động từ như fall, boil, melt, freeze đứng trước danh từ được ở cả hai dạng nhưng nghĩa khác nhau. Dạng -ing cho biết việc đang diễn ra: boiling water là nước đang sôi. Quá khứ phân từ cho biết việc đã xong, chỉ còn kết quả: boiled water là nước đã đun sôi (có thể đã nguội).",
+            "Đặt «the» trước «fallen» trong cụm «the fallen trees».",
+            "«trees» ở cuối cụm «the fallen trees», sau «fallen»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J44F7EHR1FCW66J8K55W-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J44R2F9D60DX7B2WJ3YG",
+          "tokens": [
+            "Watch",
+            "out",
+            "falling",
+            "for",
+            "rocks",
+            "on",
+            "this",
+            "mountain",
+            "road."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "rocks for falling",
+            "for falling rocks",
+            "for rocks falling"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «for» trước «falling» trong cụm «for falling rocks». Một số động từ như fall, boil, melt, freeze đứng trước danh từ được ở cả hai dạng nhưng nghĩa khác nhau. Dạng -ing cho biết việc đang diễn ra: boiling water là nước đang sôi. Quá khứ phân từ cho biết việc đã xong, chỉ còn kết quả: boiled water là nước đã đun sôi (có thể đã nguội)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V-ing + N (đang diễn ra) ↔ V3 + N (đã xong): falling leaves ↔ fallen leaves",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J44JG2WCFSMYZ35PCCQW",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số động từ như fall, boil, melt, freeze đứng trước danh từ được ở cả hai dạng nhưng nghĩa khác nhau. Dạng -ing cho biết việc đang diễn ra: boiling water là nước đang sôi. Quá khứ phân từ cho biết việc đã xong, chỉ còn kết quả: boiled water là nước đã đun sôi (có thể đã nguội).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V-ing + N (đang diễn ra) ↔ V3 + N (đã xong): falling leaves ↔ fallen leaves."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J44JG2WCFSMYZ35PCCQW": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J42CV4NZEF4X6WFGB2DF",
+        "sourceKey": "mixed-01M9M3J42CV4NZEF4X6WFGB2DF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J42CV4NZEF4X6WFGB2DF",
+        "sourceKey": "mixed-01M9M3J42CV4NZEF4X6WFGB2DF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J42ZX5DGXW46WSZ5GY0P",
+        "sourceKey": "mixed-01M9M3J42ZX5DGXW46WSZ5GY0P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J42ZX5DGXW46WSZ5GY0P",
+        "sourceKey": "mixed-01M9M3J42ZX5DGXW46WSZ5GY0P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J43G13QETPNKMAXZ96Q3",
+        "sourceKey": "mixed-01M9M3J43G13QETPNKMAXZ96Q3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J43G13QETPNKMAXZ96Q3",
+        "sourceKey": "mixed-01M9M3J43G13QETPNKMAXZ96Q3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J441EKR8XVX3KHW3Y5D2",
+        "sourceKey": "mixed-01M9M3J441EKR8XVX3KHW3Y5D2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J441EKR8XVX3KHW3Y5D2",
+        "sourceKey": "mixed-01M9M3J441EKR8XVX3KHW3Y5D2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J44F7EHR1FCW66J8K55W",
+        "sourceKey": "mixed-01M9M3J44F7EHR1FCW66J8K55W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J44F7EHR1FCW66J8K55W",
+        "sourceKey": "mixed-01M9M3J44F7EHR1FCW66J8K55W-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

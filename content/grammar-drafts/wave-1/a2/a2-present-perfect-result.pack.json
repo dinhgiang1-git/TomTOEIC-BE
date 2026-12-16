@@ -1,0 +1,676 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-present-perfect-result",
+  "lessonId": "01M9EYZ47FGKB02R27MM8PAYJT",
+  "sourceSha256": "17b0baa5dbe6975c100ea4e0668c35995820b4ce802b4f0692f55e7741a32ace",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ47GY0ET95767G8S18WK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ47GY0ET95767G8S18WK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ47HWSXS22XHCZQESHQH",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "has Someone left",
+            "left Someone has",
+            "Someone left has",
+            "Someone has left"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «Someone» trước «has» trong cụm «Someone has left».",
+            "«left» ở cuối cụm «Someone has left», sau «has».",
+            "«left» đứng sau «has» theo trật tự «Someone has left».",
+            "Trong câu này dùng «Someone has left». Thì hiện tại hoàn thành dùng để báo một tin mới hoặc nói một việc đã xảy ra mà kết quả còn ảnh hưởng tới bây giờ. Người nói quan tâm tới tình hình hiện tại chứ không nói việc đó xảy ra lúc nào: I've lost my keys nghĩa là bây giờ tôi không có chìa khoá. She has broken her arm nghĩa là tay cô ấy hiện đang gãy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ47GY0ET95767G8S18WK-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ47N6RC87RFTZ01KZJ2A",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "petrol gone has",
+            "petrol has gone",
+            "gone petrol has",
+            "has petrol gone"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«gone» đứng sau «has» theo trật tự «petrol has gone».",
+            "Trong câu này dùng «petrol has gone». Thì hiện tại hoàn thành dùng để báo một tin mới hoặc nói một việc đã xảy ra mà kết quả còn ảnh hưởng tới bây giờ. Người nói quan tâm tới tình hình hiện tại chứ không nói việc đó xảy ra lúc nào: I've lost my keys nghĩa là bây giờ tôi không có chìa khoá. She has broken her arm nghĩa là tay cô ấy hiện đang gãy.",
+            "«gone» ở cuối cụm «petrol has gone», sau «has».",
+            "Đặt «petrol» trước «has» trong cụm «petrol has gone»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ47GY0ET95767G8S18WK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ47N6RC87RFTZ01KZJ2B",
+          "tokens": [
+            "Tom",
+            "has",
+            "cut",
+            "his",
+            "finger.",
+            "Do",
+            "have",
+            "we",
+            "a",
+            "plaster?"
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "a we have",
+            "we have a",
+            "we a have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «we» trước «have» trong cụm «we have a». Thì hiện tại hoàn thành dùng để báo một tin mới hoặc nói một việc đã xảy ra mà kết quả còn ảnh hưởng tới bây giờ. Người nói quan tâm tới tình hình hiện tại chứ không nói việc đó xảy ra lúc nào: I've lost my keys nghĩa là bây giờ tôi không có chìa khoá. She has broken her arm nghĩa là tay cô ấy hiện đang gãy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + V3 (việc mới xảy ra, kết quả còn thấy bây giờ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ47GY0ET95767G8S18WM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì hiện tại hoàn thành dùng để báo một tin mới hoặc nói một việc đã xảy ra mà kết quả còn ảnh hưởng tới bây giờ. Người nói quan tâm tới tình hình hiện tại chứ không nói việc đó xảy ra lúc nào: I've lost my keys nghĩa là bây giờ tôi không có chìa khoá. She has broken her arm nghĩa là tay cô ấy hiện đang gãy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + V3 (việc mới xảy ra, kết quả còn thấy bây giờ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ47HWSXS22XHCZQESHQH": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ47Z8Z091S01WSJTGRJ6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ47Z8Z091S01WSJTGRJ6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ480PGR90NZQ9Y7JKR7P",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "left has just",
+            "just has left",
+            "has just left",
+            "has left just"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«left» ở cuối cụm «has just left», sau «just».",
+            "Đặt «has» trước «just» trong cụm «has just left».",
+            "Trong câu này dùng «has just left». Just nghĩa là vừa mới, cách đây rất ít lâu. Trong thì hiện tại hoàn thành, just đứng giữa have / has và quá khứ phân từ: I've just finished. Câu này cho biết việc xảy ra ngay trước lúc nói và thường giải thích cho tình hình hiện tại.",
+            "«left» đứng sau «just» theo trật tự «has just left»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ47Z8Z091S01WSJTGRJ6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ482TNHTHSQT9W3RDXP1",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "train has just",
+            "has train just",
+            "train just has",
+            "just train has"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «train has just». Just nghĩa là vừa mới, cách đây rất ít lâu. Trong thì hiện tại hoàn thành, just đứng giữa have / has và quá khứ phân từ: I've just finished. Câu này cho biết việc xảy ra ngay trước lúc nói và thường giải thích cho tình hình hiện tại.",
+            "Đặt «train» trước «has» trong cụm «train has just».",
+            "«just» đứng sau «has» theo trật tự «train has just».",
+            "«just» ở cuối cụm «train has just», sau «has»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ47Z8Z091S01WSJTGRJ6-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ487KTHDY32X0MHG98Z9",
+          "tokens": [
+            "The",
+            "has",
+            "film",
+            "just",
+            "started."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "just film has",
+            "film just has",
+            "film has just"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «film» trước «has» trong cụm «film has just». Just nghĩa là vừa mới, cách đây rất ít lâu. Trong thì hiện tại hoàn thành, just đứng giữa have / has và quá khứ phân từ: I've just finished. Câu này cho biết việc xảy ra ngay trước lúc nói và thường giải thích cho tình hình hiện tại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + just + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ47Z8Z091S01WSJTGRJ7",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Just nghĩa là vừa mới, cách đây rất ít lâu. Trong thì hiện tại hoàn thành, just đứng giữa have / has và quá khứ phân từ: I've just finished. Câu này cho biết việc xảy ra ngay trước lúc nói và thường giải thích cho tình hình hiện tại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + just + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ480PGR90NZQ9Y7JKR7P": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ482TNHTHSQT9W3RDXP1": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ48GWYJ64R260ERZ28HG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ48GWYJ64R260ERZ28HG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ48J69ZV1WVM8X3R0DKK",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "has seen already",
+            "has already seen",
+            "already has seen",
+            "seen has already"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«seen» đứng sau «already» theo trật tự «has already seen».",
+            "Trong câu này dùng «has already seen». Already nghĩa là rồi, cho biết một việc đã xảy ra trước lúc nói, thường sớm hơn người nghe nghĩ, hoặc để nói không cần làm việc đó nữa. Vị trí thường gặp là giữa have / has và quá khứ phân từ: I've already paid. Cũng có thể đặt already ở cuối câu: I've paid already.",
+            "Đặt «has» trước «already» trong cụm «has already seen».",
+            "«seen» ở cuối cụm «has already seen», sau «already»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ48GWYJ64R260ERZ28HG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ48K6JSG0EY4H8BBE8MD",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "guests already have",
+            "already guests have",
+            "have guests already",
+            "guests have already"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«already» đứng sau «have» theo trật tự «guests have already».",
+            "«already» ở cuối cụm «guests have already», sau «have».",
+            "Đặt «guests» trước «have» trong cụm «guests have already».",
+            "Trong câu này dùng «guests have already». Already nghĩa là rồi, cho biết một việc đã xảy ra trước lúc nói, thường sớm hơn người nghe nghĩ, hoặc để nói không cần làm việc đó nữa. Vị trí thường gặp là giữa have / has và quá khứ phân từ: I've already paid. Cũng có thể đặt already ở cuối câu: I've paid already."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ48GWYJ64R260ERZ28HG-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ48N2PZKCBKBQN52YPFA",
+          "tokens": [
+            "He",
+            "already",
+            "has",
+            "left",
+            "for",
+            "the",
+            "airport."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "left has already",
+            "has already left",
+            "has left already"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «has» trước «already» trong cụm «has already left». Already nghĩa là rồi, cho biết một việc đã xảy ra trước lúc nói, thường sớm hơn người nghe nghĩ, hoặc để nói không cần làm việc đó nữa. Vị trí thường gặp là giữa have / has và quá khứ phân từ: I've already paid. Cũng có thể đặt already ở cuối câu: I've paid already."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + already + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ48HA0WGFR4WWCW7Q10B",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Already nghĩa là rồi, cho biết một việc đã xảy ra trước lúc nói, thường sớm hơn người nghe nghĩ, hoặc để nói không cần làm việc đó nữa. Vị trí thường gặp là giữa have / has và quá khứ phân từ: I've already paid. Cũng có thể đặt already ở cuối câu: I've paid already.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + already + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ48J69ZV1WVM8X3R0DKK": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ48K6JSG0EY4H8BBE8MD": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ490XNBEYS1EX8DGC1Z3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ490XNBEYS1EX8DGC1Z3-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4917WV0X4A8RHG042MT",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "haven't my finished",
+            "my haven't finished",
+            "haven't finished my",
+            "finished haven't my"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«my» đứng sau «finished» theo trật tự «haven't finished my».",
+            "«my» ở cuối cụm «haven't finished my», sau «finished».",
+            "Trong câu này dùng «haven't finished my». Yet dùng trong câu phủ định và câu hỏi của thì hiện tại hoàn thành, luôn đứng ở cuối câu. Trong câu phủ định, yet nghĩa là chưa, và người nói nghĩ việc đó rồi sẽ xảy ra: I haven't finished yet. Trong câu hỏi, yet dùng để hỏi một việc đã xảy ra hay chưa: Have you finished yet?",
+            "Đặt «haven't» trước «finished» trong cụm «haven't finished my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ490XNBEYS1EX8DGC1Z3-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4917WV0X4A8RHG042MV",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "you had lunch",
+            "had you lunch",
+            "you lunch had",
+            "lunch you had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you had lunch». Yet dùng trong câu phủ định và câu hỏi của thì hiện tại hoàn thành, luôn đứng ở cuối câu. Trong câu phủ định, yet nghĩa là chưa, và người nói nghĩ việc đó rồi sẽ xảy ra: I haven't finished yet. Trong câu hỏi, yet dùng để hỏi một việc đã xảy ra hay chưa: Have you finished yet?",
+            "Đặt «you» trước «had» trong cụm «you had lunch».",
+            "«lunch» đứng sau «had» theo trật tự «you had lunch».",
+            "«lunch» ở cuối cụm «you had lunch», sau «had»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ490XNBEYS1EX8DGC1Z3-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ492RFSSXR9CVCB5FYN4",
+          "tokens": [
+            "The",
+            "hasn't",
+            "bus",
+            "come",
+            "yet."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "come bus hasn't",
+            "bus hasn't come",
+            "bus come hasn't"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «bus» trước «hasn't» trong cụm «bus hasn't come». Yet dùng trong câu phủ định và câu hỏi của thì hiện tại hoàn thành, luôn đứng ở cuối câu. Trong câu phủ định, yet nghĩa là chưa, và người nói nghĩ việc đó rồi sẽ xảy ra: I haven't finished yet. Trong câu hỏi, yet dùng để hỏi một việc đã xảy ra hay chưa: Have you finished yet?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + haven't / hasn't + V3 + yet · Have / Has + S + V3 + yet?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4917WV0X4A8RHG042MT",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Yet dùng trong câu phủ định và câu hỏi của thì hiện tại hoàn thành, luôn đứng ở cuối câu. Trong câu phủ định, yet nghĩa là chưa, và người nói nghĩ việc đó rồi sẽ xảy ra: I haven't finished yet. Trong câu hỏi, yet dùng để hỏi một việc đã xảy ra hay chưa: Have you finished yet?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + haven't / hasn't + V3 + yet · Have / Has + S + V3 + yet?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4917WV0X4A8RHG042MT": [
+            {
+              "start": 2,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4917WV0X4A8RHG042MV": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ492RFSSXR9CVCB5FYN4": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ49HSYR95H6P0VQQ3TMB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ49HSYR95H6P0VQQ3TMB-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ49MWEG6AG89YE0R7XBS",
+          "blankStart": 21,
+          "blankEnd": 37,
+          "options": [
+            "she hasn't still",
+            "still she hasn't",
+            "hasn't she still",
+            "she still hasn't"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«hasn't» đứng sau «still» theo trật tự «she still hasn't».",
+            "Đặt «she» trước «still» trong cụm «she still hasn't».",
+            "«hasn't» ở cuối cụm «she still hasn't», sau «still».",
+            "Trong câu này dùng «she still hasn't». Still đi với câu phủ định của thì hiện tại hoàn thành để nói một việc lẽ ra đã phải xảy ra mà đến giờ vẫn chưa. So với haven't … yet, câu có still mạnh hơn và thường mang ý sốt ruột, ngạc nhiên hoặc phàn nàn: I still haven't received my order."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ49HSYR95H6P0VQQ3TMB-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ49P1AFG576C5XW0M9GJ",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "bus still hasn't",
+            "bus hasn't still",
+            "still bus hasn't",
+            "hasn't bus still"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «bus still hasn't». Still đi với câu phủ định của thì hiện tại hoàn thành để nói một việc lẽ ra đã phải xảy ra mà đến giờ vẫn chưa. So với haven't … yet, câu có still mạnh hơn và thường mang ý sốt ruột, ngạc nhiên hoặc phàn nàn: I still haven't received my order.",
+            "«hasn't» đứng sau «still» theo trật tự «bus still hasn't».",
+            "Đặt «bus» trước «still» trong cụm «bus still hasn't».",
+            "«hasn't» ở cuối cụm «bus still hasn't», sau «still»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ49HSYR95H6P0VQQ3TMB-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ49SDKRWFJ18JK0RP3BF",
+          "tokens": [
+            "My",
+            "still",
+            "brother",
+            "hasn't",
+            "found",
+            "a",
+            "job."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "brother hasn't still",
+            "brother still hasn't",
+            "hasn't brother still"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «brother» trước «still» trong cụm «brother still hasn't». Still đi với câu phủ định của thì hiện tại hoàn thành để nói một việc lẽ ra đã phải xảy ra mà đến giờ vẫn chưa. So với haven't … yet, câu có still mạnh hơn và thường mang ý sốt ruột, ngạc nhiên hoặc phàn nàn: I still haven't received my order."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + still + haven't / hasn't + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ49HSYR95H6P0VQQ3TMC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Still đi với câu phủ định của thì hiện tại hoàn thành để nói một việc lẽ ra đã phải xảy ra mà đến giờ vẫn chưa. So với haven't … yet, câu có still mạnh hơn và thường mang ý sốt ruột, ngạc nhiên hoặc phàn nàn: I still haven't received my order.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + still + haven't / hasn't + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ49MWEG6AG89YE0R7XBS": [
+            {
+              "start": 21,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ49P1AFG576C5XW0M9GJ": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4A4SBX5SF0T8YQMAQS4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4A4SBX5SF0T8YQMAQS4-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ4AC9SW3SDPFNKM0WKPH",
+          "blankStart": 8,
+          "blankEnd": 27,
+          "options": [
+            "has everything gone",
+            "everything has gone",
+            "gone everything has",
+            "everything gone has"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «everything» trước «has» trong cụm «everything has gone».",
+            "Trong câu này dùng «everything has gone». Thì hiện tại hoàn thành cũng dùng khi nói những việc đã xảy ra trong một khoảng thời gian chưa kết thúc: today, this morning (khi vẫn còn là buổi sáng), this week, this month, this year. So far nghĩa là tính đến lúc này. Recently và lately nghĩa là gần đây, cũng hay đi với thì này.",
+            "«gone» ở cuối cụm «everything has gone», sau «has».",
+            "«gone» đứng sau «has» theo trật tự «everything has gone»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4A4SBX5SF0T8YQMAQS4-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ4AFSS9RZ84Q0Y5DZA91",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "team has won",
+            "team won has",
+            "won team has",
+            "has team won"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «team has won». Thì hiện tại hoàn thành cũng dùng khi nói những việc đã xảy ra trong một khoảng thời gian chưa kết thúc: today, this morning (khi vẫn còn là buổi sáng), this week, this month, this year. So far nghĩa là tính đến lúc này. Recently và lately nghĩa là gần đây, cũng hay đi với thì này.",
+            "«won» đứng sau «has» theo trật tự «team has won».",
+            "«won» ở cuối cụm «team has won», sau «has».",
+            "Đặt «team» trước «has» trong cụm «team has won»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4A4SBX5SF0T8YQMAQS4-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ4AJKBV5XK62YVRQAN9G",
+          "tokens": [
+            "So",
+            "far,",
+            "have",
+            "I",
+            "spent",
+            "two",
+            "million",
+            "dong."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "I have spent",
+            "I spent have",
+            "spent I have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «I» trước «have» trong cụm «I have spent». Thì hiện tại hoàn thành cũng dùng khi nói những việc đã xảy ra trong một khoảng thời gian chưa kết thúc: today, this morning (khi vẫn còn là buổi sáng), this week, this month, this year. So far nghĩa là tính đến lúc này. Recently và lately nghĩa là gần đây, cũng hay đi với thì này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + V3 + today / this week / this year / so far / recently",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4A5NXM57DBYBS2DDEXC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì hiện tại hoàn thành cũng dùng khi nói những việc đã xảy ra trong một khoảng thời gian chưa kết thúc: today, this morning (khi vẫn còn là buổi sáng), this week, this month, this year. So far nghĩa là tính đến lúc này. Recently và lately nghĩa là gần đây, cũng hay đi với thì này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + V3 + today / this week / this year / so far / recently."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ47GY0ET95767G8S18WK",
+        "sourceKey": "mixed-01M9EYZ47GY0ET95767G8S18WK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ47GY0ET95767G8S18WK",
+        "sourceKey": "mixed-01M9EYZ47GY0ET95767G8S18WK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ47Z8Z091S01WSJTGRJ6",
+        "sourceKey": "mixed-01M9EYZ47Z8Z091S01WSJTGRJ6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ47Z8Z091S01WSJTGRJ6",
+        "sourceKey": "mixed-01M9EYZ47Z8Z091S01WSJTGRJ6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ48GWYJ64R260ERZ28HG",
+        "sourceKey": "mixed-01M9EYZ48GWYJ64R260ERZ28HG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ48GWYJ64R260ERZ28HG",
+        "sourceKey": "mixed-01M9EYZ48GWYJ64R260ERZ28HG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ490XNBEYS1EX8DGC1Z3",
+        "sourceKey": "mixed-01M9EYZ490XNBEYS1EX8DGC1Z3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ490XNBEYS1EX8DGC1Z3",
+        "sourceKey": "mixed-01M9EYZ490XNBEYS1EX8DGC1Z3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ49HSYR95H6P0VQQ3TMB",
+        "sourceKey": "mixed-01M9EYZ49HSYR95H6P0VQQ3TMB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ49HSYR95H6P0VQQ3TMB",
+        "sourceKey": "mixed-01M9EYZ49HSYR95H6P0VQQ3TMB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4A4SBX5SF0T8YQMAQS4",
+        "sourceKey": "mixed-01M9EYZ4A4SBX5SF0T8YQMAQS4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4A4SBX5SF0T8YQMAQS4",
+        "sourceKey": "mixed-01M9EYZ4A4SBX5SF0T8YQMAQS4-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

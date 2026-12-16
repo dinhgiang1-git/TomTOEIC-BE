@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-hardly-scarcely-barely",
+  "lessonId": "01M9N7YEM7QVE1HQ7973SHD81Q",
+  "sourceSha256": "09aed370849da23bb4dbc7bb9bb2b941b2ec3165eca028785f2c291465c6fef3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YEM8SFYRS9DKMZ6E6W2X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEM8SFYRS9DKMZ6E6W2X-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEM8SFYRS9DKMZ6E6W2Y",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "hardly can hear",
+            "hear can hardly",
+            "can hear hardly",
+            "can hardly hear"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «can» trước «hardly» trong cụm «can hardly hear».",
+            "«hear» ở cuối cụm «can hardly hear», sau «hardly».",
+            "«hear» đứng sau «hardly» theo trật tự «can hardly hear».",
+            "Trong câu này dùng «can hardly hear». Hardly, scarcely và barely đều nghĩa là hầu như không. Việc đó có xảy ra, nhưng ít hoặc yếu đến mức coi như không. Chúng đứng giữa câu: trước động từ thường (Lan hardly speaks in meetings), hoặc sau be, trợ động từ, động từ khuyết thiếu (I can hardly hear you). Câu vẫn giữ dạng khẳng định."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEM8SFYRS9DKMZ6E6W2X-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEMC22G7HCEWCNAYR0Q8",
+          "blankStart": 2,
+          "blankEnd": 20,
+          "options": [
+            "hardly can believe",
+            "believe can hardly",
+            "can believe hardly",
+            "can hardly believe"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «can» trước «hardly» trong cụm «can hardly believe».",
+            "«believe» ở cuối cụm «can hardly believe», sau «hardly».",
+            "«believe» đứng sau «hardly» theo trật tự «can hardly believe».",
+            "Trong câu này dùng «can hardly believe». Hardly, scarcely và barely đều nghĩa là hầu như không. Việc đó có xảy ra, nhưng ít hoặc yếu đến mức coi như không. Chúng đứng giữa câu: trước động từ thường (Lan hardly speaks in meetings), hoặc sau be, trợ động từ, động từ khuyết thiếu (I can hardly hear you). Câu vẫn giữ dạng khẳng định."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEM8SFYRS9DKMZ6E6W2X-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEMEMXBYCR0P5MEKBY4E",
+          "tokens": [
+            "We",
+            "barely",
+            "have",
+            "started",
+            "the",
+            "project,",
+            "and",
+            "the",
+            "client",
+            "already",
+            "wants",
+            "changes."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have barely started",
+            "started have barely",
+            "have started barely"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «have» trước «barely» trong cụm «have barely started». Hardly, scarcely và barely đều nghĩa là hầu như không. Việc đó có xảy ra, nhưng ít hoặc yếu đến mức coi như không. Chúng đứng giữa câu: trước động từ thường (Lan hardly speaks in meetings), hoặc sau be, trợ động từ, động từ khuyết thiếu (I can hardly hear you). Câu vẫn giữ dạng khẳng định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + hardly/scarcely/barely + V · S + be/can/have + hardly/scarcely/barely + V/Adj/V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEM8SFYRS9DKMZ6E6W2Y",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hardly, scarcely và barely đều nghĩa là hầu như không. Việc đó có xảy ra, nhưng ít hoặc yếu đến mức coi như không. Chúng đứng giữa câu: trước động từ thường (Lan hardly speaks in meetings), hoặc sau be, trợ động từ, động từ khuyết thiếu (I can hardly hear you). Câu vẫn giữ dạng khẳng định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + hardly/scarcely/barely + V · S + be/can/have + hardly/scarcely/barely + V/Adj/V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEM8SFYRS9DKMZ6E6W2Y": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEMNYBDKS9V6WSWYT000",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEMNYBDKS9V6WSWYT000-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEMQ36H9B2PZMZK6R2CF",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "paper hardly any",
+            "any hardly paper",
+            "hardly any paper",
+            "hardly paper any"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«paper» ở cuối cụm «hardly any paper», sau «any».",
+            "Đặt «hardly» trước «any» trong cụm «hardly any paper».",
+            "Trong câu này dùng «hardly any paper». Hardly đã mang nghĩa phủ định, nên trong cùng mệnh đề không dùng thêm no, nobody hay nothing. Thay vào đó bạn dùng any, anyone, anything: hardly any + N là hầu như không có chút… nào, hardly anyone là hầu như không ai, hardly anything là hầu như không có gì. Ví dụ: There's hardly any milk left.",
+            "«paper» đứng sau «any» theo trật tự «hardly any paper»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEMNYBDKS9V6WSWYT000-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEMSXHAYQKZT24J4HQG4",
+          "blankStart": 5,
+          "blankEnd": 24,
+          "options": [
+            "hardly ate anything",
+            "ate hardly anything",
+            "ate anything hardly",
+            "anything ate hardly"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «ate» trước «hardly» trong cụm «ate hardly anything».",
+            "Trong câu này dùng «ate hardly anything». Hardly đã mang nghĩa phủ định, nên trong cùng mệnh đề không dùng thêm no, nobody hay nothing. Thay vào đó bạn dùng any, anyone, anything: hardly any + N là hầu như không có chút… nào, hardly anyone là hầu như không ai, hardly anything là hầu như không có gì. Ví dụ: There's hardly any milk left.",
+            "«anything» đứng sau «hardly» theo trật tự «ate hardly anything».",
+            "«anything» ở cuối cụm «ate hardly anything», sau «hardly»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEMNYBDKS9V6WSWYT000-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEMWQ6E25E0SS8A84D9Z",
+          "tokens": [
+            "There",
+            "hardly",
+            "were",
+            "any",
+            "taxis",
+            "at",
+            "the",
+            "airport",
+            "last",
+            "night."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "were any hardly",
+            "any were hardly",
+            "were hardly any"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «were» trước «hardly» trong cụm «were hardly any». Hardly đã mang nghĩa phủ định, nên trong cùng mệnh đề không dùng thêm no, nobody hay nothing. Thay vào đó bạn dùng any, anyone, anything: hardly any + N là hầu như không có chút… nào, hardly anyone là hầu như không ai, hardly anything là hầu như không có gì. Ví dụ: There's hardly any milk left."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "hardly any + N · hardly anyone/anybody · hardly anything ↔ almost no/nobody/nothing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEMQ36H9B2PZMZK6R2CF",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hardly đã mang nghĩa phủ định, nên trong cùng mệnh đề không dùng thêm no, nobody hay nothing. Thay vào đó bạn dùng any, anyone, anything: hardly any + N là hầu như không có chút… nào, hardly anyone là hầu như không ai, hardly anything là hầu như không có gì. Ví dụ: There's hardly any milk left.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc hardly any + N · hardly anyone/anybody · hardly anything ↔ almost no/nobody/nothing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEMQ36H9B2PZMZK6R2CF": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEMSXHAYQKZT24J4HQG4": [
+            {
+              "start": 5,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YENC1Q4AFW60FK4YFFWR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YENC1Q4AFW60FK4YFFWR-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YENDJ1NB5P97E5Q001JR",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "ever hardly take",
+            "hardly take ever",
+            "hardly ever take",
+            "take hardly ever"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «hardly» trước «ever» trong cụm «hardly ever take».",
+            "«take» đứng sau «ever» theo trật tự «hardly ever take».",
+            "Trong câu này dùng «hardly ever take». Hardly ever nghĩa là hầu như không bao giờ, dùng để nói một việc xảy ra cực kỳ ít. Nó đứng cùng chỗ với hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: I hardly ever take a taxi to work. Phải dùng ever chứ không dùng never, vì hardly đã mang nghĩa phủ định.",
+            "«take» ở cuối cụm «hardly ever take», sau «ever»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YENC1Q4AFW60FK4YFFWR-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YENEE33MEZB6JF45SC6C",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "is ever hardly",
+            "hardly is ever",
+            "is hardly ever",
+            "ever is hardly"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«ever» đứng sau «hardly» theo trật tự «is hardly ever».",
+            "Đặt «is» trước «hardly» trong cụm «is hardly ever».",
+            "Trong câu này dùng «is hardly ever». Hardly ever nghĩa là hầu như không bao giờ, dùng để nói một việc xảy ra cực kỳ ít. Nó đứng cùng chỗ với hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: I hardly ever take a taxi to work. Phải dùng ever chứ không dùng never, vì hardly đã mang nghĩa phủ định.",
+            "«ever» ở cuối cụm «is hardly ever», sau «hardly»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YENC1Q4AFW60FK4YFFWR-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YENFYGP52JWNQ1Q6YYNS",
+          "tokens": [
+            "It",
+            "ever",
+            "hardly",
+            "snows",
+            "in",
+            "Hanoi."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "snows hardly ever",
+            "hardly snows ever",
+            "hardly ever snows"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hardly» trước «ever» trong cụm «hardly ever snows». Hardly ever nghĩa là hầu như không bao giờ, dùng để nói một việc xảy ra cực kỳ ít. Nó đứng cùng chỗ với hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: I hardly ever take a taxi to work. Phải dùng ever chứ không dùng never, vì hardly đã mang nghĩa phủ định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + hardly ever + V · S + be/aux/modal + hardly ever ↔ almost never",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YENDJ1NB5P97E5Q001JR",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hardly ever nghĩa là hầu như không bao giờ, dùng để nói một việc xảy ra cực kỳ ít. Nó đứng cùng chỗ với hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: I hardly ever take a taxi to work. Phải dùng ever chứ không dùng never, vì hardly đã mang nghĩa phủ định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + hardly ever + V · S + be/aux/modal + hardly ever ↔ almost never."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YENDJ1NB5P97E5Q001JR": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YENEE33MEZB6JF45SC6C": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YENFYGP52JWNQ1Q6YYNS": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YENV4GD0RJNHKG18ABA2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YENV4GD0RJNHKG18ABA2-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YENX592SKJ3B0SN9MHFE",
+          "blankStart": 14,
+          "blankEnd": 29,
+          "options": [
+            "are late rarely",
+            "late are rarely",
+            "rarely are late",
+            "are rarely late"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«late» đứng sau «rarely» theo trật tự «are rarely late».",
+            "«late» ở cuối cụm «are rarely late», sau «rarely».",
+            "Đặt «are» trước «rarely» trong cụm «are rarely late».",
+            "Trong câu này dùng «are rarely late». Rarely và seldom nghĩa là hiếm khi: việc đó có xảy ra, nhưng không thường. Chúng đứng giữa câu giống hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: Jack rarely works overtime. Hai từ này cũng tự mang nghĩa phủ định, nên câu giữ dạng khẳng định."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YENV4GD0RJNHKG18ABA2-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YENZ3MNB3BT2HAE44VAP",
+          "blankStart": 14,
+          "blankEnd": 29,
+          "options": [
+            "are seldom made",
+            "are made seldom",
+            "made are seldom",
+            "seldom are made"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are seldom made». Rarely và seldom nghĩa là hiếm khi: việc đó có xảy ra, nhưng không thường. Chúng đứng giữa câu giống hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: Jack rarely works overtime. Hai từ này cũng tự mang nghĩa phủ định, nên câu giữ dạng khẳng định.",
+            "«made» đứng sau «seldom» theo trật tự «are seldom made».",
+            "«made» ở cuối cụm «are seldom made», sau «seldom».",
+            "Đặt «are» trước «seldom» trong cụm «are seldom made»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YENV4GD0RJNHKG18ABA2-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YENZ3MNB3BT2HAE44VAQ",
+          "tokens": [
+            "You",
+            "rarely",
+            "can",
+            "get",
+            "a",
+            "table",
+            "at",
+            "that",
+            "restaurant",
+            "without",
+            "booking."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "get can rarely",
+            "can get rarely",
+            "can rarely get"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «can» trước «rarely» trong cụm «can rarely get». Rarely và seldom nghĩa là hiếm khi: việc đó có xảy ra, nhưng không thường. Chúng đứng giữa câu giống hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: Jack rarely works overtime. Hai từ này cũng tự mang nghĩa phủ định, nên câu giữ dạng khẳng định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + rarely/seldom + V · S + be/aux/modal + rarely/seldom",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YENX592SKJ3B0SN9MHFD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Rarely và seldom nghĩa là hiếm khi: việc đó có xảy ra, nhưng không thường. Chúng đứng giữa câu giống hardly: trước động từ thường, hoặc sau be, trợ động từ, động từ khuyết thiếu: Jack rarely works overtime. Hai từ này cũng tự mang nghĩa phủ định, nên câu giữ dạng khẳng định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + rarely/seldom + V · S + be/aux/modal + rarely/seldom."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YENX592SKJ3B0SN9MHFE": [
+            {
+              "start": 14,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YENZ3MNB3BT2HAE44VAP": [
+            {
+              "start": 14,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YENZ3MNB3BT2HAE44VAQ": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEPAN0KY2XZM8GCJFWMC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEPAN0KY2XZM8GCJFWMC-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEPDM0XVXK3STXD3ZHS8",
+          "blankStart": 9,
+          "blankEnd": 26,
+          "options": [
+            "slept very little",
+            "slept little very",
+            "very slept little",
+            "little slept very"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «slept very little». Little có thể đứng ngay sau động từ chính để nói một việc xảy ra rất ít, gần như không: Prices have changed little. Little đã mang ý phủ định nên câu không thêm not. Cách này thường đi với động từ không có tân ngữ theo sau như change, sleep, eat, improve, travel.",
+            "«little» đứng sau «very» theo trật tự «slept very little».",
+            "Đặt «slept» trước «very» trong cụm «slept very little».",
+            "«little» ở cuối cụm «slept very little», sau «very»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEPAN0KY2XZM8GCJFWMC-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEPF82JXRSXCBTH0BPEJ",
+          "blankStart": 16,
+          "blankEnd": 33,
+          "options": [
+            "eaten very little",
+            "eaten little very",
+            "little eaten very",
+            "very eaten little"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «eaten very little». Little có thể đứng ngay sau động từ chính để nói một việc xảy ra rất ít, gần như không: Prices have changed little. Little đã mang ý phủ định nên câu không thêm not. Cách này thường đi với động từ không có tân ngữ theo sau như change, sleep, eat, improve, travel.",
+            "«little» đứng sau «very» theo trật tự «eaten very little».",
+            "«little» ở cuối cụm «eaten very little», sau «very».",
+            "Đặt «eaten» trước «very» trong cụm «eaten very little»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEPAN0KY2XZM8GCJFWMC-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YEPHJ31HETTW2SRK65BZ",
+          "tokens": [
+            "I",
+            "very",
+            "slept",
+            "little",
+            "before",
+            "my",
+            "job",
+            "interview."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "slept little very",
+            "little slept very",
+            "slept very little"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «slept» trước «very» trong cụm «slept very little». Little có thể đứng ngay sau động từ chính để nói một việc xảy ra rất ít, gần như không: Prices have changed little. Little đã mang ý phủ định nên câu không thêm not. Cách này thường đi với động từ không có tân ngữ theo sau như change, sleep, eat, improve, travel."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + (very) little ↔ S + V + a little",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEPC95H4FAP8W4DF5N3M",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Little có thể đứng ngay sau động từ chính để nói một việc xảy ra rất ít, gần như không: Prices have changed little. Little đã mang ý phủ định nên câu không thêm not. Cách này thường đi với động từ không có tân ngữ theo sau như change, sleep, eat, improve, travel.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + (very) little ↔ S + V + a little."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEPDM0XVXK3STXD3ZHS8": [
+            {
+              "start": 9,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEPF82JXRSXCBTH0BPEJ": [
+            {
+              "start": 16,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YEM8SFYRS9DKMZ6E6W2X",
+        "sourceKey": "mixed-01M9N7YEM8SFYRS9DKMZ6E6W2X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEM8SFYRS9DKMZ6E6W2X",
+        "sourceKey": "mixed-01M9N7YEM8SFYRS9DKMZ6E6W2X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEMNYBDKS9V6WSWYT000",
+        "sourceKey": "mixed-01M9N7YEMNYBDKS9V6WSWYT000-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEMNYBDKS9V6WSWYT000",
+        "sourceKey": "mixed-01M9N7YEMNYBDKS9V6WSWYT000-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YENC1Q4AFW60FK4YFFWR",
+        "sourceKey": "mixed-01M9N7YENC1Q4AFW60FK4YFFWR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YENC1Q4AFW60FK4YFFWR",
+        "sourceKey": "mixed-01M9N7YENC1Q4AFW60FK4YFFWR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YENV4GD0RJNHKG18ABA2",
+        "sourceKey": "mixed-01M9N7YENV4GD0RJNHKG18ABA2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YENV4GD0RJNHKG18ABA2",
+        "sourceKey": "mixed-01M9N7YENV4GD0RJNHKG18ABA2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEPAN0KY2XZM8GCJFWMC",
+        "sourceKey": "mixed-01M9N7YEPAN0KY2XZM8GCJFWMC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEPAN0KY2XZM8GCJFWMC",
+        "sourceKey": "mixed-01M9N7YEPAN0KY2XZM8GCJFWMC-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

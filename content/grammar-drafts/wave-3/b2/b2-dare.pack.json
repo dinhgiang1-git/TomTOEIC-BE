@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-dare",
+  "lessonId": "01M9N7YFNGMWSVXG9K53A9Y7YS",
+  "sourceSha256": "14fab05fa23342c0f0918bf6e4a3aaacea073239d1a49f466ceabb2bb5ccee59",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFNHF3FXXGX3KEJ3W6E3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFNHF3FXXGX3KEJ3W6E3-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFNHF3FXXGX3KEJ3W6E4",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "dared ask to",
+            "ask dared to",
+            "dared to ask",
+            "to dared ask"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«ask» đứng sau «to» theo trật tự «dared to ask».",
+            "«ask» ở cuối cụm «dared to ask», sau «to».",
+            "Trong câu này dùng «dared to ask». Dare nghĩa là dám, tức là đủ can đảm để làm một việc khó, đáng sợ hoặc có thể làm người khác không vui. Trong câu khẳng định, dare là động từ thường, chia theo chủ ngữ và thì giống like hay want: dare, dares, dared. Sau dare thường có to và động từ nguyên thể: Linh dared to ask for a pay rise.",
+            "Đặt «dared» trước «to» trong cụm «dared to ask»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFNHF3FXXGX3KEJ3W6E3-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFNJ8D482EW7BB6JHSZD",
+          "blankStart": 11,
+          "blankEnd": 28,
+          "options": [
+            "employees dare to",
+            "dare employees to",
+            "employees to dare",
+            "to employees dare"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «employees dare to». Dare nghĩa là dám, tức là đủ can đảm để làm một việc khó, đáng sợ hoặc có thể làm người khác không vui. Trong câu khẳng định, dare là động từ thường, chia theo chủ ngữ và thì giống like hay want: dare, dares, dared. Sau dare thường có to và động từ nguyên thể: Linh dared to ask for a pay rise.",
+            "Đặt «employees» trước «dare» trong cụm «employees dare to».",
+            "«to» đứng sau «dare» theo trật tự «employees dare to».",
+            "«to» ở cuối cụm «employees dare to», sau «dare»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFNHF3FXXGX3KEJ3W6E3-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFNKSRNWNZG40S5F0W0C",
+          "tokens": [
+            "My",
+            "brother",
+            "dared",
+            "finally",
+            "to",
+            "tell",
+            "our",
+            "parents",
+            "he",
+            "had",
+            "quit",
+            "his",
+            "job."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to finally dared",
+            "finally dared to",
+            "finally to dared"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «finally» trước «dared» trong cụm «finally dared to». Dare nghĩa là dám, tức là đủ can đảm để làm một việc khó, đáng sợ hoặc có thể làm người khác không vui. Trong câu khẳng định, dare là động từ thường, chia theo chủ ngữ và thì giống like hay want: dare, dares, dared. Sau dare thường có to và động từ nguyên thể: Linh dared to ask for a pay rise."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + dare(s) / dared + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFNHF3FXXGX3KEJ3W6E4",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dare nghĩa là dám, tức là đủ can đảm để làm một việc khó, đáng sợ hoặc có thể làm người khác không vui. Trong câu khẳng định, dare là động từ thường, chia theo chủ ngữ và thì giống like hay want: dare, dares, dared. Sau dare thường có to và động từ nguyên thể: Linh dared to ask for a pay rise.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + dare(s) / dared + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFNHF3FXXGX3KEJ3W6E4": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFNJ8D482EW7BB6JHSZD": [
+            {
+              "start": 11,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFNKSRNWNZG40S5F0W0C": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFNYFBE4HSZPW654F29K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFNYFBE4HSZPW654F29K-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFNYFBE4HSZPW654F29M",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "don't dare to",
+            "don't to dare",
+            "dare don't to",
+            "to don't dare"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «don't dare to». Khi dare là động từ thường, câu phủ định và câu hỏi dùng do, does, did như mọi động từ thường khác. Ở hai dạng này, giữ to hay bỏ to đều đúng, nghĩa không đổi: I didn't dare look down cũng như I didn't dare to look down. Muốn hỏi người khác có dám làm gì không, ta nói Do you dare to try it?",
+            "«to» đứng sau «dare» theo trật tự «don't dare to».",
+            "Đặt «don't» trước «dare» trong cụm «don't dare to».",
+            "«to» ở cuối cụm «don't dare to», sau «dare»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFNYFBE4HSZPW654F29K-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFP0BPQX77P286ZVPFS9",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "dare you to",
+            "you dare to",
+            "to you dare",
+            "you to dare"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «dare» trong cụm «you dare to».",
+            "Trong câu này dùng «you dare to». Khi dare là động từ thường, câu phủ định và câu hỏi dùng do, does, did như mọi động từ thường khác. Ở hai dạng này, giữ to hay bỏ to đều đúng, nghĩa không đổi: I didn't dare look down cũng như I didn't dare to look down. Muốn hỏi người khác có dám làm gì không, ta nói Do you dare to try it?",
+            "«to» ở cuối cụm «you dare to», sau «dare».",
+            "«to» đứng sau «dare» theo trật tự «you dare to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFNYFBE4HSZPW654F29K-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFP22333EHSPJ18ZVH7B",
+          "tokens": [
+            "Sarah",
+            "dare",
+            "didn't",
+            "to",
+            "open",
+            "the",
+            "email",
+            "from",
+            "the",
+            "bank."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to didn't dare",
+            "didn't dare to",
+            "didn't to dare"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «didn't» trước «dare» trong cụm «didn't dare to». Khi dare là động từ thường, câu phủ định và câu hỏi dùng do, does, did như mọi động từ thường khác. Ở hai dạng này, giữ to hay bỏ to đều đúng, nghĩa không đổi: I didn't dare look down cũng như I didn't dare to look down. Muốn hỏi người khác có dám làm gì không, ta nói Do you dare to try it?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't / didn't + dare (to) V · Do / Did + S + dare (to) V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFNYFBE4HSZPW654F29M",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi dare là động từ thường, câu phủ định và câu hỏi dùng do, does, did như mọi động từ thường khác. Ở hai dạng này, giữ to hay bỏ to đều đúng, nghĩa không đổi: I didn't dare look down cũng như I didn't dare to look down. Muốn hỏi người khác có dám làm gì không, ta nói Do you dare to try it?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't / didn't + dare (to) V · Do / Did + S + dare (to) V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFNYFBE4HSZPW654F29M": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFP0BPQX77P286ZVPFS9": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFP22333EHSPJ18ZVH7B": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFPD3WF5230R3DYBT7ZE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFPD3WF5230R3DYBT7ZE-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YFPM97CXFTSJK8B5GXGQ",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "promise dare not",
+            "not dare promise",
+            "dare not promise",
+            "dare promise not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«promise» ở cuối cụm «dare not promise», sau «not».",
+            "Đặt «dare» trước «not» trong cụm «dare not promise».",
+            "Trong câu này dùng «dare not promise». Dare còn dùng được như can hay must: đi thẳng với động từ gốc, không cần do, không thêm -s và không có to. Cách này chỉ dùng trong câu phủ định và câu hỏi. Dare not viết gọn là daren't, nghĩa là không dám ở hiện tại: I daren't tell him. Câu hỏi Dare I ask…? dùng khi bạn ngại hỏi, thường hơi nửa đùa.",
+            "«promise» đứng sau «not» theo trật tự «dare not promise»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFPD3WF5230R3DYBT7ZE-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YFPVW79T62Y60KD75BE1",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "sign dare not",
+            "not dare sign",
+            "dare not sign",
+            "dare sign not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«sign» ở cuối cụm «dare not sign», sau «not».",
+            "Đặt «dare» trước «not» trong cụm «dare not sign».",
+            "Trong câu này dùng «dare not sign». Dare còn dùng được như can hay must: đi thẳng với động từ gốc, không cần do, không thêm -s và không có to. Cách này chỉ dùng trong câu phủ định và câu hỏi. Dare not viết gọn là daren't, nghĩa là không dám ở hiện tại: I daren't tell him. Câu hỏi Dare I ask…? dùng khi bạn ngại hỏi, thường hơi nửa đùa.",
+            "«sign» đứng sau «not» theo trật tự «dare not sign»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFPD3WF5230R3DYBT7ZE-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YFPE8E265M5XA3TC6CP4",
+          "tokens": [
+            "I",
+            "tell",
+            "daren't",
+            "my",
+            "wife",
+            "how",
+            "much",
+            "this",
+            "phone",
+            "cost."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "daren't my tell",
+            "daren't tell my",
+            "my daren't tell"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «daren't» trước «tell» trong cụm «daren't tell my». Dare còn dùng được như can hay must: đi thẳng với động từ gốc, không cần do, không thêm -s và không có to. Cách này chỉ dùng trong câu phủ định và câu hỏi. Dare not viết gọn là daren't, nghĩa là không dám ở hiện tại: I daren't tell him. Câu hỏi Dare I ask…? dùng khi bạn ngại hỏi, thường hơi nửa đùa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + daren't + V · Dare + S + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFPE8E265M5XA3TC6CP4",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dare còn dùng được như can hay must: đi thẳng với động từ gốc, không cần do, không thêm -s và không có to. Cách này chỉ dùng trong câu phủ định và câu hỏi. Dare not viết gọn là daren't, nghĩa là không dám ở hiện tại: I daren't tell him. Câu hỏi Dare I ask…? dùng khi bạn ngại hỏi, thường hơi nửa đùa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + daren't + V · Dare + S + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFPE8E265M5XA3TC6CP4": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFPWW4QG1W5K6CPD1Q8M",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFPWW4QG1W5K6CPD1Q8M-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YFPXYDHZ8K5QMCKTWD8D",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "dare read you",
+            "read dare you",
+            "you dare read",
+            "dare you read"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«read» đứng sau «you» theo trật tự «dare you read».",
+            "«read» ở cuối cụm «dare you read», sau «you».",
+            "Đặt «dare» trước «you» trong cụm «dare you read».",
+            "Trong câu này dùng «dare you read». Khi ai đó làm một việc khiến bạn giận hoặc sốc, bạn nói How dare + chủ ngữ + động từ gốc. Câu này không thật sự hỏi, mà cho thấy người kia không có quyền làm vậy: How dare you read my emails! Muốn nói ngắn, chỉ cần How dare you!"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFPWW4QG1W5K6CPD1Q8M-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YFQ1T2JZA2EAE44GNYJD",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "dare shout you",
+            "dare you shout",
+            "you dare shout",
+            "shout dare you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«shout» đứng sau «you» theo trật tự «dare you shout».",
+            "Trong câu này dùng «dare you shout». Khi ai đó làm một việc khiến bạn giận hoặc sốc, bạn nói How dare + chủ ngữ + động từ gốc. Câu này không thật sự hỏi, mà cho thấy người kia không có quyền làm vậy: How dare you read my emails! Muốn nói ngắn, chỉ cần How dare you!",
+            "Đặt «dare» trước «you» trong cụm «dare you shout».",
+            "«shout» ở cuối cụm «dare you shout», sau «you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFPWW4QG1W5K6CPD1Q8M-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YFQ4WH2SY6W5H9HDJ2X5",
+          "tokens": [
+            "How",
+            "you",
+            "dare",
+            "open",
+            "my",
+            "parcel!"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "open dare you",
+            "dare you open",
+            "dare open you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «dare» trước «you» trong cụm «dare you open». Khi ai đó làm một việc khiến bạn giận hoặc sốc, bạn nói How dare + chủ ngữ + động từ gốc. Câu này không thật sự hỏi, mà cho thấy người kia không có quyền làm vậy: How dare you read my emails! Muốn nói ngắn, chỉ cần How dare you!"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How dare + S + V! · How dare you!",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFPXYDHZ8K5QMCKTWD8D",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi ai đó làm một việc khiến bạn giận hoặc sốc, bạn nói How dare + chủ ngữ + động từ gốc. Câu này không thật sự hỏi, mà cho thấy người kia không có quyền làm vậy: How dare you read my emails! Muốn nói ngắn, chỉ cần How dare you!",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How dare + S + V! · How dare you!."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFPXYDHZ8K5QMCKTWD8D": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFQC1337GTXJ5043A4ZJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFQC1337GTXJ5043A4ZJ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YFQDRFD34X418Y5VZZ69",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "the dare say",
+            "dare say the",
+            "dare the say",
+            "say dare the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «dare say the», sau «say».",
+            "Trong câu này dùng «dare say the». I dare say là một cụm cố định, nghĩa là tôi nghĩ là, có lẽ, dùng khi bạn đoán một điều có thể đúng. Cụm này không mang nghĩa dám. Sau cụm là một mệnh đề bình thường: I dare say the train will be late again. Cụm này cũng hay được viết liền thành I daresay.",
+            "«the» đứng sau «say» theo trật tự «dare say the».",
+            "Đặt «dare» trước «say» trong cụm «dare say the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFQC1337GTXJ5043A4ZJ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YFQE3EMF93NQF40WFED2",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "dare say you're",
+            "dare you're say",
+            "say dare you're",
+            "you're dare say"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «dare say you're». I dare say là một cụm cố định, nghĩa là tôi nghĩ là, có lẽ, dùng khi bạn đoán một điều có thể đúng. Cụm này không mang nghĩa dám. Sau cụm là một mệnh đề bình thường: I dare say the train will be late again. Cụm này cũng hay được viết liền thành I daresay.",
+            "«you're» đứng sau «say» theo trật tự «dare say you're».",
+            "Đặt «dare» trước «say» trong cụm «dare say you're».",
+            "«you're» ở cuối cụm «dare say you're», sau «say»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFQC1337GTXJ5043A4ZJ-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YFQFCZ87CC9270036E0K",
+          "tokens": [
+            "I",
+            "say",
+            "dare",
+            "prices",
+            "will",
+            "go",
+            "up",
+            "after",
+            "the",
+            "holiday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "dare prices say",
+            "prices dare say",
+            "dare say prices"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «dare» trước «say» trong cụm «dare say prices». I dare say là một cụm cố định, nghĩa là tôi nghĩ là, có lẽ, dùng khi bạn đoán một điều có thể đúng. Cụm này không mang nghĩa dám. Sau cụm là một mệnh đề bình thường: I dare say the train will be late again. Cụm này cũng hay được viết liền thành I daresay."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I dare say (that) + S + V · I daresay + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFQDRFD34X418Y5VZZ69",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "I dare say là một cụm cố định, nghĩa là tôi nghĩ là, có lẽ, dùng khi bạn đoán một điều có thể đúng. Cụm này không mang nghĩa dám. Sau cụm là một mệnh đề bình thường: I dare say the train will be late again. Cụm này cũng hay được viết liền thành I daresay.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I dare say (that) + S + V · I daresay + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFQDRFD34X418Y5VZZ69": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFQE3EMF93NQF40WFED2": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFQFCZ87CC9270036E0K": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFNHF3FXXGX3KEJ3W6E3",
+        "sourceKey": "mixed-01M9N7YFNHF3FXXGX3KEJ3W6E3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFNHF3FXXGX3KEJ3W6E3",
+        "sourceKey": "mixed-01M9N7YFNHF3FXXGX3KEJ3W6E3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFNYFBE4HSZPW654F29K",
+        "sourceKey": "mixed-01M9N7YFNYFBE4HSZPW654F29K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFNYFBE4HSZPW654F29K",
+        "sourceKey": "mixed-01M9N7YFNYFBE4HSZPW654F29K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFPD3WF5230R3DYBT7ZE",
+        "sourceKey": "mixed-01M9N7YFPD3WF5230R3DYBT7ZE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFPD3WF5230R3DYBT7ZE",
+        "sourceKey": "mixed-01M9N7YFPD3WF5230R3DYBT7ZE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFPWW4QG1W5K6CPD1Q8M",
+        "sourceKey": "mixed-01M9N7YFPWW4QG1W5K6CPD1Q8M-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFPWW4QG1W5K6CPD1Q8M",
+        "sourceKey": "mixed-01M9N7YFPWW4QG1W5K6CPD1Q8M-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFQC1337GTXJ5043A4ZJ",
+        "sourceKey": "mixed-01M9N7YFQC1337GTXJ5043A4ZJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFQC1337GTXJ5043A4ZJ",
+        "sourceKey": "mixed-01M9N7YFQC1337GTXJ5043A4ZJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

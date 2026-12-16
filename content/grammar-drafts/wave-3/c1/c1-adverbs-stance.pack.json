@@ -1,0 +1,634 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-adverbs-stance",
+  "lessonId": "01M9QYAMBVHC0P1YSRKM44YX61",
+  "sourceSha256": "338c35867b59e525ee02f57b00decca1b84489787e3887620f492d29a08792a3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMBVHC0P1YSRKM44YX62",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMBVHC0P1YSRKM44YX62-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMBWY7XDFW1N0YRBVM4M",
+          "blankStart": 11,
+          "blankEnd": 38,
+          "options": [
+            "accepted director allegedly",
+            "director allegedly accepted",
+            "allegedly director accepted",
+            "director accepted allegedly"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«accepted» ở cuối cụm «director allegedly accepted», sau «allegedly».",
+            "Trong câu này dùng «director allegedly accepted». Khi kể lại một điều bạn chỉ nghe người khác nói hoặc đọc trên tin tức, hãy thêm allegedly, reportedly hoặc supposedly. Câu vẫn nêu sự việc, nhưng người nghe hiểu rằng bạn không tự mình khẳng định điều đó: The CEO allegedly hid the losses from investors. Allegedly (bị cho là, bị tố là) hay dùng cho việc sai trái chưa được chứng minh. Reportedly (theo tin đưa) dùng cho tin từ báo chí. Supposedly (nghe nói là) dùng cho điều người ta hay nói, thường kèm chút nghi ngờ.",
+            "Đặt «director» trước «allegedly» trong cụm «director allegedly accepted».",
+            "«accepted» đứng sau «allegedly» theo trật tự «director allegedly accepted»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMBVHC0P1YSRKM44YX62-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMBXKSW4FSYER2HF95C4",
+          "blankStart": 12,
+          "blankEnd": 34,
+          "options": [
+            "planning is reportedly",
+            "is planning reportedly",
+            "reportedly is planning",
+            "is reportedly planning"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«planning» ở cuối cụm «is reportedly planning», sau «reportedly».",
+            "«planning» đứng sau «reportedly» theo trật tự «is reportedly planning».",
+            "Đặt «is» trước «reportedly» trong cụm «is reportedly planning».",
+            "Trong câu này dùng «is reportedly planning». Khi kể lại một điều bạn chỉ nghe người khác nói hoặc đọc trên tin tức, hãy thêm allegedly, reportedly hoặc supposedly. Câu vẫn nêu sự việc, nhưng người nghe hiểu rằng bạn không tự mình khẳng định điều đó: The CEO allegedly hid the losses from investors. Allegedly (bị cho là, bị tố là) hay dùng cho việc sai trái chưa được chứng minh. Reportedly (theo tin đưa) dùng cho tin từ báo chí. Supposedly (nghe nói là) dùng cho điều người ta hay nói, thường kèm chút nghi ngờ."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMBVHC0P1YSRKM44YX62-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMBXKSW4FSYER2HF95C5",
+          "tokens": [
+            "This",
+            "supposedly",
+            "app",
+            "saves",
+            "you",
+            "two",
+            "hours",
+            "a",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "app supposedly saves",
+            "saves app supposedly",
+            "app saves supposedly"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «app» trước «supposedly» trong cụm «app supposedly saves». Khi kể lại một điều bạn chỉ nghe người khác nói hoặc đọc trên tin tức, hãy thêm allegedly, reportedly hoặc supposedly. Câu vẫn nêu sự việc, nhưng người nghe hiểu rằng bạn không tự mình khẳng định điều đó: The CEO allegedly hid the losses from investors. Allegedly (bị cho là, bị tố là) hay dùng cho việc sai trái chưa được chứng minh. Reportedly (theo tin đưa) dùng cho tin từ báo chí. Supposedly (nghe nói là) dùng cho điều người ta hay nói, thường kèm chút nghi ngờ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + allegedly / reportedly / supposedly + V (thuật lại lời người khác)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMBWY7XDFW1N0YRBVM4M",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 38,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại một điều bạn chỉ nghe người khác nói hoặc đọc trên tin tức, hãy thêm allegedly, reportedly hoặc supposedly. Câu vẫn nêu sự việc, nhưng người nghe hiểu rằng bạn không tự mình khẳng định điều đó: The CEO allegedly hid the losses from investors. Allegedly (bị cho là, bị tố là) hay dùng cho việc sai trái chưa được chứng minh. Reportedly (theo tin đưa) dùng cho tin từ báo chí. Supposedly (nghe nói là) dùng cho điều người ta hay nói, thường kèm chút nghi ngờ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + allegedly / reportedly / supposedly + V (thuật lại lời người khác)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMBWY7XDFW1N0YRBVM4M": [
+            {
+              "start": 11,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMBXKSW4FSYER2HF95C4": [
+            {
+              "start": 12,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMBXKSW4FSYER2HF95C5": [
+            {
+              "start": 5,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMCAC9AMSA4KK53J4MV0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMCAC9AMSA4KK53J4MV0-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAMCNM5XSXMDKCJ8N769M",
+          "blankStart": 12,
+          "blankEnd": 30,
+          "options": [
+            "will reportedly be",
+            "will be reportedly",
+            "reportedly will be",
+            "be will reportedly"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will reportedly be». Ba từ này thường đứng giữa câu, sát động từ, và không làm đổi động từ. Chúng đứng sau be (She is reportedly ill), trước động từ thường (He allegedly lied), và sau trợ động từ hay động từ khuyết thiếu đầu tiên (The CEO has reportedly resigned). Trong câu phủ định có do, does, did hoặc dạng viết gọn n't, trạng từ đứng trước cả cụm: He allegedly didn't pay.",
+            "«be» đứng sau «reportedly» theo trật tự «will reportedly be».",
+            "Đặt «will» trước «reportedly» trong cụm «will reportedly be».",
+            "«be» ở cuối cụm «will reportedly be», sau «reportedly»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMCAC9AMSA4KK53J4MV0-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMCAC9AMSA4KK53J4MV1",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "new is manager",
+            "manager new is",
+            "new manager is",
+            "is new manager"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«is» đứng sau «manager» theo trật tự «new manager is».",
+            "Đặt «new» trước «manager» trong cụm «new manager is».",
+            "Trong câu này dùng «new manager is». Ba từ này thường đứng giữa câu, sát động từ, và không làm đổi động từ. Chúng đứng sau be (She is reportedly ill), trước động từ thường (He allegedly lied), và sau trợ động từ hay động từ khuyết thiếu đầu tiên (The CEO has reportedly resigned). Trong câu phủ định có do, does, did hoặc dạng viết gọn n't, trạng từ đứng trước cả cụm: He allegedly didn't pay.",
+            "«is» ở cuối cụm «new manager is», sau «manager»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMCAC9AMSA4KK53J4MV0-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMCBXQW64DDC6NZJ1KJP",
+          "tokens": [
+            "The",
+            "allegedly",
+            "cashier",
+            "took",
+            "money",
+            "from",
+            "the",
+            "till."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "cashier allegedly took",
+            "cashier took allegedly",
+            "took cashier allegedly"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «cashier» trước «allegedly» trong cụm «cashier allegedly took». Ba từ này thường đứng giữa câu, sát động từ, và không làm đổi động từ. Chúng đứng sau be (She is reportedly ill), trước động từ thường (He allegedly lied), và sau trợ động từ hay động từ khuyết thiếu đầu tiên (The CEO has reportedly resigned). Trong câu phủ định có do, does, did hoặc dạng viết gọn n't, trạng từ đứng trước cả cụm: He allegedly didn't pay."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + adv · adv + V · trợ động từ + adv + V · adv + didn't / isn't / hasn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMCAC9AMSA4KK53J4MV1",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ba từ này thường đứng giữa câu, sát động từ, và không làm đổi động từ. Chúng đứng sau be (She is reportedly ill), trước động từ thường (He allegedly lied), và sau trợ động từ hay động từ khuyết thiếu đầu tiên (The CEO has reportedly resigned). Trong câu phủ định có do, does, did hoặc dạng viết gọn n't, trạng từ đứng trước cả cụm: He allegedly didn't pay.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + adv · adv + V · trợ động từ + adv + V · adv + didn't / isn't / hasn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMCAC9AMSA4KK53J4MV1": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMCBXQW64DDC6NZJ1KJP": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMCSMHQT04HX859H0JPQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMCSMHQT04HX859H0JPQ-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAMCZG5QYQZFTPEFR9N61",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "is a admittedly",
+            "admittedly is a",
+            "a is admittedly",
+            "is admittedly a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«a» đứng sau «admittedly» theo trật tự «is admittedly a».",
+            "Đặt «is» trước «admittedly» trong cụm «is admittedly a».",
+            "«a» ở cuối cụm «is admittedly a», sau «admittedly».",
+            "Trong câu này dùng «is admittedly a». Admittedly nghĩa là phải thừa nhận là. Bạn dùng nó để nhận trước một điểm yếu hay một ý đi ngược lại ý mình, rồi nêu ý chính sau but hoặc However. Từ này thường đứng đầu câu, có dấu phẩy đi sau: Admittedly, the salary is low, but the training is excellent."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMCSMHQT04HX859H0JPQ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMCSMHQT04HX859H0JPR",
+          "blankStart": 31,
+          "blankEnd": 42,
+          "options": [
+            "I but fixed",
+            "fixed but I",
+            "but I fixed",
+            "but fixed I"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «but» trước «I» trong cụm «but I fixed».",
+            "«fixed» ở cuối cụm «but I fixed», sau «I».",
+            "Trong câu này dùng «but I fixed». Admittedly nghĩa là phải thừa nhận là. Bạn dùng nó để nhận trước một điểm yếu hay một ý đi ngược lại ý mình, rồi nêu ý chính sau but hoặc However. Từ này thường đứng đầu câu, có dấu phẩy đi sau: Admittedly, the salary is low, but the training is excellent.",
+            "«fixed» đứng sau «I» theo trật tự «but I fixed»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMCSMHQT04HX859H0JPQ-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMCT3FRS86TVAR0CHA9G",
+          "tokens": [
+            "Admittedly,",
+            "the",
+            "flat",
+            "is",
+            "quite",
+            "small,",
+            "it's",
+            "but",
+            "only",
+            "five",
+            "minutes",
+            "from",
+            "the",
+            "station."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "but it's only",
+            "only but it's",
+            "but only it's"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «but» trước «it's» trong cụm «but it's only». Admittedly nghĩa là phải thừa nhận là. Bạn dùng nó để nhận trước một điểm yếu hay một ý đi ngược lại ý mình, rồi nêu ý chính sau but hoặc However. Từ này thường đứng đầu câu, có dấu phẩy đi sau: Admittedly, the salary is low, but the training is excellent."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Admittedly, S + V, but / however + ý chính",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMCSMHQT04HX859H0JPR",
+        "anchorSpans": [
+          {
+            "start": 31,
+            "end": 42,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Admittedly nghĩa là phải thừa nhận là. Bạn dùng nó để nhận trước một điểm yếu hay một ý đi ngược lại ý mình, rồi nêu ý chính sau but hoặc However. Từ này thường đứng đầu câu, có dấu phẩy đi sau: Admittedly, the salary is low, but the training is excellent.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Admittedly, S + V, but / however + ý chính."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMCSMHQT04HX859H0JPR": [
+            {
+              "start": 31,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMCT3FRS86TVAR0CHA9G": [
+            {
+              "start": 37,
+              "end": 50,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMD741ZCT5QMFW4VC7H6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMD741ZCT5QMFW4VC7H6-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMD8BN91N86AXA1Y5WRG",
+          "blankStart": 17,
+          "blankEnd": 32,
+          "options": [
+            "is arguably the",
+            "arguably is the",
+            "the is arguably",
+            "is the arguably"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is arguably the». Arguably nghĩa là có thể nói là. Bạn dùng nó để nêu ý của chính mình mà không quá khẳng định: bạn tin và bảo vệ được ý đó, nhưng biết có người sẽ nghĩ khác. Từ này hay đứng ngay trước so sánh nhất: This is arguably the best hotel in Da Nang. Vị trí giống allegedly: sau be, trước động từ thường, sau trợ động từ.",
+            "Đặt «is» trước «arguably» trong cụm «is arguably the».",
+            "«the» ở cuối cụm «is arguably the», sau «arguably».",
+            "«the» đứng sau «arguably» theo trật tự «is arguably the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMD741ZCT5QMFW4VC7H6-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMD8BN91N86AXA1Y5WRH",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "is the arguably",
+            "the is arguably",
+            "is arguably the",
+            "arguably is the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «arguably» theo trật tự «is arguably the».",
+            "«the» ở cuối cụm «is arguably the», sau «arguably».",
+            "Trong câu này dùng «is arguably the». Arguably nghĩa là có thể nói là. Bạn dùng nó để nêu ý của chính mình mà không quá khẳng định: bạn tin và bảo vệ được ý đó, nhưng biết có người sẽ nghĩ khác. Từ này hay đứng ngay trước so sánh nhất: This is arguably the best hotel in Da Nang. Vị trí giống allegedly: sau be, trước động từ thường, sau trợ động từ.",
+            "Đặt «is» trước «arguably» trong cụm «is arguably the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMD741ZCT5QMFW4VC7H6-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAMDBA3CJEYCBB8Q2G9HP",
+          "tokens": [
+            "This",
+            "arguably",
+            "is",
+            "the",
+            "most",
+            "comfortable",
+            "airline",
+            "I've",
+            "ever",
+            "flown",
+            "with."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is arguably the",
+            "is the arguably",
+            "the is arguably"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «arguably» trong cụm «is arguably the». Arguably nghĩa là có thể nói là. Bạn dùng nó để nêu ý của chính mình mà không quá khẳng định: bạn tin và bảo vệ được ý đó, nhưng biết có người sẽ nghĩ khác. Từ này hay đứng ngay trước so sánh nhất: This is arguably the best hotel in Da Nang. Vị trí giống allegedly: sau be, trước động từ thường, sau trợ động từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + arguably + the + so sánh nhất · S + arguably + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMD8BN91N86AXA1Y5WRG",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Arguably nghĩa là có thể nói là. Bạn dùng nó để nêu ý của chính mình mà không quá khẳng định: bạn tin và bảo vệ được ý đó, nhưng biết có người sẽ nghĩ khác. Từ này hay đứng ngay trước so sánh nhất: This is arguably the best hotel in Da Nang. Vị trí giống allegedly: sau be, trước động từ thường, sau trợ động từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + arguably + the + so sánh nhất · S + arguably + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMD8BN91N86AXA1Y5WRG": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMD8BN91N86AXA1Y5WRH": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMDN87TW6BM7MPVNSQWN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMDN87TW6BM7MPVNSQWN-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMDP3ZVG853RHFGBTPBP",
+          "blankStart": 18,
+          "blankEnd": 36,
+          "options": [
+            "the nobody noticed",
+            "nobody noticed the",
+            "noticed nobody the",
+            "nobody the noticed"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «nobody noticed the», sau «noticed».",
+            "Trong câu này dùng «nobody noticed the». Khi kể một chuyện lạ, bất ngờ hay trùng hợp, người ta hay mở đầu câu bằng một trạng từ đuôi -ly cộng enough, có dấu phẩy đi sau. Strangely enough và Oddly enough nghĩa là lạ một điều là, Funnily enough là trùng hợp thay, Surprisingly enough là bất ngờ là, Interestingly enough là điều thú vị là. Ví dụ: Funnily enough, my new boss went to the same school as me.",
+            "Đặt «nobody» trước «noticed» trong cụm «nobody noticed the».",
+            "«the» đứng sau «noticed» theo trật tự «nobody noticed the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMDN87TW6BM7MPVNSQWN-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMDP3ZVG853RHFGBTPBQ",
+          "blankStart": 16,
+          "blankEnd": 26,
+          "options": [
+            "just I was",
+            "was I just",
+            "I was just",
+            "I just was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«just» ở cuối cụm «I was just», sau «was».",
+            "Đặt «I» trước «was» trong cụm «I was just».",
+            "Trong câu này dùng «I was just». Khi kể một chuyện lạ, bất ngờ hay trùng hợp, người ta hay mở đầu câu bằng một trạng từ đuôi -ly cộng enough, có dấu phẩy đi sau. Strangely enough và Oddly enough nghĩa là lạ một điều là, Funnily enough là trùng hợp thay, Surprisingly enough là bất ngờ là, Interestingly enough là điều thú vị là. Ví dụ: Funnily enough, my new boss went to the same school as me.",
+            "«just» đứng sau «was» theo trật tự «I was just»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMDN87TW6BM7MPVNSQWN-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMDQWRQC2BT0C8HN2N1D",
+          "tokens": [
+            "Surprisingly",
+            "enough,",
+            "shop",
+            "the",
+            "was",
+            "empty",
+            "on",
+            "Saturday",
+            "morning."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the was shop",
+            "the shop was",
+            "was the shop"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «shop» trong cụm «the shop was». Khi kể một chuyện lạ, bất ngờ hay trùng hợp, người ta hay mở đầu câu bằng một trạng từ đuôi -ly cộng enough, có dấu phẩy đi sau. Strangely enough và Oddly enough nghĩa là lạ một điều là, Funnily enough là trùng hợp thay, Surprisingly enough là bất ngờ là, Interestingly enough là điều thú vị là. Ví dụ: Funnily enough, my new boss went to the same school as me."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Strangely / Oddly / Funnily / Surprisingly / Interestingly enough, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMDP3ZVG853RHFGBTPBP",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 36,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể một chuyện lạ, bất ngờ hay trùng hợp, người ta hay mở đầu câu bằng một trạng từ đuôi -ly cộng enough, có dấu phẩy đi sau. Strangely enough và Oddly enough nghĩa là lạ một điều là, Funnily enough là trùng hợp thay, Surprisingly enough là bất ngờ là, Interestingly enough là điều thú vị là. Ví dụ: Funnily enough, my new boss went to the same school as me.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Strangely / Oddly / Funnily / Surprisingly / Interestingly enough, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMDP3ZVG853RHFGBTPBP": [
+            {
+              "start": 18,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMDP3ZVG853RHFGBTPBQ": [
+            {
+              "start": 16,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMDQWRQC2BT0C8HN2N1D": [
+            {
+              "start": 21,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMBVHC0P1YSRKM44YX62",
+        "sourceKey": "mixed-01M9QYAMBVHC0P1YSRKM44YX62-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMBVHC0P1YSRKM44YX62",
+        "sourceKey": "mixed-01M9QYAMBVHC0P1YSRKM44YX62-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMCAC9AMSA4KK53J4MV0",
+        "sourceKey": "mixed-01M9QYAMCAC9AMSA4KK53J4MV0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMCAC9AMSA4KK53J4MV0",
+        "sourceKey": "mixed-01M9QYAMCAC9AMSA4KK53J4MV0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMCSMHQT04HX859H0JPQ",
+        "sourceKey": "mixed-01M9QYAMCSMHQT04HX859H0JPQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMCSMHQT04HX859H0JPQ",
+        "sourceKey": "mixed-01M9QYAMCSMHQT04HX859H0JPQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMD741ZCT5QMFW4VC7H6",
+        "sourceKey": "mixed-01M9QYAMD741ZCT5QMFW4VC7H6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMD741ZCT5QMFW4VC7H6",
+        "sourceKey": "mixed-01M9QYAMD741ZCT5QMFW4VC7H6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMDN87TW6BM7MPVNSQWN",
+        "sourceKey": "mixed-01M9QYAMDN87TW6BM7MPVNSQWN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMDN87TW6BM7MPVNSQWN",
+        "sourceKey": "mixed-01M9QYAMDN87TW6BM7MPVNSQWN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

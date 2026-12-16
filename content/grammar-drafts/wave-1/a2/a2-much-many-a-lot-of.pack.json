@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-much-many-a-lot-of",
+  "lessonId": "01M9EYZ0TTR81JDGRK3BFNZ8QD",
+  "sourceSha256": "501575d57cbe1bab83fe3e3e5f0ae6b43d302f500f402af8f6549b9e68b87844",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ0TVVNAS2DCASYHCFTWV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0TVVNAS2DCASYHCFTWV-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0TVVNAS2DCASYHCFTWW",
+          "blankStart": 9,
+          "blankEnd": 23,
+          "options": [
+            "much have time",
+            "have much time",
+            "have time much",
+            "time have much"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «have» trước «much» trong cụm «have much time».",
+            "Trong câu này dùng «have much time». Many và much đều là nhiều, khác nhau ở danh từ đi sau. Many đi với danh từ số nhiều, tức những thứ đếm được từng cái: many emails, many customers. Much đi với danh từ không đếm được: much time, much money, much traffic. Cả hai dùng tự nhiên nhất trong câu phủ định và câu hỏi.",
+            "«time» đứng sau «much» theo trật tự «have much time».",
+            "«time» ở cuối cụm «have much time», sau «much»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0TVVNAS2DCASYHCFTWV-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0TW08QVW2HAVTKJAR4J",
+          "blankStart": 6,
+          "blankEnd": 27,
+          "options": [
+            "aren't customers many",
+            "customers aren't many",
+            "aren't many customers",
+            "many aren't customers"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«customers» đứng sau «many» theo trật tự «aren't many customers».",
+            "«customers» ở cuối cụm «aren't many customers», sau «many».",
+            "Trong câu này dùng «aren't many customers». Many và much đều là nhiều, khác nhau ở danh từ đi sau. Many đi với danh từ số nhiều, tức những thứ đếm được từng cái: many emails, many customers. Much đi với danh từ không đếm được: much time, much money, much traffic. Cả hai dùng tự nhiên nhất trong câu phủ định và câu hỏi.",
+            "Đặt «aren't» trước «many» trong cụm «aren't many customers»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0TVVNAS2DCASYHCFTWV-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0TX62MMC0ARMDS9A7KQ",
+          "tokens": [
+            "Is",
+            "much",
+            "there",
+            "work",
+            "left",
+            "to",
+            "do?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "there much work",
+            "there work much",
+            "work there much"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «there» trước «much» trong cụm «there much work». Many và much đều là nhiều, khác nhau ở danh từ đi sau. Many đi với danh từ số nhiều, tức những thứ đếm được từng cái: many emails, many customers. Much đi với danh từ không đếm được: much time, much money, much traffic. Cả hai dùng tự nhiên nhất trong câu phủ định và câu hỏi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "many + N số nhiều · much + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0TVVNAS2DCASYHCFTWW",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Many và much đều là nhiều, khác nhau ở danh từ đi sau. Many đi với danh từ số nhiều, tức những thứ đếm được từng cái: many emails, many customers. Much đi với danh từ không đếm được: much time, much money, much traffic. Cả hai dùng tự nhiên nhất trong câu phủ định và câu hỏi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc many + N số nhiều · much + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0TVVNAS2DCASYHCFTWW": [
+            {
+              "start": 9,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0TW08QVW2HAVTKJAR4J": [
+            {
+              "start": 6,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0TX62MMC0ARMDS9A7KQ": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0VWMHY8JWVRWPG62RHH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0VWMHY8JWVRWPG62RHH-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ0VX8ZNF4ECRV1J1NFFQ",
+          "blankStart": 7,
+          "blankEnd": 15,
+          "options": [
+            "a lot of",
+            "lot a of",
+            "a of lot",
+            "of a lot"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a lot of». Trong câu khẳng định, người ta thường nói nhiều bằng a lot of hoặc lots of thay vì much / many. Hai cụm cùng nghĩa, lots of thân mật hơn, và đều đi được với cả danh từ số nhiều lẫn không đếm được: a lot of customers, a lot of work. Plenty of nghĩa là nhiều, đủ dùng mà còn dư, không cần thêm nữa.",
+            "Đặt «a» trước «lot» trong cụm «a lot of».",
+            "«of» đứng sau «lot» theo trật tự «a lot of».",
+            "«of» ở cuối cụm «a lot of», sau «lot»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0VWMHY8JWVRWPG62RHH-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ0VYW0YEF9R7T0ERX4KE",
+          "blankStart": 8,
+          "blankEnd": 16,
+          "options": [
+            "a lot of",
+            "lot a of",
+            "of a lot",
+            "a of lot"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a lot of». Trong câu khẳng định, người ta thường nói nhiều bằng a lot of hoặc lots of thay vì much / many. Hai cụm cùng nghĩa, lots of thân mật hơn, và đều đi được với cả danh từ số nhiều lẫn không đếm được: a lot of customers, a lot of work. Plenty of nghĩa là nhiều, đủ dùng mà còn dư, không cần thêm nữa.",
+            "Đặt «a» trước «lot» trong cụm «a lot of».",
+            "«of» ở cuối cụm «a lot of», sau «lot».",
+            "«of» đứng sau «lot» theo trật tự «a lot of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0VWMHY8JWVRWPG62RHH-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ0VZ6MYE56AYHMQX0WTV",
+          "tokens": [
+            "She",
+            "lots",
+            "has",
+            "of",
+            "experience",
+            "in",
+            "sales."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of has lots",
+            "has lots of",
+            "has of lots"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «has» trước «lots» trong cụm «has lots of». Trong câu khẳng định, người ta thường nói nhiều bằng a lot of hoặc lots of thay vì much / many. Hai cụm cùng nghĩa, lots of thân mật hơn, và đều đi được với cả danh từ số nhiều lẫn không đếm được: a lot of customers, a lot of work. Plenty of nghĩa là nhiều, đủ dùng mà còn dư, không cần thêm nữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a lot of · lots of · plenty of + N số nhiều / N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0VX8ZNF4ECRV1J1NFFQ",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong câu khẳng định, người ta thường nói nhiều bằng a lot of hoặc lots of thay vì much / many. Hai cụm cùng nghĩa, lots of thân mật hơn, và đều đi được với cả danh từ số nhiều lẫn không đếm được: a lot of customers, a lot of work. Plenty of nghĩa là nhiều, đủ dùng mà còn dư, không cần thêm nữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a lot of · lots of · plenty of + N số nhiều / N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0VX8ZNF4ECRV1J1NFFQ": [
+            {
+              "start": 7,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0VYW0YEF9R7T0ERX4KE": [
+            {
+              "start": 8,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0VZ6MYE56AYHMQX0WTV": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0WRX7H1GK9CV390GYHQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0WRX7H1GK9CV390GYHQ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0WSQM2TZMKK4HM8DD8Z",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "a few questions",
+            "a questions few",
+            "questions a few",
+            "few a questions"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a few questions». A few là một vài, a little là một ít. Cả hai chỉ một lượng nhỏ nhưng vẫn có. Cách chọn giống many và much: a few đi với danh từ số nhiều (a few days, a few questions), a little đi với danh từ không đếm được (a little sugar, a little time).",
+            "«questions» đứng sau «few» theo trật tự «a few questions».",
+            "«questions» ở cuối cụm «a few questions», sau «few».",
+            "Đặt «a» trước «few» trong cụm «a few questions»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0WRX7H1GK9CV390GYHQ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0WXB2PQE4P7TNM0K057",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "a time little",
+            "a little time",
+            "little a time",
+            "time a little"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» đứng sau «little» theo trật tự «a little time».",
+            "Trong câu này dùng «a little time». A few là một vài, a little là một ít. Cả hai chỉ một lượng nhỏ nhưng vẫn có. Cách chọn giống many và much: a few đi với danh từ số nhiều (a few days, a few questions), a little đi với danh từ không đếm được (a little sugar, a little time).",
+            "Đặt «a» trước «little» trong cụm «a little time».",
+            "«time» ở cuối cụm «a little time», sau «little»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0WRX7H1GK9CV390GYHQ-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0WZVCE59WGSFRN7F4CY",
+          "tokens": [
+            "Can",
+            "you",
+            "give",
+            "me",
+            "little",
+            "a",
+            "help",
+            "with",
+            "this",
+            "box?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "a help little",
+            "a little help",
+            "help a little"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «little» trong cụm «a little help». A few là một vài, a little là một ít. Cả hai chỉ một lượng nhỏ nhưng vẫn có. Cách chọn giống many và much: a few đi với danh từ số nhiều (a few days, a few questions), a little đi với danh từ không đếm được (a little sugar, a little time)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a few + N số nhiều · a little + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0WSQM2TZMKK4HM8DD8Z",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "A few là một vài, a little là một ít. Cả hai chỉ một lượng nhỏ nhưng vẫn có. Cách chọn giống many và much: a few đi với danh từ số nhiều (a few days, a few questions), a little đi với danh từ không đếm được (a little sugar, a little time).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a few + N số nhiều · a little + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0WSQM2TZMKK4HM8DD8Z": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0WXB2PQE4P7TNM0K057": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0WZVCE59WGSFRN7F4CY": [
+            {
+              "start": 16,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0XCN2N5CMDXHDMAW6AQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0XCN2N5CMDXHDMAW6AQ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0XD2EHWSFYPBR27AA9V",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "are too many",
+            "are many too",
+            "too are many",
+            "many are too"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are too many». Too much và too many nghĩa là quá nhiều, vượt mức cần hoặc mức mong muốn, nên thường nói về điều không hay: too much work là nhiều đến mức thành vấn đề, khác với a lot of work chỉ đơn thuần là nhiều. So much và so many nghĩa là nhiều thế, nhiều lắm, dùng để nhấn mạnh khi ngạc nhiên hay có cảm xúc mạnh, vui hay buồn đều được.",
+            "«many» đứng sau «too» theo trật tự «are too many».",
+            "Đặt «are» trước «too» trong cụm «are too many».",
+            "«many» ở cuối cụm «are too many», sau «too»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0XCN2N5CMDXHDMAW6AQ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0XE5TH9VJSVEE1457BG",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "much drank too",
+            "drank much too",
+            "too drank much",
+            "drank too much"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«much» ở cuối cụm «drank too much», sau «too».",
+            "«much» đứng sau «too» theo trật tự «drank too much».",
+            "Đặt «drank» trước «too» trong cụm «drank too much».",
+            "Trong câu này dùng «drank too much». Too much và too many nghĩa là quá nhiều, vượt mức cần hoặc mức mong muốn, nên thường nói về điều không hay: too much work là nhiều đến mức thành vấn đề, khác với a lot of work chỉ đơn thuần là nhiều. So much và so many nghĩa là nhiều thế, nhiều lắm, dùng để nhấn mạnh khi ngạc nhiên hay có cảm xúc mạnh, vui hay buồn đều được."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0XCN2N5CMDXHDMAW6AQ-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0XE5TH9VJSVEE1457BH",
+          "tokens": [
+            "Thank",
+            "you,",
+            "you've",
+            "so",
+            "been",
+            "much",
+            "help."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "been so much",
+            "much been so",
+            "been much so"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «been» trước «so» trong cụm «been so much». Too much và too many nghĩa là quá nhiều, vượt mức cần hoặc mức mong muốn, nên thường nói về điều không hay: too much work là nhiều đến mức thành vấn đề, khác với a lot of work chỉ đơn thuần là nhiều. So much và so many nghĩa là nhiều thế, nhiều lắm, dùng để nhấn mạnh khi ngạc nhiên hay có cảm xúc mạnh, vui hay buồn đều được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "too much · so much + N không đếm được · too many · so many + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0XD2EHWSFYPBR27AA9V",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Too much và too many nghĩa là quá nhiều, vượt mức cần hoặc mức mong muốn, nên thường nói về điều không hay: too much work là nhiều đến mức thành vấn đề, khác với a lot of work chỉ đơn thuần là nhiều. So much và so many nghĩa là nhiều thế, nhiều lắm, dùng để nhấn mạnh khi ngạc nhiên hay có cảm xúc mạnh, vui hay buồn đều được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc too much · so much + N không đếm được · too many · so many + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0XD2EHWSFYPBR27AA9V": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0XE5TH9VJSVEE1457BG": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0XE5TH9VJSVEE1457BH": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ0TVVNAS2DCASYHCFTWV",
+        "sourceKey": "mixed-01M9EYZ0TVVNAS2DCASYHCFTWV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0TVVNAS2DCASYHCFTWV",
+        "sourceKey": "mixed-01M9EYZ0TVVNAS2DCASYHCFTWV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0VWMHY8JWVRWPG62RHH",
+        "sourceKey": "mixed-01M9EYZ0VWMHY8JWVRWPG62RHH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0VWMHY8JWVRWPG62RHH",
+        "sourceKey": "mixed-01M9EYZ0VWMHY8JWVRWPG62RHH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0WRX7H1GK9CV390GYHQ",
+        "sourceKey": "mixed-01M9EYZ0WRX7H1GK9CV390GYHQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0WRX7H1GK9CV390GYHQ",
+        "sourceKey": "mixed-01M9EYZ0WRX7H1GK9CV390GYHQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0XCN2N5CMDXHDMAW6AQ",
+        "sourceKey": "mixed-01M9EYZ0XCN2N5CMDXHDMAW6AQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0XCN2N5CMDXHDMAW6AQ",
+        "sourceKey": "mixed-01M9EYZ0XCN2N5CMDXHDMAW6AQ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

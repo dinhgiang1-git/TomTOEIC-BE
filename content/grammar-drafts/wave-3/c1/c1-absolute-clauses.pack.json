@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-absolute-clauses",
+  "lessonId": "01M9QYAN4NY1DN9BRKKYNTGJK5",
+  "sourceSha256": "aa8b47072b9caad8aa225a92fd6ca042f04c8987754df3f910e9ea6f8a02953e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAN4NY1DN9BRKKYNTGJK6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN4NY1DN9BRKKYNTGJK6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN4P7CDTAYE9655NQFQ1",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "weather so being",
+            "weather being so",
+            "so weather being",
+            "being weather so"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«so» đứng sau «being» theo trật tự «weather being so».",
+            "Trong câu này dùng «weather being so». Cấu trúc tuyệt đối là một cụm đứng cạnh mệnh đề chính. Cụm này có chủ ngữ riêng, nhưng động từ không chia theo thì mà thêm -ing. Dùng khi người hay vật trong cụm khác chủ ngữ của mệnh đề chính, để nêu lý do, thời điểm hay hoàn cảnh: The traffic being heavy, we missed the opening speech. Cụm thường đứng đầu câu và tách bằng dấu phẩy. Khi đứng sau mệnh đề chính, nó hay tả một chi tiết diễn ra cùng lúc.",
+            "«so» ở cuối cụm «weather being so», sau «being».",
+            "Đặt «weather» trước «being» trong cụm «weather being so»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN4NY1DN9BRKKYNTGJK6-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN4SFHNFJET4NJWRN5BB",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "out lift being",
+            "being lift out",
+            "lift being out",
+            "lift out being"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«out» ở cuối cụm «lift being out», sau «being».",
+            "Đặt «lift» trước «being» trong cụm «lift being out».",
+            "Trong câu này dùng «lift being out». Cấu trúc tuyệt đối là một cụm đứng cạnh mệnh đề chính. Cụm này có chủ ngữ riêng, nhưng động từ không chia theo thì mà thêm -ing. Dùng khi người hay vật trong cụm khác chủ ngữ của mệnh đề chính, để nêu lý do, thời điểm hay hoàn cảnh: The traffic being heavy, we missed the opening speech. Cụm thường đứng đầu câu và tách bằng dấu phẩy. Khi đứng sau mệnh đề chính, nó hay tả một chi tiết diễn ra cùng lúc.",
+            "«out» đứng sau «being» theo trật tự «lift being out»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN4NY1DN9BRKKYNTGJK6-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN52M9NDWRRRR2TNZ7MB",
+          "tokens": [
+            "Both",
+            "being",
+            "parties",
+            "in",
+            "agreement,",
+            "the",
+            "contract",
+            "can",
+            "be",
+            "signed",
+            "today."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "in parties being",
+            "parties being in",
+            "parties in being"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «parties» trước «being» trong cụm «parties being in». Cấu trúc tuyệt đối là một cụm đứng cạnh mệnh đề chính. Cụm này có chủ ngữ riêng, nhưng động từ không chia theo thì mà thêm -ing. Dùng khi người hay vật trong cụm khác chủ ngữ của mệnh đề chính, để nêu lý do, thời điểm hay hoàn cảnh: The traffic being heavy, we missed the opening speech. Cụm thường đứng đầu câu và tách bằng dấu phẩy. Khi đứng sau mệnh đề chính, nó hay tả một chi tiết diễn ra cùng lúc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + V-ing, S + V · it/there being …, S + V · S + V, N + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN4P7CDTAYE9655NQFQ1",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cấu trúc tuyệt đối là một cụm đứng cạnh mệnh đề chính. Cụm này có chủ ngữ riêng, nhưng động từ không chia theo thì mà thêm -ing. Dùng khi người hay vật trong cụm khác chủ ngữ của mệnh đề chính, để nêu lý do, thời điểm hay hoàn cảnh: The traffic being heavy, we missed the opening speech. Cụm thường đứng đầu câu và tách bằng dấu phẩy. Khi đứng sau mệnh đề chính, nó hay tả một chi tiết diễn ra cùng lúc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + V-ing, S + V · it/there being …, S + V · S + V, N + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN4P7CDTAYE9655NQFQ1": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN53MJ9ZYJQ92ZP98ZA1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN53MJ9ZYJQ92ZP98ZA1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN54J46VFSZSA6APBXF7",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "been having a",
+            "having been a",
+            "a having been",
+            "having a been"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «having» trước «been» trong cụm «having been a».",
+            "Trong câu này dùng «having been a». Khi chủ ngữ riêng tự làm một việc và việc đó đã xong trước việc ở mệnh đề chính, dùng having + V3 thay cho V-ing. Dạng này cho thấy rõ thứ tự: xong việc này rồi mới đến việc kia, và thường ngầm ý lý do. Ví dụ: The last guests having left, the staff began clearing the tables.",
+            "«a» ở cuối cụm «having been a», sau «been».",
+            "«a» đứng sau «been» theo trật tự «having been a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN53MJ9ZYJQ92ZP98ZA1-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN5701D40VZCD11HZGQ0",
+          "blankStart": 6,
+          "blankEnd": 25,
+          "options": [
+            "several having been",
+            "having been several",
+            "having several been",
+            "been having several"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«several» ở cuối cụm «having been several», sau «been».",
+            "Trong câu này dùng «having been several». Khi chủ ngữ riêng tự làm một việc và việc đó đã xong trước việc ở mệnh đề chính, dùng having + V3 thay cho V-ing. Dạng này cho thấy rõ thứ tự: xong việc này rồi mới đến việc kia, và thường ngầm ý lý do. Ví dụ: The last guests having left, the staff began clearing the tables.",
+            "«several» đứng sau «been» theo trật tự «having been several».",
+            "Đặt «having» trước «been» trong cụm «having been several»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN53MJ9ZYJQ92ZP98ZA1-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN59PC8W4PH9WX7ENFDP",
+          "tokens": [
+            "It",
+            "been",
+            "having",
+            "a",
+            "long",
+            "week,",
+            "nobody",
+            "objected",
+            "when",
+            "the",
+            "manager",
+            "let",
+            "us",
+            "leave",
+            "early."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "having a been",
+            "a having been",
+            "having been a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «having» trước «been» trong cụm «having been a». Khi chủ ngữ riêng tự làm một việc và việc đó đã xong trước việc ở mệnh đề chính, dùng having + V3 thay cho V-ing. Dạng này cho thấy rõ thứ tự: xong việc này rồi mới đến việc kia, và thường ngầm ý lý do. Ví dụ: The last guests having left, the staff began clearing the tables."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + having + V3, S + V · there having been + N, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN53MJ9ZYJQ92ZP98ZA2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi chủ ngữ riêng tự làm một việc và việc đó đã xong trước việc ở mệnh đề chính, dùng having + V3 thay cho V-ing. Dạng này cho thấy rõ thứ tự: xong việc này rồi mới đến việc kia, và thường ngầm ý lý do. Ví dụ: The last guests having left, the staff began clearing the tables.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + having + V3, S + V · there having been + N, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN54J46VFSZSA6APBXF7": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN5F0JMS2RYEJHXWNTBT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN5F0JMS2RYEJHXWNTBT-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN5GJMAR0VM3WGFWWM54",
+          "blankStart": 21,
+          "blankEnd": 36,
+          "options": [
+            "both teams went",
+            "went both teams",
+            "both went teams",
+            "teams both went"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «both teams went». Khi chủ ngữ riêng không tự làm mà chịu tác động của một việc (được làm, bị làm) và việc đó đã xong, đặt V3 ngay sau nó. Dạng này giống câu bị động đã bỏ be: the tickets booked là vé đã được đặt. Rất hợp để kể hai bước nối nhau: Dinner finished, we moved to the living room.",
+            "«went» ở cuối cụm «both teams went», sau «teams».",
+            "«went» đứng sau «teams» theo trật tự «both teams went».",
+            "Đặt «both» trước «teams» trong cụm «both teams went»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN5F0JMS2RYEJHXWNTBT-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN5GJMAR0VM3WGFWWM55",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "Thao called a",
+            "called Thao a",
+            "Thao a called",
+            "a Thao called"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Thao called a». Khi chủ ngữ riêng không tự làm mà chịu tác động của một việc (được làm, bị làm) và việc đó đã xong, đặt V3 ngay sau nó. Dạng này giống câu bị động đã bỏ be: the tickets booked là vé đã được đặt. Rất hợp để kể hai bước nối nhau: Dinner finished, we moved to the living room.",
+            "Đặt «Thao» trước «called» trong cụm «Thao called a».",
+            "«a» đứng sau «called» theo trật tự «Thao called a».",
+            "«a» ở cuối cụm «Thao called a», sau «called»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN5F0JMS2RYEJHXWNTBT-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN5GJMAR0VM3WGFWWM56",
+          "tokens": [
+            "The",
+            "slides",
+            "approved,",
+            "emailed",
+            "Daniel",
+            "them",
+            "to",
+            "all",
+            "the",
+            "participants."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "Daniel emailed them",
+            "Daniel them emailed",
+            "them Daniel emailed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Daniel» trước «emailed» trong cụm «Daniel emailed them». Khi chủ ngữ riêng không tự làm mà chịu tác động của một việc (được làm, bị làm) và việc đó đã xong, đặt V3 ngay sau nó. Dạng này giống câu bị động đã bỏ be: the tickets booked là vé đã được đặt. Rất hợp để kể hai bước nối nhau: Dinner finished, we moved to the living room."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + V3, S + V · S + V, N + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN5GJMAR0VM3WGFWWM54",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 36,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ riêng không tự làm mà chịu tác động của một việc (được làm, bị làm) và việc đó đã xong, đặt V3 ngay sau nó. Dạng này giống câu bị động đã bỏ be: the tickets booked là vé đã được đặt. Rất hợp để kể hai bước nối nhau: Dinner finished, we moved to the living room.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + V3, S + V · S + V, N + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN5GJMAR0VM3WGFWWM54": [
+            {
+              "start": 21,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN5GJMAR0VM3WGFWWM55": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN5GJMAR0VM3WGFWWM56": [
+            {
+              "start": 21,
+              "end": 40,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN5X6G8GB2BSA8YAMK8P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN5X6G8GB2BSA8YAMK8P-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN5ZX2JZN7WX0QF5DCX9",
+          "blankStart": 8,
+          "blankEnd": 28,
+          "options": [
+            "with concentrate you",
+            "you concentrate with",
+            "concentrate with you",
+            "concentrate you with"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «concentrate» trước «with» trong cụm «concentrate with you».",
+            "«you» ở cuối cụm «concentrate with you», sau «with».",
+            "Trong câu này dùng «concentrate with you». Cụm tuyệt đối có thể mở đầu bằng with để nêu lý do hay hoàn cảnh của việc ở mệnh đề chính. Dạng này dùng được cả khi nói lẫn khi viết. Chọn dạng động từ như các mẫu trước: tự làm thì V-ing, đã được làm thì V3. Ví dụ: With fuel prices rising, more people are working from home.",
+            "«you» đứng sau «with» theo trật tự «concentrate with you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN5X6G8GB2BSA8YAMK8P-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN63TZBYNHJ89VV50NXG",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "meeting with his",
+            "with meeting his",
+            "meeting his with",
+            "his meeting with"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «meeting with his». Cụm tuyệt đối có thể mở đầu bằng with để nêu lý do hay hoàn cảnh của việc ở mệnh đề chính. Dạng này dùng được cả khi nói lẫn khi viết. Chọn dạng động từ như các mẫu trước: tự làm thì V-ing, đã được làm thì V3. Ví dụ: With fuel prices rising, more people are working from home.",
+            "Đặt «meeting» trước «with» trong cụm «meeting with his».",
+            "«his» đứng sau «with» theo trật tự «meeting with his».",
+            "«his» ở cuối cụm «meeting with his», sau «with»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN5X6G8GB2BSA8YAMK8P-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN60N4CJE1EZBVSAWMR5",
+          "tokens": [
+            "Prices",
+            "are",
+            "likely",
+            "to",
+            "rise",
+            "further,",
+            "demand",
+            "with",
+            "still",
+            "outstripping",
+            "supply."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "with still demand",
+            "still with demand",
+            "with demand still"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «with» trước «demand» trong cụm «with demand still». Cụm tuyệt đối có thể mở đầu bằng with để nêu lý do hay hoàn cảnh của việc ở mệnh đề chính. Dạng này dùng được cả khi nói lẫn khi viết. Chọn dạng động từ như các mẫu trước: tự làm thì V-ing, đã được làm thì V3. Ví dụ: With fuel prices rising, more people are working from home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "with + N/O + V-ing/V3, S + V · S + V, with + N/O + V-ing/V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN5Y8CEH7YZ84HPZW2D5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cụm tuyệt đối có thể mở đầu bằng with để nêu lý do hay hoàn cảnh của việc ở mệnh đề chính. Dạng này dùng được cả khi nói lẫn khi viết. Chọn dạng động từ như các mẫu trước: tự làm thì V-ing, đã được làm thì V3. Ví dụ: With fuel prices rising, more people are working from home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc with + N/O + V-ing/V3, S + V · S + V, with + N/O + V-ing/V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN5ZX2JZN7WX0QF5DCX9": [
+            {
+              "start": 8,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN60N4CJE1EZBVSAWMR5": [
+            {
+              "start": 35,
+              "end": 52,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN6AJDX7NB74B3J7Q34Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN6AJDX7NB74B3J7Q34Y-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAN6BX5YB0KC9QDVFX4G9",
+          "blankStart": 37,
+          "blankEnd": 49,
+          "options": [
+            "his hands in",
+            "hands in his",
+            "hands his in",
+            "in hands his"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«his» ở cuối cụm «hands in his», sau «in».",
+            "Trong câu này dùng «hands in his». Cụm tuyệt đối có thể không có động từ nào: chỉ có danh từ đứng đầu, theo sau là tính từ hoặc cụm giới từ. Nó giống cụm có being nhưng đã bỏ being: his face pale là his face being pale. Kiểu này hay đứng sau mệnh đề chính để tả dáng vẻ, tay chân, nét mặt của người trong câu: He stood at the door, his coat wet from the rain.",
+            "«his» đứng sau «in» theo trật tự «hands in his».",
+            "Đặt «hands» trước «in» trong cụm «hands in his»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN6AJDX7NB74B3J7Q34Y-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9QYAN6P96EJ6NXQD2K4TBQE",
+          "blankStart": 42,
+          "blankEnd": 52,
+          "options": [
+            "her tea in",
+            "tea her in",
+            "in tea her",
+            "tea in her"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«her» ở cuối cụm «tea in her», sau «in».",
+            "«her» đứng sau «in» theo trật tự «tea in her».",
+            "Đặt «tea» trước «in» trong cụm «tea in her».",
+            "Trong câu này dùng «tea in her». Cụm tuyệt đối có thể không có động từ nào: chỉ có danh từ đứng đầu, theo sau là tính từ hoặc cụm giới từ. Nó giống cụm có being nhưng đã bỏ being: his face pale là his face being pale. Kiểu này hay đứng sau mệnh đề chính để tả dáng vẻ, tay chân, nét mặt của người trong câu: He stood at the door, his coat wet from the rain."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN6AJDX7NB74B3J7Q34Y-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAN6CNBQVS8CRDVDXAMFC",
+          "tokens": [
+            "My",
+            "father",
+            "came",
+            "home",
+            "from",
+            "hospital,",
+            "his",
+            "face",
+            "pale",
+            "his",
+            "but",
+            "spirits",
+            "high."
+          ],
+          "errorTokenStart": 9,
+          "errorTokenEnd": 12,
+          "correctionOptions": [
+            "spirits but his",
+            "but spirits his",
+            "but his spirits"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «but» trước «his» trong cụm «but his spirits». Cụm tuyệt đối có thể không có động từ nào: chỉ có danh từ đứng đầu, theo sau là tính từ hoặc cụm giới từ. Nó giống cụm có being nhưng đã bỏ being: his face pale là his face being pale. Kiểu này hay đứng sau mệnh đề chính để tả dáng vẻ, tay chân, nét mặt của người trong câu: He stood at the door, his coat wet from the rain."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V, (his/her) + N + Adj/giới từ · N + in hand, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN6BX5YB0KC9QDVFX4G8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cụm tuyệt đối có thể không có động từ nào: chỉ có danh từ đứng đầu, theo sau là tính từ hoặc cụm giới từ. Nó giống cụm có being nhưng đã bỏ being: his face pale là his face being pale. Kiểu này hay đứng sau mệnh đề chính để tả dáng vẻ, tay chân, nét mặt của người trong câu: He stood at the door, his coat wet from the rain.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V, (his/her) + N + Adj/giới từ · N + in hand, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN6BX5YB0KC9QDVFX4G9": [
+            {
+              "start": 37,
+              "end": 49,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN6CNBQVS8CRDVDXAMFC": [
+            {
+              "start": 49,
+              "end": 64,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN6TVR3QSYW841HF3Z4F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN6TVR3QSYW841HF3Z4F-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9QYAN6XNDBR19Y4RK4GZ75G",
+          "blankStart": 27,
+          "blankEnd": 42,
+          "options": [
+            "up answered and",
+            "and up answered",
+            "answered up and",
+            "up and answered"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«answered» đứng sau «and» theo trật tự «up and answered».",
+            "Đặt «up» trước «and» trong cụm «up and answered».",
+            "«answered» ở cuối cụm «up and answered», sau «and».",
+            "Trong câu này dùng «up and answered». Cụm chỉ có tính từ, không có danh từ đứng đầu, có thể đứng đầu câu để nói trạng thái hay cảm xúc của người làm việc ở mệnh đề chính. Vì không có chủ ngữ riêng nên cụm luôn nói về chủ ngữ của mệnh đề chính, thường ngầm ý lý do hoặc hoàn cảnh: Exhausted after the trip, we went straight to bed. Tính từ có thể kèm phần bổ sung như Unable to sleep, Anxious about the result, Keen to impress."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN6TVR3QSYW841HF3Z4F-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9QYAN6ZH9P29HYZBBY394JM",
+          "blankStart": 54,
+          "blankEnd": 67,
+          "options": [
+            "to report the",
+            "the report to",
+            "report to the",
+            "report the to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «report» trước «to» trong cụm «report to the».",
+            "«the» ở cuối cụm «report to the», sau «to».",
+            "Trong câu này dùng «report to the». Cụm chỉ có tính từ, không có danh từ đứng đầu, có thể đứng đầu câu để nói trạng thái hay cảm xúc của người làm việc ở mệnh đề chính. Vì không có chủ ngữ riêng nên cụm luôn nói về chủ ngữ của mệnh đề chính, thường ngầm ý lý do hoặc hoàn cảnh: Exhausted after the trip, we went straight to bed. Tính từ có thể kèm phần bổ sung như Unable to sleep, Anxious about the result, Keen to impress.",
+            "«the» đứng sau «to» theo trật tự «report to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN6TVR3QSYW841HF3Z4F-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9QYAN70HXB0JENRHBPT2QFN",
+          "tokens": [
+            "Short",
+            "of",
+            "staff,",
+            "the",
+            "restaurant",
+            "to",
+            "had",
+            "close",
+            "its",
+            "terrace",
+            "for",
+            "the",
+            "evening."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "had to close",
+            "close had to",
+            "had close to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «had» trước «to» trong cụm «had to close». Cụm chỉ có tính từ, không có danh từ đứng đầu, có thể đứng đầu câu để nói trạng thái hay cảm xúc của người làm việc ở mệnh đề chính. Vì không có chủ ngữ riêng nên cụm luôn nói về chủ ngữ của mệnh đề chính, thường ngầm ý lý do hoặc hoàn cảnh: Exhausted after the trip, we went straight to bed. Tính từ có thể kèm phần bổ sung như Unable to sleep, Anxious about the result, Keen to impress."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj (and Adj), S + V · Adj + to V/giới từ + N, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN6TVR3QSYW841HF3Z4G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cụm chỉ có tính từ, không có danh từ đứng đầu, có thể đứng đầu câu để nói trạng thái hay cảm xúc của người làm việc ở mệnh đề chính. Vì không có chủ ngữ riêng nên cụm luôn nói về chủ ngữ của mệnh đề chính, thường ngầm ý lý do hoặc hoàn cảnh: Exhausted after the trip, we went straight to bed. Tính từ có thể kèm phần bổ sung như Unable to sleep, Anxious about the result, Keen to impress.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj (and Adj), S + V · Adj + to V/giới từ + N, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAN4NY1DN9BRKKYNTGJK6",
+        "sourceKey": "mixed-01M9QYAN4NY1DN9BRKKYNTGJK6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN4NY1DN9BRKKYNTGJK6",
+        "sourceKey": "mixed-01M9QYAN4NY1DN9BRKKYNTGJK6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN53MJ9ZYJQ92ZP98ZA1",
+        "sourceKey": "mixed-01M9QYAN53MJ9ZYJQ92ZP98ZA1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN53MJ9ZYJQ92ZP98ZA1",
+        "sourceKey": "mixed-01M9QYAN53MJ9ZYJQ92ZP98ZA1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN5F0JMS2RYEJHXWNTBT",
+        "sourceKey": "mixed-01M9QYAN5F0JMS2RYEJHXWNTBT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN5F0JMS2RYEJHXWNTBT",
+        "sourceKey": "mixed-01M9QYAN5F0JMS2RYEJHXWNTBT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN5X6G8GB2BSA8YAMK8P",
+        "sourceKey": "mixed-01M9QYAN5X6G8GB2BSA8YAMK8P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN5X6G8GB2BSA8YAMK8P",
+        "sourceKey": "mixed-01M9QYAN5X6G8GB2BSA8YAMK8P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN6AJDX7NB74B3J7Q34Y",
+        "sourceKey": "mixed-01M9QYAN6AJDX7NB74B3J7Q34Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN6AJDX7NB74B3J7Q34Y",
+        "sourceKey": "mixed-01M9QYAN6AJDX7NB74B3J7Q34Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN6TVR3QSYW841HF3Z4F",
+        "sourceKey": "mixed-01M9QYAN6TVR3QSYW841HF3Z4F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN6TVR3QSYW841HF3Z4F",
+        "sourceKey": "mixed-01M9QYAN6TVR3QSYW841HF3Z4F-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

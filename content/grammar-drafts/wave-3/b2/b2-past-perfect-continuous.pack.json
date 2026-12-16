@@ -1,0 +1,1174 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-past-perfect-continuous",
+  "lessonId": "01M9N7YEXZTQEBG3MAKTJD9BBC",
+  "sourceSha256": "2c2f61e8fe33bed8858451ab38d7580703153fb513d2aea178c0f87753393e61",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YEXZTQEBG3MAKTJD9BBD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEXZTQEBG3MAKTJD9BBD-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEY17DPJP6X1THG87WHM",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "had been waiting",
+            "waiting had been",
+            "been had waiting",
+            "had waiting been"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «had been waiting». Thì quá khứ hoàn thành tiếp diễn nói về một việc đã kéo dài một khoảng thời gian trước một mốc trong quá khứ. Cách lập rất đơn giản: had + been + động từ thêm -ing, giống nhau với mọi chủ ngữ: I had been waiting for an hour when the bus finally came. Câu phủ định thêm not sau had: hadn't been + V-ing.",
+            "«waiting» ở cuối cụm «had been waiting», sau «been».",
+            "Đặt «had» trước «been» trong cụm «had been waiting».",
+            "«waiting» đứng sau «been» theo trật tự «had been waiting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEXZTQEBG3MAKTJD9BBD-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEY3S4B6DK802KRHAWNT",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "team had been",
+            "had team been",
+            "been team had",
+            "team been had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «team had been». Thì quá khứ hoàn thành tiếp diễn nói về một việc đã kéo dài một khoảng thời gian trước một mốc trong quá khứ. Cách lập rất đơn giản: had + been + động từ thêm -ing, giống nhau với mọi chủ ngữ: I had been waiting for an hour when the bus finally came. Câu phủ định thêm not sau had: hadn't been + V-ing.",
+            "Đặt «team» trước «had» trong cụm «team had been».",
+            "«been» ở cuối cụm «team had been», sau «had».",
+            "«been» đứng sau «had» theo trật tự «team had been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEXZTQEBG3MAKTJD9BBD-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEY5E0K9TQNCGK3R8D81",
+          "tokens": [
+            "Linh",
+            "been",
+            "had",
+            "looking",
+            "for",
+            "a",
+            "new",
+            "job",
+            "for",
+            "months",
+            "before",
+            "she",
+            "got",
+            "the",
+            "offer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had been looking",
+            "looking had been",
+            "had looking been"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «had» trước «been» trong cụm «had been looking». Thì quá khứ hoàn thành tiếp diễn nói về một việc đã kéo dài một khoảng thời gian trước một mốc trong quá khứ. Cách lập rất đơn giản: had + been + động từ thêm -ing, giống nhau với mọi chủ ngữ: I had been waiting for an hour when the bus finally came. Câu phủ định thêm not sau had: hadn't been + V-ing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had been + V-ing · S + hadn't been + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEY17DPJP6X1THG87WHM",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thì quá khứ hoàn thành tiếp diễn nói về một việc đã kéo dài một khoảng thời gian trước một mốc trong quá khứ. Cách lập rất đơn giản: had + been + động từ thêm -ing, giống nhau với mọi chủ ngữ: I had been waiting for an hour when the bus finally came. Câu phủ định thêm not sau had: hadn't been + V-ing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had been + V-ing · S + hadn't been + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEY17DPJP6X1THG87WHM": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEY3S4B6DK802KRHAWNT": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEYESRVZ8NY5F0B4EGX5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEYESRVZ8NY5F0B4EGX5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEYFV1CZZDEBWGGG8QTX",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "had long you",
+            "long you had",
+            "you long had",
+            "long had you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «long» trước «had» trong cụm «long had you».",
+            "«you» đứng sau «had» theo trật tự «long had you».",
+            "«you» ở cuối cụm «long had you», sau «had».",
+            "Trong câu này dùng «long had you». Muốn hỏi, ta đưa had lên trước chủ ngữ, còn been + V-ing vẫn đứng sau chủ ngữ: Had you been waiting long when the doctor called you in? Câu hỏi có từ để hỏi thì đặt từ đó trước had, hay gặp nhất là How long. Không thêm did, vì had đã là trợ động từ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEYESRVZ8NY5F0B4EGX5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEYHPJB8MAK4T4CTRDTW",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "long it had",
+            "it long had",
+            "long had it",
+            "had long it"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«it» đứng sau «had» theo trật tự «long had it».",
+            "«it» ở cuối cụm «long had it», sau «had».",
+            "Trong câu này dùng «long had it». Muốn hỏi, ta đưa had lên trước chủ ngữ, còn been + V-ing vẫn đứng sau chủ ngữ: Had you been waiting long when the doctor called you in? Câu hỏi có từ để hỏi thì đặt từ đó trước had, hay gặp nhất là How long. Không thêm did, vì had đã là trợ động từ.",
+            "Đặt «long» trước «had» trong cụm «long had it»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEYESRVZ8NY5F0B4EGX5-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEYKWVQJSC6Y4436SH0Z",
+          "tokens": [
+            "How",
+            "had",
+            "long",
+            "you",
+            "been",
+            "living",
+            "in",
+            "Da",
+            "Nang",
+            "before",
+            "you",
+            "moved",
+            "here?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you long had",
+            "long you had",
+            "long had you"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «long» trước «had» trong cụm «long had you». Muốn hỏi, ta đưa had lên trước chủ ngữ, còn been + V-ing vẫn đứng sau chủ ngữ: Had you been waiting long when the doctor called you in? Câu hỏi có từ để hỏi thì đặt từ đó trước had, hay gặp nhất là How long. Không thêm did, vì had đã là trợ động từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Had + S + been + V-ing? · How long had + S + been + V-ing? · Yes, S + had / No, S + hadn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEYFV1CZZDEBWGGG8QTX",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn hỏi, ta đưa had lên trước chủ ngữ, còn been + V-ing vẫn đứng sau chủ ngữ: Had you been waiting long when the doctor called you in? Câu hỏi có từ để hỏi thì đặt từ đó trước had, hay gặp nhất là How long. Không thêm did, vì had đã là trợ động từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Had + S + been + V-ing? · How long had + S + been + V-ing? · Yes, S + had / No, S + hadn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEYFV1CZZDEBWGGG8QTX": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEYHPJB8MAK4T4CTRDTW": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEYXVD5EKC2ZD47YBGQ5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEYXVD5EKC2ZD47YBGQ5-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEYXVD5EKC2ZD47YBGQ6",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "we had been",
+            "we been had",
+            "been we had",
+            "had we been"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «we had been». Dùng khi muốn nói một việc đã diễn ra bao lâu tính tới một mốc trong quá khứ. Mốc thường là một việc ở quá khứ đơn (when the bus came, by the time I got home) hoặc một giờ cụ thể (by midnight). Ví dụ: By the time the meeting ended, we had been sitting there for three hours.",
+            "«been» đứng sau «had» theo trật tự «we had been».",
+            "«been» ở cuối cụm «we had been», sau «had».",
+            "Đặt «we» trước «had» trong cụm «we had been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEYXVD5EKC2ZD47YBGQ5-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEYZ52EJX55EAQ8PC64G",
+          "blankStart": 7,
+          "blankEnd": 23,
+          "options": [
+            "time the courier",
+            "courier time the",
+            "time courier the",
+            "the time courier"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «time the courier». Dùng khi muốn nói một việc đã diễn ra bao lâu tính tới một mốc trong quá khứ. Mốc thường là một việc ở quá khứ đơn (when the bus came, by the time I got home) hoặc một giờ cụ thể (by midnight). Ví dụ: By the time the meeting ended, we had been sitting there for three hours.",
+            "«courier» ở cuối cụm «time the courier», sau «the».",
+            "«courier» đứng sau «the» theo trật tự «time the courier».",
+            "Đặt «time» trước «the» trong cụm «time the courier»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEYXVD5EKC2ZD47YBGQ5-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEZ09DDWB9VEP6D280WV",
+          "tokens": [
+            "She",
+            "been",
+            "had",
+            "working",
+            "in",
+            "sales",
+            "for",
+            "six",
+            "years",
+            "when",
+            "she",
+            "decided",
+            "to",
+            "start",
+            "her",
+            "own",
+            "business."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had been working",
+            "had working been",
+            "working had been"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «had» trước «been» trong cụm «had been working». Dùng khi muốn nói một việc đã diễn ra bao lâu tính tới một mốc trong quá khứ. Mốc thường là một việc ở quá khứ đơn (when the bus came, by the time I got home) hoặc một giờ cụ thể (by midnight). Ví dụ: By the time the meeting ended, we had been sitting there for three hours."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had been + V-ing + for / since / all … + when / before / by the time + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEYXVD5EKC2ZD47YBGQ6",
+        "anchorSpans": [
+          {
+            "start": 27,
+            "end": 38,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi muốn nói một việc đã diễn ra bao lâu tính tới một mốc trong quá khứ. Mốc thường là một việc ở quá khứ đơn (when the bus came, by the time I got home) hoặc một giờ cụ thể (by midnight). Ví dụ: By the time the meeting ended, we had been sitting there for three hours.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had been + V-ing + for / since / all … + when / before / by the time + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEYXVD5EKC2ZD47YBGQ6": [
+            {
+              "start": 27,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEYZ52EJX55EAQ8PC64G": [
+            {
+              "start": 7,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEZ09DDWB9VEP6D280WV": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEZCVA38ADKFT03S7T4W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEZCVA38ADKFT03S7T4W-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEZD0BWTFQHEWY47VHZ7",
+          "blankStart": 47,
+          "blankEnd": 60,
+          "options": [
+            "They had been",
+            "had They been",
+            "They been had",
+            "been They had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «They had been». Khi kể lại một cảnh trong quá khứ, ta tả điều nhìn thấy bằng quá khứ đơn, rồi dùng had been + V-ing để giải thích việc đã diễn ra trước đó và để lại dấu vết. Ví dụ: The floor was wet. Someone had been cleaning it. Việc kéo dài đó thường vừa mới dừng, hoặc vẫn còn đang diễn ra lúc ấy.",
+            "Đặt «They» trước «had» trong cụm «They had been».",
+            "«been» đứng sau «had» theo trật tự «They had been».",
+            "«been» ở cuối cụm «They had been», sau «had»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEZCVA38ADKFT03S7T4W-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEZD0BWTFQHEWY47VHZ8",
+          "blankStart": 31,
+          "blankEnd": 43,
+          "options": [
+            "she had been",
+            "been she had",
+            "had she been",
+            "she been had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «she had been». Khi kể lại một cảnh trong quá khứ, ta tả điều nhìn thấy bằng quá khứ đơn, rồi dùng had been + V-ing để giải thích việc đã diễn ra trước đó và để lại dấu vết. Ví dụ: The floor was wet. Someone had been cleaning it. Việc kéo dài đó thường vừa mới dừng, hoặc vẫn còn đang diễn ra lúc ấy.",
+            "«been» ở cuối cụm «she had been», sau «had».",
+            "Đặt «she» trước «had» trong cụm «she had been».",
+            "«been» đứng sau «had» theo trật tự «she had been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEZCVA38ADKFT03S7T4W-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEZE1DTX2WT32Q7M900S",
+          "tokens": [
+            "The",
+            "streets",
+            "were",
+            "wet.",
+            "had",
+            "It",
+            "been",
+            "raining",
+            "all",
+            "night."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "It been had",
+            "It had been",
+            "been It had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «It» trước «had» trong cụm «It had been». Khi kể lại một cảnh trong quá khứ, ta tả điều nhìn thấy bằng quá khứ đơn, rồi dùng had been + V-ing để giải thích việc đã diễn ra trước đó và để lại dấu vết. Ví dụ: The floor was wet. Someone had been cleaning it. Việc kéo dài đó thường vừa mới dừng, hoặc vẫn còn đang diễn ra lúc ấy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were + Adj (dấu vết) · S + had been + V-ing (nguyên nhân)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEZD0BWTFQHEWY47VHZ7",
+        "anchorSpans": [
+          {
+            "start": 47,
+            "end": 60,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại một cảnh trong quá khứ, ta tả điều nhìn thấy bằng quá khứ đơn, rồi dùng had been + V-ing để giải thích việc đã diễn ra trước đó và để lại dấu vết. Ví dụ: The floor was wet. Someone had been cleaning it. Việc kéo dài đó thường vừa mới dừng, hoặc vẫn còn đang diễn ra lúc ấy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were + Adj (dấu vết) · S + had been + V-ing (nguyên nhân)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEZD0BWTFQHEWY47VHZ7": [
+            {
+              "start": 47,
+              "end": 60,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEZD0BWTFQHEWY47VHZ8": [
+            {
+              "start": 31,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEZE1DTX2WT32Q7M900S": [
+            {
+              "start": 22,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEZTBFJJN2B94X7BH503",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEZTBFJJN2B94X7BH503-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEZVVMS6RE7QH1SHSE2Y",
+          "blankStart": 32,
+          "blankEnd": 43,
+          "options": [
+            "had I known",
+            "I had known",
+            "I known had",
+            "known I had"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «I» trước «had» trong cụm «I had known».",
+            "Trong câu này dùng «I had known». Những động từ như know, own, believe, understand, want, have (nghĩa là có) gọi là động từ trạng thái: chúng nói về điều ta biết, có hay nghĩ, chứ không phải việc đang làm. Vì vậy chúng không dùng dạng tiếp diễn; muốn nói kéo dài tới một mốc quá khứ thì dùng had + V3, dù câu có for hay since: When they got married, they had known each other for ten years.",
+            "«known» đứng sau «had» theo trật tự «I had known».",
+            "«known» ở cuối cụm «I had known», sau «had»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEZTBFJJN2B94X7BH503-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEZVVMS6RE7QH1SHSE2Z",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "Long had owned",
+            "Long owned had",
+            "owned Long had",
+            "had Long owned"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Long had owned». Những động từ như know, own, believe, understand, want, have (nghĩa là có) gọi là động từ trạng thái: chúng nói về điều ta biết, có hay nghĩ, chứ không phải việc đang làm. Vì vậy chúng không dùng dạng tiếp diễn; muốn nói kéo dài tới một mốc quá khứ thì dùng had + V3, dù câu có for hay since: When they got married, they had known each other for ten years.",
+            "«owned» đứng sau «had» theo trật tự «Long had owned».",
+            "«owned» ở cuối cụm «Long had owned», sau «had».",
+            "Đặt «Long» trước «had» trong cụm «Long had owned»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEZTBFJJN2B94X7BH503-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEZXJHBZZK0W95ZEJPBP",
+          "tokens": [
+            "She",
+            "believed",
+            "had",
+            "the",
+            "rumour",
+            "for",
+            "weeks",
+            "before",
+            "she",
+            "found",
+            "out",
+            "the",
+            "truth."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had the believed",
+            "had believed the",
+            "the had believed"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «had» trước «believed» trong cụm «had believed the». Những động từ như know, own, believe, understand, want, have (nghĩa là có) gọi là động từ trạng thái: chúng nói về điều ta biết, có hay nghĩ, chứ không phải việc đang làm. Vì vậy chúng không dùng dạng tiếp diễn; muốn nói kéo dài tới một mốc quá khứ thì dùng had + V3, dù câu có for hay since: When they got married, they had known each other for ten years."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had + V3 (known, owned, believed, had) + for / since … ↔ S + had been + V-ing (hành động)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEZVVMS6RE7QH1SHSE2Y",
+        "anchorSpans": [
+          {
+            "start": 32,
+            "end": 43,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Những động từ như know, own, believe, understand, want, have (nghĩa là có) gọi là động từ trạng thái: chúng nói về điều ta biết, có hay nghĩ, chứ không phải việc đang làm. Vì vậy chúng không dùng dạng tiếp diễn; muốn nói kéo dài tới một mốc quá khứ thì dùng had + V3, dù câu có for hay since: When they got married, they had known each other for ten years.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had + V3 (known, owned, believed, had) + for / since … ↔ S + had been + V-ing (hành động)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEZVVMS6RE7QH1SHSE2Y": [
+            {
+              "start": 32,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEZVVMS6RE7QH1SHSE2Z": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEZXJHBZZK0W95ZEJPBP": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF0A35N7P7DRA1AAP34G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF0A35N7P7DRA1AAP34G-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF0A35N7P7DRA1AAP34H",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "had calling been",
+            "been had calling",
+            "had been calling",
+            "calling had been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«calling» đứng sau «been» theo trật tự «had been calling».",
+            "Đặt «had» trước «been» trong cụm «had been calling».",
+            "Trong câu này dùng «had been calling». Had been + V-ing nhấn vào quá trình: việc đã kéo dài bao lâu, có thể chưa xong. Khi câu đếm tổng số đã làm được (six emails, three times, How many) hoặc nói việc đã làm xong trọn vẹn, ta dùng had + V3. So sánh: She had been writing emails all morning ↔ By noon, she had written twenty emails.",
+            "«calling» ở cuối cụm «had been calling», sau «been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF0A35N7P7DRA1AAP34G-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF0B7CNZFQ5EG3X4J7FY",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "been had painting",
+            "had painting been",
+            "had been painting",
+            "painting had been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «had» trước «been» trong cụm «had been painting».",
+            "«painting» đứng sau «been» theo trật tự «had been painting».",
+            "Trong câu này dùng «had been painting». Had been + V-ing nhấn vào quá trình: việc đã kéo dài bao lâu, có thể chưa xong. Khi câu đếm tổng số đã làm được (six emails, three times, How many) hoặc nói việc đã làm xong trọn vẹn, ta dùng had + V3. So sánh: She had been writing emails all morning ↔ By noon, she had written twenty emails.",
+            "«painting» ở cuối cụm «had been painting», sau «been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF0A35N7P7DRA1AAP34G-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF0C8621AP7X1RFW89PF",
+          "tokens": [
+            "I",
+            "been",
+            "had",
+            "reading",
+            "the",
+            "contract",
+            "for",
+            "an",
+            "hour,",
+            "but",
+            "I",
+            "hadn't",
+            "finished",
+            "it."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had reading been",
+            "had been reading",
+            "reading had been"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «had» trước «been» trong cụm «had been reading». Had been + V-ing nhấn vào quá trình: việc đã kéo dài bao lâu, có thể chưa xong. Khi câu đếm tổng số đã làm được (six emails, three times, How many) hoặc nói việc đã làm xong trọn vẹn, ta dùng had + V3. So sánh: She had been writing emails all morning ↔ By noon, she had written twenty emails."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "had been + V-ing (quá trình, bao lâu) ↔ had + V3 (bao nhiêu, đã xong trọn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF0A35N7P7DRA1AAP34H",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Had been + V-ing nhấn vào quá trình: việc đã kéo dài bao lâu, có thể chưa xong. Khi câu đếm tổng số đã làm được (six emails, three times, How many) hoặc nói việc đã làm xong trọn vẹn, ta dùng had + V3. So sánh: She had been writing emails all morning ↔ By noon, she had written twenty emails.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc had been + V-ing (quá trình, bao lâu) ↔ had + V3 (bao nhiêu, đã xong trọn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF0A35N7P7DRA1AAP34H": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF0B7CNZFQ5EG3X4J7FY": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF0C8621AP7X1RFW89PF": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF0SH1QKT4ADKYKKW58J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF0SH1QKT4ADKYKKW58J-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF0SH1QKT4ADKYKKW58K",
+          "blankStart": 30,
+          "blankEnd": 41,
+          "options": [
+            "went in and",
+            "in and went",
+            "and in went",
+            "in went and"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«went» ở cuối cụm «in and went», sau «and».",
+            "Trong câu này dùng «in and went». Khi kể một chuyện đã qua, các việc chính xảy ra lần lượt đều dùng quá khứ đơn, theo đúng thứ tự chúng xảy ra. Mỗi động từ ở quá khứ đơn là một bước của câu chuyện: việc này xong thì đến việc kia. Ví dụ: I got to the airport, checked in and went through security.",
+            "Đặt «in» trước «and» trong cụm «in and went».",
+            "«went» đứng sau «and» theo trật tự «in and went»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF0SH1QKT4ADKYKKW58J-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF0VB75JQXS004BKQ4AW",
+          "blankStart": 38,
+          "blankEnd": 55,
+          "options": [
+            "left contract and",
+            "and contract left",
+            "contract left and",
+            "contract and left"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«left» ở cuối cụm «contract and left», sau «and».",
+            "Đặt «contract» trước «and» trong cụm «contract and left».",
+            "«left» đứng sau «and» theo trật tự «contract and left».",
+            "Trong câu này dùng «contract and left». Khi kể một chuyện đã qua, các việc chính xảy ra lần lượt đều dùng quá khứ đơn, theo đúng thứ tự chúng xảy ra. Mỗi động từ ở quá khứ đơn là một bước của câu chuyện: việc này xong thì đến việc kia. Ví dụ: I got to the airport, checked in and went through security."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF0SH1QKT4ADKYKKW58J-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF0XJGQ6ZMGBCQP0F6ED",
+          "tokens": [
+            "She",
+            "opened",
+            "the",
+            "email,",
+            "read",
+            "it",
+            "and",
+            "twice",
+            "called",
+            "her",
+            "manager."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "called twice and",
+            "twice and called",
+            "twice called and"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «twice» trước «and» trong cụm «twice and called». Khi kể một chuyện đã qua, các việc chính xảy ra lần lượt đều dùng quá khứ đơn, theo đúng thứ tự chúng xảy ra. Mỗi động từ ở quá khứ đơn là một bước của câu chuyện: việc này xong thì đến việc kia. Ví dụ: I got to the airport, checked in and went through security."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V2, (then) V2 and V2 · first … then … after that … suddenly … finally",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF0SH1QKT4ADKYKKW58K",
+        "anchorSpans": [
+          {
+            "start": 30,
+            "end": 41,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể một chuyện đã qua, các việc chính xảy ra lần lượt đều dùng quá khứ đơn, theo đúng thứ tự chúng xảy ra. Mỗi động từ ở quá khứ đơn là một bước của câu chuyện: việc này xong thì đến việc kia. Ví dụ: I got to the airport, checked in and went through security.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V2, (then) V2 and V2 · first … then … after that … suddenly … finally."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF0SH1QKT4ADKYKKW58K": [
+            {
+              "start": 30,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF0VB75JQXS004BKQ4AW": [
+            {
+              "start": 38,
+              "end": 55,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF0XJGQ6ZMGBCQP0F6ED": [
+            {
+              "start": 30,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF198RFTGAPGZMFNHC3P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF198RFTGAPGZMFNHC3P-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF198RFTGAPGZMFNHC3Q",
+          "blankStart": 15,
+          "blankEnd": 30,
+          "options": [
+            "heavily when we",
+            "heavily we when",
+            "when heavily we",
+            "we heavily when"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «heavily when we». Cảnh nền là những gì đang diễn ra quanh các việc chính: trời đang mưa, mọi người đang làm gì đó. Phần này dùng quá khứ tiếp diễn (was/were + V-ing), vì việc đó đã bắt đầu từ trước và chưa xong. Việc chính xen vào thì dùng quá khứ đơn: I was giving a presentation when my phone started ringing.",
+            "«we» đứng sau «when» theo trật tự «heavily when we».",
+            "Đặt «heavily» trước «when» trong cụm «heavily when we».",
+            "«we» ở cuối cụm «heavily when we», sau «when»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF198RFTGAPGZMFNHC3P-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF1A68MTVHWCDKKDD7KT",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "talking Anna was",
+            "was Anna talking",
+            "Anna talking was",
+            "Anna was talking"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«talking» ở cuối cụm «Anna was talking», sau «was».",
+            "Đặt «Anna» trước «was» trong cụm «Anna was talking».",
+            "«talking» đứng sau «was» theo trật tự «Anna was talking».",
+            "Trong câu này dùng «Anna was talking». Cảnh nền là những gì đang diễn ra quanh các việc chính: trời đang mưa, mọi người đang làm gì đó. Phần này dùng quá khứ tiếp diễn (was/were + V-ing), vì việc đó đã bắt đầu từ trước và chưa xong. Việc chính xen vào thì dùng quá khứ đơn: I was giving a presentation when my phone started ringing."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF198RFTGAPGZMFNHC3P-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF1BR3XPBR5WBE57ZEPM",
+          "tokens": [
+            "The",
+            "was",
+            "sun",
+            "shining",
+            "and",
+            "people",
+            "were",
+            "having",
+            "lunch",
+            "in",
+            "the",
+            "park."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "shining sun was",
+            "sun was shining",
+            "sun shining was"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «sun» trước «was» trong cụm «sun was shining». Cảnh nền là những gì đang diễn ra quanh các việc chính: trời đang mưa, mọi người đang làm gì đó. Phần này dùng quá khứ tiếp diễn (was/were + V-ing), vì việc đó đã bắt đầu từ trước và chưa xong. Việc chính xen vào thì dùng quá khứ đơn: I was giving a presentation when my phone started ringing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were + V-ing when S + V2 · while S + was/were + V-ing, S + was/were + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF198RFTGAPGZMFNHC3Q",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 30,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cảnh nền là những gì đang diễn ra quanh các việc chính: trời đang mưa, mọi người đang làm gì đó. Phần này dùng quá khứ tiếp diễn (was/were + V-ing), vì việc đó đã bắt đầu từ trước và chưa xong. Việc chính xen vào thì dùng quá khứ đơn: I was giving a presentation when my phone started ringing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were + V-ing when S + V2 · while S + was/were + V-ing, S + was/were + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF198RFTGAPGZMFNHC3Q": [
+            {
+              "start": 15,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF1A68MTVHWCDKKDD7KT": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF1BR3XPBR5WBE57ZEPM": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF1Q0488K64GK79CC9Q4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF1Q0488K64GK79CC9Q4-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF1RSCFE1VMDDR3NHVV0",
+          "blankStart": 29,
+          "blankEnd": 46,
+          "options": [
+            "plane had already",
+            "plane already had",
+            "already plane had",
+            "had plane already"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «plane had already». Đang kể mà cần nhắc tới một việc đã xảy ra trước lúc đó, chẳng hạn để giải thích vì sao, bạn dùng quá khứ hoàn thành (had + V3). Chữ had báo cho người nghe biết câu chuyện đang lùi lại một bước. Ví dụ: When we got to the gate, the plane had already left (lúc chúng tôi đến cửa ra máy bay thì máy bay đã đi rồi).",
+            "«already» đứng sau «had» theo trật tự «plane had already».",
+            "«already» ở cuối cụm «plane had already», sau «had».",
+            "Đặt «plane» trước «had» trong cụm «plane had already»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF1Q0488K64GK79CC9Q4-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF1RSCFE1VMDDR3NHVV1",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "time police the",
+            "time the police",
+            "police time the",
+            "the time police"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«police» đứng sau «the» theo trật tự «time the police».",
+            "Trong câu này dùng «time the police». Đang kể mà cần nhắc tới một việc đã xảy ra trước lúc đó, chẳng hạn để giải thích vì sao, bạn dùng quá khứ hoàn thành (had + V3). Chữ had báo cho người nghe biết câu chuyện đang lùi lại một bước. Ví dụ: When we got to the gate, the plane had already left (lúc chúng tôi đến cửa ra máy bay thì máy bay đã đi rồi).",
+            "«police» ở cuối cụm «time the police», sau «the».",
+            "Đặt «time» trước «the» trong cụm «time the police»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF1Q0488K64GK79CC9Q4-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YF1SXK2MVMXRFFT2THQR",
+          "tokens": [
+            "She",
+            "was",
+            "nervous",
+            "because",
+            "had",
+            "she",
+            "never",
+            "given",
+            "a",
+            "presentation",
+            "before."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "she never had",
+            "never she had",
+            "she had never"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «she» trước «had» trong cụm «she had never». Đang kể mà cần nhắc tới một việc đã xảy ra trước lúc đó, chẳng hạn để giải thích vì sao, bạn dùng quá khứ hoàn thành (had + V3). Chữ had báo cho người nghe biết câu chuyện đang lùi lại một bước. Ví dụ: When we got to the gate, the plane had already left (lúc chúng tôi đến cửa ra máy bay thì máy bay đã đi rồi)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "when / by the time + S + V2, S + had (already / just / never) + V3 · S + V2 because S + had (not) + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF1RSCFE1VMDDR3NHVV0",
+        "anchorSpans": [
+          {
+            "start": 29,
+            "end": 46,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đang kể mà cần nhắc tới một việc đã xảy ra trước lúc đó, chẳng hạn để giải thích vì sao, bạn dùng quá khứ hoàn thành (had + V3). Chữ had báo cho người nghe biết câu chuyện đang lùi lại một bước. Ví dụ: When we got to the gate, the plane had already left (lúc chúng tôi đến cửa ra máy bay thì máy bay đã đi rồi).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc when / by the time + S + V2, S + had (already / just / never) + V3 · S + V2 because S + had (not) + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF1RSCFE1VMDDR3NHVV0": [
+            {
+              "start": 29,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF1RSCFE1VMDDR3NHVV1": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF1SXK2MVMXRFFT2THQR": [
+            {
+              "start": 24,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YEXZTQEBG3MAKTJD9BBD",
+        "sourceKey": "mixed-01M9N7YEXZTQEBG3MAKTJD9BBD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEXZTQEBG3MAKTJD9BBD",
+        "sourceKey": "mixed-01M9N7YEXZTQEBG3MAKTJD9BBD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEYESRVZ8NY5F0B4EGX5",
+        "sourceKey": "mixed-01M9N7YEYESRVZ8NY5F0B4EGX5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEYESRVZ8NY5F0B4EGX5",
+        "sourceKey": "mixed-01M9N7YEYESRVZ8NY5F0B4EGX5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEYXVD5EKC2ZD47YBGQ5",
+        "sourceKey": "mixed-01M9N7YEYXVD5EKC2ZD47YBGQ5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEYXVD5EKC2ZD47YBGQ5",
+        "sourceKey": "mixed-01M9N7YEYXVD5EKC2ZD47YBGQ5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEZCVA38ADKFT03S7T4W",
+        "sourceKey": "mixed-01M9N7YEZCVA38ADKFT03S7T4W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEZCVA38ADKFT03S7T4W",
+        "sourceKey": "mixed-01M9N7YEZCVA38ADKFT03S7T4W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEZTBFJJN2B94X7BH503",
+        "sourceKey": "mixed-01M9N7YEZTBFJJN2B94X7BH503-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEZTBFJJN2B94X7BH503",
+        "sourceKey": "mixed-01M9N7YEZTBFJJN2B94X7BH503-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF0A35N7P7DRA1AAP34G",
+        "sourceKey": "mixed-01M9N7YF0A35N7P7DRA1AAP34G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF0A35N7P7DRA1AAP34G",
+        "sourceKey": "mixed-01M9N7YF0A35N7P7DRA1AAP34G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF0SH1QKT4ADKYKKW58J",
+        "sourceKey": "mixed-01M9N7YF0SH1QKT4ADKYKKW58J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF0SH1QKT4ADKYKKW58J",
+        "sourceKey": "mixed-01M9N7YF0SH1QKT4ADKYKKW58J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF198RFTGAPGZMFNHC3P",
+        "sourceKey": "mixed-01M9N7YF198RFTGAPGZMFNHC3P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF198RFTGAPGZMFNHC3P",
+        "sourceKey": "mixed-01M9N7YF198RFTGAPGZMFNHC3P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF1Q0488K64GK79CC9Q4",
+        "sourceKey": "mixed-01M9N7YF1Q0488K64GK79CC9Q4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF1Q0488K64GK79CC9Q4",
+        "sourceKey": "mixed-01M9N7YF1Q0488K64GK79CC9Q4-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

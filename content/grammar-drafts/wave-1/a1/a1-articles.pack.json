@@ -1,0 +1,473 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-articles",
+  "lessonId": "01M94NSJYT29MM9X66Y529X0EB",
+  "sourceSha256": "1ec448a9115cbad3f486c3e5c0bdc9d89b56ae04adcfe2fd4fd1dbd0c6105f7e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSJYVP1YMW6BCYR5C07E7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJYVP1YMW6BCYR5C07E7-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSJYVP1YMW6BCYR5C07EA",
+          "blankStart": 12,
+          "blankEnd": 22,
+          "options": [
+            "is hour an",
+            "hour is an",
+            "an is hour",
+            "is an hour"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«hour» đứng sau «an» theo trật tự «is an hour».",
+            "«hour» ở cuối cụm «is an hour», sau «an».",
+            "Đặt «is» trước «an» trong cụm «is an hour».",
+            "Trong câu này dùng «is an hour». A và an đều nghĩa là 'một', đứng trước danh từ đếm được số ít. Từ đứng ngay sau bắt đầu bằng một âm phụ âm thì dùng a (a desk, a car); bắt đầu bằng một âm nguyên âm thì dùng an (an email, an office). Âm /n/ của an giúp hai nguyên âm không đứng sát nhau nên đọc trơn hơn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJYVP1YMW6BCYR5C07E7-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSJZ6ACX8AZN40R9WR1DX",
+          "blankStart": 2,
+          "blankEnd": 12,
+          "options": [
+            "eat egg an",
+            "egg eat an",
+            "an eat egg",
+            "eat an egg"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«egg» đứng sau «an» theo trật tự «eat an egg».",
+            "«egg» ở cuối cụm «eat an egg», sau «an».",
+            "Đặt «eat» trước «an» trong cụm «eat an egg».",
+            "Trong câu này dùng «eat an egg». A và an đều nghĩa là 'một', đứng trước danh từ đếm được số ít. Từ đứng ngay sau bắt đầu bằng một âm phụ âm thì dùng a (a desk, a car); bắt đầu bằng một âm nguyên âm thì dùng an (an email, an office). Âm /n/ của an giúp hai nguyên âm không đứng sát nhau nên đọc trơn hơn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJYVP1YMW6BCYR5C07E7-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSJZ6ACX8AZN40R9WR1DZ",
+          "tokens": [
+            "I",
+            "an",
+            "have",
+            "hour",
+            "for",
+            "lunch."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "hour have an",
+            "have an hour",
+            "have hour an"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «have» trước «an» trong cụm «have an hour». A và an đều nghĩa là 'một', đứng trước danh từ đếm được số ít. Từ đứng ngay sau bắt đầu bằng một âm phụ âm thì dùng a (a desk, a car); bắt đầu bằng một âm nguyên âm thì dùng an (an email, an office). Âm /n/ của an giúp hai nguyên âm không đứng sát nhau nên đọc trơn hơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a + phụ âm · an + nguyên âm (a book · an egg · an hour)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJYVP1YMW6BCYR5C07E8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "A và an đều nghĩa là 'một', đứng trước danh từ đếm được số ít. Từ đứng ngay sau bắt đầu bằng một âm phụ âm thì dùng a (a desk, a car); bắt đầu bằng một âm nguyên âm thì dùng an (an email, an office). Âm /n/ của an giúp hai nguyên âm không đứng sát nhau nên đọc trơn hơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a + phụ âm · an + nguyên âm (a book · an egg · an hour)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSJYVP1YMW6BCYR5C07EA": [
+            {
+              "start": 12,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJZE9JWC9RY84ZAJM6YH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJZE9JWC9RY84ZAJM6YH-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSJZGECQ52VMTVYJWSPEJ",
+          "blankStart": 8,
+          "blankEnd": 23,
+          "options": [
+            "an is excellent",
+            "is an excellent",
+            "excellent is an",
+            "is excellent an"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «is» trước «an» trong cụm «is an excellent».",
+            "Trong câu này dùng «is an excellent». Khi nói ai làm nghề gì, phải đặt a hoặc an trước tên nghề: He's an accountant. Tên nghề là danh từ đếm được, người đó là một trong nhiều người làm nghề ấy nên cần a / an như mọi danh từ số ít khác. Chọn a hay an theo âm đầu của từ đứng ngay sau.",
+            "«excellent» ở cuối cụm «is an excellent», sau «an».",
+            "«excellent» đứng sau «an» theo trật tự «is an excellent»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJZE9JWC9RY84ZAJM6YH-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSJZKDEEDCRQ7N8EAHEJA",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "is English an",
+            "an is English",
+            "English is an",
+            "is an English"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«English» đứng sau «an» theo trật tự «is an English».",
+            "Đặt «is» trước «an» trong cụm «is an English».",
+            "«English» ở cuối cụm «is an English», sau «an».",
+            "Trong câu này dùng «is an English». Khi nói ai làm nghề gì, phải đặt a hoặc an trước tên nghề: He's an accountant. Tên nghề là danh từ đếm được, người đó là một trong nhiều người làm nghề ấy nên cần a / an như mọi danh từ số ít khác. Chọn a hay an theo âm đầu của từ đứng ngay sau."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJZE9JWC9RY84ZAJM6YH-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSJZZZSE812BSKRB6T296",
+          "tokens": [
+            "Tom",
+            "an",
+            "is",
+            "office",
+            "worker."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is an office",
+            "office is an",
+            "is office an"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «an» trong cụm «is an office». Khi nói ai làm nghề gì, phải đặt a hoặc an trước tên nghề: He's an accountant. Tên nghề là danh từ đếm được, người đó là một trong nhiều người làm nghề ấy nên cần a / an như mọi danh từ số ít khác. Chọn a hay an theo âm đầu của từ đứng ngay sau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + a / an + nghề nghiệp",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJZFHMHQ7S2N45N5B192",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói ai làm nghề gì, phải đặt a hoặc an trước tên nghề: He's an accountant. Tên nghề là danh từ đếm được, người đó là một trong nhiều người làm nghề ấy nên cần a / an như mọi danh từ số ít khác. Chọn a hay an theo âm đầu của từ đứng ngay sau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + a / an + nghề nghiệp."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSJZGECQ52VMTVYJWSPEJ": [
+            {
+              "start": 8,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSJZKDEEDCRQ7N8EAHEJA": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK025K77AZ6125A963YY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK025K77AZ6125A963YY-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK025K77AZ6125A963YZ",
+          "blankStart": 18,
+          "blankEnd": 29,
+          "options": [
+            "The is bank",
+            "bank The is",
+            "The bank is",
+            "is The bank"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«is» đứng sau «bank» theo trật tự «The bank is».",
+            "Đặt «The» trước «bank» trong cụm «The bank is».",
+            "Trong câu này dùng «The bank is». Lần đầu nhắc tới một người hay vật mà người nghe chưa biết, dùng a hoặc an. Khi người nghe đã biết đó là cái nào thì dùng the. Thường có hai lý do: cái đó vừa được nhắc ở câu trước, hoặc hoàn cảnh cho thấy rõ (cái cửa của căn phòng đang ngồi, máy in của văn phòng mình).",
+            "«is» ở cuối cụm «The bank is», sau «bank»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK025K77AZ6125A963YY-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK036TG9X81T78RSDP2Z",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you open the",
+            "you the open",
+            "the you open",
+            "open you the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you open the». Lần đầu nhắc tới một người hay vật mà người nghe chưa biết, dùng a hoặc an. Khi người nghe đã biết đó là cái nào thì dùng the. Thường có hai lý do: cái đó vừa được nhắc ở câu trước, hoặc hoàn cảnh cho thấy rõ (cái cửa của căn phòng đang ngồi, máy in của văn phòng mình).",
+            "«the» đứng sau «open» theo trật tự «you open the».",
+            "«the» ở cuối cụm «you open the», sau «open».",
+            "Đặt «you» trước «open» trong cụm «you open the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK025K77AZ6125A963YY-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK036TG9X81T78RSDP30",
+          "tokens": [
+            "The",
+            "printer",
+            "is",
+            "to",
+            "next",
+            "the",
+            "door."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "next to the",
+            "next the to",
+            "the next to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «next» trước «to» trong cụm «next to the». Lần đầu nhắc tới một người hay vật mà người nghe chưa biết, dùng a hoặc an. Khi người nghe đã biết đó là cái nào thì dùng the. Thường có hai lý do: cái đó vừa được nhắc ở câu trước, hoặc hoàn cảnh cho thấy rõ (cái cửa của căn phòng đang ngồi, máy in của văn phòng mình)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an + N (lần đầu) → the + N (đã biết)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK025K77AZ6125A963YZ",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Lần đầu nhắc tới một người hay vật mà người nghe chưa biết, dùng a hoặc an. Khi người nghe đã biết đó là cái nào thì dùng the. Thường có hai lý do: cái đó vừa được nhắc ở câu trước, hoặc hoàn cảnh cho thấy rõ (cái cửa của căn phòng đang ngồi, máy in của văn phòng mình).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an + N (lần đầu) → the + N (đã biết)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK025K77AZ6125A963YZ": [
+            {
+              "start": 18,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK036TG9X81T78RSDP2Z": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK036TG9X81T78RSDP30": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK0GMJN408QKMG162ED9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK0GMJN408QKMG162ED9-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK0PQAS73TTXBGJRER54",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "is the first",
+            "is first the",
+            "the is first",
+            "first is the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is the first». Có những thứ chỉ tồn tại một cái, như mặt trời, mặt trăng, bầu trời, thế giới. Người nghe không cần hỏi cái nào nên luôn dùng the: the sun, the world. Tương tự, first và only thường chọn ra đúng một cái trong cả nhóm, nên trước chúng thường là the: the first floor, the only problem (ngoại lệ hay gặp: an only child – con một).",
+            "«first» đứng sau «the» theo trật tự «is the first».",
+            "Đặt «is» trước «the» trong cụm «is the first».",
+            "«first» ở cuối cụm «is the first», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK0GMJN408QKMG162ED9-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK0PQAS73TTXBGJRER55",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "is only the",
+            "the is only",
+            "is the only",
+            "only is the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«only» đứng sau «the» theo trật tự «is the only».",
+            "Đặt «is» trước «the» trong cụm «is the only».",
+            "Trong câu này dùng «is the only». Có những thứ chỉ tồn tại một cái, như mặt trời, mặt trăng, bầu trời, thế giới. Người nghe không cần hỏi cái nào nên luôn dùng the: the sun, the world. Tương tự, first và only thường chọn ra đúng một cái trong cả nhóm, nên trước chúng thường là the: the first floor, the only problem (ngoại lệ hay gặp: an only child – con một).",
+            "«only» ở cuối cụm «is the only», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK0GMJN408QKMG162ED9-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK0QXQ49Z553BE2MXEGB",
+          "tokens": [
+            "Take",
+            "first",
+            "the",
+            "street",
+            "on",
+            "the",
+            "left."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the street first",
+            "the first street",
+            "street the first"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «first» trong cụm «the first street». Có những thứ chỉ tồn tại một cái, như mặt trời, mặt trăng, bầu trời, thế giới. Người nghe không cần hỏi cái nào nên luôn dùng the: the sun, the world. Tương tự, first và only thường chọn ra đúng một cái trong cả nhóm, nên trước chúng thường là the: the first floor, the only problem (ngoại lệ hay gặp: an only child – con một)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the sun / the moon / the sky · the first + N · the only + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK0GMJN408QKMG162EDA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Có những thứ chỉ tồn tại một cái, như mặt trời, mặt trăng, bầu trời, thế giới. Người nghe không cần hỏi cái nào nên luôn dùng the: the sun, the world. Tương tự, first và only thường chọn ra đúng một cái trong cả nhóm, nên trước chúng thường là the: the first floor, the only problem (ngoại lệ hay gặp: an only child – con một).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the sun / the moon / the sky · the first + N · the only + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK0PQAS73TTXBGJRER54": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK0PQAS73TTXBGJRER55": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK0QXQ49Z553BE2MXEGB": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSJYVP1YMW6BCYR5C07E7",
+        "sourceKey": "mixed-01M94NSJYVP1YMW6BCYR5C07E7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJYVP1YMW6BCYR5C07E7",
+        "sourceKey": "mixed-01M94NSJYVP1YMW6BCYR5C07E7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJZE9JWC9RY84ZAJM6YH",
+        "sourceKey": "mixed-01M94NSJZE9JWC9RY84ZAJM6YH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJZE9JWC9RY84ZAJM6YH",
+        "sourceKey": "mixed-01M94NSJZE9JWC9RY84ZAJM6YH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK025K77AZ6125A963YY",
+        "sourceKey": "mixed-01M94NSK025K77AZ6125A963YY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK025K77AZ6125A963YY",
+        "sourceKey": "mixed-01M94NSK025K77AZ6125A963YY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK0GMJN408QKMG162ED9",
+        "sourceKey": "mixed-01M94NSK0GMJN408QKMG162ED9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK0GMJN408QKMG162ED9",
+        "sourceKey": "mixed-01M94NSK0GMJN408QKMG162ED9-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

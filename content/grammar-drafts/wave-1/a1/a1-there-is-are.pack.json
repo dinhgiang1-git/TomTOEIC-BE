@@ -1,0 +1,513 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-there-is-are",
+  "lessonId": "01M94NSKB0MXCP2NRAV2WF6GSP",
+  "sourceSha256": "5c83c7f4b92d3ab9cc99f7278338bf974465b87a1a77ac72bc52eacab512301e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKB0MXCP2NRAV2WF6GSQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKB0MXCP2NRAV2WF6GSQ-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKB1YXTP487FTR8R5AF3",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "is printer a",
+            "printer is a",
+            "a is printer",
+            "is a printer"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«printer» đứng sau «a» theo trật tự «is a printer».",
+            "«printer» ở cuối cụm «is a printer», sau «a».",
+            "Đặt «is» trước «a» trong cụm «is a printer».",
+            "Trong câu này dùng «is a printer». Để nói ở một nơi có người hay vật nào đó, dùng there is hoặc there are, rồi đến danh từ, cuối câu thường là cụm chỉ nơi chốn (on the desk, in the room, near the station). There ở đây không có nghĩa \"ở đó\", nó chỉ giữ chỗ chủ ngữ để giới thiệu sự tồn tại của người, vật."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKB0MXCP2NRAV2WF6GSQ-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKB2QZ55W8VQM1HX9NX1",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "are two banks",
+            "are banks two",
+            "banks are two",
+            "two are banks"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are two banks». Để nói ở một nơi có người hay vật nào đó, dùng there is hoặc there are, rồi đến danh từ, cuối câu thường là cụm chỉ nơi chốn (on the desk, in the room, near the station). There ở đây không có nghĩa \"ở đó\", nó chỉ giữ chỗ chủ ngữ để giới thiệu sự tồn tại của người, vật.",
+            "«banks» đứng sau «two» theo trật tự «are two banks».",
+            "«banks» ở cuối cụm «are two banks», sau «two».",
+            "Đặt «are» trước «two» trong cụm «are two banks»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKB0MXCP2NRAV2WF6GSQ-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKB394FB5TWQWH41K7W3",
+          "tokens": [
+            "There",
+            "five",
+            "are",
+            "people",
+            "in",
+            "my",
+            "team."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "are people five",
+            "are five people",
+            "people are five"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «are» trước «five» trong cụm «are five people». Để nói ở một nơi có người hay vật nào đó, dùng there is hoặc there are, rồi đến danh từ, cuối câu thường là cụm chỉ nơi chốn (on the desk, in the room, near the station). There ở đây không có nghĩa \"ở đó\", nó chỉ giữ chỗ chủ ngữ để giới thiệu sự tồn tại của người, vật."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there is + N + nơi chốn · there are + N + nơi chốn",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKB1YXTP487FTR8R5AF3",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói ở một nơi có người hay vật nào đó, dùng there is hoặc there are, rồi đến danh từ, cuối câu thường là cụm chỉ nơi chốn (on the desk, in the room, near the station). There ở đây không có nghĩa \"ở đó\", nó chỉ giữ chỗ chủ ngữ để giới thiệu sự tồn tại của người, vật.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there is + N + nơi chốn · there are + N + nơi chốn."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKB1YXTP487FTR8R5AF3": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKB2QZ55W8VQM1HX9NX1": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKB394FB5TWQWH41K7W3": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKBFR9YJZ6YYB7H2AY85",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKBFR9YJZ6YYB7H2AY85-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKBMVGRFEH7GWVWPTCVE",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "is in water",
+            "water is in",
+            "in is water",
+            "is water in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«in» đứng sau «water» theo trật tự «is water in».",
+            "Đặt «is» trước «water» trong cụm «is water in».",
+            "«in» ở cuối cụm «is water in», sau «water».",
+            "Trong câu này dùng «is water in». Is hay are do danh từ đứng sau be quyết định, không phải do there. Danh từ số ít (có a, an) và danh từ không đếm được (water, milk, coffee, rice) đi với there is. Danh từ số nhiều đi với there are. Khi nói và viết thân mật, there is thường viết gọn thành there's."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKBFR9YJZ6YYB7H2AY85-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKBN3VW6BJDMTBVFYYPJ",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "are lifts four",
+            "are four lifts",
+            "lifts are four",
+            "four are lifts"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«lifts» đứng sau «four» theo trật tự «are four lifts».",
+            "Trong câu này dùng «are four lifts». Is hay are do danh từ đứng sau be quyết định, không phải do there. Danh từ số ít (có a, an) và danh từ không đếm được (water, milk, coffee, rice) đi với there is. Danh từ số nhiều đi với there are. Khi nói và viết thân mật, there is thường viết gọn thành there's.",
+            "«lifts» ở cuối cụm «are four lifts», sau «four».",
+            "Đặt «are» trước «four» trong cụm «are four lifts»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKBFR9YJZ6YYB7H2AY85-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKBN3VW6BJDMTBVFYYPK",
+          "tokens": [
+            "There",
+            "many",
+            "are",
+            "people",
+            "at",
+            "the",
+            "bus",
+            "stop."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "people are many",
+            "are many people",
+            "are people many"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «are» trước «many» trong cụm «are many people». Is hay are do danh từ đứng sau be quyết định, không phải do there. Danh từ số ít (có a, an) và danh từ không đếm được (water, milk, coffee, rice) đi với there is. Danh từ số nhiều đi với there are. Khi nói và viết thân mật, there is thường viết gọn thành there's."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there is + N số ít / N không đếm được · there are + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKBFR9YJZ6YYB7H2AY86",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Is hay are do danh từ đứng sau be quyết định, không phải do there. Danh từ số ít (có a, an) và danh từ không đếm được (water, milk, coffee, rice) đi với there is. Danh từ số nhiều đi với there are. Khi nói và viết thân mật, there is thường viết gọn thành there's.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there is + N số ít / N không đếm được · there are + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKBMVGRFEH7GWVWPTCVE": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKBN3VW6BJDMTBVFYYPJ": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKBN3VW6BJDMTBVFYYPK": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKBZSD99MWZ01T66VNV0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKBZSD99MWZ01T66VNV0-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKBZSD99MWZ01T66VNV1",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "car isn't a",
+            "isn't a car",
+            "a isn't car",
+            "isn't car a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«car» ở cuối cụm «isn't a car», sau «a».",
+            "Trong câu này dùng «isn't a car». Để nói ở một nơi không có thứ gì, thêm not sau is hoặc are như mọi câu phủ định với be. Thường dùng dạng viết gọn: there isn't, there aren't. Việc chọn is hay are vẫn theo danh từ đứng sau: số ít và không đếm được dùng isn't, số nhiều dùng aren't.",
+            "Đặt «isn't» trước «a» trong cụm «isn't a car».",
+            "«car» đứng sau «a» theo trật tự «isn't a car»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKBZSD99MWZ01T66VNV0-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKC5PHTZY322JX955A3C",
+          "blankStart": 6,
+          "blankEnd": 25,
+          "options": [
+            "meetings aren't any",
+            "any aren't meetings",
+            "aren't any meetings",
+            "aren't meetings any"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«meetings» ở cuối cụm «aren't any meetings», sau «any».",
+            "Đặt «aren't» trước «any» trong cụm «aren't any meetings».",
+            "Trong câu này dùng «aren't any meetings». Để nói ở một nơi không có thứ gì, thêm not sau is hoặc are như mọi câu phủ định với be. Thường dùng dạng viết gọn: there isn't, there aren't. Việc chọn is hay are vẫn theo danh từ đứng sau: số ít và không đếm được dùng isn't, số nhiều dùng aren't.",
+            "«meetings» đứng sau «any» theo trật tự «aren't any meetings»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKBZSD99MWZ01T66VNV0-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKC5PHTZY322JX955A3D",
+          "tokens": [
+            "There",
+            "a",
+            "isn't",
+            "bank",
+            "in",
+            "this",
+            "village."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "isn't a bank",
+            "bank isn't a",
+            "isn't bank a"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «isn't» trước «a» trong cụm «isn't a bank». Để nói ở một nơi không có thứ gì, thêm not sau is hoặc are như mọi câu phủ định với be. Thường dùng dạng viết gọn: there isn't, there aren't. Việc chọn is hay are vẫn theo danh từ đứng sau: số ít và không đếm được dùng isn't, số nhiều dùng aren't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there isn't + N số ít / không đếm được · there aren't + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKBZSD99MWZ01T66VNV1",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói ở một nơi không có thứ gì, thêm not sau is hoặc are như mọi câu phủ định với be. Thường dùng dạng viết gọn: there isn't, there aren't. Việc chọn is hay are vẫn theo danh từ đứng sau: số ít và không đếm được dùng isn't, số nhiều dùng aren't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there isn't + N số ít / không đếm được · there aren't + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKBZSD99MWZ01T66VNV1": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKC5PHTZY322JX955A3C": [
+            {
+              "start": 6,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKC5PHTZY322JX955A3D": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKCK04R2SEKG22YBP070",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKCK04R2SEKG22YBP070-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKCM9HXZYCRFKM93ZJ6W",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "there pharmacy a",
+            "pharmacy there a",
+            "there a pharmacy",
+            "a there pharmacy"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«pharmacy» đứng sau «a» theo trật tự «there a pharmacy».",
+            "«pharmacy» ở cuối cụm «there a pharmacy», sau «a».",
+            "Trong câu này dùng «there a pharmacy». Để hỏi ở một nơi có thứ gì không, đưa is hoặc are lên trước there: Is there…? cho danh từ số ít và không đếm được, Are there…? cho danh từ số nhiều. Câu trả lời ngắn giữ nguyên there: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't.",
+            "Đặt «there» trước «a» trong cụm «there a pharmacy»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKCK04R2SEKG22YBP070-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKCNQVD59V56QPFKQREV",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "seats there any",
+            "there seats any",
+            "there any seats",
+            "any there seats"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«seats» ở cuối cụm «there any seats», sau «any».",
+            "«seats» đứng sau «any» theo trật tự «there any seats».",
+            "Trong câu này dùng «there any seats». Để hỏi ở một nơi có thứ gì không, đưa is hoặc are lên trước there: Is there…? cho danh từ số ít và không đếm được, Are there…? cho danh từ số nhiều. Câu trả lời ngắn giữ nguyên there: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't.",
+            "Đặt «there» trước «any» trong cụm «there any seats»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKCK04R2SEKG22YBP070-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKCP053HPN2FHXTQ58QT",
+          "tokens": [
+            "Is",
+            "sugar",
+            "there",
+            "in",
+            "this",
+            "tea?",
+            "-",
+            "No,",
+            "there",
+            "isn't."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "in there sugar",
+            "there in sugar",
+            "there sugar in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «there» trước «sugar» trong cụm «there sugar in». Để hỏi ở một nơi có thứ gì không, đưa is hoặc are lên trước there: Is there…? cho danh từ số ít và không đếm được, Are there…? cho danh từ số nhiều. Câu trả lời ngắn giữ nguyên there: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Is there + N …? · Are there + N …? · Yes, there is / are · No, there isn't / aren't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKCM9HXZYCRFKM93ZJ6W",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi ở một nơi có thứ gì không, đưa is hoặc are lên trước there: Is there…? cho danh từ số ít và không đếm được, Are there…? cho danh từ số nhiều. Câu trả lời ngắn giữ nguyên there: Yes, there is. / No, there isn't. / Yes, there are. / No, there aren't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Is there + N …? · Are there + N …? · Yes, there is / are · No, there isn't / aren't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKCM9HXZYCRFKM93ZJ6W": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKCNQVD59V56QPFKQREV": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKCP053HPN2FHXTQ58QT": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKB0MXCP2NRAV2WF6GSQ",
+        "sourceKey": "mixed-01M94NSKB0MXCP2NRAV2WF6GSQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKB0MXCP2NRAV2WF6GSQ",
+        "sourceKey": "mixed-01M94NSKB0MXCP2NRAV2WF6GSQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKBFR9YJZ6YYB7H2AY85",
+        "sourceKey": "mixed-01M94NSKBFR9YJZ6YYB7H2AY85-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKBFR9YJZ6YYB7H2AY85",
+        "sourceKey": "mixed-01M94NSKBFR9YJZ6YYB7H2AY85-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKBZSD99MWZ01T66VNV0",
+        "sourceKey": "mixed-01M94NSKBZSD99MWZ01T66VNV0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKBZSD99MWZ01T66VNV0",
+        "sourceKey": "mixed-01M94NSKBZSD99MWZ01T66VNV0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKCK04R2SEKG22YBP070",
+        "sourceKey": "mixed-01M94NSKCK04R2SEKG22YBP070-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKCK04R2SEKG22YBP070",
+        "sourceKey": "mixed-01M94NSKCK04R2SEKG22YBP070-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

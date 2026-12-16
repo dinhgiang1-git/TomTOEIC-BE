@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-relative-whose-where-when-why",
+  "lessonId": "01M9M3J70HAQ13EQKE0VS6CF5J",
+  "sourceSha256": "05f98e01c3b34245cdc8e0428dd096ec7fbc657b8c350820a5501160ec777edf",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J70HAQ13EQKE0VS6CF5K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J70HAQ13EQKE0VS6CF5K-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J70HAQ13EQKE0VS6CF5M",
+          "blankStart": 11,
+          "blankEnd": 32,
+          "options": [
+            "customer whose parcel",
+            "parcel customer whose",
+            "whose customer parcel",
+            "customer parcel whose"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «customer whose parcel». Dùng whose khi muốn chỉ rõ một người hay một vật bằng thứ thuộc về họ, như con của họ, đơn hàng của họ. Whose nghĩa là \"của người đó, của cái đó\" và đứng đúng chỗ của his, her, its, their. Hai câu I called the client. His order was late. gộp lại thành I called the client whose order was late.",
+            "«parcel» ở cuối cụm «customer whose parcel», sau «whose».",
+            "Đặt «customer» trước «whose» trong cụm «customer whose parcel».",
+            "«parcel» đứng sau «whose» theo trật tự «customer whose parcel»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J70HAQ13EQKE0VS6CF5K-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J70HAQ13EQKE0VS6CF5Q",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "whose candidate CV",
+            "CV candidate whose",
+            "candidate CV whose",
+            "candidate whose CV"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «candidate» trước «whose» trong cụm «candidate whose CV».",
+            "«CV» ở cuối cụm «candidate whose CV», sau «whose».",
+            "«CV» đứng sau «whose» theo trật tự «candidate whose CV».",
+            "Trong câu này dùng «candidate whose CV». Dùng whose khi muốn chỉ rõ một người hay một vật bằng thứ thuộc về họ, như con của họ, đơn hàng của họ. Whose nghĩa là \"của người đó, của cái đó\" và đứng đúng chỗ của his, her, its, their. Hai câu I called the client. His order was late. gộp lại thành I called the client whose order was late."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J70HAQ13EQKE0VS6CF5K-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J70HAQ13EQKE0VS6CF5S",
+          "tokens": [
+            "Is",
+            "this",
+            "the",
+            "whose",
+            "hotel",
+            "website",
+            "was",
+            "down",
+            "yesterday?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "website hotel whose",
+            "hotel website whose",
+            "hotel whose website"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hotel» trước «whose» trong cụm «hotel whose website». Dùng whose khi muốn chỉ rõ một người hay một vật bằng thứ thuộc về họ, như con của họ, đơn hàng của họ. Whose nghĩa là \"của người đó, của cái đó\" và đứng đúng chỗ của his, her, its, their. Hai câu I called the client. His order was late. gộp lại thành I called the client whose order was late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + whose + N + V (whose thay cho his, her, its, their)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J70HAQ13EQKE0VS6CF5M",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng whose khi muốn chỉ rõ một người hay một vật bằng thứ thuộc về họ, như con của họ, đơn hàng của họ. Whose nghĩa là \"của người đó, của cái đó\" và đứng đúng chỗ của his, her, its, their. Hai câu I called the client. His order was late. gộp lại thành I called the client whose order was late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + whose + N + V (whose thay cho his, her, its, their)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J70HAQ13EQKE0VS6CF5M": [
+            {
+              "start": 11,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J70HAQ13EQKE0VS6CF5Q": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J70HAQ13EQKE0VS6CF5S": [
+            {
+              "start": 12,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J70ZX8ZSEPC4W8HCM4ZA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J70ZX8ZSEPC4W8HCM4ZA-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J70ZX8ZSEPC4W8HCM4ZB",
+          "blankStart": 11,
+          "blankEnd": 30,
+          "options": [
+            "restaurant we where",
+            "restaurant where we",
+            "we restaurant where",
+            "where restaurant we"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«we» đứng sau «where» theo trật tự «restaurant where we».",
+            "Trong câu này dùng «restaurant where we». Khi danh từ là một nơi, như a town, the office, a café, và việc trong mệnh đề diễn ra ở nơi đó, ta dùng where, nghĩa là \"ở đó\". Where đứng thay cho there, và sau where vẫn có một mệnh đề có chủ ngữ riêng. Hai câu This is the office. I work there. gộp lại thành This is the office where I work.",
+            "«we» ở cuối cụm «restaurant where we», sau «where».",
+            "Đặt «restaurant» trước «where» trong cụm «restaurant where we»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J70ZX8ZSEPC4W8HCM4ZA-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J70ZX8ZSEPC4W8HCM4ZC",
+          "blankStart": 17,
+          "blankEnd": 31,
+          "options": [
+            "where room the",
+            "room where the",
+            "the room where",
+            "room the where"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «room» trước «where» trong cụm «room where the».",
+            "Trong câu này dùng «room where the». Khi danh từ là một nơi, như a town, the office, a café, và việc trong mệnh đề diễn ra ở nơi đó, ta dùng where, nghĩa là \"ở đó\". Where đứng thay cho there, và sau where vẫn có một mệnh đề có chủ ngữ riêng. Hai câu This is the office. I work there. gộp lại thành This is the office where I work.",
+            "«the» ở cuối cụm «room where the», sau «where».",
+            "«the» đứng sau «where» theo trật tự «room where the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J70ZX8ZSEPC4W8HCM4ZA-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J70ZX8ZSEPC4W8HCM4ZE",
+          "tokens": [
+            "Da",
+            "Lat",
+            "is",
+            "the",
+            "where",
+            "city",
+            "my",
+            "parents",
+            "met."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "city my where",
+            "my city where",
+            "city where my"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «city» trước «where» trong cụm «city where my». Khi danh từ là một nơi, như a town, the office, a café, và việc trong mệnh đề diễn ra ở nơi đó, ta dùng where, nghĩa là \"ở đó\". Where đứng thay cho there, và sau where vẫn có một mệnh đề có chủ ngữ riêng. Hai câu This is the office. I work there. gộp lại thành This is the office where I work."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (nơi chốn) + where + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J70ZX8ZSEPC4W8HCM4ZB",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 30,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi danh từ là một nơi, như a town, the office, a café, và việc trong mệnh đề diễn ra ở nơi đó, ta dùng where, nghĩa là \"ở đó\". Where đứng thay cho there, và sau where vẫn có một mệnh đề có chủ ngữ riêng. Hai câu This is the office. I work there. gộp lại thành This is the office where I work.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (nơi chốn) + where + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J70ZX8ZSEPC4W8HCM4ZB": [
+            {
+              "start": 11,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J70ZX8ZSEPC4W8HCM4ZC": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J70ZX8ZSEPC4W8HCM4ZE": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J71FJYYHRFNXERWP8S74",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J71FJYYHRFNXERWP8S74-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J71FJYYHRFNXERWP8S75",
+          "blankStart": 14,
+          "blankEnd": 25,
+          "options": [
+            "day we when",
+            "when day we",
+            "we day when",
+            "day when we"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«we» đứng sau «when» theo trật tự «day when we».",
+            "Đặt «day» trước «when» trong cụm «day when we».",
+            "«we» ở cuối cụm «day when we», sau «when».",
+            "Trong câu này dùng «day when we». Khi danh từ chỉ thời gian, như the day, the year, the moment, và việc trong mệnh đề xảy ra vào lúc đó, ta dùng when, nghĩa là \"khi đó, lúc đó\". Sau when là một mệnh đề có chủ ngữ riêng: I'll never forget the day when I got my first job. Có thể thay when bằng that hoặc bỏ hẳn: the day I got my first job."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J71FJYYHRFNXERWP8S74-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J71FJYYHRFNXERWP8S76",
+          "blankStart": 15,
+          "blankEnd": 28,
+          "options": [
+            "when moment I",
+            "I moment when",
+            "moment when I",
+            "moment I when"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «moment» trước «when» trong cụm «moment when I».",
+            "«I» ở cuối cụm «moment when I», sau «when».",
+            "Trong câu này dùng «moment when I». Khi danh từ chỉ thời gian, như the day, the year, the moment, và việc trong mệnh đề xảy ra vào lúc đó, ta dùng when, nghĩa là \"khi đó, lúc đó\". Sau when là một mệnh đề có chủ ngữ riêng: I'll never forget the day when I got my first job. Có thể thay when bằng that hoặc bỏ hẳn: the day I got my first job.",
+            "«I» đứng sau «when» theo trật tự «moment when I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J71FJYYHRFNXERWP8S74-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J71FJYYHRFNXERWP8S77",
+          "tokens": [
+            "2020",
+            "was",
+            "the",
+            "when",
+            "year",
+            "many",
+            "people",
+            "started",
+            "working",
+            "from",
+            "home."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "year many when",
+            "year when many",
+            "many year when"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «year» trước «when» trong cụm «year when many». Khi danh từ chỉ thời gian, như the day, the year, the moment, và việc trong mệnh đề xảy ra vào lúc đó, ta dùng when, nghĩa là \"khi đó, lúc đó\". Sau when là một mệnh đề có chủ ngữ riêng: I'll never forget the day when I got my first job. Có thể thay when bằng that hoặc bỏ hẳn: the day I got my first job."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (thời gian) + when + S + V · N + that + S + V · N + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J71FJYYHRFNXERWP8S75",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi danh từ chỉ thời gian, như the day, the year, the moment, và việc trong mệnh đề xảy ra vào lúc đó, ta dùng when, nghĩa là \"khi đó, lúc đó\". Sau when là một mệnh đề có chủ ngữ riêng: I'll never forget the day when I got my first job. Có thể thay when bằng that hoặc bỏ hẳn: the day I got my first job.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (thời gian) + when + S + V · N + that + S + V · N + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J71FJYYHRFNXERWP8S75": [
+            {
+              "start": 14,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J71FJYYHRFNXERWP8S76": [
+            {
+              "start": 15,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J71FJYYHRFNXERWP8S77": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J71S31AB7M5FW0VGYAKG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J71S31AB7M5FW0VGYAKG-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J71S31AB7M5FW0VGYAKJ",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "why the reason",
+            "the why reason",
+            "reason the why",
+            "the reason why"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«why» ở cuối cụm «the reason why», sau «reason».",
+            "«why» đứng sau «reason» theo trật tự «the reason why».",
+            "Đặt «the» trước «reason» trong cụm «the reason why».",
+            "Trong câu này dùng «the reason why». Sau the reason (lý do), ta dùng why để mở mệnh đề nói lý do của việc gì đó. Sau why là một mệnh đề có chủ ngữ riêng và giữ trật tự câu kể: The reason why I called is the invoice. Có thể thay why bằng that hoặc bỏ hẳn: The reason I called is the invoice."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J71S31AB7M5FW0VGYAKG-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J71S31AB7M5FW0VGYAKK",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "that the reason",
+            "reason that the",
+            "the that reason",
+            "that reason the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «that the reason». Sau the reason (lý do), ta dùng why để mở mệnh đề nói lý do của việc gì đó. Sau why là một mệnh đề có chủ ngữ riêng và giữ trật tự câu kể: The reason why I called is the invoice. Có thể thay why bằng that hoặc bỏ hẳn: The reason I called is the invoice.",
+            "«reason» ở cuối cụm «that the reason», sau «the».",
+            "Đặt «that» trước «the» trong cụm «that the reason».",
+            "«reason» đứng sau «the» theo trật tự «that the reason»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J71S31AB7M5FW0VGYAKG-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J71YF073E3HTX44EDRNT",
+          "tokens": [
+            "I",
+            "don't",
+            "understand",
+            "reason",
+            "the",
+            "why",
+            "they",
+            "changed",
+            "the",
+            "plan."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the reason why",
+            "the why reason",
+            "why the reason"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «reason» trong cụm «the reason why». Sau the reason (lý do), ta dùng why để mở mệnh đề nói lý do của việc gì đó. Sau why là một mệnh đề có chủ ngữ riêng và giữ trật tự câu kể: The reason why I called is the invoice. Có thể thay why bằng that hoặc bỏ hẳn: The reason I called is the invoice."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the reason + why + S + V · the reason (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J71S31AB7M5FW0VGYAKH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau the reason (lý do), ta dùng why để mở mệnh đề nói lý do của việc gì đó. Sau why là một mệnh đề có chủ ngữ riêng và giữ trật tự câu kể: The reason why I called is the invoice. Có thể thay why bằng that hoặc bỏ hẳn: The reason I called is the invoice.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the reason + why + S + V · the reason (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J71S31AB7M5FW0VGYAKJ": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J71S31AB7M5FW0VGYAKK": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J71YF073E3HTX44EDRNT": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J728VE0NW34BKT9AKVAX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J728VE0NW34BKT9AKVAX-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7297XB34RC6B3ARBMAE",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "is where we",
+            "is we where",
+            "where is we",
+            "we is where"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is where we». Khi đã rõ đang nói về nơi, lúc hay lý do, có thể bỏ the place, the time, the reason. Lúc này where, when, why tự mang nghĩa \"nơi mà\", \"lúc mà\", \"lý do mà\": This is where I park my car (Đây là chỗ tôi đỗ xe). That's why thường dịch là \"vì thế mà\", That's when là \"đúng lúc đó\".",
+            "«we» đứng sau «where» theo trật tự «is where we».",
+            "Đặt «is» trước «where» trong cụm «is where we».",
+            "«we» ở cuối cụm «is where we», sau «where»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J728VE0NW34BKT9AKVAX-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7297XB34RC6B3ARBMAK",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "this we where",
+            "we this where",
+            "where this we",
+            "this where we"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«we» đứng sau «where» theo trật tự «this where we».",
+            "«we» ở cuối cụm «this where we», sau «where».",
+            "Đặt «this» trước «where» trong cụm «this where we».",
+            "Trong câu này dùng «this where we». Khi đã rõ đang nói về nơi, lúc hay lý do, có thể bỏ the place, the time, the reason. Lúc này where, when, why tự mang nghĩa \"nơi mà\", \"lúc mà\", \"lý do mà\": This is where I park my car (Đây là chỗ tôi đỗ xe). That's why thường dịch là \"vì thế mà\", That's when là \"đúng lúc đó\"."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J728VE0NW34BKT9AKVAX-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J7297XB34RC6B3ARBMAM",
+          "tokens": [
+            "This",
+            "where",
+            "is",
+            "you",
+            "sign."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is where you",
+            "is you where",
+            "you is where"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «where» trong cụm «is where you». Khi đã rõ đang nói về nơi, lúc hay lý do, có thể bỏ the place, the time, the reason. Lúc này where, when, why tự mang nghĩa \"nơi mà\", \"lúc mà\", \"lý do mà\": This is where I park my car (Đây là chỗ tôi đỗ xe). That's why thường dịch là \"vì thế mà\", That's when là \"đúng lúc đó\"."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "This is / That's + where · when · why + S + V ↔ That's because + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7297XB34RC6B3ARBMAE",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đã rõ đang nói về nơi, lúc hay lý do, có thể bỏ the place, the time, the reason. Lúc này where, when, why tự mang nghĩa \"nơi mà\", \"lúc mà\", \"lý do mà\": This is where I park my car (Đây là chỗ tôi đỗ xe). That's why thường dịch là \"vì thế mà\", That's when là \"đúng lúc đó\".",
+          "Đối chiếu thứ tự các thành phần với cấu trúc This is / That's + where · when · why + S + V ↔ That's because + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7297XB34RC6B3ARBMAE": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7297XB34RC6B3ARBMAK": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J72GGCRCJSQ27FZ2CHNV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J72GGCRCJSQ27FZ2CHNV-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J72GGCRCJSQ27FZ2CHNW",
+          "blankStart": 4,
+          "blankEnd": 26,
+          "options": [
+            "restaurant that serves",
+            "serves restaurant that",
+            "restaurant serves that",
+            "that restaurant serves"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «restaurant that serves». Danh từ chỉ nơi không phải lúc nào cũng đi với where. Hãy tách mệnh đề thành một câu riêng: nếu câu cần there (I work there) thì dùng where; nếu chính nơi đó là chủ ngữ hay tân ngữ, tức câu cần it, thì dùng which hoặc that. Ví dụ: the shop that sells phones (It sells phones), the museum which we visited (We visited it).",
+            "«serves» ở cuối cụm «restaurant that serves», sau «that».",
+            "«serves» đứng sau «that» theo trật tự «restaurant that serves».",
+            "Đặt «restaurant» trước «that» trong cụm «restaurant that serves»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J72GGCRCJSQ27FZ2CHNV-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J72GGCRCJSQ27FZ2CHNX",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "restaurant we where",
+            "restaurant where we",
+            "where restaurant we",
+            "we restaurant where"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«we» đứng sau «where» theo trật tự «restaurant where we».",
+            "Trong câu này dùng «restaurant where we». Danh từ chỉ nơi không phải lúc nào cũng đi với where. Hãy tách mệnh đề thành một câu riêng: nếu câu cần there (I work there) thì dùng where; nếu chính nơi đó là chủ ngữ hay tân ngữ, tức câu cần it, thì dùng which hoặc that. Ví dụ: the shop that sells phones (It sells phones), the museum which we visited (We visited it).",
+            "Đặt «restaurant» trước «where» trong cụm «restaurant where we».",
+            "«we» ở cuối cụm «restaurant where we», sau «where»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J72GGCRCJSQ27FZ2CHNV-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J72GGCRCJSQ27FZ2CHNZ",
+          "tokens": [
+            "This",
+            "is",
+            "the",
+            "where",
+            "building",
+            "the",
+            "conference",
+            "will",
+            "take",
+            "place."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the building where",
+            "building the where",
+            "building where the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «building» trước «where» trong cụm «building where the». Danh từ chỉ nơi không phải lúc nào cũng đi với where. Hãy tách mệnh đề thành một câu riêng: nếu câu cần there (I work there) thì dùng where; nếu chính nơi đó là chủ ngữ hay tân ngữ, tức câu cần it, thì dùng which hoặc that. Ví dụ: the shop that sells phones (It sells phones), the museum which we visited (We visited it)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + where + S + V (= there) ↔ N + which / that + (S) + V (= it) · N + which / that + S + V + in / at",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J72GGCRCJSQ27FZ2CHNW",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Danh từ chỉ nơi không phải lúc nào cũng đi với where. Hãy tách mệnh đề thành một câu riêng: nếu câu cần there (I work there) thì dùng where; nếu chính nơi đó là chủ ngữ hay tân ngữ, tức câu cần it, thì dùng which hoặc that. Ví dụ: the shop that sells phones (It sells phones), the museum which we visited (We visited it).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + where + S + V (= there) ↔ N + which / that + (S) + V (= it) · N + which / that + S + V + in / at."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J72GGCRCJSQ27FZ2CHNW": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J72GGCRCJSQ27FZ2CHNX": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J72GGCRCJSQ27FZ2CHNZ": [
+            {
+              "start": 12,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J70HAQ13EQKE0VS6CF5K",
+        "sourceKey": "mixed-01M9M3J70HAQ13EQKE0VS6CF5K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J70HAQ13EQKE0VS6CF5K",
+        "sourceKey": "mixed-01M9M3J70HAQ13EQKE0VS6CF5K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J70ZX8ZSEPC4W8HCM4ZA",
+        "sourceKey": "mixed-01M9M3J70ZX8ZSEPC4W8HCM4ZA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J70ZX8ZSEPC4W8HCM4ZA",
+        "sourceKey": "mixed-01M9M3J70ZX8ZSEPC4W8HCM4ZA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J71FJYYHRFNXERWP8S74",
+        "sourceKey": "mixed-01M9M3J71FJYYHRFNXERWP8S74-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J71FJYYHRFNXERWP8S74",
+        "sourceKey": "mixed-01M9M3J71FJYYHRFNXERWP8S74-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J71S31AB7M5FW0VGYAKG",
+        "sourceKey": "mixed-01M9M3J71S31AB7M5FW0VGYAKG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J71S31AB7M5FW0VGYAKG",
+        "sourceKey": "mixed-01M9M3J71S31AB7M5FW0VGYAKG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J728VE0NW34BKT9AKVAX",
+        "sourceKey": "mixed-01M9M3J728VE0NW34BKT9AKVAX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J728VE0NW34BKT9AKVAX",
+        "sourceKey": "mixed-01M9M3J728VE0NW34BKT9AKVAX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J72GGCRCJSQ27FZ2CHNV",
+        "sourceKey": "mixed-01M9M3J72GGCRCJSQ27FZ2CHNV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J72GGCRCJSQ27FZ2CHNV",
+        "sourceKey": "mixed-01M9M3J72GGCRCJSQ27FZ2CHNV-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-look-feel-make-adjective",
+  "lessonId": "01M9EYZ2YG3QWZ9DC2ZGSB91SG",
+  "sourceSha256": "cbd42cc04d1efc1fd5471bfa9bb045ff9544ce08ac47fab1761aa3712bc1126d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2YJZ3ZEJF088YXYW884",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2YJZ3ZEJF088YXYW884-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2YSF2Y4E0BGTB74MF0V",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "customers happy seem",
+            "happy customers seem",
+            "customers seem happy",
+            "seem customers happy"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«happy» đứng sau «seem» theo trật tự «customers seem happy».",
+            "«happy» ở cuối cụm «customers seem happy», sau «seem».",
+            "Trong câu này dùng «customers seem happy». Look, sound, feel, seem nói chủ ngữ thế nào dựa trên điều ta nhìn, nghe hay cảm nhận. Sau chúng là một tính từ mô tả chủ ngữ, giống như sau be: He is tired → He looks tired. Các động từ này đứng đúng chỗ của be nên không thêm be trước chúng.",
+            "Đặt «customers» trước «seem» trong cụm «customers seem happy»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2YJZ3ZEJF088YXYW884-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2YM60R5VB6N6YMP41QN",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "feel nervous before",
+            "before feel nervous",
+            "feel before nervous",
+            "nervous feel before"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «feel nervous before». Look, sound, feel, seem nói chủ ngữ thế nào dựa trên điều ta nhìn, nghe hay cảm nhận. Sau chúng là một tính từ mô tả chủ ngữ, giống như sau be: He is tired → He looks tired. Các động từ này đứng đúng chỗ của be nên không thêm be trước chúng.",
+            "«before» ở cuối cụm «feel nervous before», sau «nervous».",
+            "«before» đứng sau «nervous» theo trật tự «feel nervous before».",
+            "Đặt «feel» trước «nervous» trong cụm «feel nervous before»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2YJZ3ZEJF088YXYW884-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2YWTJ14CRSGBMX15EKN",
+          "tokens": [
+            "Does",
+            "the",
+            "restaurant",
+            "new",
+            "look",
+            "expensive?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "look new restaurant",
+            "new restaurant look",
+            "new look restaurant"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «new» trước «restaurant» trong cụm «new restaurant look». Look, sound, feel, seem nói chủ ngữ thế nào dựa trên điều ta nhìn, nghe hay cảm nhận. Sau chúng là một tính từ mô tả chủ ngữ, giống như sau be: He is tired → He looks tired. Các động từ này đứng đúng chỗ của be nên không thêm be trước chúng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + look / sound / feel / seem + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2YJZ3ZEJF088YXYW885",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Look, sound, feel, seem nói chủ ngữ thế nào dựa trên điều ta nhìn, nghe hay cảm nhận. Sau chúng là một tính từ mô tả chủ ngữ, giống như sau be: He is tired → He looks tired. Các động từ này đứng đúng chỗ của be nên không thêm be trước chúng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + look / sound / feel / seem + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2YM60R5VB6N6YMP41QN": [
+            {
+              "start": 2,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2Z4X5956Y5T8SC7BTC2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2Z4X5956Y5T8SC7BTC2-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2ZCQYPPK9XYANSZS5VJ",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "streets busy get",
+            "streets get busy",
+            "busy streets get",
+            "get streets busy"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«busy» đứng sau «get» theo trật tự «streets get busy».",
+            "Trong câu này dùng «streets get busy». Get và become cũng đi với tính từ mô tả chủ ngữ, nhưng nói về sự thay đổi: trước đó chưa như vậy, sau đó thì như vậy. Get dùng nhiều trong lời nói hằng ngày (get tired, get angry); become trang trọng hơn một chút. Muốn nói trở thành ai, làm nghề gì thì dùng become + danh từ.",
+            "«busy» ở cuối cụm «streets get busy», sau «get».",
+            "Đặt «streets» trước «get» trong cụm «streets get busy»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2Z4X5956Y5T8SC7BTC2-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2ZCQYPPK9XYANSZS5VK",
+          "blankStart": 13,
+          "blankEnd": 24,
+          "options": [
+            "a to become",
+            "to become a",
+            "become to a",
+            "to a become"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«a» ở cuối cụm «to become a», sau «become».",
+            "Trong câu này dùng «to become a». Get và become cũng đi với tính từ mô tả chủ ngữ, nhưng nói về sự thay đổi: trước đó chưa như vậy, sau đó thì như vậy. Get dùng nhiều trong lời nói hằng ngày (get tired, get angry); become trang trọng hơn một chút. Muốn nói trở thành ai, làm nghề gì thì dùng become + danh từ.",
+            "Đặt «to» trước «become» trong cụm «to become a».",
+            "«a» đứng sau «become» theo trật tự «to become a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2Z4X5956Y5T8SC7BTC2-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2ZEPFDQ3FD283J76X0R",
+          "tokens": [
+            "Did",
+            "get",
+            "you",
+            "lost",
+            "in",
+            "the",
+            "city?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you lost get",
+            "lost you get",
+            "you get lost"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «get» trong cụm «you get lost». Get và become cũng đi với tính từ mô tả chủ ngữ, nhưng nói về sự thay đổi: trước đó chưa như vậy, sau đó thì như vậy. Get dùng nhiều trong lời nói hằng ngày (get tired, get angry); become trang trọng hơn một chút. Muốn nói trở thành ai, làm nghề gì thì dùng become + danh từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + get / become + Adj · S + become + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2Z5WA895M5977E9HTG1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Get và become cũng đi với tính từ mô tả chủ ngữ, nhưng nói về sự thay đổi: trước đó chưa như vậy, sau đó thì như vậy. Get dùng nhiều trong lời nói hằng ngày (get tired, get angry); become trang trọng hơn một chút. Muốn nói trở thành ai, làm nghề gì thì dùng become + danh từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + get / become + Adj · S + become + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ2ZPW9J5RSDABGQVBZBF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2ZPW9J5RSDABGQVBZBF-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2ZQW1RBG73C2H4JNRZJ",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "meetings make me",
+            "me meetings make",
+            "meetings me make",
+            "make meetings me"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «meetings make me». Make + tân ngữ + tính từ dùng để nói một người hay một việc khiến ai, cái gì trở nên thế nào: The news made everyone happy. Thứ tự cố định: make, rồi tân ngữ, cuối cùng là tính từ. Tính từ mô tả tân ngữ, không mô tả chủ ngữ.",
+            "«me» ở cuối cụm «meetings make me», sau «make».",
+            "«me» đứng sau «make» theo trật tự «meetings make me».",
+            "Đặt «meetings» trước «make» trong cụm «meetings make me»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2ZPW9J5RSDABGQVBZBF-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2ZSS7NR74PW9KV3Z94K",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "windows the make",
+            "the windows make",
+            "windows make the",
+            "make windows the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «make» theo trật tự «windows make the».",
+            "«the» ở cuối cụm «windows make the», sau «make».",
+            "Trong câu này dùng «windows make the». Make + tân ngữ + tính từ dùng để nói một người hay một việc khiến ai, cái gì trở nên thế nào: The news made everyone happy. Thứ tự cố định: make, rồi tân ngữ, cuối cùng là tính từ. Tính từ mô tả tân ngữ, không mô tả chủ ngữ.",
+            "Đặt «windows» trước «make» trong cụm «windows make the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2ZPW9J5RSDABGQVBZBF-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2ZTAR8EYV7J49Y3866W",
+          "tokens": [
+            "Fresh",
+            "make",
+            "flowers",
+            "the",
+            "reception",
+            "area",
+            "beautiful."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "flowers the make",
+            "flowers make the",
+            "the flowers make"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «flowers» trước «make» trong cụm «flowers make the». Make + tân ngữ + tính từ dùng để nói một người hay một việc khiến ai, cái gì trở nên thế nào: The news made everyone happy. Thứ tự cố định: make, rồi tân ngữ, cuối cùng là tính từ. Tính từ mô tả tân ngữ, không mô tả chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + make + O + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2ZQW1RBG73C2H4JNRZJ",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Make + tân ngữ + tính từ dùng để nói một người hay một việc khiến ai, cái gì trở nên thế nào: The news made everyone happy. Thứ tự cố định: make, rồi tân ngữ, cuối cùng là tính từ. Tính từ mô tả tân ngữ, không mô tả chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + make + O + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2ZQW1RBG73C2H4JNRZJ": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2ZSS7NR74PW9KV3Z94K": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2ZTAR8EYV7J49Y3866W": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ308ET0XPW3K3P45EAS7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ308ET0XPW3K3P45EAS7-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ30970BHJ9CFSMRG82VN",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "colleagues call me",
+            "me colleagues call",
+            "call colleagues me",
+            "colleagues me call"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «colleagues call me». Call và name đi với tân ngữ rồi một danh từ, thường là cái tên, để nói người hay vật đó được gọi là gì: We call him Ben. Cái tên đứng ngay sau tân ngữ, không có từ nào chen vào giữa.",
+            "«me» ở cuối cụm «colleagues call me», sau «call».",
+            "Đặt «colleagues» trước «call» trong cụm «colleagues call me».",
+            "«me» đứng sau «call» theo trật tự «colleagues call me»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ308ET0XPW3K3P45EAS7-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ30B9GMX1Q27HME4G535",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "customers this call",
+            "this customers call",
+            "customers call this",
+            "call customers this"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«this» đứng sau «call» theo trật tự «customers call this».",
+            "«this» ở cuối cụm «customers call this», sau «call».",
+            "Trong câu này dùng «customers call this». Call và name đi với tân ngữ rồi một danh từ, thường là cái tên, để nói người hay vật đó được gọi là gì: We call him Ben. Cái tên đứng ngay sau tân ngữ, không có từ nào chen vào giữa.",
+            "Đặt «customers» trước «call» trong cụm «customers call this»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ308ET0XPW3K3P45EAS7-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ30CWA12FDDZFGHWKPVK",
+          "tokens": [
+            "Her",
+            "call",
+            "grandparents",
+            "her",
+            "Little",
+            "Mai."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "her grandparents call",
+            "grandparents her call",
+            "grandparents call her"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «grandparents» trước «call» trong cụm «grandparents call her». Call và name đi với tân ngữ rồi một danh từ, thường là cái tên, để nói người hay vật đó được gọi là gì: We call him Ben. Cái tên đứng ngay sau tân ngữ, không có từ nào chen vào giữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + call / name + O + N (tên)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ30970BHJ9CFSMRG82VN",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Call và name đi với tân ngữ rồi một danh từ, thường là cái tên, để nói người hay vật đó được gọi là gì: We call him Ben. Cái tên đứng ngay sau tân ngữ, không có từ nào chen vào giữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + call / name + O + N (tên)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ30970BHJ9CFSMRG82VN": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ30B9GMX1Q27HME4G535": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ30CWA12FDDZFGHWKPVK": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ30SBQDKCXHX5RKCE33W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ30SBQDKCXHX5RKCE33W-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ319HV5GSBNCH286174Z",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "very children look",
+            "children very look",
+            "look children very",
+            "children look very"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«very» ở cuối cụm «children look very», sau «look».",
+            "«very» đứng sau «look» theo trật tự «children look very».",
+            "Đặt «children» trước «look» trong cụm «children look very».",
+            "Trong câu này dùng «children look very». Trạng từ (thường tận cùng bằng -ly: slowly, happily, carefully) mô tả cách làm một hành động và đi với động từ hành động: He drives carefully. Sau look, sound, feel, seem, get, become thì từ đứng sau mô tả chủ ngữ chứ không mô tả hành động, nên phải là tính từ: She looks happy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ30SBQDKCXHX5RKCE33W-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ30TCTZ04TAX4XN4P0JA",
+          "blankStart": 4,
+          "blankEnd": 26,
+          "options": [
+            "sounded customer upset",
+            "customer sounded upset",
+            "customer upset sounded",
+            "upset customer sounded"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «customer» trước «sounded» trong cụm «customer sounded upset».",
+            "Trong câu này dùng «customer sounded upset». Trạng từ (thường tận cùng bằng -ly: slowly, happily, carefully) mô tả cách làm một hành động và đi với động từ hành động: He drives carefully. Sau look, sound, feel, seem, get, become thì từ đứng sau mô tả chủ ngữ chứ không mô tả hành động, nên phải là tính từ: She looks happy.",
+            "«upset» đứng sau «sounded» theo trật tự «customer sounded upset».",
+            "«upset» ở cuối cụm «customer sounded upset», sau «sounded»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ30SBQDKCXHX5RKCE33W-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ30WCSMVZBG5JK1VCWNP",
+          "tokens": [
+            "The",
+            "looks",
+            "hotel",
+            "beautiful",
+            "at",
+            "night."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "hotel looks beautiful",
+            "beautiful hotel looks",
+            "hotel beautiful looks"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «hotel» trước «looks» trong cụm «hotel looks beautiful». Trạng từ (thường tận cùng bằng -ly: slowly, happily, carefully) mô tả cách làm một hành động và đi với động từ hành động: He drives carefully. Sau look, sound, feel, seem, get, become thì từ đứng sau mô tả chủ ngữ chứ không mô tả hành động, nên phải là tính từ: She looks happy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "look / sound / feel / seem / get / become + Adj (không dùng Adv)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ30TCTZ04TAX4XN4P0JA",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trạng từ (thường tận cùng bằng -ly: slowly, happily, carefully) mô tả cách làm một hành động và đi với động từ hành động: He drives carefully. Sau look, sound, feel, seem, get, become thì từ đứng sau mô tả chủ ngữ chứ không mô tả hành động, nên phải là tính từ: She looks happy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc look / sound / feel / seem / get / become + Adj (không dùng Adv)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ30TCTZ04TAX4XN4P0JA": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ30WCSMVZBG5JK1VCWNP": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2YJZ3ZEJF088YXYW884",
+        "sourceKey": "mixed-01M9EYZ2YJZ3ZEJF088YXYW884-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2YJZ3ZEJF088YXYW884",
+        "sourceKey": "mixed-01M9EYZ2YJZ3ZEJF088YXYW884-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2Z4X5956Y5T8SC7BTC2",
+        "sourceKey": "mixed-01M9EYZ2Z4X5956Y5T8SC7BTC2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2Z4X5956Y5T8SC7BTC2",
+        "sourceKey": "mixed-01M9EYZ2Z4X5956Y5T8SC7BTC2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2ZPW9J5RSDABGQVBZBF",
+        "sourceKey": "mixed-01M9EYZ2ZPW9J5RSDABGQVBZBF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2ZPW9J5RSDABGQVBZBF",
+        "sourceKey": "mixed-01M9EYZ2ZPW9J5RSDABGQVBZBF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ308ET0XPW3K3P45EAS7",
+        "sourceKey": "mixed-01M9EYZ308ET0XPW3K3P45EAS7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ308ET0XPW3K3P45EAS7",
+        "sourceKey": "mixed-01M9EYZ308ET0XPW3K3P45EAS7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ30SBQDKCXHX5RKCE33W",
+        "sourceKey": "mixed-01M9EYZ30SBQDKCXHX5RKCE33W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ30SBQDKCXHX5RKCE33W",
+        "sourceKey": "mixed-01M9EYZ30SBQDKCXHX5RKCE33W-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

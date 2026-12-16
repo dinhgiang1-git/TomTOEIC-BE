@@ -1,0 +1,497 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-could-past-ability",
+  "lessonId": "01M9EYZ1CP5CB2Y158D107Y4Z7",
+  "sourceSha256": "7d4d516bfa599d0240df438a84e2dc57ce119cc812e747214bbd023e9472dc0b",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1CQ5CBKZKTBND0HPQC5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1CQ5CBKZKTBND0HPQC5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1CR6KQ52X4Q6EXJFJ5K",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "could grandmother sew",
+            "grandmother sew could",
+            "sew grandmother could",
+            "grandmother could sew"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «grandmother» trước «could» trong cụm «grandmother could sew».",
+            "«sew» đứng sau «could» theo trật tự «grandmother could sew».",
+            "«sew» ở cuối cụm «grandmother could sew», sau «could».",
+            "Trong câu này dùng «grandmother could sew». Could là dạng quá khứ của can, couldn't là quá khứ của can't. Dùng could, couldn't để nói về khả năng chung trong quá khứ: kỹ năng ai đó có, hay việc ai đó làm được, trong cả một quãng thời gian đã qua. Khả năng ở hiện tại thì vẫn dùng can, can't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1CQ5CBKZKTBND0HPQC5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1CT1MA2F2DQYWHK0WQE",
+          "blankStart": 21,
+          "blankEnd": 33,
+          "options": [
+            "we see could",
+            "see we could",
+            "we could see",
+            "could we see"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«see» đứng sau «could» theo trật tự «we could see».",
+            "«see» ở cuối cụm «we could see», sau «could».",
+            "Trong câu này dùng «we could see». Could là dạng quá khứ của can, couldn't là quá khứ của can't. Dùng could, couldn't để nói về khả năng chung trong quá khứ: kỹ năng ai đó có, hay việc ai đó làm được, trong cả một quãng thời gian đã qua. Khả năng ở hiện tại thì vẫn dùng can, can't.",
+            "Đặt «we» trước «could» trong cụm «we could see»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1CQ5CBKZKTBND0HPQC5-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1CVTZ4X7NCKHSTEHQE6",
+          "tokens": [
+            "When",
+            "I",
+            "was",
+            "young,",
+            "could",
+            "I",
+            "stay",
+            "up",
+            "all",
+            "night,",
+            "but",
+            "now",
+            "I",
+            "can't."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "I stay could",
+            "I could stay",
+            "stay I could"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «I» trước «could» trong cụm «I could stay». Could là dạng quá khứ của can, couldn't là quá khứ của can't. Dùng could, couldn't để nói về khả năng chung trong quá khứ: kỹ năng ai đó có, hay việc ai đó làm được, trong cả một quãng thời gian đã qua. Khả năng ở hiện tại thì vẫn dùng can, can't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "could / couldn't + V (ngày trước) ↔ can / can't + V (bây giờ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1CR6KQ52X4Q6EXJFJ5K",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Could là dạng quá khứ của can, couldn't là quá khứ của can't. Dùng could, couldn't để nói về khả năng chung trong quá khứ: kỹ năng ai đó có, hay việc ai đó làm được, trong cả một quãng thời gian đã qua. Khả năng ở hiện tại thì vẫn dùng can, can't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc could / couldn't + V (ngày trước) ↔ can / can't + V (bây giờ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1CR6KQ52X4Q6EXJFJ5K": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1CT1MA2F2DQYWHK0WQE": [
+            {
+              "start": 21,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1CVTZ4X7NCKHSTEHQE6": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1D8VGXWB12DKZXERYFK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1D8VGXWB12DKZXERYFK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1DCFEXYEKFRE8KEEP7S",
+          "blankStart": 25,
+          "blankEnd": 36,
+          "options": [
+            "I not could",
+            "not I could",
+            "could I not",
+            "I could not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«not» đứng sau «could» theo trật tự «I could not».",
+            "«not» ở cuối cụm «I could not», sau «could».",
+            "Đặt «I» trước «could» trong cụm «I could not».",
+            "Trong câu này dùng «I could not». Could tạo câu giống hệt can: giữ nguyên với mọi chủ ngữ và đi với động từ dạng gốc. Could đã mang nghĩa quá khứ nên động từ sau nó không chia quá khứ nữa: She could swim, không phải She could swam. Câu phủ định thêm not sau could, viết gọn là couldn't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1D8VGXWB12DKZXERYFK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1DCFEXYEKFRE8KEEP7T",
+          "blankStart": 29,
+          "blankEnd": 44,
+          "options": [
+            "staff could not",
+            "not staff could",
+            "could staff not",
+            "staff not could"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «staff could not». Could tạo câu giống hệt can: giữ nguyên với mọi chủ ngữ và đi với động từ dạng gốc. Could đã mang nghĩa quá khứ nên động từ sau nó không chia quá khứ nữa: She could swim, không phải She could swam. Câu phủ định thêm not sau could, viết gọn là couldn't.",
+            "«not» ở cuối cụm «staff could not», sau «could».",
+            "Đặt «staff» trước «could» trong cụm «staff could not».",
+            "«not» đứng sau «could» theo trật tự «staff could not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1D8VGXWB12DKZXERYFK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1DFETGRB928M42MEBZW",
+          "tokens": [
+            "My",
+            "old",
+            "could",
+            "phone",
+            "not",
+            "take",
+            "photos."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "phone not could",
+            "not phone could",
+            "phone could not"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «phone» trước «could» trong cụm «phone could not». Could tạo câu giống hệt can: giữ nguyên với mọi chủ ngữ và đi với động từ dạng gốc. Could đã mang nghĩa quá khứ nên động từ sau nó không chia quá khứ nữa: She could swim, không phải She could swam. Câu phủ định thêm not sau could, viết gọn là couldn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + could + V · S + couldn't / could not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1D93FRZW0WKK3B4S2SE",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Could tạo câu giống hệt can: giữ nguyên với mọi chủ ngữ và đi với động từ dạng gốc. Could đã mang nghĩa quá khứ nên động từ sau nó không chia quá khứ nữa: She could swim, không phải She could swam. Câu phủ định thêm not sau could, viết gọn là couldn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + could + V · S + couldn't / could not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1DCFEXYEKFRE8KEEP7S": [
+            {
+              "start": 25,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1DCFEXYEKFRE8KEEP7T": [
+            {
+              "start": 29,
+              "end": 44,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1DVQKMBG8HTXC482YV8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1DVQKMBG8HTXC482YV8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1DWABTPCQA6C0QKX28E",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "you a ride",
+            "a you ride",
+            "ride you a",
+            "you ride a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«a» đứng sau «ride» theo trật tự «you ride a».",
+            "«a» ở cuối cụm «you ride a», sau «ride».",
+            "Đặt «you» trước «ride» trong cụm «you ride a».",
+            "Trong câu này dùng «you ride a». Để hỏi ngày trước ai đó có làm được một việc không, đưa Could lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn nhắc lại could hoặc couldn't, không nhắc lại động từ chính: Yes, she could. / No, she couldn't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1DVQKMBG8HTXC482YV8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1DXZ8YBG7RY3MYMXCDK",
+          "blankStart": 6,
+          "blankEnd": 23,
+          "options": [
+            "father your speak",
+            "your speak father",
+            "your father speak",
+            "speak your father"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «your» trước «father» trong cụm «your father speak».",
+            "«speak» đứng sau «father» theo trật tự «your father speak».",
+            "Trong câu này dùng «your father speak». Để hỏi ngày trước ai đó có làm được một việc không, đưa Could lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn nhắc lại could hoặc couldn't, không nhắc lại động từ chính: Yes, she could. / No, she couldn't.",
+            "«speak» ở cuối cụm «your father speak», sau «father»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1DVQKMBG8HTXC482YV8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1DYRN0BR1KVHCQ5M9DQ",
+          "tokens": [
+            "Could",
+            "drive",
+            "Lisa",
+            "when",
+            "she",
+            "was",
+            "eighteen?",
+            "-",
+            "Yes,",
+            "she",
+            "could."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "Lisa when drive",
+            "Lisa drive when",
+            "when Lisa drive"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Lisa» trước «drive» trong cụm «Lisa drive when». Để hỏi ngày trước ai đó có làm được một việc không, đưa Could lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn nhắc lại could hoặc couldn't, không nhắc lại động từ chính: Yes, she could. / No, she couldn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Could + S + V? → Yes, S + could · No, S + couldn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1DWABTPCQA6C0QKX28E",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi ngày trước ai đó có làm được một việc không, đưa Could lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn nhắc lại could hoặc couldn't, không nhắc lại động từ chính: Yes, she could. / No, she couldn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Could + S + V? → Yes, S + could · No, S + couldn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1DWABTPCQA6C0QKX28E": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1DXZ8YBG7RY3MYMXCDK": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1DYRN0BR1KVHCQ5M9DQ": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1EG7PP7Z220PNEPEEDZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1EG7PP7Z220PNEPEEDZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1EH4DRMXE6829A0VJKC",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "could the hear",
+            "the could hear",
+            "could hear the",
+            "hear could the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «hear» theo trật tự «could hear the».",
+            "«the» ở cuối cụm «could hear the», sau «hear».",
+            "Trong câu này dùng «could hear the». Could nói khả năng chung trong một quãng thời gian. Khi kể một lần cụ thể đã làm được việc gì, câu khẳng định không dùng could mà dùng quá khứ đơn: I found my wallet yesterday. Ngoại lệ là các động từ giác quan và nhận thức như see, hear, smell, understand, remember: could dùng được cả cho một lần. Câu phủ định thì không bị giới hạn: couldn't dùng cho cả khả năng chung lẫn một lần không làm được.",
+            "Đặt «could» trước «hear» trong cụm «could hear the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1EG7PP7Z220PNEPEEDZ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1EP1N3SZF3P9N4VHBNS",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "we see could",
+            "we could see",
+            "see we could",
+            "could we see"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«see» đứng sau «could» theo trật tự «we could see».",
+            "Trong câu này dùng «we could see». Could nói khả năng chung trong một quãng thời gian. Khi kể một lần cụ thể đã làm được việc gì, câu khẳng định không dùng could mà dùng quá khứ đơn: I found my wallet yesterday. Ngoại lệ là các động từ giác quan và nhận thức như see, hear, smell, understand, remember: could dùng được cả cho một lần. Câu phủ định thì không bị giới hạn: couldn't dùng cho cả khả năng chung lẫn một lần không làm được.",
+            "«see» ở cuối cụm «we could see», sau «could».",
+            "Đặt «we» trước «could» trong cụm «we could see»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1EG7PP7Z220PNEPEEDZ-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1ETWREPSDK3F9G00D9B",
+          "tokens": [
+            "The",
+            "hall",
+            "was",
+            "quiet,",
+            "so",
+            "could",
+            "everyone",
+            "hear",
+            "the",
+            "speaker",
+            "clearly."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "hear everyone could",
+            "everyone hear could",
+            "everyone could hear"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «everyone» trước «could» trong cụm «everyone could hear». Could nói khả năng chung trong một quãng thời gian. Khi kể một lần cụ thể đã làm được việc gì, câu khẳng định không dùng could mà dùng quá khứ đơn: I found my wallet yesterday. Ngoại lệ là các động từ giác quan và nhận thức như see, hear, smell, understand, remember: could dùng được cả cho một lần. Câu phủ định thì không bị giới hạn: couldn't dùng cho cả khả năng chung lẫn một lần không làm được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "một lần làm được: V2 / V-ed · could see / hear · couldn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1EG7PP7Z220PNEPEEE0",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Could nói khả năng chung trong một quãng thời gian. Khi kể một lần cụ thể đã làm được việc gì, câu khẳng định không dùng could mà dùng quá khứ đơn: I found my wallet yesterday. Ngoại lệ là các động từ giác quan và nhận thức như see, hear, smell, understand, remember: could dùng được cả cho một lần. Câu phủ định thì không bị giới hạn: couldn't dùng cho cả khả năng chung lẫn một lần không làm được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc một lần làm được: V2 / V-ed · could see / hear · couldn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1EH4DRMXE6829A0VJKC": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1CQ5CBKZKTBND0HPQC5",
+        "sourceKey": "mixed-01M9EYZ1CQ5CBKZKTBND0HPQC5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1CQ5CBKZKTBND0HPQC5",
+        "sourceKey": "mixed-01M9EYZ1CQ5CBKZKTBND0HPQC5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1D8VGXWB12DKZXERYFK",
+        "sourceKey": "mixed-01M9EYZ1D8VGXWB12DKZXERYFK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1D8VGXWB12DKZXERYFK",
+        "sourceKey": "mixed-01M9EYZ1D8VGXWB12DKZXERYFK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1DVQKMBG8HTXC482YV8",
+        "sourceKey": "mixed-01M9EYZ1DVQKMBG8HTXC482YV8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1DVQKMBG8HTXC482YV8",
+        "sourceKey": "mixed-01M9EYZ1DVQKMBG8HTXC482YV8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1EG7PP7Z220PNEPEEDZ",
+        "sourceKey": "mixed-01M9EYZ1EG7PP7Z220PNEPEEDZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1EG7PP7Z220PNEPEEDZ",
+        "sourceKey": "mixed-01M9EYZ1EG7PP7Z220PNEPEEDZ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

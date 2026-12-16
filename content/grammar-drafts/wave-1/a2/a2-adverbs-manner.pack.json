@@ -1,0 +1,705 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-adverbs-manner",
+  "lessonId": "01M9EYZ0B5C0PF7AQ56GHZ0Z7M",
+  "sourceSha256": "ffc70a27e25f35aa8d3fce9d9d62d270564aa301d270160a8bc9401032687e6f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ0B7RW0B5N4K68FHMB8Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0B7RW0B5N4K68FHMB8Y-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0B7RW0B5N4K68FHMB8Z",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "fill the in",
+            "the fill in",
+            "in fill the",
+            "fill in the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «in» theo trật tự «fill in the».",
+            "«the» ở cuối cụm «fill in the», sau «in».",
+            "Đặt «fill» trước «in» trong cụm «fill in the».",
+            "Trong câu này dùng «fill in the». Phần lớn trạng từ cách thức được tạo bằng cách thêm -ly vào tính từ, không bỏ chữ nào: slow → slowly, careful → carefully, nice → nicely. Có ba trường hợp viết khác: phụ âm + y thì đổi y thành i rồi thêm -ly (easy → easily); phụ âm + le thì đổi e thành y (simple → simply); đuôi -ic thì thêm -ally (basic → basically)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0B7RW0B5N4K68FHMB8Y-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0B9SHW0KCZP6XZYY1RQ",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "solved the problem",
+            "the solved problem",
+            "solved problem the",
+            "problem solved the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «solved the problem». Phần lớn trạng từ cách thức được tạo bằng cách thêm -ly vào tính từ, không bỏ chữ nào: slow → slowly, careful → carefully, nice → nicely. Có ba trường hợp viết khác: phụ âm + y thì đổi y thành i rồi thêm -ly (easy → easily); phụ âm + le thì đổi e thành y (simple → simply); đuôi -ic thì thêm -ally (basic → basically).",
+            "Đặt «solved» trước «the» trong cụm «solved the problem».",
+            "«problem» đứng sau «the» theo trật tự «solved the problem».",
+            "«problem» ở cuối cụm «solved the problem», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0B7RW0B5N4K68FHMB8Y-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0BA74VEMKE6QNS3K81C",
+          "tokens": [
+            "She",
+            "gently",
+            "spoke",
+            "to",
+            "the",
+            "child."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "spoke to gently",
+            "spoke gently to",
+            "to spoke gently"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «spoke» trước «gently» trong cụm «spoke gently to». Phần lớn trạng từ cách thức được tạo bằng cách thêm -ly vào tính từ, không bỏ chữ nào: slow → slowly, careful → carefully, nice → nicely. Có ba trường hợp viết khác: phụ âm + y thì đổi y thành i rồi thêm -ly (easy → easily); phụ âm + le thì đổi e thành y (simple → simply); đuôi -ic thì thêm -ally (basic → basically)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj + -ly · -y → -ily · -le → -ly · -ic → -ically",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0B7RW0B5N4K68FHMB8Z",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần lớn trạng từ cách thức được tạo bằng cách thêm -ly vào tính từ, không bỏ chữ nào: slow → slowly, careful → carefully, nice → nicely. Có ba trường hợp viết khác: phụ âm + y thì đổi y thành i rồi thêm -ly (easy → easily); phụ âm + le thì đổi e thành y (simple → simply); đuôi -ic thì thêm -ally (basic → basically).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj + -ly · -y → -ily · -le → -ly · -ic → -ically."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0B7RW0B5N4K68FHMB8Z": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0B9SHW0KCZP6XZYY1RQ": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0BA74VEMKE6QNS3K81C": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0BXH8V8XXHPGETDXE9P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0BXH8V8XXHPGETDXE9P-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0C1T8FKGDJX4GJW3T60",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "arrived for early",
+            "arrived early for",
+            "early arrived for",
+            "for arrived early"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«for» đứng sau «early» theo trật tự «arrived early for».",
+            "Trong câu này dùng «arrived early for». Một số trạng từ cách thức không theo quy tắc thêm -ly và cần học thuộc. Trạng từ của good là well. Bốn từ fast, hard, late, early có dạng tính từ và trạng từ giống hệt nhau: a fast car - drive fast, hard work - work hard. Riêng bad vẫn theo quy tắc: badly.",
+            "Đặt «arrived» trước «early» trong cụm «arrived early for».",
+            "«for» ở cuối cụm «arrived early for», sau «early»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0BXH8V8XXHPGETDXE9P-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0C2P5JNAZVM12Y61VWX",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "in did well",
+            "did well in",
+            "did in well",
+            "well did in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» ở cuối cụm «did well in», sau «well».",
+            "Trong câu này dùng «did well in». Một số trạng từ cách thức không theo quy tắc thêm -ly và cần học thuộc. Trạng từ của good là well. Bốn từ fast, hard, late, early có dạng tính từ và trạng từ giống hệt nhau: a fast car - drive fast, hard work - work hard. Riêng bad vẫn theo quy tắc: badly.",
+            "«in» đứng sau «well» theo trật tự «did well in».",
+            "Đặt «did» trước «well» trong cụm «did well in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0BXH8V8XXHPGETDXE9P-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0C60K76MTKPG58QA52N",
+          "tokens": [
+            "She",
+            "came",
+            "late",
+            "home",
+            "last",
+            "night."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "home late last",
+            "last home late",
+            "home last late"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «home» trước «late» trong cụm «home late last». Một số trạng từ cách thức không theo quy tắc thêm -ly và cần học thuộc. Trạng từ của good là well. Bốn từ fast, hard, late, early có dạng tính từ và trạng từ giống hệt nhau: a fast car - drive fast, hard work - work hard. Riêng bad vẫn theo quy tắc: badly."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "good → well · fast / hard / late / early (giữ nguyên)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0BY9NG8VRZSQX0B758Z",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số trạng từ cách thức không theo quy tắc thêm -ly và cần học thuộc. Trạng từ của good là well. Bốn từ fast, hard, late, early có dạng tính từ và trạng từ giống hệt nhau: a fast car - drive fast, hard work - work hard. Riêng bad vẫn theo quy tắc: badly.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc good → well · fast / hard / late / early (giữ nguyên)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0C1T8FKGDJX4GJW3T60": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0C2P5JNAZVM12Y61VWX": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0CTWESY8B0GYW7J51BZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0CTWESY8B0GYW7J51BZ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0CW0T5AEX9M1DPAN1J7",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "very speaks Korean",
+            "speaks Korean very",
+            "Korean speaks very",
+            "speaks very Korean"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«very» ở cuối cụm «speaks Korean very», sau «Korean».",
+            "Trong câu này dùng «speaks Korean very». Trạng từ cách thức thường đứng ngay sau động từ. Nếu động từ có tân ngữ thì trạng từ đứng sau tân ngữ, không chen vào giữa động từ và tân ngữ: She speaks English well. Very đi liền trước trạng từ thành một cụm (very well, very slowly) và cả cụm cũng đứng sau tân ngữ.",
+            "Đặt «speaks» trước «Korean» trong cụm «speaks Korean very».",
+            "«very» đứng sau «Korean» theo trật tự «speaks Korean very»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0CTWESY8B0GYW7J51BZ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0CW0T5AEX9M1DPAN1J8",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "the check figures",
+            "check figures the",
+            "check the figures",
+            "figures check the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «check» trước «the» trong cụm «check the figures».",
+            "«figures» đứng sau «the» theo trật tự «check the figures».",
+            "Trong câu này dùng «check the figures». Trạng từ cách thức thường đứng ngay sau động từ. Nếu động từ có tân ngữ thì trạng từ đứng sau tân ngữ, không chen vào giữa động từ và tân ngữ: She speaks English well. Very đi liền trước trạng từ thành một cụm (very well, very slowly) và cả cụm cũng đứng sau tân ngữ.",
+            "«figures» ở cuối cụm «check the figures», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0CTWESY8B0GYW7J51BZ-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0CZXYFH4E01QE5CZ7JF",
+          "tokens": [
+            "She",
+            "patiently",
+            "waited",
+            "for",
+            "the",
+            "results."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "for waited patiently",
+            "waited patiently for",
+            "waited for patiently"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «waited» trước «patiently» trong cụm «waited patiently for». Trạng từ cách thức thường đứng ngay sau động từ. Nếu động từ có tân ngữ thì trạng từ đứng sau tân ngữ, không chen vào giữa động từ và tân ngữ: She speaks English well. Very đi liền trước trạng từ thành một cụm (very well, very slowly) và cả cụm cũng đứng sau tân ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + Adv · S + V + O + Adv",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0CV456H69KM0BFKHF15",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trạng từ cách thức thường đứng ngay sau động từ. Nếu động từ có tân ngữ thì trạng từ đứng sau tân ngữ, không chen vào giữa động từ và tân ngữ: She speaks English well. Very đi liền trước trạng từ thành một cụm (very well, very slowly) và cả cụm cũng đứng sau tân ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + Adv · S + V + O + Adv."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0CW0T5AEX9M1DPAN1J7": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0CW0T5AEX9M1DPAN1J8": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0CZXYFH4E01QE5CZ7JF": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0DR3WXD07GQR5GECPW9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0DR3WXD07GQR5GECPW9-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0DSTBGQM57HZ8P1KPA0",
+          "blankStart": 3,
+          "blankEnd": 12,
+          "options": [
+            "slow is a",
+            "is slow a",
+            "is a slow",
+            "a is slow"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«slow» ở cuối cụm «is a slow», sau «a».",
+            "«slow» đứng sau «a» theo trật tự «is a slow».",
+            "Trong câu này dùng «is a slow». Để chọn tính từ hay trạng từ, hãy xem từ đó bổ nghĩa cho cái gì. Tính từ nói về người hay vật nên đi với danh từ, thường đứng ngay trước danh từ: a quiet street. Trạng từ cách thức nói về cách làm một việc nên đi với động từ, đứng sau động từ hoặc sau tân ngữ: She closed the door quietly.",
+            "Đặt «is» trước «a» trong cụm «is a slow»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0DR3WXD07GQR5GECPW9-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0DV0J2VN7MK5T1D29PQ",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "had a quick",
+            "quick had a",
+            "a had quick",
+            "had quick a"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «had a quick». Để chọn tính từ hay trạng từ, hãy xem từ đó bổ nghĩa cho cái gì. Tính từ nói về người hay vật nên đi với danh từ, thường đứng ngay trước danh từ: a quiet street. Trạng từ cách thức nói về cách làm một việc nên đi với động từ, đứng sau động từ hoặc sau tân ngữ: She closed the door quietly.",
+            "«quick» ở cuối cụm «had a quick», sau «a».",
+            "Đặt «had» trước «a» trong cụm «had a quick».",
+            "«quick» đứng sau «a» theo trật tự «had a quick»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0DR3WXD07GQR5GECPW9-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0DWV8CDCXQKN0WTVGYQ",
+          "tokens": [
+            "We",
+            "the",
+            "finished",
+            "meeting",
+            "quickly."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "finished meeting the",
+            "finished the meeting",
+            "meeting finished the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «finished» trước «the» trong cụm «finished the meeting». Để chọn tính từ hay trạng từ, hãy xem từ đó bổ nghĩa cho cái gì. Tính từ nói về người hay vật nên đi với danh từ, thường đứng ngay trước danh từ: a quiet street. Trạng từ cách thức nói về cách làm một việc nên đi với động từ, đứng sau động từ hoặc sau tân ngữ: She closed the door quietly."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj + N · V + (O) + Adv",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0DSTBGQM57HZ8P1KPA0",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 12,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để chọn tính từ hay trạng từ, hãy xem từ đó bổ nghĩa cho cái gì. Tính từ nói về người hay vật nên đi với danh từ, thường đứng ngay trước danh từ: a quiet street. Trạng từ cách thức nói về cách làm một việc nên đi với động từ, đứng sau động từ hoặc sau tân ngữ: She closed the door quietly.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj + N · V + (O) + Adv."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0DSTBGQM57HZ8P1KPA0": [
+            {
+              "start": 3,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0DV0J2VN7MK5T1D29PQ": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0DWV8CDCXQKN0WTVGYQ": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0EHA6GTBZ1SV8ZY7N30",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0EHA6GTBZ1SV8ZY7N30-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ0EM6GVNJJ740N4YDKW4",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "are streets busy",
+            "streets busy are",
+            "streets are busy",
+            "busy streets are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «streets» trước «are» trong cụm «streets are busy».",
+            "«busy» đứng sau «are» theo trật tự «streets are busy».",
+            "Trong câu này dùng «streets are busy». Be (am, is, are, was, were) không diễn tả hành động mà chỉ nối chủ ngữ với phần mô tả chủ ngữ. Vì vậy khi phần sau be cho biết chủ ngữ thế nào, ta dùng tính từ: She is careful. Nhưng nếu sau be là động từ thêm -ing (thì tiếp diễn) thì đó là hành động, và từ tả cách làm vẫn là trạng từ: She is driving carefully.",
+            "«busy» ở cuối cụm «streets are busy», sau «are»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0EHA6GTBZ1SV8ZY7N30-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ0ENTAAWAKKG11G22QK7",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "baby sleeping is",
+            "sleeping baby is",
+            "baby is sleeping",
+            "is baby sleeping"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«sleeping» đứng sau «is» theo trật tự «baby is sleeping».",
+            "«sleeping» ở cuối cụm «baby is sleeping», sau «is».",
+            "Trong câu này dùng «baby is sleeping». Be (am, is, are, was, were) không diễn tả hành động mà chỉ nối chủ ngữ với phần mô tả chủ ngữ. Vì vậy khi phần sau be cho biết chủ ngữ thế nào, ta dùng tính từ: She is careful. Nhưng nếu sau be là động từ thêm -ing (thì tiếp diễn) thì đó là hành động, và từ tả cách làm vẫn là trạng từ: She is driving carefully.",
+            "Đặt «baby» trước «is» trong cụm «baby is sleeping»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0EHA6GTBZ1SV8ZY7N30-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ0EPBVBZD4S39KG42QWC",
+          "tokens": [
+            "He",
+            "speaking",
+            "is",
+            "slowly",
+            "because",
+            "the",
+            "line",
+            "is",
+            "bad."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is speaking slowly",
+            "slowly is speaking",
+            "is slowly speaking"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «speaking» trong cụm «is speaking slowly». Be (am, is, are, was, were) không diễn tả hành động mà chỉ nối chủ ngữ với phần mô tả chủ ngữ. Vì vậy khi phần sau be cho biết chủ ngữ thế nào, ta dùng tính từ: She is careful. Nhưng nếu sau be là động từ thêm -ing (thì tiếp diễn) thì đó là hành động, và từ tả cách làm vẫn là trạng từ: She is driving carefully."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + Adj · S + be + V-ing + Adv",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0EHA6GTBZ1SV8ZY7N31",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Be (am, is, are, was, were) không diễn tả hành động mà chỉ nối chủ ngữ với phần mô tả chủ ngữ. Vì vậy khi phần sau be cho biết chủ ngữ thế nào, ta dùng tính từ: She is careful. Nhưng nếu sau be là động từ thêm -ing (thì tiếp diễn) thì đó là hành động, và từ tả cách làm vẫn là trạng từ: She is driving carefully.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + Adj · S + be + V-ing + Adv."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0EM6GVNJJ740N4YDKW4": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0ENTAAWAKKG11G22QK7": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0EPBVBZD4S39KG42QWC": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0F8XTFCYEBREENPJV6E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0F8XTFCYEBREENPJV6E-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0FM4NMB5DYZMTHCP4RK",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "behaved well at",
+            "well behaved at",
+            "at behaved well",
+            "behaved at well"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «behaved well at». Good là tính từ: đứng trước danh từ hoặc sau be, nghĩa là tốt, giỏi, ngon (a good cook, The food is good). Well là trạng từ của good: đứng sau động từ chỉ hành động hoặc sau tân ngữ (She cooks well). Ngoài ra well còn là tính từ nghĩa là khoẻ, không ốm, đứng sau be: I'm not well today.",
+            "Đặt «behaved» trước «well» trong cụm «behaved well at».",
+            "«at» ở cuối cụm «behaved well at», sau «well».",
+            "«at» đứng sau «well» theo trật tự «behaved well at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0F8XTFCYEBREENPJV6E-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0FR2ZF6VJQ35JZX4842",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "a time good",
+            "time a good",
+            "a good time",
+            "good a time"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«time» đứng sau «good» theo trật tự «a good time».",
+            "«time» ở cuối cụm «a good time», sau «good».",
+            "Trong câu này dùng «a good time». Good là tính từ: đứng trước danh từ hoặc sau be, nghĩa là tốt, giỏi, ngon (a good cook, The food is good). Well là trạng từ của good: đứng sau động từ chỉ hành động hoặc sau tân ngữ (She cooks well). Ngoài ra well còn là tính từ nghĩa là khoẻ, không ốm, đứng sau be: I'm not well today.",
+            "Đặt «a» trước «good» trong cụm «a good time»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0F8XTFCYEBREENPJV6E-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0FT2QVGW4ZKNA2063YG",
+          "tokens": [
+            "I",
+            "well",
+            "slept",
+            "last",
+            "night."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "slept last well",
+            "last slept well",
+            "slept well last"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «slept» trước «well» trong cụm «slept well last». Good là tính từ: đứng trước danh từ hoặc sau be, nghĩa là tốt, giỏi, ngon (a good cook, The food is good). Well là trạng từ của good: đứng sau động từ chỉ hành động hoặc sau tân ngữ (She cooks well). Ngoài ra well còn là tính từ nghĩa là khoẻ, không ốm, đứng sau be: I'm not well today."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "good + N / be + good · V + (O) + well · be + well (khoẻ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0FAHQ49WYP8W5B0FVZD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Good là tính từ: đứng trước danh từ hoặc sau be, nghĩa là tốt, giỏi, ngon (a good cook, The food is good). Well là trạng từ của good: đứng sau động từ chỉ hành động hoặc sau tân ngữ (She cooks well). Ngoài ra well còn là tính từ nghĩa là khoẻ, không ốm, đứng sau be: I'm not well today.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc good + N / be + good · V + (O) + well · be + well (khoẻ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ0B7RW0B5N4K68FHMB8Y",
+        "sourceKey": "mixed-01M9EYZ0B7RW0B5N4K68FHMB8Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0B7RW0B5N4K68FHMB8Y",
+        "sourceKey": "mixed-01M9EYZ0B7RW0B5N4K68FHMB8Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0BXH8V8XXHPGETDXE9P",
+        "sourceKey": "mixed-01M9EYZ0BXH8V8XXHPGETDXE9P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0BXH8V8XXHPGETDXE9P",
+        "sourceKey": "mixed-01M9EYZ0BXH8V8XXHPGETDXE9P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0CTWESY8B0GYW7J51BZ",
+        "sourceKey": "mixed-01M9EYZ0CTWESY8B0GYW7J51BZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0CTWESY8B0GYW7J51BZ",
+        "sourceKey": "mixed-01M9EYZ0CTWESY8B0GYW7J51BZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0DR3WXD07GQR5GECPW9",
+        "sourceKey": "mixed-01M9EYZ0DR3WXD07GQR5GECPW9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0DR3WXD07GQR5GECPW9",
+        "sourceKey": "mixed-01M9EYZ0DR3WXD07GQR5GECPW9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0EHA6GTBZ1SV8ZY7N30",
+        "sourceKey": "mixed-01M9EYZ0EHA6GTBZ1SV8ZY7N30-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0EHA6GTBZ1SV8ZY7N30",
+        "sourceKey": "mixed-01M9EYZ0EHA6GTBZ1SV8ZY7N30-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0F8XTFCYEBREENPJV6E",
+        "sourceKey": "mixed-01M9EYZ0F8XTFCYEBREENPJV6E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0F8XTFCYEBREENPJV6E",
+        "sourceKey": "mixed-01M9EYZ0F8XTFCYEBREENPJV6E-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

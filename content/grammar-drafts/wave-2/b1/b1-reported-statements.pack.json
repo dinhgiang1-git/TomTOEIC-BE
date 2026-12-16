@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-reported-statements",
+  "lessonId": "01M9M3J7BRY8X7X765X43PZ92G",
+  "sourceSha256": "0f3e7b8e5726b4f62e16ab7972cb28c38dd5627adafc4152232dcc1b0e39ce40",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7BXS6KAGD55WG0PNG1F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7BXS6KAGD55WG0PNG1F-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7BXS6KAGD55WG0PNG1G",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "that said she",
+            "said she that",
+            "she said that",
+            "said that she"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «said» trước «that» trong cụm «said that she».",
+            "«she» đứng sau «that» theo trật tự «said that she».",
+            "«she» ở cuối cụm «said that she», sau «that».",
+            "Trong câu này dùng «said that she». Khi kể lại điều người khác đã nói mà không trích nguyên văn, ta dùng câu tường thuật: người nói + said hoặc told + lời được kể. Lời được kể là một mệnh đề đầy đủ, có chủ ngữ và động từ riêng, đứng sau that. That có thể bỏ. Said đi thẳng tới lời được kể: Lan said that she was busy. Told thì phải có người nghe đứng ngay sau: Lan told me she was busy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7BXS6KAGD55WG0PNG1F-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7BXS6KAGD55WG0PNG1M",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "said me to",
+            "said to me",
+            "to said me",
+            "me said to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«me» đứng sau «to» theo trật tự «said to me».",
+            "Trong câu này dùng «said to me». Khi kể lại điều người khác đã nói mà không trích nguyên văn, ta dùng câu tường thuật: người nói + said hoặc told + lời được kể. Lời được kể là một mệnh đề đầy đủ, có chủ ngữ và động từ riêng, đứng sau that. That có thể bỏ. Said đi thẳng tới lời được kể: Lan said that she was busy. Told thì phải có người nghe đứng ngay sau: Lan told me she was busy.",
+            "Đặt «said» trước «to» trong cụm «said to me».",
+            "«me» ở cuối cụm «said to me», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7BXS6KAGD55WG0PNG1F-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J7BXS6KAGD55WG0PNG1P",
+          "tokens": [
+            "Peter",
+            "that",
+            "said",
+            "he",
+            "was",
+            "hungry."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "said that he",
+            "he said that",
+            "said he that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «said» trước «that» trong cụm «said that he». Khi kể lại điều người khác đã nói mà không trích nguyên văn, ta dùng câu tường thuật: người nói + said hoặc told + lời được kể. Lời được kể là một mệnh đề đầy đủ, có chủ ngữ và động từ riêng, đứng sau that. That có thể bỏ. Said đi thẳng tới lời được kể: Lan said that she was busy. Told thì phải có người nghe đứng ngay sau: Lan told me she was busy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + said (that) + S + V · S + told + O + (that) + S + V · S + said to + O + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7BXS6KAGD55WG0PNG1G",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại điều người khác đã nói mà không trích nguyên văn, ta dùng câu tường thuật: người nói + said hoặc told + lời được kể. Lời được kể là một mệnh đề đầy đủ, có chủ ngữ và động từ riêng, đứng sau that. That có thể bỏ. Said đi thẳng tới lời được kể: Lan said that she was busy. Told thì phải có người nghe đứng ngay sau: Lan told me she was busy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + said (that) + S + V · S + told + O + (that) + S + V · S + said to + O + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7BXS6KAGD55WG0PNG1G": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7BXS6KAGD55WG0PNG1M": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7C3K1YA9VBV9NTCHBN6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7C3K1YA9VBV9NTCHBN6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7C3K1YA9VBV9NTCHBN7",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "on she was",
+            "was she on",
+            "she on was",
+            "she was on"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«on» ở cuối cụm «she was on», sau «was».",
+            "Đặt «she» trước «was» trong cụm «she was on».",
+            "«on» đứng sau «was» theo trật tự «she was on».",
+            "Trong câu này dùng «she was on». Khi động từ tường thuật ở quá khứ (said, told), động từ trong lời được kể thường lùi về quá khứ một bậc, gọi là lùi thì. Hiện tại đơn thành quá khứ đơn, hiện tại tiếp diễn thành quá khứ tiếp diễn, don't và doesn't thành didn't. Ví dụ Minh nói I work from home on Fridays, ta kể lại: Minh said he worked from home on Fridays."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7C3K1YA9VBV9NTCHBN6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7C8RJCCS5VJR513YW7R",
+          "blankStart": 16,
+          "blankEnd": 31,
+          "options": [
+            "they happy were",
+            "happy they were",
+            "they were happy",
+            "were they happy"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«happy» đứng sau «were» theo trật tự «they were happy».",
+            "«happy» ở cuối cụm «they were happy», sau «were».",
+            "Trong câu này dùng «they were happy». Khi động từ tường thuật ở quá khứ (said, told), động từ trong lời được kể thường lùi về quá khứ một bậc, gọi là lùi thì. Hiện tại đơn thành quá khứ đơn, hiện tại tiếp diễn thành quá khứ tiếp diễn, don't và doesn't thành didn't. Ví dụ Minh nói I work from home on Fridays, ta kể lại: Minh said he worked from home on Fridays.",
+            "Đặt «they» trước «were» trong cụm «they were happy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7C3K1YA9VBV9NTCHBN6-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7C8RJCCS5VJR513YW7V",
+          "tokens": [
+            "My",
+            "boss",
+            "said",
+            "was",
+            "he",
+            "waiting",
+            "for",
+            "an",
+            "important",
+            "call."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "waiting he was",
+            "he waiting was",
+            "he was waiting"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «he» trước «was» trong cụm «he was waiting». Khi động từ tường thuật ở quá khứ (said, told), động từ trong lời được kể thường lùi về quá khứ một bậc, gọi là lùi thì. Hiện tại đơn thành quá khứ đơn, hiện tại tiếp diễn thành quá khứ tiếp diễn, don't và doesn't thành didn't. Ví dụ Minh nói I work from home on Fridays, ta kể lại: Minh said he worked from home on Fridays."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "am/is/are → was/were · V(s) → V2 · don't/doesn't → didn't + V · is V-ing → was V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7C3K1YA9VBV9NTCHBN7",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi động từ tường thuật ở quá khứ (said, told), động từ trong lời được kể thường lùi về quá khứ một bậc, gọi là lùi thì. Hiện tại đơn thành quá khứ đơn, hiện tại tiếp diễn thành quá khứ tiếp diễn, don't và doesn't thành didn't. Ví dụ Minh nói I work from home on Fridays, ta kể lại: Minh said he worked from home on Fridays.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc am/is/are → was/were · V(s) → V2 · don't/doesn't → didn't + V · is V-ing → was V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7C3K1YA9VBV9NTCHBN7": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7C8RJCCS5VJR513YW7R": [
+            {
+              "start": 16,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7C8RJCCS5VJR513YW7V": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7CDW7D8MKG97F40Z06Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7CDW7D8MKG97F40Z06Y-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7CDW7D8MKG97F40Z071",
+          "blankStart": 17,
+          "blankEnd": 26,
+          "options": [
+            "to we had",
+            "we to had",
+            "had we to",
+            "we had to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «we had to», sau «had».",
+            "«to» đứng sau «had» theo trật tự «we had to».",
+            "Đặt «we» trước «had» trong cụm «we had to».",
+            "Trong câu này dùng «we had to». Lùi thì cũng áp dụng cho will, can, must và hiện tại hoàn thành: will thành would, can thành could, must (việc phải làm) thành had to, has hoặc have + V3 thành had + V3. Khi nhiều động từ đứng liền nhau thì chỉ động từ đầu tiên đổi. Ví dụ Jack nói I'll call you back, ta kể: Jack said he would call me back."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7CDW7D8MKG97F40Z06Y-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7CQX6KXB178XZ9AKX5A",
+          "blankStart": 15,
+          "blankEnd": 23,
+          "options": [
+            "I to had",
+            "I had to",
+            "to I had",
+            "had I to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «had» theo trật tự «I had to».",
+            "Trong câu này dùng «I had to». Lùi thì cũng áp dụng cho will, can, must và hiện tại hoàn thành: will thành would, can thành could, must (việc phải làm) thành had to, has hoặc have + V3 thành had + V3. Khi nhiều động từ đứng liền nhau thì chỉ động từ đầu tiên đổi. Ví dụ Jack nói I'll call you back, ta kể: Jack said he would call me back.",
+            "«to» ở cuối cụm «I had to», sau «had».",
+            "Đặt «I» trước «had» trong cụm «I had to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7CDW7D8MKG97F40Z06Y-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7CRAPP4YH3VNAW1MPTW",
+          "tokens": [
+            "The",
+            "airline",
+            "said",
+            "had",
+            "passengers",
+            "to",
+            "arrive",
+            "two",
+            "hours",
+            "early."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "passengers had to",
+            "passengers to had",
+            "to passengers had"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «passengers» trước «had» trong cụm «passengers had to». Lùi thì cũng áp dụng cho will, can, must và hiện tại hoàn thành: will thành would, can thành could, must (việc phải làm) thành had to, has hoặc have + V3 thành had + V3. Khi nhiều động từ đứng liền nhau thì chỉ động từ đầu tiên đổi. Ví dụ Jack nói I'll call you back, ta kể: Jack said he would call me back."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "will → would · can → could · must → had to · has/have + V3 → had + V3 · could/would/should/might giữ nguyên",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7CDW7D8MKG97F40Z06Z",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Lùi thì cũng áp dụng cho will, can, must và hiện tại hoàn thành: will thành would, can thành could, must (việc phải làm) thành had to, has hoặc have + V3 thành had + V3. Khi nhiều động từ đứng liền nhau thì chỉ động từ đầu tiên đổi. Ví dụ Jack nói I'll call you back, ta kể: Jack said he would call me back.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc will → would · can → could · must → had to · has/have + V3 → had + V3 · could/would/should/might giữ nguyên."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7CDW7D8MKG97F40Z071": [
+            {
+              "start": 17,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7CRAPP4YH3VNAW1MPV4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7CRAPP4YH3VNAW1MPV4-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J7CRAPP4YH3VNAW1MPV6",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "told she me",
+            "she told me",
+            "told me she",
+            "me told she"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«she» đứng sau «me» theo trật tự «told me she».",
+            "«she» ở cuối cụm «told me she», sau «me».",
+            "Trong câu này dùng «told me she». Khi kể lại, bạn nói từ phía mình, nên từ chỉ người, chỉ lúc, chỉ nơi trong lời gốc phải đổi cho hợp. Với đại từ, xem từ đó chỉ ai rồi gọi người ấy theo cách bạn gọi lúc kể. Hôm thứ Hai Linda nói với bạn I'll bring you my laptop tomorrow, thì sau đó bạn kể: Linda told me she would bring me her laptop the next day.",
+            "Đặt «told» trước «me» trong cụm «told me she»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7CRAPP4YH3VNAW1MPV4-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J7CRAPP4YH3VNAW1MPV8",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "he told us",
+            "told he us",
+            "told us he",
+            "us told he"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«he» ở cuối cụm «told us he», sau «us».",
+            "«he» đứng sau «us» theo trật tự «told us he».",
+            "Trong câu này dùng «told us he». Khi kể lại, bạn nói từ phía mình, nên từ chỉ người, chỉ lúc, chỉ nơi trong lời gốc phải đổi cho hợp. Với đại từ, xem từ đó chỉ ai rồi gọi người ấy theo cách bạn gọi lúc kể. Hôm thứ Hai Linda nói với bạn I'll bring you my laptop tomorrow, thì sau đó bạn kể: Linda told me she would bring me her laptop the next day.",
+            "Đặt «told» trước «us» trong cụm «told us he»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7CRAPP4YH3VNAW1MPV4-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J7D2GNYAGZ5FD6V1QJHY",
+          "tokens": [
+            "Paul",
+            "me",
+            "told",
+            "he",
+            "would",
+            "meet",
+            "me",
+            "at",
+            "the",
+            "station",
+            "the",
+            "next",
+            "day."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "he told me",
+            "told he me",
+            "told me he"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «told» trước «me» trong cụm «told me he». Khi kể lại, bạn nói từ phía mình, nên từ chỉ người, chỉ lúc, chỉ nơi trong lời gốc phải đổi cho hợp. Với đại từ, xem từ đó chỉ ai rồi gọi người ấy theo cách bạn gọi lúc kể. Hôm thứ Hai Linda nói với bạn I'll bring you my laptop tomorrow, thì sau đó bạn kể: Linda told me she would bring me her laptop the next day."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I/my → he/his, she/her · you → me/us · today → that day · tomorrow → the next day · now → then · here → there",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7CRAPP4YH3VNAW1MPV5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể lại, bạn nói từ phía mình, nên từ chỉ người, chỉ lúc, chỉ nơi trong lời gốc phải đổi cho hợp. Với đại từ, xem từ đó chỉ ai rồi gọi người ấy theo cách bạn gọi lúc kể. Hôm thứ Hai Linda nói với bạn I'll bring you my laptop tomorrow, thì sau đó bạn kể: Linda told me she would bring me her laptop the next day.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I/my → he/his, she/her · you → me/us · today → that day · tomorrow → the next day · now → then · here → there."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7CRAPP4YH3VNAW1MPV6": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7CRAPP4YH3VNAW1MPV8": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7D8EJRS2SXKXAXNK2HC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7D8EJRS2SXKXAXNK2HC-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7D8EJRS2SXKXAXNK2HE",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "email the says",
+            "email says the",
+            "says email the",
+            "the email says"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «says» theo trật tự «email says the».",
+            "Trong câu này dùng «email says the». Không phải lúc nào cũng lùi thì. Khi động từ tường thuật ở hiện tại (says), thường dùng để chuyển lời vừa nghe hay tin nhắn vừa đọc, thì của lời gốc giữ nguyên: Anna says she is stuck in traffic. Sau said, nếu điều được kể vẫn còn đúng lúc bạn kể thì giữ thì hay lùi thì đều được: He said the shop opens at nine.",
+            "Đặt «email» trước «says» trong cụm «email says the».",
+            "«the» ở cuối cụm «email says the», sau «says»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7D8EJRS2SXKXAXNK2HC-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7D8EJRS2SXKXAXNK2HF",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "doctor says I",
+            "I doctor says",
+            "doctor I says",
+            "says doctor I"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «doctor says I». Không phải lúc nào cũng lùi thì. Khi động từ tường thuật ở hiện tại (says), thường dùng để chuyển lời vừa nghe hay tin nhắn vừa đọc, thì của lời gốc giữ nguyên: Anna says she is stuck in traffic. Sau said, nếu điều được kể vẫn còn đúng lúc bạn kể thì giữ thì hay lùi thì đều được: He said the shop opens at nine.",
+            "«I» ở cuối cụm «doctor says I», sau «says».",
+            "«I» đứng sau «says» theo trật tự «doctor says I».",
+            "Đặt «doctor» trước «says» trong cụm «doctor says I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7D8EJRS2SXKXAXNK2HC-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7DB84DQ7YXZG8SAG4ZC",
+          "tokens": [
+            "The",
+            "said",
+            "guide",
+            "the",
+            "museum",
+            "closes",
+            "at",
+            "five."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "guide the said",
+            "the guide said",
+            "guide said the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «guide» trước «said» trong cụm «guide said the». Không phải lúc nào cũng lùi thì. Khi động từ tường thuật ở hiện tại (says), thường dùng để chuyển lời vừa nghe hay tin nhắn vừa đọc, thì của lời gốc giữ nguyên: Anna says she is stuck in traffic. Sau said, nếu điều được kể vẫn còn đúng lúc bạn kể thì giữ thì hay lùi thì đều được: He said the shop opens at nine."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + says (that) + S + V (giữ thì) · S + said (that) + S + V hiện tại (điều vẫn còn đúng)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7D8EJRS2SXKXAXNK2HD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Không phải lúc nào cũng lùi thì. Khi động từ tường thuật ở hiện tại (says), thường dùng để chuyển lời vừa nghe hay tin nhắn vừa đọc, thì của lời gốc giữ nguyên: Anna says she is stuck in traffic. Sau said, nếu điều được kể vẫn còn đúng lúc bạn kể thì giữ thì hay lùi thì đều được: He said the shop opens at nine.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + says (that) + S + V (giữ thì) · S + said (that) + S + V hiện tại (điều vẫn còn đúng)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7D8EJRS2SXKXAXNK2HE": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7D8EJRS2SXKXAXNK2HF": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7DB84DQ7YXZG8SAG4ZC": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7DNX7WZ64DPQYKE47BH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7DNX7WZ64DPQYKE47BH-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7DNX7WZ64DPQYKE47BJ",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "manager to say",
+            "to manager say",
+            "say manager to",
+            "manager say to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «say» theo trật tự «manager say to».",
+            "«to» ở cuối cụm «manager say to», sau «say».",
+            "Đặt «manager» trước «say» trong cụm «manager say to».",
+            "Trong câu này dùng «manager say to». Say và tell đều có nghĩa là nói, nhưng khác nhau ở chỗ đặt người nghe. Người nghe là người được nói cho biết, như me, Lan, the client. Tell nghĩa là cho ai biết, nên người nghe đứng ngay sau tell và không có to: Tell me your name. Say là nói ra lời, người nghe chỉ là phần thêm, nên phải có to đứng trước người nghe: What did she say to you?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7DNX7WZ64DPQYKE47BH-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J7DRS74W9EHZ3RBDS6T6",
+          "blankStart": 13,
+          "blankEnd": 25,
+          "options": [
+            "to going say",
+            "say going to",
+            "going say to",
+            "going to say"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «going» trước «to» trong cụm «going to say».",
+            "«say» ở cuối cụm «going to say», sau «to».",
+            "«say» đứng sau «to» theo trật tự «going to say».",
+            "Trong câu này dùng «going to say». Say và tell đều có nghĩa là nói, nhưng khác nhau ở chỗ đặt người nghe. Người nghe là người được nói cho biết, như me, Lan, the client. Tell nghĩa là cho ai biết, nên người nghe đứng ngay sau tell và không có to: Tell me your name. Say là nói ra lời, người nghe chỉ là phần thêm, nên phải có to đứng trước người nghe: What did she say to you?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7DNX7WZ64DPQYKE47BH-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J7DRS74W9EHZ3RBDS6TD",
+          "tokens": [
+            "What",
+            "did",
+            "say",
+            "you",
+            "to",
+            "the",
+            "doctor?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "you say to",
+            "you to say",
+            "to you say"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «say» trong cụm «you say to». Say và tell đều có nghĩa là nói, nhưng khác nhau ở chỗ đặt người nghe. Người nghe là người được nói cho biết, như me, Lan, the client. Tell nghĩa là cho ai biết, nên người nghe đứng ngay sau tell và không có to: Tell me your name. Say là nói ra lời, người nghe chỉ là phần thêm, nên phải có to đứng trước người nghe: What did she say to you?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "say (+ O) + to + người nghe ↔ tell + người nghe (+ O)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7DNX7WZ64DPQYKE47BJ",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Say và tell đều có nghĩa là nói, nhưng khác nhau ở chỗ đặt người nghe. Người nghe là người được nói cho biết, như me, Lan, the client. Tell nghĩa là cho ai biết, nên người nghe đứng ngay sau tell và không có to: Tell me your name. Say là nói ra lời, người nghe chỉ là phần thêm, nên phải có to đứng trước người nghe: What did she say to you?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc say (+ O) + to + người nghe ↔ tell + người nghe (+ O)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7DNX7WZ64DPQYKE47BJ": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7DZAXFE12XD1BKQ97KN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7DZAXFE12XD1BKQ97KN-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7DZAXFE12XD1BKQ97KP",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "the said that",
+            "said that the",
+            "said the that",
+            "that said the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «said that the», sau «that».",
+            "Trong câu này dùng «said that the». Khi kể lại lời ai đó mà không nhắc tới người nghe, ta dùng said rồi đến that và lời được kể. Như đã học ở câu tường thuật, động từ trong lời kể thường lùi một thì: is → was, will → would, has → had. Ví dụ: The driver said he was stuck in traffic. Chữ that có thể bỏ, nhất là khi nói.",
+            "«the» đứng sau «that» theo trật tự «said that the».",
+            "Đặt «said» trước «that» trong cụm «said that the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7DZAXFE12XD1BKQ97KN-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7DZAXFE12XD1BKQ97KR",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "boss said that",
+            "that boss said",
+            "boss that said",
+            "said boss that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «boss said that». Khi kể lại lời ai đó mà không nhắc tới người nghe, ta dùng said rồi đến that và lời được kể. Như đã học ở câu tường thuật, động từ trong lời kể thường lùi một thì: is → was, will → would, has → had. Ví dụ: The driver said he was stuck in traffic. Chữ that có thể bỏ, nhất là khi nói.",
+            "«that» ở cuối cụm «boss said that», sau «said».",
+            "«that» đứng sau «said» theo trật tự «boss said that».",
+            "Đặt «boss» trước «said» trong cụm «boss said that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7DZAXFE12XD1BKQ97KN-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7DZAXFE12XD1BKQ97KW",
+          "tokens": [
+            "The",
+            "said",
+            "receptionist",
+            "that",
+            "the",
+            "room",
+            "wasn't",
+            "ready",
+            "yet."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "receptionist that said",
+            "receptionist said that",
+            "that receptionist said"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «receptionist» trước «said» trong cụm «receptionist said that». Khi kể lại lời ai đó mà không nhắc tới người nghe, ta dùng said rồi đến that và lời được kể. Như đã học ở câu tường thuật, động từ trong lời kể thường lùi một thì: is → was, will → would, has → had. Ví dụ: The driver said he was stuck in traffic. Chữ that có thể bỏ, nhất là khi nói."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + said (that) + S + V (lùi thì)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7DZAXFE12XD1BKQ97KP",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại lời ai đó mà không nhắc tới người nghe, ta dùng said rồi đến that và lời được kể. Như đã học ở câu tường thuật, động từ trong lời kể thường lùi một thì: is → was, will → would, has → had. Ví dụ: The driver said he was stuck in traffic. Chữ that có thể bỏ, nhất là khi nói.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + said (that) + S + V (lùi thì)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7DZAXFE12XD1BKQ97KP": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7DZAXFE12XD1BKQ97KR": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7E9W13WTZRR9WZPF7QP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7E9W13WTZRR9WZPF7QP-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J7E9W13WTZRR9WZPF7QT",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "say sorry to",
+            "to say sorry",
+            "sorry say to",
+            "say to sorry"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «say sorry to». Một số cụm luôn đi với một động từ cố định, nên bạn học cả cụm như một khối. Tell đi với nội dung bạn kể cho người khác: tell the truth (nói thật), tell a lie (nói dối), tell a story (kể chuyện). Say đi với chính những chữ bạn thốt ra: say sorry (xin lỗi), say hello (chào), say goodbye (chào tạm biệt), say thank you (cảm ơn), như He said sorry to the customer.",
+            "«to» ở cuối cụm «say sorry to», sau «sorry».",
+            "Đặt «say» trước «sorry» trong cụm «say sorry to».",
+            "«to» đứng sau «sorry» theo trật tự «say sorry to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7E9W13WTZRR9WZPF7QP-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J7E9W13WTZRR9WZPF7QV",
+          "blankStart": 22,
+          "blankEnd": 34,
+          "options": [
+            "hello the to",
+            "to hello the",
+            "the hello to",
+            "hello to the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «to» theo trật tự «hello to the».",
+            "Đặt «hello» trước «to» trong cụm «hello to the».",
+            "«the» ở cuối cụm «hello to the», sau «to».",
+            "Trong câu này dùng «hello to the». Một số cụm luôn đi với một động từ cố định, nên bạn học cả cụm như một khối. Tell đi với nội dung bạn kể cho người khác: tell the truth (nói thật), tell a lie (nói dối), tell a story (kể chuyện). Say đi với chính những chữ bạn thốt ra: say sorry (xin lỗi), say hello (chào), say goodbye (chào tạm biệt), say thank you (cảm ơn), như He said sorry to the customer."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7E9W13WTZRR9WZPF7QP-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J7E9W13WTZRR9WZPF7QW",
+          "tokens": [
+            "Did",
+            "say",
+            "you",
+            "goodbye",
+            "to",
+            "everyone",
+            "before",
+            "you",
+            "left?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "goodbye you say",
+            "you say goodbye",
+            "you goodbye say"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «say» trong cụm «you say goodbye». Một số cụm luôn đi với một động từ cố định, nên bạn học cả cụm như một khối. Tell đi với nội dung bạn kể cho người khác: tell the truth (nói thật), tell a lie (nói dối), tell a story (kể chuyện). Say đi với chính những chữ bạn thốt ra: say sorry (xin lỗi), say hello (chào), say goodbye (chào tạm biệt), say thank you (cảm ơn), như He said sorry to the customer."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "tell (+ người nghe) + the truth / a lie / a story · say + sorry / hello / goodbye / thank you (+ to + người nghe)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7E9W13WTZRR9WZPF7QQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số cụm luôn đi với một động từ cố định, nên bạn học cả cụm như một khối. Tell đi với nội dung bạn kể cho người khác: tell the truth (nói thật), tell a lie (nói dối), tell a story (kể chuyện). Say đi với chính những chữ bạn thốt ra: say sorry (xin lỗi), say hello (chào), say goodbye (chào tạm biệt), say thank you (cảm ơn), như He said sorry to the customer.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc tell (+ người nghe) + the truth / a lie / a story · say + sorry / hello / goodbye / thank you (+ to + người nghe)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7E9W13WTZRR9WZPF7QT": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7E9W13WTZRR9WZPF7QV": [
+            {
+              "start": 22,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7E9W13WTZRR9WZPF7QW": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7BXS6KAGD55WG0PNG1F",
+        "sourceKey": "mixed-01M9M3J7BXS6KAGD55WG0PNG1F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7BXS6KAGD55WG0PNG1F",
+        "sourceKey": "mixed-01M9M3J7BXS6KAGD55WG0PNG1F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7C3K1YA9VBV9NTCHBN6",
+        "sourceKey": "mixed-01M9M3J7C3K1YA9VBV9NTCHBN6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7C3K1YA9VBV9NTCHBN6",
+        "sourceKey": "mixed-01M9M3J7C3K1YA9VBV9NTCHBN6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7CDW7D8MKG97F40Z06Y",
+        "sourceKey": "mixed-01M9M3J7CDW7D8MKG97F40Z06Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7CDW7D8MKG97F40Z06Y",
+        "sourceKey": "mixed-01M9M3J7CDW7D8MKG97F40Z06Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7CRAPP4YH3VNAW1MPV4",
+        "sourceKey": "mixed-01M9M3J7CRAPP4YH3VNAW1MPV4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7CRAPP4YH3VNAW1MPV4",
+        "sourceKey": "mixed-01M9M3J7CRAPP4YH3VNAW1MPV4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7D8EJRS2SXKXAXNK2HC",
+        "sourceKey": "mixed-01M9M3J7D8EJRS2SXKXAXNK2HC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7D8EJRS2SXKXAXNK2HC",
+        "sourceKey": "mixed-01M9M3J7D8EJRS2SXKXAXNK2HC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7DNX7WZ64DPQYKE47BH",
+        "sourceKey": "mixed-01M9M3J7DNX7WZ64DPQYKE47BH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7DNX7WZ64DPQYKE47BH",
+        "sourceKey": "mixed-01M9M3J7DNX7WZ64DPQYKE47BH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7DZAXFE12XD1BKQ97KN",
+        "sourceKey": "mixed-01M9M3J7DZAXFE12XD1BKQ97KN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7DZAXFE12XD1BKQ97KN",
+        "sourceKey": "mixed-01M9M3J7DZAXFE12XD1BKQ97KN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7E9W13WTZRR9WZPF7QP",
+        "sourceKey": "mixed-01M9M3J7E9W13WTZRR9WZPF7QP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7E9W13WTZRR9WZPF7QP",
+        "sourceKey": "mixed-01M9M3J7E9W13WTZRR9WZPF7QP-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

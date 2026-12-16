@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-wish-present",
+  "lessonId": "01M9M3J7A97VEGACSFHRTD4DEF",
+  "sourceSha256": "f755920904d632e85cce8629c036e2831edb14a0fa7b8560ae36b3b631b63001",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7A97VEGACSFHRTD4DEG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7A97VEGACSFHRTD4DEG-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7AH7N352Y2EE0W05W5A",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "wish ever you",
+            "you ever wish",
+            "ever you wish",
+            "ever wish you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «ever» trước «wish» trong cụm «ever wish you».",
+            "«you» ở cuối cụm «ever wish you», sau «wish».",
+            "«you» đứng sau «wish» theo trật tự «ever wish you».",
+            "Trong câu này dùng «ever wish you». Dùng wish khi bạn muốn hiện tại khác đi, nhưng thật ra nó không như vậy. Sau wish là một mệnh đề có chủ ngữ riêng, và động từ trong mệnh đề đó lùi về dạng quá khứ: have thành had, live thành lived, don't hoặc doesn't thành didn't. Dạng quá khứ ở đây không nói chuyện đã qua mà báo rằng điều đó không có thật bây giờ: I wish I had more free time (thật ra bây giờ tôi không có nhiều thời gian rảnh)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7A97VEGACSFHRTD4DEG-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7AH7N352Y2EE0W05W5B",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "kids we wish",
+            "wish kids we",
+            "kids wish we",
+            "we kids wish"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«we» đứng sau «wish» theo trật tự «kids wish we».",
+            "Đặt «kids» trước «wish» trong cụm «kids wish we».",
+            "Trong câu này dùng «kids wish we». Dùng wish khi bạn muốn hiện tại khác đi, nhưng thật ra nó không như vậy. Sau wish là một mệnh đề có chủ ngữ riêng, và động từ trong mệnh đề đó lùi về dạng quá khứ: have thành had, live thành lived, don't hoặc doesn't thành didn't. Dạng quá khứ ở đây không nói chuyện đã qua mà báo rằng điều đó không có thật bây giờ: I wish I had more free time (thật ra bây giờ tôi không có nhiều thời gian rảnh).",
+            "«we» ở cuối cụm «kids wish we», sau «wish»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7A97VEGACSFHRTD4DEG-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7ASCXV77WAEWV7XMZRV",
+          "tokens": [
+            "My",
+            "wish",
+            "parents",
+            "I",
+            "lived",
+            "in",
+            "Vietnam."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "parents wish I",
+            "parents I wish",
+            "I parents wish"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «parents» trước «wish» trong cụm «parents wish I». Dùng wish khi bạn muốn hiện tại khác đi, nhưng thật ra nó không như vậy. Sau wish là một mệnh đề có chủ ngữ riêng, và động từ trong mệnh đề đó lùi về dạng quá khứ: have thành had, live thành lived, don't hoặc doesn't thành didn't. Dạng quá khứ ở đây không nói chuyện đã qua mà báo rằng điều đó không có thật bây giờ: I wish I had more free time (thật ra bây giờ tôi không có nhiều thời gian rảnh)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wish(es) + S + V2/V-ed · S + wish(es) + S + didn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7A97VEGACSFHRTD4DEH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng wish khi bạn muốn hiện tại khác đi, nhưng thật ra nó không như vậy. Sau wish là một mệnh đề có chủ ngữ riêng, và động từ trong mệnh đề đó lùi về dạng quá khứ: have thành had, live thành lived, don't hoặc doesn't thành didn't. Dạng quá khứ ở đây không nói chuyện đã qua mà báo rằng điều đó không có thật bây giờ: I wish I had more free time (thật ra bây giờ tôi không có nhiều thời gian rảnh).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wish(es) + S + V2/V-ed · S + wish(es) + S + didn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7AH7N352Y2EE0W05W5A": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7AH7N352Y2EE0W05W5B": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7AVFHM253F3HTM0R5VN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7AVFHM253F3HTM0R5VN-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7AVFHM253F3HTM0R5VQ",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "wish were it",
+            "were wish it",
+            "it wish were",
+            "wish it were"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«were» đứng sau «it» theo trật tự «wish it were».",
+            "«were» ở cuối cụm «wish it were», sau «it».",
+            "Đặt «wish» trước «it» trong cụm «wish it were».",
+            "Trong câu này dùng «wish it were». Khi điều bạn ước có động từ be (am, is, are), sau wish dùng were cho mọi chủ ngữ, phủ định là weren't. Như vậy be cũng lùi một thì giống các động từ khác. Ví dụ I wish I were on holiday nghĩa là ước gì tôi đang đi nghỉ, nhưng thật ra tôi đang đi làm."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7AVFHM253F3HTM0R5VN-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J7AVFHM253F3HTM0R5VX",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "wishes were she",
+            "wishes she were",
+            "were wishes she",
+            "she wishes were"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«were» đứng sau «she» theo trật tự «wishes she were».",
+            "Trong câu này dùng «wishes she were». Khi điều bạn ước có động từ be (am, is, are), sau wish dùng were cho mọi chủ ngữ, phủ định là weren't. Như vậy be cũng lùi một thì giống các động từ khác. Ví dụ I wish I were on holiday nghĩa là ước gì tôi đang đi nghỉ, nhưng thật ra tôi đang đi làm.",
+            "«were» ở cuối cụm «wishes she were», sau «she».",
+            "Đặt «wishes» trước «she» trong cụm «wishes she were»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7AVFHM253F3HTM0R5VN-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J7AVFHM253F3HTM0R5W0",
+          "tokens": [
+            "My",
+            "son",
+            "he",
+            "wishes",
+            "were",
+            "older."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "were wishes he",
+            "wishes were he",
+            "wishes he were"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «wishes» trước «he» trong cụm «wishes he were». Khi điều bạn ước có động từ be (am, is, are), sau wish dùng were cho mọi chủ ngữ, phủ định là weren't. Như vậy be cũng lùi một thì giống các động từ khác. Ví dụ I wish I were on holiday nghĩa là ước gì tôi đang đi nghỉ, nhưng thật ra tôi đang đi làm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wish(es) + S + were (not) + Adj/N/nơi chốn · I/he/she/it + was (thân mật)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7AVFHM253F3HTM0R5VP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi điều bạn ước có động từ be (am, is, are), sau wish dùng were cho mọi chủ ngữ, phủ định là weren't. Như vậy be cũng lùi một thì giống các động từ khác. Ví dụ I wish I were on holiday nghĩa là ước gì tôi đang đi nghỉ, nhưng thật ra tôi đang đi làm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wish(es) + S + were (not) + Adj/N/nơi chốn · I/he/she/it + was (thân mật)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7AVFHM253F3HTM0R5VQ": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7B5MDSPQT92MCDZ8W9W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7B5MDSPQT92MCDZ8W9W-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7B5MDSPQT92MCDZ8W9X",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "wish could I",
+            "could wish I",
+            "I wish could",
+            "wish I could"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«could» đứng sau «I» theo trật tự «wish I could».",
+            "«could» ở cuối cụm «wish I could», sau «I».",
+            "Đặt «wish» trước «I» trong cụm «wish I could».",
+            "Trong câu này dùng «wish I could». Khi bây giờ bạn không làm được một việc mà rất muốn làm được, dùng wish + could + V nguyên thể. Could là dạng quá khứ của can, nên đây vẫn là cách lùi một thì. Sự thật là I can't cook, câu ước là I wish I could cook."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7B5MDSPQT92MCDZ8W9W-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7B5MDSPQT92MCDZ8W9Y",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "wish I could",
+            "I wish could",
+            "could wish I",
+            "wish could I"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «wish I could». Khi bây giờ bạn không làm được một việc mà rất muốn làm được, dùng wish + could + V nguyên thể. Could là dạng quá khứ của can, nên đây vẫn là cách lùi một thì. Sự thật là I can't cook, câu ước là I wish I could cook.",
+            "Đặt «wish» trước «I» trong cụm «wish I could».",
+            "«could» ở cuối cụm «wish I could», sau «I».",
+            "«could» đứng sau «I» theo trật tự «wish I could»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7B5MDSPQT92MCDZ8W9W-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7B7TKDMK548PFJCT9V0",
+          "tokens": [
+            "We",
+            "we",
+            "wish",
+            "could",
+            "stay",
+            "longer",
+            "in",
+            "Da",
+            "Nang."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "could wish we",
+            "wish we could",
+            "wish could we"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «wish» trước «we» trong cụm «wish we could». Khi bây giờ bạn không làm được một việc mà rất muốn làm được, dùng wish + could + V nguyên thể. Could là dạng quá khứ của can, nên đây vẫn là cách lùi một thì. Sự thật là I can't cook, câu ước là I wish I could cook."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wish(es) + S + could + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7B5MDSPQT92MCDZ8W9X",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi bây giờ bạn không làm được một việc mà rất muốn làm được, dùng wish + could + V nguyên thể. Could là dạng quá khứ của can, nên đây vẫn là cách lùi một thì. Sự thật là I can't cook, câu ước là I wish I could cook.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wish(es) + S + could + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7B5MDSPQT92MCDZ8W9X": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7B5MDSPQT92MCDZ8W9Y": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7B7TKDMK548PFJCT9V0": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7BFF5DT4NTRDB4YZGSF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7BFF5DT4NTRDB4YZGSF-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7BFF5DT4NTRDB4YZGSR",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "will hope you",
+            "hope will you",
+            "you hope will",
+            "hope you will"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«will» ở cuối cụm «hope you will», sau «you».",
+            "«will» đứng sau «you» theo trật tự «hope you will».",
+            "Đặt «hope» trước «you» trong cụm «hope you will».",
+            "Trong câu này dùng «hope you will». Hope dùng khi điều bạn mong vẫn có thể xảy ra và bạn chưa biết chắc, nên động từ sau hope giữ thì như câu bình thường; với việc sắp tới thường dùng hiện tại đơn hoặc will: I hope the parcel arrives tomorrow. Wish dùng khi bạn biết điều đó không đúng lúc này, nên động từ lùi về quá khứ: I wish I had the parcel now."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7BFF5DT4NTRDB4YZGSF-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7BRY8X7X765X43PZ92E",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "could wish I",
+            "wish I could",
+            "I wish could",
+            "wish could I"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«could» ở cuối cụm «wish I could», sau «I».",
+            "Trong câu này dùng «wish I could». Hope dùng khi điều bạn mong vẫn có thể xảy ra và bạn chưa biết chắc, nên động từ sau hope giữ thì như câu bình thường; với việc sắp tới thường dùng hiện tại đơn hoặc will: I hope the parcel arrives tomorrow. Wish dùng khi bạn biết điều đó không đúng lúc này, nên động từ lùi về quá khứ: I wish I had the parcel now.",
+            "Đặt «wish» trước «I» trong cụm «wish I could».",
+            "«could» đứng sau «I» theo trật tự «wish I could»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7BFF5DT4NTRDB4YZGSF-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7BFF5DT4NTRDB4YZGSH",
+          "tokens": [
+            "We",
+            "hope",
+            "the",
+            "will",
+            "shipment",
+            "arrive",
+            "before",
+            "Friday."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "arrive shipment will",
+            "shipment will arrive",
+            "shipment arrive will"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «shipment» trước «will» trong cụm «shipment will arrive». Hope dùng khi điều bạn mong vẫn có thể xảy ra và bạn chưa biết chắc, nên động từ sau hope giữ thì như câu bình thường; với việc sắp tới thường dùng hiện tại đơn hoặc will: I hope the parcel arrives tomorrow. Wish dùng khi bạn biết điều đó không đúng lúc này, nên động từ lùi về quá khứ: I wish I had the parcel now."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + hope(s) + S + V (hiện tại) / will + V ↔ S + wish(es) + S + V2 / were / could + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7BFF5DT4NTRDB4YZGSG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hope dùng khi điều bạn mong vẫn có thể xảy ra và bạn chưa biết chắc, nên động từ sau hope giữ thì như câu bình thường; với việc sắp tới thường dùng hiện tại đơn hoặc will: I hope the parcel arrives tomorrow. Wish dùng khi bạn biết điều đó không đúng lúc này, nên động từ lùi về quá khứ: I wish I had the parcel now.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + hope(s) + S + V (hiện tại) / will + V ↔ S + wish(es) + S + V2 / were / could + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7BFF5DT4NTRDB4YZGSH": [
+            {
+              "start": 12,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7A97VEGACSFHRTD4DEG",
+        "sourceKey": "mixed-01M9M3J7A97VEGACSFHRTD4DEG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7A97VEGACSFHRTD4DEG",
+        "sourceKey": "mixed-01M9M3J7A97VEGACSFHRTD4DEG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7AVFHM253F3HTM0R5VN",
+        "sourceKey": "mixed-01M9M3J7AVFHM253F3HTM0R5VN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7AVFHM253F3HTM0R5VN",
+        "sourceKey": "mixed-01M9M3J7AVFHM253F3HTM0R5VN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7B5MDSPQT92MCDZ8W9W",
+        "sourceKey": "mixed-01M9M3J7B5MDSPQT92MCDZ8W9W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7B5MDSPQT92MCDZ8W9W",
+        "sourceKey": "mixed-01M9M3J7B5MDSPQT92MCDZ8W9W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7BFF5DT4NTRDB4YZGSF",
+        "sourceKey": "mixed-01M9M3J7BFF5DT4NTRDB4YZGSF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7BFF5DT4NTRDB4YZGSF",
+        "sourceKey": "mixed-01M9M3J7BFF5DT4NTRDB4YZGSF-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

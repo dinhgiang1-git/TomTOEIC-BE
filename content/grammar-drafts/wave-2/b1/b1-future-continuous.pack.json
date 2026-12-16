@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-future-continuous",
+  "lessonId": "01M9M3J512T8NPB13H7QGBNRCN",
+  "sourceSha256": "e9ed62efba7a6aea1f8165e43c3116120bfee3b9b44ccb63cf311d6516c0f0df",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J512T8NPB13H7QGBNRCP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J512T8NPB13H7QGBNRCP-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J515SK8MV3YDS9D3ZA0V",
+          "blankStart": 17,
+          "blankEnd": 28,
+          "options": [
+            "will Lan be",
+            "Lan will be",
+            "Lan be will",
+            "be Lan will"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «Lan» trước «will» trong cụm «Lan will be».",
+            "Trong câu này dùng «Lan will be». Dùng khi bạn nghĩ tới một lúc cụ thể trong tương lai và muốn nói lúc đó việc gì đang diễn ra. Việc ấy bắt đầu từ trước và đến lúc đó vẫn chưa xong. Cách lập: chủ ngữ + will (viết gọn là 'll) + be + động từ thêm -ing, ví dụ This time tomorrow, I'll be flying to Singapore. Thì này giống hiện tại tiếp diễn (I'm working now), chỉ khác là lúc đang làm nằm ở tương lai.",
+            "«be» đứng sau «will» theo trật tự «Lan will be».",
+            "«be» ở cuối cụm «Lan will be», sau «will»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J512T8NPB13H7QGBNRCP-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J515SK8MV3YDS9D3ZA0X",
+          "blankStart": 24,
+          "blankEnd": 39,
+          "options": [
+            "parents be will",
+            "be parents will",
+            "will parents be",
+            "parents will be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» đứng sau «will» theo trật tự «parents will be».",
+            "«be» ở cuối cụm «parents will be», sau «will».",
+            "Đặt «parents» trước «will» trong cụm «parents will be».",
+            "Trong câu này dùng «parents will be». Dùng khi bạn nghĩ tới một lúc cụ thể trong tương lai và muốn nói lúc đó việc gì đang diễn ra. Việc ấy bắt đầu từ trước và đến lúc đó vẫn chưa xong. Cách lập: chủ ngữ + will (viết gọn là 'll) + be + động từ thêm -ing, ví dụ This time tomorrow, I'll be flying to Singapore. Thì này giống hiện tại tiếp diễn (I'm working now), chỉ khác là lúc đang làm nằm ở tương lai."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J512T8NPB13H7QGBNRCP-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J517PXWDPDFME2YXHW12",
+          "tokens": [
+            "According",
+            "to",
+            "the",
+            "forecast,",
+            "will",
+            "it",
+            "be",
+            "raining",
+            "all",
+            "day",
+            "on",
+            "Saturday."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "it will be",
+            "be it will",
+            "it be will"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «it» trước «will» trong cụm «it will be». Dùng khi bạn nghĩ tới một lúc cụ thể trong tương lai và muốn nói lúc đó việc gì đang diễn ra. Việc ấy bắt đầu từ trước và đến lúc đó vẫn chưa xong. Cách lập: chủ ngữ + will (viết gọn là 'll) + be + động từ thêm -ing, ví dụ This time tomorrow, I'll be flying to Singapore. Thì này giống hiện tại tiếp diễn (I'm working now), chỉ khác là lúc đang làm nằm ở tương lai."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will ('ll) + be + V-ing (+ this time tomorrow / at + giờ / then)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J515SK8MV3YDS9D3ZA0T",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi bạn nghĩ tới một lúc cụ thể trong tương lai và muốn nói lúc đó việc gì đang diễn ra. Việc ấy bắt đầu từ trước và đến lúc đó vẫn chưa xong. Cách lập: chủ ngữ + will (viết gọn là 'll) + be + động từ thêm -ing, ví dụ This time tomorrow, I'll be flying to Singapore. Thì này giống hiện tại tiếp diễn (I'm working now), chỉ khác là lúc đang làm nằm ở tương lai.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will ('ll) + be + V-ing (+ this time tomorrow / at + giờ / then)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J515SK8MV3YDS9D3ZA0V": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J515SK8MV3YDS9D3ZA0X": [
+            {
+              "start": 24,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J517PXWDPDFME2YXHW12": [
+            {
+              "start": 27,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J51DDNE4P59YZ8E8DQH5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J51DDNE4P59YZ8E8DQH5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J51DDNE4P59YZ8E8DQHA",
+          "blankStart": 9,
+          "blankEnd": 20,
+          "options": [
+            "not will be",
+            "will be not",
+            "be will not",
+            "will not be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «will» trước «not» trong cụm «will not be».",
+            "«be» đứng sau «not» theo trật tự «will not be».",
+            "«be» ở cuối cụm «will not be», sau «not».",
+            "Trong câu này dùng «will not be». Câu phủ định cho biết ở một lúc trong tương lai, việc đó sẽ không diễn ra. Chỉ cần thêm not sau will, còn be và động từ thêm -ing giữ nguyên. Won't là dạng viết gọn của will not, ví dụ Lan won't be working tomorrow afternoon."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J51DDNE4P59YZ8E8DQH5-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J51Q6R447S16C7D84PH6",
+          "blankStart": 26,
+          "blankEnd": 37,
+          "options": [
+            "will not be",
+            "will be not",
+            "not will be",
+            "be will not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will not be». Câu phủ định cho biết ở một lúc trong tương lai, việc đó sẽ không diễn ra. Chỉ cần thêm not sau will, còn be và động từ thêm -ing giữ nguyên. Won't là dạng viết gọn của will not, ví dụ Lan won't be working tomorrow afternoon.",
+            "«be» đứng sau «not» theo trật tự «will not be».",
+            "Đặt «will» trước «not» trong cụm «will not be».",
+            "«be» ở cuối cụm «will not be», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J51DDNE4P59YZ8E8DQH5-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J51Q6R447S16C7D84PHK",
+          "tokens": [
+            "The",
+            "hotel",
+            "not",
+            "will",
+            "be",
+            "serving",
+            "breakfast",
+            "on",
+            "Monday."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "be will not",
+            "will not be",
+            "will be not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «will» trước «not» trong cụm «will not be». Câu phủ định cho biết ở một lúc trong tương lai, việc đó sẽ không diễn ra. Chỉ cần thêm not sau will, còn be và động từ thêm -ing giữ nguyên. Won't là dạng viết gọn của will not, ví dụ Lan won't be working tomorrow afternoon."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + won't (will not) + be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J51DDNE4P59YZ8E8DQH6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu phủ định cho biết ở một lúc trong tương lai, việc đó sẽ không diễn ra. Chỉ cần thêm not sau will, còn be và động từ thêm -ing giữ nguyên. Won't là dạng viết gọn của will not, ví dụ Lan won't be working tomorrow afternoon.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + won't (will not) + be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J51DDNE4P59YZ8E8DQHA": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J51Q6R447S16C7D84PHP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J51Q6R447S16C7D84PHP-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5217RV9631CFHMD3M96",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "meeting will be",
+            "be will meeting",
+            "will be meeting",
+            "will meeting be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«meeting» ở cuối cụm «will be meeting», sau «be».",
+            "Đặt «will» trước «be» trong cụm «will be meeting».",
+            "Trong câu này dùng «will be meeting». Muốn hỏi lúc đó ai đó có đang làm việc gì không, bạn đưa will lên trước chủ ngữ, còn be và động từ thêm -ing vẫn đứng sau chủ ngữ: Will you be using the laptop at three? Với từ để hỏi, đặt what, where, when, how lên đầu câu: What will you be doing on Saturday? Câu trả lời ngắn chỉ dùng will hoặc won't: Yes, I will hoặc No, she won't.",
+            "«meeting» đứng sau «be» theo trật tự «will be meeting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J51Q6R447S16C7D84PHP-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J529CD46Z82JHN5T5XV7",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "will answering be",
+            "will be answering",
+            "answering will be",
+            "be will answering"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«answering» đứng sau «be» theo trật tự «will be answering».",
+            "Trong câu này dùng «will be answering». Muốn hỏi lúc đó ai đó có đang làm việc gì không, bạn đưa will lên trước chủ ngữ, còn be và động từ thêm -ing vẫn đứng sau chủ ngữ: Will you be using the laptop at three? Với từ để hỏi, đặt what, where, when, how lên đầu câu: What will you be doing on Saturday? Câu trả lời ngắn chỉ dùng will hoặc won't: Yes, I will hoặc No, she won't.",
+            "«answering» ở cuối cụm «will be answering», sau «be».",
+            "Đặt «will» trước «be» trong cụm «will be answering»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J51Q6R447S16C7D84PHP-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J51Q6R447S16C7D84PHS",
+          "tokens": [
+            "What",
+            "you",
+            "will",
+            "be",
+            "doing",
+            "this",
+            "time",
+            "on",
+            "Saturday?",
+            "-",
+            "I'll",
+            "be",
+            "shopping",
+            "with",
+            "my",
+            "mum."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "will be you",
+            "be will you",
+            "will you be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «you» trong cụm «will you be». Muốn hỏi lúc đó ai đó có đang làm việc gì không, bạn đưa will lên trước chủ ngữ, còn be và động từ thêm -ing vẫn đứng sau chủ ngữ: Will you be using the laptop at three? Với từ để hỏi, đặt what, where, when, how lên đầu câu: What will you be doing on Saturday? Câu trả lời ngắn chỉ dùng will hoặc won't: Yes, I will hoặc No, she won't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Will + S + be + V-ing? · Wh- + will + S + be + V-ing? · Yes, S will ↔ No, S won't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J51Q6R447S16C7D84PHQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn hỏi lúc đó ai đó có đang làm việc gì không, bạn đưa will lên trước chủ ngữ, còn be và động từ thêm -ing vẫn đứng sau chủ ngữ: Will you be using the laptop at three? Với từ để hỏi, đặt what, where, when, how lên đầu câu: What will you be doing on Saturday? Câu trả lời ngắn chỉ dùng will hoặc won't: Yes, I will hoặc No, she won't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Will + S + be + V-ing? · Wh- + will + S + be + V-ing? · Yes, S will ↔ No, S won't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5217RV9631CFHMD3M96": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J51Q6R447S16C7D84PHS": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J52BM9GBPKXA1G020H5T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J52BM9GBPKXA1G020H5T-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J52BM9GBPKXA1G020H62",
+          "blankStart": 23,
+          "blankEnd": 36,
+          "options": [
+            "staff will be",
+            "be staff will",
+            "will staff be",
+            "staff be will"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «staff will be». Với cùng một mốc thời gian, will + động từ nguyên thể cho biết việc bắt đầu đúng lúc đó hoặc ngay sau đó. Còn will be + V-ing cho biết việc đã bắt đầu từ trước và lúc đó còn đang dở. So sánh: When you arrive, I'll make some coffee (bạn đến rồi tôi mới pha) với When you arrive, I'll be making some coffee (tôi đang pha thì bạn đến).",
+            "«be» ở cuối cụm «staff will be», sau «will».",
+            "Đặt «staff» trước «will» trong cụm «staff will be».",
+            "«be» đứng sau «will» theo trật tự «staff will be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J52BM9GBPKXA1G020H5T-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J52BM9GBPKXA1G020H65",
+          "blankStart": 24,
+          "blankEnd": 40,
+          "options": [
+            "everyone be will",
+            "be everyone will",
+            "everyone will be",
+            "will everyone be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» đứng sau «will» theo trật tự «everyone will be».",
+            "«be» ở cuối cụm «everyone will be», sau «will».",
+            "Trong câu này dùng «everyone will be». Với cùng một mốc thời gian, will + động từ nguyên thể cho biết việc bắt đầu đúng lúc đó hoặc ngay sau đó. Còn will be + V-ing cho biết việc đã bắt đầu từ trước và lúc đó còn đang dở. So sánh: When you arrive, I'll make some coffee (bạn đến rồi tôi mới pha) với When you arrive, I'll be making some coffee (tôi đang pha thì bạn đến).",
+            "Đặt «everyone» trước «will» trong cụm «everyone will be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J52BM9GBPKXA1G020H5T-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J52PH8H6BTX54HRGYYJY",
+          "tokens": [
+            "At",
+            "half",
+            "past",
+            "nine",
+            "tomorrow",
+            "morning,",
+            "will",
+            "everyone",
+            "be",
+            "listening",
+            "to",
+            "the",
+            "first",
+            "speaker."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "everyone will be",
+            "be everyone will",
+            "everyone be will"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «everyone» trước «will» trong cụm «everyone will be». Với cùng một mốc thời gian, will + động từ nguyên thể cho biết việc bắt đầu đúng lúc đó hoặc ngay sau đó. Còn will be + V-ing cho biết việc đã bắt đầu từ trước và lúc đó còn đang dở. So sánh: When you arrive, I'll make some coffee (bạn đến rồi tôi mới pha) với When you arrive, I'll be making some coffee (tôi đang pha thì bạn đến)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will + V (bắt đầu đúng lúc đó) ↔ S + will be + V-ing (đang dở lúc đó)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J52BM9GBPKXA1G020H5V",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với cùng một mốc thời gian, will + động từ nguyên thể cho biết việc bắt đầu đúng lúc đó hoặc ngay sau đó. Còn will be + V-ing cho biết việc đã bắt đầu từ trước và lúc đó còn đang dở. So sánh: When you arrive, I'll make some coffee (bạn đến rồi tôi mới pha) với When you arrive, I'll be making some coffee (tôi đang pha thì bạn đến).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will + V (bắt đầu đúng lúc đó) ↔ S + will be + V-ing (đang dở lúc đó)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J52QGZ3E3ZTNS644Q6DX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J52QGZ3E3ZTNS644Q6DX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J52QGZ3E3ZTNS644Q6E0",
+          "blankStart": 22,
+          "blankEnd": 37,
+          "options": [
+            "having be lunch",
+            "be having lunch",
+            "lunch be having",
+            "be lunch having"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «be» trước «having» trong cụm «be having lunch».",
+            "Trong câu này dùng «be having lunch». Động từ chỉ trạng thái là những động từ nói điều bạn biết, thích, muốn, cần hay có, như know, like, love, want, need, understand, remember. Chúng không phải việc đang làm, nên thường không dùng ở dạng tiếp diễn. Với chúng, bạn dùng will + động từ nguyên thể: I'll know the results on Friday.",
+            "«lunch» ở cuối cụm «be having lunch», sau «having».",
+            "«lunch» đứng sau «having» theo trật tự «be having lunch»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J52QGZ3E3ZTNS644Q6DX-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J52YDDST9XYN4782H7H7",
+          "blankStart": 26,
+          "blankEnd": 40,
+          "options": [
+            "will be having",
+            "having will be",
+            "be will having",
+            "will having be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will be having». Động từ chỉ trạng thái là những động từ nói điều bạn biết, thích, muốn, cần hay có, như know, like, love, want, need, understand, remember. Chúng không phải việc đang làm, nên thường không dùng ở dạng tiếp diễn. Với chúng, bạn dùng will + động từ nguyên thể: I'll know the results on Friday.",
+            "«having» ở cuối cụm «will be having», sau «be».",
+            "Đặt «will» trước «be» trong cụm «will be having».",
+            "«having» đứng sau «be» theo trật tự «will be having»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J52QGZ3E3ZTNS644Q6DX-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J52YDDST9XYN4782H7HA",
+          "tokens": [
+            "At",
+            "eight,",
+            "the",
+            "family",
+            "be",
+            "will",
+            "having",
+            "dinner,",
+            "so",
+            "don't",
+            "call",
+            "then."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "will be having",
+            "will having be",
+            "having will be"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «will» trước «be» trong cụm «will be having». Động từ chỉ trạng thái là những động từ nói điều bạn biết, thích, muốn, cần hay có, như know, like, love, want, need, understand, remember. Chúng không phải việc đang làm, nên thường không dùng ở dạng tiếp diễn. Với chúng, bạn dùng will + động từ nguyên thể: I'll know the results on Friday."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will + know / like / want / need / have (có) ↔ S + will be + having lunch / a shower",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J52QGZ3E3ZTNS644Q6DY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ chỉ trạng thái là những động từ nói điều bạn biết, thích, muốn, cần hay có, như know, like, love, want, need, understand, remember. Chúng không phải việc đang làm, nên thường không dùng ở dạng tiếp diễn. Với chúng, bạn dùng will + động từ nguyên thể: I'll know the results on Friday.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will + know / like / want / need / have (có) ↔ S + will be + having lunch / a shower."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J52QGZ3E3ZTNS644Q6E0": [
+            {
+              "start": 22,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J512T8NPB13H7QGBNRCP",
+        "sourceKey": "mixed-01M9M3J512T8NPB13H7QGBNRCP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J512T8NPB13H7QGBNRCP",
+        "sourceKey": "mixed-01M9M3J512T8NPB13H7QGBNRCP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J51DDNE4P59YZ8E8DQH5",
+        "sourceKey": "mixed-01M9M3J51DDNE4P59YZ8E8DQH5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J51DDNE4P59YZ8E8DQH5",
+        "sourceKey": "mixed-01M9M3J51DDNE4P59YZ8E8DQH5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J51Q6R447S16C7D84PHP",
+        "sourceKey": "mixed-01M9M3J51Q6R447S16C7D84PHP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J51Q6R447S16C7D84PHP",
+        "sourceKey": "mixed-01M9M3J51Q6R447S16C7D84PHP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J52BM9GBPKXA1G020H5T",
+        "sourceKey": "mixed-01M9M3J52BM9GBPKXA1G020H5T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J52BM9GBPKXA1G020H5T",
+        "sourceKey": "mixed-01M9M3J52BM9GBPKXA1G020H5T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J52QGZ3E3ZTNS644Q6DX",
+        "sourceKey": "mixed-01M9M3J52QGZ3E3ZTNS644Q6DX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J52QGZ3E3ZTNS644Q6DX",
+        "sourceKey": "mixed-01M9M3J52QGZ3E3ZTNS644Q6DX-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

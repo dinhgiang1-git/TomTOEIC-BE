@@ -1,0 +1,505 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-until-by-in-time",
+  "lessonId": "01M9M3J4ENA83RKRS7JXRMHGT4",
+  "sourceSha256": "9d80f22d496bb5d980c1cf6616030eeb299b696d9fe90e663aa1fcbb400fff62",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4ENA83RKRS7JXRMHGT5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4ENA83RKRS7JXRMHGT5-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4ENA83RKRS7JXRMHGTD",
+          "blankStart": 27,
+          "blankEnd": 44,
+          "options": [
+            "Monday from until",
+            "until from Monday",
+            "from Monday until",
+            "from until Monday"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «from» trước «Monday» trong cụm «from Monday until».",
+            "«until» ở cuối cụm «from Monday until», sau «Monday».",
+            "Trong câu này dùng «from Monday until». Khi muốn nói cả lúc bắt đầu và lúc kết thúc, ta dùng cặp from … to: The shop is open from nine to six. Ở vế sau có thể thay to bằng until hoặc till mà nghĩa không đổi. Till cùng nghĩa với until nhưng thân mật hơn, hay dùng khi nói và nhắn tin; till viết hai chữ l, until chỉ có một chữ l.",
+            "«until» đứng sau «Monday» theo trật tự «from Monday until»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4ENA83RKRS7JXRMHGT5-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4ENA83RKRS7JXRMHGT8",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "to work Monday",
+            "work Monday to",
+            "Monday work to",
+            "work to Monday"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «work Monday to», sau «Monday».",
+            "Trong câu này dùng «work Monday to». Khi muốn nói cả lúc bắt đầu và lúc kết thúc, ta dùng cặp from … to: The shop is open from nine to six. Ở vế sau có thể thay to bằng until hoặc till mà nghĩa không đổi. Till cùng nghĩa với until nhưng thân mật hơn, hay dùng khi nói và nhắn tin; till viết hai chữ l, until chỉ có một chữ l.",
+            "Đặt «work» trước «Monday» trong cụm «work Monday to».",
+            "«to» đứng sau «Monday» theo trật tự «work Monday to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4ENA83RKRS7JXRMHGT5-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4ENA83RKRS7JXRMHGT9",
+          "tokens": [
+            "The",
+            "conference",
+            "runs",
+            "Tuesday",
+            "from",
+            "till",
+            "Thursday."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "from till Tuesday",
+            "till from Tuesday",
+            "from Tuesday till"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «from» trước «Tuesday» trong cụm «from Tuesday till». Khi muốn nói cả lúc bắt đầu và lúc kết thúc, ta dùng cặp from … to: The shop is open from nine to six. Ở vế sau có thể thay to bằng until hoặc till mà nghĩa không đổi. Till cùng nghĩa với until nhưng thân mật hơn, hay dùng khi nói và nhắn tin; till viết hai chữ l, until chỉ có một chữ l."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "from + mốc + to / until / till + mốc · (from) Monday to Friday · till + mốc",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4ENA83RKRS7JXRMHGT6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói cả lúc bắt đầu và lúc kết thúc, ta dùng cặp from … to: The shop is open from nine to six. Ở vế sau có thể thay to bằng until hoặc till mà nghĩa không đổi. Till cùng nghĩa với until nhưng thân mật hơn, hay dùng khi nói và nhắn tin; till viết hai chữ l, until chỉ có một chữ l.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc from + mốc + to / until / till + mốc · (from) Monday to Friday · till + mốc."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4ENA83RKRS7JXRMHGT8": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4ENA83RKRS7JXRMHGT9": [
+            {
+              "start": 20,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4F2ZK9SRMA6BVWPF3VV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4F2ZK9SRMA6BVWPF3VV-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4F2ZK9SRMA6BVWPF3VW",
+          "blankStart": 16,
+          "blankEnd": 30,
+          "options": [
+            "ten open until",
+            "open until ten",
+            "until open ten",
+            "open ten until"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«ten» ở cuối cụm «open until ten», sau «until».",
+            "Trong câu này dùng «open until ten». Until nghĩa là việc kéo dài liên tục đến mốc đó rồi mới dừng: The pharmacy is open until ten. By nghĩa là chậm nhất vào mốc đó, xong sớm hơn cũng được, miễn đừng muộn hơn: Send me the file by Friday. Until hay đi với wait, stay, work, sleep, be open; by hay đi với finish, send, arrive, pay, be back.",
+            "Đặt «open» trước «until» trong cụm «open until ten».",
+            "«ten» đứng sau «until» theo trật tự «open until ten»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4F2ZK9SRMA6BVWPF3VV-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4F5KZ5S9RXGSBM2XHEP",
+          "blankStart": 16,
+          "blankEnd": 34,
+          "options": [
+            "eight office until",
+            "office until eight",
+            "office eight until",
+            "until office eight"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«eight» ở cuối cụm «office until eight», sau «until».",
+            "Trong câu này dùng «office until eight». Until nghĩa là việc kéo dài liên tục đến mốc đó rồi mới dừng: The pharmacy is open until ten. By nghĩa là chậm nhất vào mốc đó, xong sớm hơn cũng được, miễn đừng muộn hơn: Send me the file by Friday. Until hay đi với wait, stay, work, sleep, be open; by hay đi với finish, send, arrive, pay, be back.",
+            "«eight» đứng sau «until» theo trật tự «office until eight».",
+            "Đặt «office» trước «until» trong cụm «office until eight»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4F2ZK9SRMA6BVWPF3VV-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4F5KZ5S9RXGSBM2XHER",
+          "tokens": [
+            "The",
+            "bank",
+            "doesn't",
+            "until",
+            "open",
+            "half",
+            "past",
+            "nine."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "half open until",
+            "open until half",
+            "open half until"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «open» trước «until» trong cụm «open until half». Until nghĩa là việc kéo dài liên tục đến mốc đó rồi mới dừng: The pharmacy is open until ten. By nghĩa là chậm nhất vào mốc đó, xong sớm hơn cũng được, miễn đừng muộn hơn: Send me the file by Friday. Until hay đi với wait, stay, work, sleep, be open; by hay đi với finish, send, arrive, pay, be back."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "until + mốc (kéo dài đến lúc đó) ↔ by + mốc (chậm nhất là lúc đó) · not + V + until + mốc",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4F2ZK9SRMA6BVWPF3VW",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 30,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Until nghĩa là việc kéo dài liên tục đến mốc đó rồi mới dừng: The pharmacy is open until ten. By nghĩa là chậm nhất vào mốc đó, xong sớm hơn cũng được, miễn đừng muộn hơn: Send me the file by Friday. Until hay đi với wait, stay, work, sleep, be open; by hay đi với finish, send, arrive, pay, be back.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc until + mốc (kéo dài đến lúc đó) ↔ by + mốc (chậm nhất là lúc đó) · not + V + until + mốc."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4F2ZK9SRMA6BVWPF3VW": [
+            {
+              "start": 16,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4F5KZ5S9RXGSBM2XHEP": [
+            {
+              "start": 16,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4F5KZ5S9RXGSBM2XHER": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4F9T86CJDQKCRMPE5A9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4F9T86CJDQKCRMPE5A9-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4FKM3JEPQM2K3Y9CYSA",
+          "blankStart": 22,
+          "blankEnd": 33,
+          "options": [
+            "in time for",
+            "in for time",
+            "time in for",
+            "for in time"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «in time for». On time nghĩa là đúng giờ, đúng như lịch hay giờ hẹn, không muộn: The train left on time. In time nghĩa là kịp lúc, đủ sớm để có mặt hoặc để làm một việc khác. Sau in time thường có for + danh từ hoặc to + động từ nguyên thể: We arrived in time for the film.",
+            "«for» đứng sau «time» theo trật tự «in time for».",
+            "Đặt «in» trước «time» trong cụm «in time for».",
+            "«for» ở cuối cụm «in time for», sau «time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4F9T86CJDQKCRMPE5A9-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4FKM3JEPQM2K3Y9CYSB",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "for on time",
+            "time on for",
+            "on for time",
+            "on time for"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«for» ở cuối cụm «on time for», sau «time».",
+            "Đặt «on» trước «time» trong cụm «on time for».",
+            "«for» đứng sau «time» theo trật tự «on time for».",
+            "Trong câu này dùng «on time for». On time nghĩa là đúng giờ, đúng như lịch hay giờ hẹn, không muộn: The train left on time. In time nghĩa là kịp lúc, đủ sớm để có mặt hoặc để làm một việc khác. Sau in time thường có for + danh từ hoặc to + động từ nguyên thể: We arrived in time for the film."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4F9T86CJDQKCRMPE5A9-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4FKM3JEPQM2K3Y9CYSC",
+          "tokens": [
+            "I",
+            "arrived",
+            "in",
+            "just",
+            "time",
+            "to",
+            "see",
+            "the",
+            "start",
+            "of",
+            "the",
+            "presentation."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "time just in",
+            "just in time",
+            "just time in"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «just» trước «in» trong cụm «just in time». On time nghĩa là đúng giờ, đúng như lịch hay giờ hẹn, không muộn: The train left on time. In time nghĩa là kịp lúc, đủ sớm để có mặt hoặc để làm một việc khác. Sau in time thường có for + danh từ hoặc to + động từ nguyên thể: We arrived in time for the film."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "on time (đúng giờ) ↔ in time (for + N · to V) (kịp lúc) · just in time",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4FKM3JEPQM2K3Y9CYS9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "On time nghĩa là đúng giờ, đúng như lịch hay giờ hẹn, không muộn: The train left on time. In time nghĩa là kịp lúc, đủ sớm để có mặt hoặc để làm một việc khác. Sau in time thường có for + danh từ hoặc to + động từ nguyên thể: We arrived in time for the film.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc on time (đúng giờ) ↔ in time (for + N · to V) (kịp lúc) · just in time."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4FKM3JEPQM2K3Y9CYSA": [
+            {
+              "start": 22,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4FKM3JEPQM2K3Y9CYSB": [
+            {
+              "start": 10,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4FKM3JEPQM2K3Y9CYSC": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4G0YHX0HKJBCGF6R2N6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4G0YHX0HKJBCGF6R2N6-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4G1SY1VVZW33K54P7WH",
+          "blankStart": 20,
+          "blankEnd": 30,
+          "options": [
+            "at end the",
+            "at the end",
+            "the at end",
+            "end at the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«end» đứng sau «the» theo trật tự «at the end».",
+            "Trong câu này dùng «at the end». At the end of + danh từ nghĩa là ở cuối, vào phần cuối của một việc hay một khoảng thời gian: at the end of the month, at the end of the film. In the end nghĩa là cuối cùng, dùng để kể kết quả sau một lúc chờ đợi, suy nghĩ hay đổi ý: In the end, we took a taxi. In the end đứng riêng ở đầu hoặc cuối câu, không có of theo sau.",
+            "Đặt «at» trước «the» trong cụm «at the end».",
+            "«end» ở cuối cụm «at the end», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4G0YHX0HKJBCGF6R2N6-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4G1SY1VVZW33K54P7WJ",
+          "blankStart": 30,
+          "blankEnd": 40,
+          "options": [
+            "in end the",
+            "in the end",
+            "end in the",
+            "the in end"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«end» đứng sau «the» theo trật tự «in the end».",
+            "Trong câu này dùng «in the end». At the end of + danh từ nghĩa là ở cuối, vào phần cuối của một việc hay một khoảng thời gian: at the end of the month, at the end of the film. In the end nghĩa là cuối cùng, dùng để kể kết quả sau một lúc chờ đợi, suy nghĩ hay đổi ý: In the end, we took a taxi. In the end đứng riêng ở đầu hoặc cuối câu, không có of theo sau.",
+            "«end» ở cuối cụm «in the end», sau «the».",
+            "Đặt «in» trước «the» trong cụm «in the end»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4G0YHX0HKJBCGF6R2N6-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4G1SY1VVZW33K54P7WK",
+          "tokens": [
+            "There's",
+            "a",
+            "question-and-answer",
+            "session",
+            "the",
+            "at",
+            "end",
+            "of",
+            "the",
+            "talk."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "at the end",
+            "at end the",
+            "end at the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «at» trước «the» trong cụm «at the end». At the end of + danh từ nghĩa là ở cuối, vào phần cuối của một việc hay một khoảng thời gian: at the end of the month, at the end of the film. In the end nghĩa là cuối cùng, dùng để kể kết quả sau một lúc chờ đợi, suy nghĩ hay đổi ý: In the end, we took a taxi. In the end đứng riêng ở đầu hoặc cuối câu, không có of theo sau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "at the end of + N (ở cuối) ↔ in the end (cuối cùng)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4G1SY1VVZW33K54P7WH",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 30,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "At the end of + danh từ nghĩa là ở cuối, vào phần cuối của một việc hay một khoảng thời gian: at the end of the month, at the end of the film. In the end nghĩa là cuối cùng, dùng để kể kết quả sau một lúc chờ đợi, suy nghĩ hay đổi ý: In the end, we took a taxi. In the end đứng riêng ở đầu hoặc cuối câu, không có of theo sau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc at the end of + N (ở cuối) ↔ in the end (cuối cùng)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4G1SY1VVZW33K54P7WH": [
+            {
+              "start": 20,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4G1SY1VVZW33K54P7WJ": [
+            {
+              "start": 30,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4G1SY1VVZW33K54P7WK": [
+            {
+              "start": 38,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4ENA83RKRS7JXRMHGT5",
+        "sourceKey": "mixed-01M9M3J4ENA83RKRS7JXRMHGT5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4ENA83RKRS7JXRMHGT5",
+        "sourceKey": "mixed-01M9M3J4ENA83RKRS7JXRMHGT5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4F2ZK9SRMA6BVWPF3VV",
+        "sourceKey": "mixed-01M9M3J4F2ZK9SRMA6BVWPF3VV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4F2ZK9SRMA6BVWPF3VV",
+        "sourceKey": "mixed-01M9M3J4F2ZK9SRMA6BVWPF3VV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4F9T86CJDQKCRMPE5A9",
+        "sourceKey": "mixed-01M9M3J4F9T86CJDQKCRMPE5A9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4F9T86CJDQKCRMPE5A9",
+        "sourceKey": "mixed-01M9M3J4F9T86CJDQKCRMPE5A9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4G0YHX0HKJBCGF6R2N6",
+        "sourceKey": "mixed-01M9M3J4G0YHX0HKJBCGF6R2N6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4G0YHX0HKJBCGF6R2N6",
+        "sourceKey": "mixed-01M9M3J4G0YHX0HKJBCGF6R2N6-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-relative-non-defining",
+  "lessonId": "01M9M3J731WZ6SBNBS7XV3ANNZ",
+  "sourceSha256": "f414b19ab8166981b1a006989cf13142bf7cff94680c88c09088bf973086f063",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J731WZ6SBNBS7XV3ANP0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J731WZ6SBNBS7XV3ANP0-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J731WZ6SBNBS7XV3ANP1",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "the who joined",
+            "who joined the",
+            "who the joined",
+            "joined who the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «who joined the», sau «joined».",
+            "Trong câu này dùng «who joined the». Khi người nghe đã biết bạn đang nói về ai, bạn có thể kể thêm một điều về người đó bằng một mệnh đề bắt đầu bằng who. Mệnh đề này được tách ra bằng dấu phẩy. Who đứng ngay sau người được nói đến và thay cho he, she, they, nên bạn không phải nhắc lại người đó. Ví dụ, hai câu Mr Long is our accountant và He has worked here for twenty years gộp thành Mr Long, who has worked here for twenty years, is our accountant.",
+            "«the» đứng sau «joined» theo trật tự «who joined the».",
+            "Đặt «who» trước «joined» trong cụm «who joined the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J731WZ6SBNBS7XV3ANP0-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J731WZ6SBNBS7XV3ANP2",
+          "blankStart": 30,
+          "blankEnd": 40,
+          "options": [
+            "who our is",
+            "our who is",
+            "is who our",
+            "who is our"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«our» đứng sau «is» theo trật tự «who is our».",
+            "«our» ở cuối cụm «who is our», sau «is».",
+            "Đặt «who» trước «is» trong cụm «who is our».",
+            "Trong câu này dùng «who is our». Khi người nghe đã biết bạn đang nói về ai, bạn có thể kể thêm một điều về người đó bằng một mệnh đề bắt đầu bằng who. Mệnh đề này được tách ra bằng dấu phẩy. Who đứng ngay sau người được nói đến và thay cho he, she, they, nên bạn không phải nhắc lại người đó. Ví dụ, hai câu Mr Long is our accountant và He has worked here for twenty years gộp thành Mr Long, who has worked here for twenty years, is our accountant."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J731WZ6SBNBS7XV3ANP0-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J731WZ6SBNBS7XV3ANP3",
+          "tokens": [
+            "Lan,",
+            "speaks",
+            "who",
+            "three",
+            "languages,",
+            "works",
+            "at",
+            "the",
+            "hotel",
+            "reception."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "three who speaks",
+            "who three speaks",
+            "who speaks three"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «who» trước «speaks» trong cụm «who speaks three». Khi người nghe đã biết bạn đang nói về ai, bạn có thể kể thêm một điều về người đó bằng một mệnh đề bắt đầu bằng who. Mệnh đề này được tách ra bằng dấu phẩy. Who đứng ngay sau người được nói đến và thay cho he, she, they, nên bạn không phải nhắc lại người đó. Ví dụ, hai câu Mr Long is our accountant và He has worked here for twenty years gộp thành Mr Long, who has worked here for twenty years, is our accountant."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (người), who + V…, V… · S + V + N (người), who + V…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J731WZ6SBNBS7XV3ANP1",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi người nghe đã biết bạn đang nói về ai, bạn có thể kể thêm một điều về người đó bằng một mệnh đề bắt đầu bằng who. Mệnh đề này được tách ra bằng dấu phẩy. Who đứng ngay sau người được nói đến và thay cho he, she, they, nên bạn không phải nhắc lại người đó. Ví dụ, hai câu Mr Long is our accountant và He has worked here for twenty years gộp thành Mr Long, who has worked here for twenty years, is our accountant.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (người), who + V…, V… · S + V + N (người), who + V…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J731WZ6SBNBS7XV3ANP1": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J731WZ6SBNBS7XV3ANP2": [
+            {
+              "start": 30,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J731WZ6SBNBS7XV3ANP3": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J73DQTDDEESJXRAPNJ4X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J73DQTDDEESJXRAPNJ4X-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J73DQTDDEESJXRAPNJ4Y",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "only which is",
+            "is which only",
+            "which only is",
+            "which is only"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«only» ở cuối cụm «which is only», sau «is».",
+            "Đặt «which» trước «is» trong cụm «which is only».",
+            "«only» đứng sau «is» theo trật tự «which is only».",
+            "Trong câu này dùng «which is only». Với đồ vật, sự việc mà người nghe đã biết là cái nào, bạn kể thêm thông tin bằng một mệnh đề bắt đầu bằng which, cũng tách ra bằng dấu phẩy. Which thay cho it hoặc they, nên không phải nhắc lại vật đó. Ví dụ, The new menu has more vegetarian dishes và It starts on Monday gộp thành The new menu, which starts on Monday, has more vegetarian dishes."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J73DQTDDEESJXRAPNJ4X-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J73DQTDDEESJXRAPNJ4Z",
+          "blankStart": 13,
+          "blankEnd": 29,
+          "options": [
+            "which started at",
+            "at which started",
+            "started which at",
+            "which at started"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «which started at». Với đồ vật, sự việc mà người nghe đã biết là cái nào, bạn kể thêm thông tin bằng một mệnh đề bắt đầu bằng which, cũng tách ra bằng dấu phẩy. Which thay cho it hoặc they, nên không phải nhắc lại vật đó. Ví dụ, The new menu has more vegetarian dishes và It starts on Monday gộp thành The new menu, which starts on Monday, has more vegetarian dishes.",
+            "«at» ở cuối cụm «which started at», sau «started».",
+            "Đặt «which» trước «started» trong cụm «which started at».",
+            "«at» đứng sau «started» theo trật tự «which started at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J73DQTDDEESJXRAPNJ4X-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J73DQTDDEESJXRAPNJ50",
+          "tokens": [
+            "I've",
+            "attached",
+            "the",
+            "invoice,",
+            "shows",
+            "which",
+            "all",
+            "the",
+            "prices."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "which shows all",
+            "which all shows",
+            "all which shows"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «which» trước «shows» trong cụm «which shows all». Với đồ vật, sự việc mà người nghe đã biết là cái nào, bạn kể thêm thông tin bằng một mệnh đề bắt đầu bằng which, cũng tách ra bằng dấu phẩy. Which thay cho it hoặc they, nên không phải nhắc lại vật đó. Ví dụ, The new menu has more vegetarian dishes và It starts on Monday gộp thành The new menu, which starts on Monday, has more vegetarian dishes."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (vật), which + V…, V… · S + V + N (vật), which + V…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J73DQTDDEESJXRAPNJ4Y",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với đồ vật, sự việc mà người nghe đã biết là cái nào, bạn kể thêm thông tin bằng một mệnh đề bắt đầu bằng which, cũng tách ra bằng dấu phẩy. Which thay cho it hoặc they, nên không phải nhắc lại vật đó. Ví dụ, The new menu has more vegetarian dishes và It starts on Monday gộp thành The new menu, which starts on Monday, has more vegetarian dishes.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (vật), which + V…, V… · S + V + N (vật), which + V…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J73DQTDDEESJXRAPNJ4Y": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J73DQTDDEESJXRAPNJ4Z": [
+            {
+              "start": 13,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J73DQTDDEESJXRAPNJ50": [
+            {
+              "start": 27,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J73VX4894WS3Q0D3WCYE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J73VX4894WS3Q0D3WCYE-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J73VX4894WS3Q0D3WCYF",
+          "blankStart": 14,
+          "blankEnd": 28,
+          "options": [
+            "I which bought",
+            "bought which I",
+            "which I bought",
+            "which bought I"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «which» trước «I» trong cụm «which I bought».",
+            "«bought» ở cuối cụm «which I bought», sau «I».",
+            "Trong câu này dùng «which I bought». Có khi who hoặc which không làm chủ ngữ mà làm tân ngữ, tức là sau nó còn có một chủ ngữ khác làm hành động. Ví dụ trong The sofa, which we bought ten years ago, is still comfortable, người mua là we, còn which thay cho the sofa. Ở mệnh đề có dấu phẩy, who hay which lúc này vẫn bắt buộc phải có.",
+            "«bought» đứng sau «I» theo trật tự «which I bought»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J73VX4894WS3Q0D3WCYE-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J73VX4894WS3Q0D3WCYG",
+          "blankStart": 8,
+          "blankEnd": 26,
+          "options": [
+            "we who interviewed",
+            "who we interviewed",
+            "who interviewed we",
+            "interviewed who we"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «who» trước «we» trong cụm «who we interviewed».",
+            "Trong câu này dùng «who we interviewed». Có khi who hoặc which không làm chủ ngữ mà làm tân ngữ, tức là sau nó còn có một chủ ngữ khác làm hành động. Ví dụ trong The sofa, which we bought ten years ago, is still comfortable, người mua là we, còn which thay cho the sofa. Ở mệnh đề có dấu phẩy, who hay which lúc này vẫn bắt buộc phải có.",
+            "«interviewed» đứng sau «we» theo trật tự «who we interviewed».",
+            "«interviewed» ở cuối cụm «who we interviewed», sau «we»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J73VX4894WS3Q0D3WCYE-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J73VX4894WS3Q0D3WCYH",
+          "tokens": [
+            "The",
+            "hotel",
+            "breakfast,",
+            "we",
+            "which",
+            "had",
+            "every",
+            "morning,",
+            "was",
+            "excellent."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "which had we",
+            "which we had",
+            "had which we"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «which» trước «we» trong cụm «which we had». Có khi who hoặc which không làm chủ ngữ mà làm tân ngữ, tức là sau nó còn có một chủ ngữ khác làm hành động. Ví dụ trong The sofa, which we bought ten years ago, is still comfortable, người mua là we, còn which thay cho the sofa. Ở mệnh đề có dấu phẩy, who hay which lúc này vẫn bắt buộc phải có."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N, who / which + S + V…, V… (không bỏ who / which, không dùng that)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J73VX4894WS3Q0D3WCYF",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có khi who hoặc which không làm chủ ngữ mà làm tân ngữ, tức là sau nó còn có một chủ ngữ khác làm hành động. Ví dụ trong The sofa, which we bought ten years ago, is still comfortable, người mua là we, còn which thay cho the sofa. Ở mệnh đề có dấu phẩy, who hay which lúc này vẫn bắt buộc phải có.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N, who / which + S + V…, V… (không bỏ who / which, không dùng that)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J73VX4894WS3Q0D3WCYF": [
+            {
+              "start": 14,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J73VX4894WS3Q0D3WCYG": [
+            {
+              "start": 8,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J73VX4894WS3Q0D3WCYH": [
+            {
+              "start": 21,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J741KH81P2P9BSZF4J90",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J741KH81P2P9BSZF4J90-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J749E0VSS76WENATZCM0",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "stayed in Da",
+            "stayed Da in",
+            "in stayed Da",
+            "Da stayed in"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «stayed in Da». Khi kể thêm về một nơi như thành phố, khách sạn, văn phòng, bạn có hai cách. Nếu chính nơi đó làm chủ ngữ hay tân ngữ trong mệnh đề thì dùng which: Hanoi, which has many lakes, is lovely in autumn. Nếu khi nói riêng về nơi đó bạn cần there (We went hiking there) thì dùng where: Sapa, where we went hiking, was very cold.",
+            "«Da» đứng sau «in» theo trật tự «stayed in Da».",
+            "Đặt «stayed» trước «in» trong cụm «stayed in Da».",
+            "«Da» ở cuối cụm «stayed in Da», sau «in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J741KH81P2P9BSZF4J90-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J749E0VSS76WENATZCM4",
+          "blankStart": 27,
+          "blankEnd": 41,
+          "options": [
+            "in lived until",
+            "until lived in",
+            "lived in until",
+            "lived until in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «lived» trước «in» trong cụm «lived in until».",
+            "«until» ở cuối cụm «lived in until», sau «in».",
+            "Trong câu này dùng «lived in until». Khi kể thêm về một nơi như thành phố, khách sạn, văn phòng, bạn có hai cách. Nếu chính nơi đó làm chủ ngữ hay tân ngữ trong mệnh đề thì dùng which: Hanoi, which has many lakes, is lovely in autumn. Nếu khi nói riêng về nơi đó bạn cần there (We went hiking there) thì dùng where: Sapa, where we went hiking, was very cold.",
+            "«until» đứng sau «in» theo trật tự «lived in until»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J741KH81P2P9BSZF4J90-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9M3J749E0VSS76WENATZCM8",
+          "tokens": [
+            "Ben",
+            "Thanh",
+            "Market,",
+            "which",
+            "many",
+            "tourists",
+            "visit,",
+            "in",
+            "is",
+            "the",
+            "city",
+            "centre."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "is in the",
+            "the is in",
+            "is the in"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «in» trong cụm «is in the». Khi kể thêm về một nơi như thành phố, khách sạn, văn phòng, bạn có hai cách. Nếu chính nơi đó làm chủ ngữ hay tân ngữ trong mệnh đề thì dùng which: Hanoi, which has many lakes, is lovely in autumn. Nếu khi nói riêng về nơi đó bạn cần there (We went hiking there) thì dùng where: Sapa, where we went hiking, was very cold."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "place, which + V… · place, which + S + V (+ in) · place, where + S + V…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J741KH81P2P9BSZF4J91",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể thêm về một nơi như thành phố, khách sạn, văn phòng, bạn có hai cách. Nếu chính nơi đó làm chủ ngữ hay tân ngữ trong mệnh đề thì dùng which: Hanoi, which has many lakes, is lovely in autumn. Nếu khi nói riêng về nơi đó bạn cần there (We went hiking there) thì dùng where: Sapa, where we went hiking, was very cold.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc place, which + V… · place, which + S + V (+ in) · place, where + S + V…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J749E0VSS76WENATZCM0": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J749E0VSS76WENATZCM4": [
+            {
+              "start": 27,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J74K8N1VT6N0XW1G4WD3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J74K8N1VT6N0XW1G4WD3-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J74K8N1VT6N0XW1G4WD5",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "works brother who",
+            "who brother works",
+            "brother who works",
+            "brother works who"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«works» ở cuối cụm «brother who works», sau «who».",
+            "Đặt «brother» trước «who» trong cụm «brother who works».",
+            "Trong câu này dùng «brother who works». Cùng một mệnh đề, có dấu phẩy hay không sẽ cho câu hai nghĩa khác nhau. Có dấu phẩy: người nghe đã biết là ai, cái gì, mệnh đề chỉ kể thêm. Không có dấu phẩy (đã học ở bài who, which, that): mệnh đề giúp chọn ra người, vật nào trong nhiều người, nhiều vật. My sister, who is a lawyer, lives in Hue nghĩa là bạn chỉ có một chị; My sister who is a lawyer lives in Hue nghĩa là bạn có nhiều chị và đang nói về chị làm luật sư.",
+            "«works» đứng sau «who» theo trật tự «brother who works»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J74K8N1VT6N0XW1G4WD3-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J74K8N1VT6N0XW1G4WD8",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "Emma works who",
+            "Emma who works",
+            "who Emma works",
+            "works Emma who"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«works» đứng sau «who» theo trật tự «Emma who works».",
+            "Trong câu này dùng «Emma who works». Cùng một mệnh đề, có dấu phẩy hay không sẽ cho câu hai nghĩa khác nhau. Có dấu phẩy: người nghe đã biết là ai, cái gì, mệnh đề chỉ kể thêm. Không có dấu phẩy (đã học ở bài who, which, that): mệnh đề giúp chọn ra người, vật nào trong nhiều người, nhiều vật. My sister, who is a lawyer, lives in Hue nghĩa là bạn chỉ có một chị; My sister who is a lawyer lives in Hue nghĩa là bạn có nhiều chị và đang nói về chị làm luật sư.",
+            "Đặt «Emma» trước «who» trong cụm «Emma who works».",
+            "«works» ở cuối cụm «Emma who works», sau «who»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J74K8N1VT6N0XW1G4WD3-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J74K8N1VT6N0XW1G4WD9",
+          "tokens": [
+            "The",
+            "who",
+            "customers",
+            "complained",
+            "got",
+            "a",
+            "refund."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "complained customers who",
+            "customers complained who",
+            "customers who complained"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «customers» trước «who» trong cụm «customers who complained». Cùng một mệnh đề, có dấu phẩy hay không sẽ cho câu hai nghĩa khác nhau. Có dấu phẩy: người nghe đã biết là ai, cái gì, mệnh đề chỉ kể thêm. Không có dấu phẩy (đã học ở bài who, which, that): mệnh đề giúp chọn ra người, vật nào trong nhiều người, nhiều vật. My sister, who is a lawyer, lives in Hue nghĩa là bạn chỉ có một chị; My sister who is a lawyer lives in Hue nghĩa là bạn có nhiều chị và đang nói về chị làm luật sư."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N, who / which + V… (kể thêm) ↔ N who / which / that + V… (chọn ra)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J74K8N1VT6N0XW1G4WD4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cùng một mệnh đề, có dấu phẩy hay không sẽ cho câu hai nghĩa khác nhau. Có dấu phẩy: người nghe đã biết là ai, cái gì, mệnh đề chỉ kể thêm. Không có dấu phẩy (đã học ở bài who, which, that): mệnh đề giúp chọn ra người, vật nào trong nhiều người, nhiều vật. My sister, who is a lawyer, lives in Hue nghĩa là bạn chỉ có một chị; My sister who is a lawyer lives in Hue nghĩa là bạn có nhiều chị và đang nói về chị làm luật sư.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N, who / which + V… (kể thêm) ↔ N who / which / that + V… (chọn ra)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J74K8N1VT6N0XW1G4WD5": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J74K8N1VT6N0XW1G4WD8": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J74K8N1VT6N0XW1G4WD9": [
+            {
+              "start": 4,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J731WZ6SBNBS7XV3ANP0",
+        "sourceKey": "mixed-01M9M3J731WZ6SBNBS7XV3ANP0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J731WZ6SBNBS7XV3ANP0",
+        "sourceKey": "mixed-01M9M3J731WZ6SBNBS7XV3ANP0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J73DQTDDEESJXRAPNJ4X",
+        "sourceKey": "mixed-01M9M3J73DQTDDEESJXRAPNJ4X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J73DQTDDEESJXRAPNJ4X",
+        "sourceKey": "mixed-01M9M3J73DQTDDEESJXRAPNJ4X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J73VX4894WS3Q0D3WCYE",
+        "sourceKey": "mixed-01M9M3J73VX4894WS3Q0D3WCYE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J73VX4894WS3Q0D3WCYE",
+        "sourceKey": "mixed-01M9M3J73VX4894WS3Q0D3WCYE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J741KH81P2P9BSZF4J90",
+        "sourceKey": "mixed-01M9M3J741KH81P2P9BSZF4J90-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J741KH81P2P9BSZF4J90",
+        "sourceKey": "mixed-01M9M3J741KH81P2P9BSZF4J90-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J74K8N1VT6N0XW1G4WD3",
+        "sourceKey": "mixed-01M9M3J74K8N1VT6N0XW1G4WD3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J74K8N1VT6N0XW1G4WD3",
+        "sourceKey": "mixed-01M9M3J74K8N1VT6N0XW1G4WD3-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

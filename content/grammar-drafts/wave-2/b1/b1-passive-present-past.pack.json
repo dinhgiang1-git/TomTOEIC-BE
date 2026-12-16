@@ -1,0 +1,723 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-passive-present-past",
+  "lessonId": "01M9M3J6PMSFZS4DE5TA70P0VD",
+  "sourceSha256": "a0397c50560a1f68181c3677fc7f37d965557d6f177a11180987ea25632e31b0",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6PMSFZS4DE5TA70P0VE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6PMSFZS4DE5TA70P0VE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6PMSFZS4DE5TA70P0VF",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "is coffee grown",
+            "grown coffee is",
+            "coffee grown is",
+            "coffee is grown"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «coffee» trước «is» trong cụm «coffee is grown».",
+            "«grown» ở cuối cụm «coffee is grown», sau «is».",
+            "«grown» đứng sau «is» theo trật tự «coffee is grown».",
+            "Trong câu này dùng «coffee is grown». Câu bị động là câu mà chủ ngữ không tự làm việc đó, mà được hoặc bị người khác làm cho. Ở thì hiện tại đơn, động từ gồm am, is hoặc are rồi đến quá khứ phân từ (V3, dạng thứ ba của động từ), dùng cho sự thật, thói quen, việc lặp lại: These phones are made in Korea. Be chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6PMSFZS4DE5TA70P0VE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6PMSFZS4DE5TA70P0VG",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "are orders delivered",
+            "delivered orders are",
+            "orders are delivered",
+            "orders delivered are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «orders» trước «are» trong cụm «orders are delivered».",
+            "«delivered» ở cuối cụm «orders are delivered», sau «are».",
+            "Trong câu này dùng «orders are delivered». Câu bị động là câu mà chủ ngữ không tự làm việc đó, mà được hoặc bị người khác làm cho. Ở thì hiện tại đơn, động từ gồm am, is hoặc are rồi đến quá khứ phân từ (V3, dạng thứ ba của động từ), dùng cho sự thật, thói quen, việc lặp lại: These phones are made in Korea. Be chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are.",
+            "«delivered» đứng sau «are» theo trật tự «orders are delivered»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6PMSFZS4DE5TA70P0VE-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6PMSFZS4DE5TA70P0VK",
+          "tokens": [
+            "The",
+            "meeting",
+            "is",
+            "room",
+            "cleaned",
+            "every",
+            "evening."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "room cleaned is",
+            "room is cleaned",
+            "cleaned room is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «room» trước «is» trong cụm «room is cleaned». Câu bị động là câu mà chủ ngữ không tự làm việc đó, mà được hoặc bị người khác làm cho. Ở thì hiện tại đơn, động từ gồm am, is hoặc are rồi đến quá khứ phân từ (V3, dạng thứ ba của động từ), dùng cho sự thật, thói quen, việc lặp lại: These phones are made in Korea. Be chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6PMSFZS4DE5TA70P0VF",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu bị động là câu mà chủ ngữ không tự làm việc đó, mà được hoặc bị người khác làm cho. Ở thì hiện tại đơn, động từ gồm am, is hoặc are rồi đến quá khứ phân từ (V3, dạng thứ ba của động từ), dùng cho sự thật, thói quen, việc lặp lại: These phones are made in Korea. Be chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6PMSFZS4DE5TA70P0VF": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6PMSFZS4DE5TA70P0VG": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6PMSFZS4DE5TA70P0VK": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6PVV0PAQDZ3HRMXBF2Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6PVV0PAQDZ3HRMXBF2Y-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6PVV0PAQDZ3HRMXBF2Z",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "hotel built was",
+            "was hotel built",
+            "hotel was built",
+            "built hotel was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«built» đứng sau «was» theo trật tự «hotel was built».",
+            "Đặt «hotel» trước «was» trong cụm «hotel was built».",
+            "Trong câu này dùng «hotel was built». Khi việc được làm cho chủ ngữ đã xảy ra và kết thúc trong quá khứ, dùng was hoặc were rồi đến V3: The bridge was built in 1990. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. So với hiện tại đơn, chỉ cần đổi be, V3 giữ nguyên: is sent thành was sent.",
+            "«built» ở cuối cụm «hotel was built», sau «was»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6PVV0PAQDZ3HRMXBF2Y-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6PVV0PAQDZ3HRMXBF30",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "was wallet stolen",
+            "wallet stolen was",
+            "wallet was stolen",
+            "stolen wallet was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «wallet» trước «was» trong cụm «wallet was stolen».",
+            "«stolen» đứng sau «was» theo trật tự «wallet was stolen».",
+            "Trong câu này dùng «wallet was stolen». Khi việc được làm cho chủ ngữ đã xảy ra và kết thúc trong quá khứ, dùng was hoặc were rồi đến V3: The bridge was built in 1990. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. So với hiện tại đơn, chỉ cần đổi be, V3 giữ nguyên: is sent thành was sent.",
+            "«stolen» ở cuối cụm «wallet was stolen», sau «was»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6PVV0PAQDZ3HRMXBF2Y-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6PVV0PAQDZ3HRMXBF31",
+          "tokens": [
+            "The",
+            "were",
+            "goods",
+            "shipped",
+            "last",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "goods were shipped",
+            "shipped goods were",
+            "goods shipped were"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «goods» trước «were» trong cụm «goods were shipped». Khi việc được làm cho chủ ngữ đã xảy ra và kết thúc trong quá khứ, dùng was hoặc were rồi đến V3: The bridge was built in 1990. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. So với hiện tại đơn, chỉ cần đổi be, V3 giữ nguyên: is sent thành was sent."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were + V3 (+ thời gian quá khứ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6PVV0PAQDZ3HRMXBF2Z",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi việc được làm cho chủ ngữ đã xảy ra và kết thúc trong quá khứ, dùng was hoặc were rồi đến V3: The bridge was built in 1990. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. So với hiện tại đơn, chỉ cần đổi be, V3 giữ nguyên: is sent thành was sent.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were + V3 (+ thời gian quá khứ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6PVV0PAQDZ3HRMXBF2Z": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6PVV0PAQDZ3HRMXBF30": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6PVV0PAQDZ3HRMXBF31": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6Q9GGS9A6EZ9D4V1HFE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6Q9GGS9A6EZ9D4V1HFE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6Q9GGS9A6EZ9D4V1HFF",
+          "blankStart": 24,
+          "blankEnd": 37,
+          "options": [
+            "written Mr by",
+            "Mr written by",
+            "written by Mr",
+            "by written Mr"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«Mr» đứng sau «by» theo trật tự «written by Mr».",
+            "«Mr» ở cuối cụm «written by Mr», sau «by».",
+            "Trong câu này dùng «written by Mr». Để đổi câu chủ động có tân ngữ sang bị động: đưa tân ngữ lên đầu làm chủ ngữ, chia be theo thì của câu cũ (hiện tại dùng am, is, are; quá khứ dùng was, were), đổi động từ thành V3, còn người làm đặt sau by hoặc bỏ đi. Ví dụ: My mum makes these cakes thành These cakes are made by my mum. Phần thời gian, nơi chốn như in 2020, at the airport giữ nguyên.",
+            "Đặt «written» trước «by» trong cụm «written by Mr»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6Q9GGS9A6EZ9D4V1HFE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6Q9GGS9A6EZ9D4V1HFG",
+          "blankStart": 7,
+          "blankEnd": 25,
+          "options": [
+            "interviewed by two",
+            "by interviewed two",
+            "two interviewed by",
+            "interviewed two by"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «interviewed by two». Để đổi câu chủ động có tân ngữ sang bị động: đưa tân ngữ lên đầu làm chủ ngữ, chia be theo thì của câu cũ (hiện tại dùng am, is, are; quá khứ dùng was, were), đổi động từ thành V3, còn người làm đặt sau by hoặc bỏ đi. Ví dụ: My mum makes these cakes thành These cakes are made by my mum. Phần thời gian, nơi chốn như in 2020, at the airport giữ nguyên.",
+            "Đặt «interviewed» trước «by» trong cụm «interviewed by two».",
+            "«two» ở cuối cụm «interviewed by two», sau «by».",
+            "«two» đứng sau «by» theo trật tự «interviewed by two»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6Q9GGS9A6EZ9D4V1HFE-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6Q9GGS9A6EZ9D4V1HFH",
+          "tokens": [
+            "We",
+            "were",
+            "met",
+            "at",
+            "the",
+            "by",
+            "airport",
+            "the",
+            "hotel",
+            "driver."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "the airport by",
+            "airport the by",
+            "airport by the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «airport» trước «by» trong cụm «airport by the». Để đổi câu chủ động có tân ngữ sang bị động: đưa tân ngữ lên đầu làm chủ ngữ, chia be theo thì của câu cũ (hiện tại dùng am, is, are; quá khứ dùng was, were), đổi động từ thành V3, còn người làm đặt sau by hoặc bỏ đi. Ví dụ: My mum makes these cakes thành These cakes are made by my mum. Phần thời gian, nơi chốn như in 2020, at the airport giữ nguyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + O → O (làm S) + be + V3 (+ by + người làm)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6Q9GGS9A6EZ9D4V1HFF",
+        "anchorSpans": [
+          {
+            "start": 24,
+            "end": 37,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để đổi câu chủ động có tân ngữ sang bị động: đưa tân ngữ lên đầu làm chủ ngữ, chia be theo thì của câu cũ (hiện tại dùng am, is, are; quá khứ dùng was, were), đổi động từ thành V3, còn người làm đặt sau by hoặc bỏ đi. Ví dụ: My mum makes these cakes thành These cakes are made by my mum. Phần thời gian, nơi chốn như in 2020, at the airport giữ nguyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + O → O (làm S) + be + V3 (+ by + người làm)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6Q9GGS9A6EZ9D4V1HFF": [
+            {
+              "start": 24,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6Q9GGS9A6EZ9D4V1HFG": [
+            {
+              "start": 7,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6Q9GGS9A6EZ9D4V1HFH": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6QPGJ1NNGXAJYVDHNDJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6QPGJ1NNGXAJYVDHNDJ-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6QSXCFWVNMB8X7FHPV9",
+          "blankStart": 36,
+          "blankEnd": 49,
+          "options": [
+            "at nobody was",
+            "nobody was at",
+            "was nobody at",
+            "nobody at was"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» ở cuối cụm «nobody was at», sau «was».",
+            "Trong câu này dùng «nobody was at». Câu bị động đã có be, nên muốn phủ định chỉ cần thêm not sau be, muốn hỏi chỉ cần đưa be lên trước chủ ngữ, không cần do, does, did. Ví dụ: The invoice wasn't paid, Was the invoice paid? Câu hỏi có từ để hỏi thì đặt từ đó trước be: When was it built?",
+            "Đặt «nobody» trước «was» trong cụm «nobody was at».",
+            "«at» đứng sau «was» theo trật tự «nobody was at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6QPGJ1NNGXAJYVDHNDJ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6QXDE2KBEADHHX3B1TG",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "often the are",
+            "the often are",
+            "often are the",
+            "are often the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «are» theo trật tự «often are the».",
+            "«the» ở cuối cụm «often are the», sau «are».",
+            "Trong câu này dùng «often are the». Câu bị động đã có be, nên muốn phủ định chỉ cần thêm not sau be, muốn hỏi chỉ cần đưa be lên trước chủ ngữ, không cần do, does, did. Ví dụ: The invoice wasn't paid, Was the invoice paid? Câu hỏi có từ để hỏi thì đặt từ đó trước be: When was it built?",
+            "Đặt «often» trước «are» trong cụm «often are the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6QPGJ1NNGXAJYVDHNDJ-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6QXDE2KBEADHHX3B1TN",
+          "tokens": [
+            "When",
+            "was",
+            "the",
+            "hotel",
+            "built?",
+            "-",
+            "was",
+            "It",
+            "built",
+            "in",
+            "1998."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "built It was",
+            "It was built",
+            "It built was"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «It» trước «was» trong cụm «It was built». Câu bị động đã có be, nên muốn phủ định chỉ cần thêm not sau be, muốn hỏi chỉ cần đưa be lên trước chủ ngữ, không cần do, does, did. Ví dụ: The invoice wasn't paid, Was the invoice paid? Câu hỏi có từ để hỏi thì đặt từ đó trước be: When was it built?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + isn't / aren't / wasn't / weren't + V3 · (Wh-) + is / are / was / were + S + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6QPGJ1NNGXAJYVDHNDK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu bị động đã có be, nên muốn phủ định chỉ cần thêm not sau be, muốn hỏi chỉ cần đưa be lên trước chủ ngữ, không cần do, does, did. Ví dụ: The invoice wasn't paid, Was the invoice paid? Câu hỏi có từ để hỏi thì đặt từ đó trước be: When was it built?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + isn't / aren't / wasn't / weren't + V3 · (Wh-) + is / are / was / were + S + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J6R2SYE0RAWCRQ6ZNNE9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6R2SYE0RAWCRQ6ZNNE9-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6R2SYE0RAWCRQ6ZNNEB",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "designed by a",
+            "a designed by",
+            "designed a by",
+            "by designed a"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «designed by a». Bị động hay dùng khi người làm không rõ hoặc không quan trọng, nên phần lớn câu bị động không có by: My bike was stolen last night. Chỉ thêm by khi người nghe cần biết ai hoặc cái gì gây ra việc đó: This picture was painted by my grandfather. Còn dụng cụ mà người làm cầm để làm thì đi với with: The box was opened with a knife.",
+            "«a» ở cuối cụm «designed by a», sau «by».",
+            "«a» đứng sau «by» theo trật tự «designed by a».",
+            "Đặt «designed» trước «by» trong cụm «designed by a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6R2SYE0RAWCRQ6ZNNE9-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6R3XY08M8ZBGQVQP3GA",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "by down the",
+            "down by the",
+            "the down by",
+            "down the by"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «down» trước «by» trong cụm «down by the».",
+            "Trong câu này dùng «down by the». Bị động hay dùng khi người làm không rõ hoặc không quan trọng, nên phần lớn câu bị động không có by: My bike was stolen last night. Chỉ thêm by khi người nghe cần biết ai hoặc cái gì gây ra việc đó: This picture was painted by my grandfather. Còn dụng cụ mà người làm cầm để làm thì đi với with: The box was opened with a knife.",
+            "«the» ở cuối cụm «down by the», sau «by».",
+            "«the» đứng sau «by» theo trật tự «down by the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6R2SYE0RAWCRQ6ZNNE9-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6R3XY08M8ZBGQVQP3GB",
+          "tokens": [
+            "The",
+            "lock",
+            "was",
+            "with",
+            "broken",
+            "a",
+            "hammer."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "a broken with",
+            "broken a with",
+            "broken with a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «broken» trước «with» trong cụm «broken with a». Bị động hay dùng khi người làm không rõ hoặc không quan trọng, nên phần lớn câu bị động không có by: My bike was stolen last night. Chỉ thêm by khi người nghe cần biết ai hoặc cái gì gây ra việc đó: This picture was painted by my grandfather. Còn dụng cụ mà người làm cầm để làm thì đi với with: The box was opened with a knife."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + V3 (+ by + người làm / nguyên nhân) · be + V3 + with + dụng cụ",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6R2SYE0RAWCRQ6ZNNEA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bị động hay dùng khi người làm không rõ hoặc không quan trọng, nên phần lớn câu bị động không có by: My bike was stolen last night. Chỉ thêm by khi người nghe cần biết ai hoặc cái gì gây ra việc đó: This picture was painted by my grandfather. Còn dụng cụ mà người làm cầm để làm thì đi với with: The box was opened with a knife.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + V3 (+ by + người làm / nguyên nhân) · be + V3 + with + dụng cụ."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6R2SYE0RAWCRQ6ZNNEB": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6R3XY08M8ZBGQVQP3GA": [
+            {
+              "start": 27,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6R3XY08M8ZBGQVQP3GB": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6RDWAFZ2WE9NQ9P062V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6RDWAFZ2WE9NQ9P062V-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6RE4E3F089WH61T2YFA",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "caused was by",
+            "was caused by",
+            "by was caused",
+            "was by caused"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «was» trước «caused» trong cụm «was caused by».",
+            "Trong câu này dùng «was caused by». Bị động đưa tân ngữ lên làm chủ ngữ, nên động từ không có tân ngữ đứng sau thì không có bị động. Những động từ như happen (xảy ra), arrive (đến), die (chết), seem (có vẻ), come, fall, rise luôn ở dạng chủ động: The accident happened at night. Muốn nói có ai hay cái gì gây ra, hãy dùng động từ có tân ngữ: The accident was caused by ice on the road.",
+            "«by» ở cuối cụm «was caused by», sau «caused».",
+            "«by» đứng sau «caused» theo trật tự «was caused by»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6RDWAFZ2WE9NQ9P062V-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6RE4E3F089WH61T2YFC",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "was to delivered",
+            "to was delivered",
+            "was delivered to",
+            "delivered was to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «delivered» theo trật tự «was delivered to».",
+            "«to» ở cuối cụm «was delivered to», sau «delivered».",
+            "Trong câu này dùng «was delivered to». Bị động đưa tân ngữ lên làm chủ ngữ, nên động từ không có tân ngữ đứng sau thì không có bị động. Những động từ như happen (xảy ra), arrive (đến), die (chết), seem (có vẻ), come, fall, rise luôn ở dạng chủ động: The accident happened at night. Muốn nói có ai hay cái gì gây ra, hãy dùng động từ có tân ngữ: The accident was caused by ice on the road.",
+            "Đặt «was» trước «delivered» trong cụm «was delivered to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6RDWAFZ2WE9NQ9P062V-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6RJZ7FZQHBG0NJ6Q0P1",
+          "tokens": [
+            "The",
+            "problem",
+            "caused",
+            "was",
+            "by",
+            "a",
+            "software",
+            "error."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "was caused by",
+            "by was caused",
+            "was by caused"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «caused» trong cụm «was caused by». Bị động đưa tân ngữ lên làm chủ ngữ, nên động từ không có tân ngữ đứng sau thì không có bị động. Những động từ như happen (xảy ra), arrive (đến), die (chết), seem (có vẻ), come, fall, rise luôn ở dạng chủ động: The accident happened at night. Muốn nói có ai hay cái gì gây ra, hãy dùng động từ có tân ngữ: The accident was caused by ice on the road."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + happen / arrive / die / seem (không có bị động) ↔ S + be + caused / delivered / killed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6RE4E3F089WH61T2YF9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bị động đưa tân ngữ lên làm chủ ngữ, nên động từ không có tân ngữ đứng sau thì không có bị động. Những động từ như happen (xảy ra), arrive (đến), die (chết), seem (có vẻ), come, fall, rise luôn ở dạng chủ động: The accident happened at night. Muốn nói có ai hay cái gì gây ra, hãy dùng động từ có tân ngữ: The accident was caused by ice on the road.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + happen / arrive / die / seem (không có bị động) ↔ S + be + caused / delivered / killed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6RE4E3F089WH61T2YFA": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6RE4E3F089WH61T2YFC": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6PMSFZS4DE5TA70P0VE",
+        "sourceKey": "mixed-01M9M3J6PMSFZS4DE5TA70P0VE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6PMSFZS4DE5TA70P0VE",
+        "sourceKey": "mixed-01M9M3J6PMSFZS4DE5TA70P0VE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6PVV0PAQDZ3HRMXBF2Y",
+        "sourceKey": "mixed-01M9M3J6PVV0PAQDZ3HRMXBF2Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6PVV0PAQDZ3HRMXBF2Y",
+        "sourceKey": "mixed-01M9M3J6PVV0PAQDZ3HRMXBF2Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6Q9GGS9A6EZ9D4V1HFE",
+        "sourceKey": "mixed-01M9M3J6Q9GGS9A6EZ9D4V1HFE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6Q9GGS9A6EZ9D4V1HFE",
+        "sourceKey": "mixed-01M9M3J6Q9GGS9A6EZ9D4V1HFE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6QPGJ1NNGXAJYVDHNDJ",
+        "sourceKey": "mixed-01M9M3J6QPGJ1NNGXAJYVDHNDJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6QPGJ1NNGXAJYVDHNDJ",
+        "sourceKey": "mixed-01M9M3J6QPGJ1NNGXAJYVDHNDJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6R2SYE0RAWCRQ6ZNNE9",
+        "sourceKey": "mixed-01M9M3J6R2SYE0RAWCRQ6ZNNE9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6R2SYE0RAWCRQ6ZNNE9",
+        "sourceKey": "mixed-01M9M3J6R2SYE0RAWCRQ6ZNNE9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6RDWAFZ2WE9NQ9P062V",
+        "sourceKey": "mixed-01M9M3J6RDWAFZ2WE9NQ9P062V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6RDWAFZ2WE9NQ9P062V",
+        "sourceKey": "mixed-01M9M3J6RDWAFZ2WE9NQ9P062V-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

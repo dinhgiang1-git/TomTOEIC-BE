@@ -1,0 +1,567 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-quite-rather-fairly-pretty",
+  "lessonId": "01M9M3J6ADKWKZF4XZMKAKV5CS",
+  "sourceSha256": "338023e7f5d8563b6c3c7a10d2fd34cf5639489c2f937ff46f823a55330fd6ea",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6ADKWKZF4XZMKAKV5CT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6ADKWKZF4XZMKAKV5CT-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6ADKWKZF4XZMKAKV5CX",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "a cold bit",
+            "bit a cold",
+            "a bit cold",
+            "cold a bit"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«cold» đứng sau «bit» theo trật tự «a bit cold».",
+            "Đặt «a» trước «bit» trong cụm «a bit cold».",
+            "Trong câu này dùng «a bit cold». Từ chỉ mức độ là từ đứng ngay trước một tính từ hay trạng từ để cho biết tính chất đó mạnh hay nhẹ tới đâu. Xếp từ nhẹ đến mạnh: a bit (hơi), fairly (tương đối), quite (khá), pretty và rather (khá là), rồi mới đến very (rất). Khi tính từ đứng một mình hoặc đi với trạng từ, bạn chỉ cần đặt từ chỉ mức độ ngay phía trước: The hotel room was quite small. The printer works fairly quickly.",
+            "«cold» ở cuối cụm «a bit cold», sau «bit»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6ADKWKZF4XZMKAKV5CT-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6AN8P01CMDB0J0FT6JX",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "was rather heavy",
+            "rather was heavy",
+            "heavy was rather",
+            "was heavy rather"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was rather heavy». Từ chỉ mức độ là từ đứng ngay trước một tính từ hay trạng từ để cho biết tính chất đó mạnh hay nhẹ tới đâu. Xếp từ nhẹ đến mạnh: a bit (hơi), fairly (tương đối), quite (khá), pretty và rather (khá là), rồi mới đến very (rất). Khi tính từ đứng một mình hoặc đi với trạng từ, bạn chỉ cần đặt từ chỉ mức độ ngay phía trước: The hotel room was quite small. The printer works fairly quickly.",
+            "Đặt «was» trước «rather» trong cụm «was rather heavy».",
+            "«heavy» ở cuối cụm «was rather heavy», sau «rather».",
+            "«heavy» đứng sau «rather» theo trật tự «was rather heavy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6ADKWKZF4XZMKAKV5CT-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6AN8P01CMDB0J0FT6JZ",
+          "tokens": [
+            "The",
+            "office",
+            "quite",
+            "is",
+            "busy",
+            "on",
+            "Mondays."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is quite busy",
+            "busy is quite",
+            "is busy quite"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «quite» trong cụm «is quite busy». Từ chỉ mức độ là từ đứng ngay trước một tính từ hay trạng từ để cho biết tính chất đó mạnh hay nhẹ tới đâu. Xếp từ nhẹ đến mạnh: a bit (hơi), fairly (tương đối), quite (khá), pretty và rather (khá là), rồi mới đến very (rất). Khi tính từ đứng một mình hoặc đi với trạng từ, bạn chỉ cần đặt từ chỉ mức độ ngay phía trước: The hotel room was quite small. The printer works fairly quickly."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a bit < fairly < quite < pretty, rather < very (+ Adj / Adv)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6ADKWKZF4XZMKAKV5CV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Từ chỉ mức độ là từ đứng ngay trước một tính từ hay trạng từ để cho biết tính chất đó mạnh hay nhẹ tới đâu. Xếp từ nhẹ đến mạnh: a bit (hơi), fairly (tương đối), quite (khá), pretty và rather (khá là), rồi mới đến very (rất). Khi tính từ đứng một mình hoặc đi với trạng từ, bạn chỉ cần đặt từ chỉ mức độ ngay phía trước: The hotel room was quite small. The printer works fairly quickly.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a bit < fairly < quite < pretty, rather < very (+ Adj / Adv)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6ADKWKZF4XZMKAKV5CX": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6AN8P01CMDB0J0FT6JX": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6AZKFE701X6YM4XRGTT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6AZKFE701X6YM4XRGTT-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6AZKFE701X6YM4XRGTW",
+          "blankStart": 15,
+          "blankEnd": 30,
+          "options": [
+            "expensive a bit",
+            "a expensive bit",
+            "a bit expensive",
+            "bit a expensive"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«expensive» ở cuối cụm «a bit expensive», sau «bit».",
+            "«expensive» đứng sau «bit» theo trật tự «a bit expensive».",
+            "Trong câu này dùng «a bit expensive». Ngoài mức độ, a bit và rather còn cho biết người nói không thích điều đó: lạnh hơn, đắt hơn, muộn hơn mình muốn. Ví dụ: This jacket is a bit expensive for me. Rather mà đi với điều hay thì lại cho thấy người nói bất ngờ, không ngờ nó tốt như vậy: The canteen food is rather good.",
+            "Đặt «a» trước «bit» trong cụm «a bit expensive»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6AZKFE701X6YM4XRGTT-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6AZKFE701X6YM4XRGTX",
+          "blankStart": 17,
+          "blankEnd": 38,
+          "options": [
+            "were difficult rather",
+            "rather were difficult",
+            "were rather difficult",
+            "difficult were rather"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«difficult» đứng sau «rather» theo trật tự «were rather difficult».",
+            "Đặt «were» trước «rather» trong cụm «were rather difficult».",
+            "Trong câu này dùng «were rather difficult». Ngoài mức độ, a bit và rather còn cho biết người nói không thích điều đó: lạnh hơn, đắt hơn, muộn hơn mình muốn. Ví dụ: This jacket is a bit expensive for me. Rather mà đi với điều hay thì lại cho thấy người nói bất ngờ, không ngờ nó tốt như vậy: The canteen food is rather good.",
+            "«difficult» ở cuối cụm «were rather difficult», sau «rather»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6AZKFE701X6YM4XRGTT-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6B33NGB5DFW7YXQQ0WM",
+          "tokens": [
+            "My",
+            "coffee",
+            "is",
+            "bit",
+            "a",
+            "cold",
+            "now."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "a cold bit",
+            "a bit cold",
+            "cold a bit"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «bit» trong cụm «a bit cold». Ngoài mức độ, a bit và rather còn cho biết người nói không thích điều đó: lạnh hơn, đắt hơn, muộn hơn mình muốn. Ví dụ: This jacket is a bit expensive for me. Rather mà đi với điều hay thì lại cho thấy người nói bất ngờ, không ngờ nó tốt như vậy: The canteen food is rather good."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a bit + Adj / Adv (điều không mong muốn) · rather + Adj (điều không hay ↔ điều hay bất ngờ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6AZKFE701X6YM4XRGTV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ngoài mức độ, a bit và rather còn cho biết người nói không thích điều đó: lạnh hơn, đắt hơn, muộn hơn mình muốn. Ví dụ: This jacket is a bit expensive for me. Rather mà đi với điều hay thì lại cho thấy người nói bất ngờ, không ngờ nó tốt như vậy: The canteen food is rather good.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a bit + Adj / Adv (điều không mong muốn) · rather + Adj (điều không hay ↔ điều hay bất ngờ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6AZKFE701X6YM4XRGTW": [
+            {
+              "start": 15,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6AZKFE701X6YM4XRGTX": [
+            {
+              "start": 17,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6BBTWCHPY6YPV7299TJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6BBTWCHPY6YPV7299TJ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6BBTWCHPY6YPV7299TK",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "is fairly quiet",
+            "fairly is quiet",
+            "is quiet fairly",
+            "quiet is fairly"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is fairly quiet». Fairly dùng khi điều gì đó ổn, ở mức vừa phải, không có gì đặc biệt: Our office is fairly quiet in the afternoon. Pretty mạnh gần như quite, nhưng là từ thân mật, hay dùng khi nói chuyện hoặc nhắn tin với người quen: I'm pretty tired after the long flight.",
+            "Đặt «is» trước «fairly» trong cụm «is fairly quiet».",
+            "«quiet» đứng sau «fairly» theo trật tự «is fairly quiet».",
+            "«quiet» ở cuối cụm «is fairly quiet», sau «fairly»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6BBTWCHPY6YPV7299TJ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6BDD6FVPT3RZY5A2R24",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "pretty did well",
+            "well did pretty",
+            "did pretty well",
+            "did well pretty"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «did» trước «pretty» trong cụm «did pretty well».",
+            "«well» ở cuối cụm «did pretty well», sau «pretty».",
+            "Trong câu này dùng «did pretty well». Fairly dùng khi điều gì đó ổn, ở mức vừa phải, không có gì đặc biệt: Our office is fairly quiet in the afternoon. Pretty mạnh gần như quite, nhưng là từ thân mật, hay dùng khi nói chuyện hoặc nhắn tin với người quen: I'm pretty tired after the long flight.",
+            "«well» đứng sau «pretty» theo trật tự «did pretty well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6BBTWCHPY6YPV7299TJ-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6BDD6FVPT3RZY5A2R25",
+          "tokens": [
+            "Linh",
+            "is",
+            "pretty,",
+            "and",
+            "pretty",
+            "she's",
+            "smart",
+            "too."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "she's smart pretty",
+            "she's pretty smart",
+            "smart she's pretty"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she's» trước «pretty» trong cụm «she's pretty smart». Fairly dùng khi điều gì đó ổn, ở mức vừa phải, không có gì đặc biệt: Our office is fairly quiet in the afternoon. Pretty mạnh gần như quite, nhưng là từ thân mật, hay dùng khi nói chuyện hoặc nhắn tin với người quen: I'm pretty tired after the long flight."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "fairly + Adj / Adv (ổn, vừa phải) · pretty + Adj / Adv (khá là, thân mật) ↔ pretty + N / be + pretty (xinh)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6BBTWCHPY6YPV7299TK",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Fairly dùng khi điều gì đó ổn, ở mức vừa phải, không có gì đặc biệt: Our office is fairly quiet in the afternoon. Pretty mạnh gần như quite, nhưng là từ thân mật, hay dùng khi nói chuyện hoặc nhắn tin với người quen: I'm pretty tired after the long flight.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc fairly + Adj / Adv (ổn, vừa phải) · pretty + Adj / Adv (khá là, thân mật) ↔ pretty + N / be + pretty (xinh)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6BBTWCHPY6YPV7299TK": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6BDD6FVPT3RZY5A2R24": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6BDD6FVPT3RZY5A2R25": [
+            {
+              "start": 20,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6BKM587J0T9RCA991A7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6BKM587J0T9RCA991A7-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6BY2GS0R7YCYDT2TN95",
+          "blankStart": 5,
+          "blankEnd": 24,
+          "options": [
+            "to quite impossible",
+            "impossible quite to",
+            "quite impossible to",
+            "quite to impossible"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «quite impossible to», sau «impossible».",
+            "Đặt «quite» trước «impossible» trong cụm «quite impossible to».",
+            "Trong câu này dùng «quite impossible to». Quite có hai nghĩa, và tính từ đứng sau cho biết nghĩa nào. Với tính từ thường như good, cold thì quite là khá. Với tính từ vốn đã chỉ mức trọn vẹn như sure, right, true, impossible, perfect thì quite nghĩa là hoàn toàn: You're quite right.",
+            "«to» đứng sau «impossible» theo trật tự «quite impossible to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6BKM587J0T9RCA991A7-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6BY2GS0R7YCYDT2TN99",
+          "blankStart": 16,
+          "blankEnd": 30,
+          "options": [
+            "to quite right",
+            "quite right to",
+            "quite to right",
+            "right quite to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «quite right to», sau «right».",
+            "Trong câu này dùng «quite right to». Quite có hai nghĩa, và tính từ đứng sau cho biết nghĩa nào. Với tính từ thường như good, cold thì quite là khá. Với tính từ vốn đã chỉ mức trọn vẹn như sure, right, true, impossible, perfect thì quite nghĩa là hoàn toàn: You're quite right.",
+            "«to» đứng sau «right» theo trật tự «quite right to».",
+            "Đặt «quite» trước «right» trong cụm «quite right to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6BKM587J0T9RCA991A7-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6BY2GS0R7YCYDT2TN9F",
+          "tokens": [
+            "It's",
+            "impossible",
+            "quite",
+            "to",
+            "get",
+            "there",
+            "in",
+            "ten",
+            "minutes."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to quite impossible",
+            "quite to impossible",
+            "quite impossible to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «quite» trước «impossible» trong cụm «quite impossible to». Quite có hai nghĩa, và tính từ đứng sau cho biết nghĩa nào. Với tính từ thường như good, cold thì quite là khá. Với tính từ vốn đã chỉ mức trọn vẹn như sure, right, true, impossible, perfect thì quite nghĩa là hoàn toàn: You're quite right."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "quite + sure / right / true / impossible / perfect (= hoàn toàn) ↔ pretty / fairly + sure (= khá chắc)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6BKM587J0T9RCA991A8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Quite có hai nghĩa, và tính từ đứng sau cho biết nghĩa nào. Với tính từ thường như good, cold thì quite là khá. Với tính từ vốn đã chỉ mức trọn vẹn như sure, right, true, impossible, perfect thì quite nghĩa là hoàn toàn: You're quite right.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc quite + sure / right / true / impossible / perfect (= hoàn toàn) ↔ pretty / fairly + sure (= khá chắc)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J6BY2GS0R7YCYDT2TN9P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6BY2GS0R7YCYDT2TN9P-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6C7A8GQFH82TCER46CF",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "an has quite",
+            "has quite an",
+            "quite has an",
+            "has an quite"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«an» ở cuối cụm «has quite an», sau «quite».",
+            "Trong câu này dùng «has quite an». Khi tính từ đi với danh từ số ít có a hay an, các từ chỉ mức độ đứng ở chỗ khác nhau. Quite đứng trước a: It was quite a difficult interview. Fairly, pretty, very đứng sau a, ngay trước tính từ: a fairly cheap hotel. Rather đứng trước hay sau a đều được: rather a long meeting hoặc a rather long meeting.",
+            "Đặt «has» trước «quite» trong cụm «has quite an».",
+            "«an» đứng sau «quite» theo trật tự «has quite an»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6BY2GS0R7YCYDT2TN9P-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6C7A8GQFH82TCER46CR",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "was quite an",
+            "an was quite",
+            "quite was an",
+            "was an quite"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was quite an». Khi tính từ đi với danh từ số ít có a hay an, các từ chỉ mức độ đứng ở chỗ khác nhau. Quite đứng trước a: It was quite a difficult interview. Fairly, pretty, very đứng sau a, ngay trước tính từ: a fairly cheap hotel. Rather đứng trước hay sau a đều được: rather a long meeting hoặc a rather long meeting.",
+            "«an» ở cuối cụm «was quite an», sau «quite».",
+            "Đặt «was» trước «quite» trong cụm «was quite an».",
+            "«an» đứng sau «quite» theo trật tự «was quite an»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6BY2GS0R7YCYDT2TN9P-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6CD5BWGV2WEDB1WPV41",
+          "tokens": [
+            "This",
+            "quite",
+            "is",
+            "an",
+            "easy",
+            "question."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is quite an",
+            "an is quite",
+            "is an quite"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «quite» trong cụm «is quite an». Khi tính từ đi với danh từ số ít có a hay an, các từ chỉ mức độ đứng ở chỗ khác nhau. Quite đứng trước a: It was quite a difficult interview. Fairly, pretty, very đứng sau a, ngay trước tính từ: a fairly cheap hotel. Rather đứng trước hay sau a đều được: rather a long meeting hoặc a rather long meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "quite a / an + Adj + N · a / an + fairly / pretty / very + Adj + N · rather a + Adj + N = a rather + Adj + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6BY2GS0R7YCYDT2TN9Q",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi tính từ đi với danh từ số ít có a hay an, các từ chỉ mức độ đứng ở chỗ khác nhau. Quite đứng trước a: It was quite a difficult interview. Fairly, pretty, very đứng sau a, ngay trước tính từ: a fairly cheap hotel. Rather đứng trước hay sau a đều được: rather a long meeting hoặc a rather long meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc quite a / an + Adj + N · a / an + fairly / pretty / very + Adj + N · rather a + Adj + N = a rather + Adj + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6C7A8GQFH82TCER46CF": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6ADKWKZF4XZMKAKV5CT",
+        "sourceKey": "mixed-01M9M3J6ADKWKZF4XZMKAKV5CT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6ADKWKZF4XZMKAKV5CT",
+        "sourceKey": "mixed-01M9M3J6ADKWKZF4XZMKAKV5CT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6AZKFE701X6YM4XRGTT",
+        "sourceKey": "mixed-01M9M3J6AZKFE701X6YM4XRGTT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6AZKFE701X6YM4XRGTT",
+        "sourceKey": "mixed-01M9M3J6AZKFE701X6YM4XRGTT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6BBTWCHPY6YPV7299TJ",
+        "sourceKey": "mixed-01M9M3J6BBTWCHPY6YPV7299TJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6BBTWCHPY6YPV7299TJ",
+        "sourceKey": "mixed-01M9M3J6BBTWCHPY6YPV7299TJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6BKM587J0T9RCA991A7",
+        "sourceKey": "mixed-01M9M3J6BKM587J0T9RCA991A7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6BKM587J0T9RCA991A7",
+        "sourceKey": "mixed-01M9M3J6BKM587J0T9RCA991A7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6BY2GS0R7YCYDT2TN9P",
+        "sourceKey": "mixed-01M9M3J6BY2GS0R7YCYDT2TN9P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6BY2GS0R7YCYDT2TN9P",
+        "sourceKey": "mixed-01M9M3J6BY2GS0R7YCYDT2TN9P-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-future-in-the-past",
+  "lessonId": "01M9N7YF252N3Q0GQWPCG56TWY",
+  "sourceSha256": "436761434d94bf94ec583753ed63f326a1bdaf33b93565759d9ed42e0f4962a8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YF26G2WSC3DJER603TSF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF26G2WSC3DJER603TSF-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YF26G2WSC3DJER603TSG",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "going was to",
+            "was to going",
+            "was going to",
+            "to was going"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «was» trước «going» trong cụm «was going to».",
+            "«to» đứng sau «going» theo trật tự «was going to».",
+            "Trong câu này dùng «was going to». Khi kể về quá khứ mà muốn nói một việc lúc đó mình đã định làm, ta dùng was going to hoặc were going to cộng động từ nguyên thể. Lúc đó trong đầu bạn là câu I'm going to…, giờ kể lại thì chỉ có be lùi về quá khứ: am, is thành was, are thành were. Ví dụ: I was going to call you this morning. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were.",
+            "«to» ở cuối cụm «was going to», sau «going»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF26G2WSC3DJER603TSF-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YF27HFPHX7GCG7TAQAHY",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "going was to",
+            "was going to",
+            "was to going",
+            "to was going"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «was» trước «going» trong cụm «was going to».",
+            "Trong câu này dùng «was going to». Khi kể về quá khứ mà muốn nói một việc lúc đó mình đã định làm, ta dùng was going to hoặc were going to cộng động từ nguyên thể. Lúc đó trong đầu bạn là câu I'm going to…, giờ kể lại thì chỉ có be lùi về quá khứ: am, is thành was, are thành were. Ví dụ: I was going to call you this morning. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were.",
+            "«to» đứng sau «going» theo trật tự «was going to».",
+            "«to» ở cuối cụm «was going to», sau «going»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF26G2WSC3DJER603TSF-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YF28TJ41D5WG93X2D0D1",
+          "tokens": [
+            "We",
+            "going",
+            "were",
+            "to",
+            "book",
+            "a",
+            "table",
+            "for",
+            "eight",
+            "people."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to were going",
+            "were going to",
+            "were to going"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «were» trước «going» trong cụm «were going to». Khi kể về quá khứ mà muốn nói một việc lúc đó mình đã định làm, ta dùng was going to hoặc were going to cộng động từ nguyên thể. Lúc đó trong đầu bạn là câu I'm going to…, giờ kể lại thì chỉ có be lùi về quá khứ: am, is thành was, are thành were. Ví dụ: I was going to call you this morning. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were (not) going to + V · Was/Were + S + going to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF26G2WSC3DJER603TSG",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể về quá khứ mà muốn nói một việc lúc đó mình đã định làm, ta dùng was going to hoặc were going to cộng động từ nguyên thể. Lúc đó trong đầu bạn là câu I'm going to…, giờ kể lại thì chỉ có be lùi về quá khứ: am, is thành was, are thành were. Ví dụ: I was going to call you this morning. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were (not) going to + V · Was/Were + S + going to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF26G2WSC3DJER603TSG": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF27HFPHX7GCG7TAQAHY": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF28TJ41D5WG93X2D0D1": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF2KKAK66JGR751P55DS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF2KKAK66JGR751P55DS-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YF2M5VVWVMHR6060SSTX",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "going was to",
+            "was going to",
+            "was to going",
+            "to was going"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «was» trước «going» trong cụm «was going to».",
+            "Trong câu này dùng «was going to». Bản thân was going to không cho biết việc đó có xảy ra hay không, nhưng người ta hay dùng nó khi kế hoạch không thành. Vì vậy câu thường có thêm một vế bắt đầu bằng but để kể chuyện gì đã cản trở. Ví dụ: I was going to call you, but my phone died.",
+            "«to» đứng sau «going» theo trật tự «was going to».",
+            "«to» ở cuối cụm «was going to», sau «going»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF2KKAK66JGR751P55DS-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YF2N1JW2X6E7F443DQ8Y",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "going were to",
+            "to were going",
+            "were going to",
+            "were to going"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «were» trước «going» trong cụm «were going to».",
+            "«to» ở cuối cụm «were going to», sau «going».",
+            "Trong câu này dùng «were going to». Bản thân was going to không cho biết việc đó có xảy ra hay không, nhưng người ta hay dùng nó khi kế hoạch không thành. Vì vậy câu thường có thêm một vế bắt đầu bằng but để kể chuyện gì đã cản trở. Ví dụ: I was going to call you, but my phone died.",
+            "«to» đứng sau «going» theo trật tự «were going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF2KKAK66JGR751P55DS-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YF2N1JW2X6E7F443DQ8Z",
+          "tokens": [
+            "Anna",
+            "going",
+            "was",
+            "to",
+            "fly",
+            "to",
+            "London,",
+            "but",
+            "her",
+            "flight",
+            "was",
+            "cancelled."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was going to",
+            "to was going",
+            "was to going"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «going» trong cụm «was going to». Bản thân was going to không cho biết việc đó có xảy ra hay không, nhưng người ta hay dùng nó khi kế hoạch không thành. Vì vậy câu thường có thêm một vế bắt đầu bằng but để kể chuyện gì đã cản trở. Ví dụ: I was going to call you, but my phone died."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were going to + V, but + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF2M5VVWVMHR6060SSTX",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Bản thân was going to không cho biết việc đó có xảy ra hay không, nhưng người ta hay dùng nó khi kế hoạch không thành. Vì vậy câu thường có thêm một vế bắt đầu bằng but để kể chuyện gì đã cản trở. Ví dụ: I was going to call you, but my phone died.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were going to + V, but + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF2M5VVWVMHR6060SSTX": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF2N1JW2X6E7F443DQ8Y": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF2N1JW2X6E7F443DQ8Z": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF32D5M1506341CBMMBY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF32D5M1506341CBMMBY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF33PF50XQY44WBXWYD2",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "thought that the",
+            "thought the that",
+            "the thought that",
+            "that thought the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «thought that the». Khi kể lại điều mình đã nghĩ hay đã biết là sẽ xảy ra, sau thought và knew ta dùng would cộng động từ nguyên thể. Lúc đó bạn nghĩ It will…, giờ cả ý nghĩ ấy đã thuộc về quá khứ nên will lùi thành would, giống như trong câu tường thuật. Ví dụ: We thought the taxi would be quicker.",
+            "«the» đứng sau «that» theo trật tự «thought that the».",
+            "«the» ở cuối cụm «thought that the», sau «that».",
+            "Đặt «thought» trước «that» trong cụm «thought that the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF32D5M1506341CBMMBY-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF3BNK73E56GNTYBTVBZ",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "that knew the",
+            "the knew that",
+            "knew that the",
+            "knew the that"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «knew» trước «that» trong cụm «knew that the».",
+            "«the» ở cuối cụm «knew that the», sau «that».",
+            "Trong câu này dùng «knew that the». Khi kể lại điều mình đã nghĩ hay đã biết là sẽ xảy ra, sau thought và knew ta dùng would cộng động từ nguyên thể. Lúc đó bạn nghĩ It will…, giờ cả ý nghĩ ấy đã thuộc về quá khứ nên will lùi thành would, giống như trong câu tường thuật. Ví dụ: We thought the taxi would be quicker.",
+            "«the» đứng sau «that» theo trật tự «knew that the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF32D5M1506341CBMMBY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF372XSJENNFRRB17FRC",
+          "tokens": [
+            "Everyone",
+            "Lan",
+            "knew",
+            "would",
+            "get",
+            "the",
+            "promotion."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "knew Lan would",
+            "would knew Lan",
+            "knew would Lan"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «knew» trước «Lan» trong cụm «knew Lan would». Khi kể lại điều mình đã nghĩ hay đã biết là sẽ xảy ra, sau thought và knew ta dùng would cộng động từ nguyên thể. Lúc đó bạn nghĩ It will…, giờ cả ý nghĩ ấy đã thuộc về quá khứ nên will lùi thành would, giống như trong câu tường thuật. Ví dụ: We thought the taxi would be quicker."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + thought/knew (that) + S + would (not) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF32D5M1506341CBMMBZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể lại điều mình đã nghĩ hay đã biết là sẽ xảy ra, sau thought và knew ta dùng would cộng động từ nguyên thể. Lúc đó bạn nghĩ It will…, giờ cả ý nghĩ ấy đã thuộc về quá khứ nên will lùi thành would, giống như trong câu tường thuật. Ví dụ: We thought the taxi would be quicker.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + thought/knew (that) + S + would (not) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF33PF50XQY44WBXWYD2": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF3GZJ2SR4TH44DS5VD0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF3GZJ2SR4TH44DS5VD0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF3KJ86SFKW32237ADJP",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "not promised to",
+            "promised to not",
+            "to promised not",
+            "promised not to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «promised» trước «not» trong cụm «promised not to».",
+            "«to» đứng sau «not» theo trật tự «promised not to».",
+            "«to» ở cuối cụm «promised not to», sau «not».",
+            "Trong câu này dùng «promised not to». Khi kể lại một lời hứa trong quá khứ, sau promised ta dùng would cộng động từ nguyên thể. Lời hứa lúc đó là I will…, kể lại thì will thành would: She promised she would send the quote. Nếu người hứa cũng chính là người làm, có thể nói gọn bằng promised to V: She promised to send the quote."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF3GZJ2SR4TH44DS5VD0-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF3RQAA0PABR12EVF9NR",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "not promised to",
+            "to promised not",
+            "promised not to",
+            "promised to not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «promised» trước «not» trong cụm «promised not to».",
+            "«to» ở cuối cụm «promised not to», sau «not».",
+            "Trong câu này dùng «promised not to». Khi kể lại một lời hứa trong quá khứ, sau promised ta dùng would cộng động từ nguyên thể. Lời hứa lúc đó là I will…, kể lại thì will thành would: She promised she would send the quote. Nếu người hứa cũng chính là người làm, có thể nói gọn bằng promised to V: She promised to send the quote.",
+            "«to» đứng sau «not» theo trật tự «promised not to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF3GZJ2SR4TH44DS5VD0-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF3V9T142AEVXGC7H9E7",
+          "tokens": [
+            "She",
+            "not",
+            "promised",
+            "to",
+            "be",
+            "late."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "promised to not",
+            "promised not to",
+            "to promised not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «promised» trước «not» trong cụm «promised not to». Khi kể lại một lời hứa trong quá khứ, sau promised ta dùng would cộng động từ nguyên thể. Lời hứa lúc đó là I will…, kể lại thì will thành would: She promised she would send the quote. Nếu người hứa cũng chính là người làm, có thể nói gọn bằng promised to V: She promised to send the quote."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + promised (that) + S + would (not) + V · S + promised (not) + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF3HHV21V6W9TQSY2MD2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể lại một lời hứa trong quá khứ, sau promised ta dùng would cộng động từ nguyên thể. Lời hứa lúc đó là I will…, kể lại thì will thành would: She promised she would send the quote. Nếu người hứa cũng chính là người làm, có thể nói gọn bằng promised to V: She promised to send the quote.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + promised (that) + S + would (not) + V · S + promised (not) + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF3KJ86SFKW32237ADJP": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF3ZHX8HR620MER13EB5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF3ZHX8HR620MER13EB5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF40KBZBA3TE72ZCPNV6",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "promised will she",
+            "promised she will",
+            "will promised she",
+            "she promised will"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«will» đứng sau «she» theo trật tự «promised she will».",
+            "Trong câu này dùng «promised she will». Sau thought, knew, promised, hãy xem việc được nhắc tới, tính đến lúc bạn đang nói, đã qua hay vẫn còn ở phía trước. Nếu đã qua, như trận mưa hôm qua hay cuộc họp tuần trước, thì chỉ dùng would: I thought it would rain yesterday. Nếu việc vẫn còn ở phía trước và vẫn được chờ đợi, như buổi hẹn ngày mai, thì would đúng mà will cũng đúng: She promised she will call me tomorrow.",
+            "«will» ở cuối cụm «promised she will», sau «she».",
+            "Đặt «promised» trước «she» trong cụm «promised she will»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF3ZHX8HR620MER13EB5-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF450N70VR6541PNQR3V",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "promised he will",
+            "will promised he",
+            "he promised will",
+            "promised will he"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «promised he will». Sau thought, knew, promised, hãy xem việc được nhắc tới, tính đến lúc bạn đang nói, đã qua hay vẫn còn ở phía trước. Nếu đã qua, như trận mưa hôm qua hay cuộc họp tuần trước, thì chỉ dùng would: I thought it would rain yesterday. Nếu việc vẫn còn ở phía trước và vẫn được chờ đợi, như buổi hẹn ngày mai, thì would đúng mà will cũng đúng: She promised she will call me tomorrow.",
+            "«will» ở cuối cụm «promised he will», sau «he».",
+            "Đặt «promised» trước «he» trong cụm «promised he will».",
+            "«will» đứng sau «he» theo trật tự «promised he will»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF3ZHX8HR620MER13EB5-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF46YP2G19TV7W8EXDY4",
+          "tokens": [
+            "I",
+            "you",
+            "knew",
+            "would",
+            "pass",
+            "last",
+            "month's",
+            "test."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "knew you would",
+            "knew would you",
+            "would knew you"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «knew» trước «you» trong cụm «knew you would». Sau thought, knew, promised, hãy xem việc được nhắc tới, tính đến lúc bạn đang nói, đã qua hay vẫn còn ở phía trước. Nếu đã qua, như trận mưa hôm qua hay cuộc họp tuần trước, thì chỉ dùng would: I thought it would rain yesterday. Nếu việc vẫn còn ở phía trước và vẫn được chờ đợi, như buổi hẹn ngày mai, thì would đúng mà will cũng đúng: She promised she will call me tomorrow."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "thought/knew/promised + would (việc đã qua) ↔ will/would (việc còn ở phía trước)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF3ZHX8HR620MER13EB6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau thought, knew, promised, hãy xem việc được nhắc tới, tính đến lúc bạn đang nói, đã qua hay vẫn còn ở phía trước. Nếu đã qua, như trận mưa hôm qua hay cuộc họp tuần trước, thì chỉ dùng would: I thought it would rain yesterday. Nếu việc vẫn còn ở phía trước và vẫn được chờ đợi, như buổi hẹn ngày mai, thì would đúng mà will cũng đúng: She promised she will call me tomorrow.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc thought/knew/promised + would (việc đã qua) ↔ will/would (việc còn ở phía trước)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF40KBZBA3TE72ZCPNV6": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YF26G2WSC3DJER603TSF",
+        "sourceKey": "mixed-01M9N7YF26G2WSC3DJER603TSF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF26G2WSC3DJER603TSF",
+        "sourceKey": "mixed-01M9N7YF26G2WSC3DJER603TSF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF2KKAK66JGR751P55DS",
+        "sourceKey": "mixed-01M9N7YF2KKAK66JGR751P55DS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF2KKAK66JGR751P55DS",
+        "sourceKey": "mixed-01M9N7YF2KKAK66JGR751P55DS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF32D5M1506341CBMMBY",
+        "sourceKey": "mixed-01M9N7YF32D5M1506341CBMMBY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF32D5M1506341CBMMBY",
+        "sourceKey": "mixed-01M9N7YF32D5M1506341CBMMBY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF3GZJ2SR4TH44DS5VD0",
+        "sourceKey": "mixed-01M9N7YF3GZJ2SR4TH44DS5VD0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF3GZJ2SR4TH44DS5VD0",
+        "sourceKey": "mixed-01M9N7YF3GZJ2SR4TH44DS5VD0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF3ZHX8HR620MER13EB5",
+        "sourceKey": "mixed-01M9N7YF3ZHX8HR620MER13EB5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF3ZHX8HR620MER13EB5",
+        "sourceKey": "mixed-01M9N7YF3ZHX8HR620MER13EB5-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

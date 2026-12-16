@@ -1,0 +1,1111 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-second-conditional",
+  "lessonId": "01M9M3J74Z54QGTARCS8Z57SPV",
+  "sourceSha256": "ab5affdb718d587c4a000d9a34cb0915898060c641e467b0665ea7fb1e49356c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J74Z54QGTARCS8Z57SPW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J74Z54QGTARCS8Z57SPW-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J74Z54QGTARCS8Z57SPX",
+          "blankStart": 20,
+          "blankEnd": 33,
+          "options": [
+            "learn I would",
+            "would I learn",
+            "I would learn",
+            "I learn would"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«learn» ở cuối cụm «I would learn», sau «would».",
+            "Đặt «I» trước «would» trong cụm «I would learn».",
+            "Trong câu này dùng «I would learn». Dùng khi bạn tưởng tượng một tình huống không có thật ở hiện tại, hoặc rất khó xảy ra ở tương lai, rồi nói kết quả của nó. Vế if dùng động từ dạng quá khứ (V2 hoặc thêm -ed), vế chính dùng would + động từ nguyên thể: If I lived by the sea, I would swim every morning. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo cho người nghe biết đây là chuyện tưởng tượng, xa thực tế.",
+            "«learn» đứng sau «would» theo trật tự «I would learn»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J74Z54QGTARCS8Z57SPW-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J74Z54QGTARCS8Z57SPY",
+          "blankStart": 24,
+          "blankEnd": 37,
+          "options": [
+            "we hire would",
+            "would we hire",
+            "hire we would",
+            "we would hire"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«hire» đứng sau «would» theo trật tự «we would hire».",
+            "Đặt «we» trước «would» trong cụm «we would hire».",
+            "«hire» ở cuối cụm «we would hire», sau «would».",
+            "Trong câu này dùng «we would hire». Dùng khi bạn tưởng tượng một tình huống không có thật ở hiện tại, hoặc rất khó xảy ra ở tương lai, rồi nói kết quả của nó. Vế if dùng động từ dạng quá khứ (V2 hoặc thêm -ed), vế chính dùng would + động từ nguyên thể: If I lived by the sea, I would swim every morning. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo cho người nghe biết đây là chuyện tưởng tượng, xa thực tế."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J74Z54QGTARCS8Z57SPW-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J74Z54QGTARCS8Z57SPZ",
+          "tokens": [
+            "Lan",
+            "would",
+            "travel",
+            "if",
+            "more",
+            "she",
+            "earned",
+            "a",
+            "higher",
+            "salary."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "she more if",
+            "more if she",
+            "more she if"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «more» trước «if» trong cụm «more if she». Dùng khi bạn tưởng tượng một tình huống không có thật ở hiện tại, hoặc rất khó xảy ra ở tương lai, rồi nói kết quả của nó. Vế if dùng động từ dạng quá khứ (V2 hoặc thêm -ed), vế chính dùng would + động từ nguyên thể: If I lived by the sea, I would swim every morning. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo cho người nghe biết đây là chuyện tưởng tượng, xa thực tế."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V2/ed, S + would + V · S + would + V + if + S + V2/ed · What would + S + V + if…?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J74Z54QGTARCS8Z57SPX",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi bạn tưởng tượng một tình huống không có thật ở hiện tại, hoặc rất khó xảy ra ở tương lai, rồi nói kết quả của nó. Vế if dùng động từ dạng quá khứ (V2 hoặc thêm -ed), vế chính dùng would + động từ nguyên thể: If I lived by the sea, I would swim every morning. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo cho người nghe biết đây là chuyện tưởng tượng, xa thực tế.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V2/ed, S + would + V · S + would + V + if + S + V2/ed · What would + S + V + if…?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J74Z54QGTARCS8Z57SPX": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J74Z54QGTARCS8Z57SPY": [
+            {
+              "start": 24,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J74Z54QGTARCS8Z57SPZ": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J75DNSHAE4KMEKAQQJW3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J75DNSHAE4KMEKAQQJW3-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J75DNSHAE4KMEKAQQJW4",
+          "blankStart": 27,
+          "blankEnd": 45,
+          "options": [
+            "could we advertise",
+            "we advertise could",
+            "we could advertise",
+            "advertise we could"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «we» trước «could» trong cụm «we could advertise».",
+            "«advertise» đứng sau «could» theo trật tự «we could advertise».",
+            "Trong câu này dùng «we could advertise». Ở vế chính, thay would bằng could khi muốn nói mình có thể làm được gì trong tình huống tưởng tượng: If I had a laptop, I could work from home. Muốn phủ định vế chính thì dùng wouldn't (sẽ không) hoặc couldn't (không thể) + động từ nguyên thể. Vế if phủ định với động từ thường thì dùng didn't + động từ nguyên thể: If he didn't work late, he would see his kids more.",
+            "«advertise» ở cuối cụm «we could advertise», sau «could»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J75DNSHAE4KMEKAQQJW3-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J75DNSHAE4KMEKAQQJW6",
+          "blankStart": 21,
+          "blankEnd": 32,
+          "options": [
+            "rent if she",
+            "rent she if",
+            "if rent she",
+            "she rent if"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «rent if she». Ở vế chính, thay would bằng could khi muốn nói mình có thể làm được gì trong tình huống tưởng tượng: If I had a laptop, I could work from home. Muốn phủ định vế chính thì dùng wouldn't (sẽ không) hoặc couldn't (không thể) + động từ nguyên thể. Vế if phủ định với động từ thường thì dùng didn't + động từ nguyên thể: If he didn't work late, he would see his kids more.",
+            "«she» đứng sau «if» theo trật tự «rent if she».",
+            "Đặt «rent» trước «if» trong cụm «rent if she».",
+            "«she» ở cuối cụm «rent if she», sau «if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J75DNSHAE4KMEKAQQJW3-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J75DNSHAE4KMEKAQQJW7",
+          "tokens": [
+            "If",
+            "the",
+            "printer",
+            "worked,",
+            "could",
+            "I",
+            "print",
+            "the",
+            "contract",
+            "now."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "I could print",
+            "print I could",
+            "I print could"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «I» trước «could» trong cụm «I could print». Ở vế chính, thay would bằng could khi muốn nói mình có thể làm được gì trong tình huống tưởng tượng: If I had a laptop, I could work from home. Muốn phủ định vế chính thì dùng wouldn't (sẽ không) hoặc couldn't (không thể) + động từ nguyên thể. Vế if phủ định với động từ thường thì dùng didn't + động từ nguyên thể: If he didn't work late, he would see his kids more."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V2/ed, S + could + V · If + S + didn't + V, S + wouldn't / couldn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J75DNSHAE4KMEKAQQJW4",
+        "anchorSpans": [
+          {
+            "start": 27,
+            "end": 45,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở vế chính, thay would bằng could khi muốn nói mình có thể làm được gì trong tình huống tưởng tượng: If I had a laptop, I could work from home. Muốn phủ định vế chính thì dùng wouldn't (sẽ không) hoặc couldn't (không thể) + động từ nguyên thể. Vế if phủ định với động từ thường thì dùng didn't + động từ nguyên thể: If he didn't work late, he would see his kids more.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V2/ed, S + could + V · If + S + didn't + V, S + wouldn't / couldn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J75DNSHAE4KMEKAQQJW4": [
+            {
+              "start": 27,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J75DNSHAE4KMEKAQQJW6": [
+            {
+              "start": 21,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J75DNSHAE4KMEKAQQJW7": [
+            {
+              "start": 23,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J75MMZCQVQ9ZCQBKDWPA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J75MMZCQVQ9ZCQBKDWPA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J75V5KM5NAMPHH7YJZ34",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "I would stop",
+            "would I stop",
+            "I stop would",
+            "stop I would"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I would stop». Khi vế if có động từ be, dùng were cho mọi chủ ngữ, kể cả I, he, she, it: If she were here, she would help us. Với I và ngôi thứ ba số ít (he, she, it, my boss), was cũng đúng và nghe thân mật hơn khi nói chuyện. Phủ định thì thêm not sau were hoặc was: weren't, wasn't.",
+            "Đặt «I» trước «would» trong cụm «I would stop».",
+            "«stop» đứng sau «would» theo trật tự «I would stop».",
+            "«stop» ở cuối cụm «I would stop», sau «would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J75MMZCQVQ9ZCQBKDWPA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J75V5KM5NAMPHH7YJZ35",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "flat closer was",
+            "flat was closer",
+            "closer flat was",
+            "was flat closer"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«closer» đứng sau «was» theo trật tự «flat was closer».",
+            "Trong câu này dùng «flat was closer». Khi vế if có động từ be, dùng were cho mọi chủ ngữ, kể cả I, he, she, it: If she were here, she would help us. Với I và ngôi thứ ba số ít (he, she, it, my boss), was cũng đúng và nghe thân mật hơn khi nói chuyện. Phủ định thì thêm not sau were hoặc was: weren't, wasn't.",
+            "«closer» ở cuối cụm «flat was closer», sau «was».",
+            "Đặt «flat» trước «was» trong cụm «flat was closer»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J75MMZCQVQ9ZCQBKDWPA-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J75V5KM5NAMPHH7YJZ36",
+          "tokens": [
+            "If",
+            "my",
+            "boss",
+            "weren't",
+            "on",
+            "holiday,",
+            "could",
+            "she",
+            "sign",
+            "the",
+            "documents",
+            "today."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "sign she could",
+            "she could sign",
+            "she sign could"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she» trước «could» trong cụm «she could sign». Khi vế if có động từ be, dùng were cho mọi chủ ngữ, kể cả I, he, she, it: If she were here, she would help us. Với I và ngôi thứ ba số ít (he, she, it, my boss), was cũng đúng và nghe thân mật hơn khi nói chuyện. Phủ định thì thêm not sau were hoặc was: weren't, wasn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + were (was) + Adj / N, S + would / could + V · If + S + weren't (wasn't) …, S + would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J75V5KM5NAMPHH7YJZ34",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi vế if có động từ be, dùng were cho mọi chủ ngữ, kể cả I, he, she, it: If she were here, she would help us. Với I và ngôi thứ ba số ít (he, she, it, my boss), was cũng đúng và nghe thân mật hơn khi nói chuyện. Phủ định thì thêm not sau were hoặc was: weren't, wasn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + were (was) + Adj / N, S + would / could + V · If + S + weren't (wasn't) …, S + would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J75V5KM5NAMPHH7YJZ34": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J75V5KM5NAMPHH7YJZ35": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J75V5KM5NAMPHH7YJZ36": [
+            {
+              "start": 31,
+              "end": 45,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J765M5VHXWKNQ6RKYM8T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J765M5VHXWKNQ6RKYM8T-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J765M5VHXWKNQ6RKYM8X",
+          "blankStart": 17,
+          "blankEnd": 26,
+          "options": [
+            "were if I",
+            "I if were",
+            "if I were",
+            "if were I"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«were» ở cuối cụm «if I were», sau «I».",
+            "Đặt «if» trước «I» trong cụm «if I were».",
+            "Trong câu này dùng «if I were». Muốn khuyên ai đó, bạn đặt mình vào vị trí của họ: nếu tôi là bạn thì tôi sẽ…. Vì mình không thể là người kia, đây là tình huống tưởng tượng nên dùng câu loại 2: If I were you, I'd go home early. Khuyên nên làm thì dùng I'd + động từ nguyên thể, khuyên đừng làm thì dùng I wouldn't + động từ nguyên thể.",
+            "«were» đứng sau «I» theo trật tự «if I were»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J765M5VHXWKNQ6RKYM8T-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J765M5VHXWKNQ6RKYM8Z",
+          "blankStart": 35,
+          "blankEnd": 44,
+          "options": [
+            "I if were",
+            "if were I",
+            "were if I",
+            "if I were"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «if» trước «I» trong cụm «if I were».",
+            "«were» đứng sau «I» theo trật tự «if I were».",
+            "«were» ở cuối cụm «if I were», sau «I».",
+            "Trong câu này dùng «if I were». Muốn khuyên ai đó, bạn đặt mình vào vị trí của họ: nếu tôi là bạn thì tôi sẽ…. Vì mình không thể là người kia, đây là tình huống tưởng tượng nên dùng câu loại 2: If I were you, I'd go home early. Khuyên nên làm thì dùng I'd + động từ nguyên thể, khuyên đừng làm thì dùng I wouldn't + động từ nguyên thể."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J765M5VHXWKNQ6RKYM8T-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J765M5VHXWKNQ6RKYM90",
+          "tokens": [
+            "My",
+            "laptop",
+            "is",
+            "really",
+            "slow.",
+            "-",
+            "I",
+            "If",
+            "were",
+            "you,",
+            "I'd",
+            "buy",
+            "a",
+            "new",
+            "one."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "were If I",
+            "If were I",
+            "If I were"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «If» trước «I» trong cụm «If I were». Muốn khuyên ai đó, bạn đặt mình vào vị trí của họ: nếu tôi là bạn thì tôi sẽ…. Vì mình không thể là người kia, đây là tình huống tưởng tượng nên dùng câu loại 2: If I were you, I'd go home early. Khuyên nên làm thì dùng I'd + động từ nguyên thể, khuyên đừng làm thì dùng I wouldn't + động từ nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If I were you, I'd + V · If I were you, I wouldn't + V · I'd + V + if I were you",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J765M5VHXWKNQ6RKYM8V",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn khuyên ai đó, bạn đặt mình vào vị trí của họ: nếu tôi là bạn thì tôi sẽ…. Vì mình không thể là người kia, đây là tình huống tưởng tượng nên dùng câu loại 2: If I were you, I'd go home early. Khuyên nên làm thì dùng I'd + động từ nguyên thể, khuyên đừng làm thì dùng I wouldn't + động từ nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If I were you, I'd + V · If I were you, I wouldn't + V · I'd + V + if I were you."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J765M5VHXWKNQ6RKYM8X": [
+            {
+              "start": 17,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J765M5VHXWKNQ6RKYM8Z": [
+            {
+              "start": 35,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J765M5VHXWKNQ6RKYM90": [
+            {
+              "start": 28,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J76F7H0QR21ZYQ74CT2D",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J76F7H0QR21ZYQ74CT2D-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J76F7H0QR21ZYQ74CT2E",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "you mind if",
+            "if you mind",
+            "you if mind",
+            "mind you if"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you mind if». Mind nghĩa là thấy phiền. Khi muốn làm một việc có thể làm phiền người khác, bạn hỏi Would you mind if I + động từ quá khứ để xin phép thật lịch sự: Would you mind if I closed the door? Đây là một câu loại 2 nên động từ sau if ở dạng quá khứ, dù việc bạn xin làm là ngay bây giờ.",
+            "«if» ở cuối cụm «you mind if», sau «mind».",
+            "«if» đứng sau «mind» theo trật tự «you mind if».",
+            "Đặt «you» trước «mind» trong cụm «you mind if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J76F7H0QR21ZYQ74CT2D-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J76F7H0QR21ZYQ74CT2F",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "if you mind",
+            "you mind if",
+            "mind you if",
+            "you if mind"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«if» ở cuối cụm «you mind if», sau «mind».",
+            "Trong câu này dùng «you mind if». Mind nghĩa là thấy phiền. Khi muốn làm một việc có thể làm phiền người khác, bạn hỏi Would you mind if I + động từ quá khứ để xin phép thật lịch sự: Would you mind if I closed the door? Đây là một câu loại 2 nên động từ sau if ở dạng quá khứ, dù việc bạn xin làm là ngay bây giờ.",
+            "Đặt «you» trước «mind» trong cụm «you mind if».",
+            "«if» đứng sau «mind» theo trật tự «you mind if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J76F7H0QR21ZYQ74CT2D-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J76F7H0QR21ZYQ74CT2G",
+          "tokens": [
+            "Would",
+            "mind",
+            "you",
+            "if",
+            "I",
+            "paid",
+            "by",
+            "card?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you if mind",
+            "if you mind",
+            "you mind if"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «mind» trong cụm «you mind if». Mind nghĩa là thấy phiền. Khi muốn làm một việc có thể làm phiền người khác, bạn hỏi Would you mind if I + động từ quá khứ để xin phép thật lịch sự: Would you mind if I closed the door? Đây là một câu loại 2 nên động từ sau if ở dạng quá khứ, dù việc bạn xin làm là ngay bây giờ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Would you mind if I + V2/ed…? · Do you mind if I + V…? · No, not at all / Of course not",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J76F7H0QR21ZYQ74CT2E",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mind nghĩa là thấy phiền. Khi muốn làm một việc có thể làm phiền người khác, bạn hỏi Would you mind if I + động từ quá khứ để xin phép thật lịch sự: Would you mind if I closed the door? Đây là một câu loại 2 nên động từ sau if ở dạng quá khứ, dù việc bạn xin làm là ngay bây giờ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Would you mind if I + V2/ed…? · Do you mind if I + V…? · No, not at all / Of course not."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J76F7H0QR21ZYQ74CT2E": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J76F7H0QR21ZYQ74CT2F": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J76F7H0QR21ZYQ74CT2G": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J76WWZ9R7TXBXB1SQVEA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J76WWZ9R7TXBXB1SQVEA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J76WWZ9R7TXBXB1SQVED",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "you early if",
+            "if early you",
+            "early if you",
+            "early you if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«you» ở cuối cụm «early if you», sau «if».",
+            "Đặt «early» trước «if» trong cụm «early if you».",
+            "Trong câu này dùng «early if you». Dùng câu điều kiện loại 1 khi điều kiện là chuyện có thể xảy ra thật, ở bây giờ hoặc tương lai. Vế if dùng hiện tại đơn, kể cả khi việc đó nằm ở tương lai. Vế chính dùng will, can, hoặc một lời dặn bắt đầu thẳng bằng động từ nguyên thể: If the client calls, tell him I'm in a meeting. Có thể xảy ra không có nghĩa là chắc chắn, chỉ cần là chuyện bình thường, có cơ hội thật.",
+            "«you» đứng sau «if» theo trật tự «early if you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J76WWZ9R7TXBXB1SQVEA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J76WWZ9R7TXBXB1SQVEF",
+          "blankStart": 14,
+          "blankEnd": 23,
+          "options": [
+            "if do the",
+            "do the if",
+            "the do if",
+            "do if the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «do» trước «if» trong cụm «do if the».",
+            "«the» đứng sau «if» theo trật tự «do if the».",
+            "«the» ở cuối cụm «do if the», sau «if».",
+            "Trong câu này dùng «do if the». Dùng câu điều kiện loại 1 khi điều kiện là chuyện có thể xảy ra thật, ở bây giờ hoặc tương lai. Vế if dùng hiện tại đơn, kể cả khi việc đó nằm ở tương lai. Vế chính dùng will, can, hoặc một lời dặn bắt đầu thẳng bằng động từ nguyên thể: If the client calls, tell him I'm in a meeting. Có thể xảy ra không có nghĩa là chắc chắn, chỉ cần là chuyện bình thường, có cơ hội thật."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J76WWZ9R7TXBXB1SQVEA-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J77374KRJM8SXXFQ8YV1",
+          "tokens": [
+            "If",
+            "you",
+            "order",
+            "before",
+            "noon,",
+            "the",
+            "will",
+            "shop",
+            "deliver",
+            "today."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "shop deliver will",
+            "deliver shop will",
+            "shop will deliver"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «shop» trước «will» trong cụm «shop will deliver». Dùng câu điều kiện loại 1 khi điều kiện là chuyện có thể xảy ra thật, ở bây giờ hoặc tương lai. Vế if dùng hiện tại đơn, kể cả khi việc đó nằm ở tương lai. Vế chính dùng will, can, hoặc một lời dặn bắt đầu thẳng bằng động từ nguyên thể: If the client calls, tell him I'm in a meeting. Có thể xảy ra không có nghĩa là chắc chắn, chỉ cần là chuyện bình thường, có cơ hội thật."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V (hiện tại đơn), S + will / can + V · If + S + V, V (lời dặn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J76WWZ9R7TXBXB1SQVEB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng câu điều kiện loại 1 khi điều kiện là chuyện có thể xảy ra thật, ở bây giờ hoặc tương lai. Vế if dùng hiện tại đơn, kể cả khi việc đó nằm ở tương lai. Vế chính dùng will, can, hoặc một lời dặn bắt đầu thẳng bằng động từ nguyên thể: If the client calls, tell him I'm in a meeting. Có thể xảy ra không có nghĩa là chắc chắn, chỉ cần là chuyện bình thường, có cơ hội thật.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V (hiện tại đơn), S + will / can + V · If + S + V, V (lời dặn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J76WWZ9R7TXBXB1SQVED": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J76WWZ9R7TXBXB1SQVEF": [
+            {
+              "start": 14,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J77C894SFSEV1ERMJVD9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J77C894SFSEV1ERMJVD9-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J77JYN29GEABJ88JTFND",
+          "blankStart": 18,
+          "blankEnd": 29,
+          "options": [
+            "if you were",
+            "you if were",
+            "if were you",
+            "were if you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «if you were». Khi điều kiện trái với sự thật bây giờ, bạn chỉ đang tưởng tượng, nên dùng câu điều kiện loại 2. Vế if dùng dạng quá khứ nhưng không nói về quá khứ, nó chỉ báo cho người nghe biết đây là điều tưởng tượng. Vế chính dùng would, hoặc could khi muốn nói có thể: I haven't got a car. If I had a car, I'd drive to work.",
+            "Đặt «if» trước «you» trong cụm «if you were».",
+            "«were» đứng sau «you» theo trật tự «if you were».",
+            "«were» ở cuối cụm «if you were», sau «you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J77C894SFSEV1ERMJVD9-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J77PH7EGBXP95KTFYZYK",
+          "blankStart": 16,
+          "blankEnd": 26,
+          "options": [
+            "If he were",
+            "were If he",
+            "If were he",
+            "he If were"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «If he were». Khi điều kiện trái với sự thật bây giờ, bạn chỉ đang tưởng tượng, nên dùng câu điều kiện loại 2. Vế if dùng dạng quá khứ nhưng không nói về quá khứ, nó chỉ báo cho người nghe biết đây là điều tưởng tượng. Vế chính dùng would, hoặc could khi muốn nói có thể: I haven't got a car. If I had a car, I'd drive to work.",
+            "«were» ở cuối cụm «If he were», sau «he».",
+            "«were» đứng sau «he» theo trật tự «If he were».",
+            "Đặt «If» trước «he» trong cụm «If he were»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J77C894SFSEV1ERMJVD9-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J77R392FCY7HXHCD895H",
+          "tokens": [
+            "This",
+            "flat",
+            "is",
+            "too",
+            "small.",
+            "it",
+            "If",
+            "were",
+            "bigger,",
+            "we",
+            "could",
+            "invite",
+            "more",
+            "friends."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "If it were",
+            "If were it",
+            "were If it"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «If» trước «it» trong cụm «If it were». Khi điều kiện trái với sự thật bây giờ, bạn chỉ đang tưởng tượng, nên dùng câu điều kiện loại 2. Vế if dùng dạng quá khứ nhưng không nói về quá khứ, nó chỉ báo cho người nghe biết đây là điều tưởng tượng. Vế chính dùng would, hoặc could khi muốn nói có thể: I haven't got a car. If I had a car, I'd drive to work."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V2 / were, S + would / could + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J77C894SFSEV1ERMJVDA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi điều kiện trái với sự thật bây giờ, bạn chỉ đang tưởng tượng, nên dùng câu điều kiện loại 2. Vế if dùng dạng quá khứ nhưng không nói về quá khứ, nó chỉ báo cho người nghe biết đây là điều tưởng tượng. Vế chính dùng would, hoặc could khi muốn nói có thể: I haven't got a car. If I had a car, I'd drive to work.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V2 / were, S + would / could + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J77T1SEGTWWCKH5CTTQ5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J77T1SEGTWWCKH5CTTQ5-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J77VYXNP8XXNQ9TKHEQB",
+          "blankStart": 36,
+          "blankEnd": 45,
+          "options": [
+            "if but it",
+            "but it if",
+            "it but if",
+            "but if it"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «but» trước «if» trong cụm «but if it».",
+            "«it» đứng sau «if» theo trật tự «but if it».",
+            "«it» ở cuối cụm «but if it», sau «if».",
+            "Trong câu này dùng «but if it». Với một việc ở tương lai, thường dùng được cả hai loại, và loại bạn chọn cho người nghe biết bạn nghĩ cơ hội xảy ra lớn đến đâu. Thấy có cơ hội thật thì dùng loại 1: If we get the contract, we'll hire two more people. Thấy khó xảy ra, gần như không có cơ hội thì dùng loại 2: If we got the contract, we'd hire two more people."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J77T1SEGTWWCKH5CTTQ5-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J77WRAFV89K04489FSE2",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "they but if",
+            "but they if",
+            "but if they",
+            "if but they"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«they» ở cuối cụm «but if they», sau «if».",
+            "«they» đứng sau «if» theo trật tự «but if they».",
+            "Trong câu này dùng «but if they». Với một việc ở tương lai, thường dùng được cả hai loại, và loại bạn chọn cho người nghe biết bạn nghĩ cơ hội xảy ra lớn đến đâu. Thấy có cơ hội thật thì dùng loại 1: If we get the contract, we'll hire two more people. Thấy khó xảy ra, gần như không có cơ hội thì dùng loại 2: If we got the contract, we'd hire two more people.",
+            "Đặt «but» trước «if» trong cụm «but if they»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J77T1SEGTWWCKH5CTTQ5-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J77WRAFV89K04489FSE4",
+          "tokens": [
+            "Our",
+            "will",
+            "team",
+            "never",
+            "win",
+            "the",
+            "company",
+            "quiz,",
+            "but",
+            "if",
+            "we",
+            "won,",
+            "we'd",
+            "celebrate",
+            "all",
+            "night."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "team never will",
+            "team will never",
+            "never team will"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «team» trước «will» trong cụm «team will never». Với một việc ở tương lai, thường dùng được cả hai loại, và loại bạn chọn cho người nghe biết bạn nghĩ cơ hội xảy ra lớn đến đâu. Thấy có cơ hội thật thì dùng loại 1: If we get the contract, we'll hire two more people. Thấy khó xảy ra, gần như không có cơ hội thì dùng loại 2: If we got the contract, we'd hire two more people."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V, S + will + V (có cơ hội thật) ↔ If + S + V2, S + would + V (khó xảy ra)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J77T1SEGTWWCKH5CTTQ6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với một việc ở tương lai, thường dùng được cả hai loại, và loại bạn chọn cho người nghe biết bạn nghĩ cơ hội xảy ra lớn đến đâu. Thấy có cơ hội thật thì dùng loại 1: If we get the contract, we'll hire two more people. Thấy khó xảy ra, gần như không có cơ hội thì dùng loại 2: If we got the contract, we'd hire two more people.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V, S + will + V (có cơ hội thật) ↔ If + S + V2, S + would + V (khó xảy ra)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J77VYXNP8XXNQ9TKHEQB": [
+            {
+              "start": 36,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J77WRAFV89K04489FSE2": [
+            {
+              "start": 27,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J77WRAFV89K04489FSE4": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J785Q78HVEZYM4YMN8QB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J785Q78HVEZYM4YMN8QB-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J78BTVSSD0Z8GX81MA7W",
+          "blankStart": 25,
+          "blankEnd": 35,
+          "options": [
+            "were if it",
+            "if it were",
+            "it if were",
+            "if were it"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«were» ở cuối cụm «if it were», sau «it».",
+            "Trong câu này dùng «if it were». Đã chọn loại nào thì cả câu đi theo loại đó. Vế if dùng dạng quá khứ để tưởng tượng thì vế chính phải là would hoặc could: If I earned more, I'd rent a bigger flat. Ngược lại, vế chính đã dùng will hoặc can, tức là chuyện có thể xảy ra thật, thì vế if dùng hiện tại đơn: If you leave now, you'll catch the train.",
+            "Đặt «if» trước «it» trong cụm «if it were».",
+            "«were» đứng sau «it» theo trật tự «if it were»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J785Q78HVEZYM4YMN8QB-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7863A2X2JVZDNB20BVS",
+          "blankStart": 7,
+          "blankEnd": 27,
+          "options": [
+            "restaurant were open",
+            "open restaurant were",
+            "restaurant open were",
+            "were restaurant open"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «restaurant were open». Đã chọn loại nào thì cả câu đi theo loại đó. Vế if dùng dạng quá khứ để tưởng tượng thì vế chính phải là would hoặc could: If I earned more, I'd rent a bigger flat. Ngược lại, vế chính đã dùng will hoặc can, tức là chuyện có thể xảy ra thật, thì vế if dùng hiện tại đơn: If you leave now, you'll catch the train.",
+            "«open» ở cuối cụm «restaurant were open», sau «were».",
+            "«open» đứng sau «were» theo trật tự «restaurant were open».",
+            "Đặt «restaurant» trước «were» trong cụm «restaurant were open»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J785Q78HVEZYM4YMN8QB-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J787GMXXHK70XE8WS6V6",
+          "tokens": [
+            "What",
+            "would",
+            "you",
+            "if",
+            "say",
+            "a",
+            "customer",
+            "shouted",
+            "at",
+            "you?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "say if a",
+            "a say if",
+            "say a if"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «say» trước «if» trong cụm «say if a». Đã chọn loại nào thì cả câu đi theo loại đó. Vế if dùng dạng quá khứ để tưởng tượng thì vế chính phải là would hoặc could: If I earned more, I'd rent a bigger flat. Ngược lại, vế chính đã dùng will hoặc can, tức là chuyện có thể xảy ra thật, thì vế if dùng hiện tại đơn: If you leave now, you'll catch the train."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V2 / were, S + would / could + V ↔ If + S + V (hiện tại), S + will / can + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7863A2X2JVZDNB20BVQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đã chọn loại nào thì cả câu đi theo loại đó. Vế if dùng dạng quá khứ để tưởng tượng thì vế chính phải là would hoặc could: If I earned more, I'd rent a bigger flat. Ngược lại, vế chính đã dùng will hoặc can, tức là chuyện có thể xảy ra thật, thì vế if dùng hiện tại đơn: If you leave now, you'll catch the train.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V2 / were, S + would / could + V ↔ If + S + V (hiện tại), S + will / can + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7863A2X2JVZDNB20BVS": [
+            {
+              "start": 7,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J787GMXXHK70XE8WS6V6": [
+            {
+              "start": 15,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J74Z54QGTARCS8Z57SPW",
+        "sourceKey": "mixed-01M9M3J74Z54QGTARCS8Z57SPW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J74Z54QGTARCS8Z57SPW",
+        "sourceKey": "mixed-01M9M3J74Z54QGTARCS8Z57SPW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J75DNSHAE4KMEKAQQJW3",
+        "sourceKey": "mixed-01M9M3J75DNSHAE4KMEKAQQJW3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J75DNSHAE4KMEKAQQJW3",
+        "sourceKey": "mixed-01M9M3J75DNSHAE4KMEKAQQJW3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J75MMZCQVQ9ZCQBKDWPA",
+        "sourceKey": "mixed-01M9M3J75MMZCQVQ9ZCQBKDWPA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J75MMZCQVQ9ZCQBKDWPA",
+        "sourceKey": "mixed-01M9M3J75MMZCQVQ9ZCQBKDWPA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J765M5VHXWKNQ6RKYM8T",
+        "sourceKey": "mixed-01M9M3J765M5VHXWKNQ6RKYM8T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J765M5VHXWKNQ6RKYM8T",
+        "sourceKey": "mixed-01M9M3J765M5VHXWKNQ6RKYM8T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J76F7H0QR21ZYQ74CT2D",
+        "sourceKey": "mixed-01M9M3J76F7H0QR21ZYQ74CT2D-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J76F7H0QR21ZYQ74CT2D",
+        "sourceKey": "mixed-01M9M3J76F7H0QR21ZYQ74CT2D-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J76WWZ9R7TXBXB1SQVEA",
+        "sourceKey": "mixed-01M9M3J76WWZ9R7TXBXB1SQVEA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J76WWZ9R7TXBXB1SQVEA",
+        "sourceKey": "mixed-01M9M3J76WWZ9R7TXBXB1SQVEA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J77C894SFSEV1ERMJVD9",
+        "sourceKey": "mixed-01M9M3J77C894SFSEV1ERMJVD9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J77C894SFSEV1ERMJVD9",
+        "sourceKey": "mixed-01M9M3J77C894SFSEV1ERMJVD9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J77T1SEGTWWCKH5CTTQ5",
+        "sourceKey": "mixed-01M9M3J77T1SEGTWWCKH5CTTQ5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J77T1SEGTWWCKH5CTTQ5",
+        "sourceKey": "mixed-01M9M3J77T1SEGTWWCKH5CTTQ5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J785Q78HVEZYM4YMN8QB",
+        "sourceKey": "mixed-01M9M3J785Q78HVEZYM4YMN8QB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J785Q78HVEZYM4YMN8QB",
+        "sourceKey": "mixed-01M9M3J785Q78HVEZYM4YMN8QB-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

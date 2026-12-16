@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-past-simple-vs-present-perfect",
+  "lessonId": "01M9M3J4N2F8CJRAZYASZDG0BF",
+  "sourceSha256": "0ac5b9b32aae34809455b57f2207ad5844d53a289cb01889da0ddb05b72513f8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4N7NK5WP7HJR6FH5F8G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4N7NK5WP7HJR6FH5F8G-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4NGV9HZE8DJY56MDSVK",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "customer paid has",
+            "has customer paid",
+            "paid customer has",
+            "customer has paid"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«paid» đứng sau «has» theo trật tự «customer has paid».",
+            "Đặt «customer» trước «has» trong cụm «customer has paid».",
+            "«paid» ở cuối cụm «customer has paid», sau «has».",
+            "Trong câu này dùng «customer has paid». Khi câu nói rõ việc xảy ra vào một lúc đã qua hẳn, như yesterday, last Friday, two hours ago, in 2019, when I was ten, ta dùng quá khứ đơn: I sent the invoice on Monday. Khi câu không nói lúc nào, vì điều bạn muốn nói là kết quả hay trải nghiệm tính đến bây giờ, ta dùng hiện tại hoàn thành: I've sent the invoice. Nói cách khác, quá khứ đơn đặt việc vào một lúc đã qua, còn hiện tại hoàn thành nối việc với bây giờ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4N7NK5WP7HJR6FH5F8G-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4N7NK5WP7HJR6FH5F8K",
+          "blankStart": 42,
+          "blankEnd": 55,
+          "options": [
+            "in went there",
+            "went in there",
+            "there went in",
+            "went there in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«in» ở cuối cụm «went there in», sau «there».",
+            "«in» đứng sau «there» theo trật tự «went there in».",
+            "Đặt «went» trước «there» trong cụm «went there in».",
+            "Trong câu này dùng «went there in». Khi câu nói rõ việc xảy ra vào một lúc đã qua hẳn, như yesterday, last Friday, two hours ago, in 2019, when I was ten, ta dùng quá khứ đơn: I sent the invoice on Monday. Khi câu không nói lúc nào, vì điều bạn muốn nói là kết quả hay trải nghiệm tính đến bây giờ, ta dùng hiện tại hoàn thành: I've sent the invoice. Nói cách khác, quá khứ đơn đặt việc vào một lúc đã qua, còn hiện tại hoàn thành nối việc với bây giờ."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4N7NK5WP7HJR6FH5F8G-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4N7NK5WP7HJR6FH5F8M",
+          "tokens": [
+            "The",
+            "company",
+            "opened",
+            "its",
+            "shop",
+            "first",
+            "in",
+            "2015."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "in first shop",
+            "first shop in",
+            "first in shop"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «first» trước «shop» trong cụm «first shop in». Khi câu nói rõ việc xảy ra vào một lúc đã qua hẳn, như yesterday, last Friday, two hours ago, in 2019, when I was ten, ta dùng quá khứ đơn: I sent the invoice on Monday. Khi câu không nói lúc nào, vì điều bạn muốn nói là kết quả hay trải nghiệm tính đến bây giờ, ta dùng hiện tại hoàn thành: I've sent the invoice. Nói cách khác, quá khứ đơn đặt việc vào một lúc đã qua, còn hiện tại hoàn thành nối việc với bây giờ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V2 + yesterday / last week / ago / in 2020 ↔ S + have/has + V3 (không nói lúc nào)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4N7NK5WP7HJR6FH5F8H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi câu nói rõ việc xảy ra vào một lúc đã qua hẳn, như yesterday, last Friday, two hours ago, in 2019, when I was ten, ta dùng quá khứ đơn: I sent the invoice on Monday. Khi câu không nói lúc nào, vì điều bạn muốn nói là kết quả hay trải nghiệm tính đến bây giờ, ta dùng hiện tại hoàn thành: I've sent the invoice. Nói cách khác, quá khứ đơn đặt việc vào một lúc đã qua, còn hiện tại hoàn thành nối việc với bây giờ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V2 + yesterday / last week / ago / in 2020 ↔ S + have/has + V3 (không nói lúc nào)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4N7NK5WP7HJR6FH5F8K": [
+            {
+              "start": 42,
+              "end": 55,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4N7NK5WP7HJR6FH5F8M": [
+            {
+              "start": 23,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4NJJGM8Y27YD19ADSYA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4NJJGM8Y27YD19ADSYA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4NJJGM8Y27YD19ADSYC",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "time did the",
+            "time the did",
+            "did time the",
+            "the time did"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «time did the». Khi muốn hỏi một việc đã xảy ra vào lúc nào, ta dùng When hoặc What time với quá khứ đơn. Lý do là câu trả lời luôn là một lúc đã qua, như hôm qua, lúc chín giờ, tháng trước. Cách lập: When/What time + did + chủ ngữ + động từ nguyên mẫu: When did you arrive?",
+            "«the» đứng sau «did» theo trật tự «time did the».",
+            "Đặt «time» trước «did» trong cụm «time did the».",
+            "«the» ở cuối cụm «time did the», sau «did»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4NJJGM8Y27YD19ADSYA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4NPXQ54RSYA0TVPDC9H",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "your time did",
+            "did time your",
+            "time did your",
+            "time your did"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«your» ở cuối cụm «time did your», sau «did».",
+            "Đặt «time» trước «did» trong cụm «time did your».",
+            "Trong câu này dùng «time did your». Khi muốn hỏi một việc đã xảy ra vào lúc nào, ta dùng When hoặc What time với quá khứ đơn. Lý do là câu trả lời luôn là một lúc đã qua, như hôm qua, lúc chín giờ, tháng trước. Cách lập: When/What time + did + chủ ngữ + động từ nguyên mẫu: When did you arrive?",
+            "«your» đứng sau «did» theo trật tự «time did your»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4NJJGM8Y27YD19ADSYA-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4NR48K24NR8B085RG14",
+          "tokens": [
+            "What",
+            "did",
+            "time",
+            "the",
+            "guests",
+            "check",
+            "out?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "time did the",
+            "the time did",
+            "time the did"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «time» trước «did» trong cụm «time did the». Khi muốn hỏi một việc đã xảy ra vào lúc nào, ta dùng When hoặc What time với quá khứ đơn. Lý do là câu trả lời luôn là một lúc đã qua, như hôm qua, lúc chín giờ, tháng trước. Cách lập: When/What time + did + chủ ngữ + động từ nguyên mẫu: When did you arrive?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When / What time + did + S + V? → S + V2 …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4NJJGM8Y27YD19ADSYB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn hỏi một việc đã xảy ra vào lúc nào, ta dùng When hoặc What time với quá khứ đơn. Lý do là câu trả lời luôn là một lúc đã qua, như hôm qua, lúc chín giờ, tháng trước. Cách lập: When/What time + did + chủ ngữ + động từ nguyên mẫu: When did you arrive?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When / What time + did + S + V? → S + V2 …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4NJJGM8Y27YD19ADSYC": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4NPXQ54RSYA0TVPDC9H": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4NV4NZB2GPJD6VBVEM7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4NV4NZB2GPJD6VBVEM7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4P2C1DNBF9VYH2G30T4",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "sales have gone",
+            "have sales gone",
+            "gone sales have",
+            "sales gone have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sales have gone». Có những từ chỉ cả một khoảng thời gian, như today, this week, last month. Nếu khoảng đó vẫn đang diễn ra lúc bạn nói (today, this week, this year), việc còn nối với bây giờ và có thể còn xảy ra thêm, nên thường dùng hiện tại hoàn thành: I've had three meetings today. Nếu khoảng đó đã hết (yesterday, last week, last year), dùng quá khứ đơn: I had five meetings last week.",
+            "Đặt «sales» trước «have» trong cụm «sales have gone».",
+            "«gone» ở cuối cụm «sales have gone», sau «have».",
+            "«gone» đứng sau «have» theo trật tự «sales have gone»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4NV4NZB2GPJD6VBVEM7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4P2C1DNBF9VYH2G30T5",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "didn't time have",
+            "didn't have time",
+            "time didn't have",
+            "have didn't time"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» đứng sau «have» theo trật tự «didn't have time».",
+            "Trong câu này dùng «didn't have time». Có những từ chỉ cả một khoảng thời gian, như today, this week, last month. Nếu khoảng đó vẫn đang diễn ra lúc bạn nói (today, this week, this year), việc còn nối với bây giờ và có thể còn xảy ra thêm, nên thường dùng hiện tại hoàn thành: I've had three meetings today. Nếu khoảng đó đã hết (yesterday, last week, last year), dùng quá khứ đơn: I had five meetings last week.",
+            "«time» ở cuối cụm «didn't have time», sau «have».",
+            "Đặt «didn't» trước «have» trong cụm «didn't have time»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4NV4NZB2GPJD6VBVEM7-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4P2C1DNBF9VYH2G30T6",
+          "tokens": [
+            "This",
+            "morning",
+            "I",
+            "phoned",
+            "three",
+            "customers,",
+            "this",
+            "and",
+            "afternoon",
+            "I've",
+            "phoned",
+            "two",
+            "more."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "afternoon and this",
+            "and this afternoon",
+            "and afternoon this"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «and» trước «this» trong cụm «and this afternoon». Có những từ chỉ cả một khoảng thời gian, như today, this week, last month. Nếu khoảng đó vẫn đang diễn ra lúc bạn nói (today, this week, this year), việc còn nối với bây giờ và có thể còn xảy ra thêm, nên thường dùng hiện tại hoàn thành: I've had three meetings today. Nếu khoảng đó đã hết (yesterday, last week, last year), dùng quá khứ đơn: I had five meetings last week."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has + V3 + today / this week / this year ↔ S + V2 + yesterday / last week / last year",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4NV4NZB2GPJD6VBVEM8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Có những từ chỉ cả một khoảng thời gian, như today, this week, last month. Nếu khoảng đó vẫn đang diễn ra lúc bạn nói (today, this week, this year), việc còn nối với bây giờ và có thể còn xảy ra thêm, nên thường dùng hiện tại hoàn thành: I've had three meetings today. Nếu khoảng đó đã hết (yesterday, last week, last year), dùng quá khứ đơn: I had five meetings last week.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has + V3 + today / this week / this year ↔ S + V2 + yesterday / last week / last year."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4P2C1DNBF9VYH2G30T4": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4P2C1DNBF9VYH2G30T5": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4P2C1DNBF9VYH2G30T6": [
+            {
+              "start": 39,
+              "end": 57,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4P559M588XJQ88GTZ3X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4P559M588XJQ88GTZ3X-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4P559M588XJQ88GTZ40",
+          "blankStart": 16,
+          "blankEnd": 27,
+          "options": [
+            "Nam got has",
+            "got Nam has",
+            "has Nam got",
+            "Nam has got"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«got» đứng sau «has» theo trật tự «Nam has got».",
+            "«got» ở cuối cụm «Nam has got», sau «has».",
+            "Đặt «Nam» trước «has» trong cụm «Nam has got».",
+            "Trong câu này dùng «Nam has got». Khi kể một chuyện mới xảy ra, câu đầu thường báo tin và chưa nói lúc nào, nên dùng hiện tại hoàn thành. Sau câu đó, việc đã thành một chuyện cụ thể mà cả hai người đều biết, nên câu kể tiếp hay hỏi thêm về lúc nào, ở đâu, thế nào dùng quá khứ đơn, kể cả khi không có từ chỉ thời gian: I've found a new job. I saw the advert online."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4P559M588XJQ88GTZ3X-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4P559M588XJQ88GTZ43",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "client has cancelled",
+            "client cancelled has",
+            "cancelled client has",
+            "has client cancelled"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «client has cancelled». Khi kể một chuyện mới xảy ra, câu đầu thường báo tin và chưa nói lúc nào, nên dùng hiện tại hoàn thành. Sau câu đó, việc đã thành một chuyện cụ thể mà cả hai người đều biết, nên câu kể tiếp hay hỏi thêm về lúc nào, ở đâu, thế nào dùng quá khứ đơn, kể cả khi không có từ chỉ thời gian: I've found a new job. I saw the advert online.",
+            "«cancelled» đứng sau «has» theo trật tự «client has cancelled».",
+            "«cancelled» ở cuối cụm «client has cancelled», sau «has».",
+            "Đặt «client» trước «has» trong cụm «client has cancelled»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4P559M588XJQ88GTZ3X-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4PFY5ZC2DTFMEYBZKWM",
+          "tokens": [
+            "The",
+            "has",
+            "bank",
+            "changed",
+            "its",
+            "opening",
+            "hours.",
+            "They",
+            "sent",
+            "a",
+            "letter",
+            "to",
+            "all",
+            "customers."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "changed bank has",
+            "bank changed has",
+            "bank has changed"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «bank» trước «has» trong cụm «bank has changed». Khi kể một chuyện mới xảy ra, câu đầu thường báo tin và chưa nói lúc nào, nên dùng hiện tại hoàn thành. Sau câu đó, việc đã thành một chuyện cụ thể mà cả hai người đều biết, nên câu kể tiếp hay hỏi thêm về lúc nào, ở đâu, thế nào dùng quá khứ đơn, kể cả khi không có từ chỉ thời gian: I've found a new job. I saw the advert online."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has + V3 (báo tin) → S + V2 … (kể tiếp: lúc nào, ở đâu, thế nào)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4P559M588XJQ88GTZ3Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể một chuyện mới xảy ra, câu đầu thường báo tin và chưa nói lúc nào, nên dùng hiện tại hoàn thành. Sau câu đó, việc đã thành một chuyện cụ thể mà cả hai người đều biết, nên câu kể tiếp hay hỏi thêm về lúc nào, ở đâu, thế nào dùng quá khứ đơn, kể cả khi không có từ chỉ thời gian: I've found a new job. I saw the advert online.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has + V3 (báo tin) → S + V2 … (kể tiếp: lúc nào, ở đâu, thế nào)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4P559M588XJQ88GTZ40": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4P559M588XJQ88GTZ43": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4PHTW7DZQKSCGMPB2WX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4PHTW7DZQKSCGMPB2WX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4PSZ646YR42MYWAQ3DH",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "you long have",
+            "long have you",
+            "long you have",
+            "have long you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«you» ở cuối cụm «long have you», sau «have».",
+            "Trong câu này dùng «long have you». For cho biết việc kéo dài bao lâu và dùng được ở cả hai thì, nhưng chính thì của động từ mới cho biết việc còn hay đã hết. Hiện tại hoàn thành tính từ trước đến bây giờ, nên việc vẫn còn: She has worked here for five years (cô ấy vẫn đang làm ở đây). Quá khứ đơn nói về một khoảng nằm trọn trong quá khứ, nên việc đã kết thúc: She worked there for five years (giờ cô ấy không làm ở đó nữa).",
+            "«you» đứng sau «have» theo trật tự «long have you».",
+            "Đặt «long» trước «have» trong cụm «long have you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4PHTW7DZQKSCGMPB2WX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4PTETG9GE51KTQF868W",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you long did",
+            "long did you",
+            "long you did",
+            "did long you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«you» ở cuối cụm «long did you», sau «did».",
+            "Trong câu này dùng «long did you». For cho biết việc kéo dài bao lâu và dùng được ở cả hai thì, nhưng chính thì của động từ mới cho biết việc còn hay đã hết. Hiện tại hoàn thành tính từ trước đến bây giờ, nên việc vẫn còn: She has worked here for five years (cô ấy vẫn đang làm ở đây). Quá khứ đơn nói về một khoảng nằm trọn trong quá khứ, nên việc đã kết thúc: She worked there for five years (giờ cô ấy không làm ở đó nữa).",
+            "«you» đứng sau «did» theo trật tự «long did you».",
+            "Đặt «long» trước «did» trong cụm «long did you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4PHTW7DZQKSCGMPB2WX-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4PTETG9GE51KTQF8691",
+          "tokens": [
+            "How",
+            "have",
+            "long",
+            "you",
+            "had",
+            "that",
+            "laptop?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "long you have",
+            "long have you",
+            "you long have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «long» trước «have» trong cụm «long have you». For cho biết việc kéo dài bao lâu và dùng được ở cả hai thì, nhưng chính thì của động từ mới cho biết việc còn hay đã hết. Hiện tại hoàn thành tính từ trước đến bây giờ, nên việc vẫn còn: She has worked here for five years (cô ấy vẫn đang làm ở đây). Quá khứ đơn nói về một khoảng nằm trọn trong quá khứ, nên việc đã kết thúc: She worked there for five years (giờ cô ấy không làm ở đó nữa)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has + V3 + for … (vẫn còn) ↔ S + V2 + for … (đã hết) · How long have you…? ↔ How long did you…?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4PSZ646YR42MYWAQ3DF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "For cho biết việc kéo dài bao lâu và dùng được ở cả hai thì, nhưng chính thì của động từ mới cho biết việc còn hay đã hết. Hiện tại hoàn thành tính từ trước đến bây giờ, nên việc vẫn còn: She has worked here for five years (cô ấy vẫn đang làm ở đây). Quá khứ đơn nói về một khoảng nằm trọn trong quá khứ, nên việc đã kết thúc: She worked there for five years (giờ cô ấy không làm ở đó nữa).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has + V3 + for … (vẫn còn) ↔ S + V2 + for … (đã hết) · How long have you…? ↔ How long did you…?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4PSZ646YR42MYWAQ3DH": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4PTETG9GE51KTQF868W": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4N7NK5WP7HJR6FH5F8G",
+        "sourceKey": "mixed-01M9M3J4N7NK5WP7HJR6FH5F8G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4N7NK5WP7HJR6FH5F8G",
+        "sourceKey": "mixed-01M9M3J4N7NK5WP7HJR6FH5F8G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4NJJGM8Y27YD19ADSYA",
+        "sourceKey": "mixed-01M9M3J4NJJGM8Y27YD19ADSYA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4NJJGM8Y27YD19ADSYA",
+        "sourceKey": "mixed-01M9M3J4NJJGM8Y27YD19ADSYA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4NV4NZB2GPJD6VBVEM7",
+        "sourceKey": "mixed-01M9M3J4NV4NZB2GPJD6VBVEM7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4NV4NZB2GPJD6VBVEM7",
+        "sourceKey": "mixed-01M9M3J4NV4NZB2GPJD6VBVEM7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4P559M588XJQ88GTZ3X",
+        "sourceKey": "mixed-01M9M3J4P559M588XJQ88GTZ3X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4P559M588XJQ88GTZ3X",
+        "sourceKey": "mixed-01M9M3J4P559M588XJQ88GTZ3X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4PHTW7DZQKSCGMPB2WX",
+        "sourceKey": "mixed-01M9M3J4PHTW7DZQKSCGMPB2WX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4PHTW7DZQKSCGMPB2WX",
+        "sourceKey": "mixed-01M9M3J4PHTW7DZQKSCGMPB2WX-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

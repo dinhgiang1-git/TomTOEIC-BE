@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-as-if",
+  "lessonId": "01M9N7YG20TQXVWRPE0SKFQKBG",
+  "sourceSha256": "e8889db4e70c1d95bc79a961a19d26763e2b47230cf04f2c6e27644554f94998",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YG20TQXVWRPE0SKFQKBH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG20TQXVWRPE0SKFQKBH-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG217XHP522T09TQWFRG",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "if sound as",
+            "sound as if",
+            "sound if as",
+            "as sound if"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«if» ở cuối cụm «sound as if», sau «as».",
+            "Trong câu này dùng «sound as if». Khi bạn nhìn, nghe hay cảm thấy điều gì rồi đoán ra một chuyện có thể đúng, hãy dùng as if hoặc as though sau look, sound, seem, feel. Hai từ này cùng nghĩa là như thể, có vẻ như, và thay nhau được. Mệnh đề phía sau chia thì như câu bình thường: hiện tại, will, be going to, hiện tại hoàn thành. Ví dụ: It looks as if the meeting will run late.",
+            "«if» đứng sau «as» theo trật tự «sound as if».",
+            "Đặt «sound» trước «as» trong cụm «sound as if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG20TQXVWRPE0SKFQKBH-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG22RQ53GT3P6SQ53RBX",
+          "blankStart": 2,
+          "blankEnd": 12,
+          "options": [
+            "if feel as",
+            "feel if as",
+            "as feel if",
+            "feel as if"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«if» ở cuối cụm «feel as if», sau «as».",
+            "«if» đứng sau «as» theo trật tự «feel as if».",
+            "Đặt «feel» trước «as» trong cụm «feel as if».",
+            "Trong câu này dùng «feel as if». Khi bạn nhìn, nghe hay cảm thấy điều gì rồi đoán ra một chuyện có thể đúng, hãy dùng as if hoặc as though sau look, sound, seem, feel. Hai từ này cùng nghĩa là như thể, có vẻ như, và thay nhau được. Mệnh đề phía sau chia thì như câu bình thường: hiện tại, will, be going to, hiện tại hoàn thành. Ví dụ: It looks as if the meeting will run late."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG20TQXVWRPE0SKFQKBH-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG23V9DJB3JKB3BSMR63",
+          "tokens": [
+            "Does",
+            "it",
+            "as",
+            "look",
+            "if",
+            "the",
+            "shipment",
+            "will",
+            "arrive",
+            "on",
+            "time?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "if look as",
+            "look as if",
+            "look if as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «look» trước «as» trong cụm «look as if». Khi bạn nhìn, nghe hay cảm thấy điều gì rồi đoán ra một chuyện có thể đúng, hãy dùng as if hoặc as though sau look, sound, seem, feel. Hai từ này cùng nghĩa là như thể, có vẻ như, và thay nhau được. Mệnh đề phía sau chia thì như câu bình thường: hiện tại, will, be going to, hiện tại hoàn thành. Ví dụ: It looks as if the meeting will run late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "look / sound / seem / feel + as if / as though + S + V (chia thì bình thường)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG217XHP522T09TQWFRF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi bạn nhìn, nghe hay cảm thấy điều gì rồi đoán ra một chuyện có thể đúng, hãy dùng as if hoặc as though sau look, sound, seem, feel. Hai từ này cùng nghĩa là như thể, có vẻ như, và thay nhau được. Mệnh đề phía sau chia thì như câu bình thường: hiện tại, will, be going to, hiện tại hoàn thành. Ví dụ: It looks as if the meeting will run late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc look / sound / seem / feel + as if / as though + S + V (chia thì bình thường)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG217XHP522T09TQWFRG": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG22RQ53GT3P6SQ53RBX": [
+            {
+              "start": 2,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG23V9DJB3JKB3BSMR63": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG2DEZMS3ENZC3C60PVS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG2DEZMS3ENZC3C60PVS-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG2E8ZDHDGS3JHP6DA5V",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "if sounded as",
+            "sounded as if",
+            "sounded if as",
+            "as sounded if"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«if» ở cuối cụm «sounded as if», sau «as».",
+            "Trong câu này dùng «sounded as if». Khi kể chuyện đã qua, động từ chính ở quá khứ (looked, sounded, seemed, felt), thì mệnh đề sau as if cũng lùi về quá khứ cho hợp: is thành was, will thành would, is going to thành was going to. Đây vẫn là điều người nói nghĩ là có thể đúng vào lúc đó. Ví dụ: The boss looked as if he was going to say no.",
+            "«if» đứng sau «as» theo trật tự «sounded as if».",
+            "Đặt «sounded» trước «as» trong cụm «sounded as if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG2DEZMS3ENZC3C60PVS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG2FM962N0J08631PNZ4",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "as looked if",
+            "looked if as",
+            "looked as if",
+            "if looked as"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «looked» trước «as» trong cụm «looked as if».",
+            "«if» đứng sau «as» theo trật tự «looked as if».",
+            "Trong câu này dùng «looked as if». Khi kể chuyện đã qua, động từ chính ở quá khứ (looked, sounded, seemed, felt), thì mệnh đề sau as if cũng lùi về quá khứ cho hợp: is thành was, will thành would, is going to thành was going to. Đây vẫn là điều người nói nghĩ là có thể đúng vào lúc đó. Ví dụ: The boss looked as if he was going to say no.",
+            "«if» ở cuối cụm «looked as if», sau «as»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG2DEZMS3ENZC3C60PVS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG2FM962N0J08631PNZ5",
+          "tokens": [
+            "It",
+            "as",
+            "seemed",
+            "though",
+            "the",
+            "meeting",
+            "would",
+            "never",
+            "end."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "seemed as though",
+            "seemed though as",
+            "though seemed as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «seemed» trước «as» trong cụm «seemed as though». Khi kể chuyện đã qua, động từ chính ở quá khứ (looked, sounded, seemed, felt), thì mệnh đề sau as if cũng lùi về quá khứ cho hợp: is thành was, will thành would, is going to thành was going to. Đây vẫn là điều người nói nghĩ là có thể đúng vào lúc đó. Ví dụ: The boss looked as if he was going to say no."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "looked / sounded / seemed / felt + as if / as though + S + V2 · was going to V · would V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG2E8ZDHDGS3JHP6DA5V",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện đã qua, động từ chính ở quá khứ (looked, sounded, seemed, felt), thì mệnh đề sau as if cũng lùi về quá khứ cho hợp: is thành was, will thành would, is going to thành was going to. Đây vẫn là điều người nói nghĩ là có thể đúng vào lúc đó. Ví dụ: The boss looked as if he was going to say no.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc looked / sounded / seemed / felt + as if / as though + S + V2 · was going to V · would V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG2E8ZDHDGS3JHP6DA5V": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG2FM962N0J08631PNZ4": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG2FM962N0J08631PNZ5": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG2VZ6A9G16B8R9AN8GT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG2VZ6A9G16B8R9AN8GT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG2X9ND789YBBWV698TK",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "if behave as",
+            "as behave if",
+            "behave as if",
+            "behave if as"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«if» ở cuối cụm «behave as if», sau «as».",
+            "Đặt «behave» trước «as» trong cụm «behave as if».",
+            "Trong câu này dùng «behave as if». Khi so với một điều bạn biết là không thật, thường để chê ai cư xử lạ hay quá đáng, mệnh đề sau as if dùng dạng quá khứ dù đang nói về hiện tại. Dạng quá khứ ở đây không nói về thời gian, mà cho thấy điều đó xa sự thật, giống như sau wish. Ví dụ: He talks as if he owned the company, nghĩa là anh ta không phải chủ công ty.",
+            "«if» đứng sau «as» theo trật tự «behave as if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG2VZ6A9G16B8R9AN8GT-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG2YJCHHAX6DZJ82S7SH",
+          "blankStart": 11,
+          "blankEnd": 20,
+          "options": [
+            "if act as",
+            "act as if",
+            "act if as",
+            "as act if"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«if» ở cuối cụm «act as if», sau «as».",
+            "Trong câu này dùng «act as if». Khi so với một điều bạn biết là không thật, thường để chê ai cư xử lạ hay quá đáng, mệnh đề sau as if dùng dạng quá khứ dù đang nói về hiện tại. Dạng quá khứ ở đây không nói về thời gian, mà cho thấy điều đó xa sự thật, giống như sau wish. Ví dụ: He talks as if he owned the company, nghĩa là anh ta không phải chủ công ty.",
+            "«if» đứng sau «as» theo trật tự «act as if».",
+            "Đặt «act» trước «as» trong cụm «act as if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG2VZ6A9G16B8R9AN8GT-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YG31QAGDVPMQNFPX3R40",
+          "tokens": [
+            "You",
+            "as",
+            "talk",
+            "though",
+            "you",
+            "lived",
+            "here,",
+            "but",
+            "you",
+            "only",
+            "arrived",
+            "last",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "talk as though",
+            "talk though as",
+            "though talk as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «talk» trước «as» trong cụm «talk as though». Khi so với một điều bạn biết là không thật, thường để chê ai cư xử lạ hay quá đáng, mệnh đề sau as if dùng dạng quá khứ dù đang nói về hiện tại. Dạng quá khứ ở đây không nói về thời gian, mà cho thấy điều đó xa sự thật, giống như sau wish. Ví dụ: He talks as if he owned the company, nghĩa là anh ta không phải chủ công ty."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "act / talk / behave / treat + (O) + as if / as though + S + V2 · S + were",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG2VZ6A9G16B8R9AN8GV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi so với một điều bạn biết là không thật, thường để chê ai cư xử lạ hay quá đáng, mệnh đề sau as if dùng dạng quá khứ dù đang nói về hiện tại. Dạng quá khứ ở đây không nói về thời gian, mà cho thấy điều đó xa sự thật, giống như sau wish. Ví dụ: He talks as if he owned the company, nghĩa là anh ta không phải chủ công ty.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc act / talk / behave / treat + (O) + as if / as though + S + V2 · S + were."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG2X9ND789YBBWV698TK": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG2YJCHHAX6DZJ82S7SH": [
+            {
+              "start": 11,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG387JC66NSJVM10EZKP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG387JC66NSJVM10EZKP-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG387JC66NSJVM10EZKQ",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "look as if",
+            "look if as",
+            "if look as",
+            "as look if"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «look as if». Khi việc đem ra so đã xảy ra trước lúc nói, còn động từ chính ở hiện tại (looks, talks, acts), bạn chọn dạng theo việc đó có thật hay không. Nếu có thể là thật, chia như câu bình thường, thường là hiện tại hoàn thành: You look as if you've had a long day. Nếu biết là không thật, lùi thêm một bước thành had + V3: He talks as if he had visited every country in the world.",
+            "«if» đứng sau «as» theo trật tự «look as if».",
+            "«if» ở cuối cụm «look as if», sau «as».",
+            "Đặt «look» trước «as» trong cụm «look as if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG387JC66NSJVM10EZKP-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG396Q6V9H0DFPGDG6MG",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "though sounds as",
+            "sounds though as",
+            "sounds as though",
+            "as sounds though"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«though» ở cuối cụm «sounds as though», sau «as».",
+            "«though» đứng sau «as» theo trật tự «sounds as though».",
+            "Trong câu này dùng «sounds as though». Khi việc đem ra so đã xảy ra trước lúc nói, còn động từ chính ở hiện tại (looks, talks, acts), bạn chọn dạng theo việc đó có thật hay không. Nếu có thể là thật, chia như câu bình thường, thường là hiện tại hoàn thành: You look as if you've had a long day. Nếu biết là không thật, lùi thêm một bước thành had + V3: He talks as if he had visited every country in the world.",
+            "Đặt «sounds» trước «as» trong cụm «sounds as though»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG387JC66NSJVM10EZKP-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG396Q6V9H0DFPGDG6MH",
+          "tokens": [
+            "He",
+            "talks",
+            "about",
+            "as",
+            "Japan",
+            "if",
+            "he",
+            "had",
+            "lived",
+            "there",
+            "for",
+            "years."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "if Japan as",
+            "Japan if as",
+            "Japan as if"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Japan» trước «as» trong cụm «Japan as if». Khi việc đem ra so đã xảy ra trước lúc nói, còn động từ chính ở hiện tại (looks, talks, acts), bạn chọn dạng theo việc đó có thật hay không. Nếu có thể là thật, chia như câu bình thường, thường là hiện tại hoàn thành: You look as if you've had a long day. Nếu biết là không thật, lùi thêm một bước thành had + V3: He talks as if he had visited every country in the world."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (hiện tại) + as if / as though + S + had V3 (không thật) ↔ S + have / has V3 (có thể thật)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG387JC66NSJVM10EZKQ",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi việc đem ra so đã xảy ra trước lúc nói, còn động từ chính ở hiện tại (looks, talks, acts), bạn chọn dạng theo việc đó có thật hay không. Nếu có thể là thật, chia như câu bình thường, thường là hiện tại hoàn thành: You look as if you've had a long day. Nếu biết là không thật, lùi thêm một bước thành had + V3: He talks as if he had visited every country in the world.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (hiện tại) + as if / as though + S + had V3 (không thật) ↔ S + have / has V3 (có thể thật)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG387JC66NSJVM10EZKQ": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG396Q6V9H0DFPGDG6MG": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG396Q6V9H0DFPGDG6MH": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG3PF1FGAV42YAEJWY5A",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG3PF1FGAV42YAEJWY5A-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG3QJ39FZ5Y9NSKPC9VK",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "looked as if",
+            "if looked as",
+            "looked if as",
+            "as looked if"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «looked as if». Khi kể chuyện đã qua mà việc đem ra so xảy ra trước lúc của động từ chính, hãy dùng had + V3 sau as if, dù việc đó có thật hay không. Nó giúp người nghe hiểu việc ấy đã xong trước thời điểm bạn đang kể. Ví dụ: When I got home, the living room looked as if a bomb had exploded.",
+            "«if» ở cuối cụm «looked as if», sau «as».",
+            "«if» đứng sau «as» theo trật tự «looked as if».",
+            "Đặt «looked» trước «as» trong cụm «looked as if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG3PF1FGAV42YAEJWY5A-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG3QJ39FZ5Y9NSKPC9VM",
+          "blankStart": 15,
+          "blankEnd": 31,
+          "options": [
+            "as looked though",
+            "looked as though",
+            "though looked as",
+            "looked though as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «looked» trước «as» trong cụm «looked as though».",
+            "Trong câu này dùng «looked as though». Khi kể chuyện đã qua mà việc đem ra so xảy ra trước lúc của động từ chính, hãy dùng had + V3 sau as if, dù việc đó có thật hay không. Nó giúp người nghe hiểu việc ấy đã xong trước thời điểm bạn đang kể. Ví dụ: When I got home, the living room looked as if a bomb had exploded.",
+            "«though» ở cuối cụm «looked as though», sau «as».",
+            "«though» đứng sau «as» theo trật tự «looked as though»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG3PF1FGAV42YAEJWY5A-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YG3RWMCE7KCP6SYD4C2Q",
+          "tokens": [
+            "After",
+            "the",
+            "argument,",
+            "he",
+            "as",
+            "acted",
+            "if",
+            "he'd",
+            "forgotten",
+            "everything."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "if acted as",
+            "acted as if",
+            "acted if as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «acted» trước «as» trong cụm «acted as if». Khi kể chuyện đã qua mà việc đem ra so xảy ra trước lúc của động từ chính, hãy dùng had + V3 sau as if, dù việc đó có thật hay không. Nó giúp người nghe hiểu việc ấy đã xong trước thời điểm bạn đang kể. Ví dụ: When I got home, the living room looked as if a bomb had exploded."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V2 (looked, acted, spoke…) + as if / as though + S + had V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG3QJ39FZ5Y9NSKPC9VK",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện đã qua mà việc đem ra so xảy ra trước lúc của động từ chính, hãy dùng had + V3 sau as if, dù việc đó có thật hay không. Nó giúp người nghe hiểu việc ấy đã xong trước thời điểm bạn đang kể. Ví dụ: When I got home, the living room looked as if a bomb had exploded.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V2 (looked, acted, spoke…) + as if / as though + S + had V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG3QJ39FZ5Y9NSKPC9VK": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG3QJ39FZ5Y9NSKPC9VM": [
+            {
+              "start": 15,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG3RWMCE7KCP6SYD4C2Q": [
+            {
+              "start": 23,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YG20TQXVWRPE0SKFQKBH",
+        "sourceKey": "mixed-01M9N7YG20TQXVWRPE0SKFQKBH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG20TQXVWRPE0SKFQKBH",
+        "sourceKey": "mixed-01M9N7YG20TQXVWRPE0SKFQKBH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG2DEZMS3ENZC3C60PVS",
+        "sourceKey": "mixed-01M9N7YG2DEZMS3ENZC3C60PVS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG2DEZMS3ENZC3C60PVS",
+        "sourceKey": "mixed-01M9N7YG2DEZMS3ENZC3C60PVS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG2VZ6A9G16B8R9AN8GT",
+        "sourceKey": "mixed-01M9N7YG2VZ6A9G16B8R9AN8GT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG2VZ6A9G16B8R9AN8GT",
+        "sourceKey": "mixed-01M9N7YG2VZ6A9G16B8R9AN8GT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG387JC66NSJVM10EZKP",
+        "sourceKey": "mixed-01M9N7YG387JC66NSJVM10EZKP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG387JC66NSJVM10EZKP",
+        "sourceKey": "mixed-01M9N7YG387JC66NSJVM10EZKP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG3PF1FGAV42YAEJWY5A",
+        "sourceKey": "mixed-01M9N7YG3PF1FGAV42YAEJWY5A-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG3PF1FGAV42YAEJWY5A",
+        "sourceKey": "mixed-01M9N7YG3PF1FGAV42YAEJWY5A-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-another-other",
+  "lessonId": "01M9EYZ2P6EE9YAM4VPQTTDJCT",
+  "sourceSha256": "5bfbdbf15a2eb91f3adea73fe96576c3357ef5b747cf87ed1622de3ba64a83fe",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2P6EE9YAM4VPQTTDJCV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2P6EE9YAM4VPQTTDJCV-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2P87EE9J4H009Z5P3SK",
+          "blankStart": 10,
+          "blankEnd": 26,
+          "options": [
+            "cup like another",
+            "another like cup",
+            "like cup another",
+            "like another cup"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«cup» ở cuối cụm «like another cup», sau «another».",
+            "Đặt «like» trước «another» trong cụm «like another cup».",
+            "«cup» đứng sau «another» theo trật tự «like another cup».",
+            "Trong câu này dùng «like another cup». Another là an + other viết liền, nên đi với danh từ đếm được số ít. Nó có hai nghĩa: thêm một cái nữa (another coffee) hoặc một cái khác (another colour). Another cũng đi với danh từ số nhiều khi có con số hoặc few đứng ngay sau: another two chairs là thêm hai cái ghế nữa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2P6EE9YAM4VPQTTDJCV-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2P9PJ5HFP19J7ARZ5R4",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "three need another",
+            "need three another",
+            "need another three",
+            "another need three"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«three» ở cuối cụm «need another three», sau «another».",
+            "«three» đứng sau «another» theo trật tự «need another three».",
+            "Trong câu này dùng «need another three». Another là an + other viết liền, nên đi với danh từ đếm được số ít. Nó có hai nghĩa: thêm một cái nữa (another coffee) hoặc một cái khác (another colour). Another cũng đi với danh từ số nhiều khi có con số hoặc few đứng ngay sau: another two chairs là thêm hai cái ghế nữa.",
+            "Đặt «need» trước «another» trong cụm «need another three»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2P6EE9YAM4VPQTTDJCV-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2PFMHPAGG2XD9BDAGFG",
+          "tokens": [
+            "Please",
+            "another",
+            "wait",
+            "five",
+            "minutes."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "wait another five",
+            "wait five another",
+            "five wait another"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «wait» trước «another» trong cụm «wait another five». Another là an + other viết liền, nên đi với danh từ đếm được số ít. Nó có hai nghĩa: thêm một cái nữa (another coffee) hoặc một cái khác (another colour). Another cũng đi với danh từ số nhiều khi có con số hoặc few đứng ngay sau: another two chairs là thêm hai cái ghế nữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "another + N số ít · another + số + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2P87EE9J4H009Z5P3SK",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Another là an + other viết liền, nên đi với danh từ đếm được số ít. Nó có hai nghĩa: thêm một cái nữa (another coffee) hoặc một cái khác (another colour). Another cũng đi với danh từ số nhiều khi có con số hoặc few đứng ngay sau: another two chairs là thêm hai cái ghế nữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc another + N số ít · another + số + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2P87EE9J4H009Z5P3SK": [
+            {
+              "start": 10,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2P9PJ5HFP19J7ARZ5R4": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2PVDW74WRKR99RF4HRJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2PVDW74WRKR99RF4HRJ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2PY74WQCG23TZ51PQNX",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "is other my",
+            "my is other",
+            "is my other",
+            "other is my"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«other» đứng sau «my» theo trật tự «is my other».",
+            "Đặt «is» trước «my» trong cụm «is my other».",
+            "Trong câu này dùng «is my other». Other (khác) đứng trước danh từ số nhiều hoặc danh từ không đếm được để nói về những người, vật khác: other countries, other information. Khi đứng trước danh từ, other không bao giờ thêm -s, giống như tính từ. Với danh từ đếm được số ít chưa xác định thì dùng another. Nếu có the, my, this, any, no, some, one đứng trước thì dùng other được: my other phone, any other question, no other way.",
+            "«other» ở cuối cụm «is my other», sau «my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2PVDW74WRKR99RF4HRJ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2PZ6S5JKNSTFVBM8JJZ",
+          "blankStart": 28,
+          "blankEnd": 43,
+          "options": [
+            "other has plans",
+            "has plans other",
+            "has other plans",
+            "plans has other"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «has» trước «other» trong cụm «has other plans».",
+            "«plans» đứng sau «other» theo trật tự «has other plans».",
+            "Trong câu này dùng «has other plans». Other (khác) đứng trước danh từ số nhiều hoặc danh từ không đếm được để nói về những người, vật khác: other countries, other information. Khi đứng trước danh từ, other không bao giờ thêm -s, giống như tính từ. Với danh từ đếm được số ít chưa xác định thì dùng another. Nếu có the, my, this, any, no, some, one đứng trước thì dùng other được: my other phone, any other question, no other way.",
+            "«plans» ở cuối cụm «has other plans», sau «other»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2PVDW74WRKR99RF4HRJ-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2Q1TK9PH1AKBMZT836A",
+          "tokens": [
+            "Are",
+            "there",
+            "other",
+            "any",
+            "hotels",
+            "near",
+            "the",
+            "station?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "hotels any other",
+            "any hotels other",
+            "any other hotels"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «any» trước «other» trong cụm «any other hotels». Other (khác) đứng trước danh từ số nhiều hoặc danh từ không đếm được để nói về những người, vật khác: other countries, other information. Khi đứng trước danh từ, other không bao giờ thêm -s, giống như tính từ. Với danh từ đếm được số ít chưa xác định thì dùng another. Nếu có the, my, this, any, no, some, one đứng trước thì dùng other được: my other phone, any other question, no other way."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "other + N số nhiều / N không đếm được · my / the + other + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2PVDW74WRKR99RF4HRK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Other (khác) đứng trước danh từ số nhiều hoặc danh từ không đếm được để nói về những người, vật khác: other countries, other information. Khi đứng trước danh từ, other không bao giờ thêm -s, giống như tính từ. Với danh từ đếm được số ít chưa xác định thì dùng another. Nếu có the, my, this, any, no, some, one đứng trước thì dùng other được: my other phone, any other question, no other way.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc other + N số nhiều / N không đếm được · my / the + other + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2PY74WQCG23TZ51PQNX": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2PZ6S5JKNSTFVBM8JJZ": [
+            {
+              "start": 28,
+              "end": 43,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2QFDW1AB2ZB2CGZDF8K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2QFDW1AB2ZB2CGZDF8K-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2QGDXNGKZ2B9VFK8XES",
+          "blankStart": 30,
+          "blankEnd": 44,
+          "options": [
+            "the find other",
+            "other find the",
+            "find the other",
+            "find other the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «find» trước «the» trong cụm «find the other».",
+            "«other» ở cuối cụm «find the other», sau «the».",
+            "Trong câu này dùng «find the other». The other chỉ phần còn lại của một nhóm mà người nghe đã biết; có the vì phần còn lại đã xác định. Còn lại một: the other + danh từ số ít, hoặc the other đứng một mình. Còn lại nhiều: the other + danh từ số nhiều, hoặc the others đứng một mình. Chỉ khi đứng một mình và chỉ nhiều người, vật mới thêm -s.",
+            "«other» đứng sau «the» theo trật tự «find the other»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2QFDW1AB2ZB2CGZDF8K-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2QHF7VPST4WRVY5FWB8",
+          "blankStart": 34,
+          "blankEnd": 47,
+          "options": [
+            "other and the",
+            "the and other",
+            "and other the",
+            "and the other"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«other» ở cuối cụm «and the other», sau «the».",
+            "Đặt «and» trước «the» trong cụm «and the other».",
+            "«other» đứng sau «the» theo trật tự «and the other».",
+            "Trong câu này dùng «and the other». The other chỉ phần còn lại của một nhóm mà người nghe đã biết; có the vì phần còn lại đã xác định. Còn lại một: the other + danh từ số ít, hoặc the other đứng một mình. Còn lại nhiều: the other + danh từ số nhiều, hoặc the others đứng một mình. Chỉ khi đứng một mình và chỉ nhiều người, vật mới thêm -s."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2QFDW1AB2ZB2CGZDF8K-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2QJXBEPX7MBG0APHVHK",
+          "tokens": [
+            "Minh",
+            "drives",
+            "to",
+            "work,",
+            "the",
+            "but",
+            "other",
+            "people",
+            "in",
+            "his",
+            "team",
+            "take",
+            "the",
+            "train."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "but other the",
+            "other but the",
+            "but the other"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «but» trước «the» trong cụm «but the other». The other chỉ phần còn lại của một nhóm mà người nghe đã biết; có the vì phần còn lại đã xác định. Còn lại một: the other + danh từ số ít, hoặc the other đứng một mình. Còn lại nhiều: the other + danh từ số nhiều, hoặc the others đứng một mình. Chỉ khi đứng một mình và chỉ nhiều người, vật mới thêm -s."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the other + N · the other (một cái còn lại) · the others (những cái còn lại)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2QGDXNGKZ2B9VFK8XES",
+        "anchorSpans": [
+          {
+            "start": 30,
+            "end": 44,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "The other chỉ phần còn lại của một nhóm mà người nghe đã biết; có the vì phần còn lại đã xác định. Còn lại một: the other + danh từ số ít, hoặc the other đứng một mình. Còn lại nhiều: the other + danh từ số nhiều, hoặc the others đứng một mình. Chỉ khi đứng một mình và chỉ nhiều người, vật mới thêm -s.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the other + N · the other (một cái còn lại) · the others (những cái còn lại)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2QGDXNGKZ2B9VFK8XES": [
+            {
+              "start": 30,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2QHF7VPST4WRVY5FWB8": [
+            {
+              "start": 34,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2QJXBEPX7MBG0APHVHK": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2R48GBKQ7NSB63FHQJ1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2R48GBKQ7NSB63FHQJ1-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2R61CMACVCB34XDJYXR",
+          "blankStart": 28,
+          "blankEnd": 42,
+          "options": [
+            "pay and others",
+            "others and pay",
+            "and pay others",
+            "and others pay"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«pay» ở cuối cụm «and others pay», sau «others».",
+            "Đặt «and» trước «others» trong cụm «and others pay».",
+            "«pay» đứng sau «others» theo trật tự «and others pay».",
+            "Trong câu này dùng «and others pay». Others đứng một mình, không có danh từ theo sau; nó thay cho other + danh từ số nhiều khi danh từ đã rõ: Some students walk, others (= other students) cycle. Others còn có nghĩa người khác nói chung: help others. Vì chỉ nhiều người, vật nên động từ chia như với they: others are, others don't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2R48GBKQ7NSB63FHQJ1-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2RD7QE71AVYYVHJGTVM",
+          "blankStart": 31,
+          "blankEnd": 46,
+          "options": [
+            "others but hate",
+            "but others hate",
+            "hate but others",
+            "but hate others"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «but» trước «others» trong cụm «but others hate».",
+            "Trong câu này dùng «but others hate». Others đứng một mình, không có danh từ theo sau; nó thay cho other + danh từ số nhiều khi danh từ đã rõ: Some students walk, others (= other students) cycle. Others còn có nghĩa người khác nói chung: help others. Vì chỉ nhiều người, vật nên động từ chia như với they: others are, others don't.",
+            "«hate» ở cuối cụm «but others hate», sau «others».",
+            "«hate» đứng sau «others» theo trật tự «but others hate»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2R48GBKQ7NSB63FHQJ1-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2RF3JTTSVHY7DYJ0761",
+          "tokens": [
+            "Some",
+            "people",
+            "like",
+            "summer,",
+            "others",
+            "but",
+            "prefer",
+            "winter."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "but prefer others",
+            "but others prefer",
+            "prefer but others"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «but» trước «others» trong cụm «but others prefer». Others đứng một mình, không có danh từ theo sau; nó thay cho other + danh từ số nhiều khi danh từ đã rõ: Some students walk, others (= other students) cycle. Others còn có nghĩa người khác nói chung: help others. Vì chỉ nhiều người, vật nên động từ chia như với they: others are, others don't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Some + N … others + V · others (= other + N số nhiều)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2R48GBKQ7NSB63FHQJ2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Others đứng một mình, không có danh từ theo sau; nó thay cho other + danh từ số nhiều khi danh từ đã rõ: Some students walk, others (= other students) cycle. Others còn có nghĩa người khác nói chung: help others. Vì chỉ nhiều người, vật nên động từ chia như với they: others are, others don't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Some + N … others + V · others (= other + N số nhiều)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2R61CMACVCB34XDJYXR": [
+            {
+              "start": 28,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2P6EE9YAM4VPQTTDJCV",
+        "sourceKey": "mixed-01M9EYZ2P6EE9YAM4VPQTTDJCV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2P6EE9YAM4VPQTTDJCV",
+        "sourceKey": "mixed-01M9EYZ2P6EE9YAM4VPQTTDJCV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2PVDW74WRKR99RF4HRJ",
+        "sourceKey": "mixed-01M9EYZ2PVDW74WRKR99RF4HRJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2PVDW74WRKR99RF4HRJ",
+        "sourceKey": "mixed-01M9EYZ2PVDW74WRKR99RF4HRJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2QFDW1AB2ZB2CGZDF8K",
+        "sourceKey": "mixed-01M9EYZ2QFDW1AB2ZB2CGZDF8K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2QFDW1AB2ZB2CGZDF8K",
+        "sourceKey": "mixed-01M9EYZ2QFDW1AB2ZB2CGZDF8K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2R48GBKQ7NSB63FHQJ1",
+        "sourceKey": "mixed-01M9EYZ2R48GBKQ7NSB63FHQJ1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2R48GBKQ7NSB63FHQJ1",
+        "sourceKey": "mixed-01M9EYZ2R48GBKQ7NSB63FHQJ1-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

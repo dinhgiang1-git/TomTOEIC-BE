@@ -1,0 +1,460 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-its-time",
+  "lessonId": "01M9N7YG433QWMJ7ZF0FG79V0E",
+  "sourceSha256": "035db5cfe62653791aed24c0539d60c5a82d3ffe20b322e758d14862a47156e4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YG433QWMJ7ZF0FG79V0F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG433QWMJ7ZF0FG79V0F-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG46RWNRA44TCCGTZ5BM",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "it time to",
+            "time it to",
+            "to it time",
+            "it to time"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «it time to». Dùng It's time + to V khi muốn nói bây giờ là lúc thích hợp để làm một việc, như đến giờ họp, giờ ăn, giờ về. Muốn nói rõ ai làm việc đó thì thêm for + người đó trước to V: It's time for us to start the meeting. It's là dạng viết gọn của It is. Trong văn viết trang trọng hay gặp It is time.",
+            "Đặt «it» trước «time» trong cụm «it time to».",
+            "«to» ở cuối cụm «it time to», sau «time».",
+            "«to» đứng sau «time» theo trật tự «it time to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG433QWMJ7ZF0FG79V0F-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YG49TC503JW1NWPK9CPT",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "time it for",
+            "for it time",
+            "it for time",
+            "it time for"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «it» trước «time» trong cụm «it time for».",
+            "«for» ở cuối cụm «it time for», sau «time».",
+            "«for» đứng sau «time» theo trật tự «it time for».",
+            "Trong câu này dùng «it time for». Dùng It's time + to V khi muốn nói bây giờ là lúc thích hợp để làm một việc, như đến giờ họp, giờ ăn, giờ về. Muốn nói rõ ai làm việc đó thì thêm for + người đó trước to V: It's time for us to start the meeting. It's là dạng viết gọn của It is. Trong văn viết trang trọng hay gặp It is time."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG433QWMJ7ZF0FG79V0F-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YG4EDNTMNB0704XTCVHJ",
+          "tokens": [
+            "Is",
+            "time",
+            "it",
+            "to",
+            "check",
+            "in",
+            "yet?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to it time",
+            "it to time",
+            "it time to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «it» trước «time» trong cụm «it time to». Dùng It's time + to V khi muốn nói bây giờ là lúc thích hợp để làm một việc, như đến giờ họp, giờ ăn, giờ về. Muốn nói rõ ai làm việc đó thì thêm for + người đó trước to V: It's time for us to start the meeting. It's là dạng viết gọn của It is. Trong văn viết trang trọng hay gặp It is time."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it's time + to V · it's time + for + O + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG45969GPHN5FY1Y5S55",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng It's time + to V khi muốn nói bây giờ là lúc thích hợp để làm một việc, như đến giờ họp, giờ ăn, giờ về. Muốn nói rõ ai làm việc đó thì thêm for + người đó trước to V: It's time for us to start the meeting. It's là dạng viết gọn của It is. Trong văn viết trang trọng hay gặp It is time.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it's time + to V · it's time + for + O + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG46RWNRA44TCCGTZ5BM": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG4JWAR7BVJYX5PHEEPS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG4JWAR7BVJYX5PHEEPS-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YG4MD87W3VBCQSRX97CB",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "time it you",
+            "it time you",
+            "you it time",
+            "it you time"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «it» trước «time» trong cụm «it time you».",
+            "Trong câu này dùng «it time you». Khi một việc lẽ ra đã phải làm rồi mà vẫn chưa làm, ta dùng It's time + chủ ngữ + động từ quá khứ. Dạng quá khứ ở đây không nói về quá khứ: câu nói về bây giờ, và việc đó chưa xảy ra. Ví dụ: It's late. It's time we went home. Câu thường mang ý giục, hoặc hơi trách là đã muộn.",
+            "«you» ở cuối cụm «it time you», sau «time».",
+            "«you» đứng sau «time» theo trật tự «it time you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG4JWAR7BVJYX5PHEEPS-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YG4SS8CRQA2SKB6MW1MC",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "it time he",
+            "it he time",
+            "time it he",
+            "he it time"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «it time he». Khi một việc lẽ ra đã phải làm rồi mà vẫn chưa làm, ta dùng It's time + chủ ngữ + động từ quá khứ. Dạng quá khứ ở đây không nói về quá khứ: câu nói về bây giờ, và việc đó chưa xảy ra. Ví dụ: It's late. It's time we went home. Câu thường mang ý giục, hoặc hơi trách là đã muộn.",
+            "«he» đứng sau «time» theo trật tự «it time he».",
+            "Đặt «it» trước «time» trong cụm «it time he».",
+            "«he» ở cuối cụm «it time he», sau «time»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG4JWAR7BVJYX5PHEEPS-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YG4X5E3P5Z56D7RDC196",
+          "tokens": [
+            "Isn't",
+            "time",
+            "it",
+            "they",
+            "hired",
+            "more",
+            "staff?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it time they",
+            "they it time",
+            "it they time"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «it» trước «time» trong cụm «it time they». Khi một việc lẽ ra đã phải làm rồi mà vẫn chưa làm, ta dùng It's time + chủ ngữ + động từ quá khứ. Dạng quá khứ ở đây không nói về quá khứ: câu nói về bây giờ, và việc đó chưa xảy ra. Ví dụ: It's late. It's time we went home. Câu thường mang ý giục, hoặc hơi trách là đã muộn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it's time + S + V2/ed · it's time + S + was/were",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG4KP5ARWHJT4T3E1A6H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi một việc lẽ ra đã phải làm rồi mà vẫn chưa làm, ta dùng It's time + chủ ngữ + động từ quá khứ. Dạng quá khứ ở đây không nói về quá khứ: câu nói về bây giờ, và việc đó chưa xảy ra. Ví dụ: It's late. It's time we went home. Câu thường mang ý giục, hoặc hơi trách là đã muộn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it's time + S + V2/ed · it's time + S + was/were."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG4MD87W3VBCQSRX97CB": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG5060XVKWVQG1ECSD2R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG5060XVKWVQG1ECSD2R-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YG529P3CYKZGHM56ZND1",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "it time high",
+            "high it time",
+            "it high time",
+            "time it high"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«time» đứng sau «high» theo trật tự «it high time».",
+            "Đặt «it» trước «high» trong cụm «it high time».",
+            "Trong câu này dùng «it high time». Muốn nói mạnh hơn rằng việc đó đã muộn lắm rồi, ta thêm high hoặc about trước time, rồi dùng chủ ngữ + động từ quá khứ: It's high time you got a job. So với It's time you went, câu có high hoặc about nghe rõ là người nói đang sốt ruột hoặc bực. Ở đây high không có nghĩa là cao, about cũng không có nghĩa là khoảng.",
+            "«time» ở cuối cụm «it high time», sau «high»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG5060XVKWVQG1ECSD2R-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YG56BGF7TXGM23HF23KA",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "it about time",
+            "time it about",
+            "about it time",
+            "it time about"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «it about time». Muốn nói mạnh hơn rằng việc đó đã muộn lắm rồi, ta thêm high hoặc about trước time, rồi dùng chủ ngữ + động từ quá khứ: It's high time you got a job. So với It's time you went, câu có high hoặc about nghe rõ là người nói đang sốt ruột hoặc bực. Ở đây high không có nghĩa là cao, about cũng không có nghĩa là khoảng.",
+            "«time» ở cuối cụm «it about time», sau «about».",
+            "Đặt «it» trước «about» trong cụm «it about time».",
+            "«time» đứng sau «about» theo trật tự «it about time»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG5060XVKWVQG1ECSD2R-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YG5B2X06N7HQ103TN941",
+          "tokens": [
+            "Isn't",
+            "high",
+            "it",
+            "time",
+            "you",
+            "told",
+            "her",
+            "the",
+            "truth?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it time high",
+            "it high time",
+            "time it high"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «it» trước «high» trong cụm «it high time». Muốn nói mạnh hơn rằng việc đó đã muộn lắm rồi, ta thêm high hoặc about trước time, rồi dùng chủ ngữ + động từ quá khứ: It's high time you got a job. So với It's time you went, câu có high hoặc about nghe rõ là người nói đang sốt ruột hoặc bực. Ở đây high không có nghĩa là cao, about cũng không có nghĩa là khoảng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it's high time + S + V2 · it's about time + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG5060XVKWVQG1ECSD2S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói mạnh hơn rằng việc đó đã muộn lắm rồi, ta thêm high hoặc about trước time, rồi dùng chủ ngữ + động từ quá khứ: It's high time you got a job. So với It's time you went, câu có high hoặc about nghe rõ là người nói đang sốt ruột hoặc bực. Ở đây high không có nghĩa là cao, about cũng không có nghĩa là khoảng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it's high time + S + V2 · it's about time + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG529P3CYKZGHM56ZND1": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG5D1W7PCCTH1JD0JAKJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG5D1W7PCCTH1JD0JAKJ-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG5D1W7PCCTH1JD0JAKK",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "for time us",
+            "time for us",
+            "us time for",
+            "time us for"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «time» trước «for» trong cụm «time for us».",
+            "Trong câu này dùng «time for us». Khi đã nói rõ người làm, cả hai cách đều đúng nhưng ý khác nhau. It's time for you to go là lời nhắc nhẹ: đến lúc bạn đi rồi. It's time you went nghe như đã hơi muộn: lẽ ra bạn phải đi rồi. Hai cách không trộn vào nhau: có for thì đi với to V, không có for thì là chủ ngữ + động từ quá khứ.",
+            "«us» ở cuối cụm «time for us», sau «for».",
+            "«us» đứng sau «for» theo trật tự «time for us»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG5D1W7PCCTH1JD0JAKJ-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG5FRXQ1Y92MT0K0W37Y",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "time him for",
+            "for time him",
+            "him time for",
+            "time for him"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«him» đứng sau «for» theo trật tự «time for him».",
+            "Đặt «time» trước «for» trong cụm «time for him».",
+            "«him» ở cuối cụm «time for him», sau «for».",
+            "Trong câu này dùng «time for him». Khi đã nói rõ người làm, cả hai cách đều đúng nhưng ý khác nhau. It's time for you to go là lời nhắc nhẹ: đến lúc bạn đi rồi. It's time you went nghe như đã hơi muộn: lẽ ra bạn phải đi rồi. Hai cách không trộn vào nhau: có for thì đi với to V, không có for thì là chủ ngữ + động từ quá khứ."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG5D1W7PCCTH1JD0JAKJ-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG5FRXQ1Y92MT0K0W380",
+          "tokens": [
+            "It's",
+            "for",
+            "time",
+            "the",
+            "students",
+            "to",
+            "hand",
+            "in",
+            "their",
+            "papers."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "time the for",
+            "the time for",
+            "time for the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «time» trước «for» trong cụm «time for the». Khi đã nói rõ người làm, cả hai cách đều đúng nhưng ý khác nhau. It's time for you to go là lời nhắc nhẹ: đến lúc bạn đi rồi. It's time you went nghe như đã hơi muộn: lẽ ra bạn phải đi rồi. Hai cách không trộn vào nhau: có for thì đi với to V, không có for thì là chủ ngữ + động từ quá khứ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it's time for + O + to V ↔ it's time + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG5D1W7PCCTH1JD0JAKK",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đã nói rõ người làm, cả hai cách đều đúng nhưng ý khác nhau. It's time for you to go là lời nhắc nhẹ: đến lúc bạn đi rồi. It's time you went nghe như đã hơi muộn: lẽ ra bạn phải đi rồi. Hai cách không trộn vào nhau: có for thì đi với to V, không có for thì là chủ ngữ + động từ quá khứ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it's time for + O + to V ↔ it's time + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG5D1W7PCCTH1JD0JAKK": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG5FRXQ1Y92MT0K0W37Y": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG5FRXQ1Y92MT0K0W380": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YG433QWMJ7ZF0FG79V0F",
+        "sourceKey": "mixed-01M9N7YG433QWMJ7ZF0FG79V0F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG433QWMJ7ZF0FG79V0F",
+        "sourceKey": "mixed-01M9N7YG433QWMJ7ZF0FG79V0F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG4JWAR7BVJYX5PHEEPS",
+        "sourceKey": "mixed-01M9N7YG4JWAR7BVJYX5PHEEPS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG4JWAR7BVJYX5PHEEPS",
+        "sourceKey": "mixed-01M9N7YG4JWAR7BVJYX5PHEEPS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG5060XVKWVQG1ECSD2R",
+        "sourceKey": "mixed-01M9N7YG5060XVKWVQG1ECSD2R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG5060XVKWVQG1ECSD2R",
+        "sourceKey": "mixed-01M9N7YG5060XVKWVQG1ECSD2R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG5D1W7PCCTH1JD0JAKJ",
+        "sourceKey": "mixed-01M9N7YG5D1W7PCCTH1JD0JAKJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG5D1W7PCCTH1JD0JAKJ",
+        "sourceKey": "mixed-01M9N7YG5D1W7PCCTH1JD0JAKJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -8,6 +8,11 @@ import static com.tomtoeic.assessment.AssessmentJson.*;
 public final class ExamBundleValidator {
  private final AssessmentJson json;
  public ExamBundleValidator(AssessmentJson json){this.json=json;}
+    private static void mediaUrl(String value) {
+        if (value != null && value.matches("/exam-media/[a-z0-9-]+/[a-f0-9]{64}\\.(mp3|jpg|png|webp)")) return;
+        url(value);
+    }
+
     public ObjectNode normalize(JsonNode input) {
         require(input!=null && input.isObject(),"Đề phải là object.");var n=json.object();String slug=text(input,"slug",120,true),type=text(input,"testType",16,true);
         require(slug.matches("[a-z0-9-]+") && Set.of("MINI_TEST","FULL_TEST","PART_DRILL").contains(type),"slug hoặc testType không hợp lệ.");
@@ -18,7 +23,7 @@ public final class ExamBundleValidator {
             var g=groups.get(gi);String key=text(g,"sourceKey",120,true);require(key.matches("[a-zA-Z0-9_-]+") && sources.add(key),"groups["+gi+"]: sourceKey không hợp lệ hoặc trùng.");int part=integer(g,"part",1,7),position=integer(g,"position",0,199);require(positions.add(part+":"+position),"Vị trí nhóm trong Part bị trùng.");parts.add(part);
             var out=normalized.addObject().put("sourceKey",key).put("part",part).put("position",position);
             for(var entry:Map.of("instructions",5000,"passage",30000,"audioUrl",500,"imageUrl",500,"transcript",30000).entrySet()) out.put(entry.getKey(),text(g,entry.getKey(),entry.getValue(),false));
-            url(out.path("audioUrl").asText(null));url(out.path("imageUrl").asText(null));var questions=g.path("questions");require(questions.isArray() && !questions.isEmpty() && questions.size()<=200,"Mỗi nhóm cần1..200 câu.");var qs=out.putArray("questions");
+            mediaUrl(out.path("audioUrl").asText(null));mediaUrl(out.path("imageUrl").asText(null));var questions=g.path("questions");require(questions.isArray() && !questions.isEmpty() && questions.size()<=200,"Mỗi nhóm cần1..200 câu.");var qs=out.putArray("questions");
             for(var q:questions) {
                 int number=integer(q,"questionNumber",1,200);require(numbers.add(number) && numbers.size()<=200,"Số câu trùng hoặc vượt200.");String skill=text(q,"skillTag",64,true);require(skill.matches("[a-z0-9_]+"),"skillTag không hợp lệ.");counts[part]++;
                 var nq=qs.addObject().put("questionNumber",number).put("skillTag",skill).put("prompt",text(q,"prompt",5000,true)).put("correctKey",text(q,"correctKey",4,true)).put("explanationVi",text(q,"explanationVi",10000,true));var options=q.path("options");require(options.isArray() && options.size()==(part==2?3:4),"Số lựa chọn không phù hợp Part.");Set<String> keys=new HashSet<>();var opts=nq.putArray("options");

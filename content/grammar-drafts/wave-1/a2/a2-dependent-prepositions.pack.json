@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-dependent-prepositions",
+  "lessonId": "01M9EYZ3VBSK2TR7HDNGE2KVRP",
+  "sourceSha256": "4d0b91a5bf5c7224e91af44bdd40cc19d860d41befe3e488c6df2dfa59a67305",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3VC5A6TM440B5JNE2K8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3VC5A6TM440B5JNE2K8-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3VC5A6TM440B5JNE2K9",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "at is good",
+            "is at good",
+            "is good at",
+            "good is at"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«at» ở cuối cụm «is good at», sau «good».",
+            "«at» đứng sau «good» theo trật tự «is good at».",
+            "Trong câu này dùng «is good at». Nhiều tính từ đi với một giới từ cố định khi muốn nêu người, vật hoặc việc liên quan, phải học cả cụm: good at (giỏi), interested in (quan tâm, hứng thú), afraid of (sợ), proud of (tự hào về), different from (khác với). Cụm này đứng sau be, và sau giới từ là người, vật hoặc việc được nói tới. Nếu không nêu đối tượng thì không có giới từ: I'm afraid. / They are different.",
+            "Đặt «is» trước «good» trong cụm «is good at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3VC5A6TM440B5JNE2K8-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3VD6XX6KNSREE1RMH3N",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "is afraid of",
+            "of is afraid",
+            "is of afraid",
+            "afraid is of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is afraid of». Nhiều tính từ đi với một giới từ cố định khi muốn nêu người, vật hoặc việc liên quan, phải học cả cụm: good at (giỏi), interested in (quan tâm, hứng thú), afraid of (sợ), proud of (tự hào về), different from (khác với). Cụm này đứng sau be, và sau giới từ là người, vật hoặc việc được nói tới. Nếu không nêu đối tượng thì không có giới từ: I'm afraid. / They are different.",
+            "«of» ở cuối cụm «is afraid of», sau «afraid».",
+            "«of» đứng sau «afraid» theo trật tự «is afraid of».",
+            "Đặt «is» trước «afraid» trong cụm «is afraid of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3VC5A6TM440B5JNE2K8-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3VE1H1PQ816GKQ9F3TF",
+          "tokens": [
+            "We",
+            "proud",
+            "are",
+            "of",
+            "our",
+            "team."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of are proud",
+            "are of proud",
+            "are proud of"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «proud» trong cụm «are proud of». Nhiều tính từ đi với một giới từ cố định khi muốn nêu người, vật hoặc việc liên quan, phải học cả cụm: good at (giỏi), interested in (quan tâm, hứng thú), afraid of (sợ), proud of (tự hào về), different from (khác với). Cụm này đứng sau be, và sau giới từ là người, vật hoặc việc được nói tới. Nếu không nêu đối tượng thì không có giới từ: I'm afraid. / They are different."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + good at / interested in / afraid of / proud of / different from",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3VC5A6TM440B5JNE2K9",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Nhiều tính từ đi với một giới từ cố định khi muốn nêu người, vật hoặc việc liên quan, phải học cả cụm: good at (giỏi), interested in (quan tâm, hứng thú), afraid of (sợ), proud of (tự hào về), different from (khác với). Cụm này đứng sau be, và sau giới từ là người, vật hoặc việc được nói tới. Nếu không nêu đối tượng thì không có giới từ: I'm afraid. / They are different.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + good at / interested in / afraid of / proud of / different from."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3VC5A6TM440B5JNE2K9": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3VD6XX6KNSREE1RMH3N": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3VE1H1PQ816GKQ9F3TF": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3VVDCEJ2PF4A6ZX920H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3VVDCEJ2PF4A6ZX920H-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3VWTFK4XJS1XPNC6EYC",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "often to listen",
+            "often listen to",
+            "to often listen",
+            "listen often to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «listen» theo trật tự «often listen to».",
+            "Trong câu này dùng «often listen to». Một số động từ cần một giới từ cố định trước tân ngữ: listen to (nghe), wait for (chờ), look at (nhìn), depend on (tuỳ vào, phụ thuộc vào), belong to (thuộc về, là của). Giới từ đứng ngay sau động từ rồi mới đến người hay vật. Động từ chia bình thường, giới từ không đổi.",
+            "«to» ở cuối cụm «often listen to», sau «listen».",
+            "Đặt «often» trước «listen» trong cụm «often listen to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3VVDCEJ2PF4A6ZX920H-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3VXC7CAWZADQ67Q28J3",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "at look the",
+            "the look at",
+            "look at the",
+            "look the at"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «look» trước «at» trong cụm «look at the».",
+            "«the» ở cuối cụm «look at the», sau «at».",
+            "Trong câu này dùng «look at the». Một số động từ cần một giới từ cố định trước tân ngữ: listen to (nghe), wait for (chờ), look at (nhìn), depend on (tuỳ vào, phụ thuộc vào), belong to (thuộc về, là của). Giới từ đứng ngay sau động từ rồi mới đến người hay vật. Động từ chia bình thường, giới từ không đổi.",
+            "«the» đứng sau «at» theo trật tự «look at the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3VVDCEJ2PF4A6ZX920H-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3W10442EKXS7M3CK6FE",
+          "tokens": [
+            "Does",
+            "this",
+            "belong",
+            "umbrella",
+            "to",
+            "you?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "umbrella to belong",
+            "to umbrella belong",
+            "umbrella belong to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «umbrella» trước «belong» trong cụm «umbrella belong to». Một số động từ cần một giới từ cố định trước tân ngữ: listen to (nghe), wait for (chờ), look at (nhìn), depend on (tuỳ vào, phụ thuộc vào), belong to (thuộc về, là của). Giới từ đứng ngay sau động từ rồi mới đến người hay vật. Động từ chia bình thường, giới từ không đổi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "listen to / wait for / look at / depend on / belong to + O",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3VWTFK4XJS1XPNC6EYC",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số động từ cần một giới từ cố định trước tân ngữ: listen to (nghe), wait for (chờ), look at (nhìn), depend on (tuỳ vào, phụ thuộc vào), belong to (thuộc về, là của). Giới từ đứng ngay sau động từ rồi mới đến người hay vật. Động từ chia bình thường, giới từ không đổi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc listen to / wait for / look at / depend on / belong to + O."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3VWTFK4XJS1XPNC6EYC": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3VXC7CAWZADQ67Q28J3": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3WCE9AFR60PDMQZDPYK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3WCE9AFR60PDMQZDPYK-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3WD2DY0CBD0EGGBZT25",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "reason the for",
+            "the for reason",
+            "the reason for",
+            "for the reason"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «reason» trong cụm «the reason for».",
+            "«for» đứng sau «reason» theo trật tự «the reason for».",
+            "Trong câu này dùng «the reason for». Một số danh từ cũng đi với giới từ riêng. Giới từ đứng sau danh từ và nối nó với phần nói rõ thêm: the reason for the delay (lý do của sự chậm trễ), a problem with the printer (trục trặc ở máy in), the difference between A and B (khác biệt giữa A và B), the answer to the question (câu trả lời cho câu hỏi).",
+            "«for» ở cuối cụm «the reason for», sau «reason»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3WCE9AFR60PDMQZDPYK-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3WE3EKEFE8GJPQMJC69",
+          "blankStart": 9,
+          "blankEnd": 23,
+          "options": [
+            "with a problem",
+            "a with problem",
+            "a problem with",
+            "problem a with"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«with» ở cuối cụm «a problem with», sau «problem».",
+            "«with» đứng sau «problem» theo trật tự «a problem with».",
+            "Trong câu này dùng «a problem with». Một số danh từ cũng đi với giới từ riêng. Giới từ đứng sau danh từ và nối nó với phần nói rõ thêm: the reason for the delay (lý do của sự chậm trễ), a problem with the printer (trục trặc ở máy in), the difference between A and B (khác biệt giữa A và B), the answer to the question (câu trả lời cho câu hỏi).",
+            "Đặt «a» trước «problem» trong cụm «a problem with»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3WCE9AFR60PDMQZDPYK-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3WE3EKEFE8GJPQMJC6A",
+          "tokens": [
+            "What",
+            "is",
+            "difference",
+            "the",
+            "between",
+            "these",
+            "two",
+            "rooms?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the between difference",
+            "the difference between",
+            "between the difference"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «difference» trong cụm «the difference between». Một số danh từ cũng đi với giới từ riêng. Giới từ đứng sau danh từ và nối nó với phần nói rõ thêm: the reason for the delay (lý do của sự chậm trễ), a problem with the printer (trục trặc ở máy in), the difference between A and B (khác biệt giữa A và B), the answer to the question (câu trả lời cho câu hỏi)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "reason for · problem with · difference between A and B · answer to",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3WD2DY0CBD0EGGBZT25",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số danh từ cũng đi với giới từ riêng. Giới từ đứng sau danh từ và nối nó với phần nói rõ thêm: the reason for the delay (lý do của sự chậm trễ), a problem with the printer (trục trặc ở máy in), the difference between A and B (khác biệt giữa A và B), the answer to the question (câu trả lời cho câu hỏi).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc reason for · problem with · difference between A and B · answer to."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3WD2DY0CBD0EGGBZT25": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3WE3EKEFE8GJPQMJC69": [
+            {
+              "start": 9,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3WE3EKEFE8GJPQMJC6A": [
+            {
+              "start": 8,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3WZGWVBMRHSS0JMCC09",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3WZGWVBMRHSS0JMCC09-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3X1RRWQRDFRDA6DW0N7",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "good is at",
+            "is good at",
+            "is at good",
+            "at is good"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «is» trước «good» trong cụm «is good at».",
+            "Trong câu này dùng «is good at». Sau giới từ có thể là một danh từ (good at maths), một đại từ tân ngữ (wait for me, belong to them), hoặc một việc làm. Khi là việc làm, động từ phải thêm -ing vì dạng -ing đứng được ở vị trí của danh từ: good at cooking, interested in learning, thanks for coming.",
+            "«at» đứng sau «good» theo trật tự «is good at».",
+            "«at» ở cuối cụm «is good at», sau «good»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3WZGWVBMRHSS0JMCC09-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3X1RRWQRDFRDA6DW0N8",
+          "blankStart": 4,
+          "blankEnd": 25,
+          "options": [
+            "interested working in",
+            "in interested working",
+            "interested in working",
+            "working interested in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«working» đứng sau «in» theo trật tự «interested in working».",
+            "Đặt «interested» trước «in» trong cụm «interested in working».",
+            "Trong câu này dùng «interested in working». Sau giới từ có thể là một danh từ (good at maths), một đại từ tân ngữ (wait for me, belong to them), hoặc một việc làm. Khi là việc làm, động từ phải thêm -ing vì dạng -ing đứng được ở vị trí của danh từ: good at cooking, interested in learning, thanks for coming.",
+            "«working» ở cuối cụm «interested in working», sau «in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3WZGWVBMRHSS0JMCC09-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3X2WQSAFVAZJ35RF0T3",
+          "tokens": [
+            "He",
+            "afraid",
+            "is",
+            "of",
+            "making",
+            "mistakes."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is of afraid",
+            "of is afraid",
+            "is afraid of"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «afraid» trong cụm «is afraid of». Sau giới từ có thể là một danh từ (good at maths), một đại từ tân ngữ (wait for me, belong to them), hoặc một việc làm. Khi là việc làm, động từ phải thêm -ing vì dạng -ing đứng được ở vị trí của danh từ: good at cooking, interested in learning, thanks for coming."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "giới từ + N / đại từ / V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3X02SD9VB07PT1393JD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau giới từ có thể là một danh từ (good at maths), một đại từ tân ngữ (wait for me, belong to them), hoặc một việc làm. Khi là việc làm, động từ phải thêm -ing vì dạng -ing đứng được ở vị trí của danh từ: good at cooking, interested in learning, thanks for coming.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc giới từ + N / đại từ / V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3X1RRWQRDFRDA6DW0N7": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3X1RRWQRDFRDA6DW0N8": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3X2WQSAFVAZJ35RF0T3": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3XG3CA9TSTKQKVYMSF0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3XG3CA9TSTKQKVYMSF0-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3XJAGR5EQE3E7R63CDF",
+          "blankStart": 27,
+          "blankEnd": 40,
+          "options": [
+            "enter you the",
+            "you the enter",
+            "you enter the",
+            "the you enter"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «you» trước «enter» trong cụm «you enter the».",
+            "«the» đứng sau «enter» theo trật tự «you enter the».",
+            "Trong câu này dùng «you enter the». Bốn động từ này đi thẳng với tân ngữ, không có giới từ ở giữa: discuss the plan (bàn về kế hoạch), marry someone (cưới ai), enter the room (đi vào phòng), reach the airport (đến được sân bay). Chúng dễ sai vì những cách nói cùng nghĩa lại cần giới từ: talk about, get married to, arrive at / in.",
+            "«the» ở cuối cụm «you enter the», sau «enter»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3XG3CA9TSTKQKVYMSF0-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3XMHKXNDW143PN2K7KQ",
+          "blankStart": 9,
+          "blankEnd": 26,
+          "options": [
+            "cannot this enter",
+            "enter cannot this",
+            "cannot enter this",
+            "this cannot enter"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«this» đứng sau «enter» theo trật tự «cannot enter this».",
+            "Đặt «cannot» trước «enter» trong cụm «cannot enter this».",
+            "Trong câu này dùng «cannot enter this». Bốn động từ này đi thẳng với tân ngữ, không có giới từ ở giữa: discuss the plan (bàn về kế hoạch), marry someone (cưới ai), enter the room (đi vào phòng), reach the airport (đến được sân bay). Chúng dễ sai vì những cách nói cùng nghĩa lại cần giới từ: talk about, get married to, arrive at / in.",
+            "«this» ở cuối cụm «cannot enter this», sau «enter»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3XG3CA9TSTKQKVYMSF0-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ3XQEZS3QKVR8N5MGSBS",
+          "tokens": [
+            "Did",
+            "discuss",
+            "you",
+            "the",
+            "contract",
+            "with",
+            "your",
+            "boss?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you the discuss",
+            "the you discuss",
+            "you discuss the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «discuss» trong cụm «you discuss the». Bốn động từ này đi thẳng với tân ngữ, không có giới từ ở giữa: discuss the plan (bàn về kế hoạch), marry someone (cưới ai), enter the room (đi vào phòng), reach the airport (đến được sân bay). Chúng dễ sai vì những cách nói cùng nghĩa lại cần giới từ: talk about, get married to, arrive at / in."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "discuss / marry / enter / reach + O (không có giới từ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3XH9R6P8F867HF2CJJE",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bốn động từ này đi thẳng với tân ngữ, không có giới từ ở giữa: discuss the plan (bàn về kế hoạch), marry someone (cưới ai), enter the room (đi vào phòng), reach the airport (đến được sân bay). Chúng dễ sai vì những cách nói cùng nghĩa lại cần giới từ: talk about, get married to, arrive at / in.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc discuss / marry / enter / reach + O (không có giới từ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3XJAGR5EQE3E7R63CDF": [
+            {
+              "start": 27,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3XMHKXNDW143PN2K7KQ": [
+            {
+              "start": 9,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3VC5A6TM440B5JNE2K8",
+        "sourceKey": "mixed-01M9EYZ3VC5A6TM440B5JNE2K8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3VC5A6TM440B5JNE2K8",
+        "sourceKey": "mixed-01M9EYZ3VC5A6TM440B5JNE2K8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3VVDCEJ2PF4A6ZX920H",
+        "sourceKey": "mixed-01M9EYZ3VVDCEJ2PF4A6ZX920H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3VVDCEJ2PF4A6ZX920H",
+        "sourceKey": "mixed-01M9EYZ3VVDCEJ2PF4A6ZX920H-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3WCE9AFR60PDMQZDPYK",
+        "sourceKey": "mixed-01M9EYZ3WCE9AFR60PDMQZDPYK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3WCE9AFR60PDMQZDPYK",
+        "sourceKey": "mixed-01M9EYZ3WCE9AFR60PDMQZDPYK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3WZGWVBMRHSS0JMCC09",
+        "sourceKey": "mixed-01M9EYZ3WZGWVBMRHSS0JMCC09-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3WZGWVBMRHSS0JMCC09",
+        "sourceKey": "mixed-01M9EYZ3WZGWVBMRHSS0JMCC09-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3XG3CA9TSTKQKVYMSF0",
+        "sourceKey": "mixed-01M9EYZ3XG3CA9TSTKQKVYMSF0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3XG3CA9TSTKQKVYMSF0",
+        "sourceKey": "mixed-01M9EYZ3XG3CA9TSTKQKVYMSF0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-prepositions-place",
+  "lessonId": "01M94NSK8X8PVNWN970D6EQNHW",
+  "sourceSha256": "122ec6745875c9344154ab1884a12589ac63a1663083604135d47a9cc516d288",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSK8X8PVNWN970D6EQNHX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK8X8PVNWN970D6EQNHX-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSK8X8PVNWN970D6EQNHY",
+          "blankStart": 14,
+          "blankEnd": 23,
+          "options": [
+            "the is in",
+            "is the in",
+            "is in the",
+            "in is the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «is in the», sau «in».",
+            "«the» đứng sau «in» theo trật tự «is in the».",
+            "Trong câu này dùng «is in the». In dùng khi người hay vật ở bên trong một nơi có ranh giới bao quanh: cái hộp, cái túi, căn phòng, toà nhà; thành phố và đất nước cũng dùng in. On dùng khi vật nằm trên một bề mặt và chạm vào bề mặt đó: mặt bàn, sàn nhà, cái kệ, kể cả bức tường.",
+            "Đặt «is» trước «in» trong cụm «is in the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK8X8PVNWN970D6EQNHX-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSK8X8PVNWN970D6EQNHZ",
+          "blankStart": 11,
+          "blankEnd": 19,
+          "options": [
+            "my is on",
+            "on is my",
+            "is my on",
+            "is on my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«my» ở cuối cụm «is on my», sau «on».",
+            "Đặt «is» trước «on» trong cụm «is on my».",
+            "«my» đứng sau «on» theo trật tự «is on my».",
+            "Trong câu này dùng «is on my». In dùng khi người hay vật ở bên trong một nơi có ranh giới bao quanh: cái hộp, cái túi, căn phòng, toà nhà; thành phố và đất nước cũng dùng in. On dùng khi vật nằm trên một bề mặt và chạm vào bề mặt đó: mặt bàn, sàn nhà, cái kệ, kể cả bức tường."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK8X8PVNWN970D6EQNHX-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSK8X8PVNWN970D6EQNJ0",
+          "tokens": [
+            "The",
+            "calendar",
+            "on",
+            "is",
+            "the",
+            "wall."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is the on",
+            "the is on",
+            "is on the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «on» trong cụm «is on the». In dùng khi người hay vật ở bên trong một nơi có ranh giới bao quanh: cái hộp, cái túi, căn phòng, toà nhà; thành phố và đất nước cũng dùng in. On dùng khi vật nằm trên một bề mặt và chạm vào bề mặt đó: mặt bàn, sàn nhà, cái kệ, kể cả bức tường."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "in + không gian bên trong · on + bề mặt",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK8X8PVNWN970D6EQNHY",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "In dùng khi người hay vật ở bên trong một nơi có ranh giới bao quanh: cái hộp, cái túi, căn phòng, toà nhà; thành phố và đất nước cũng dùng in. On dùng khi vật nằm trên một bề mặt và chạm vào bề mặt đó: mặt bàn, sàn nhà, cái kệ, kể cả bức tường.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc in + không gian bên trong · on + bề mặt."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK8X8PVNWN970D6EQNHY": [
+            {
+              "start": 14,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK8X8PVNWN970D6EQNHZ": [
+            {
+              "start": 11,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK8X8PVNWN970D6EQNJ0": [
+            {
+              "start": 13,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK9E76XZQX92S6SVEA02",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK9E76XZQX92S6SVEA02-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSK9E76XZQX92S6SVEA03",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "work is at",
+            "is work at",
+            "is at work",
+            "at is work"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«work» ở cuối cụm «is at work», sau «at».",
+            "«work» đứng sau «at» theo trật tự «is at work».",
+            "Trong câu này dùng «is at work». At dùng khi coi nơi chốn là một điểm: chỗ người ta đến, đứng, chờ, mà không cần nói là ở bên trong hay bên trên: at the door, at the bus stop, at the airport, at reception. Ba cụm cố định rất hay gặp là at home, at school, at work, đều không có the.",
+            "Đặt «is» trước «at» trong cụm «is at work»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK9E76XZQX92S6SVEA02-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSK9JDJHJXEN3T3YG0VTS",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "at is home",
+            "home is at",
+            "is home at",
+            "is at home"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «at» trong cụm «is at home».",
+            "«home» ở cuối cụm «is at home», sau «at».",
+            "«home» đứng sau «at» theo trật tự «is at home».",
+            "Trong câu này dùng «is at home». At dùng khi coi nơi chốn là một điểm: chỗ người ta đến, đứng, chờ, mà không cần nói là ở bên trong hay bên trên: at the door, at the bus stop, at the airport, at reception. Ba cụm cố định rất hay gặp là at home, at school, at work, đều không có the."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK9E76XZQX92S6SVEA02-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSK9M0TJ32NW5285T8SNV",
+          "tokens": [
+            "The",
+            "students",
+            "at",
+            "are",
+            "school",
+            "until",
+            "four",
+            "o'clock."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "are at school",
+            "are school at",
+            "school are at"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «are» trước «at» trong cụm «are at school». At dùng khi coi nơi chốn là một điểm: chỗ người ta đến, đứng, chờ, mà không cần nói là ở bên trong hay bên trên: at the door, at the bus stop, at the airport, at reception. Ba cụm cố định rất hay gặp là at home, at school, at work, đều không có the."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "at + một điểm · at home / at school / at work",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK9E76XZQX92S6SVEA03",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "At dùng khi coi nơi chốn là một điểm: chỗ người ta đến, đứng, chờ, mà không cần nói là ở bên trong hay bên trên: at the door, at the bus stop, at the airport, at reception. Ba cụm cố định rất hay gặp là at home, at school, at work, đều không có the.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc at + một điểm · at home / at school / at work."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK9E76XZQX92S6SVEA03": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK9TFGN2KY8PVPK7X06F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK9TFGN2KY8PVPK7X06F-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSK9TFGN2KY8PVPK7X06J",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "front in of",
+            "in front of",
+            "of in front",
+            "in of front"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «in» trước «front» trong cụm «in front of».",
+            "Trong câu này dùng «in front of». Ba giới từ này cho biết vị trí của một người hay vật so với một vật khác. Under là ở bên dưới; behind là ở phía sau; in front of là ở phía trước. Chúng đứng ngay trước danh từ chỉ vật làm mốc: under the desk, behind the building, in front of the bank.",
+            "«of» ở cuối cụm «in front of», sau «front».",
+            "«of» đứng sau «front» theo trật tự «in front of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK9TFGN2KY8PVPK7X06F-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKA2B3F32SC1EDDM0E8S",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "front in of",
+            "in front of",
+            "of in front",
+            "in of front"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «in» trước «front» trong cụm «in front of».",
+            "Trong câu này dùng «in front of». Ba giới từ này cho biết vị trí của một người hay vật so với một vật khác. Under là ở bên dưới; behind là ở phía sau; in front of là ở phía trước. Chúng đứng ngay trước danh từ chỉ vật làm mốc: under the desk, behind the building, in front of the bank.",
+            "«of» ở cuối cụm «in front of», sau «front».",
+            "«of» đứng sau «front» theo trật tự «in front of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK9TFGN2KY8PVPK7X06F-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKA59F5KBZJEG7EZC9DY",
+          "tokens": [
+            "We",
+            "are",
+            "front",
+            "in",
+            "of",
+            "the",
+            "cinema."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "in of front",
+            "in front of",
+            "of in front"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «front» trong cụm «in front of». Ba giới từ này cho biết vị trí của một người hay vật so với một vật khác. Under là ở bên dưới; behind là ở phía sau; in front of là ở phía trước. Chúng đứng ngay trước danh từ chỉ vật làm mốc: under the desk, behind the building, in front of the bank."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "under / behind / in front of + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK9TFGN2KY8PVPK7X06G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ba giới từ này cho biết vị trí của một người hay vật so với một vật khác. Under là ở bên dưới; behind là ở phía sau; in front of là ở phía trước. Chúng đứng ngay trước danh từ chỉ vật làm mốc: under the desk, behind the building, in front of the bank.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc under / behind / in front of + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK9TFGN2KY8PVPK7X06J": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKA2B3F32SC1EDDM0E8S": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKAEMW7E722M55C41H8V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKAEMW7E722M55C41H8V-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKAGDF7M25WQ6NB9MA16",
+          "blankStart": 13,
+          "blankEnd": 23,
+          "options": [
+            "is to next",
+            "is next to",
+            "next is to",
+            "to is next"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «next» theo trật tự «is next to».",
+            "Trong câu này dùng «is next to». Next to là ngay sát bên cạnh. Between là ở giữa hai người hay hai vật, thường nêu cả hai và nối bằng and: between the bank and the hotel. Opposite là ở phía đối diện, thường là bên kia đường hoặc bên kia bàn.",
+            "Đặt «is» trước «next» trong cụm «is next to».",
+            "«to» ở cuối cụm «is next to», sau «next»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKAEMW7E722M55C41H8V-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKAHECVTNMPNJFQF1V6H",
+          "blankStart": 17,
+          "blankEnd": 27,
+          "options": [
+            "is to next",
+            "to is next",
+            "next is to",
+            "is next to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «next» theo trật tự «is next to».",
+            "«to» ở cuối cụm «is next to», sau «next».",
+            "Đặt «is» trước «next» trong cụm «is next to».",
+            "Trong câu này dùng «is next to». Next to là ngay sát bên cạnh. Between là ở giữa hai người hay hai vật, thường nêu cả hai và nối bằng and: between the bank and the hotel. Opposite là ở phía đối diện, thường là bên kia đường hoặc bên kia bàn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKAEMW7E722M55C41H8V-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKAMJAM8R9Z0F6F2AGAQ",
+          "tokens": [
+            "The",
+            "printer",
+            "next",
+            "is",
+            "to",
+            "my",
+            "desk."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is next to",
+            "to is next",
+            "is to next"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «next» trong cụm «is next to». Next to là ngay sát bên cạnh. Between là ở giữa hai người hay hai vật, thường nêu cả hai và nối bằng and: between the bank and the hotel. Opposite là ở phía đối diện, thường là bên kia đường hoặc bên kia bàn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "next to + N · between A and B · opposite + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKAGDF7M25WQ6NB9MA16",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Next to là ngay sát bên cạnh. Between là ở giữa hai người hay hai vật, thường nêu cả hai và nối bằng and: between the bank and the hotel. Opposite là ở phía đối diện, thường là bên kia đường hoặc bên kia bàn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc next to + N · between A and B · opposite + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKAGDF7M25WQ6NB9MA16": [
+            {
+              "start": 13,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKAHECVTNMPNJFQF1V6H": [
+            {
+              "start": 17,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSK8X8PVNWN970D6EQNHX",
+        "sourceKey": "mixed-01M94NSK8X8PVNWN970D6EQNHX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK8X8PVNWN970D6EQNHX",
+        "sourceKey": "mixed-01M94NSK8X8PVNWN970D6EQNHX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK9E76XZQX92S6SVEA02",
+        "sourceKey": "mixed-01M94NSK9E76XZQX92S6SVEA02-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK9E76XZQX92S6SVEA02",
+        "sourceKey": "mixed-01M94NSK9E76XZQX92S6SVEA02-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK9TFGN2KY8PVPK7X06F",
+        "sourceKey": "mixed-01M94NSK9TFGN2KY8PVPK7X06F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK9TFGN2KY8PVPK7X06F",
+        "sourceKey": "mixed-01M94NSK9TFGN2KY8PVPK7X06F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKAEMW7E722M55C41H8V",
+        "sourceKey": "mixed-01M94NSKAEMW7E722M55C41H8V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKAEMW7E722M55C41H8V",
+        "sourceKey": "mixed-01M94NSKAEMW7E722M55C41H8V-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

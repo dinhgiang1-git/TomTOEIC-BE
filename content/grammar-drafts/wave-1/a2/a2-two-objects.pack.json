@@ -1,0 +1,373 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-two-objects",
+  "lessonId": "01M9EYZ31C04SG45R7PF6GJ063",
+  "sourceSha256": "2eb3beb1ce8518b14108cc732fd8c637e8a3399e5654c536d069ac0ecf035a23",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ31D6X0WF34BCGSDG9YS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ31D6X0WF34BCGSDG9YS-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ31ETTA17QHS199FSXKJ",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "you me show",
+            "show you me",
+            "me you show",
+            "you show me"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«me» đứng sau «show» theo trật tự «you show me».",
+            "Đặt «you» trước «show» trong cụm «you show me».",
+            "«me» ở cuối cụm «you show me», sau «show».",
+            "Trong câu này dùng «you show me». Một số động từ có hai tân ngữ: người nhận và vật. Cách thứ nhất là đặt người nhận ngay sau động từ, rồi đến vật: She gave me a book. Ở cách này không có to hay for trước người nhận, vì chính vị trí ngay sau động từ đã cho biết đó là người nhận."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ31D6X0WF34BCGSDG9YS-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ31G8Q8GK8WER076M1XG",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "you send me",
+            "me you send",
+            "you me send",
+            "send you me"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you send me». Một số động từ có hai tân ngữ: người nhận và vật. Cách thứ nhất là đặt người nhận ngay sau động từ, rồi đến vật: She gave me a book. Ở cách này không có to hay for trước người nhận, vì chính vị trí ngay sau động từ đã cho biết đó là người nhận.",
+            "«me» ở cuối cụm «you send me», sau «send».",
+            "«me» đứng sau «send» theo trật tự «you send me».",
+            "Đặt «you» trước «send» trong cụm «you send me»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ31D6X0WF34BCGSDG9YS-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ31P8BZ7CRMQB527QXRV",
+          "tokens": [
+            "Did",
+            "send",
+            "you",
+            "David",
+            "the",
+            "address",
+            "of",
+            "the",
+            "restaurant?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you send David",
+            "David you send",
+            "you David send"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «send» trong cụm «you send David». Một số động từ có hai tân ngữ: người nhận và vật. Cách thứ nhất là đặt người nhận ngay sau động từ, rồi đến vật: She gave me a book. Ở cách này không có to hay for trước người nhận, vì chính vị trí ngay sau động từ đã cho biết đó là người nhận."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + give / send / show / tell / buy + người nhận + vật",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ31D6X0WF34BCGSDG9YT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số động từ có hai tân ngữ: người nhận và vật. Cách thứ nhất là đặt người nhận ngay sau động từ, rồi đến vật: She gave me a book. Ở cách này không có to hay for trước người nhận, vì chính vị trí ngay sau động từ đã cho biết đó là người nhận.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + give / send / show / tell / buy + người nhận + vật."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ31ETTA17QHS199FSXKJ": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ31G8Q8GK8WER076M1XG": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3246BN762VBM4JFR92Q",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3246BN762VBM4JFR92Q-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ32NV5E5FFXK8G2FF8DD",
+          "blankStart": 10,
+          "blankEnd": 28,
+          "options": [
+            "for make breakfast",
+            "make breakfast for",
+            "breakfast make for",
+            "make for breakfast"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«for» ở cuối cụm «make breakfast for», sau «breakfast».",
+            "Trong câu này dùng «make breakfast for». Cách thứ hai: vật đứng ngay sau động từ, người nhận đứng cuối và phải có to hoặc for ở trước. Give, send, show, tell dùng to vì vật được chuyển tới người nhận. Buy, make, cook dùng for vì việc mua, làm, nấu là dành cho người đó. Hai cách xếp có nghĩa như nhau.",
+            "Đặt «make» trước «breakfast» trong cụm «make breakfast for».",
+            "«for» đứng sau «breakfast» theo trật tự «make breakfast for»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3246BN762VBM4JFR92Q-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ325XXTFEQDRRVFPF6SH",
+          "blankStart": 11,
+          "blankEnd": 27,
+          "options": [
+            "the documents to",
+            "documents to the",
+            "to documents the",
+            "documents the to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «documents to the», sau «to».",
+            "Trong câu này dùng «documents to the». Cách thứ hai: vật đứng ngay sau động từ, người nhận đứng cuối và phải có to hoặc for ở trước. Give, send, show, tell dùng to vì vật được chuyển tới người nhận. Buy, make, cook dùng for vì việc mua, làm, nấu là dành cho người đó. Hai cách xếp có nghĩa như nhau.",
+            "Đặt «documents» trước «to» trong cụm «documents to the».",
+            "«the» đứng sau «to» theo trật tự «documents to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3246BN762VBM4JFR92Q-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3274WWBS5WBDJEY0TMD",
+          "tokens": [
+            "He",
+            "showed",
+            "his",
+            "to",
+            "passport",
+            "the",
+            "officer."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "passport the to",
+            "passport to the",
+            "the passport to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «passport» trước «to» trong cụm «passport to the». Cách thứ hai: vật đứng ngay sau động từ, người nhận đứng cuối và phải có to hoặc for ở trước. Give, send, show, tell dùng to vì vật được chuyển tới người nhận. Buy, make, cook dùng for vì việc mua, làm, nấu là dành cho người đó. Hai cách xếp có nghĩa như nhau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "give / send / show / tell + vật + to + người · buy / make / cook + vật + for + người",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ325XXTFEQDRRVFPF6SH",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cách thứ hai: vật đứng ngay sau động từ, người nhận đứng cuối và phải có to hoặc for ở trước. Give, send, show, tell dùng to vì vật được chuyển tới người nhận. Buy, make, cook dùng for vì việc mua, làm, nấu là dành cho người đó. Hai cách xếp có nghĩa như nhau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc give / send / show / tell + vật + to + người · buy / make / cook + vật + for + người."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ325XXTFEQDRRVFPF6SH": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3274WWBS5WBDJEY0TMD": [
+            {
+              "start": 14,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ33384QZ2JWJKVMZVPWZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ33384QZ2JWJKVMZVPWZ-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ336T18QZJ5BV5NC7HSS",
+          "blankStart": 28,
+          "blankEnd": 38,
+          "options": [
+            "it send to",
+            "to send it",
+            "send it to",
+            "send to it"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «send» trước «it» trong cụm «send it to».",
+            "«to» ở cuối cụm «send it to», sau «it».",
+            "Trong câu này dùng «send it to». Khi vật là đại từ it hoặc them, đặt nó ngay sau động từ, rồi đến to hoặc for và người nhận: Give it to me. I bought them for her. Chọn to hay for vẫn theo động từ như khi vật là danh từ. It, them nhắc lại thứ đã biết nên đứng sát động từ; người nhận, phần thông tin mới, đứng cuối câu.",
+            "«to» đứng sau «it» theo trật tự «send it to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ33384QZ2JWJKVMZVPWZ-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ33AQYZDWDD0P5201QMF",
+          "blankStart": 25,
+          "blankEnd": 37,
+          "options": [
+            "show them to",
+            "show to them",
+            "them show to",
+            "to show them"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «show them to». Khi vật là đại từ it hoặc them, đặt nó ngay sau động từ, rồi đến to hoặc for và người nhận: Give it to me. I bought them for her. Chọn to hay for vẫn theo động từ như khi vật là danh từ. It, them nhắc lại thứ đã biết nên đứng sát động từ; người nhận, phần thông tin mới, đứng cuối câu.",
+            "«to» đứng sau «them» theo trật tự «show them to».",
+            "Đặt «show» trước «them» trong cụm «show them to».",
+            "«to» ở cuối cụm «show them to», sau «them»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ33384QZ2JWJKVMZVPWZ-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ33AQYZDWDD0P5201QMG",
+          "tokens": [
+            "I'd",
+            "like",
+            "to",
+            "see",
+            "the",
+            "menu.",
+            "Can",
+            "you",
+            "it",
+            "give",
+            "to",
+            "me,",
+            "please?"
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "give it to",
+            "to give it",
+            "give to it"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «give» trước «it» trong cụm «give it to». Khi vật là đại từ it hoặc them, đặt nó ngay sau động từ, rồi đến to hoặc for và người nhận: Give it to me. I bought them for her. Chọn to hay for vẫn theo động từ như khi vật là danh từ. It, them nhắc lại thứ đã biết nên đứng sát động từ; người nhận, phần thông tin mới, đứng cuối câu."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "give / send / show + it / them + to + người · buy / make + it / them + for + người",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ33384QZ2JWJKVMZVPX0",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi vật là đại từ it hoặc them, đặt nó ngay sau động từ, rồi đến to hoặc for và người nhận: Give it to me. I bought them for her. Chọn to hay for vẫn theo động từ như khi vật là danh từ. It, them nhắc lại thứ đã biết nên đứng sát động từ; người nhận, phần thông tin mới, đứng cuối câu.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc give / send / show + it / them + to + người · buy / make + it / them + for + người."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ336T18QZJ5BV5NC7HSS": [
+            {
+              "start": 28,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ33AQYZDWDD0P5201QMF": [
+            {
+              "start": 25,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ33AQYZDWDD0P5201QMG": [
+            {
+              "start": 34,
+              "end": 44,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ31D6X0WF34BCGSDG9YS",
+        "sourceKey": "mixed-01M9EYZ31D6X0WF34BCGSDG9YS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ31D6X0WF34BCGSDG9YS",
+        "sourceKey": "mixed-01M9EYZ31D6X0WF34BCGSDG9YS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3246BN762VBM4JFR92Q",
+        "sourceKey": "mixed-01M9EYZ3246BN762VBM4JFR92Q-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3246BN762VBM4JFR92Q",
+        "sourceKey": "mixed-01M9EYZ3246BN762VBM4JFR92Q-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ33384QZ2JWJKVMZVPWZ",
+        "sourceKey": "mixed-01M9EYZ33384QZ2JWJKVMZVPWZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ33384QZ2JWJKVMZVPWZ",
+        "sourceKey": "mixed-01M9EYZ33384QZ2JWJKVMZVPWZ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

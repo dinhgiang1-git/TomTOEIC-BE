@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-zero-article",
+  "lessonId": "01M9EYZ10JNJ2YF5DVGP7VYD6V",
+  "sourceSha256": "b16bf2d92ae86891b910e3f68354349f390e5900066faca946feda672ba4d04d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ10KD06VJG8CTT5RD7A8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ10KD06VJG8CTT5RD7A8-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ10MH90J5QFK3P8V6T2B",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "in is popular",
+            "is popular in",
+            "is in popular",
+            "popular is in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» ở cuối cụm «is popular in», sau «popular».",
+            "Trong câu này dùng «is popular in». Khi nói về cả một loại người, vật hay một thứ nói chung, chứ không phải cái cụ thể nào, danh từ đứng một mình, không có a, an hay the. Cách nói này dùng danh từ số nhiều (cars, tourists) hoặc danh từ không đếm được (coffee, money, time).",
+            "«in» đứng sau «popular» theo trật tự «is popular in».",
+            "Đặt «is» trước «popular» trong cụm «is popular in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ10KD06VJG8CTT5RD7A8-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ10N9P8DJYZJKPH82R8B",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "like don't action",
+            "don't like action",
+            "don't action like",
+            "action don't like"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «don't» trước «like» trong cụm «don't like action».",
+            "Trong câu này dùng «don't like action». Khi nói về cả một loại người, vật hay một thứ nói chung, chứ không phải cái cụ thể nào, danh từ đứng một mình, không có a, an hay the. Cách nói này dùng danh từ số nhiều (cars, tourists) hoặc danh từ không đếm được (coffee, money, time).",
+            "«action» đứng sau «like» theo trật tự «don't like action».",
+            "«action» ở cuối cụm «don't like action», sau «like»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ10KD06VJG8CTT5RD7A8-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ10PQBE15R2W0QDDN08B",
+          "tokens": [
+            "Children",
+            "a",
+            "need",
+            "lot",
+            "of",
+            "sleep."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "need a lot",
+            "lot need a",
+            "need lot a"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «need» trước «a» trong cụm «need a lot». Khi nói về cả một loại người, vật hay một thứ nói chung, chứ không phải cái cụ thể nào, danh từ đứng một mình, không có a, an hay the. Cách nói này dùng danh từ số nhiều (cars, tourists) hoặc danh từ không đếm được (coffee, money, time)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Ø + N số nhiều / N không đếm được (nói chung)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ10KD06VJG8CTT5RD7A9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói về cả một loại người, vật hay một thứ nói chung, chứ không phải cái cụ thể nào, danh từ đứng một mình, không có a, an hay the. Cách nói này dùng danh từ số nhiều (cars, tourists) hoặc danh từ không đếm được (coffee, money, time).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Ø + N số nhiều / N không đếm được (nói chung)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ10MH90J5QFK3P8V6T2B": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ10N9P8DJYZJKPH82R8B": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ10PQBE15R2W0QDDN08B": [
+            {
+              "start": 9,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1153SWE27VX9WXXJB08",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1153SWE27VX9WXXJB08-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ1194GQACWEPN7JFFRKT",
+          "blankStart": 13,
+          "blankEnd": 23,
+          "options": [
+            "on the top",
+            "top on the",
+            "the on top",
+            "on top the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «on the top». Dùng the khi nói về một cái cụ thể mà người nghe biết là cái nào: vì vừa nhắc tới, vì cả hai cùng thấy hoặc cùng biết, hoặc vì chính câu nói đã chỉ rõ (the coffee in this shop, the people in my team). The đi được với danh từ số ít, số nhiều và không đếm được.",
+            "«top» ở cuối cụm «on the top», sau «the».",
+            "Đặt «on» trước «the» trong cụm «on the top».",
+            "«top» đứng sau «the» theo trật tự «on the top»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1153SWE27VX9WXXJB08-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ11F28EYP9XYP4PQ56H3",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "keys are the",
+            "the are keys",
+            "are keys the",
+            "are the keys"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«keys» ở cuối cụm «are the keys», sau «the».",
+            "Đặt «are» trước «the» trong cụm «are the keys».",
+            "«keys» đứng sau «the» theo trật tự «are the keys».",
+            "Trong câu này dùng «are the keys». Dùng the khi nói về một cái cụ thể mà người nghe biết là cái nào: vì vừa nhắc tới, vì cả hai cùng thấy hoặc cùng biết, hoặc vì chính câu nói đã chỉ rõ (the coffee in this shop, the people in my team). The đi được với danh từ số ít, số nhiều và không đếm được."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1153SWE27VX9WXXJB08-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ11GK6PMK8R1AKCT5DDK",
+          "tokens": [
+            "I",
+            "don't",
+            "the",
+            "like",
+            "music",
+            "in",
+            "this",
+            "shop."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "like music the",
+            "like the music",
+            "music like the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «like» trước «the» trong cụm «like the music». Dùng the khi nói về một cái cụ thể mà người nghe biết là cái nào: vì vừa nhắc tới, vì cả hai cùng thấy hoặc cùng biết, hoặc vì chính câu nói đã chỉ rõ (the coffee in this shop, the people in my team). The đi được với danh từ số ít, số nhiều và không đếm được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Ø + N (nói chung) ↔ the + N (cái cụ thể đã biết)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1173VVCZXGWQXY30Y3E",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng the khi nói về một cái cụ thể mà người nghe biết là cái nào: vì vừa nhắc tới, vì cả hai cùng thấy hoặc cùng biết, hoặc vì chính câu nói đã chỉ rõ (the coffee in this shop, the people in my team). The đi được với danh từ số ít, số nhiều và không đếm được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Ø + N (nói chung) ↔ the + N (cái cụ thể đã biết)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1194GQACWEPN7JFFRKT": [
+            {
+              "start": 13,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ11RFSGKS32V59T4P9YF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ11RFSGKS32V59T4P9YF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ11STHDPMEST7B42ZP1G",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "at is work",
+            "is at work",
+            "work is at",
+            "is work at"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «is» trước «at» trong cụm «is at work».",
+            "Trong câu này dùng «is at work». Một số cụm quen thuộc không có mạo từ, kể cả khi danh từ là đếm được số ít. Học theo nhóm: at home, at work; by + phương tiện (by bus, by car, by taxi, by plane); bữa ăn (have breakfast / lunch / dinner); môn học (study maths); ngôn ngữ (speak English, learn Japanese). Các cụm này nói về việc làm nói chung, không chỉ một vật cụ thể nào.",
+            "«work» ở cuối cụm «is at work», sau «at».",
+            "«work» đứng sau «at» theo trật tự «is at work»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ11RFSGKS32V59T4P9YF-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ11YZW2P15EPXFMCCDY9",
+          "blankStart": 11,
+          "blankEnd": 21,
+          "options": [
+            "is at home",
+            "is home at",
+            "home is at",
+            "at is home"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is at home». Một số cụm quen thuộc không có mạo từ, kể cả khi danh từ là đếm được số ít. Học theo nhóm: at home, at work; by + phương tiện (by bus, by car, by taxi, by plane); bữa ăn (have breakfast / lunch / dinner); môn học (study maths); ngôn ngữ (speak English, learn Japanese). Các cụm này nói về việc làm nói chung, không chỉ một vật cụ thể nào.",
+            "«home» đứng sau «at» theo trật tự «is at home».",
+            "«home» ở cuối cụm «is at home», sau «at».",
+            "Đặt «is» trước «at» trong cụm «is at home»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ11RFSGKS32V59T4P9YF-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ120VKCXEEN58684DD3A",
+          "tokens": [
+            "Is",
+            "Mr",
+            "at",
+            "Long",
+            "work",
+            "today?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "Long work at",
+            "work Long at",
+            "Long at work"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Long» trước «at» trong cụm «Long at work». Một số cụm quen thuộc không có mạo từ, kể cả khi danh từ là đếm được số ít. Học theo nhóm: at home, at work; by + phương tiện (by bus, by car, by taxi, by plane); bữa ăn (have breakfast / lunch / dinner); môn học (study maths); ngôn ngữ (speak English, learn Japanese). Các cụm này nói về việc làm nói chung, không chỉ một vật cụ thể nào."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "at home / at work · by + phương tiện · have + bữa ăn · speak / study + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ11STHDPMEST7B42ZP1G",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số cụm quen thuộc không có mạo từ, kể cả khi danh từ là đếm được số ít. Học theo nhóm: at home, at work; by + phương tiện (by bus, by car, by taxi, by plane); bữa ăn (have breakfast / lunch / dinner); môn học (study maths); ngôn ngữ (speak English, learn Japanese). Các cụm này nói về việc làm nói chung, không chỉ một vật cụ thể nào.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc at home / at work · by + phương tiện · have + bữa ăn · speak / study + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ11STHDPMEST7B42ZP1G": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ12BCMZA0K471HHZHXWB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ12BCMZA0K471HHZHXWB-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ12KA6V5STM381BT00HB",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you play the",
+            "play you the",
+            "the you play",
+            "you the play"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you play the». Sau play, tên môn thể thao không có mạo từ: play football, play tennis, play golf. Lý do giống have lunch: đang nói về một môn chơi chứ không phải một vật. Khi play đi với nhạc cụ, tiếng Anh Anh thường thêm the: play the piano, play the guitar, play the drums.",
+            "Đặt «you» trước «play» trong cụm «you play the».",
+            "«the» ở cuối cụm «you play the», sau «play».",
+            "«the» đứng sau «play» theo trật tự «you play the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ12BCMZA0K471HHZHXWB-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ12N0GNVR75DREXHFW24",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "play Lan the",
+            "the Lan play",
+            "Lan play the",
+            "Lan the play"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Lan» trước «play» trong cụm «Lan play the».",
+            "«the» ở cuối cụm «Lan play the», sau «play».",
+            "Trong câu này dùng «Lan play the». Sau play, tên môn thể thao không có mạo từ: play football, play tennis, play golf. Lý do giống have lunch: đang nói về một môn chơi chứ không phải một vật. Khi play đi với nhạc cụ, tiếng Anh Anh thường thêm the: play the piano, play the guitar, play the drums.",
+            "«the» đứng sau «play» theo trật tự «Lan play the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ12BCMZA0K471HHZHXWB-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ12SFVY0079MQQR81X32",
+          "tokens": [
+            "I",
+            "play",
+            "can",
+            "the",
+            "guitar."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "can play the",
+            "the can play",
+            "can the play"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «can» trước «play» trong cụm «can play the». Sau play, tên môn thể thao không có mạo từ: play football, play tennis, play golf. Lý do giống have lunch: đang nói về một môn chơi chứ không phải một vật. Khi play đi với nhạc cụ, tiếng Anh Anh thường thêm the: play the piano, play the guitar, play the drums."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "play + môn thể thao · play + the + nhạc cụ",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ12CJJ0J6NBYATAD2X3G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau play, tên môn thể thao không có mạo từ: play football, play tennis, play golf. Lý do giống have lunch: đang nói về một môn chơi chứ không phải một vật. Khi play đi với nhạc cụ, tiếng Anh Anh thường thêm the: play the piano, play the guitar, play the drums.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc play + môn thể thao · play + the + nhạc cụ."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ12ZRAKP7E3TY8PYEEC8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ12ZRAKP7E3TY8PYEEC8-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ12ZRAKP7E3TY8PYEEC9",
+          "blankStart": 12,
+          "blankEnd": 24,
+          "options": [
+            "school go to",
+            "to go school",
+            "go to school",
+            "go school to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«school» ở cuối cụm «go to school», sau «to».",
+            "Đặt «go» trước «to» trong cụm «go to school».",
+            "Trong câu này dùng «go to school». Với school, hospital, prison, có the hay không làm nghĩa khác đi. Không mạo từ khi đến đó để làm đúng việc của nơi ấy: go to school (đi học), be in hospital (nằm viện), go to prison (đi tù). Có the khi nói về toà nhà cụ thể và đến vì việc khác: go to the hospital to visit a friend. Go to bed (đi ngủ) cũng không có mạo từ.",
+            "«school» đứng sau «to» theo trật tự «go to school»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ12ZRAKP7E3TY8PYEEC8-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ130S7BQ58SY4YVSZ5KQ",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "to school the",
+            "school to the",
+            "to the school",
+            "the to school"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«school» đứng sau «the» theo trật tự «to the school».",
+            "«school» ở cuối cụm «to the school», sau «the».",
+            "Trong câu này dùng «to the school». Với school, hospital, prison, có the hay không làm nghĩa khác đi. Không mạo từ khi đến đó để làm đúng việc của nơi ấy: go to school (đi học), be in hospital (nằm viện), go to prison (đi tù). Có the khi nói về toà nhà cụ thể và đến vì việc khác: go to the hospital to visit a friend. Go to bed (đi ngủ) cũng không có mạo từ.",
+            "Đặt «to» trước «the» trong cụm «to the school»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ12ZRAKP7E3TY8PYEEC8-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ132ECD3THDHX33QYR6T",
+          "tokens": [
+            "She",
+            "went",
+            "the",
+            "to",
+            "hospital",
+            "to",
+            "visit",
+            "a",
+            "colleague."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "hospital to the",
+            "to the hospital",
+            "to hospital the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «to» trước «the» trong cụm «to the hospital». Với school, hospital, prison, có the hay không làm nghĩa khác đi. Không mạo từ khi đến đó để làm đúng việc của nơi ấy: go to school (đi học), be in hospital (nằm viện), go to prison (đi tù). Có the khi nói về toà nhà cụ thể và đến vì việc khác: go to the hospital to visit a friend. Go to bed (đi ngủ) cũng không có mạo từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "go to school / hospital / prison / bed ↔ go to the school / the hospital",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ12ZRAKP7E3TY8PYEEC9",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với school, hospital, prison, có the hay không làm nghĩa khác đi. Không mạo từ khi đến đó để làm đúng việc của nơi ấy: go to school (đi học), be in hospital (nằm viện), go to prison (đi tù). Có the khi nói về toà nhà cụ thể và đến vì việc khác: go to the hospital to visit a friend. Go to bed (đi ngủ) cũng không có mạo từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc go to school / hospital / prison / bed ↔ go to the school / the hospital."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ12ZRAKP7E3TY8PYEEC9": [
+            {
+              "start": 12,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ130S7BQ58SY4YVSZ5KQ": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ132ECD3THDHX33QYR6T": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ10KD06VJG8CTT5RD7A8",
+        "sourceKey": "mixed-01M9EYZ10KD06VJG8CTT5RD7A8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ10KD06VJG8CTT5RD7A8",
+        "sourceKey": "mixed-01M9EYZ10KD06VJG8CTT5RD7A8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1153SWE27VX9WXXJB08",
+        "sourceKey": "mixed-01M9EYZ1153SWE27VX9WXXJB08-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1153SWE27VX9WXXJB08",
+        "sourceKey": "mixed-01M9EYZ1153SWE27VX9WXXJB08-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ11RFSGKS32V59T4P9YF",
+        "sourceKey": "mixed-01M9EYZ11RFSGKS32V59T4P9YF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ11RFSGKS32V59T4P9YF",
+        "sourceKey": "mixed-01M9EYZ11RFSGKS32V59T4P9YF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ12BCMZA0K471HHZHXWB",
+        "sourceKey": "mixed-01M9EYZ12BCMZA0K471HHZHXWB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ12BCMZA0K471HHZHXWB",
+        "sourceKey": "mixed-01M9EYZ12BCMZA0K471HHZHXWB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ12ZRAKP7E3TY8PYEEC8",
+        "sourceKey": "mixed-01M9EYZ12ZRAKP7E3TY8PYEEC8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ12ZRAKP7E3TY8PYEEC8",
+        "sourceKey": "mixed-01M9EYZ12ZRAKP7E3TY8PYEEC8-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

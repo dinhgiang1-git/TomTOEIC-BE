@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-present-perfect-form",
+  "lessonId": "01M9EYZ425PWBM6005BA4S1FF7",
+  "sourceSha256": "e7dbac205cb06111135c12c28b0bfccd410ad86e920eaf577f866d14c7f512e6",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ4260EM1JTCA204EZ2VS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4260EM1JTCA204EZ2VS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ429QB0BDAC9XXA1SMX0",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "signed manager has",
+            "manager has signed",
+            "has manager signed",
+            "manager signed has"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«signed» ở cuối cụm «manager has signed», sau «has».",
+            "Trong câu này dùng «manager has signed». Câu khẳng định ở thì hiện tại hoàn thành gồm chủ ngữ, have hoặc has, rồi quá khứ phân từ (V3). Have / has ở đây là trợ động từ, không mang nghĩa có; nghĩa chính nằm ở V3: has sent = đã gửi. He, she, it và danh từ số ít dùng has; I, you, we, they và danh từ số nhiều dùng have.",
+            "Đặt «manager» trước «has» trong cụm «manager has signed».",
+            "«signed» đứng sau «has» theo trật tự «manager has signed»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4260EM1JTCA204EZ2VS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ42AXE59GYQ80SPFTZVV",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "Hung has prepared",
+            "Hung prepared has",
+            "has Hung prepared",
+            "prepared Hung has"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Hung has prepared». Câu khẳng định ở thì hiện tại hoàn thành gồm chủ ngữ, have hoặc has, rồi quá khứ phân từ (V3). Have / has ở đây là trợ động từ, không mang nghĩa có; nghĩa chính nằm ở V3: has sent = đã gửi. He, she, it và danh từ số ít dùng has; I, you, we, they và danh từ số nhiều dùng have.",
+            "«prepared» đứng sau «has» theo trật tự «Hung has prepared».",
+            "Đặt «Hung» trước «has» trong cụm «Hung has prepared».",
+            "«prepared» ở cuối cụm «Hung has prepared», sau «has»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4260EM1JTCA204EZ2VS-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ42DBKYT2HSK4EPMM2Z7",
+          "tokens": [
+            "The",
+            "has",
+            "train",
+            "arrived",
+            "at",
+            "the",
+            "station."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "arrived train has",
+            "train arrived has",
+            "train has arrived"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «train» trước «has» trong cụm «train has arrived». Câu khẳng định ở thì hiện tại hoàn thành gồm chủ ngữ, have hoặc has, rồi quá khứ phân từ (V3). Have / has ở đây là trợ động từ, không mang nghĩa có; nghĩa chính nằm ở V3: has sent = đã gửi. He, she, it và danh từ số ít dùng has; I, you, we, they và danh từ số nhiều dùng have."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4276HCYBJZZBVNQQRAE",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu khẳng định ở thì hiện tại hoàn thành gồm chủ ngữ, have hoặc has, rồi quá khứ phân từ (V3). Have / has ở đây là trợ động từ, không mang nghĩa có; nghĩa chính nằm ở V3: has sent = đã gửi. He, she, it và danh từ số ít dùng has; I, you, we, they và danh từ số nhiều dùng have.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ429QB0BDAC9XXA1SMX0": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ42AXE59GYQ80SPFTZVV": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ42P012X1EKY89QX58RH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ42P012X1EKY89QX58RH-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ42QRJWHMQJE4R5JD558",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "watched have this",
+            "have this watched",
+            "have watched this",
+            "this have watched"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «have» trước «watched» trong cụm «have watched this».",
+            "«this» đứng sau «watched» theo trật tự «have watched this».",
+            "Trong câu này dùng «have watched this». Với động từ có quy tắc, quá khứ phân từ giống hệt dạng quá khứ đơn: thêm -ed (work → worked). Tận cùng bằng e chỉ thêm -d (like → liked). Phụ âm + y đổi thành -ied (study → studied). Từ một âm tiết kết thúc bằng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (stop → stopped, plan → planned).",
+            "«this» ở cuối cụm «have watched this», sau «watched»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ42P012X1EKY89QX58RH-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ42R4Z30GABSHFRGG8CB",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "to has moved",
+            "moved has to",
+            "has moved to",
+            "has to moved"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «has moved to», sau «moved».",
+            "Đặt «has» trước «moved» trong cụm «has moved to».",
+            "Trong câu này dùng «has moved to». Với động từ có quy tắc, quá khứ phân từ giống hệt dạng quá khứ đơn: thêm -ed (work → worked). Tận cùng bằng e chỉ thêm -d (like → liked). Phụ âm + y đổi thành -ied (study → studied). Từ một âm tiết kết thúc bằng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (stop → stopped, plan → planned).",
+            "«to» đứng sau «moved» theo trật tự «has moved to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ42P012X1EKY89QX58RH-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ42R4Z30GABSHFRGG8CC",
+          "tokens": [
+            "He",
+            "studied",
+            "has",
+            "the",
+            "contract."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "has the studied",
+            "the has studied",
+            "has studied the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «has» trước «studied» trong cụm «has studied the». Với động từ có quy tắc, quá khứ phân từ giống hệt dạng quá khứ đơn: thêm -ed (work → worked). Tận cùng bằng e chỉ thêm -d (like → liked). Phụ âm + y đổi thành -ied (study → studied). Từ một âm tiết kết thúc bằng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (stop → stopped, plan → planned)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + -ed · -e + d · phụ âm + y → -ied · gấp đôi phụ âm + ed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ42QRJWHMQJE4R5JD558",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với động từ có quy tắc, quá khứ phân từ giống hệt dạng quá khứ đơn: thêm -ed (work → worked). Tận cùng bằng e chỉ thêm -d (like → liked). Phụ âm + y đổi thành -ied (study → studied). Từ một âm tiết kết thúc bằng một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (stop → stopped, plan → planned).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + -ed · -e + d · phụ âm + y → -ied · gấp đôi phụ âm + ed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ42QRJWHMQJE4R5JD558": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ42R4Z30GABSHFRGG8CB": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ42R4Z30GABSHFRGG8CC": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ437787MCH1FXGA7W9V8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ437787MCH1FXGA7W9V8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ439GEJSNGBPCSSASJHB",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "has written three",
+            "three has written",
+            "has three written",
+            "written has three"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has written three». Động từ bất quy tắc có dạng quá khứ và quá khứ phân từ riêng, không thêm -ed, phải học thuộc. Nhiều động từ có V3 giống dạng quá khứ (buy - bought - bought, make - made - made, lose - lost - lost), nhưng không ít động từ thông dụng có V3 khác (see - saw - seen, do - did - done, eat - ate - eaten, write - wrote - written, go - went - gone). Nên học cả ba dạng cùng lúc.",
+            "«three» ở cuối cụm «has written three», sau «written».",
+            "«three» đứng sau «written» theo trật tự «has written three».",
+            "Đặt «has» trước «written» trong cụm «has written three»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ437787MCH1FXGA7W9V8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ43AF4WSAZ1JTYSB0JJP",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "has done the",
+            "done has the",
+            "the has done",
+            "has the done"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has done the». Động từ bất quy tắc có dạng quá khứ và quá khứ phân từ riêng, không thêm -ed, phải học thuộc. Nhiều động từ có V3 giống dạng quá khứ (buy - bought - bought, make - made - made, lose - lost - lost), nhưng không ít động từ thông dụng có V3 khác (see - saw - seen, do - did - done, eat - ate - eaten, write - wrote - written, go - went - gone). Nên học cả ba dạng cùng lúc.",
+            "Đặt «has» trước «done» trong cụm «has done the».",
+            "«the» ở cuối cụm «has done the», sau «done».",
+            "«the» đứng sau «done» theo trật tự «has done the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ437787MCH1FXGA7W9V8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ43AF4WSAZ1JTYSB0JJQ",
+          "tokens": [
+            "They",
+            "seen",
+            "have",
+            "the",
+            "new",
+            "office."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have seen the",
+            "have the seen",
+            "the have seen"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «have» trước «seen» trong cụm «have seen the». Động từ bất quy tắc có dạng quá khứ và quá khứ phân từ riêng, không thêm -ed, phải học thuộc. Nhiều động từ có V3 giống dạng quá khứ (buy - bought - bought, make - made - made, lose - lost - lost), nhưng không ít động từ thông dụng có V3 khác (see - saw - seen, do - did - done, eat - ate - eaten, write - wrote - written, go - went - gone). Nên học cả ba dạng cùng lúc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have / has + V3 bất quy tắc: gone, seen, done, eaten, written, been…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ438WFN798N9T852RS6V",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ bất quy tắc có dạng quá khứ và quá khứ phân từ riêng, không thêm -ed, phải học thuộc. Nhiều động từ có V3 giống dạng quá khứ (buy - bought - bought, make - made - made, lose - lost - lost), nhưng không ít động từ thông dụng có V3 khác (see - saw - seen, do - did - done, eat - ate - eaten, write - wrote - written, go - went - gone). Nên học cả ba dạng cùng lúc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have / has + V3 bất quy tắc: gone, seen, done, eaten, written, been…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ439GEJSNGBPCSSASJHB": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ43AF4WSAZ1JTYSB0JJP": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ43AF4WSAZ1JTYSB0JJQ": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ43Q380HMHW0NMNZ5WEM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ43Q380HMHW0NMNZ5WEM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ43Q380HMHW0NMNZ5WEN",
+          "blankStart": 2,
+          "blankEnd": 22,
+          "options": [
+            "haven't the finished",
+            "haven't finished the",
+            "the haven't finished",
+            "finished haven't the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «finished» theo trật tự «haven't finished the».",
+            "Trong câu này dùng «haven't finished the». Phủ định: thêm not sau have / has, thường viết gọn haven't, hasn't. Câu hỏi Yes / No: đưa Have / Has lên trước chủ ngữ, V3 giữ nguyên. Vì have / has đã là trợ động từ nên không dùng do, does, did. Trả lời ngắn gồm Yes / No, đại từ và have / has (haven't / hasn't): Yes, I have. / No, she hasn't.",
+            "«the» ở cuối cụm «haven't finished the», sau «finished».",
+            "Đặt «haven't» trước «finished» trong cụm «haven't finished the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ43Q380HMHW0NMNZ5WEM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ43Q380HMHW0NMNZ5WEP",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "hasn't replied to",
+            "to hasn't replied",
+            "hasn't to replied",
+            "replied hasn't to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «hasn't replied to». Phủ định: thêm not sau have / has, thường viết gọn haven't, hasn't. Câu hỏi Yes / No: đưa Have / Has lên trước chủ ngữ, V3 giữ nguyên. Vì have / has đã là trợ động từ nên không dùng do, does, did. Trả lời ngắn gồm Yes / No, đại từ và have / has (haven't / hasn't): Yes, I have. / No, she hasn't.",
+            "«to» ở cuối cụm «hasn't replied to», sau «replied».",
+            "«to» đứng sau «replied» theo trật tự «hasn't replied to».",
+            "Đặt «hasn't» trước «replied» trong cụm «hasn't replied to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ43Q380HMHW0NMNZ5WEM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ43SE10NE085SQ0Y2ZHG",
+          "tokens": [
+            "Have",
+            "booked",
+            "you",
+            "the",
+            "flight?",
+            "-",
+            "Yes,",
+            "I",
+            "have."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you booked the",
+            "you the booked",
+            "the you booked"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «booked» trong cụm «you booked the». Phủ định: thêm not sau have / has, thường viết gọn haven't, hasn't. Câu hỏi Yes / No: đưa Have / Has lên trước chủ ngữ, V3 giữ nguyên. Vì have / has đã là trợ động từ nên không dùng do, does, did. Trả lời ngắn gồm Yes / No, đại từ và have / has (haven't / hasn't): Yes, I have. / No, she hasn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + haven't / hasn't + V3 · Have / Has + S + V3? · Yes / No, đại từ + have / has(n't)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ43Q380HMHW0NMNZ5WEN",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phủ định: thêm not sau have / has, thường viết gọn haven't, hasn't. Câu hỏi Yes / No: đưa Have / Has lên trước chủ ngữ, V3 giữ nguyên. Vì have / has đã là trợ động từ nên không dùng do, does, did. Trả lời ngắn gồm Yes / No, đại từ và have / has (haven't / hasn't): Yes, I have. / No, she hasn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + haven't / hasn't + V3 · Have / Has + S + V3? · Yes / No, đại từ + have / has(n't)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ43Q380HMHW0NMNZ5WEN": [
+            {
+              "start": 2,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ43Q380HMHW0NMNZ5WEP": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ43SE10NE085SQ0Y2ZHG": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4467YS2Y4GYJP9RHNVE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4467YS2Y4GYJP9RHNVE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ44718S2AQQXNS8SJ58D",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "the sent you",
+            "sent the you",
+            "you sent the",
+            "sent you the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «sent you the», sau «you».",
+            "«the» đứng sau «you» theo trật tự «sent you the».",
+            "Đặt «sent» trước «you» trong cụm «sent you the».",
+            "Trong câu này dùng «sent you the». Khi nói và viết thân mật, have viết gọn thành 've (I've, you've, we've, they've) và has thành 's (he's, she's, it's, Tom's). Vì is cũng viết gọn thành 's nên phải nhìn từ đứng sau: sau 's là quá khứ phân từ kể một việc đã xảy ra (gone, been, lost, finished) thì 's là has; sau 's là tính từ, danh từ, nơi chốn hay V-ing thì 's là is."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4467YS2Y4GYJP9RHNVE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ44B9ZDY7BRTT4BV5FDQ",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "made good a",
+            "good made a",
+            "made a good",
+            "a made good"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«good» đứng sau «a» theo trật tự «made a good».",
+            "«good» ở cuối cụm «made a good», sau «a».",
+            "Trong câu này dùng «made a good». Khi nói và viết thân mật, have viết gọn thành 've (I've, you've, we've, they've) và has thành 's (he's, she's, it's, Tom's). Vì is cũng viết gọn thành 's nên phải nhìn từ đứng sau: sau 's là quá khứ phân từ kể một việc đã xảy ra (gone, been, lost, finished) thì 's là has; sau 's là tính từ, danh từ, nơi chốn hay V-ing thì 's là is.",
+            "Đặt «made» trước «a» trong cụm «made a good»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4467YS2Y4GYJP9RHNVE-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ44DC0QVWHVEBRTS5YWT",
+          "tokens": [
+            "She's",
+            "tired.",
+            "worked",
+            "She's",
+            "all",
+            "day."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "She's worked all",
+            "all She's worked",
+            "She's all worked"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «She's» trước «worked» trong cụm «She's worked all». Khi nói và viết thân mật, have viết gọn thành 've (I've, you've, we've, they've) và has thành 's (he's, she's, it's, Tom's). Vì is cũng viết gọn thành 's nên phải nhìn từ đứng sau: sau 's là quá khứ phân từ kể một việc đã xảy ra (gone, been, lost, finished) thì 's là has; sau 's là tính từ, danh từ, nơi chốn hay V-ing thì 's là is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "'ve / 's + V3 · 's + V3 hành động = has · 's + Adj / N / V-ing / V3 trạng thái = is",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ44718S2AQQXNS8SJ58D",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nói và viết thân mật, have viết gọn thành 've (I've, you've, we've, they've) và has thành 's (he's, she's, it's, Tom's). Vì is cũng viết gọn thành 's nên phải nhìn từ đứng sau: sau 's là quá khứ phân từ kể một việc đã xảy ra (gone, been, lost, finished) thì 's là has; sau 's là tính từ, danh từ, nơi chốn hay V-ing thì 's là is.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc 've / 's + V3 · 's + V3 hành động = has · 's + Adj / N / V-ing / V3 trạng thái = is."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ44718S2AQQXNS8SJ58D": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ44B9ZDY7BRTT4BV5FDQ": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ4260EM1JTCA204EZ2VS",
+        "sourceKey": "mixed-01M9EYZ4260EM1JTCA204EZ2VS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4260EM1JTCA204EZ2VS",
+        "sourceKey": "mixed-01M9EYZ4260EM1JTCA204EZ2VS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ42P012X1EKY89QX58RH",
+        "sourceKey": "mixed-01M9EYZ42P012X1EKY89QX58RH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ42P012X1EKY89QX58RH",
+        "sourceKey": "mixed-01M9EYZ42P012X1EKY89QX58RH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ437787MCH1FXGA7W9V8",
+        "sourceKey": "mixed-01M9EYZ437787MCH1FXGA7W9V8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ437787MCH1FXGA7W9V8",
+        "sourceKey": "mixed-01M9EYZ437787MCH1FXGA7W9V8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ43Q380HMHW0NMNZ5WEM",
+        "sourceKey": "mixed-01M9EYZ43Q380HMHW0NMNZ5WEM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ43Q380HMHW0NMNZ5WEM",
+        "sourceKey": "mixed-01M9EYZ43Q380HMHW0NMNZ5WEM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4467YS2Y4GYJP9RHNVE",
+        "sourceKey": "mixed-01M9EYZ4467YS2Y4GYJP9RHNVE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4467YS2Y4GYJP9RHNVE",
+        "sourceKey": "mixed-01M9EYZ4467YS2Y4GYJP9RHNVE-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

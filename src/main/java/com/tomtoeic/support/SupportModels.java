@@ -11,4 +11,9 @@ public final class SupportModels {
     public record Message(String id,String sender,String body,String image,OffsetDateTime createdAt) {}
     public record Page(List<Message> items,boolean hasMore,String nextBefore) {}
     public record Previous(String id,String requestHash) {}
+    public record Conversation(String userId,String displayName,String email,String lastMessageId,String preview,
+        String sender,OffsetDateTime updatedAt,long unreadCount) {}
+    public record Inbox(List<Conversation> items,int page,boolean hasMore) {}
+    public record Summary(long unreadCount,long conversations,boolean emailConfigured,String emailRecipient,long pendingEmails) {}
+    public record ReadInput(@NotBlank @Pattern(regexp="[0-7][0-9A-HJKMNP-TV-Z]{25}") String throughId) {}
 }

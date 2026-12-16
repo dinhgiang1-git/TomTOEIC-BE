@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-neednt-have",
+  "lessonId": "01M9N7YFH6KYZ3KB2X18ETC3FP",
+  "sourceSha256": "19f315ad8b08e34e30263c22adfd99f849d1f022f142c122f4b94f3a3c1648da",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFH6KYZ3KB2X18ETC3FQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFH6KYZ3KB2X18ETC3FQ-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFH92EWD4H2K8HDNJNNX",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "don't to need",
+            "to don't need",
+            "need don't to",
+            "don't need to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «need» theo trật tự «don't need to».",
+            "«to» ở cuối cụm «don't need to», sau «need».",
+            "Đặt «don't» trước «need» trong cụm «don't need to».",
+            "Trong câu này dùng «don't need to». Dùng needn't khi muốn nói một việc bây giờ hoặc sắp tới không cần làm. Nghĩa của nó giống don't need to. Needn't là động từ khuyết thiếu, giống can hay must, nên giữ nguyên với mọi chủ ngữ và sau nó là động từ nguyên thể không có to: You needn't print the report, I've already got a copy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFH6KYZ3KB2X18ETC3FQ-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFH92EWD4H2K8HDNJNNY",
+          "blankStart": 3,
+          "blankEnd": 12,
+          "options": [
+            "to I need",
+            "I to need",
+            "need I to",
+            "I need to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «I need to», sau «need».",
+            "«to» đứng sau «need» theo trật tự «I need to».",
+            "Đặt «I» trước «need» trong cụm «I need to».",
+            "Trong câu này dùng «I need to». Dùng needn't khi muốn nói một việc bây giờ hoặc sắp tới không cần làm. Nghĩa của nó giống don't need to. Needn't là động từ khuyết thiếu, giống can hay must, nên giữ nguyên với mọi chủ ngữ và sau nó là động từ nguyên thể không có to: You needn't print the report, I've already got a copy."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFH6KYZ3KB2X18ETC3FQ-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YFHECH5MRJDN66V0R8BG",
+          "tokens": [
+            "The",
+            "children",
+            "need",
+            "don't",
+            "to",
+            "bring",
+            "lunch",
+            "because",
+            "the",
+            "school",
+            "provides",
+            "it."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to don't need",
+            "don't need to",
+            "don't to need"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «don't» trước «need» trong cụm «don't need to». Dùng needn't khi muốn nói một việc bây giờ hoặc sắp tới không cần làm. Nghĩa của nó giống don't need to. Needn't là động từ khuyết thiếu, giống can hay must, nên giữ nguyên với mọi chủ ngữ và sau nó là động từ nguyên thể không có to: You needn't print the report, I've already got a copy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + needn't + V · S + don't/doesn't need to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFH754J26FTX3DJDYYMM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng needn't khi muốn nói một việc bây giờ hoặc sắp tới không cần làm. Nghĩa của nó giống don't need to. Needn't là động từ khuyết thiếu, giống can hay must, nên giữ nguyên với mọi chủ ngữ và sau nó là động từ nguyên thể không có to: You needn't print the report, I've already got a copy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + needn't + V · S + don't/doesn't need to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFH92EWD4H2K8HDNJNNX": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFH92EWD4H2K8HDNJNNY": [
+            {
+              "start": 3,
+              "end": 12,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFHN35F95SA73HFMPREA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFHN35F95SA73HFMPREA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFHQWKNRZAWY2SAVFHAH",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "have needn't waited",
+            "waited needn't have",
+            "needn't waited have",
+            "needn't have waited"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «needn't» trước «have» trong cụm «needn't have waited».",
+            "«waited» ở cuối cụm «needn't have waited», sau «have».",
+            "«waited» đứng sau «have» theo trật tự «needn't have waited».",
+            "Trong câu này dùng «needn't have waited». Dùng needn't have + V3 (quá khứ phân từ) khi một việc đã được làm, rồi sau đó mới thấy việc ấy là thừa. Needn't không có dạng quá khứ, nên ta thêm have + V3 phía sau, giống cách lập should have. Have giữ nguyên với mọi chủ ngữ: I needn't have printed the tickets; they checked my phone."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFHN35F95SA73HFMPREA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFHR9WP5HN75ZG8XPZ1R",
+          "blankStart": 2,
+          "blankEnd": 20,
+          "options": [
+            "needn't taken have",
+            "needn't have taken",
+            "have needn't taken",
+            "taken needn't have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«taken» đứng sau «have» theo trật tự «needn't have taken».",
+            "Trong câu này dùng «needn't have taken». Dùng needn't have + V3 (quá khứ phân từ) khi một việc đã được làm, rồi sau đó mới thấy việc ấy là thừa. Needn't không có dạng quá khứ, nên ta thêm have + V3 phía sau, giống cách lập should have. Have giữ nguyên với mọi chủ ngữ: I needn't have printed the tickets; they checked my phone.",
+            "Đặt «needn't» trước «have» trong cụm «needn't have taken».",
+            "«taken» ở cuối cụm «needn't have taken», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFHN35F95SA73HFMPREA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFHR9WP5HN75ZG8XPZ1S",
+          "tokens": [
+            "Thank",
+            "you",
+            "for",
+            "the",
+            "flowers,",
+            "but",
+            "you",
+            "have",
+            "needn't",
+            "spent",
+            "so",
+            "much!"
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "needn't spent have",
+            "needn't have spent",
+            "spent needn't have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «needn't» trước «have» trong cụm «needn't have spent». Dùng needn't have + V3 (quá khứ phân từ) khi một việc đã được làm, rồi sau đó mới thấy việc ấy là thừa. Needn't không có dạng quá khứ, nên ta thêm have + V3 phía sau, giống cách lập should have. Have giữ nguyên với mọi chủ ngữ: I needn't have printed the tickets; they checked my phone."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + needn't have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFHQWKNRZAWY2SAVFHAH",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng needn't have + V3 (quá khứ phân từ) khi một việc đã được làm, rồi sau đó mới thấy việc ấy là thừa. Needn't không có dạng quá khứ, nên ta thêm have + V3 phía sau, giống cách lập should have. Have giữ nguyên với mọi chủ ngữ: I needn't have printed the tickets; they checked my phone.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + needn't have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFHQWKNRZAWY2SAVFHAH": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFHR9WP5HN75ZG8XPZ1R": [
+            {
+              "start": 2,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFHR9WP5HN75ZG8XPZ1S": [
+            {
+              "start": 35,
+              "end": 53,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFJ6FGQDQVNDR4WJ341D",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFJ6FGQDQVNDR4WJ341D-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFJ74CV6CH3295X544FR",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "didn't need to",
+            "to didn't need",
+            "need didn't to",
+            "didn't to need"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «didn't need to». Dùng didn't need to + V (nguyên thể) để nói một việc trong quá khứ là không cần thiết. Câu kiểu này thường được hiểu là việc đó đã không xảy ra. Ở đây need là động từ thường, nên đi với did và có to: We didn't need to queue because we had booked online.",
+            "«to» ở cuối cụm «didn't need to», sau «need».",
+            "Đặt «didn't» trước «need» trong cụm «didn't need to».",
+            "«to» đứng sau «need» theo trật tự «didn't need to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFJ6FGQDQVNDR4WJ341D-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFJ74CV6CH3295X544FS",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "didn't to need",
+            "to didn't need",
+            "need didn't to",
+            "didn't need to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «need» theo trật tự «didn't need to».",
+            "«to» ở cuối cụm «didn't need to», sau «need».",
+            "Đặt «didn't» trước «need» trong cụm «didn't need to».",
+            "Trong câu này dùng «didn't need to». Dùng didn't need to + V (nguyên thể) để nói một việc trong quá khứ là không cần thiết. Câu kiểu này thường được hiểu là việc đó đã không xảy ra. Ở đây need là động từ thường, nên đi với did và có to: We didn't need to queue because we had booked online."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFJ6FGQDQVNDR4WJ341D-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YFJ8X5HABJQ81ZAA8TM9",
+          "tokens": [
+            "Did",
+            "need",
+            "you",
+            "to",
+            "show",
+            "your",
+            "passport",
+            "at",
+            "the",
+            "hotel?",
+            "-",
+            "No,",
+            "I",
+            "didn't."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to you need",
+            "you to need",
+            "you need to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «need» trong cụm «you need to». Dùng didn't need to + V (nguyên thể) để nói một việc trong quá khứ là không cần thiết. Câu kiểu này thường được hiểu là việc đó đã không xảy ra. Ở đây need là động từ thường, nên đi với did và có to: We didn't need to queue because we had booked online."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + didn't need to + V · Did + S + need to + V? · S + needed to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFJ74CV6CH3295X544FR",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng didn't need to + V (nguyên thể) để nói một việc trong quá khứ là không cần thiết. Câu kiểu này thường được hiểu là việc đó đã không xảy ra. Ở đây need là động từ thường, nên đi với did và có to: We didn't need to queue because we had booked online.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + didn't need to + V · Did + S + need to + V? · S + needed to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFJ74CV6CH3295X544FR": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFJ74CV6CH3295X544FS": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFJ8X5HABJQ81ZAA8TM9": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFJN5F4C5P2XC7ZRSR5K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFJN5F4C5P2XC7ZRSR5K-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFJP8FMR02X2AT818XYB",
+          "blankStart": 38,
+          "blankEnd": 52,
+          "options": [
+            "didn't need to",
+            "didn't to need",
+            "to didn't need",
+            "need didn't to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «didn't need to». Cả hai cách đều nói một việc đã qua là không cần, nhưng để chọn đúng, bạn hỏi: việc đó có được làm không? Đã làm rồi mới thấy thừa thì dùng needn't have + V3: I needn't have hurried; the bus was late. Không làm vì không cần thì dùng didn't need to + V: I didn't need to hurry, so I walked.",
+            "«to» đứng sau «need» theo trật tự «didn't need to».",
+            "«to» ở cuối cụm «didn't need to», sau «need».",
+            "Đặt «didn't» trước «need» trong cụm «didn't need to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFJN5F4C5P2XC7ZRSR5K-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFJQK5STAMEAP4RW9TKZ",
+          "blankStart": 47,
+          "blankEnd": 61,
+          "options": [
+            "need didn't to",
+            "didn't to need",
+            "didn't need to",
+            "to didn't need"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «didn't» trước «need» trong cụm «didn't need to».",
+            "«to» đứng sau «need» theo trật tự «didn't need to».",
+            "Trong câu này dùng «didn't need to». Cả hai cách đều nói một việc đã qua là không cần, nhưng để chọn đúng, bạn hỏi: việc đó có được làm không? Đã làm rồi mới thấy thừa thì dùng needn't have + V3: I needn't have hurried; the bus was late. Không làm vì không cần thì dùng didn't need to + V: I didn't need to hurry, so I walked.",
+            "«to» ở cuối cụm «didn't need to», sau «need»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFJN5F4C5P2XC7ZRSR5K-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFJR7CJMCTYEN9FXWMXS",
+          "tokens": [
+            "I",
+            "need",
+            "didn't",
+            "to",
+            "cook",
+            "dinner,",
+            "but",
+            "I",
+            "did",
+            "because",
+            "I",
+            "wanted",
+            "to",
+            "try",
+            "a",
+            "new",
+            "recipe."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "didn't to need",
+            "didn't need to",
+            "to didn't need"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «didn't» trước «need» trong cụm «didn't need to». Cả hai cách đều nói một việc đã qua là không cần, nhưng để chọn đúng, bạn hỏi: việc đó có được làm không? Đã làm rồi mới thấy thừa thì dùng needn't have + V3: I needn't have hurried; the bus was late. Không làm vì không cần thì dùng didn't need to + V: I didn't need to hurry, so I walked."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "đã làm (thừa): needn't have + V3 ↔ không làm: didn't need to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFJN5F4C5P2XC7ZRSR5M",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cả hai cách đều nói một việc đã qua là không cần, nhưng để chọn đúng, bạn hỏi: việc đó có được làm không? Đã làm rồi mới thấy thừa thì dùng needn't have + V3: I needn't have hurried; the bus was late. Không làm vì không cần thì dùng didn't need to + V: I didn't need to hurry, so I walked.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc đã làm (thừa): needn't have + V3 ↔ không làm: didn't need to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFJP8FMR02X2AT818XYB": [
+            {
+              "start": 38,
+              "end": 52,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFJQK5STAMEAP4RW9TKZ": [
+            {
+              "start": 47,
+              "end": 61,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFJR7CJMCTYEN9FXWMXS": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFH6KYZ3KB2X18ETC3FQ",
+        "sourceKey": "mixed-01M9N7YFH6KYZ3KB2X18ETC3FQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFH6KYZ3KB2X18ETC3FQ",
+        "sourceKey": "mixed-01M9N7YFH6KYZ3KB2X18ETC3FQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFHN35F95SA73HFMPREA",
+        "sourceKey": "mixed-01M9N7YFHN35F95SA73HFMPREA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFHN35F95SA73HFMPREA",
+        "sourceKey": "mixed-01M9N7YFHN35F95SA73HFMPREA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFJ6FGQDQVNDR4WJ341D",
+        "sourceKey": "mixed-01M9N7YFJ6FGQDQVNDR4WJ341D-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFJ6FGQDQVNDR4WJ341D",
+        "sourceKey": "mixed-01M9N7YFJ6FGQDQVNDR4WJ341D-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFJN5F4C5P2XC7ZRSR5K",
+        "sourceKey": "mixed-01M9N7YFJN5F4C5P2XC7ZRSR5K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFJN5F4C5P2XC7ZRSR5K",
+        "sourceKey": "mixed-01M9N7YFJN5F4C5P2XC7ZRSR5K-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

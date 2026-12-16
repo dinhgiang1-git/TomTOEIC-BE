@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-emphasis-do",
+  "lessonId": "01M9M3J7SXYKTCX4GFBWEKV3N8",
+  "sourceSha256": "b1d5fbda3c1c5f07384bc84be205042b2327d8e3e940750f4db393e059efe2b3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7SXYKTCX4GFBWEKV3N9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7SXYKTCX4GFBWEKV3N9-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9M3J7SXYKTCX4GFBWEKV3ND",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "Smiths do want",
+            "want Smiths do",
+            "Smiths want do",
+            "do Smiths want"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Smiths do want». Khi muốn khẳng định chắc chắn một việc là thật, nhất là khi người kia nghĩ ngược lại hoặc chưa tin, bạn đặt do ngay trước động từ chính trong câu khẳng định ở hiện tại đơn. Do ở đây là trợ động từ, tức là từ đứng giúp động từ chính, không mang nghĩa làm. Nó giống như thêm thật mà, đúng là trong tiếng Việt: I do like your idea. Khi nói, bạn đọc nhấn mạnh vào chữ do.",
+            "«want» ở cuối cụm «Smiths do want», sau «do».",
+            "«want» đứng sau «do» theo trật tự «Smiths do want».",
+            "Đặt «Smiths» trước «do» trong cụm «Smiths do want»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7SXYKTCX4GFBWEKV3N9-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9M3J7T53DTM8RWMGH6VCYK6",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "read customers do",
+            "do customers read",
+            "customers do read",
+            "customers read do"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«read» ở cuối cụm «customers do read», sau «do».",
+            "Đặt «customers» trước «do» trong cụm «customers do read».",
+            "Trong câu này dùng «customers do read». Khi muốn khẳng định chắc chắn một việc là thật, nhất là khi người kia nghĩ ngược lại hoặc chưa tin, bạn đặt do ngay trước động từ chính trong câu khẳng định ở hiện tại đơn. Do ở đây là trợ động từ, tức là từ đứng giúp động từ chính, không mang nghĩa làm. Nó giống như thêm thật mà, đúng là trong tiếng Việt: I do like your idea. Khi nói, bạn đọc nhấn mạnh vào chữ do.",
+            "«read» đứng sau «do» theo trật tự «customers do read»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7SXYKTCX4GFBWEKV3N9-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9M3J7T53DTM8RWMGH6VCYK7",
+          "tokens": [
+            "Why",
+            "you",
+            "don't",
+            "ever",
+            "cook?",
+            "-",
+            "I",
+            "do",
+            "cook!",
+            "I",
+            "cooked",
+            "dinner",
+            "last",
+            "night."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't ever you",
+            "don't you ever",
+            "ever don't you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «don't» trước «you» trong cụm «don't you ever». Khi muốn khẳng định chắc chắn một việc là thật, nhất là khi người kia nghĩ ngược lại hoặc chưa tin, bạn đặt do ngay trước động từ chính trong câu khẳng định ở hiện tại đơn. Do ở đây là trợ động từ, tức là từ đứng giúp động từ chính, không mang nghĩa làm. Nó giống như thêm thật mà, đúng là trong tiếng Việt: I do like your idea. Khi nói, bạn đọc nhấn mạnh vào chữ do."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / you / we / they + do + V ↔ I / you / we / they + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7SXYKTCX4GFBWEKV3NA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn khẳng định chắc chắn một việc là thật, nhất là khi người kia nghĩ ngược lại hoặc chưa tin, bạn đặt do ngay trước động từ chính trong câu khẳng định ở hiện tại đơn. Do ở đây là trợ động từ, tức là từ đứng giúp động từ chính, không mang nghĩa làm. Nó giống như thêm thật mà, đúng là trong tiếng Việt: I do like your idea. Khi nói, bạn đọc nhấn mạnh vào chữ do.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / you / we / they + do + V ↔ I / you / we / they + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7SXYKTCX4GFBWEKV3ND": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7T53DTM8RWMGH6VCYK6": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7T53DTM8RWMGH6VCYK7": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7T53DTM8RWMGH6VCYKW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7T53DTM8RWMGH6VCYKW-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7TFP739SES6G1TCNZR7",
+          "blankStart": 39,
+          "blankEnd": 51,
+          "options": [
+            "He like does",
+            "He does like",
+            "does He like",
+            "like He does"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«like» đứng sau «does» theo trật tự «He does like».",
+            "Trong câu này dùng «He does like». Khi chủ ngữ là ngôi thứ ba số ít (he, she, it, my boss, the hotel), bạn nhấn mạnh bằng does thay vì do, giống cách chọn doesn't trong câu phủ định. Chữ -s lúc này đã nằm ở does, nên động từ chính quay về dạng nguyên mẫu: She knows → She does know. Has cũng về dạng gốc: He has a car → He does have a car.",
+            "Đặt «He» trước «does» trong cụm «He does like».",
+            "«like» ở cuối cụm «He does like», sau «does»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7T53DTM8RWMGH6VCYKW-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7TFP739SES6G1TCNZR3",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "does boss listen",
+            "boss does listen",
+            "listen boss does",
+            "boss listen does"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «boss» trước «does» trong cụm «boss does listen».",
+            "Trong câu này dùng «boss does listen». Khi chủ ngữ là ngôi thứ ba số ít (he, she, it, my boss, the hotel), bạn nhấn mạnh bằng does thay vì do, giống cách chọn doesn't trong câu phủ định. Chữ -s lúc này đã nằm ở does, nên động từ chính quay về dạng nguyên mẫu: She knows → She does know. Has cũng về dạng gốc: He has a car → He does have a car.",
+            "«listen» ở cuối cụm «boss does listen», sau «does».",
+            "«listen» đứng sau «does» theo trật tự «boss does listen»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7T53DTM8RWMGH6VCYKW-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7TFP739SES6G1TCNZR4",
+          "tokens": [
+            "This",
+            "does",
+            "jacket",
+            "look",
+            "good",
+            "on",
+            "you."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "look jacket does",
+            "jacket does look",
+            "jacket look does"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «jacket» trước «does» trong cụm «jacket does look». Khi chủ ngữ là ngôi thứ ba số ít (he, she, it, my boss, the hotel), bạn nhấn mạnh bằng does thay vì do, giống cách chọn doesn't trong câu phủ định. Chữ -s lúc này đã nằm ở does, nên động từ chính quay về dạng nguyên mẫu: She knows → She does know. Has cũng về dạng gốc: He has a car → He does have a car."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "he / she / it + does + V ↔ he / she / it + V-s",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7TFP739SES6G1TCNZR3",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ là ngôi thứ ba số ít (he, she, it, my boss, the hotel), bạn nhấn mạnh bằng does thay vì do, giống cách chọn doesn't trong câu phủ định. Chữ -s lúc này đã nằm ở does, nên động từ chính quay về dạng nguyên mẫu: She knows → She does know. Has cũng về dạng gốc: He has a car → He does have a car.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc he / she / it + does + V ↔ he / she / it + V-s."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7TFP739SES6G1TCNZR7": [
+            {
+              "start": 39,
+              "end": 51,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7TFP739SES6G1TCNZR3": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7TFP739SES6G1TCNZR4": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7TTBDAER4HBVM7TGQ3G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7TTBDAER4HBVM7TGQ3G-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7TTBDAER4HBVM7TGQ3K",
+          "blankStart": 32,
+          "blankEnd": 42,
+          "options": [
+            "did I lock",
+            "I did lock",
+            "I lock did",
+            "lock I did"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «I» trước «did» trong cụm «I did lock».",
+            "Trong câu này dùng «I did lock». Ở quá khứ đơn, bạn đặt did ngay trước động từ chính để khẳng định một việc đã xảy ra thật, thường khi người kia nghĩ là chưa. Did dùng cho mọi chủ ngữ nên không phải chọn. Vì did đã cho biết là quá khứ, động từ chính về dạng nguyên mẫu: I called you → I did call you.",
+            "«lock» đứng sau «did» theo trật tự «I did lock».",
+            "«lock» ở cuối cụm «I did lock», sau «did»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7TTBDAER4HBVM7TGQ3G-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7TTBDAER4HBVM7TGQ3T",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "did mother phone",
+            "phone mother did",
+            "mother did phone",
+            "mother phone did"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «mother» trước «did» trong cụm «mother did phone».",
+            "«phone» ở cuối cụm «mother did phone», sau «did».",
+            "Trong câu này dùng «mother did phone». Ở quá khứ đơn, bạn đặt did ngay trước động từ chính để khẳng định một việc đã xảy ra thật, thường khi người kia nghĩ là chưa. Did dùng cho mọi chủ ngữ nên không phải chọn. Vì did đã cho biết là quá khứ, động từ chính về dạng nguyên mẫu: I called you → I did call you.",
+            "«phone» đứng sau «did» theo trật tự «mother did phone»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7TTBDAER4HBVM7TGQ3G-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7TTBDAER4HBVM7TGQ3V",
+          "tokens": [
+            "The",
+            "did",
+            "doctor",
+            "warn",
+            "me",
+            "about",
+            "the",
+            "side",
+            "effects."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "warn doctor did",
+            "doctor did warn",
+            "doctor warn did"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «doctor» trước «did» trong cụm «doctor did warn». Ở quá khứ đơn, bạn đặt did ngay trước động từ chính để khẳng định một việc đã xảy ra thật, thường khi người kia nghĩ là chưa. Did dùng cho mọi chủ ngữ nên không phải chọn. Vì did đã cho biết là quá khứ, động từ chính về dạng nguyên mẫu: I called you → I did call you."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + did + V ↔ S + V-ed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7TTBDAER4HBVM7TGQ3H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ở quá khứ đơn, bạn đặt did ngay trước động từ chính để khẳng định một việc đã xảy ra thật, thường khi người kia nghĩ là chưa. Did dùng cho mọi chủ ngữ nên không phải chọn. Vì did đã cho biết là quá khứ, động từ chính về dạng nguyên mẫu: I called you → I did call you.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + did + V ↔ S + V-ed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7TTBDAER4HBVM7TGQ3K": [
+            {
+              "start": 32,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7V4GM0GZ84VW5297E1B",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7V4GM0GZ84VW5297E1B-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7V4GM0GZ84VW5297E1C",
+          "blankStart": 22,
+          "blankEnd": 30,
+          "options": [
+            "but do I",
+            "I but do",
+            "do but I",
+            "but I do"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«do» đứng sau «I» theo trật tự «but I do».",
+            "Đặt «but» trước «I» trong cụm «but I do».",
+            "«do» ở cuối cụm «but I do», sau «I».",
+            "Trong câu này dùng «but I do». Cách thứ ba hay dùng do, does, did là khi đặt một điều có thật cạnh một điều trái với nó, hai vế nối bằng but. Vế đầu nói điều không đúng hoặc một điểm trừ, vế sau dùng do, does, did để nhấn rằng điều kia thì có thật: I don't drink coffee, but I do drink tea. Tiếng Việt thường nói … thì có hoặc nhưng đúng là …."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7V4GM0GZ84VW5297E1B-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7V4GM0GZ84VW5297E1D",
+          "blankStart": 23,
+          "blankEnd": 34,
+          "options": [
+            "he but does",
+            "but does he",
+            "but he does",
+            "does but he"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «but» trước «he» trong cụm «but he does».",
+            "«does» đứng sau «he» theo trật tự «but he does».",
+            "Trong câu này dùng «but he does». Cách thứ ba hay dùng do, does, did là khi đặt một điều có thật cạnh một điều trái với nó, hai vế nối bằng but. Vế đầu nói điều không đúng hoặc một điểm trừ, vế sau dùng do, does, did để nhấn rằng điều kia thì có thật: I don't drink coffee, but I do drink tea. Tiếng Việt thường nói … thì có hoặc nhưng đúng là ….",
+            "«does» ở cuối cụm «but he does», sau «he»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7V4GM0GZ84VW5297E1B-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7V4GM0GZ84VW5297E1E",
+          "tokens": [
+            "We",
+            "didn't",
+            "win",
+            "the",
+            "award,",
+            "we",
+            "but",
+            "did",
+            "learn",
+            "a",
+            "lot."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "did but we",
+            "but we did",
+            "but did we"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «but» trước «we» trong cụm «but we did». Cách thứ ba hay dùng do, does, did là khi đặt một điều có thật cạnh một điều trái với nó, hai vế nối bằng but. Vế đầu nói điều không đúng hoặc một điểm trừ, vế sau dùng do, does, did để nhấn rằng điều kia thì có thật: I don't drink coffee, but I do drink tea. Tiếng Việt thường nói … thì có hoặc nhưng đúng là …."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't / didn't + V, but S + do / does / did + V · S + be + Adj, but S + do / does / did + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7V4GM0GZ84VW5297E1C",
+        "anchorSpans": [
+          {
+            "start": 22,
+            "end": 30,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cách thứ ba hay dùng do, does, did là khi đặt một điều có thật cạnh một điều trái với nó, hai vế nối bằng but. Vế đầu nói điều không đúng hoặc một điểm trừ, vế sau dùng do, does, did để nhấn rằng điều kia thì có thật: I don't drink coffee, but I do drink tea. Tiếng Việt thường nói … thì có hoặc nhưng đúng là ….",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't / didn't + V, but S + do / does / did + V · S + be + Adj, but S + do / does / did + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7V4GM0GZ84VW5297E1C": [
+            {
+              "start": 22,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7V4GM0GZ84VW5297E1D": [
+            {
+              "start": 23,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7V4GM0GZ84VW5297E1E": [
+            {
+              "start": 25,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7VDKMPVE3MT9MAQ8Y6F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7VDKMPVE3MT9MAQ8Y6F-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7VHNZ3Q7TC2RM9B7RSE",
+          "blankStart": 17,
+          "blankEnd": 29,
+          "options": [
+            "shop open is",
+            "shop is open",
+            "open shop is",
+            "is shop open"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«open» đứng sau «is» theo trật tự «shop is open».",
+            "Trong câu này dùng «shop is open». Nếu câu đã có be (am, is, are, was, were) hoặc động từ khuyết thiếu như can, will, should, must, bạn không thêm do, does, did. Muốn nhấn mạnh, bạn chỉ cần đọc mạnh vào chính be hay động từ khuyết thiếu đó và viết đầy đủ, không viết gọn: I'm listening → I am listening. Lý do là các từ này đã tự làm được câu phủ định và câu hỏi, nên không cần do giúp.",
+            "«open» ở cuối cụm «shop is open», sau «is».",
+            "Đặt «shop» trước «is» trong cụm «shop is open»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7VDKMPVE3MT9MAQ8Y6F-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7VMEVC8ZV2AN99BHJBA",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "printer is working",
+            "is printer working",
+            "working printer is",
+            "printer working is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «printer is working». Nếu câu đã có be (am, is, are, was, were) hoặc động từ khuyết thiếu như can, will, should, must, bạn không thêm do, does, did. Muốn nhấn mạnh, bạn chỉ cần đọc mạnh vào chính be hay động từ khuyết thiếu đó và viết đầy đủ, không viết gọn: I'm listening → I am listening. Lý do là các từ này đã tự làm được câu phủ định và câu hỏi, nên không cần do giúp.",
+            "Đặt «printer» trước «is» trong cụm «printer is working».",
+            "«working» ở cuối cụm «printer is working», sau «is».",
+            "«working» đứng sau «is» theo trật tự «printer is working»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7VDKMPVE3MT9MAQ8Y6F-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7VQQTCAQWQE0HST0VPH",
+          "tokens": [
+            "My",
+            "can",
+            "daughter",
+            "ride",
+            "a",
+            "bike."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "daughter can ride",
+            "daughter ride can",
+            "ride daughter can"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «daughter» trước «can» trong cụm «daughter can ride». Nếu câu đã có be (am, is, are, was, were) hoặc động từ khuyết thiếu như can, will, should, must, bạn không thêm do, does, did. Muốn nhấn mạnh, bạn chỉ cần đọc mạnh vào chính be hay động từ khuyết thiếu đó và viết đầy đủ, không viết gọn: I'm listening → I am listening. Lý do là các từ này đã tự làm được câu phủ định và câu hỏi, nên không cần do giúp."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are / was / were + … · S + can / will / should / must + V (nhấn giọng, không viết gọn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7VDKMPVE3MT9MAQ8Y6G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Nếu câu đã có be (am, is, are, was, were) hoặc động từ khuyết thiếu như can, will, should, must, bạn không thêm do, does, did. Muốn nhấn mạnh, bạn chỉ cần đọc mạnh vào chính be hay động từ khuyết thiếu đó và viết đầy đủ, không viết gọn: I'm listening → I am listening. Lý do là các từ này đã tự làm được câu phủ định và câu hỏi, nên không cần do giúp.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are / was / were + … · S + can / will / should / must + V (nhấn giọng, không viết gọn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7VHNZ3Q7TC2RM9B7RSE": [
+            {
+              "start": 17,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7SXYKTCX4GFBWEKV3N9",
+        "sourceKey": "mixed-01M9M3J7SXYKTCX4GFBWEKV3N9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7SXYKTCX4GFBWEKV3N9",
+        "sourceKey": "mixed-01M9M3J7SXYKTCX4GFBWEKV3N9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7T53DTM8RWMGH6VCYKW",
+        "sourceKey": "mixed-01M9M3J7T53DTM8RWMGH6VCYKW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7T53DTM8RWMGH6VCYKW",
+        "sourceKey": "mixed-01M9M3J7T53DTM8RWMGH6VCYKW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7TTBDAER4HBVM7TGQ3G",
+        "sourceKey": "mixed-01M9M3J7TTBDAER4HBVM7TGQ3G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7TTBDAER4HBVM7TGQ3G",
+        "sourceKey": "mixed-01M9M3J7TTBDAER4HBVM7TGQ3G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7V4GM0GZ84VW5297E1B",
+        "sourceKey": "mixed-01M9M3J7V4GM0GZ84VW5297E1B-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7V4GM0GZ84VW5297E1B",
+        "sourceKey": "mixed-01M9M3J7V4GM0GZ84VW5297E1B-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7VDKMPVE3MT9MAQ8Y6F",
+        "sourceKey": "mixed-01M9M3J7VDKMPVE3MT9MAQ8Y6F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7VDKMPVE3MT9MAQ8Y6F",
+        "sourceKey": "mixed-01M9M3J7VDKMPVE3MT9MAQ8Y6F-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

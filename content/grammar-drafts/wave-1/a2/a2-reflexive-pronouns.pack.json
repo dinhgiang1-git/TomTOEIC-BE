@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-reflexive-pronouns",
+  "lessonId": "01M9EYZ2RP9BKD67GYT9J30DVE",
+  "sourceSha256": "03141a339b10ddda71878fe5d979846daf280536345dc22c727f833fa49b7e7c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2RP9BKD67GYT9J30DVF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2RP9BKD67GYT9J30DVF-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2RQXR7384F5DWYHV1D4",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "burnt myself on",
+            "myself burnt on",
+            "on burnt myself",
+            "burnt on myself"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «burnt myself on». Đại từ phản thân được chọn theo chủ ngữ của câu: I - myself, you - yourself (một người) hoặc yourselves (nhiều người), he - himself, she - herself, it - itself, we - ourselves, they - themselves. Số ít có đuôi -self, số nhiều có đuôi -selves. Nếu chủ ngữ là danh từ, chọn theo đại từ thay được cho nó: my mother → herself.",
+            "Đặt «burnt» trước «myself» trong cụm «burnt myself on».",
+            "«on» ở cuối cụm «burnt myself on», sau «myself».",
+            "«on» đứng sau «myself» theo trật tự «burnt myself on»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2RP9BKD67GYT9J30DVF-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2RS5YN8CJNMP25PCK99",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "turns off itself",
+            "turns itself off",
+            "itself turns off",
+            "off turns itself"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«off» đứng sau «itself» theo trật tự «turns itself off».",
+            "Trong câu này dùng «turns itself off». Đại từ phản thân được chọn theo chủ ngữ của câu: I - myself, you - yourself (một người) hoặc yourselves (nhiều người), he - himself, she - herself, it - itself, we - ourselves, they - themselves. Số ít có đuôi -self, số nhiều có đuôi -selves. Nếu chủ ngữ là danh từ, chọn theo đại từ thay được cho nó: my mother → herself.",
+            "Đặt «turns» trước «itself» trong cụm «turns itself off».",
+            "«off» ở cuối cụm «turns itself off», sau «itself»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2RP9BKD67GYT9J30DVF-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2RTRSGHKFPR094R2ZXS",
+          "tokens": [
+            "The",
+            "children",
+            "themselves",
+            "dressed",
+            "for",
+            "school."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "dressed for themselves",
+            "for dressed themselves",
+            "dressed themselves for"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «dressed» trước «themselves» trong cụm «dressed themselves for». Đại từ phản thân được chọn theo chủ ngữ của câu: I - myself, you - yourself (một người) hoặc yourselves (nhiều người), he - himself, she - herself, it - itself, we - ourselves, they - themselves. Số ít có đuôi -self, số nhiều có đuôi -selves. Nếu chủ ngữ là danh từ, chọn theo đại từ thay được cho nó: my mother → herself."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "myself · yourself · himself · herself · itself · ourselves · yourselves · themselves",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2RQXR7384F5DWYHV1D4",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đại từ phản thân được chọn theo chủ ngữ của câu: I - myself, you - yourself (một người) hoặc yourselves (nhiều người), he - himself, she - herself, it - itself, we - ourselves, they - themselves. Số ít có đuôi -self, số nhiều có đuôi -selves. Nếu chủ ngữ là danh từ, chọn theo đại từ thay được cho nó: my mother → herself.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc myself · yourself · himself · herself · itself · ourselves · yourselves · themselves."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2RQXR7384F5DWYHV1D4": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2RS5YN8CJNMP25PCK99": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2RTRSGHKFPR094R2ZXS": [
+            {
+              "start": 13,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2S8H7DVC47MQHKWZW0E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2S8H7DVC47MQHKWZW0E-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2S9F1M31A4A63SKYQ84",
+          "blankStart": 15,
+          "blankEnd": 36,
+          "options": [
+            "himself introduced to",
+            "introduced to himself",
+            "to introduced himself",
+            "introduced himself to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «introduced» trước «himself» trong cụm «introduced himself to».",
+            "«to» đứng sau «himself» theo trật tự «introduced himself to».",
+            "«to» ở cuối cụm «introduced himself to», sau «himself».",
+            "Trong câu này dùng «introduced himself to». Khi động từ có tân ngữ và tân ngữ đó chính là chủ ngữ, ta dùng đại từ phản thân. So sánh: She hurt herself (cô ấy tự làm mình đau) và She hurt her (cô ấy làm đau một người phụ nữ khác). Vì vậy với chủ ngữ I, tân ngữ chỉ chính mình phải là myself, không phải me."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2S8H7DVC47MQHKWZW0E-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2S9F1M31A4A63SKYQ85",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "asked the myself",
+            "the asked myself",
+            "asked myself the",
+            "myself asked the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «myself» theo trật tự «asked myself the».",
+            "«the» ở cuối cụm «asked myself the», sau «myself».",
+            "Trong câu này dùng «asked myself the». Khi động từ có tân ngữ và tân ngữ đó chính là chủ ngữ, ta dùng đại từ phản thân. So sánh: She hurt herself (cô ấy tự làm mình đau) và She hurt her (cô ấy làm đau một người phụ nữ khác). Vì vậy với chủ ngữ I, tân ngữ chỉ chính mình phải là myself, không phải me.",
+            "Đặt «asked» trước «myself» trong cụm «asked myself the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2S8H7DVC47MQHKWZW0E-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2SCBKSNJR2M15KWBX2R",
+          "tokens": [
+            "Mr",
+            "Brown",
+            "himself",
+            "cut",
+            "while",
+            "he",
+            "was",
+            "shaving."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "while cut himself",
+            "cut while himself",
+            "cut himself while"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «cut» trước «himself» trong cụm «cut himself while». Khi động từ có tân ngữ và tân ngữ đó chính là chủ ngữ, ta dùng đại từ phản thân. So sánh: She hurt herself (cô ấy tự làm mình đau) và She hurt her (cô ấy làm đau một người phụ nữ khác). Vì vậy với chủ ngữ I, tân ngữ chỉ chính mình phải là myself, không phải me."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + myself / himself / … (tân ngữ = chủ ngữ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2S9F1M31A4A63SKYQ84",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 36,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi động từ có tân ngữ và tân ngữ đó chính là chủ ngữ, ta dùng đại từ phản thân. So sánh: She hurt herself (cô ấy tự làm mình đau) và She hurt her (cô ấy làm đau một người phụ nữ khác). Vì vậy với chủ ngữ I, tân ngữ chỉ chính mình phải là myself, không phải me.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + myself / himself / … (tân ngữ = chủ ngữ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2S9F1M31A4A63SKYQ84": [
+            {
+              "start": 15,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2S9F1M31A4A63SKYQ85": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2SCBKSNJR2M15KWBX2R": [
+            {
+              "start": 9,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2ST7XCVG7AFRTJ8JASK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2ST7XCVG7AFRTJ8JASK-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ2SXF3193D362TACX0ZY",
+          "blankStart": 7,
+          "blankEnd": 23,
+          "options": [
+            "to help yourself",
+            "yourself help to",
+            "help to yourself",
+            "help yourself to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «help yourself to», sau «yourself».",
+            "Đặt «help» trước «yourself» trong cụm «help yourself to».",
+            "«to» đứng sau «yourself» theo trật tự «help yourself to».",
+            "Trong câu này dùng «help yourself to». Sau giới từ cũng dùng đại từ phản thân khi người được nói tới chính là chủ ngữ: look at yourself, talk to myself, be proud of herself. Hai cụm cố định rất hay gặp: enjoy yourself (chơi vui, tận hưởng) và help yourself (cứ tự nhiên lấy đồ ăn, đồ uống)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2ST7XCVG7AFRTJ8JASK-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ2T81Z1QS5JJ10G9FHFJ",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "to yourself some",
+            "yourself some to",
+            "some yourself to",
+            "yourself to some"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «yourself» trước «to» trong cụm «yourself to some».",
+            "«some» đứng sau «to» theo trật tự «yourself to some».",
+            "«some» ở cuối cụm «yourself to some», sau «to».",
+            "Trong câu này dùng «yourself to some». Sau giới từ cũng dùng đại từ phản thân khi người được nói tới chính là chủ ngữ: look at yourself, talk to myself, be proud of herself. Hai cụm cố định rất hay gặp: enjoy yourself (chơi vui, tận hưởng) và help yourself (cứ tự nhiên lấy đồ ăn, đồ uống)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2ST7XCVG7AFRTJ8JASK-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ2TAS99JFCKPJGCJJGM4",
+          "tokens": [
+            "Did",
+            "enjoy",
+            "you",
+            "yourself",
+            "at",
+            "the",
+            "concert,",
+            "Mai?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "yourself you enjoy",
+            "you yourself enjoy",
+            "you enjoy yourself"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «enjoy» trong cụm «you enjoy yourself». Sau giới từ cũng dùng đại từ phản thân khi người được nói tới chính là chủ ngữ: look at yourself, talk to myself, be proud of herself. Hai cụm cố định rất hay gặp: enjoy yourself (chơi vui, tận hưởng) và help yourself (cứ tự nhiên lấy đồ ăn, đồ uống)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "giới từ + myself · enjoy yourself · help yourself (to + N)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2SVJVVDNQ1JPK7WVM09",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau giới từ cũng dùng đại từ phản thân khi người được nói tới chính là chủ ngữ: look at yourself, talk to myself, be proud of herself. Hai cụm cố định rất hay gặp: enjoy yourself (chơi vui, tận hưởng) và help yourself (cứ tự nhiên lấy đồ ăn, đồ uống).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc giới từ + myself · enjoy yourself · help yourself (to + N)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2SXF3193D362TACX0ZY": [
+            {
+              "start": 7,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2TEMMRXGAKBRFM6P86B",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2TEMMRXGAKBRFM6P86B-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ2THV7AC23SZ65ZQBVQ8",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "herself lives by",
+            "lives herself by",
+            "by lives herself",
+            "lives by herself"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«herself» ở cuối cụm «lives by herself», sau «by».",
+            "«herself» đứng sau «by» theo trật tự «lives by herself».",
+            "Đặt «lives» trước «by» trong cụm «lives by herself».",
+            "Trong câu này dùng «lives by herself». Đại từ phản thân còn dùng để nhấn mạnh rằng chính người đó làm việc gì, không nhờ ai: I made this cake myself. Ở cách dùng này nó không phải tân ngữ, bỏ đi câu vẫn đúng; nó thường đứng cuối câu hoặc ngay sau danh từ được nhấn mạnh (the director himself). By + đại từ phản thân nghĩa là một mình, không có ai bên cạnh hoặc không ai giúp."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2TEMMRXGAKBRFM6P86B-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ2TJ1BCK0RSK84A1DP38",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "shoes by himself",
+            "shoes himself by",
+            "by shoes himself",
+            "himself shoes by"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «shoes by himself». Đại từ phản thân còn dùng để nhấn mạnh rằng chính người đó làm việc gì, không nhờ ai: I made this cake myself. Ở cách dùng này nó không phải tân ngữ, bỏ đi câu vẫn đúng; nó thường đứng cuối câu hoặc ngay sau danh từ được nhấn mạnh (the director himself). By + đại từ phản thân nghĩa là một mình, không có ai bên cạnh hoặc không ai giúp.",
+            "«himself» đứng sau «by» theo trật tự «shoes by himself».",
+            "Đặt «shoes» trước «by» trong cụm «shoes by himself».",
+            "«himself» ở cuối cụm «shoes by himself», sau «by»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2TEMMRXGAKBRFM6P86B-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ2THV7AC23SZ65ZQBVQ9",
+          "tokens": [
+            "He",
+            "travelled",
+            "Japan",
+            "to",
+            "by",
+            "himself."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to Japan by",
+            "by to Japan",
+            "to by Japan"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «to» trước «Japan» trong cụm «to Japan by». Đại từ phản thân còn dùng để nhấn mạnh rằng chính người đó làm việc gì, không nhờ ai: I made this cake myself. Ở cách dùng này nó không phải tân ngữ, bỏ đi câu vẫn đúng; nó thường đứng cuối câu hoặc ngay sau danh từ được nhấn mạnh (the director himself). By + đại từ phản thân nghĩa là một mình, không có ai bên cạnh hoặc không ai giúp."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + O + myself (nhấn mạnh) · by + myself (một mình)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2TEMMRXGAKBRFM6P86C",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đại từ phản thân còn dùng để nhấn mạnh rằng chính người đó làm việc gì, không nhờ ai: I made this cake myself. Ở cách dùng này nó không phải tân ngữ, bỏ đi câu vẫn đúng; nó thường đứng cuối câu hoặc ngay sau danh từ được nhấn mạnh (the director himself). By + đại từ phản thân nghĩa là một mình, không có ai bên cạnh hoặc không ai giúp.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + O + myself (nhấn mạnh) · by + myself (một mình)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2THV7AC23SZ65ZQBVQ8": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2TJ1BCK0RSK84A1DP38": [
+            {
+              "start": 16,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2THV7AC23SZ65ZQBVQ9": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2V1818YF6YNCNHQG6BA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2V1818YF6YNCNHQG6BA-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2V28M4N2W0P2X974HND",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "other help each",
+            "help each other",
+            "help other each",
+            "each help other"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«other» ở cuối cụm «help each other», sau «each».",
+            "Trong câu này dùng «help each other». Each other nghĩa là nhau: mỗi người làm việc đó với người kia. Đại từ phản thân thì khác: mỗi người làm việc đó với chính mình. They looked at each other là họ nhìn nhau; They looked at themselves là mỗi người tự nhìn mình (trong gương). One another cùng nghĩa với each other, nghe trang trọng hơn một chút.",
+            "«other» đứng sau «each» theo trật tự «help each other».",
+            "Đặt «help» trước «each» trong cụm «help each other»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2V1818YF6YNCNHQG6BA-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2V32HMZRN9BTH2N2J5Y",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "other email each",
+            "email other each",
+            "email each other",
+            "each email other"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«other» ở cuối cụm «email each other», sau «each».",
+            "«other» đứng sau «each» theo trật tự «email each other».",
+            "Trong câu này dùng «email each other». Each other nghĩa là nhau: mỗi người làm việc đó với người kia. Đại từ phản thân thì khác: mỗi người làm việc đó với chính mình. They looked at each other là họ nhìn nhau; They looked at themselves là mỗi người tự nhìn mình (trong gương). One another cùng nghĩa với each other, nghe trang trọng hơn một chút.",
+            "Đặt «email» trước «each» trong cụm «email each other»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2V1818YF6YNCNHQG6BA-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2V6VDXNMTH3R3TFZH4Y",
+          "tokens": [
+            "People",
+            "in",
+            "this",
+            "village",
+            "one",
+            "know",
+            "another",
+            "well."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "know one another",
+            "know another one",
+            "another know one"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «know» trước «one» trong cụm «know one another». Each other nghĩa là nhau: mỗi người làm việc đó với người kia. Đại từ phản thân thì khác: mỗi người làm việc đó với chính mình. They looked at each other là họ nhìn nhau; They looked at themselves là mỗi người tự nhìn mình (trong gương). One another cùng nghĩa với each other, nghe trang trọng hơn một chút."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (số nhiều) + V + each other / one another",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2V28M4N2W0P2X974HND",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Each other nghĩa là nhau: mỗi người làm việc đó với người kia. Đại từ phản thân thì khác: mỗi người làm việc đó với chính mình. They looked at each other là họ nhìn nhau; They looked at themselves là mỗi người tự nhìn mình (trong gương). One another cùng nghĩa với each other, nghe trang trọng hơn một chút.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (số nhiều) + V + each other / one another."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2V28M4N2W0P2X974HND": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2V32HMZRN9BTH2N2J5Y": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2V6VDXNMTH3R3TFZH4Y": [
+            {
+              "start": 23,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2RP9BKD67GYT9J30DVF",
+        "sourceKey": "mixed-01M9EYZ2RP9BKD67GYT9J30DVF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2RP9BKD67GYT9J30DVF",
+        "sourceKey": "mixed-01M9EYZ2RP9BKD67GYT9J30DVF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2S8H7DVC47MQHKWZW0E",
+        "sourceKey": "mixed-01M9EYZ2S8H7DVC47MQHKWZW0E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2S8H7DVC47MQHKWZW0E",
+        "sourceKey": "mixed-01M9EYZ2S8H7DVC47MQHKWZW0E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2ST7XCVG7AFRTJ8JASK",
+        "sourceKey": "mixed-01M9EYZ2ST7XCVG7AFRTJ8JASK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2ST7XCVG7AFRTJ8JASK",
+        "sourceKey": "mixed-01M9EYZ2ST7XCVG7AFRTJ8JASK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2TEMMRXGAKBRFM6P86B",
+        "sourceKey": "mixed-01M9EYZ2TEMMRXGAKBRFM6P86B-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2TEMMRXGAKBRFM6P86B",
+        "sourceKey": "mixed-01M9EYZ2TEMMRXGAKBRFM6P86B-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2V1818YF6YNCNHQG6BA",
+        "sourceKey": "mixed-01M9EYZ2V1818YF6YNCNHQG6BA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2V1818YF6YNCNHQG6BA",
+        "sourceKey": "mixed-01M9EYZ2V1818YF6YNCNHQG6BA-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

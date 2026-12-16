@@ -16,4 +16,18 @@ class ExamContentToolsTest {
  @Test void missingFileIsRejectedBeforeAnyDatabaseConfiguration(@TempDir Path folder) {
   assertThatThrownBy(()->ExamImportRunner.read(folder.resolve("absent.json"),new ObjectMapper())).isInstanceOf(IllegalArgumentException.class);
  }
+ @Test void study4MediaStaysWithinTheLocalExamFolder() throws Exception {
+  var mapper=new ObjectMapper();
+  var raw=ExamImportRunner.read(Path.of("content/exams/toeic-lr-collection-1-test-1/exam.json"),mapper);
+  var validator=new ExamBundleValidator(new AssessmentJson(mapper));
+  assertThat(validator.normalize(raw).path("groups").size()).isEqualTo(103);
+  int audio=0,images=0;
+  for(var group:raw.path("groups")) {
+   if(group.hasNonNull("audioUrl")) {audio++;assertThat(Files.isRegularFile(Path.of("../webapp/public"+group.path("audioUrl").asText()))).isTrue();}
+   if(group.hasNonNull("imageUrl")) {images++;assertThat(Files.isRegularFile(Path.of("../webapp/public"+group.path("imageUrl").asText()))).isTrue();}
+  }
+  assertThat(audio).isEqualTo(54);assertThat(images).isEqualTo(11);
+  ((com.fasterxml.jackson.databind.node.ObjectNode)raw.path("groups").get(0)).put("audioUrl","/exam-media/../../secret.mp3");
+  assertThatThrownBy(()->validator.normalize(raw)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
+ }
 }

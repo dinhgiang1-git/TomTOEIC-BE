@@ -1,0 +1,482 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-adjectives-ing-ed",
+  "lessonId": "01M9EYZ3PYVJB7V7N5D498A6VE",
+  "sourceSha256": "ff26050af6bb13a940b99d7fd6262ca3b6c9a4d2b24a9ce224a7ac1eba6a8175",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3PYVJB7V7N5D498A6VF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3PYVJB7V7N5D498A6VF-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3PZ5K30KARXD608PYH8",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "the tired after",
+            "after tired the",
+            "tired the after",
+            "tired after the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «tired after the», sau «after».",
+            "Đặt «tired» trước «after» trong cụm «tired after the».",
+            "«the» đứng sau «after» theo trật tự «tired after the».",
+            "Trong câu này dùng «tired after the». Nhiều tính từ chỉ cảm xúc có đuôi -ed: bored, tired, interested, excited, surprised, worried, confused, relaxed, annoyed, disappointed. Tính từ đuôi -ed cho biết một người (hoặc con vật) cảm thấy thế nào. Chủ ngữ là người mang cảm xúc đó: I am bored nghĩa là tôi thấy chán."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3PYVJB7V7N5D498A6VF-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3Q0XFR81WCXXGDXTYN6",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "excited children are",
+            "are children excited",
+            "children are excited",
+            "children excited are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«excited» ở cuối cụm «children are excited», sau «are».",
+            "Đặt «children» trước «are» trong cụm «children are excited».",
+            "Trong câu này dùng «children are excited». Nhiều tính từ chỉ cảm xúc có đuôi -ed: bored, tired, interested, excited, surprised, worried, confused, relaxed, annoyed, disappointed. Tính từ đuôi -ed cho biết một người (hoặc con vật) cảm thấy thế nào. Chủ ngữ là người mang cảm xúc đó: I am bored nghĩa là tôi thấy chán.",
+            "«excited» đứng sau «are» theo trật tự «children are excited»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3PYVJB7V7N5D498A6VF-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3Q1SV8ZYNRM6RKSSC0A",
+          "tokens": [
+            "She",
+            "surprised",
+            "was",
+            "when",
+            "she",
+            "saw",
+            "the",
+            "bill."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was surprised when",
+            "when was surprised",
+            "was when surprised"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «surprised» trong cụm «was surprised when». Nhiều tính từ chỉ cảm xúc có đuôi -ed: bored, tired, interested, excited, surprised, worried, confused, relaxed, annoyed, disappointed. Tính từ đuôi -ed cho biết một người (hoặc con vật) cảm thấy thế nào. Chủ ngữ là người mang cảm xúc đó: I am bored nghĩa là tôi thấy chán."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (người) + be / feel / get + Adj-ed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3PZ5K30KARXD608PYH8",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Nhiều tính từ chỉ cảm xúc có đuôi -ed: bored, tired, interested, excited, surprised, worried, confused, relaxed, annoyed, disappointed. Tính từ đuôi -ed cho biết một người (hoặc con vật) cảm thấy thế nào. Chủ ngữ là người mang cảm xúc đó: I am bored nghĩa là tôi thấy chán.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (người) + be / feel / get + Adj-ed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3PZ5K30KARXD608PYH8": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3Q0XFR81WCXXGDXTYN6": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3Q1SV8ZYNRM6RKSSC0A": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3QFRSA4SVW69HJ922MV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3QFRSA4SVW69HJ922MV-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ3QP4QSS20DH8DFEMGHJ",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "interesting read an",
+            "read an interesting",
+            "read interesting an",
+            "an read interesting"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«interesting» ở cuối cụm «read an interesting», sau «an».",
+            "Trong câu này dùng «read an interesting». Cùng gốc với các tính từ trên là dạng đuôi -ing: boring, tiring, interesting, exciting, surprising, worrying, confusing, relaxing, annoying, disappointing. Tính từ đuôi -ing mô tả thứ gây ra cảm xúc: một bộ phim, một công việc, một tin tức, một chuyến đi, đôi khi là một con người. The film is boring nghĩa là bộ phim làm người xem thấy chán.",
+            "«interesting» đứng sau «an» theo trật tự «read an interesting».",
+            "Đặt «read» trước «an» trong cụm «read an interesting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3QFRSA4SVW69HJ922MV-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ3QW38ANC1QEWGQCE98Y",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "is annoying an",
+            "is an annoying",
+            "annoying is an",
+            "an is annoying"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«annoying» đứng sau «an» theo trật tự «is an annoying».",
+            "Trong câu này dùng «is an annoying». Cùng gốc với các tính từ trên là dạng đuôi -ing: boring, tiring, interesting, exciting, surprising, worrying, confusing, relaxing, annoying, disappointing. Tính từ đuôi -ing mô tả thứ gây ra cảm xúc: một bộ phim, một công việc, một tin tức, một chuyến đi, đôi khi là một con người. The film is boring nghĩa là bộ phim làm người xem thấy chán.",
+            "«annoying» ở cuối cụm «is an annoying», sau «an».",
+            "Đặt «is» trước «an» trong cụm «is an annoying»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3QFRSA4SVW69HJ922MV-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ3QG3FDB660YC4NTFYDF",
+          "tokens": [
+            "It",
+            "a",
+            "was",
+            "tiring",
+            "day."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was a tiring",
+            "tiring was a",
+            "was tiring a"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «a» trong cụm «was a tiring». Cùng gốc với các tính từ trên là dạng đuôi -ing: boring, tiring, interesting, exciting, surprising, worrying, confusing, relaxing, annoying, disappointing. Tính từ đuôi -ing mô tả thứ gây ra cảm xúc: một bộ phim, một công việc, một tin tức, một chuyến đi, đôi khi là một con người. The film is boring nghĩa là bộ phim làm người xem thấy chán."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (vật, việc, người) + be + Adj-ing · a / an + Adj-ing + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3QG3FDB660YC4NTFYDE",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cùng gốc với các tính từ trên là dạng đuôi -ing: boring, tiring, interesting, exciting, surprising, worrying, confusing, relaxing, annoying, disappointing. Tính từ đuôi -ing mô tả thứ gây ra cảm xúc: một bộ phim, một công việc, một tin tức, một chuyến đi, đôi khi là một con người. The film is boring nghĩa là bộ phim làm người xem thấy chán.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (vật, việc, người) + be + Adj-ing · a / an + Adj-ing + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3QG3FDB660YC4NTFYDF": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3R0RREWN8YT6E55NQWG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3R0RREWN8YT6E55NQWG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3R1X09ZE9TPPQSTC6PG",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "is worried about",
+            "is about worried",
+            "about is worried",
+            "worried is about"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is worried about». Khi muốn nói mình có cảm xúc đó về điều gì, sau tính từ đuôi -ed cần một giới từ, và mỗi tính từ có giới từ quen dùng của nó: interested in, excited about, worried about, bored with, tired of, surprised at hoặc by, disappointed with. Sau giới từ là danh từ, đại từ hoặc động từ thêm -ing.",
+            "«about» đứng sau «worried» theo trật tự «is worried about».",
+            "«about» ở cuối cụm «is worried about», sau «worried».",
+            "Đặt «is» trước «worried» trong cụm «is worried about»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3R0RREWN8YT6E55NQWG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3R2TZYZG4ARKF8QEKAW",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "are about excited",
+            "about are excited",
+            "are excited about",
+            "excited are about"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«about» đứng sau «excited» theo trật tự «are excited about».",
+            "«about» ở cuối cụm «are excited about», sau «excited».",
+            "Trong câu này dùng «are excited about». Khi muốn nói mình có cảm xúc đó về điều gì, sau tính từ đuôi -ed cần một giới từ, và mỗi tính từ có giới từ quen dùng của nó: interested in, excited about, worried about, bored with, tired of, surprised at hoặc by, disappointed with. Sau giới từ là danh từ, đại từ hoặc động từ thêm -ing.",
+            "Đặt «are» trước «excited» trong cụm «are excited about»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3R0RREWN8YT6E55NQWG-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3R2TZYZG4ARKF8QEKAX",
+          "tokens": [
+            "He",
+            "bored",
+            "is",
+            "with",
+            "his",
+            "job."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is bored with",
+            "is with bored",
+            "with is bored"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «bored» trong cụm «is bored with». Khi muốn nói mình có cảm xúc đó về điều gì, sau tính từ đuôi -ed cần một giới từ, và mỗi tính từ có giới từ quen dùng của nó: interested in, excited about, worried about, bored with, tired of, surprised at hoặc by, disappointed with. Sau giới từ là danh từ, đại từ hoặc động từ thêm -ing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "interested in · worried / excited about · bored / disappointed with · tired of · surprised at / by + N / V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3R0RREWN8YT6E55NQWH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói mình có cảm xúc đó về điều gì, sau tính từ đuôi -ed cần một giới từ, và mỗi tính từ có giới từ quen dùng của nó: interested in, excited about, worried about, bored with, tired of, surprised at hoặc by, disappointed with. Sau giới từ là danh từ, đại từ hoặc động từ thêm -ing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc interested in · worried / excited about · bored / disappointed with · tired of · surprised at / by + N / V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3R1X09ZE9TPPQSTC6PG": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3R2TZYZG4ARKF8QEKAW": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3R2TZYZG4ARKF8QEKAX": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3RGHH32X9EEQ5HNMARG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3RGHH32X9EEQ5HNMARG-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3RJP6A47PT45V64MVE0",
+          "blankStart": 18,
+          "blankEnd": 34,
+          "options": [
+            "tired I'm always",
+            "I'm always tired",
+            "I'm tired always",
+            "always I'm tired"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«tired» ở cuối cụm «I'm always tired», sau «always».",
+            "Trong câu này dùng «I'm always tired». Để chọn đúng đuôi, hãy hỏi: từ này tả thứ gây ra cảm xúc hay tả người có cảm xúc? Thứ gây ra cảm xúc dùng -ing, người cảm thấy dùng -ed. Hai dạng thường xuất hiện thành cặp: The lesson was boring, so the students were bored (bài học chán nên học sinh thấy chán).",
+            "«tired» đứng sau «always» theo trật tự «I'm always tired».",
+            "Đặt «I'm» trước «always» trong cụm «I'm always tired»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3RGHH32X9EEQ5HNMARG-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3RKENBXJT23VWNFG5BX",
+          "blankStart": 24,
+          "blankEnd": 36,
+          "options": [
+            "and fans the",
+            "the and fans",
+            "and the fans",
+            "fans and the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«fans» đứng sau «the» theo trật tự «and the fans».",
+            "Đặt «and» trước «the» trong cụm «and the fans».",
+            "Trong câu này dùng «and the fans». Để chọn đúng đuôi, hãy hỏi: từ này tả thứ gây ra cảm xúc hay tả người có cảm xúc? Thứ gây ra cảm xúc dùng -ing, người cảm thấy dùng -ed. Hai dạng thường xuất hiện thành cặp: The lesson was boring, so the students were bored (bài học chán nên học sinh thấy chán).",
+            "«fans» ở cuối cụm «and the fans», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3RGHH32X9EEQ5HNMARG-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3RM7CF8N0MKYWBGZZ3Y",
+          "tokens": [
+            "This",
+            "lesson",
+            "is",
+            "interesting.",
+            "interested",
+            "I'm",
+            "in",
+            "it."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "I'm interested in",
+            "in I'm interested",
+            "I'm in interested"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «I'm» trước «interested» trong cụm «I'm interested in». Để chọn đúng đuôi, hãy hỏi: từ này tả thứ gây ra cảm xúc hay tả người có cảm xúc? Thứ gây ra cảm xúc dùng -ing, người cảm thấy dùng -ed. Hai dạng thường xuất hiện thành cặp: The lesson was boring, so the students were bored (bài học chán nên học sinh thấy chán)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "vật / việc + be + Adj-ing ↔ người + be + Adj-ed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3RHCH2R5NR3KEBFKDV7",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để chọn đúng đuôi, hãy hỏi: từ này tả thứ gây ra cảm xúc hay tả người có cảm xúc? Thứ gây ra cảm xúc dùng -ing, người cảm thấy dùng -ed. Hai dạng thường xuất hiện thành cặp: The lesson was boring, so the students were bored (bài học chán nên học sinh thấy chán).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc vật / việc + be + Adj-ing ↔ người + be + Adj-ed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3RJP6A47PT45V64MVE0": [
+            {
+              "start": 18,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3RKENBXJT23VWNFG5BX": [
+            {
+              "start": 24,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3RM7CF8N0MKYWBGZZ3Y": [
+            {
+              "start": 28,
+              "end": 45,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3PYVJB7V7N5D498A6VF",
+        "sourceKey": "mixed-01M9EYZ3PYVJB7V7N5D498A6VF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3PYVJB7V7N5D498A6VF",
+        "sourceKey": "mixed-01M9EYZ3PYVJB7V7N5D498A6VF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3QFRSA4SVW69HJ922MV",
+        "sourceKey": "mixed-01M9EYZ3QFRSA4SVW69HJ922MV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3QFRSA4SVW69HJ922MV",
+        "sourceKey": "mixed-01M9EYZ3QFRSA4SVW69HJ922MV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3R0RREWN8YT6E55NQWG",
+        "sourceKey": "mixed-01M9EYZ3R0RREWN8YT6E55NQWG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3R0RREWN8YT6E55NQWG",
+        "sourceKey": "mixed-01M9EYZ3R0RREWN8YT6E55NQWG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3RGHH32X9EEQ5HNMARG",
+        "sourceKey": "mixed-01M9EYZ3RGHH32X9EEQ5HNMARG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3RGHH32X9EEQ5HNMARG",
+        "sourceKey": "mixed-01M9EYZ3RGHH32X9EEQ5HNMARG-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

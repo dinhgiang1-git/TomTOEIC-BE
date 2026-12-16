@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-too-enough",
+  "lessonId": "01M9EYZ3HE1HDJV1SA943YAPDK",
+  "sourceSha256": "6fc935e36bfeb9748baa0514c0c3760d83201f5ea9d381ea782b5b0107e978f4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3HFQ1XGQTPHGTDYC4S2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3HFQ1XGQTPHGTDYC4S2-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3HG7PFVNN0W4ZGX9Y2Q",
+          "blankStart": 10,
+          "blankEnd": 23,
+          "options": [
+            "are too small",
+            "too are small",
+            "small are too",
+            "are small too"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are too small». Too đứng trước tính từ hoặc trạng từ để nói một điều vượt quá mức mong muốn hay mức chấp nhận được, vì thế gây ra vấn đề: This coffee is too hot (nóng quá, chưa uống được). Too luôn mang ý không hài lòng hoặc không thể làm được việc gì đó.",
+            "Đặt «are» trước «too» trong cụm «are too small».",
+            "«small» ở cuối cụm «are too small», sau «too».",
+            "«small» đứng sau «too» theo trật tự «are too small»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3HFQ1XGQTPHGTDYC4S2-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ3HM90SP893ZSP8MAWRW",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "too is heavy",
+            "heavy is too",
+            "is heavy too",
+            "is too heavy"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «too» trong cụm «is too heavy».",
+            "«heavy» ở cuối cụm «is too heavy», sau «too».",
+            "«heavy» đứng sau «too» theo trật tự «is too heavy».",
+            "Trong câu này dùng «is too heavy». Too đứng trước tính từ hoặc trạng từ để nói một điều vượt quá mức mong muốn hay mức chấp nhận được, vì thế gây ra vấn đề: This coffee is too hot (nóng quá, chưa uống được). Too luôn mang ý không hài lòng hoặc không thể làm được việc gì đó."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3HFQ1XGQTPHGTDYC4S2-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ3HN1CWTEFGA8069788Y",
+          "tokens": [
+            "We",
+            "too",
+            "arrived",
+            "late",
+            "and",
+            "missed",
+            "the",
+            "film."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "late arrived too",
+            "arrived too late",
+            "arrived late too"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «arrived» trước «too» trong cụm «arrived too late». Too đứng trước tính từ hoặc trạng từ để nói một điều vượt quá mức mong muốn hay mức chấp nhận được, vì thế gây ra vấn đề: This coffee is too hot (nóng quá, chưa uống được). Too luôn mang ý không hài lòng hoặc không thể làm được việc gì đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "too + Adj / Adv",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3HFQ1XGQTPHGTDYC4S3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Too đứng trước tính từ hoặc trạng từ để nói một điều vượt quá mức mong muốn hay mức chấp nhận được, vì thế gây ra vấn đề: This coffee is too hot (nóng quá, chưa uống được). Too luôn mang ý không hài lòng hoặc không thể làm được việc gì đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc too + Adj / Adv."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3HG7PFVNN0W4ZGX9Y2Q": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3HYFB4DCM0XG13QYH47",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3HYFB4DCM0XG13QYH47-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3HZVXVBD6DJP6P4GW2J",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "big enough for",
+            "big for enough",
+            "for big enough",
+            "enough big for"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «big enough for». Enough nghĩa là đủ, tới mức cần thiết. Khi đi với tính từ hoặc trạng từ, enough đứng sau từ đó: The room is big enough (phòng đủ rộng). Dạng phủ định not … enough nói chưa đạt mức cần: The room isn't big enough (phòng chưa đủ rộng).",
+            "«for» đứng sau «enough» theo trật tự «big enough for».",
+            "«for» ở cuối cụm «big enough for», sau «enough».",
+            "Đặt «big» trước «enough» trong cụm «big enough for»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3HYFB4DCM0XG13QYH47-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3J1ZTP15A57W2DH6WBD",
+          "blankStart": 10,
+          "blankEnd": 23,
+          "options": [
+            "old enough to",
+            "to old enough",
+            "old to enough",
+            "enough old to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «old enough to». Enough nghĩa là đủ, tới mức cần thiết. Khi đi với tính từ hoặc trạng từ, enough đứng sau từ đó: The room is big enough (phòng đủ rộng). Dạng phủ định not … enough nói chưa đạt mức cần: The room isn't big enough (phòng chưa đủ rộng).",
+            "«to» ở cuối cụm «old enough to», sau «enough».",
+            "«to» đứng sau «enough» theo trật tự «old enough to».",
+            "Đặt «old» trước «enough» trong cụm «old enough to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3HYFB4DCM0XG13QYH47-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ3J30HS6DK05Y5EXSBSA",
+          "tokens": [
+            "This",
+            "table",
+            "isn't",
+            "enough",
+            "big",
+            "for",
+            "eight",
+            "people."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "big for enough",
+            "big enough for",
+            "for big enough"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «big» trước «enough» trong cụm «big enough for». Enough nghĩa là đủ, tới mức cần thiết. Khi đi với tính từ hoặc trạng từ, enough đứng sau từ đó: The room is big enough (phòng đủ rộng). Dạng phủ định not … enough nói chưa đạt mức cần: The room isn't big enough (phòng chưa đủ rộng)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj / Adv + enough · not + Adj / Adv + enough",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3HZVXVBD6DJP6P4GW2J",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Enough nghĩa là đủ, tới mức cần thiết. Khi đi với tính từ hoặc trạng từ, enough đứng sau từ đó: The room is big enough (phòng đủ rộng). Dạng phủ định not … enough nói chưa đạt mức cần: The room isn't big enough (phòng chưa đủ rộng).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj / Adv + enough · not + Adj / Adv + enough."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3HZVXVBD6DJP6P4GW2J": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3J1ZTP15A57W2DH6WBD": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3JFCD0FWJVKHHYKNNHG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3JFCD0FWJVKHHYKNNHG-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3JG2XVE2PZVPQN2FH1V",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "have enough time",
+            "time have enough",
+            "have time enough",
+            "enough have time"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «have enough time». Khi đi với danh từ, enough đứng trước danh từ: enough money, enough chairs. Dùng được với cả danh từ đếm được số nhiều lẫn danh từ không đếm được. Not enough + danh từ nghĩa là thiếu, ít hơn mức cần: We don't have enough time.",
+            "«time» ở cuối cụm «have enough time», sau «enough».",
+            "«time» đứng sau «enough» theo trật tự «have enough time».",
+            "Đặt «have» trước «enough» trong cụm «have enough time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3JFCD0FWJVKHHYKNNHG-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3JHWWAVMVQ88BRK6RFN",
+          "blankStart": 6,
+          "blankEnd": 26,
+          "options": [
+            "aren't chairs enough",
+            "aren't enough chairs",
+            "chairs aren't enough",
+            "enough aren't chairs"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«chairs» đứng sau «enough» theo trật tự «aren't enough chairs».",
+            "Trong câu này dùng «aren't enough chairs». Khi đi với danh từ, enough đứng trước danh từ: enough money, enough chairs. Dùng được với cả danh từ đếm được số nhiều lẫn danh từ không đếm được. Not enough + danh từ nghĩa là thiếu, ít hơn mức cần: We don't have enough time.",
+            "«chairs» ở cuối cụm «aren't enough chairs», sau «enough».",
+            "Đặt «aren't» trước «enough» trong cụm «aren't enough chairs»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3JFCD0FWJVKHHYKNNHG-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3JHWWAVMVQ88BRK6RFP",
+          "tokens": [
+            "Do",
+            "you",
+            "enough",
+            "have",
+            "money",
+            "for",
+            "the",
+            "taxi?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "money have enough",
+            "have money enough",
+            "have enough money"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «have» trước «enough» trong cụm «have enough money». Khi đi với danh từ, enough đứng trước danh từ: enough money, enough chairs. Dùng được với cả danh từ đếm được số nhiều lẫn danh từ không đếm được. Not enough + danh từ nghĩa là thiếu, ít hơn mức cần: We don't have enough time."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "enough + N · not enough + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3JG2XVE2PZVPQN2FH1V",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đi với danh từ, enough đứng trước danh từ: enough money, enough chairs. Dùng được với cả danh từ đếm được số nhiều lẫn danh từ không đếm được. Not enough + danh từ nghĩa là thiếu, ít hơn mức cần: We don't have enough time.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc enough + N · not enough + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3JG2XVE2PZVPQN2FH1V": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3JHWWAVMVQ88BRK6RFN": [
+            {
+              "start": 6,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3JHWWAVMVQ88BRK6RFP": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3JZ6H68RV829AZ7HZBT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3JZ6H68RV829AZ7HZBT-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3K1VAGS0WB72SY2CTFZ",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "old enough to",
+            "old to enough",
+            "to old enough",
+            "enough old to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «old enough to». Sau too + tính từ và tính từ + enough, ta thêm to + động từ nguyên thể để nói việc không làm được hoặc làm được. Too … to V mang nghĩa phủ định: He is too tired to drive (mệt quá nên không lái xe được). Enough … to V mang nghĩa đủ điều kiện: She is old enough to drive (đủ tuổi để lái xe).",
+            "«to» đứng sau «enough» theo trật tự «old enough to».",
+            "«to» ở cuối cụm «old enough to», sau «enough».",
+            "Đặt «old» trước «enough» trong cụm «old enough to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3JZ6H68RV829AZ7HZBT-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3K2CPBFSW6V6SCJRFZE",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "strong to enough",
+            "strong enough to",
+            "enough strong to",
+            "to strong enough"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «enough» theo trật tự «strong enough to».",
+            "Trong câu này dùng «strong enough to». Sau too + tính từ và tính từ + enough, ta thêm to + động từ nguyên thể để nói việc không làm được hoặc làm được. Too … to V mang nghĩa phủ định: He is too tired to drive (mệt quá nên không lái xe được). Enough … to V mang nghĩa đủ điều kiện: She is old enough to drive (đủ tuổi để lái xe).",
+            "Đặt «strong» trước «enough» trong cụm «strong enough to».",
+            "«to» ở cuối cụm «strong enough to», sau «enough»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3JZ6H68RV829AZ7HZBT-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3K3VJT5NAVV9GQS03BM",
+          "tokens": [
+            "The",
+            "weather",
+            "is",
+            "enough",
+            "warm",
+            "to",
+            "eat",
+            "outside."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "warm to enough",
+            "warm enough to",
+            "to warm enough"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «warm» trước «enough» trong cụm «warm enough to». Sau too + tính từ và tính từ + enough, ta thêm to + động từ nguyên thể để nói việc không làm được hoặc làm được. Too … to V mang nghĩa phủ định: He is too tired to drive (mệt quá nên không lái xe được). Enough … to V mang nghĩa đủ điều kiện: She is old enough to drive (đủ tuổi để lái xe)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "too + Adj + (for + người) + to V · (not) + Adj + enough + (for + người) + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3K06C1GV2EWQKKSY4EP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau too + tính từ và tính từ + enough, ta thêm to + động từ nguyên thể để nói việc không làm được hoặc làm được. Too … to V mang nghĩa phủ định: He is too tired to drive (mệt quá nên không lái xe được). Enough … to V mang nghĩa đủ điều kiện: She is old enough to drive (đủ tuổi để lái xe).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc too + Adj + (for + người) + to V · (not) + Adj + enough + (for + người) + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3K1VAGS0WB72SY2CTFZ": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3K2CPBFSW6V6SCJRFZE": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3K3VJT5NAVV9GQS03BM": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3KGPVDTC6CXNHW9THHX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3KGPVDTC6CXNHW9THHX-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3KMYRXTXT91ZR3KGA5B",
+          "blankStart": 11,
+          "blankEnd": 27,
+          "options": [
+            "too is expensive",
+            "expensive is too",
+            "is too expensive",
+            "is expensive too"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «too» trong cụm «is too expensive».",
+            "«expensive» ở cuối cụm «is too expensive», sau «too».",
+            "Trong câu này dùng «is too expensive». Very và too đều làm tính từ mạnh lên nhưng nghĩa khác nhau. Very chỉ nói mức độ cao, có thể tốt hoặc xấu, và sự việc vẫn ổn: The bag is very heavy, but I can carry it. Too nói mức độ vượt quá giới hạn, khiến không làm được hoặc không chấp nhận được: The bag is too heavy. I can't carry it.",
+            "«expensive» đứng sau «too» theo trật tự «is too expensive»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3KGPVDTC6CXNHW9THHX-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ3KQ0S4WSXGWA6G30D86",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "busy is very",
+            "is busy very",
+            "is very busy",
+            "very is busy"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«busy» ở cuối cụm «is very busy», sau «very».",
+            "«busy» đứng sau «very» theo trật tự «is very busy».",
+            "Trong câu này dùng «is very busy». Very và too đều làm tính từ mạnh lên nhưng nghĩa khác nhau. Very chỉ nói mức độ cao, có thể tốt hoặc xấu, và sự việc vẫn ổn: The bag is very heavy, but I can carry it. Too nói mức độ vượt quá giới hạn, khiến không làm được hoặc không chấp nhận được: The bag is too heavy. I can't carry it.",
+            "Đặt «is» trước «very» trong cụm «is very busy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3KGPVDTC6CXNHW9THHX-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ3KS93SWW9XBEBN1A8N5",
+          "tokens": [
+            "He",
+            "too",
+            "is",
+            "tall",
+            "for",
+            "this",
+            "bed."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "tall is too",
+            "is too tall",
+            "is tall too"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «too» trong cụm «is too tall». Very và too đều làm tính từ mạnh lên nhưng nghĩa khác nhau. Very chỉ nói mức độ cao, có thể tốt hoặc xấu, và sự việc vẫn ổn: The bag is very heavy, but I can carry it. Too nói mức độ vượt quá giới hạn, khiến không làm được hoặc không chấp nhận được: The bag is too heavy. I can't carry it."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "very + Adj (mức cao) ↔ too + Adj (quá mức, có vấn đề)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3KGPVDTC6CXNHW9THHY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Very và too đều làm tính từ mạnh lên nhưng nghĩa khác nhau. Very chỉ nói mức độ cao, có thể tốt hoặc xấu, và sự việc vẫn ổn: The bag is very heavy, but I can carry it. Too nói mức độ vượt quá giới hạn, khiến không làm được hoặc không chấp nhận được: The bag is too heavy. I can't carry it.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc very + Adj (mức cao) ↔ too + Adj (quá mức, có vấn đề)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3KMYRXTXT91ZR3KGA5B": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3HFQ1XGQTPHGTDYC4S2",
+        "sourceKey": "mixed-01M9EYZ3HFQ1XGQTPHGTDYC4S2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3HFQ1XGQTPHGTDYC4S2",
+        "sourceKey": "mixed-01M9EYZ3HFQ1XGQTPHGTDYC4S2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3HYFB4DCM0XG13QYH47",
+        "sourceKey": "mixed-01M9EYZ3HYFB4DCM0XG13QYH47-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3HYFB4DCM0XG13QYH47",
+        "sourceKey": "mixed-01M9EYZ3HYFB4DCM0XG13QYH47-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3JFCD0FWJVKHHYKNNHG",
+        "sourceKey": "mixed-01M9EYZ3JFCD0FWJVKHHYKNNHG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3JFCD0FWJVKHHYKNNHG",
+        "sourceKey": "mixed-01M9EYZ3JFCD0FWJVKHHYKNNHG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3JZ6H68RV829AZ7HZBT",
+        "sourceKey": "mixed-01M9EYZ3JZ6H68RV829AZ7HZBT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3JZ6H68RV829AZ7HZBT",
+        "sourceKey": "mixed-01M9EYZ3JZ6H68RV829AZ7HZBT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3KGPVDTC6CXNHW9THHX",
+        "sourceKey": "mixed-01M9EYZ3KGPVDTC6CXNHW9THHX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3KGPVDTC6CXNHW9THHX",
+        "sourceKey": "mixed-01M9EYZ3KGPVDTC6CXNHW9THHX-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

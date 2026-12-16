@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-prepositions-movement",
+  "lessonId": "01M9EYZ13KKNAS9ADMHV8XS7NY",
+  "sourceSha256": "36b2935ba6591c7d354f518ae3cb72ce27bda47e85faa0a6a932dfb86b0ff7fc",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ13MQ6X26AJS3355RBPV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ13MQ6X26AJS3355RBPV-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ13MQ6X26AJS3355RBPW",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "to drive work",
+            "drive work to",
+            "work drive to",
+            "drive to work"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «drive» trước «to» trong cụm «drive to work».",
+            "«work» đứng sau «to» theo trật tự «drive to work».",
+            "«work» ở cuối cụm «drive to work», sau «to».",
+            "Trong câu này dùng «drive to work». To đứng trước nơi đến và cho biết điểm cuối của chuyến đi: go to work, fly to Tokyo, walk to the station. Towards nghĩa là về phía một nơi hay một người; nó chỉ nói hướng di chuyển, không cho biết đã tới nơi hay chưa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ13MQ6X26AJS3355RBPV-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ13NST5ETZC2ZV2XQ0Z3",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "Da travelled to",
+            "travelled Da to",
+            "to travelled Da",
+            "travelled to Da"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«Da» ở cuối cụm «travelled to Da», sau «to».",
+            "«Da» đứng sau «to» theo trật tự «travelled to Da».",
+            "Đặt «travelled» trước «to» trong cụm «travelled to Da».",
+            "Trong câu này dùng «travelled to Da». To đứng trước nơi đến và cho biết điểm cuối của chuyến đi: go to work, fly to Tokyo, walk to the station. Towards nghĩa là về phía một nơi hay một người; nó chỉ nói hướng di chuyển, không cho biết đã tới nơi hay chưa."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ13MQ6X26AJS3355RBPV-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ13NST5ETZC2ZV2XQ0Z4",
+          "tokens": [
+            "She",
+            "to",
+            "walked",
+            "the",
+            "bus",
+            "stop."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "walked to the",
+            "walked the to",
+            "the walked to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «walked» trước «to» trong cụm «walked to the». To đứng trước nơi đến và cho biết điểm cuối của chuyến đi: go to work, fly to Tokyo, walk to the station. Towards nghĩa là về phía một nơi hay một người; nó chỉ nói hướng di chuyển, không cho biết đã tới nơi hay chưa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + to + nơi đến · V + towards + nơi / người",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ13MQ6X26AJS3355RBPW",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "To đứng trước nơi đến và cho biết điểm cuối của chuyến đi: go to work, fly to Tokyo, walk to the station. Towards nghĩa là về phía một nơi hay một người; nó chỉ nói hướng di chuyển, không cho biết đã tới nơi hay chưa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + to + nơi đến · V + towards + nơi / người."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ13MQ6X26AJS3355RBPW": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ13NST5ETZC2ZV2XQ0Z3": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ13NST5ETZC2ZV2XQ0Z4": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1474TE5BR4MY2XRWMQT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1474TE5BR4MY2XRWMQT-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ149VHB8G93A2PDG44RS",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "go home at",
+            "go at home",
+            "at go home",
+            "home go at"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «go home at». Một số từ chỉ nơi đến không đi với to. Home đứng một mình đã mang nghĩa \"về nhà\": go home, come home, get home. Here, there, abroad, upstairs, downstairs cũng vậy: come here, go abroad. Arrive (đến nơi) không dùng to mà dùng at với một điểm hay toà nhà, và in với thành phố, đất nước.",
+            "«at» đứng sau «home» theo trật tự «go home at».",
+            "«at» ở cuối cụm «go home at», sau «home».",
+            "Đặt «go» trước «home» trong cụm «go home at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1474TE5BR4MY2XRWMQT-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ14BV4XWJ10SWQE43DDB",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "you home get",
+            "get you home",
+            "home you get",
+            "you get home"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«home» đứng sau «get» theo trật tự «you get home».",
+            "Đặt «you» trước «get» trong cụm «you get home».",
+            "«home» ở cuối cụm «you get home», sau «get».",
+            "Trong câu này dùng «you get home». Một số từ chỉ nơi đến không đi với to. Home đứng một mình đã mang nghĩa \"về nhà\": go home, come home, get home. Here, there, abroad, upstairs, downstairs cũng vậy: come here, go abroad. Arrive (đến nơi) không dùng to mà dùng at với một điểm hay toà nhà, và in với thành phố, đất nước."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1474TE5BR4MY2XRWMQT-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ14MYFM40KQZF5EV3A34",
+          "tokens": [
+            "When",
+            "did",
+            "arrive",
+            "you",
+            "in",
+            "Vietnam?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "you arrive in",
+            "you in arrive",
+            "in you arrive"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «arrive» trong cụm «you arrive in». Một số từ chỉ nơi đến không đi với to. Home đứng một mình đã mang nghĩa \"về nhà\": go home, come home, get home. Here, there, abroad, upstairs, downstairs cũng vậy: come here, go abroad. Arrive (đến nơi) không dùng to mà dùng at với một điểm hay toà nhà, và in với thành phố, đất nước."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "go / come / get home · arrive at + điểm · arrive in + thành phố",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ149VHB8G93A2PDG44RS",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số từ chỉ nơi đến không đi với to. Home đứng một mình đã mang nghĩa \"về nhà\": go home, come home, get home. Here, there, abroad, upstairs, downstairs cũng vậy: come here, go abroad. Arrive (đến nơi) không dùng to mà dùng at với một điểm hay toà nhà, và in với thành phố, đất nước.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc go / come / get home · arrive at + điểm · arrive in + thành phố."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ149VHB8G93A2PDG44RS": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ14BV4XWJ10SWQE43DDB": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ14T81DW4R4WFW0A12ZH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ14T81DW4R4WFW0A12ZH-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ14W5WXZNYKS99CQFND5",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "of laptop out",
+            "out laptop of",
+            "laptop out of",
+            "laptop of out"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«of» ở cuối cụm «laptop out of», sau «out».",
+            "Đặt «laptop» trước «out» trong cụm «laptop out of».",
+            "Trong câu này dùng «laptop out of». Bốn giới từ này cho biết hướng di chuyển. Into: từ ngoài vào trong (walk into the room). Out of: từ trong ra ngoài (get out of the taxi). Up: đi lên (go up the stairs). Down: đi xuống (walk down the hill). Chúng đứng sau động từ chỉ di chuyển và trước danh từ chỉ nơi chốn.",
+            "«of» đứng sau «out» theo trật tự «laptop out of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ14T81DW4R4WFW0A12ZH-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ150Z0N2X4SMAWCWXEYG",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "got out of",
+            "of got out",
+            "got of out",
+            "out got of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «got out of». Bốn giới từ này cho biết hướng di chuyển. Into: từ ngoài vào trong (walk into the room). Out of: từ trong ra ngoài (get out of the taxi). Up: đi lên (go up the stairs). Down: đi xuống (walk down the hill). Chúng đứng sau động từ chỉ di chuyển và trước danh từ chỉ nơi chốn.",
+            "«of» ở cuối cụm «got out of», sau «out».",
+            "«of» đứng sau «out» theo trật tự «got out of».",
+            "Đặt «got» trước «out» trong cụm «got out of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ14T81DW4R4WFW0A12ZH-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ1528VR1T18EAAY81N0F",
+          "tokens": [
+            "Mai",
+            "out",
+            "got",
+            "of",
+            "bed",
+            "at",
+            "seven."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "got of out",
+            "got out of",
+            "of got out"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «got» trước «out» trong cụm «got out of». Bốn giới từ này cho biết hướng di chuyển. Into: từ ngoài vào trong (walk into the room). Out of: từ trong ra ngoài (get out of the taxi). Up: đi lên (go up the stairs). Down: đi xuống (walk down the hill). Chúng đứng sau động từ chỉ di chuyển và trước danh từ chỉ nơi chốn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "into / out of / up / down + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ14VCR1CP8GB52GRQEAY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bốn giới từ này cho biết hướng di chuyển. Into: từ ngoài vào trong (walk into the room). Out of: từ trong ra ngoài (get out of the taxi). Up: đi lên (go up the stairs). Down: đi xuống (walk down the hill). Chúng đứng sau động từ chỉ di chuyển và trước danh từ chỉ nơi chốn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc into / out of / up / down + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ14W5WXZNYKS99CQFND5": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ15EVJ081K8NGTS3NTVY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ15EVJ081K8NGTS3NTVY-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ15FVNBFESCME3HAFTCT",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "walked the across",
+            "walked across the",
+            "the walked across",
+            "across walked the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «across» theo trật tự «walked across the».",
+            "Trong câu này dùng «walked across the». Năm giới từ này đều nói việc đi qua một chỗ, mỗi từ một cách. Across: từ bên này sang bên kia trên một bề mặt như đường, sông. Through: đi vào rồi ra ở đầu kia của nơi có vật bao quanh như đường hầm, rừng, cửa. Over: qua phía trên một vật. Along: dọc theo đường, bờ sông. Past: ngang qua bên cạnh mà không dừng lại.",
+            "«the» ở cuối cụm «walked across the», sau «across».",
+            "Đặt «walked» trước «across» trong cụm «walked across the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ15EVJ081K8NGTS3NTVY-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ15FVNBFESCME3HAFTCV",
+          "blankStart": 9,
+          "blankEnd": 23,
+          "options": [
+            "goes through a",
+            "through goes a",
+            "goes a through",
+            "a goes through"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «goes through a». Năm giới từ này đều nói việc đi qua một chỗ, mỗi từ một cách. Across: từ bên này sang bên kia trên một bề mặt như đường, sông. Through: đi vào rồi ra ở đầu kia của nơi có vật bao quanh như đường hầm, rừng, cửa. Over: qua phía trên một vật. Along: dọc theo đường, bờ sông. Past: ngang qua bên cạnh mà không dừng lại.",
+            "Đặt «goes» trước «through» trong cụm «goes through a».",
+            "«a» đứng sau «through» theo trật tự «goes through a».",
+            "«a» ở cuối cụm «goes through a», sau «through»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ15EVJ081K8NGTS3NTVY-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ15FVNBFESCME3HAFTCW",
+          "tokens": [
+            "The",
+            "plane",
+            "over",
+            "flew",
+            "the",
+            "mountains."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "flew over the",
+            "the flew over",
+            "flew the over"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «flew» trước «over» trong cụm «flew over the». Năm giới từ này đều nói việc đi qua một chỗ, mỗi từ một cách. Across: từ bên này sang bên kia trên một bề mặt như đường, sông. Through: đi vào rồi ra ở đầu kia của nơi có vật bao quanh như đường hầm, rừng, cửa. Over: qua phía trên một vật. Along: dọc theo đường, bờ sông. Past: ngang qua bên cạnh mà không dừng lại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "across / through / over / along / past + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ15FVNBFESCME3HAFTCT",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Năm giới từ này đều nói việc đi qua một chỗ, mỗi từ một cách. Across: từ bên này sang bên kia trên một bề mặt như đường, sông. Through: đi vào rồi ra ở đầu kia của nơi có vật bao quanh như đường hầm, rừng, cửa. Over: qua phía trên một vật. Along: dọc theo đường, bờ sông. Past: ngang qua bên cạnh mà không dừng lại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc across / through / over / along / past + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ15FVNBFESCME3HAFTCT": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ15FVNBFESCME3HAFTCV": [
+            {
+              "start": 9,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ15FVNBFESCME3HAFTCW": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ160E7C316RYNS0VKGVJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ160E7C316RYNS0VKGVJ-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ162TC2YGBVWV98JYJBM",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "are the in",
+            "the are in",
+            "are in the",
+            "in are the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «in» theo trật tự «are in the».",
+            "«the» ở cuối cụm «are in the», sau «in».",
+            "Trong câu này dùng «are in the». In nói về vị trí: người hay vật đang ở bên trong một nơi, nên sau am, is, are, was, were dùng in. Into nói về chuyển động từ ngoài vào trong, nên đi với các động từ chỉ di chuyển như walk, run, drive, go, come.",
+            "Đặt «are» trước «in» trong cụm «are in the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ160E7C316RYNS0VKGVJ-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ162TC2YGBVWV98JYJBN",
+          "blankStart": 12,
+          "blankEnd": 30,
+          "options": [
+            "documents into the",
+            "into documents the",
+            "the documents into",
+            "documents the into"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «documents into the». In nói về vị trí: người hay vật đang ở bên trong một nơi, nên sau am, is, are, was, were dùng in. Into nói về chuyển động từ ngoài vào trong, nên đi với các động từ chỉ di chuyển như walk, run, drive, go, come.",
+            "Đặt «documents» trước «into» trong cụm «documents into the».",
+            "«the» ở cuối cụm «documents into the», sau «into».",
+            "«the» đứng sau «into» theo trật tự «documents into the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ160E7C316RYNS0VKGVJ-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1630TS3Z8A417GZJY9E",
+          "tokens": [
+            "We",
+            "had",
+            "in",
+            "lunch",
+            "the",
+            "hotel",
+            "restaurant."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "lunch in the",
+            "lunch the in",
+            "the lunch in"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «lunch» trước «in» trong cụm «lunch in the». In nói về vị trí: người hay vật đang ở bên trong một nơi, nên sau am, is, are, was, were dùng in. Into nói về chuyển động từ ngoài vào trong, nên đi với các động từ chỉ di chuyển như walk, run, drive, go, come."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + in + N (vị trí) ↔ V di chuyển + into + N (đi vào)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ162TC2YGBVWV98JYJBM",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "In nói về vị trí: người hay vật đang ở bên trong một nơi, nên sau am, is, are, was, were dùng in. Into nói về chuyển động từ ngoài vào trong, nên đi với các động từ chỉ di chuyển như walk, run, drive, go, come.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + in + N (vị trí) ↔ V di chuyển + into + N (đi vào)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ162TC2YGBVWV98JYJBM": [
+            {
+              "start": 14,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ162TC2YGBVWV98JYJBN": [
+            {
+              "start": 12,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1630TS3Z8A417GZJY9E": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ13MQ6X26AJS3355RBPV",
+        "sourceKey": "mixed-01M9EYZ13MQ6X26AJS3355RBPV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ13MQ6X26AJS3355RBPV",
+        "sourceKey": "mixed-01M9EYZ13MQ6X26AJS3355RBPV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1474TE5BR4MY2XRWMQT",
+        "sourceKey": "mixed-01M9EYZ1474TE5BR4MY2XRWMQT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1474TE5BR4MY2XRWMQT",
+        "sourceKey": "mixed-01M9EYZ1474TE5BR4MY2XRWMQT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ14T81DW4R4WFW0A12ZH",
+        "sourceKey": "mixed-01M9EYZ14T81DW4R4WFW0A12ZH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ14T81DW4R4WFW0A12ZH",
+        "sourceKey": "mixed-01M9EYZ14T81DW4R4WFW0A12ZH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ15EVJ081K8NGTS3NTVY",
+        "sourceKey": "mixed-01M9EYZ15EVJ081K8NGTS3NTVY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ15EVJ081K8NGTS3NTVY",
+        "sourceKey": "mixed-01M9EYZ15EVJ081K8NGTS3NTVY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ160E7C316RYNS0VKGVJ",
+        "sourceKey": "mixed-01M9EYZ160E7C316RYNS0VKGVJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ160E7C316RYNS0VKGVJ",
+        "sourceKey": "mixed-01M9EYZ160E7C316RYNS0VKGVJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

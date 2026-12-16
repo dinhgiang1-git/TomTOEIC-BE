@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-passive-will-modals",
+  "lessonId": "01M9M3J6WNBJ168P3JM63BPFR0",
+  "sourceSha256": "7ef5950c49f61c2378a375971705f669241df3e7a0951204a713e944ba256e91",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6WNBJ168P3JM63BPFR1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6WNBJ168P3JM63BPFR1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6WNBJ168P3JM63BPFR2",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "be order will",
+            "order will be",
+            "order be will",
+            "will order be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» ở cuối cụm «order will be», sau «will».",
+            "Trong câu này dùng «order will be». Dùng khi nói một việc sẽ xảy ra với chủ ngữ trong tương lai, mà người làm không rõ hoặc không quan trọng. Cách lập: will + be + V3 (quá khứ phân từ như sent, held, fixed). Sau will động từ luôn ở dạng nguyên thể, nên luôn là be, dù chủ ngữ số ít hay số nhiều: Your order will be delivered on Friday.",
+            "«be» đứng sau «will» theo trật tự «order will be».",
+            "Đặt «order» trước «will» trong cụm «order will be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6WNBJ168P3JM63BPFR1-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6WNBJ168P3JM63BPFR3",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "will meeting be",
+            "be meeting will",
+            "meeting be will",
+            "meeting will be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «meeting» trước «will» trong cụm «meeting will be».",
+            "«be» ở cuối cụm «meeting will be», sau «will».",
+            "«be» đứng sau «will» theo trật tự «meeting will be».",
+            "Trong câu này dùng «meeting will be». Dùng khi nói một việc sẽ xảy ra với chủ ngữ trong tương lai, mà người làm không rõ hoặc không quan trọng. Cách lập: will + be + V3 (quá khứ phân từ như sent, held, fixed). Sau will động từ luôn ở dạng nguyên thể, nên luôn là be, dù chủ ngữ số ít hay số nhiều: Your order will be delivered on Friday."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6WNBJ168P3JM63BPFR1-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6WNBJ168P3JM63BPFR4",
+          "tokens": [
+            "All",
+            "new",
+            "will",
+            "staff",
+            "be",
+            "trained",
+            "next",
+            "week."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "staff be will",
+            "staff will be",
+            "be staff will"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «staff» trước «will» trong cụm «staff will be». Dùng khi nói một việc sẽ xảy ra với chủ ngữ trong tương lai, mà người làm không rõ hoặc không quan trọng. Cách lập: will + be + V3 (quá khứ phân từ như sent, held, fixed). Sau will động từ luôn ở dạng nguyên thể, nên luôn là be, dù chủ ngữ số ít hay số nhiều: Your order will be delivered on Friday."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will be + V3 (+ by O) · S + 'll be + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6WNBJ168P3JM63BPFR2",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi nói một việc sẽ xảy ra với chủ ngữ trong tương lai, mà người làm không rõ hoặc không quan trọng. Cách lập: will + be + V3 (quá khứ phân từ như sent, held, fixed). Sau will động từ luôn ở dạng nguyên thể, nên luôn là be, dù chủ ngữ số ít hay số nhiều: Your order will be delivered on Friday.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will be + V3 (+ by O) · S + 'll be + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6WNBJ168P3JM63BPFR2": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6WNBJ168P3JM63BPFR3": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6WNBJ168P3JM63BPFR4": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6X3PPFZNY5Q0M9KRS10",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6X3PPFZNY5Q0M9KRS10-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6X3PPFZNY5Q0M9KRS11",
+          "blankStart": 18,
+          "blankEnd": 29,
+          "options": [
+            "is going to",
+            "going is to",
+            "to is going",
+            "is to going"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is going to». Dùng khi nói một việc đã lên kế hoạch, hoặc thấy rõ là sắp xảy ra với chủ ngữ. Câu có hai chữ be: chữ đầu là am, is hoặc are, chia theo chủ ngữ; chữ sau to luôn là be, rồi đến V3. Ví dụ: The staff canteen is going to be closed for a week.",
+            "Đặt «is» trước «going» trong cụm «is going to».",
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «is going to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6X3PPFZNY5Q0M9KRS10-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6X4A6BRA7QWWTQHW5M5",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "is going to",
+            "to is going",
+            "going is to",
+            "is to going"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is going to». Dùng khi nói một việc đã lên kế hoạch, hoặc thấy rõ là sắp xảy ra với chủ ngữ. Câu có hai chữ be: chữ đầu là am, is hoặc are, chia theo chủ ngữ; chữ sau to luôn là be, rồi đến V3. Ví dụ: The staff canteen is going to be closed for a week.",
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "Đặt «is» trước «going» trong cụm «is going to».",
+            "«to» đứng sau «going» theo trật tự «is going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6X3PPFZNY5Q0M9KRS10-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6X4A6BRA7QWWTQHW5M6",
+          "tokens": [
+            "I'm",
+            "to",
+            "going",
+            "be",
+            "interviewed",
+            "by",
+            "the",
+            "sales",
+            "director",
+            "tomorrow."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "going be to",
+            "be going to",
+            "going to be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to be». Dùng khi nói một việc đã lên kế hoạch, hoặc thấy rõ là sắp xảy ra với chủ ngữ. Câu có hai chữ be: chữ đầu là am, is hoặc are, chia theo chủ ngữ; chữ sau to luôn là be, rồi đến V3. Ví dụ: The staff canteen is going to be closed for a week."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are going to be + V3 · S + isn't / aren't going to be + V3 · Am / Is / Are + S + going to be + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6X3PPFZNY5Q0M9KRS11",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi nói một việc đã lên kế hoạch, hoặc thấy rõ là sắp xảy ra với chủ ngữ. Câu có hai chữ be: chữ đầu là am, is hoặc are, chia theo chủ ngữ; chữ sau to luôn là be, rồi đến V3. Ví dụ: The staff canteen is going to be closed for a week.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are going to be + V3 · S + isn't / aren't going to be + V3 · Am / Is / Are + S + going to be + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6X3PPFZNY5Q0M9KRS11": [
+            {
+              "start": 18,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6X4A6BRA7QWWTQHW5M5": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6X4A6BRA7QWWTQHW5M6": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6XFECB2D9N6Z46BAA1W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6XFECB2D9N6Z46BAA1W-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6XGS24TRWSWP1TKHBR1",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "can booked be",
+            "booked can be",
+            "be can booked",
+            "can be booked"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«booked» đứng sau «be» theo trật tự «can be booked».",
+            "«booked» ở cuối cụm «can be booked», sau «be».",
+            "Đặt «can» trước «be» trong cụm «can be booked».",
+            "Trong câu này dùng «can be booked». Dùng khi nói một việc có thể làm, phải làm hay nên làm, mà không cần nói ai làm. Cách lập giống hệt will: can, must hoặc should + be + V3. Be luôn giữ nguyên, không đổi thành is hay are theo chủ ngữ: Expense claims must be submitted by the 5th."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6XFECB2D9N6Z46BAA1W-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6XGS24TRWSWP1TKHBR2",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "must claims be",
+            "be claims must",
+            "claims be must",
+            "claims must be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «claims» trước «must» trong cụm «claims must be».",
+            "«be» ở cuối cụm «claims must be», sau «must».",
+            "«be» đứng sau «must» theo trật tự «claims must be».",
+            "Trong câu này dùng «claims must be». Dùng khi nói một việc có thể làm, phải làm hay nên làm, mà không cần nói ai làm. Cách lập giống hệt will: can, must hoặc should + be + V3. Be luôn giữ nguyên, không đổi thành is hay are theo chủ ngữ: Expense claims must be submitted by the 5th."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6XFECB2D9N6Z46BAA1W-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6XHMFJ56JKWH80BHM0S",
+          "tokens": [
+            "The",
+            "should",
+            "heating",
+            "be",
+            "checked",
+            "before",
+            "winter."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "heating be should",
+            "be heating should",
+            "heating should be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «heating» trước «should» trong cụm «heating should be». Dùng khi nói một việc có thể làm, phải làm hay nên làm, mà không cần nói ai làm. Cách lập giống hệt will: can, must hoặc should + be + V3. Be luôn giữ nguyên, không đổi thành is hay are theo chủ ngữ: Expense claims must be submitted by the 5th."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can be + V3 · S + must be + V3 · S + should be + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6XGS24TRWSWP1TKHBR1",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi nói một việc có thể làm, phải làm hay nên làm, mà không cần nói ai làm. Cách lập giống hệt will: can, must hoặc should + be + V3. Be luôn giữ nguyên, không đổi thành is hay are theo chủ ngữ: Expense claims must be submitted by the 5th.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can be + V3 · S + must be + V3 · S + should be + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6XGS24TRWSWP1TKHBR1": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6XGS24TRWSWP1TKHBR2": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6XHMFJ56JKWH80BHM0S": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6XW7C6C7N5WCBMRQ5NJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6XW7C6C7N5WCBMRQ5NJ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6XW7C6C7N5WCBMRQ5NK",
+          "blankStart": 11,
+          "blankEnd": 29,
+          "options": [
+            "be won't delivered",
+            "delivered won't be",
+            "won't be delivered",
+            "won't delivered be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «won't» trước «be» trong cụm «won't be delivered».",
+            "«delivered» ở cuối cụm «won't be delivered», sau «be».",
+            "Trong câu này dùng «won't be delivered». Ở câu phủ định, not đứng ngay sau will hoặc động từ khuyết thiếu, rồi mới đến be + V3: will not be, cannot be, must not be, should not be. Vì will, can, must, should tự tạo được câu phủ định nên không thêm don't, doesn't, didn't. Ví dụ: The parcel won't be delivered until Monday.",
+            "«delivered» đứng sau «be» theo trật tự «won't be delivered»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6XW7C6C7N5WCBMRQ5NJ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6XW7C6C7N5WCBMRQ5NM",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "can't opened be",
+            "opened can't be",
+            "can't be opened",
+            "be can't opened"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«opened» đứng sau «be» theo trật tự «can't be opened».",
+            "«opened» ở cuối cụm «can't be opened», sau «be».",
+            "Trong câu này dùng «can't be opened». Ở câu phủ định, not đứng ngay sau will hoặc động từ khuyết thiếu, rồi mới đến be + V3: will not be, cannot be, must not be, should not be. Vì will, can, must, should tự tạo được câu phủ định nên không thêm don't, doesn't, didn't. Ví dụ: The parcel won't be delivered until Monday.",
+            "Đặt «can't» trước «be» trong cụm «can't be opened»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6XW7C6C7N5WCBMRQ5NJ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6XW7C6C7N5WCBMRQ5NN",
+          "tokens": [
+            "Food",
+            "be",
+            "mustn't",
+            "taken",
+            "into",
+            "the",
+            "computer",
+            "room."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "mustn't taken be",
+            "mustn't be taken",
+            "taken mustn't be"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «mustn't» trước «be» trong cụm «mustn't be taken». Ở câu phủ định, not đứng ngay sau will hoặc động từ khuyết thiếu, rồi mới đến be + V3: will not be, cannot be, must not be, should not be. Vì will, can, must, should tự tạo được câu phủ định nên không thêm don't, doesn't, didn't. Ví dụ: The parcel won't be delivered until Monday."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + won't / can't / mustn't / shouldn't + be + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6XW7C6C7N5WCBMRQ5NK",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở câu phủ định, not đứng ngay sau will hoặc động từ khuyết thiếu, rồi mới đến be + V3: will not be, cannot be, must not be, should not be. Vì will, can, must, should tự tạo được câu phủ định nên không thêm don't, doesn't, didn't. Ví dụ: The parcel won't be delivered until Monday.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + won't / can't / mustn't / shouldn't + be + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6XW7C6C7N5WCBMRQ5NK": [
+            {
+              "start": 11,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6XW7C6C7N5WCBMRQ5NM": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6XW7C6C7N5WCBMRQ5NN": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6Y966YWFAK5TVJKQBEV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6Y966YWFAK5TVJKQBEV-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J6YBFQY5MJ6TYP4C0ATX",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "chosen will be",
+            "will be chosen",
+            "be will chosen",
+            "will chosen be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«chosen» ở cuối cụm «will be chosen», sau «be».",
+            "Trong câu này dùng «will be chosen». Câu hỏi Yes/No: chỉ đưa will hoặc động từ khuyết thiếu lên trước chủ ngữ, còn be ở lại sau chủ ngữ, ngay trước V3: Will my order be delivered today? Câu hỏi có từ để hỏi thì đặt từ để hỏi lên đầu, sau đó vẫn là will + S + be + V3: When will the new prices be announced?",
+            "Đặt «will» trước «be» trong cụm «will be chosen».",
+            "«chosen» đứng sau «be» theo trật tự «will be chosen»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6Y966YWFAK5TVJKQBEV-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9M3J6YFTVGXR4E2TV1P2AYB",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "be will discussed",
+            "will discussed be",
+            "discussed will be",
+            "will be discussed"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «will» trước «be» trong cụm «will be discussed».",
+            "«discussed» đứng sau «be» theo trật tự «will be discussed».",
+            "«discussed» ở cuối cụm «will be discussed», sau «be».",
+            "Trong câu này dùng «will be discussed». Câu hỏi Yes/No: chỉ đưa will hoặc động từ khuyết thiếu lên trước chủ ngữ, còn be ở lại sau chủ ngữ, ngay trước V3: Will my order be delivered today? Câu hỏi có từ để hỏi thì đặt từ để hỏi lên đầu, sau đó vẫn là will + S + be + V3: When will the new prices be announced?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6Y966YWFAK5TVJKQBEV-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9M3J6YHWM38PYR18PWS5S4C",
+          "tokens": [
+            "Who",
+            "be",
+            "will",
+            "invited",
+            "to",
+            "the",
+            "opening?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "will be invited",
+            "invited will be",
+            "will invited be"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «will» trước «be» trong cụm «will be invited». Câu hỏi Yes/No: chỉ đưa will hoặc động từ khuyết thiếu lên trước chủ ngữ, còn be ở lại sau chủ ngữ, ngay trước V3: Will my order be delivered today? Câu hỏi có từ để hỏi thì đặt từ để hỏi lên đầu, sau đó vẫn là will + S + be + V3: When will the new prices be announced?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Will / Can / Must / Should + S + be + V3? · Wh- + will / can / should + S + be + V3? · Who / What + will be + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6Y966YWFAK5TVJKQBEW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi Yes/No: chỉ đưa will hoặc động từ khuyết thiếu lên trước chủ ngữ, còn be ở lại sau chủ ngữ, ngay trước V3: Will my order be delivered today? Câu hỏi có từ để hỏi thì đặt từ để hỏi lên đầu, sau đó vẫn là will + S + be + V3: When will the new prices be announced?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Will / Can / Must / Should + S + be + V3? · Wh- + will / can / should + S + be + V3? · Who / What + will be + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6YBFQY5MJ6TYP4C0ATX": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6WNBJ168P3JM63BPFR1",
+        "sourceKey": "mixed-01M9M3J6WNBJ168P3JM63BPFR1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6WNBJ168P3JM63BPFR1",
+        "sourceKey": "mixed-01M9M3J6WNBJ168P3JM63BPFR1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6X3PPFZNY5Q0M9KRS10",
+        "sourceKey": "mixed-01M9M3J6X3PPFZNY5Q0M9KRS10-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6X3PPFZNY5Q0M9KRS10",
+        "sourceKey": "mixed-01M9M3J6X3PPFZNY5Q0M9KRS10-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6XFECB2D9N6Z46BAA1W",
+        "sourceKey": "mixed-01M9M3J6XFECB2D9N6Z46BAA1W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6XFECB2D9N6Z46BAA1W",
+        "sourceKey": "mixed-01M9M3J6XFECB2D9N6Z46BAA1W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6XW7C6C7N5WCBMRQ5NJ",
+        "sourceKey": "mixed-01M9M3J6XW7C6C7N5WCBMRQ5NJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6XW7C6C7N5WCBMRQ5NJ",
+        "sourceKey": "mixed-01M9M3J6XW7C6C7N5WCBMRQ5NJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6Y966YWFAK5TVJKQBEV",
+        "sourceKey": "mixed-01M9M3J6Y966YWFAK5TVJKQBEV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6Y966YWFAK5TVJKQBEV",
+        "sourceKey": "mixed-01M9M3J6Y966YWFAK5TVJKQBEV-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

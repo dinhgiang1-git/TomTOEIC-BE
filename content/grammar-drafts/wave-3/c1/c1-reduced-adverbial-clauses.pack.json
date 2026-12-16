@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-reduced-adverbial-clauses",
+  "lessonId": "01M9QYAMSJBYB2HN06RJMF467C",
+  "sourceSha256": "138a9aead2d9188f56d54bfaa189b406d2e3bfe0dbd9d3c7bdd89dde49cca29e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMSJBYB2HN06RJMF467D",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMSJBYB2HN06RJMF467D-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMSKJAR2TCTFVE3YYB2H",
+          "blankStart": 22,
+          "blankEnd": 43,
+          "options": [
+            "before lights leaving",
+            "lights before leaving",
+            "lights leaving before",
+            "leaving lights before"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «lights» trước «before» trong cụm «lights before leaving».",
+            "Trong câu này dùng «lights before leaving». Khi mệnh đề thời gian với when, while, before, after có cùng chủ ngữ với mệnh đề chính, và chủ ngữ ấy tự làm việc đó, bạn bỏ chủ ngữ, đổi động từ sang dạng V-ing và giữ lại từ đứng đầu. Ví dụ: while I was waiting for the client rút gọn thành While waiting for the client, I checked my emails. Thì của câu vẫn rõ vì động từ ở mệnh đề chính đã cho biết việc xảy ra lúc nào.",
+            "«leaving» đứng sau «before» theo trật tự «lights before leaving».",
+            "«leaving» ở cuối cụm «lights before leaving», sau «before»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMSJBYB2HN06RJMF467D-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMSNBW9CKZ9Q8CTQ9Q16",
+          "blankStart": 14,
+          "blankEnd": 32,
+          "options": [
+            "back lifting while",
+            "while back lifting",
+            "back while lifting",
+            "lifting back while"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«lifting» đứng sau «while» theo trật tự «back while lifting».",
+            "Đặt «back» trước «while» trong cụm «back while lifting».",
+            "Trong câu này dùng «back while lifting». Khi mệnh đề thời gian với when, while, before, after có cùng chủ ngữ với mệnh đề chính, và chủ ngữ ấy tự làm việc đó, bạn bỏ chủ ngữ, đổi động từ sang dạng V-ing và giữ lại từ đứng đầu. Ví dụ: while I was waiting for the client rút gọn thành While waiting for the client, I checked my emails. Thì của câu vẫn rõ vì động từ ở mệnh đề chính đã cho biết việc xảy ra lúc nào.",
+            "«lifting» ở cuối cụm «back while lifting», sau «while»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMSJBYB2HN06RJMF467D-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMSR0BRZJM9RXRYJB8Y7",
+          "tokens": [
+            "She",
+            "met",
+            "her",
+            "while",
+            "husband",
+            "studying",
+            "in",
+            "London."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "studying husband while",
+            "husband while studying",
+            "husband studying while"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «husband» trước «while» trong cụm «husband while studying». Khi mệnh đề thời gian với when, while, before, after có cùng chủ ngữ với mệnh đề chính, và chủ ngữ ấy tự làm việc đó, bạn bỏ chủ ngữ, đổi động từ sang dạng V-ing và giữ lại từ đứng đầu. Ví dụ: while I was waiting for the client rút gọn thành While waiting for the client, I checked my emails. Thì của câu vẫn rõ vì động từ ở mệnh đề chính đã cho biết việc xảy ra lúc nào."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "when · while · before · after + V-ing, S + V · S + V + when/while/before/after + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMSKJAR2TCTFVE3YYB2G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi mệnh đề thời gian với when, while, before, after có cùng chủ ngữ với mệnh đề chính, và chủ ngữ ấy tự làm việc đó, bạn bỏ chủ ngữ, đổi động từ sang dạng V-ing và giữ lại từ đứng đầu. Ví dụ: while I was waiting for the client rút gọn thành While waiting for the client, I checked my emails. Thì của câu vẫn rõ vì động từ ở mệnh đề chính đã cho biết việc xảy ra lúc nào.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc when · while · before · after + V-ing, S + V · S + V + when/while/before/after + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMSKJAR2TCTFVE3YYB2H": [
+            {
+              "start": 22,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMSNBW9CKZ9Q8CTQ9Q16": [
+            {
+              "start": 14,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMSZAMNW2PNZ9THW6E5H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMSZAMNW2PNZ9THW6E5H-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMT37D48QQ288Q53XPMJ",
+          "blankStart": 23,
+          "blankEnd": 39,
+          "options": [
+            "checking ID upon",
+            "ID upon checking",
+            "ID checking upon",
+            "upon ID checking"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«checking» ở cuối cụm «ID upon checking», sau «upon».",
+            "Trong câu này dùng «ID upon checking». Muốn nói một việc xảy ra ngay sau khi việc kia vừa diễn ra, bạn dùng on hoặc upon cùng V-ing. On là giới từ nên động từ theo sau luôn thêm -ing: On entering the room, she noticed the smell of smoke. Upon cùng nghĩa nhưng trang trọng hơn, hay gặp trong thông báo, hợp đồng và email gửi khách hàng.",
+            "«checking» đứng sau «upon» theo trật tự «ID upon checking».",
+            "Đặt «ID» trước «upon» trong cụm «ID upon checking»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMSZAMNW2PNZ9THW6E5H-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMT1BWHE1MT4V8QC9R37",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "arriving the at",
+            "at arriving the",
+            "arriving at the",
+            "the arriving at"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «at» theo trật tự «arriving at the».",
+            "Đặt «arriving» trước «at» trong cụm «arriving at the».",
+            "Trong câu này dùng «arriving at the». Muốn nói một việc xảy ra ngay sau khi việc kia vừa diễn ra, bạn dùng on hoặc upon cùng V-ing. On là giới từ nên động từ theo sau luôn thêm -ing: On entering the room, she noticed the smell of smoke. Upon cùng nghĩa nhưng trang trọng hơn, hay gặp trong thông báo, hợp đồng và email gửi khách hàng.",
+            "«the» ở cuối cụm «arriving at the», sau «at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMSZAMNW2PNZ9THW6E5H-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMT2DPJB8WQ05S3WRY51",
+          "tokens": [
+            "Upon",
+            "receiving",
+            "your",
+            "payment,",
+            "will",
+            "we",
+            "send",
+            "you",
+            "a",
+            "confirmation",
+            "email."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "we will send",
+            "we send will",
+            "send we will"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «we» trước «will» trong cụm «we will send». Muốn nói một việc xảy ra ngay sau khi việc kia vừa diễn ra, bạn dùng on hoặc upon cùng V-ing. On là giới từ nên động từ theo sau luôn thêm -ing: On entering the room, she noticed the smell of smoke. Upon cùng nghĩa nhưng trang trọng hơn, hay gặp trong thông báo, hợp đồng và email gửi khách hàng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "on · upon + V-ing, S + V · S + V + on/upon + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMT1BWHE1MT4V8QC9R37",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói một việc xảy ra ngay sau khi việc kia vừa diễn ra, bạn dùng on hoặc upon cùng V-ing. On là giới từ nên động từ theo sau luôn thêm -ing: On entering the room, she noticed the smell of smoke. Upon cùng nghĩa nhưng trang trọng hơn, hay gặp trong thông báo, hợp đồng và email gửi khách hàng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc on · upon + V-ing, S + V · S + V + on/upon + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMT37D48QQ288Q53XPMJ": [
+            {
+              "start": 23,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMT1BWHE1MT4V8QC9R37": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMT2DPJB8WQ05S3WRY51": [
+            {
+              "start": 29,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMTF6MHSSHVTXYTJ64EH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMTF6MHSSHVTXYTJ64EH-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMTF6MHSSHVTXYTJ64EJ",
+          "blankStart": 26,
+          "blankEnd": 45,
+          "options": [
+            "Ngoc answered every",
+            "answered Ngoc every",
+            "Ngoc every answered",
+            "every Ngoc answered"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Ngoc answered every». Mệnh đề với although hoặc though (mặc dù) cũng rút gọn được khi có cùng chủ ngữ với mệnh đề chính. Nếu là động từ thường, bạn đổi sang V-ing: Although feeling unwell, Mai still gave the presentation. Nếu mệnh đề có be đi với tính từ hoặc V3, bạn bỏ cả chủ ngữ lẫn be, chỉ giữ tính từ hay V3: Although tired, he kept working.",
+            "Đặt «Ngoc» trước «answered» trong cụm «Ngoc answered every».",
+            "«every» đứng sau «answered» theo trật tự «Ngoc answered every».",
+            "«every» ở cuối cụm «Ngoc answered every», sau «answered»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMTF6MHSSHVTXYTJ64EH-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMTGC87ADYPHW4W2EE49",
+          "blankStart": 20,
+          "blankEnd": 33,
+          "options": [
+            "the hotel was",
+            "was the hotel",
+            "the was hotel",
+            "hotel the was"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the hotel was». Mệnh đề với although hoặc though (mặc dù) cũng rút gọn được khi có cùng chủ ngữ với mệnh đề chính. Nếu là động từ thường, bạn đổi sang V-ing: Although feeling unwell, Mai still gave the presentation. Nếu mệnh đề có be đi với tính từ hoặc V3, bạn bỏ cả chủ ngữ lẫn be, chỉ giữ tính từ hay V3: Although tired, he kept working.",
+            "«was» ở cuối cụm «the hotel was», sau «hotel».",
+            "«was» đứng sau «hotel» theo trật tự «the hotel was».",
+            "Đặt «the» trước «hotel» trong cụm «the hotel was»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMTF6MHSSHVTXYTJ64EH-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMTGC87ADYPHW4W2EE4A",
+          "tokens": [
+            "Though",
+            "only",
+            "living",
+            "ten",
+            "minutes",
+            "away,",
+            "Peter",
+            "is",
+            "often",
+            "late",
+            "for",
+            "work."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "living ten only",
+            "ten living only",
+            "living only ten"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «living» trước «only» trong cụm «living only ten». Mệnh đề với although hoặc though (mặc dù) cũng rút gọn được khi có cùng chủ ngữ với mệnh đề chính. Nếu là động từ thường, bạn đổi sang V-ing: Although feeling unwell, Mai still gave the presentation. Nếu mệnh đề có be đi với tính từ hoặc V3, bạn bỏ cả chủ ngữ lẫn be, chỉ giữ tính từ hay V3: Although tired, he kept working."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "although · though + V-ing, S + V · although · though + Adj / V3, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMTF6MHSSHVTXYTJ64EJ",
+        "anchorSpans": [
+          {
+            "start": 26,
+            "end": 45,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mệnh đề với although hoặc though (mặc dù) cũng rút gọn được khi có cùng chủ ngữ với mệnh đề chính. Nếu là động từ thường, bạn đổi sang V-ing: Although feeling unwell, Mai still gave the presentation. Nếu mệnh đề có be đi với tính từ hoặc V3, bạn bỏ cả chủ ngữ lẫn be, chỉ giữ tính từ hay V3: Although tired, he kept working.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc although · though + V-ing, S + V · although · though + Adj / V3, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMTF6MHSSHVTXYTJ64EJ": [
+            {
+              "start": 26,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMTGC87ADYPHW4W2EE49": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMTGC87ADYPHW4W2EE4A": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMTWNDA76QWGEZPMZD0E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMTWNDA76QWGEZPMZD0E-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMTZVV9SMPXH6ADTA0R4",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "left removed if",
+            "if removed left",
+            "removed if left",
+            "removed left if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«left» ở cuối cụm «removed if left», sau «if».",
+            "Đặt «removed» trước «if» trong cụm «removed if left».",
+            "Trong câu này dùng «removed if left». Sau if (nếu), once (một khi đã) và unless (trừ khi), mệnh đề có dạng chủ ngữ + be + V3 có thể bỏ cả chủ ngữ lẫn be, chỉ giữ V3. Ví dụ: once the box is opened rút gọn thành Once opened, the product cannot be returned. V3 ở đây mang nghĩa bị động, nên chủ ngữ mệnh đề chính phải là thứ chịu tác động: sản phẩm được mở.",
+            "«left» đứng sau «if» theo trật tự «removed if left»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMTWNDA76QWGEZPMZD0E-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMV3ZBRC0FXE5R9X29QC",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "taken best if",
+            "best if taken",
+            "if best taken",
+            "best taken if"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«taken» ở cuối cụm «best if taken», sau «if».",
+            "Trong câu này dùng «best if taken». Sau if (nếu), once (một khi đã) và unless (trừ khi), mệnh đề có dạng chủ ngữ + be + V3 có thể bỏ cả chủ ngữ lẫn be, chỉ giữ V3. Ví dụ: once the box is opened rút gọn thành Once opened, the product cannot be returned. V3 ở đây mang nghĩa bị động, nên chủ ngữ mệnh đề chính phải là thứ chịu tác động: sản phẩm được mở.",
+            "Đặt «best» trước «if» trong cụm «best if taken».",
+            "«taken» đứng sau «if» theo trật tự «best if taken»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMTWNDA76QWGEZPMZD0E-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMV8E9R3S3SGKA40JTAQ",
+          "tokens": [
+            "The",
+            "device",
+            "will",
+            "switch",
+            "off",
+            "if",
+            "automatically",
+            "left",
+            "unused",
+            "for",
+            "more",
+            "than",
+            "10",
+            "minutes."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "automatically if left",
+            "automatically left if",
+            "left automatically if"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «automatically» trước «if» trong cụm «automatically if left». Sau if (nếu), once (một khi đã) và unless (trừ khi), mệnh đề có dạng chủ ngữ + be + V3 có thể bỏ cả chủ ngữ lẫn be, chỉ giữ V3. Ví dụ: once the box is opened rút gọn thành Once opened, the product cannot be returned. V3 ở đây mang nghĩa bị động, nên chủ ngữ mệnh đề chính phải là thứ chịu tác động: sản phẩm được mở."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if · once · unless + V3, S + V · S + V + if/unless + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMTXT2CZ8W70SRRAJTVK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau if (nếu), once (một khi đã) và unless (trừ khi), mệnh đề có dạng chủ ngữ + be + V3 có thể bỏ cả chủ ngữ lẫn be, chỉ giữ V3. Ví dụ: once the box is opened rút gọn thành Once opened, the product cannot be returned. V3 ở đây mang nghĩa bị động, nên chủ ngữ mệnh đề chính phải là thứ chịu tác động: sản phẩm được mở.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if · once · unless + V3, S + V · S + V + if/unless + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMTZVV9SMPXH6ADTA0R4": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMVBVFSYR8NWZZBYPT4Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMVBVFSYR8NWZZBYPT4Y-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMVDZZQHA557E8ACT4TK",
+          "blankStart": 29,
+          "blankEnd": 46,
+          "options": [
+            "if from reception",
+            "reception from if",
+            "from reception if",
+            "from if reception"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«if» ở cuối cụm «from reception if», sau «reception».",
+            "Đặt «from» trước «reception» trong cụm «from reception if».",
+            "Trong câu này dùng «from reception if». Khi mệnh đề có be đi với tính từ, sau if, once, unless bạn cũng bỏ chủ ngữ và be, chỉ giữ tính từ: once the report is ready rút gọn thành Once ready, the report will be emailed to you. Đặc biệt có các cụm cố định if necessary, if needed, if required (nếu cần) và if possible (nếu có thể). Phần bị bỏ là it is, với it chỉ tình huống chung, nên các cụm này đi được với mọi chủ ngữ: I can work late if necessary.",
+            "«if» đứng sau «reception» theo trật tự «from reception if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMVBVFSYR8NWZZBYPT4Y-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMVGQQBT44X4R3P78PD3",
+          "blankStart": 21,
+          "blankEnd": 35,
+          "options": [
+            "weekend the if",
+            "the weekend if",
+            "if the weekend",
+            "the if weekend"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «the» trước «weekend» trong cụm «the weekend if».",
+            "Trong câu này dùng «the weekend if». Khi mệnh đề có be đi với tính từ, sau if, once, unless bạn cũng bỏ chủ ngữ và be, chỉ giữ tính từ: once the report is ready rút gọn thành Once ready, the report will be emailed to you. Đặc biệt có các cụm cố định if necessary, if needed, if required (nếu cần) và if possible (nếu có thể). Phần bị bỏ là it is, với it chỉ tình huống chung, nên các cụm này đi được với mọi chủ ngữ: I can work late if necessary.",
+            "«if» ở cuối cụm «the weekend if», sau «weekend».",
+            "«if» đứng sau «weekend» theo trật tự «the weekend if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMVBVFSYR8NWZZBYPT4Y-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMVJ9A2ETGYM3G5598VZ",
+          "tokens": [
+            "The",
+            "doctor",
+            "said",
+            "I",
+            "could",
+            "take",
+            "tablet",
+            "another",
+            "if",
+            "needed."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "another if tablet",
+            "another tablet if",
+            "if another tablet"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «another» trước «tablet» trong cụm «another tablet if». Khi mệnh đề có be đi với tính từ, sau if, once, unless bạn cũng bỏ chủ ngữ và be, chỉ giữ tính từ: once the report is ready rút gọn thành Once ready, the report will be emailed to you. Đặc biệt có các cụm cố định if necessary, if needed, if required (nếu cần) và if possible (nếu có thể). Phần bị bỏ là it is, với it chỉ tình huống chung, nên các cụm này đi được với mọi chủ ngữ: I can work late if necessary."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if necessary · if possible · if needed · if required · once / unless + Adj, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMVBVFSYR8NWZZBYPT4Z",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi mệnh đề có be đi với tính từ, sau if, once, unless bạn cũng bỏ chủ ngữ và be, chỉ giữ tính từ: once the report is ready rút gọn thành Once ready, the report will be emailed to you. Đặc biệt có các cụm cố định if necessary, if needed, if required (nếu cần) và if possible (nếu có thể). Phần bị bỏ là it is, với it chỉ tình huống chung, nên các cụm này đi được với mọi chủ ngữ: I can work late if necessary.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if necessary · if possible · if needed · if required · once / unless + Adj, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMVDZZQHA557E8ACT4TK": [
+            {
+              "start": 29,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMSJBYB2HN06RJMF467D",
+        "sourceKey": "mixed-01M9QYAMSJBYB2HN06RJMF467D-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMSJBYB2HN06RJMF467D",
+        "sourceKey": "mixed-01M9QYAMSJBYB2HN06RJMF467D-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMSZAMNW2PNZ9THW6E5H",
+        "sourceKey": "mixed-01M9QYAMSZAMNW2PNZ9THW6E5H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMSZAMNW2PNZ9THW6E5H",
+        "sourceKey": "mixed-01M9QYAMSZAMNW2PNZ9THW6E5H-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMTF6MHSSHVTXYTJ64EH",
+        "sourceKey": "mixed-01M9QYAMTF6MHSSHVTXYTJ64EH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMTF6MHSSHVTXYTJ64EH",
+        "sourceKey": "mixed-01M9QYAMTF6MHSSHVTXYTJ64EH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMTWNDA76QWGEZPMZD0E",
+        "sourceKey": "mixed-01M9QYAMTWNDA76QWGEZPMZD0E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMTWNDA76QWGEZPMZD0E",
+        "sourceKey": "mixed-01M9QYAMTWNDA76QWGEZPMZD0E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMVBVFSYR8NWZZBYPT4Y",
+        "sourceKey": "mixed-01M9QYAMVBVFSYR8NWZZBYPT4Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMVBVFSYR8NWZZBYPT4Y",
+        "sourceKey": "mixed-01M9QYAMVBVFSYR8NWZZBYPT4Y-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

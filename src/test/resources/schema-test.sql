@@ -3,7 +3,7 @@ CREATE TABLE IF NOT EXISTS auth.users (
   id varchar(26) PRIMARY KEY, email varchar(254) UNIQUE NOT NULL,
   display_name varchar(100) NOT NULL, password_hash varchar(255), deactivated_at timestamp with time zone,
   google_subject varchar(255) UNIQUE, avatar_url varchar(2048), created_at timestamp with time zone DEFAULT CURRENT_TIMESTAMP,
-  role varchar(10) NOT NULL DEFAULT 'USER' CHECK (role IN ('USER', 'ADMIN'))
+  role varchar(10) NOT NULL DEFAULT 'USER' CHECK (role IN ('USER', 'ADMIN', 'EDITOR', 'SUPPORT'))
 );
 CREATE TABLE IF NOT EXISTS auth.sessions (
   id varchar(26) PRIMARY KEY, user_id varchar(26) REFERENCES auth.users(id),
@@ -42,7 +42,7 @@ CREATE INDEX IF NOT EXISTS learning_events_user_time_skill_idx ON analytics.lear
 CREATE SCHEMA IF NOT EXISTS leaderboard;
 CREATE TABLE IF NOT EXISTS leaderboard.awards (
  id varchar(26) PRIMARY KEY,user_id varchar(26) NOT NULL REFERENCES auth.users(id),
- kind varchar(12) NOT NULL CHECK(kind IN ('GRAMMAR','VOCABULARY','VIDEO','EXAM','SPEAKING','WRITING')),
+ kind varchar(12) NOT NULL CHECK(kind IN ('GRAMMAR','VOCABULARY','VIDEO','EXAM','SPEAKING','WRITING','GRAMMAR_BOSS')),
  content_id varchar(26) NOT NULL,earned_at timestamp with time zone NOT NULL,earned_on date NOT NULL,
  UNIQUE(user_id,kind,content_id)
 );
@@ -514,3 +514,7 @@ SELECT * FROM (
 WHERE NOT EXISTS (
     SELECT 1 FROM workplace.scenarios s WHERE s.slug = seed.slug
 );
+
+ALTER TABLE support.messages ADD COLUMN IF NOT EXISTS admin_read_at timestamp with time zone;
+ALTER TABLE support.messages ADD COLUMN IF NOT EXISTS learner_read_at timestamp with time zone;
+CREATE TABLE IF NOT EXISTS support.email_outbox (message_id varchar(26) PRIMARY KEY REFERENCES support.messages(id) ON DELETE CASCADE, attempts integer NOT NULL DEFAULT 0, next_attempt_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP, sent_at timestamp with time zone);

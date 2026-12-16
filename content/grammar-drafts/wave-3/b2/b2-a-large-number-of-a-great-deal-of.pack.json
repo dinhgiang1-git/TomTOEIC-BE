@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-a-large-number-of-a-great-deal-of",
+  "lessonId": "01M9N7YE9Z4SGJWNCZPMEXHB1V",
+  "sourceSha256": "854173673d0a7959a860676e751b69ccbb8e6f1f50a70e45b1e1825a14942a0d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YEA0HAQSK5NCPM2MFSZF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEA0HAQSK5NCPM2MFSZF-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YEA0HAQSK5NCPM2MFSZG",
+          "blankStart": 8,
+          "blankEnd": 27,
+          "options": [
+            "of number customers",
+            "customers number of",
+            "number customers of",
+            "number of customers"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «number» trước «of» trong cụm «number of customers».",
+            "«customers» ở cuối cụm «number of customers», sau «of».",
+            "«customers» đứng sau «of» theo trật tự «number of customers».",
+            "Trong câu này dùng «number of customers». Khi viết email công việc, báo cáo hay tin tức, thay vì a lot of, ta hay dùng a large number of để nói có rất nhiều người hoặc vật. Number nghĩa là con số, tức là thứ đếm được, nên sau cụm này luôn là danh từ số nhiều: A large number of customers complained. Muốn nói số lượng ít thì đổi large thành small: a small number of guests."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEA0HAQSK5NCPM2MFSZF-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YEA1AYEGWGKQNBJ6Y572",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "a large number",
+            "a number large",
+            "number a large",
+            "large a number"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a large number». Khi viết email công việc, báo cáo hay tin tức, thay vì a lot of, ta hay dùng a large number of để nói có rất nhiều người hoặc vật. Number nghĩa là con số, tức là thứ đếm được, nên sau cụm này luôn là danh từ số nhiều: A large number of customers complained. Muốn nói số lượng ít thì đổi large thành small: a small number of guests.",
+            "«number» đứng sau «large» theo trật tự «a large number».",
+            "«number» ở cuối cụm «a large number», sau «large».",
+            "Đặt «a» trước «large» trong cụm «a large number»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEA0HAQSK5NCPM2MFSZF-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YEA2AG46J5FCMZ0GNSDD",
+          "tokens": [
+            "Only",
+            "small",
+            "a",
+            "number",
+            "of",
+            "employees",
+            "work",
+            "from",
+            "home",
+            "on",
+            "Fridays."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a number small",
+            "a small number",
+            "number a small"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «small» trong cụm «a small number». Khi viết email công việc, báo cáo hay tin tức, thay vì a lot of, ta hay dùng a large number of để nói có rất nhiều người hoặc vật. Number nghĩa là con số, tức là thứ đếm được, nên sau cụm này luôn là danh từ số nhiều: A large number of customers complained. Muốn nói số lượng ít thì đổi large thành small: a small number of guests."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a large number of + N số nhiều · a small number of + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEA0HAQSK5NCPM2MFSZG",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi viết email công việc, báo cáo hay tin tức, thay vì a lot of, ta hay dùng a large number of để nói có rất nhiều người hoặc vật. Number nghĩa là con số, tức là thứ đếm được, nên sau cụm này luôn là danh từ số nhiều: A large number of customers complained. Muốn nói số lượng ít thì đổi large thành small: a small number of guests.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a large number of + N số nhiều · a small number of + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEA0HAQSK5NCPM2MFSZG": [
+            {
+              "start": 8,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEA1AYEGWGKQNBJ6Y572": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEA2AG46J5FCMZ0GNSDD": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEAJJ49TKZBKWPEPDM4X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEAJJ49TKZBKWPEPDM4X-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEANH45PD0J434TQY6Y4",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "many the of",
+            "many of the",
+            "of many the",
+            "the many of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «of» theo trật tự «many of the».",
+            "Trong câu này dùng «many of the». A great many cũng nghĩa là rất nhiều, đi với danh từ số nhiều và nghe trang trọng. Khi trước danh từ không có từ hạn định (từ như the, my, these), a great many đứng thẳng trước danh từ: A great many people now shop online. Khi danh từ có the, my, our, these… đi trước, hoặc khi là đại từ us, you, them, ta thêm of: a great many of our clients, a great many of us.",
+            "Đặt «many» trước «of» trong cụm «many of the».",
+            "«the» ở cuối cụm «many of the», sau «of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEAJJ49TKZBKWPEPDM4X-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEANH45PD0J434TQY6Y5",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "many us of",
+            "of many us",
+            "us many of",
+            "many of us"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«us» đứng sau «of» theo trật tự «many of us».",
+            "Đặt «many» trước «of» trong cụm «many of us».",
+            "«us» ở cuối cụm «many of us», sau «of».",
+            "Trong câu này dùng «many of us». A great many cũng nghĩa là rất nhiều, đi với danh từ số nhiều và nghe trang trọng. Khi trước danh từ không có từ hạn định (từ như the, my, these), a great many đứng thẳng trước danh từ: A great many people now shop online. Khi danh từ có the, my, our, these… đi trước, hoặc khi là đại từ us, you, them, ta thêm of: a great many of our clients, a great many of us."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEAJJ49TKZBKWPEPDM4X-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEAR9JMQ97YN9Z0M2JBK",
+          "tokens": [
+            "A",
+            "great",
+            "of",
+            "many",
+            "my",
+            "colleagues",
+            "cycle",
+            "to",
+            "work."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "many my of",
+            "many of my",
+            "my many of"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «many» trước «of» trong cụm «many of my». A great many cũng nghĩa là rất nhiều, đi với danh từ số nhiều và nghe trang trọng. Khi trước danh từ không có từ hạn định (từ như the, my, these), a great many đứng thẳng trước danh từ: A great many people now shop online. Khi danh từ có the, my, our, these… đi trước, hoặc khi là đại từ us, you, them, ta thêm of: a great many of our clients, a great many of us."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a great many + N số nhiều · a great many of + the / my / these + N · a great many of + us / you / them",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEAJJ49TKZBKWPEPDM4Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "A great many cũng nghĩa là rất nhiều, đi với danh từ số nhiều và nghe trang trọng. Khi trước danh từ không có từ hạn định (từ như the, my, these), a great many đứng thẳng trước danh từ: A great many people now shop online. Khi danh từ có the, my, our, these… đi trước, hoặc khi là đại từ us, you, them, ta thêm of: a great many of our clients, a great many of us.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a great many + N số nhiều · a great many of + the / my / these + N · a great many of + us / you / them."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEANH45PD0J434TQY6Y4": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEANH45PD0J434TQY6Y5": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEB38HR6NYNF9C2HG0HR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEB38HR6NYNF9C2HG0HR-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YEB4HD4JRB7NKB37RST6",
+          "blankStart": 17,
+          "blankEnd": 29,
+          "options": [
+            "great a deal",
+            "a deal great",
+            "deal a great",
+            "a great deal"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «a» trước «great» trong cụm «a great deal».",
+            "«deal» đứng sau «great» theo trật tự «a great deal».",
+            "«deal» ở cuối cụm «a great deal», sau «great».",
+            "Trong câu này dùng «a great deal». Với những thứ không đếm được như tiền, thời gian, công sức, lời khuyên, ta dùng a great deal of hoặc a large amount of. Amount nghĩa là lượng, tức là thứ đo hay ước chừng chứ không đếm từng cái, nên danh từ đi sau không thêm -s: The project took a great deal of time. Muốn nói lượng ít thì dùng a small amount of."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEB38HR6NYNF9C2HG0HR-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YEB5CNZ4NAQ6795F055A",
+          "blankStart": 10,
+          "blankEnd": 24,
+          "options": [
+            "large a amount",
+            "a large amount",
+            "amount a large",
+            "a amount large"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «a» trước «large» trong cụm «a large amount».",
+            "Trong câu này dùng «a large amount». Với những thứ không đếm được như tiền, thời gian, công sức, lời khuyên, ta dùng a great deal of hoặc a large amount of. Amount nghĩa là lượng, tức là thứ đo hay ước chừng chứ không đếm từng cái, nên danh từ đi sau không thêm -s: The project took a great deal of time. Muốn nói lượng ít thì dùng a small amount of.",
+            "«amount» ở cuối cụm «a large amount», sau «large».",
+            "«amount» đứng sau «large» theo trật tự «a large amount»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEB38HR6NYNF9C2HG0HR-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YEB5CNZ4NAQ6795F055B",
+          "tokens": [
+            "Our",
+            "manager",
+            "gave",
+            "us",
+            "great",
+            "a",
+            "deal",
+            "of",
+            "advice",
+            "before",
+            "the",
+            "interview."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "a deal great",
+            "deal a great",
+            "a great deal"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «a» trước «great» trong cụm «a great deal». Với những thứ không đếm được như tiền, thời gian, công sức, lời khuyên, ta dùng a great deal of hoặc a large amount of. Amount nghĩa là lượng, tức là thứ đo hay ước chừng chứ không đếm từng cái, nên danh từ đi sau không thêm -s: The project took a great deal of time. Muốn nói lượng ít thì dùng a small amount of."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a great deal of + N không đếm được · a large / small amount of + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEB4HD4JRB7NKB37RST6",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với những thứ không đếm được như tiền, thời gian, công sức, lời khuyên, ta dùng a great deal of hoặc a large amount of. Amount nghĩa là lượng, tức là thứ đo hay ước chừng chứ không đếm từng cái, nên danh từ đi sau không thêm -s: The project took a great deal of time. Muốn nói lượng ít thì dùng a small amount of.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a great deal of + N không đếm được · a large / small amount of + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEB4HD4JRB7NKB37RST6": [
+            {
+              "start": 17,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEB5CNZ4NAQ6795F055A": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEB5CNZ4NAQ6795F055B": [
+            {
+              "start": 20,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEBNYRQSF2721NYKBP8J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEBNYRQSF2721NYKBP8J-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEBPA5A450CHD0D5EQRH",
+          "blankStart": 18,
+          "blankEnd": 31,
+          "options": [
+            "amount the of",
+            "of the amount",
+            "the amount of",
+            "the of amount"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «amount» trong cụm «the amount of».",
+            "«of» ở cuối cụm «the amount of», sau «amount».",
+            "Trong câu này dùng «the amount of». Hai cụm the amount of (lượng…) và the number of (số…) dùng để nói về con số hay mức độ của một thứ, nhất là khi nói tăng, giảm, kiểm tra. Chọn theo danh từ đi sau: danh từ không đếm được dùng amount, danh từ số nhiều dùng number: the amount of money, the number of customers. Mẹo: hỏi được bằng How much thì chọn amount, hỏi bằng How many thì chọn number.",
+            "«of» đứng sau «amount» theo trật tự «the amount of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEBNYRQSF2721NYKBP8J-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEBQRGS74ZZGGHF2F49T",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "the amount of",
+            "the of amount",
+            "of the amount",
+            "amount the of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the amount of». Hai cụm the amount of (lượng…) và the number of (số…) dùng để nói về con số hay mức độ của một thứ, nhất là khi nói tăng, giảm, kiểm tra. Chọn theo danh từ đi sau: danh từ không đếm được dùng amount, danh từ số nhiều dùng number: the amount of money, the number of customers. Mẹo: hỏi được bằng How much thì chọn amount, hỏi bằng How many thì chọn number.",
+            "«of» đứng sau «amount» theo trật tự «the amount of».",
+            "«of» ở cuối cụm «the amount of», sau «amount».",
+            "Đặt «the» trước «amount» trong cụm «the amount of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEBNYRQSF2721NYKBP8J-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEBRBSGMED4XHSWXSSGG",
+          "tokens": [
+            "The",
+            "airline",
+            "limits",
+            "number",
+            "the",
+            "of",
+            "bags",
+            "each",
+            "passenger",
+            "can",
+            "bring."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "of the number",
+            "the of number",
+            "the number of"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «number» trong cụm «the number of». Hai cụm the amount of (lượng…) và the number of (số…) dùng để nói về con số hay mức độ của một thứ, nhất là khi nói tăng, giảm, kiểm tra. Chọn theo danh từ đi sau: danh từ không đếm được dùng amount, danh từ số nhiều dùng number: the amount of money, the number of customers. Mẹo: hỏi được bằng How much thì chọn amount, hỏi bằng How many thì chọn number."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the amount of + N không đếm được ↔ the number of + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEBNYRQSF2721NYKBP8K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hai cụm the amount of (lượng…) và the number of (số…) dùng để nói về con số hay mức độ của một thứ, nhất là khi nói tăng, giảm, kiểm tra. Chọn theo danh từ đi sau: danh từ không đếm được dùng amount, danh từ số nhiều dùng number: the amount of money, the number of customers. Mẹo: hỏi được bằng How much thì chọn amount, hỏi bằng How many thì chọn number.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the amount of + N không đếm được ↔ the number of + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEBPA5A450CHD0D5EQRH": [
+            {
+              "start": 18,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEBQRGS74ZZGGHF2F49T": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEBRBSGMED4XHSWXSSGG": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YEA0HAQSK5NCPM2MFSZF",
+        "sourceKey": "mixed-01M9N7YEA0HAQSK5NCPM2MFSZF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEA0HAQSK5NCPM2MFSZF",
+        "sourceKey": "mixed-01M9N7YEA0HAQSK5NCPM2MFSZF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEAJJ49TKZBKWPEPDM4X",
+        "sourceKey": "mixed-01M9N7YEAJJ49TKZBKWPEPDM4X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEAJJ49TKZBKWPEPDM4X",
+        "sourceKey": "mixed-01M9N7YEAJJ49TKZBKWPEPDM4X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEB38HR6NYNF9C2HG0HR",
+        "sourceKey": "mixed-01M9N7YEB38HR6NYNF9C2HG0HR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEB38HR6NYNF9C2HG0HR",
+        "sourceKey": "mixed-01M9N7YEB38HR6NYNF9C2HG0HR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEBNYRQSF2721NYKBP8J",
+        "sourceKey": "mixed-01M9N7YEBNYRQSF2721NYKBP8J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEBNYRQSF2721NYKBP8J",
+        "sourceKey": "mixed-01M9N7YEBNYRQSF2721NYKBP8J-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-as-soon-as-until-once",
+  "lessonId": "01M9M3J537P0RW4ZPQD8NPMM89",
+  "sourceSha256": "eb3a8d3ce126c701ac6b5a80f824a0264a0924a5c2bb48ab3de940b71c5c45ad",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J539QR48WRWJ6BY3JAA7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J539QR48WRWJ6BY3JAA7-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J539QR48WRWJ6BY3JAA8",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "you soon as",
+            "soon you as",
+            "as you soon",
+            "you as soon"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«soon» đứng sau «as» theo trật tự «you as soon».",
+            "«soon» ở cuối cụm «you as soon», sau «as».",
+            "Đặt «you» trước «as» trong cụm «you as soon».",
+            "Trong câu này dùng «you as soon». Dùng as soon as (ngay khi) và once (một khi, khi việc đó đã xảy ra) để nói một việc sắp tới sẽ xảy ra lúc nào. Vế as soon as hay once dùng hiện tại đơn dù đang nói về tương lai, còn will, can hoặc câu mệnh lệnh nằm ở vế chính: I'll call you as soon as I arrive. Vế chính đã cho biết đây là chuyện sắp tới, nên vế thời gian không cần will nữa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J539QR48WRWJ6BY3JAA7-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J539QR48WRWJ6BY3JAA9",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "soon the as",
+            "the soon as",
+            "as soon the",
+            "soon as the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «as» theo trật tự «soon as the».",
+            "«the» ở cuối cụm «soon as the», sau «as».",
+            "Đặt «soon» trước «as» trong cụm «soon as the».",
+            "Trong câu này dùng «soon as the». Dùng as soon as (ngay khi) và once (một khi, khi việc đó đã xảy ra) để nói một việc sắp tới sẽ xảy ra lúc nào. Vế as soon as hay once dùng hiện tại đơn dù đang nói về tương lai, còn will, can hoặc câu mệnh lệnh nằm ở vế chính: I'll call you as soon as I arrive. Vế chính đã cho biết đây là chuyện sắp tới, nên vế thời gian không cần will nữa."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J539QR48WRWJ6BY3JAA7-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J53BTX56QTNQ2WR4VQY8",
+          "tokens": [
+            "Please",
+            "text",
+            "as",
+            "me",
+            "soon",
+            "as",
+            "your",
+            "flight",
+            "lands."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "me as soon",
+            "me soon as",
+            "soon me as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «me» trước «as» trong cụm «me as soon». Dùng as soon as (ngay khi) và once (một khi, khi việc đó đã xảy ra) để nói một việc sắp tới sẽ xảy ra lúc nào. Vế as soon as hay once dùng hiện tại đơn dù đang nói về tương lai, còn will, can hoặc câu mệnh lệnh nằm ở vế chính: I'll call you as soon as I arrive. Vế chính đã cho biết đây là chuyện sắp tới, nên vế thời gian không cần will nữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "As soon as / Once + S + V(s), S + will / can + V · S + will + V + as soon as / once + S + V(s) · câu mệnh lệnh + as soon as + S + V(s)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J539QR48WRWJ6BY3JAA8",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng as soon as (ngay khi) và once (một khi, khi việc đó đã xảy ra) để nói một việc sắp tới sẽ xảy ra lúc nào. Vế as soon as hay once dùng hiện tại đơn dù đang nói về tương lai, còn will, can hoặc câu mệnh lệnh nằm ở vế chính: I'll call you as soon as I arrive. Vế chính đã cho biết đây là chuyện sắp tới, nên vế thời gian không cần will nữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc As soon as / Once + S + V(s), S + will / can + V · S + will + V + as soon as / once + S + V(s) · câu mệnh lệnh + as soon as + S + V(s)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J539QR48WRWJ6BY3JAA8": [
+            {
+              "start": 10,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J539QR48WRWJ6BY3JAA9": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J53BTX56QTNQ2WR4VQY8": [
+            {
+              "start": 12,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J53NRP02JA3B2AEYKSF6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J53NRP02JA3B2AEYKSF6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J53NRP02JA3B2AEYKSF7",
+          "blankStart": 17,
+          "blankEnd": 32,
+          "options": [
+            "lobby you until",
+            "you lobby until",
+            "lobby until you",
+            "until lobby you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«you» đứng sau «until» theo trật tự «lobby until you».",
+            "«you» ở cuối cụm «lobby until you», sau «until».",
+            "Trong câu này dùng «lobby until you». Until nghĩa là cho đến khi: việc ở vế chính kéo dài đến một lúc nào đó thì dừng, hoặc chưa xảy ra cho đến lúc đó. Giống as soon as, vế until nói về tương lai dùng hiện tại đơn, không dùng will: I'll wait here until you come back.",
+            "Đặt «lobby» trước «until» trong cụm «lobby until you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J53NRP02JA3B2AEYKSF6-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J53NRP02JA3B2AEYKSF8",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "food until Hoa",
+            "Hoa food until",
+            "until food Hoa",
+            "food Hoa until"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «food until Hoa». Until nghĩa là cho đến khi: việc ở vế chính kéo dài đến một lúc nào đó thì dừng, hoặc chưa xảy ra cho đến lúc đó. Giống as soon as, vế until nói về tương lai dùng hiện tại đơn, không dùng will: I'll wait here until you come back.",
+            "«Hoa» ở cuối cụm «food until Hoa», sau «until».",
+            "Đặt «food» trước «until» trong cụm «food until Hoa».",
+            "«Hoa» đứng sau «until» theo trật tự «food until Hoa»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J53NRP02JA3B2AEYKSF6-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J53NRP02JA3B2AEYKSF9",
+          "tokens": [
+            "Stay",
+            "at",
+            "until",
+            "home",
+            "your",
+            "temperature",
+            "goes",
+            "down."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "home until your",
+            "your home until",
+            "home your until"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «home» trước «until» trong cụm «home until your». Until nghĩa là cho đến khi: việc ở vế chính kéo dài đến một lúc nào đó thì dừng, hoặc chưa xảy ra cho đến lúc đó. Giống as soon as, vế until nói về tương lai dùng hiện tại đơn, không dùng will: I'll wait here until you come back."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will / won't + V + until + S + V(s) · wait / stay / keep + until + S + V(s) · Until + S + V(s), S + will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J53NRP02JA3B2AEYKSF7",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Until nghĩa là cho đến khi: việc ở vế chính kéo dài đến một lúc nào đó thì dừng, hoặc chưa xảy ra cho đến lúc đó. Giống as soon as, vế until nói về tương lai dùng hiện tại đơn, không dùng will: I'll wait here until you come back.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will / won't + V + until + S + V(s) · wait / stay / keep + until + S + V(s) · Until + S + V(s), S + will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J53NRP02JA3B2AEYKSF7": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J53NRP02JA3B2AEYKSF8": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J53NRP02JA3B2AEYKSF9": [
+            {
+              "start": 8,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5479KZZSD9GRTRQAJQ0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5479KZZSD9GRTRQAJQ0-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5479KZZSD9GRTRQAJQ2",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "soon as Mai",
+            "as soon Mai",
+            "Mai soon as",
+            "soon Mai as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «soon as Mai». Khi muốn nói rõ một việc phải xong hẳn rồi việc kia mới xảy ra, vế thời gian có thể dùng hiện tại hoàn thành (have/has + V3) thay cho hiện tại đơn: I'll send it to you once I've checked it. Câu vẫn nói về tương lai, hiện tại hoàn thành chỉ nhấn mạnh việc đầu đã làm xong.",
+            "Đặt «soon» trước «as» trong cụm «soon as Mai».",
+            "«Mai» ở cuối cụm «soon as Mai», sau «as».",
+            "«Mai» đứng sau «as» theo trật tự «soon as Mai»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5479KZZSD9GRTRQAJQ0-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5479KZZSD9GRTRQAJQ9",
+          "blankStart": 17,
+          "blankEnd": 30,
+          "options": [
+            "as leave soon",
+            "leave as soon",
+            "soon leave as",
+            "leave soon as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «leave» trước «as» trong cụm «leave as soon».",
+            "Trong câu này dùng «leave as soon». Khi muốn nói rõ một việc phải xong hẳn rồi việc kia mới xảy ra, vế thời gian có thể dùng hiện tại hoàn thành (have/has + V3) thay cho hiện tại đơn: I'll send it to you once I've checked it. Câu vẫn nói về tương lai, hiện tại hoàn thành chỉ nhấn mạnh việc đầu đã làm xong.",
+            "«soon» ở cuối cụm «leave as soon», sau «as».",
+            "«soon» đứng sau «as» theo trật tự «leave as soon»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5479KZZSD9GRTRQAJQ0-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5479KZZSD9GRTRQAJQD",
+          "tokens": [
+            "As",
+            "as",
+            "soon",
+            "the",
+            "bank",
+            "has",
+            "approved",
+            "the",
+            "loan,",
+            "we'll",
+            "buy",
+            "the",
+            "flat."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "soon the as",
+            "the soon as",
+            "soon as the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «soon» trước «as» trong cụm «soon as the». Khi muốn nói rõ một việc phải xong hẳn rồi việc kia mới xảy ra, vế thời gian có thể dùng hiện tại hoàn thành (have/has + V3) thay cho hiện tại đơn: I'll send it to you once I've checked it. Câu vẫn nói về tương lai, hiện tại hoàn thành chỉ nhấn mạnh việc đầu đã làm xong."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "when / as soon as / once / until + S + have / has + V3, S + will / can + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5479KZZSD9GRTRQAJQ1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói rõ một việc phải xong hẳn rồi việc kia mới xảy ra, vế thời gian có thể dùng hiện tại hoàn thành (have/has + V3) thay cho hiện tại đơn: I'll send it to you once I've checked it. Câu vẫn nói về tương lai, hiện tại hoàn thành chỉ nhấn mạnh việc đầu đã làm xong.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc when / as soon as / once / until + S + have / has + V3, S + will / can + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5479KZZSD9GRTRQAJQ2": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J54R991J6JB3486BWJAZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J54R991J6JB3486BWJAZ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J54R991J6JB3486BWJB0",
+          "blankStart": 3,
+          "blankEnd": 12,
+          "options": [
+            "soon as I",
+            "soon I as",
+            "as soon I",
+            "I soon as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «soon as I». Khi kể lại chuyện đã xảy ra, as soon as và once vẫn mở đầu vế thời gian, nhưng lúc này cả hai vế đều dùng quá khứ đơn, vì hai việc đều đã xảy ra: As soon as I arrived at the hotel, I called my wife. As soon as nhấn mạnh việc sau đến ngay lập tức; once nhấn mạnh phải có việc đầu thì việc sau mới xảy ra, thường sau một lúc chờ đợi hay cố gắng.",
+            "«I» đứng sau «as» theo trật tự «soon as I».",
+            "Đặt «soon» trước «as» trong cụm «soon as I».",
+            "«I» ở cuối cụm «soon as I», sau «as»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J54R991J6JB3486BWJAZ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J54R991J6JB3486BWJB2",
+          "blankStart": 17,
+          "blankEnd": 32,
+          "options": [
+            "as meeting soon",
+            "meeting as soon",
+            "meeting soon as",
+            "soon meeting as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «meeting» trước «as» trong cụm «meeting as soon».",
+            "Trong câu này dùng «meeting as soon». Khi kể lại chuyện đã xảy ra, as soon as và once vẫn mở đầu vế thời gian, nhưng lúc này cả hai vế đều dùng quá khứ đơn, vì hai việc đều đã xảy ra: As soon as I arrived at the hotel, I called my wife. As soon as nhấn mạnh việc sau đến ngay lập tức; once nhấn mạnh phải có việc đầu thì việc sau mới xảy ra, thường sau một lúc chờ đợi hay cố gắng.",
+            "«soon» đứng sau «as» theo trật tự «meeting as soon».",
+            "«soon» ở cuối cụm «meeting as soon», sau «as»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J54R991J6JB3486BWJAZ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J54VRPPJJ5SXWGFZ9515",
+          "tokens": [
+            "As",
+            "as",
+            "soon",
+            "the",
+            "customer",
+            "saw",
+            "the",
+            "price,",
+            "she",
+            "changed",
+            "her",
+            "mind."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "soon as the",
+            "the soon as",
+            "soon the as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «soon» trước «as» trong cụm «soon as the». Khi kể lại chuyện đã xảy ra, as soon as và once vẫn mở đầu vế thời gian, nhưng lúc này cả hai vế đều dùng quá khứ đơn, vì hai việc đều đã xảy ra: As soon as I arrived at the hotel, I called my wife. As soon as nhấn mạnh việc sau đến ngay lập tức; once nhấn mạnh phải có việc đầu thì việc sau mới xảy ra, thường sau một lúc chờ đợi hay cố gắng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "As soon as / Once + S + V2, S + V2 · S + V2 + as soon as / once + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J54R991J6JB3486BWJB0",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 12,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại chuyện đã xảy ra, as soon as và once vẫn mở đầu vế thời gian, nhưng lúc này cả hai vế đều dùng quá khứ đơn, vì hai việc đều đã xảy ra: As soon as I arrived at the hotel, I called my wife. As soon as nhấn mạnh việc sau đến ngay lập tức; once nhấn mạnh phải có việc đầu thì việc sau mới xảy ra, thường sau một lúc chờ đợi hay cố gắng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc As soon as / Once + S + V2, S + V2 · S + V2 + as soon as / once + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J54R991J6JB3486BWJB0": [
+            {
+              "start": 3,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J54R991J6JB3486BWJB2": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J54VRPPJJ5SXWGFZ9515": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J555AA6RRPZ5M0030EB6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J555AA6RRPZ5M0030EB6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J555AA6RRPZ5M0030EBB",
+          "blankStart": 13,
+          "blankEnd": 24,
+          "options": [
+            "I back when",
+            "back I when",
+            "when back I",
+            "back when I"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«I» ở cuối cụm «back when I», sau «when».",
+            "«I» đứng sau «when» theo trật tự «back when I».",
+            "Đặt «back» trước «when» trong cụm «back when I».",
+            "Trong câu này dùng «back when I». Khi nói về tương lai, cả vế when và vế if đều dùng hiện tại đơn, không dùng will. Hai từ khác nhau ở độ chắc chắn: dùng when khi bạn biết việc đó sẽ xảy ra, chỉ là chưa đến lúc; dùng if khi việc đó có thể xảy ra, cũng có thể không. When I see Anna tomorrow, I'll give her the keys nghĩa là chắc chắn mai sẽ gặp Anna."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J555AA6RRPZ5M0030EB6-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J55CXPQGD2QF5SRAHR0X",
+          "blankStart": 36,
+          "blankEnd": 48,
+          "options": [
+            "kids will go",
+            "will kids go",
+            "kids go will",
+            "go kids will"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «kids will go». Khi nói về tương lai, cả vế when và vế if đều dùng hiện tại đơn, không dùng will. Hai từ khác nhau ở độ chắc chắn: dùng when khi bạn biết việc đó sẽ xảy ra, chỉ là chưa đến lúc; dùng if khi việc đó có thể xảy ra, cũng có thể không. When I see Anna tomorrow, I'll give her the keys nghĩa là chắc chắn mai sẽ gặp Anna.",
+            "Đặt «kids» trước «will» trong cụm «kids will go».",
+            "«go» đứng sau «will» theo trật tự «kids will go».",
+            "«go» ở cuối cụm «kids will go», sau «will»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J555AA6RRPZ5M0030EB6-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J55EKYZ9QP0GNBE8ZETZ",
+          "tokens": [
+            "I'll",
+            "show",
+            "you",
+            "the",
+            "when",
+            "photos",
+            "I",
+            "see",
+            "you",
+            "on",
+            "Saturday."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "I photos when",
+            "photos when I",
+            "photos I when"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «photos» trước «when» trong cụm «photos when I». Khi nói về tương lai, cả vế when và vế if đều dùng hiện tại đơn, không dùng will. Hai từ khác nhau ở độ chắc chắn: dùng when khi bạn biết việc đó sẽ xảy ra, chỉ là chưa đến lúc; dùng if khi việc đó có thể xảy ra, cũng có thể không. When I see Anna tomorrow, I'll give her the keys nghĩa là chắc chắn mai sẽ gặp Anna."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "when + S + V(s) (chắc chắn xảy ra) ↔ if + S + V(s) (có thể xảy ra), S + will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J555AA6RRPZ5M0030EB7",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói về tương lai, cả vế when và vế if đều dùng hiện tại đơn, không dùng will. Hai từ khác nhau ở độ chắc chắn: dùng when khi bạn biết việc đó sẽ xảy ra, chỉ là chưa đến lúc; dùng if khi việc đó có thể xảy ra, cũng có thể không. When I see Anna tomorrow, I'll give her the keys nghĩa là chắc chắn mai sẽ gặp Anna.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc when + S + V(s) (chắc chắn xảy ra) ↔ if + S + V(s) (có thể xảy ra), S + will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J555AA6RRPZ5M0030EBB": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J539QR48WRWJ6BY3JAA7",
+        "sourceKey": "mixed-01M9M3J539QR48WRWJ6BY3JAA7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J539QR48WRWJ6BY3JAA7",
+        "sourceKey": "mixed-01M9M3J539QR48WRWJ6BY3JAA7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J53NRP02JA3B2AEYKSF6",
+        "sourceKey": "mixed-01M9M3J53NRP02JA3B2AEYKSF6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J53NRP02JA3B2AEYKSF6",
+        "sourceKey": "mixed-01M9M3J53NRP02JA3B2AEYKSF6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5479KZZSD9GRTRQAJQ0",
+        "sourceKey": "mixed-01M9M3J5479KZZSD9GRTRQAJQ0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5479KZZSD9GRTRQAJQ0",
+        "sourceKey": "mixed-01M9M3J5479KZZSD9GRTRQAJQ0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J54R991J6JB3486BWJAZ",
+        "sourceKey": "mixed-01M9M3J54R991J6JB3486BWJAZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J54R991J6JB3486BWJAZ",
+        "sourceKey": "mixed-01M9M3J54R991J6JB3486BWJAZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J555AA6RRPZ5M0030EB6",
+        "sourceKey": "mixed-01M9M3J555AA6RRPZ5M0030EB6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J555AA6RRPZ5M0030EB6",
+        "sourceKey": "mixed-01M9M3J555AA6RRPZ5M0030EB6-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,658 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-conditionals-formal",
+  "lessonId": "01M9QYAMNAPN7ASN0F4CMYHKMF",
+  "sourceSha256": "9badf37797be65232ff22ee2360d4c62cb3844f80fc7f66aadd4b63d6cfa2fca",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMNAPN7ASN0F4CMYHKMG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMNAPN7ASN0F4CMYHKMG-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMNBHVZH7G3SF6VST4J8",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "that the event",
+            "the that event",
+            "event the that",
+            "the event that"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«that» ở cuối cụm «the event that», sau «event».",
+            "«that» đứng sau «event» theo trật tự «the event that».",
+            "Đặt «the» trước «event» trong cụm «the event that».",
+            "Trong câu này dùng «the event that». In the event that nghĩa là trong trường hợp, nếu xảy ra chuyện. Bạn dùng nó thay if khi muốn chuẩn bị trước cho một việc có thể xảy ra, thường là việc không ai mong như cháy, mất điện, trễ chuyến. Sau cụm này là một mệnh đề đầy đủ (có chủ ngữ và động từ), và khi nói về tương lai thì động từ ở thì hiện tại, không dùng will: In the event that the train is delayed, please call the office. Nếu phía sau chỉ là một danh từ thì dùng in the event of: in the event of a fire."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMNAPN7ASN0F4CMYHKMG-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMNC543P0Z2039RYJVSF",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "the event of",
+            "the of event",
+            "of the event",
+            "event the of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the event of». In the event that nghĩa là trong trường hợp, nếu xảy ra chuyện. Bạn dùng nó thay if khi muốn chuẩn bị trước cho một việc có thể xảy ra, thường là việc không ai mong như cháy, mất điện, trễ chuyến. Sau cụm này là một mệnh đề đầy đủ (có chủ ngữ và động từ), và khi nói về tương lai thì động từ ở thì hiện tại, không dùng will: In the event that the train is delayed, please call the office. Nếu phía sau chỉ là một danh từ thì dùng in the event of: in the event of a fire.",
+            "«of» đứng sau «event» theo trật tự «the event of».",
+            "«of» ở cuối cụm «the event of», sau «event».",
+            "Đặt «the» trước «event» trong cụm «the event of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMNAPN7ASN0F4CMYHKMG-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMNC543P0Z2039RYJVSG",
+          "tokens": [
+            "In",
+            "event",
+            "the",
+            "that",
+            "your",
+            "order",
+            "arrives",
+            "damaged,",
+            "please",
+            "contact",
+            "our",
+            "customer",
+            "service",
+            "team",
+            "within",
+            "48",
+            "hours."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the that event",
+            "that the event",
+            "the event that"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «event» trong cụm «the event that». In the event that nghĩa là trong trường hợp, nếu xảy ra chuyện. Bạn dùng nó thay if khi muốn chuẩn bị trước cho một việc có thể xảy ra, thường là việc không ai mong như cháy, mất điện, trễ chuyến. Sau cụm này là một mệnh đề đầy đủ (có chủ ngữ và động từ), và khi nói về tương lai thì động từ ở thì hiện tại, không dùng will: In the event that the train is delayed, please call the office. Nếu phía sau chỉ là một danh từ thì dùng in the event of: in the event of a fire."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "in the event that + S + V (hiện tại) · in the event of + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMNBHVZH7G3SF6VST4J8",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "In the event that nghĩa là trong trường hợp, nếu xảy ra chuyện. Bạn dùng nó thay if khi muốn chuẩn bị trước cho một việc có thể xảy ra, thường là việc không ai mong như cháy, mất điện, trễ chuyến. Sau cụm này là một mệnh đề đầy đủ (có chủ ngữ và động từ), và khi nói về tương lai thì động từ ở thì hiện tại, không dùng will: In the event that the train is delayed, please call the office. Nếu phía sau chỉ là một danh từ thì dùng in the event of: in the event of a fire.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc in the event that + S + V (hiện tại) · in the event of + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMNBHVZH7G3SF6VST4J8": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMNC543P0Z2039RYJVSF": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMNC543P0Z2039RYJVSG": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMNRF1G1J53H6WNDK1WR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMNRF1G1J53H6WNDK1WR-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMNRF1G1J53H6WNDK1WS",
+          "blankStart": 25,
+          "blankEnd": 42,
+          "options": [
+            "that on condition",
+            "on that condition",
+            "condition on that",
+            "on condition that"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«that» ở cuối cụm «on condition that», sau «condition».",
+            "«that» đứng sau «condition» theo trật tự «on condition that».",
+            "Đặt «on» trước «condition» trong cụm «on condition that».",
+            "Trong câu này dùng «on condition that». On condition that nghĩa là với điều kiện là. Bạn dùng nó để đặt ra một điều kiện bắt buộc: việc kia chỉ được phép xảy ra khi điều kiện này được đáp ứng. Giống in the event that, khi nói về tương lai thì động từ sau cụm này dùng thì hiện tại, không dùng will: You can work from home on condition that you answer emails quickly."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMNRF1G1J53H6WNDK1WR-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMNSY48JJ5GM5WYW5MTR",
+          "blankStart": 32,
+          "blankEnd": 49,
+          "options": [
+            "on condition that",
+            "condition on that",
+            "on that condition",
+            "that on condition"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «on condition that». On condition that nghĩa là với điều kiện là. Bạn dùng nó để đặt ra một điều kiện bắt buộc: việc kia chỉ được phép xảy ra khi điều kiện này được đáp ứng. Giống in the event that, khi nói về tương lai thì động từ sau cụm này dùng thì hiện tại, không dùng will: You can work from home on condition that you answer emails quickly.",
+            "Đặt «on» trước «condition» trong cụm «on condition that».",
+            "«that» đứng sau «condition» theo trật tự «on condition that».",
+            "«that» ở cuối cụm «on condition that», sau «condition»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMNRF1G1J53H6WNDK1WR-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMNSY48JJ5GM5WYW5MTS",
+          "tokens": [
+            "I'll",
+            "give",
+            "you",
+            "a",
+            "discount",
+            "condition",
+            "on",
+            "that",
+            "you",
+            "pay",
+            "in",
+            "cash."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "on condition that",
+            "on that condition",
+            "that on condition"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «on» trước «condition» trong cụm «on condition that». On condition that nghĩa là với điều kiện là. Bạn dùng nó để đặt ra một điều kiện bắt buộc: việc kia chỉ được phép xảy ra khi điều kiện này được đáp ứng. Giống in the event that, khi nói về tương lai thì động từ sau cụm này dùng thì hiện tại, không dùng will: You can work from home on condition that you answer emails quickly."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can / will + V + on condition that + S + V (hiện tại)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMNRF1G1J53H6WNDK1WS",
+        "anchorSpans": [
+          {
+            "start": 25,
+            "end": 42,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "On condition that nghĩa là với điều kiện là. Bạn dùng nó để đặt ra một điều kiện bắt buộc: việc kia chỉ được phép xảy ra khi điều kiện này được đáp ứng. Giống in the event that, khi nói về tương lai thì động từ sau cụm này dùng thì hiện tại, không dùng will: You can work from home on condition that you answer emails quickly.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can / will + V + on condition that + S + V (hiện tại)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMNRF1G1J53H6WNDK1WS": [
+            {
+              "start": 25,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMNSY48JJ5GM5WYW5MTR": [
+            {
+              "start": 32,
+              "end": 49,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMNSY48JJ5GM5WYW5MTS": [
+            {
+              "start": 25,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMP56TSNE2D573HA8VQP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMP56TSNE2D573HA8VQP-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMP6HP9E791H3MMAQ95P",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "we left had",
+            "we had left",
+            "left we had",
+            "had we left"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«left» đứng sau «had» theo trật tự «we had left».",
+            "Trong câu này dùng «we had left». Suppose và supposing nghĩa là giả sử, thường đứng đầu câu và làm việc của if. Thì của động từ chọn y như sau if: việc có thể xảy ra thật dùng hiện tại và will; việc tưởng tượng dùng quá khứ và would; việc đã qua dùng had V3 và would have V3. Ví dụ: Supposing you lost your passport, what would you do?",
+            "«left» ở cuối cụm «we had left», sau «had».",
+            "Đặt «we» trước «had» trong cụm «we had left»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMP56TSNE2D573HA8VQP-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMPATD5H0WEKAWJ46C5Z",
+          "blankStart": 10,
+          "blankEnd": 23,
+          "options": [
+            "had we booked",
+            "we had booked",
+            "we booked had",
+            "booked we had"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «we» trước «had» trong cụm «we had booked».",
+            "Trong câu này dùng «we had booked». Suppose và supposing nghĩa là giả sử, thường đứng đầu câu và làm việc của if. Thì của động từ chọn y như sau if: việc có thể xảy ra thật dùng hiện tại và will; việc tưởng tượng dùng quá khứ và would; việc đã qua dùng had V3 và would have V3. Ví dụ: Supposing you lost your passport, what would you do?",
+            "«booked» đứng sau «had» theo trật tự «we had booked».",
+            "«booked» ở cuối cụm «we had booked», sau «had»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMP56TSNE2D573HA8VQP-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMPCNX1PB9M79RTD0ENG",
+          "tokens": [
+            "Suppose",
+            "had",
+            "Peter",
+            "told",
+            "us",
+            "about",
+            "the",
+            "problem,",
+            "we",
+            "could",
+            "have",
+            "fixed",
+            "it."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "told Peter had",
+            "Peter told had",
+            "Peter had told"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Peter» trước «had» trong cụm «Peter had told». Suppose và supposing nghĩa là giả sử, thường đứng đầu câu và làm việc của if. Thì của động từ chọn y như sau if: việc có thể xảy ra thật dùng hiện tại và will; việc tưởng tượng dùng quá khứ và would; việc đã qua dùng had V3 và would have V3. Ví dụ: Supposing you lost your passport, what would you do?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Suppose / Supposing + S + V (hiện tại · quá khứ · had V3), … · Suppose + S + V…? (… thì sao?)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMP56TSNE2D573HA8VQQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Suppose và supposing nghĩa là giả sử, thường đứng đầu câu và làm việc của if. Thì của động từ chọn y như sau if: việc có thể xảy ra thật dùng hiện tại và will; việc tưởng tượng dùng quá khứ và would; việc đã qua dùng had V3 và would have V3. Ví dụ: Supposing you lost your passport, what would you do?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Suppose / Supposing + S + V (hiện tại · quá khứ · had V3), … · Suppose + S + V…? (… thì sao?)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMP6HP9E791H3MMAQ95P": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMPHD3JQ789HJK4SF4RC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMPHD3JQ789HJK4SF4RC-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMPHD3JQ789HJK4SF4RD",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "company were to",
+            "were company to",
+            "to company were",
+            "company to were"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «company were to». Thêm were to vào vế if khi nói về một việc tương lai mà bạn thấy khó xảy ra, hoặc chỉ nêu ra để cùng tưởng tượng. Lập câu: If + S + were to + động từ nguyên thể, vế kết quả dùng would, could hoặc might. Ví dụ: If you were to ask me, I would say no. So với câu điều kiện loại 2 thường như If I lost my job, cách này dè dặt, trang trọng hơn và cho thấy rõ đây chỉ là giả định.",
+            "Đặt «company» trước «were» trong cụm «company were to».",
+            "«to» ở cuối cụm «company were to», sau «were».",
+            "«to» đứng sau «were» theo trật tự «company were to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMPHD3JQ789HJK4SF4RC-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMPJP263WYCGDXM8PA13",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "you to were",
+            "were you to",
+            "to you were",
+            "you were to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «were» theo trật tự «you were to».",
+            "Đặt «you» trước «were» trong cụm «you were to».",
+            "«to» ở cuối cụm «you were to», sau «were».",
+            "Trong câu này dùng «you were to». Thêm were to vào vế if khi nói về một việc tương lai mà bạn thấy khó xảy ra, hoặc chỉ nêu ra để cùng tưởng tượng. Lập câu: If + S + were to + động từ nguyên thể, vế kết quả dùng would, could hoặc might. Ví dụ: If you were to ask me, I would say no. So với câu điều kiện loại 2 thường như If I lost my job, cách này dè dặt, trang trọng hơn và cho thấy rõ đây chỉ là giả định."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMPHD3JQ789HJK4SF4RC-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMPJP263WYCGDXM8PA14",
+          "tokens": [
+            "If",
+            "were",
+            "it",
+            "to",
+            "rain",
+            "on",
+            "the",
+            "wedding",
+            "day,",
+            "the",
+            "guests",
+            "might",
+            "have",
+            "to",
+            "stay",
+            "inside."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it were to",
+            "it to were",
+            "to it were"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «it» trước «were» trong cụm «it were to». Thêm were to vào vế if khi nói về một việc tương lai mà bạn thấy khó xảy ra, hoặc chỉ nêu ra để cùng tưởng tượng. Lập câu: If + S + were to + động từ nguyên thể, vế kết quả dùng would, could hoặc might. Ví dụ: If you were to ask me, I would say no. So với câu điều kiện loại 2 thường như If I lost my job, cách này dè dặt, trang trọng hơn và cho thấy rõ đây chỉ là giả định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + were to + V, S + would / could / might + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMPHD3JQ789HJK4SF4RD",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thêm were to vào vế if khi nói về một việc tương lai mà bạn thấy khó xảy ra, hoặc chỉ nêu ra để cùng tưởng tượng. Lập câu: If + S + were to + động từ nguyên thể, vế kết quả dùng would, could hoặc might. Ví dụ: If you were to ask me, I would say no. So với câu điều kiện loại 2 thường như If I lost my job, cách này dè dặt, trang trọng hơn và cho thấy rõ đây chỉ là giả định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + were to + V, S + would / could / might + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMPHD3JQ789HJK4SF4RD": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMPJP263WYCGDXM8PA13": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMPJP263WYCGDXM8PA14": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMPZH9E0H6B1MZ6K8FRB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMPZH9E0H6B1MZ6K8FRB-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMQ05KQ4GE1H40C4S4V6",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "you have should",
+            "you should have",
+            "should you have",
+            "have you should"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «should» theo trật tự «you should have».",
+            "Trong câu này dùng «you should have». Thêm should vào vế if khi việc đó vẫn có thể xảy ra thật, nhưng bạn không nghĩ là nó sẽ xảy ra, giống nếu chẳng may hay nếu tình cờ. Should ở đây không có nghĩa là nên; nó giữ nguyên với mọi chủ ngữ và theo sau là động từ nguyên thể. Ví dụ: If you should need any help, please call me.",
+            "Đặt «you» trước «should» trong cụm «you should have».",
+            "«have» ở cuối cụm «you should have», sau «should»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMPZH9E0H6B1MZ6K8FRB-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMQ1RXTEPR594WXGGM6S",
+          "blankStart": 7,
+          "blankEnd": 26,
+          "options": [
+            "should goods arrive",
+            "goods should arrive",
+            "goods arrive should",
+            "arrive goods should"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «goods» trước «should» trong cụm «goods should arrive».",
+            "Trong câu này dùng «goods should arrive». Thêm should vào vế if khi việc đó vẫn có thể xảy ra thật, nhưng bạn không nghĩ là nó sẽ xảy ra, giống nếu chẳng may hay nếu tình cờ. Should ở đây không có nghĩa là nên; nó giữ nguyên với mọi chủ ngữ và theo sau là động từ nguyên thể. Ví dụ: If you should need any help, please call me.",
+            "«arrive» đứng sau «should» theo trật tự «goods should arrive».",
+            "«arrive» ở cuối cụm «goods should arrive», sau «should»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMPZH9E0H6B1MZ6K8FRB-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMQ1RXTEPR594WXGGM6T",
+          "tokens": [
+            "If",
+            "should",
+            "you",
+            "see",
+            "Mai",
+            "at",
+            "the",
+            "conference,",
+            "can",
+            "you",
+            "say",
+            "hello",
+            "to",
+            "her",
+            "for",
+            "me?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you see should",
+            "see you should",
+            "you should see"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «should» trong cụm «you should see». Thêm should vào vế if khi việc đó vẫn có thể xảy ra thật, nhưng bạn không nghĩ là nó sẽ xảy ra, giống nếu chẳng may hay nếu tình cờ. Should ở đây không có nghĩa là nên; nó giữ nguyên với mọi chủ ngữ và theo sau là động từ nguyên thể. Ví dụ: If you should need any help, please call me."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + should + V, (please) V · S + will / can / would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMQ05KQ4GE1H40C4S4V6",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thêm should vào vế if khi việc đó vẫn có thể xảy ra thật, nhưng bạn không nghĩ là nó sẽ xảy ra, giống nếu chẳng may hay nếu tình cờ. Should ở đây không có nghĩa là nên; nó giữ nguyên với mọi chủ ngữ và theo sau là động từ nguyên thể. Ví dụ: If you should need any help, please call me.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + should + V, (please) V · S + will / can / would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMQ05KQ4GE1H40C4S4V6": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMQ1RXTEPR594WXGGM6S": [
+            {
+              "start": 7,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMQ1RXTEPR594WXGGM6T": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMNAPN7ASN0F4CMYHKMG",
+        "sourceKey": "mixed-01M9QYAMNAPN7ASN0F4CMYHKMG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMNAPN7ASN0F4CMYHKMG",
+        "sourceKey": "mixed-01M9QYAMNAPN7ASN0F4CMYHKMG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMNRF1G1J53H6WNDK1WR",
+        "sourceKey": "mixed-01M9QYAMNRF1G1J53H6WNDK1WR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMNRF1G1J53H6WNDK1WR",
+        "sourceKey": "mixed-01M9QYAMNRF1G1J53H6WNDK1WR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMP56TSNE2D573HA8VQP",
+        "sourceKey": "mixed-01M9QYAMP56TSNE2D573HA8VQP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMP56TSNE2D573HA8VQP",
+        "sourceKey": "mixed-01M9QYAMP56TSNE2D573HA8VQP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMPHD3JQ789HJK4SF4RC",
+        "sourceKey": "mixed-01M9QYAMPHD3JQ789HJK4SF4RC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMPHD3JQ789HJK4SF4RC",
+        "sourceKey": "mixed-01M9QYAMPHD3JQ789HJK4SF4RC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMPZH9E0H6B1MZ6K8FRB",
+        "sourceKey": "mixed-01M9QYAMPZH9E0H6B1MZ6K8FRB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMPZH9E0H6B1MZ6K8FRB",
+        "sourceKey": "mixed-01M9QYAMPZH9E0H6B1MZ6K8FRB-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

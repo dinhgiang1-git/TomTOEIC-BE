@@ -1,0 +1,703 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-tag-questions",
+  "lessonId": "01M9M3J7NSQPSWZWV06SKDBM2W",
+  "sourceSha256": "742c8f9919d8ee26cfb62331e8801c585f5a9b6f8ab09868386a059add8fac76",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7NSQPSWZWV06SKDBM2X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7NSQPSWZWV06SKDBM2X-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7NSQPSWZWV06SKDBM2Z",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "was the at",
+            "was at the",
+            "the was at",
+            "at was the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «at» theo trật tự «was at the».",
+            "Trong câu này dùng «was at the». Câu hỏi đuôi là phần hỏi rất ngắn thêm vào cuối câu, để hỏi lại cho chắc hoặc mong người nghe đồng ý, giống phải không? hay nhỉ? trong tiếng Việt. Nếu câu có be (am, is, are, was, were), trợ động từ have/has hoặc động từ khuyết thiếu như will, can, should, thì đuôi lặp lại đúng từ đó. Đuôi luôn đi ngược chiều với câu: câu khẳng định đi với đuôi phủ định, câu phủ định đi với đuôi khẳng định, ví dụ We're late, aren't we? và She won't mind, will she?",
+            "«the» ở cuối cụm «was at the», sau «at».",
+            "Đặt «was» trước «at» trong cụm «was at the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7NSQPSWZWV06SKDBM2X-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7NSQPSWZWV06SKDBM32",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "to can't come",
+            "come can't to",
+            "can't to come",
+            "can't come to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «can't come to», sau «come».",
+            "Đặt «can't» trước «come» trong cụm «can't come to».",
+            "«to» đứng sau «come» theo trật tự «can't come to».",
+            "Trong câu này dùng «can't come to». Câu hỏi đuôi là phần hỏi rất ngắn thêm vào cuối câu, để hỏi lại cho chắc hoặc mong người nghe đồng ý, giống phải không? hay nhỉ? trong tiếng Việt. Nếu câu có be (am, is, are, was, were), trợ động từ have/has hoặc động từ khuyết thiếu như will, can, should, thì đuôi lặp lại đúng từ đó. Đuôi luôn đi ngược chiều với câu: câu khẳng định đi với đuôi phủ định, câu phủ định đi với đuôi khẳng định, ví dụ We're late, aren't we? và She won't mind, will she?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7NSQPSWZWV06SKDBM2X-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7NSQPSWZWV06SKDBM35",
+          "tokens": [
+            "You",
+            "at",
+            "weren't",
+            "the",
+            "office",
+            "yesterday,",
+            "were",
+            "you?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "weren't the at",
+            "weren't at the",
+            "the weren't at"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «weren't» trước «at» trong cụm «weren't at the». Câu hỏi đuôi là phần hỏi rất ngắn thêm vào cuối câu, để hỏi lại cho chắc hoặc mong người nghe đồng ý, giống phải không? hay nhỉ? trong tiếng Việt. Nếu câu có be (am, is, are, was, were), trợ động từ have/has hoặc động từ khuyết thiếu như will, can, should, thì đuôi lặp lại đúng từ đó. Đuôi luôn đi ngược chiều với câu: câu khẳng định đi với đuôi phủ định, câu phủ định đi với đuôi khẳng định, ví dụ We're late, aren't we? và She won't mind, will she?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be/have/modal …, be/have/modal + n't + đại từ? ↔ S + be/have/modal + not …, be/have/modal + đại từ?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7NSQPSWZWV06SKDBM2Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi đuôi là phần hỏi rất ngắn thêm vào cuối câu, để hỏi lại cho chắc hoặc mong người nghe đồng ý, giống phải không? hay nhỉ? trong tiếng Việt. Nếu câu có be (am, is, are, was, were), trợ động từ have/has hoặc động từ khuyết thiếu như will, can, should, thì đuôi lặp lại đúng từ đó. Đuôi luôn đi ngược chiều với câu: câu khẳng định đi với đuôi phủ định, câu phủ định đi với đuôi khẳng định, ví dụ We're late, aren't we? và She won't mind, will she?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be/have/modal …, be/have/modal + n't + đại từ? ↔ S + be/have/modal + not …, be/have/modal + đại từ?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7NSQPSWZWV06SKDBM2Z": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7NSQPSWZWV06SKDBM32": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7P6H5S30400Y762WPAS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7P6H5S30400Y762WPAS-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7P6H5S30400Y762WPAT",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "live near the",
+            "the live near",
+            "live the near",
+            "near live the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «live near the». Khi câu chỉ có động từ thường như work, live, send mà không có be hay trợ động từ nào để lặp lại, đuôi phải mượn do, does hoặc did, giống như khi đặt câu hỏi. Hiện tại đơn dùng do, hoặc does khi đại từ là he, she, it; quá khứ đơn dùng did cho mọi ngôi. Ví dụ: You know Peter, don't you?",
+            "«the» ở cuối cụm «live near the», sau «near».",
+            "«the» đứng sau «near» theo trật tự «live near the».",
+            "Đặt «live» trước «near» trong cụm «live near the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7P6H5S30400Y762WPAS-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7P6H5S30400Y762WPAW",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "sent the report",
+            "the sent report",
+            "sent report the",
+            "report sent the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sent the report». Khi câu chỉ có động từ thường như work, live, send mà không có be hay trợ động từ nào để lặp lại, đuôi phải mượn do, does hoặc did, giống như khi đặt câu hỏi. Hiện tại đơn dùng do, hoặc does khi đại từ là he, she, it; quá khứ đơn dùng did cho mọi ngôi. Ví dụ: You know Peter, don't you?",
+            "Đặt «sent» trước «the» trong cụm «sent the report».",
+            "«report» đứng sau «the» theo trật tự «sent the report».",
+            "«report» ở cuối cụm «sent the report», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7P6H5S30400Y762WPAS-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7P6H5S30400Y762WPAX",
+          "tokens": [
+            "They",
+            "accept",
+            "don't",
+            "credit",
+            "cards,",
+            "do",
+            "they?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't credit accept",
+            "credit don't accept",
+            "don't accept credit"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «don't» trước «accept» trong cụm «don't accept credit». Khi câu chỉ có động từ thường như work, live, send mà không có be hay trợ động từ nào để lặp lại, đuôi phải mượn do, does hoặc did, giống như khi đặt câu hỏi. Hiện tại đơn dùng do, hoặc does khi đại từ là he, she, it; quá khứ đơn dùng did cho mọi ngôi. Ví dụ: You know Peter, don't you?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V(s/es) …, don't/doesn't + đại từ? · S + V2 …, didn't + đại từ? · S + don't/doesn't/didn't + V …, do/does/did + đại từ?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7P6H5S30400Y762WPAT",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi câu chỉ có động từ thường như work, live, send mà không có be hay trợ động từ nào để lặp lại, đuôi phải mượn do, does hoặc did, giống như khi đặt câu hỏi. Hiện tại đơn dùng do, hoặc does khi đại từ là he, she, it; quá khứ đơn dùng did cho mọi ngôi. Ví dụ: You know Peter, don't you?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V(s/es) …, don't/doesn't + đại từ? · S + V2 …, didn't + đại từ? · S + don't/doesn't/didn't + V …, do/does/did + đại từ?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7P6H5S30400Y762WPAT": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7P6H5S30400Y762WPAW": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7P6H5S30400Y762WPAX": [
+            {
+              "start": 5,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7PDKWCK9MQ0D5FEQ8R8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7PDKWCK9MQ0D5FEQ8R8-0",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J7PR14GNRW2S5DAJ6M02",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "for boxes are",
+            "are boxes for",
+            "boxes for are",
+            "boxes are for"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«for» ở cuối cụm «boxes are for», sau «are».",
+            "Đặt «boxes» trước «are» trong cụm «boxes are for».",
+            "«for» đứng sau «are» theo trật tự «boxes are for».",
+            "Trong câu này dùng «boxes are for». Đuôi không nhắc lại tên người hay danh từ mà thay bằng đại từ. Người nam dùng he, người nữ dùng she, vật hay nơi chốn và this, that dùng it, danh từ số nhiều và these, those dùng they. Ví dụ: Mr Long is in Singapore, isn't he?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7PDKWCK9MQ0D5FEQ8R8-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J7PWWBHSKJQE936HC2JZ",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "is Hoa the",
+            "Hoa is the",
+            "Hoa the is",
+            "the Hoa is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «Hoa» trước «is» trong cụm «Hoa is the».",
+            "Trong câu này dùng «Hoa is the». Đuôi không nhắc lại tên người hay danh từ mà thay bằng đại từ. Người nam dùng he, người nữ dùng she, vật hay nơi chốn và this, that dùng it, danh từ số nhiều và these, those dùng they. Ví dụ: Mr Long is in Singapore, isn't he?",
+            "«the» đứng sau «is» theo trật tự «Hoa is the».",
+            "«the» ở cuối cụm «Hoa is the», sau «is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7PDKWCK9MQ0D5FEQ8R8-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7PDKWCK9MQ0D5FEQ8R9",
+          "tokens": [
+            "Linh",
+            "on",
+            "is",
+            "holiday",
+            "this",
+            "week,",
+            "isn't",
+            "she?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is holiday on",
+            "is on holiday",
+            "holiday is on"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «on» trong cụm «is on holiday». Đuôi không nhắc lại tên người hay danh từ mà thay bằng đại từ. Người nam dùng he, người nữ dùng she, vật hay nơi chốn và this, that dùng it, danh từ số nhiều và these, those dùng they. Ví dụ: Mr Long is in Singapore, isn't he?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "tên / N + V …, aux + he/she/it/they? · everyone/somebody + V …, aux + they? · There is/are …, aux + there?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7PDKWCK9MQ0D5FEQ8R9",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đuôi không nhắc lại tên người hay danh từ mà thay bằng đại từ. Người nam dùng he, người nữ dùng she, vật hay nơi chốn và this, that dùng it, danh từ số nhiều và these, those dùng they. Ví dụ: Mr Long is in Singapore, isn't he?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc tên / N + V …, aux + he/she/it/they? · everyone/somebody + V …, aux + they? · There is/are …, aux + there?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7PDKWCK9MQ0D5FEQ8R9": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7PWWBHSKJQE936HC2K7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7PWWBHSKJQE936HC2K7-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9M3J7Q1BZBF92KH1X4X2K3G",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "hardly could hear",
+            "could hear hardly",
+            "could hardly hear",
+            "hear could hardly"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «could» trước «hardly» trong cụm «could hardly hear».",
+            "«hear» đứng sau «hardly» theo trật tự «could hardly hear».",
+            "Trong câu này dùng «could hardly hear». Never (không bao giờ, chưa bao giờ), hardly (hầu như không) và nobody (không ai) làm câu mang nghĩa phủ định dù không có not. Vì vậy câu được tính là câu phủ định, và đuôi phải ở dạng khẳng định. Ví dụ: She never takes the lift, does she?",
+            "«hear» ở cuối cụm «could hardly hear», sau «hardly»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7PWWBHSKJQE936HC2K7-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9M3J7Q1BZBF92KH1X4X2K3Q",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "never was late",
+            "was late never",
+            "late was never",
+            "was never late"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «was» trước «never» trong cụm «was never late».",
+            "«late» đứng sau «never» theo trật tự «was never late».",
+            "«late» ở cuối cụm «was never late», sau «never».",
+            "Trong câu này dùng «was never late». Never (không bao giờ, chưa bao giờ), hardly (hầu như không) và nobody (không ai) làm câu mang nghĩa phủ định dù không có not. Vì vậy câu được tính là câu phủ định, và đuôi phải ở dạng khẳng định. Ví dụ: She never takes the lift, does she?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7PWWBHSKJQE936HC2K7-2",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9M3J7Q1BZBF92KH1X4X2K3V",
+          "tokens": [
+            "You",
+            "hardly",
+            "could",
+            "breathe",
+            "on",
+            "that",
+            "crowded",
+            "bus,",
+            "could",
+            "you?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "breathe could hardly",
+            "could breathe hardly",
+            "could hardly breathe"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «could» trước «hardly» trong cụm «could hardly breathe». Never (không bao giờ, chưa bao giờ), hardly (hầu như không) và nobody (không ai) làm câu mang nghĩa phủ định dù không có not. Vì vậy câu được tính là câu phủ định, và đuôi phải ở dạng khẳng định. Ví dụ: She never takes the lift, does she?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + never/hardly + V …, aux + đại từ? · Nobody + V …, aux + they?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7PWWBHSKJQE936HC2K8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Never (không bao giờ, chưa bao giờ), hardly (hầu như không) và nobody (không ai) làm câu mang nghĩa phủ định dù không có not. Vì vậy câu được tính là câu phủ định, và đuôi phải ở dạng khẳng định. Ví dụ: She never takes the lift, does she?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + never/hardly + V …, aux + đại từ? · Nobody + V …, aux + they?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7Q1BZBF92KH1X4X2K3G": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7Q9Y3KSC1GS7DEDXNGP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7Q9Y3KSC1GS7DEDXNGP-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7QCV9NWS7TR8V7WAE2S",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "lights when you",
+            "when lights you",
+            "you lights when",
+            "lights you when"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «lights when you». Ba kiểu câu có đuôi riêng, không chọn theo cách thường. Câu khẳng định bắt đầu bằng I'm đi với aren't I?, vì am và not không có dạng viết gọn chung. Câu rủ rê Let's… đi với shall we? để hỏi người nghe có đồng ý không. Câu mệnh lệnh, tức là câu bảo hay nhờ ai làm gì, bắt đầu bằng động từ nguyên thể hoặc Don't, thường đi với will you?: Sign here, will you?",
+            "Đặt «lights» trước «when» trong cụm «lights when you».",
+            "«you» ở cuối cụm «lights when you», sau «when».",
+            "«you» đứng sau «when» theo trật tự «lights when you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7Q9Y3KSC1GS7DEDXNGP-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7QCV9NWS7TR8V7WAE2T",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "in not your",
+            "not your in",
+            "not in your",
+            "your not in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «not» trước «in» trong cụm «not in your».",
+            "«your» đứng sau «in» theo trật tự «not in your».",
+            "Trong câu này dùng «not in your». Ba kiểu câu có đuôi riêng, không chọn theo cách thường. Câu khẳng định bắt đầu bằng I'm đi với aren't I?, vì am và not không có dạng viết gọn chung. Câu rủ rê Let's… đi với shall we? để hỏi người nghe có đồng ý không. Câu mệnh lệnh, tức là câu bảo hay nhờ ai làm gì, bắt đầu bằng động từ nguyên thể hoặc Don't, thường đi với will you?: Sign here, will you?",
+            "«your» ở cuối cụm «not in your», sau «in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7Q9Y3KSC1GS7DEDXNGP-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7QB04R35S6TQ0VS9SZR",
+          "tokens": [
+            "Let's",
+            "a",
+            "take",
+            "short",
+            "break,",
+            "shall",
+            "we?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "short take a",
+            "take short a",
+            "take a short"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «take» trước «a» trong cụm «take a short». Ba kiểu câu có đuôi riêng, không chọn theo cách thường. Câu khẳng định bắt đầu bằng I'm đi với aren't I?, vì am và not không có dạng viết gọn chung. Câu rủ rê Let's… đi với shall we? để hỏi người nghe có đồng ý không. Câu mệnh lệnh, tức là câu bảo hay nhờ ai làm gì, bắt đầu bằng động từ nguyên thể hoặc Don't, thường đi với will you?: Sign here, will you?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I'm …, aren't I? · I'm not …, am I? · Let's + V …, shall we? · V / Don't + V …, will you?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7QB04R35S6TQ0VS9SZP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ba kiểu câu có đuôi riêng, không chọn theo cách thường. Câu khẳng định bắt đầu bằng I'm đi với aren't I?, vì am và not không có dạng viết gọn chung. Câu rủ rê Let's… đi với shall we? để hỏi người nghe có đồng ý không. Câu mệnh lệnh, tức là câu bảo hay nhờ ai làm gì, bắt đầu bằng động từ nguyên thể hoặc Don't, thường đi với will you?: Sign here, will you?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I'm …, aren't I? · I'm not …, am I? · Let's + V …, shall we? · V / Don't + V …, will you?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7QB04R35S6TQ0VS9SZR": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7QCV9NWS7TR8V7WAE37",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7QCV9NWS7TR8V7WAE37-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7QN8QZAGJJR210YTRCQ",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "was a delicious",
+            "delicious was a",
+            "a was delicious",
+            "was delicious a"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was a delicious». Cùng một câu hỏi đuôi có thể mang hai ý, tuỳ cách bạn đọc phần đuôi. Lên giọng ở đuôi nghĩa là bạn chưa chắc và thật sự hỏi, giống phải không? trong tiếng Việt. Xuống giọng nghĩa là bạn khá chắc, chỉ mong người nghe đồng ý, giống nhỉ: The food here is great, isn't it?",
+            "«delicious» ở cuối cụm «was a delicious», sau «a».",
+            "Đặt «was» trước «a» trong cụm «was a delicious».",
+            "«delicious» đứng sau «a» theo trật tự «was a delicious»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7QCV9NWS7TR8V7WAE37-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7QPKGFP2CCBC9F8611E",
+          "blankStart": 23,
+          "blankEnd": 37,
+          "options": [
+            "Your is flight",
+            "flight Your is",
+            "is Your flight",
+            "Your flight is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» đứng sau «flight» theo trật tự «Your flight is».",
+            "Đặt «Your» trước «flight» trong cụm «Your flight is».",
+            "«is» ở cuối cụm «Your flight is», sau «flight».",
+            "Trong câu này dùng «Your flight is». Cùng một câu hỏi đuôi có thể mang hai ý, tuỳ cách bạn đọc phần đuôi. Lên giọng ở đuôi nghĩa là bạn chưa chắc và thật sự hỏi, giống phải không? trong tiếng Việt. Xuống giọng nghĩa là bạn khá chắc, chỉ mong người nghe đồng ý, giống nhỉ: The food here is great, isn't it?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7QCV9NWS7TR8V7WAE37-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7QPKGFP2CCBC9F8611F",
+          "tokens": [
+            "I'm",
+            "sure",
+            "not",
+            "about",
+            "the",
+            "address.",
+            "The",
+            "office",
+            "is",
+            "on",
+            "the",
+            "fifth",
+            "floor,",
+            "isn't",
+            "it?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not sure about",
+            "about not sure",
+            "not about sure"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «not» trước «sure» trong cụm «not sure about». Cùng một câu hỏi đuôi có thể mang hai ý, tuỳ cách bạn đọc phần đuôi. Lên giọng ở đuôi nghĩa là bạn chưa chắc và thật sự hỏi, giống phải không? trong tiếng Việt. Xuống giọng nghĩa là bạn khá chắc, chỉ mong người nghe đồng ý, giống nhỉ: The food here is great, isn't it?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "…, isn't it? ↗ (hỏi thật) ↔ …, isn't it? ↘ (mong đồng ý)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7QN8QZAGJJR210YTRCP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cùng một câu hỏi đuôi có thể mang hai ý, tuỳ cách bạn đọc phần đuôi. Lên giọng ở đuôi nghĩa là bạn chưa chắc và thật sự hỏi, giống phải không? trong tiếng Việt. Xuống giọng nghĩa là bạn khá chắc, chỉ mong người nghe đồng ý, giống nhỉ: The food here is great, isn't it?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc …, isn't it? ↗ (hỏi thật) ↔ …, isn't it? ↘ (mong đồng ý)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7QN8QZAGJJR210YTRCQ": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7QPKGFP2CCBC9F8611E": [
+            {
+              "start": 23,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7QPKGFP2CCBC9F8611F": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7NSQPSWZWV06SKDBM2X",
+        "sourceKey": "mixed-01M9M3J7NSQPSWZWV06SKDBM2X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7NSQPSWZWV06SKDBM2X",
+        "sourceKey": "mixed-01M9M3J7NSQPSWZWV06SKDBM2X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7P6H5S30400Y762WPAS",
+        "sourceKey": "mixed-01M9M3J7P6H5S30400Y762WPAS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7P6H5S30400Y762WPAS",
+        "sourceKey": "mixed-01M9M3J7P6H5S30400Y762WPAS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7PDKWCK9MQ0D5FEQ8R8",
+        "sourceKey": "mixed-01M9M3J7PDKWCK9MQ0D5FEQ8R8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7PDKWCK9MQ0D5FEQ8R8",
+        "sourceKey": "mixed-01M9M3J7PDKWCK9MQ0D5FEQ8R8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7PWWBHSKJQE936HC2K7",
+        "sourceKey": "mixed-01M9M3J7PWWBHSKJQE936HC2K7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7PWWBHSKJQE936HC2K7",
+        "sourceKey": "mixed-01M9M3J7PWWBHSKJQE936HC2K7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7Q9Y3KSC1GS7DEDXNGP",
+        "sourceKey": "mixed-01M9M3J7Q9Y3KSC1GS7DEDXNGP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7Q9Y3KSC1GS7DEDXNGP",
+        "sourceKey": "mixed-01M9M3J7Q9Y3KSC1GS7DEDXNGP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7QCV9NWS7TR8V7WAE37",
+        "sourceKey": "mixed-01M9M3J7QCV9NWS7TR8V7WAE37-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7QCV9NWS7TR8V7WAE37",
+        "sourceKey": "mixed-01M9M3J7QCV9NWS7TR8V7WAE37-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

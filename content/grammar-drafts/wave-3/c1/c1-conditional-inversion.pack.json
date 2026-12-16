@@ -1,0 +1,762 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-conditional-inversion",
+  "lessonId": "01M9QYAN22WKEAQXTGQQDJB3SE",
+  "sourceSha256": "00e1246a87f747a5e3753b5621f82fe7983697b3e07814d3f19518db3c733485",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAN23XPFJMXRH46X3DGPS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN23XPFJMXRH46X3DGPS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN24KXVBGMENHC3F2KET",
+          "blankStart": 33,
+          "blankEnd": 47,
+          "options": [
+            "will we refund",
+            "we refund will",
+            "we will refund",
+            "refund we will"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «we» trước «will» trong cụm «we will refund».",
+            "«refund» đứng sau «will» theo trật tự «we will refund».",
+            "Trong câu này dùng «we will refund». Dùng khi nói về một việc có thể xảy ra nhưng khả năng không cao, nghĩa là nếu có, nếu chẳng may. Bạn bỏ if và đưa should lên trước chủ ngữ, sau đó là động từ nguyên thể: If you should need help → Should you need help, please call me. Should ở đây không có nghĩa là nên, và động từ sau nó luôn ở dạng nguyên thể, kể cả với he, she, it.",
+            "«refund» ở cuối cụm «we will refund», sau «will»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN23XPFJMXRH46X3DGPS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN25ZYR9Z5W2FGT353S0",
+          "blankStart": 32,
+          "blankEnd": 53,
+          "options": [
+            "can passengers rebook",
+            "rebook passengers can",
+            "passengers rebook can",
+            "passengers can rebook"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «passengers» trước «can» trong cụm «passengers can rebook».",
+            "«rebook» ở cuối cụm «passengers can rebook», sau «can».",
+            "«rebook» đứng sau «can» theo trật tự «passengers can rebook».",
+            "Trong câu này dùng «passengers can rebook». Dùng khi nói về một việc có thể xảy ra nhưng khả năng không cao, nghĩa là nếu có, nếu chẳng may. Bạn bỏ if và đưa should lên trước chủ ngữ, sau đó là động từ nguyên thể: If you should need help → Should you need help, please call me. Should ở đây không có nghĩa là nên, và động từ sau nó luôn ở dạng nguyên thể, kể cả với he, she, it."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN23XPFJMXRH46X3DGPS-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN25ZYR9Z5W2FGT353S1",
+          "tokens": [
+            "Please",
+            "let",
+            "reception",
+            "should",
+            "know",
+            "you",
+            "need",
+            "an",
+            "extra",
+            "towel."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "know you should",
+            "you know should",
+            "know should you"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «know» trước «should» trong cụm «know should you». Dùng khi nói về một việc có thể xảy ra nhưng khả năng không cao, nghĩa là nếu có, nếu chẳng may. Bạn bỏ if và đưa should lên trước chủ ngữ, sau đó là động từ nguyên thể: If you should need help → Should you need help, please call me. Should ở đây không có nghĩa là nên, và động từ sau nó luôn ở dạng nguyên thể, kể cả với he, she, it."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "should + S + V (nguyên thể), câu mệnh lệnh · S + will / can / would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN24KXVBGMENHC3F2KES",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi nói về một việc có thể xảy ra nhưng khả năng không cao, nghĩa là nếu có, nếu chẳng may. Bạn bỏ if và đưa should lên trước chủ ngữ, sau đó là động từ nguyên thể: If you should need help → Should you need help, please call me. Should ở đây không có nghĩa là nên, và động từ sau nó luôn ở dạng nguyên thể, kể cả với he, she, it.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc should + S + V (nguyên thể), câu mệnh lệnh · S + will / can / would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN24KXVBGMENHC3F2KET": [
+            {
+              "start": 33,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN25ZYR9Z5W2FGT353S0": [
+            {
+              "start": 32,
+              "end": 53,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN25ZYR9Z5W2FGT353S1": [
+            {
+              "start": 21,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN2GG546W0N3EGDD11MQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN2GG546W0N3EGDD11MQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN2GG546W0N3EGDD11MR",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "ask I would",
+            "I ask would",
+            "would I ask",
+            "I would ask"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«ask» ở cuối cụm «I would ask», sau «would».",
+            "«ask» đứng sau «would» theo trật tự «I would ask».",
+            "Đặt «I» trước «would» trong cụm «I would ask».",
+            "Trong câu này dùng «I would ask». Dùng thay cho vế If S were… của câu điều kiện loại 2, tức là nói về một điều không có thật ở hiện tại. Bạn bỏ if và đưa were lên trước chủ ngữ: Were I in your position, I would accept the offer. Were ở đây chính là động từ be, sau chủ ngữ là phần nói thêm như danh từ, tính từ hay cụm chỉ nơi chốn. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN2GG546W0N3EGDD11MQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN2JRQT3XF0BRC9P1X13",
+          "blankStart": 35,
+          "blankEnd": 47,
+          "options": [
+            "I could walk",
+            "walk I could",
+            "I walk could",
+            "could I walk"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I could walk». Dùng thay cho vế If S were… của câu điều kiện loại 2, tức là nói về một điều không có thật ở hiện tại. Bạn bỏ if và đưa were lên trước chủ ngữ: Were I in your position, I would accept the offer. Were ở đây chính là động từ be, sau chủ ngữ là phần nói thêm như danh từ, tính từ hay cụm chỉ nơi chốn. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể.",
+            "«walk» ở cuối cụm «I could walk», sau «could».",
+            "«walk» đứng sau «could» theo trật tự «I could walk».",
+            "Đặt «I» trước «could» trong cụm «I could walk»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN2GG546W0N3EGDD11MQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN2JRQT3XF0BRC9P1X14",
+          "tokens": [
+            "Were",
+            "she",
+            "here",
+            "now,",
+            "would",
+            "she",
+            "know",
+            "exactly",
+            "what",
+            "to",
+            "do."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "she would know",
+            "she know would",
+            "know she would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «she» trước «would» trong cụm «she would know». Dùng thay cho vế If S were… của câu điều kiện loại 2, tức là nói về một điều không có thật ở hiện tại. Bạn bỏ if và đưa were lên trước chủ ngữ: Were I in your position, I would accept the offer. Were ở đây chính là động từ be, sau chủ ngữ là phần nói thêm như danh từ, tính từ hay cụm chỉ nơi chốn. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "were + S + (N / Adj / cụm giới từ), S + would / could / might + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN2GG546W0N3EGDD11MR",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng thay cho vế If S were… của câu điều kiện loại 2, tức là nói về một điều không có thật ở hiện tại. Bạn bỏ if và đưa were lên trước chủ ngữ: Were I in your position, I would accept the offer. Were ở đây chính là động từ be, sau chủ ngữ là phần nói thêm như danh từ, tính từ hay cụm chỉ nơi chốn. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc were + S + (N / Adj / cụm giới từ), S + would / could / might + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN2GG546W0N3EGDD11MR": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN2JRQT3XF0BRC9P1X13": [
+            {
+              "start": 35,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN2JRQT3XF0BRC9P1X14": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN2XZ7XH978AWM4H50ZG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN2XZ7XH978AWM4H50ZG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN2ZRWYHHJA8FP5AKV2G",
+          "blankStart": 43,
+          "blankEnd": 56,
+          "options": [
+            "would to have",
+            "would have to",
+            "to would have",
+            "have would to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «have» theo trật tự «would have to».",
+            "Trong câu này dùng «would have to». Dùng thay cho If S were to V, để nói về một việc tưởng tượng trong tương lai mà khả năng xảy ra rất thấp. Bạn bỏ if, đưa were lên đầu, giữ nguyên to và động từ nguyên thể: Were the company to close, hundreds of people would lose their jobs. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể.",
+            "«to» ở cuối cụm «would have to», sau «have».",
+            "Đặt «would» trước «have» trong cụm «would have to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN2XZ7XH978AWM4H50ZG-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN34J0K7H610M71CAAWZ",
+          "blankStart": 34,
+          "blankEnd": 47,
+          "options": [
+            "to would have",
+            "would to have",
+            "would have to",
+            "have would to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «would have to», sau «have».",
+            "«to» đứng sau «have» theo trật tự «would have to».",
+            "Trong câu này dùng «would have to». Dùng thay cho If S were to V, để nói về một việc tưởng tượng trong tương lai mà khả năng xảy ra rất thấp. Bạn bỏ if, đưa were lên đầu, giữ nguyên to và động từ nguyên thể: Were the company to close, hundreds of people would lose their jobs. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể.",
+            "Đặt «would» trước «have» trong cụm «would have to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN2XZ7XH978AWM4H50ZG-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN38CMHXWQRJ6GHMKA49",
+          "tokens": [
+            "Were",
+            "petrol",
+            "prices",
+            "to",
+            "double,",
+            "I",
+            "go",
+            "would",
+            "to",
+            "work",
+            "by",
+            "bus."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "to would go",
+            "would go to",
+            "would to go"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «would» trước «go» trong cụm «would go to». Dùng thay cho If S were to V, để nói về một việc tưởng tượng trong tương lai mà khả năng xảy ra rất thấp. Bạn bỏ if, đưa were lên đầu, giữ nguyên to và động từ nguyên thể: Were the company to close, hundreds of people would lose their jobs. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "were + S + to V, S + would / could / might + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN2ZRWYHHJA8FP5AKV2F",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng thay cho If S were to V, để nói về một việc tưởng tượng trong tương lai mà khả năng xảy ra rất thấp. Bạn bỏ if, đưa were lên đầu, giữ nguyên to và động từ nguyên thể: Were the company to close, hundreds of people would lose their jobs. Vế kết quả dùng would, could hoặc might cùng động từ nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc were + S + to V, S + would / could / might + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN2ZRWYHHJA8FP5AKV2G": [
+            {
+              "start": 43,
+              "end": 56,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN3C5XZ9HNS8K9A51QP8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN3C5XZ9HNS8K9A51QP8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN3D85XEQ4D4H2VHVS1S",
+          "blankStart": 33,
+          "blankEnd": 45,
+          "options": [
+            "I have would",
+            "would I have",
+            "have I would",
+            "I would have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» đứng sau «would» theo trật tự «I would have».",
+            "Đặt «I» trước «would» trong cụm «I would have».",
+            "«have» ở cuối cụm «I would have», sau «would».",
+            "Trong câu này dùng «I would have». Dùng thay cho If S had V3 của câu điều kiện loại 3, nói về một việc trong quá khứ đã không xảy ra. Bạn bỏ if, đưa had lên trước chủ ngữ, còn quá khứ phân từ (V3) giữ nguyên chỗ: Had I known about the traffic, I would have left earlier. Vế kết quả giữ như khi có if, thường là would have, could have hay might have cùng V3."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN3C5XZ9HNS8K9A51QP8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN3E3PD625WE74HM7FH6",
+          "blankStart": 29,
+          "blankEnd": 43,
+          "options": [
+            "have she could",
+            "she have could",
+            "could she have",
+            "she could have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» ở cuối cụm «she could have», sau «could».",
+            "«have» đứng sau «could» theo trật tự «she could have».",
+            "Đặt «she» trước «could» trong cụm «she could have».",
+            "Trong câu này dùng «she could have». Dùng thay cho If S had V3 của câu điều kiện loại 3, nói về một việc trong quá khứ đã không xảy ra. Bạn bỏ if, đưa had lên trước chủ ngữ, còn quá khứ phân từ (V3) giữ nguyên chỗ: Had I known about the traffic, I would have left earlier. Vế kết quả giữ như khi có if, thường là would have, could have hay might have cùng V3."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN3C5XZ9HNS8K9A51QP8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN3FP9NS5S5RWQH4A776",
+          "tokens": [
+            "Had",
+            "Tuan",
+            "booked",
+            "earlier,",
+            "might",
+            "he",
+            "have",
+            "got",
+            "a",
+            "cheaper",
+            "flight."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "have he might",
+            "he might have",
+            "he have might"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «he» trước «might» trong cụm «he might have». Dùng thay cho If S had V3 của câu điều kiện loại 3, nói về một việc trong quá khứ đã không xảy ra. Bạn bỏ if, đưa had lên trước chủ ngữ, còn quá khứ phân từ (V3) giữ nguyên chỗ: Had I known about the traffic, I would have left earlier. Vế kết quả giữ như khi có if, thường là would have, could have hay might have cùng V3."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "had + S + V3, S + would / could / might have + V3 · had + S + been + …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN3D85XEQ4D4H2VHVS1S",
+        "anchorSpans": [
+          {
+            "start": 33,
+            "end": 45,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng thay cho If S had V3 của câu điều kiện loại 3, nói về một việc trong quá khứ đã không xảy ra. Bạn bỏ if, đưa had lên trước chủ ngữ, còn quá khứ phân từ (V3) giữ nguyên chỗ: Had I known about the traffic, I would have left earlier. Vế kết quả giữ như khi có if, thường là would have, could have hay might have cùng V3.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc had + S + V3, S + would / could / might have + V3 · had + S + been + …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN3D85XEQ4D4H2VHVS1S": [
+            {
+              "start": 33,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN3E3PD625WE74HM7FH6": [
+            {
+              "start": 29,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN3FP9NS5S5RWQH4A776": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN3TXJ38QCDD578JDJ0G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN3TXJ38QCDD578JDJ0G-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN3TXJ38QCDD578JDJ0H",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "I not checked",
+            "not I checked",
+            "checked I not",
+            "I checked not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I not checked». Khi vế điều kiện đảo ngữ mang nghĩa nếu không…, not đặt ngay sau chủ ngữ, không gắn vào had, should hay were: Had I not seen the sign, I would have got lost. Cách này dùng chung cho cả ba kiểu: Had S not V3 cho quá khứ, Should S not V cho việc có thể xảy ra, Were S not… cho điều trái với hiện tại. Phần còn lại của câu giữ nguyên như dạng khẳng định.",
+            "Đặt «I» trước «not» trong cụm «I not checked».",
+            "«checked» ở cuối cụm «I not checked», sau «not».",
+            "«checked» đứng sau «not» theo trật tự «I not checked»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN3TXJ38QCDD578JDJ0G-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN3V0Y7GTCKDKXW9F0BX",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "not you receive",
+            "receive you not",
+            "you not receive",
+            "you receive not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «you» trước «not» trong cụm «you not receive».",
+            "«receive» ở cuối cụm «you not receive», sau «not».",
+            "Trong câu này dùng «you not receive». Khi vế điều kiện đảo ngữ mang nghĩa nếu không…, not đặt ngay sau chủ ngữ, không gắn vào had, should hay were: Had I not seen the sign, I would have got lost. Cách này dùng chung cho cả ba kiểu: Had S not V3 cho quá khứ, Should S not V cho việc có thể xảy ra, Were S not… cho điều trái với hiện tại. Phần còn lại của câu giữ nguyên như dạng khẳng định.",
+            "«receive» đứng sau «not» theo trật tự «you not receive»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN3TXJ38QCDD578JDJ0G-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN3V0Y7GTCKDKXW9F0BY",
+          "tokens": [
+            "Were",
+            "not",
+            "he",
+            "so",
+            "busy,",
+            "he",
+            "would",
+            "join",
+            "us",
+            "for",
+            "dinner."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "so he not",
+            "he so not",
+            "he not so"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «he» trước «not» trong cụm «he not so». Khi vế điều kiện đảo ngữ mang nghĩa nếu không…, not đặt ngay sau chủ ngữ, không gắn vào had, should hay were: Had I not seen the sign, I would have got lost. Cách này dùng chung cho cả ba kiểu: Had S not V3 cho quá khứ, Should S not V cho việc có thể xảy ra, Were S not… cho điều trái với hiện tại. Phần còn lại của câu giữ nguyên như dạng khẳng định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "had + S + not + V3 · should + S + not + V · were + S + not + …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN3TXJ38QCDD578JDJ0H",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi vế điều kiện đảo ngữ mang nghĩa nếu không…, not đặt ngay sau chủ ngữ, không gắn vào had, should hay were: Had I not seen the sign, I would have got lost. Cách này dùng chung cho cả ba kiểu: Had S not V3 cho quá khứ, Should S not V cho việc có thể xảy ra, Were S not… cho điều trái với hiện tại. Phần còn lại của câu giữ nguyên như dạng khẳng định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc had + S + not + V3 · should + S + not + V · were + S + not + …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN3TXJ38QCDD578JDJ0H": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN3V0Y7GTCKDKXW9F0BX": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN3V0Y7GTCKDKXW9F0BY": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN47M7H0SJ8DXDMF6D48",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN47M7H0SJ8DXDMF6D48-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN481HMR5S092X786Y6B",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "not it for",
+            "it for not",
+            "it not for",
+            "for it not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «it» trước «not» trong cụm «it not for».",
+            "«for» đứng sau «not» theo trật tự «it not for».",
+            "Trong câu này dùng «it not for». Hai cụm cố định này nghĩa là nếu không có một người hay một thứ nào đó thì mọi chuyện đã khác. Were it not for + N nói về hiện tại hoặc điều luôn đúng, vế sau dùng would + V: Were it not for my parents, I couldn't afford the rent. Had it not been for + N nói về một việc trong quá khứ, vế sau dùng would have + V3: Had it not been for the GPS, we would have got lost.",
+            "«for» ở cuối cụm «it not for», sau «not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN47M7H0SJ8DXDMF6D48-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN481HMR5S092X786Y6C",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "not it been",
+            "it been not",
+            "it not been",
+            "been it not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «it» trước «not» trong cụm «it not been».",
+            "«been» đứng sau «not» theo trật tự «it not been».",
+            "Trong câu này dùng «it not been». Hai cụm cố định này nghĩa là nếu không có một người hay một thứ nào đó thì mọi chuyện đã khác. Were it not for + N nói về hiện tại hoặc điều luôn đúng, vế sau dùng would + V: Were it not for my parents, I couldn't afford the rent. Had it not been for + N nói về một việc trong quá khứ, vế sau dùng would have + V3: Had it not been for the GPS, we would have got lost.",
+            "«been» ở cuối cụm «it not been», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN47M7H0SJ8DXDMF6D48-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAN4948XSHT1172XKX1D5",
+          "tokens": [
+            "Were",
+            "not",
+            "it",
+            "for",
+            "online",
+            "orders,",
+            "the",
+            "shop",
+            "would",
+            "struggle",
+            "to",
+            "survive."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it for not",
+            "for it not",
+            "it not for"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «it» trước «not» trong cụm «it not for». Hai cụm cố định này nghĩa là nếu không có một người hay một thứ nào đó thì mọi chuyện đã khác. Were it not for + N nói về hiện tại hoặc điều luôn đúng, vế sau dùng would + V: Were it not for my parents, I couldn't afford the rent. Had it not been for + N nói về một việc trong quá khứ, vế sau dùng would have + V3: Had it not been for the GPS, we would have got lost."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "were it not for + N, S + would + V ↔ had it not been for + N, S + would have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN481HMR5S092X786Y6B",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hai cụm cố định này nghĩa là nếu không có một người hay một thứ nào đó thì mọi chuyện đã khác. Were it not for + N nói về hiện tại hoặc điều luôn đúng, vế sau dùng would + V: Were it not for my parents, I couldn't afford the rent. Had it not been for + N nói về một việc trong quá khứ, vế sau dùng would have + V3: Had it not been for the GPS, we would have got lost.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc were it not for + N, S + would + V ↔ had it not been for + N, S + would have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN481HMR5S092X786Y6B": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN481HMR5S092X786Y6C": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN4948XSHT1172XKX1D5": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAN23XPFJMXRH46X3DGPS",
+        "sourceKey": "mixed-01M9QYAN23XPFJMXRH46X3DGPS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN23XPFJMXRH46X3DGPS",
+        "sourceKey": "mixed-01M9QYAN23XPFJMXRH46X3DGPS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN2GG546W0N3EGDD11MQ",
+        "sourceKey": "mixed-01M9QYAN2GG546W0N3EGDD11MQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN2GG546W0N3EGDD11MQ",
+        "sourceKey": "mixed-01M9QYAN2GG546W0N3EGDD11MQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN2XZ7XH978AWM4H50ZG",
+        "sourceKey": "mixed-01M9QYAN2XZ7XH978AWM4H50ZG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN2XZ7XH978AWM4H50ZG",
+        "sourceKey": "mixed-01M9QYAN2XZ7XH978AWM4H50ZG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN3C5XZ9HNS8K9A51QP8",
+        "sourceKey": "mixed-01M9QYAN3C5XZ9HNS8K9A51QP8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN3C5XZ9HNS8K9A51QP8",
+        "sourceKey": "mixed-01M9QYAN3C5XZ9HNS8K9A51QP8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN3TXJ38QCDD578JDJ0G",
+        "sourceKey": "mixed-01M9QYAN3TXJ38QCDD578JDJ0G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN3TXJ38QCDD578JDJ0G",
+        "sourceKey": "mixed-01M9QYAN3TXJ38QCDD578JDJ0G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN47M7H0SJ8DXDMF6D48",
+        "sourceKey": "mixed-01M9QYAN47M7H0SJ8DXDMF6D48-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN47M7H0SJ8DXDMF6D48",
+        "sourceKey": "mixed-01M9QYAN47M7H0SJ8DXDMF6D48-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

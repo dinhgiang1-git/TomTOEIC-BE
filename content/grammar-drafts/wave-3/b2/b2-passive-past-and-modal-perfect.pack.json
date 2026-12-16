@@ -1,0 +1,1146 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-passive-past-and-modal-perfect",
+  "lessonId": "01M9N7YGDY4WAET51V6TRHXEYF",
+  "sourceSha256": "abaa71f854d2b866baa5f0aec0427c2d318ecacd19fc2ff7b41cfcba9e5b4685",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGDZ5XZFG3KQYA791WCN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGDZ5XZFG3KQYA791WCN-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGDZ5XZFG3KQYA791WCP",
+          "blankStart": 30,
+          "blankEnd": 44,
+          "options": [
+            "being lift was",
+            "lift being was",
+            "was lift being",
+            "lift was being"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«being» ở cuối cụm «lift was being», sau «was».",
+            "«being» đứng sau «was» theo trật tự «lift was being».",
+            "Đặt «lift» trước «was» trong cụm «lift was being».",
+            "Trong câu này dùng «lift was being». Khi kể chuyện, nếu ở một lúc nào đó trong quá khứ có một việc đang được làm dở, và bạn muốn nói về người hay vật chịu việc đó, hãy dùng was being hoặc were being cùng quá khứ phân từ (V3). Being là be thêm -ing, mang nghĩa đang. V3 cho biết chủ ngữ được làm chứ không tự làm. Ví dụ: When I arrived at the office, the printer was being repaired."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGDZ5XZFG3KQYA791WCN-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGE00N2DY5VR7ZVBWAYT",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "guests were being",
+            "being guests were",
+            "were guests being",
+            "guests being were"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «guests were being». Khi kể chuyện, nếu ở một lúc nào đó trong quá khứ có một việc đang được làm dở, và bạn muốn nói về người hay vật chịu việc đó, hãy dùng was being hoặc were being cùng quá khứ phân từ (V3). Being là be thêm -ing, mang nghĩa đang. V3 cho biết chủ ngữ được làm chứ không tự làm. Ví dụ: When I arrived at the office, the printer was being repaired.",
+            "«being» ở cuối cụm «guests were being», sau «were».",
+            "Đặt «guests» trước «were» trong cụm «guests were being».",
+            "«being» đứng sau «were» theo trật tự «guests were being»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGDZ5XZFG3KQYA791WCN-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGE00N2DY5VR7ZVBWAYV",
+          "tokens": [
+            "At",
+            "ten",
+            "o'clock",
+            "yesterday,",
+            "the",
+            "new",
+            "was",
+            "software",
+            "being",
+            "installed",
+            "on",
+            "all",
+            "the",
+            "computers."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "software being was",
+            "software was being",
+            "being software was"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «software» trước «was» trong cụm «software was being». Khi kể chuyện, nếu ở một lúc nào đó trong quá khứ có một việc đang được làm dở, và bạn muốn nói về người hay vật chịu việc đó, hãy dùng was being hoặc were being cùng quá khứ phân từ (V3). Being là be thêm -ing, mang nghĩa đang. V3 cho biết chủ ngữ được làm chứ không tự làm. Ví dụ: When I arrived at the office, the printer was being repaired."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were + being + V3 (+ when + S + V2 · while … · at + giờ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGDZ5XZFG3KQYA791WCP",
+        "anchorSpans": [
+          {
+            "start": 30,
+            "end": 44,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện, nếu ở một lúc nào đó trong quá khứ có một việc đang được làm dở, và bạn muốn nói về người hay vật chịu việc đó, hãy dùng was being hoặc were being cùng quá khứ phân từ (V3). Being là be thêm -ing, mang nghĩa đang. V3 cho biết chủ ngữ được làm chứ không tự làm. Ví dụ: When I arrived at the office, the printer was being repaired.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were + being + V3 (+ when + S + V2 · while … · at + giờ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGDZ5XZFG3KQYA791WCP": [
+            {
+              "start": 30,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGE00N2DY5VR7ZVBWAYT": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGE00N2DY5VR7ZVBWAYV": [
+            {
+              "start": 34,
+              "end": 52,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGEDKYB8PZEG81QC2E58",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGEDKYB8PZEG81QC2E58-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGEDKYB8PZEG81QC2E5A",
+          "blankStart": 42,
+          "blankEnd": 58,
+          "options": [
+            "already had been",
+            "been had already",
+            "had already been",
+            "had been already"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «had» trước «already» trong cụm «had already been».",
+            "«been» ở cuối cụm «had already been», sau «already».",
+            "Trong câu này dùng «had already been». Khi câu chuyện đang dừng ở một mốc trong quá khứ và bạn nhìn lại một việc đã được làm xong trước mốc đó, hãy dùng had been cùng V3. Mọi chủ ngữ đều dùng had, còn been giữ nguyên. Ví dụ: When I got to the shop, the last phone had been sold.",
+            "«been» đứng sau «already» theo trật tự «had already been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGEDKYB8PZEG81QC2E58-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGEG34DMMAJ7F9VR9Q9W",
+          "blankStart": 31,
+          "blankEnd": 47,
+          "options": [
+            "already had been",
+            "had been already",
+            "had already been",
+            "been had already"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «had» trước «already» trong cụm «had already been».",
+            "«been» đứng sau «already» theo trật tự «had already been».",
+            "Trong câu này dùng «had already been». Khi câu chuyện đang dừng ở một mốc trong quá khứ và bạn nhìn lại một việc đã được làm xong trước mốc đó, hãy dùng had been cùng V3. Mọi chủ ngữ đều dùng had, còn been giữ nguyên. Ví dụ: When I got to the shop, the last phone had been sold.",
+            "«been» ở cuối cụm «had already been», sau «already»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGEDKYB8PZEG81QC2E58-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YGEJ1W84F4F0HTG9HRK0",
+          "tokens": [
+            "When",
+            "I",
+            "arrived",
+            "at",
+            "the",
+            "hotel,",
+            "my",
+            "room",
+            "already",
+            "had",
+            "been",
+            "cleaned."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "had been already",
+            "been had already",
+            "had already been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «had» trước «already» trong cụm «had already been». Khi câu chuyện đang dừng ở một mốc trong quá khứ và bạn nhìn lại một việc đã được làm xong trước mốc đó, hãy dùng had been cùng V3. Mọi chủ ngữ đều dùng had, còn been giữ nguyên. Ví dụ: When I got to the shop, the last phone had been sold."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had (already) been + V3 · when / by the time + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGEDKYB8PZEG81QC2E59",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi câu chuyện đang dừng ở một mốc trong quá khứ và bạn nhìn lại một việc đã được làm xong trước mốc đó, hãy dùng had been cùng V3. Mọi chủ ngữ đều dùng had, còn been giữ nguyên. Ví dụ: When I got to the shop, the last phone had been sold.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had (already) been + V3 · when / by the time + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGEDKYB8PZEG81QC2E5A": [
+            {
+              "start": 42,
+              "end": 58,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGEG34DMMAJ7F9VR9Q9W": [
+            {
+              "start": 31,
+              "end": 47,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGEWCGX3P2DA5BNPZRNK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGEWCGX3P2DA5BNPZRNK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGEX1NTYJ0GNQ6304H6N",
+          "blankStart": 27,
+          "blankEnd": 43,
+          "options": [
+            "told hadn't been",
+            "hadn't been told",
+            "hadn't told been",
+            "been hadn't told"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«told» ở cuối cụm «hadn't been told», sau «been».",
+            "Trong câu này dùng «hadn't been told». Ở cả hai dạng, từ đầu tiên là was, were hoặc had đóng vai trợ động từ. Muốn phủ định thì thêm not vào từ này: wasn't being, weren't being, hadn't been. Muốn hỏi thì chỉ đưa từ này lên trước chủ ngữ, còn being hoặc been và V3 giữ nguyên chỗ. Ví dụ: Had the invoice been paid when you called?",
+            "«told» đứng sau «been» theo trật tự «hadn't been told».",
+            "Đặt «hadn't» trước «been» trong cụm «hadn't been told»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGEWCGX3P2DA5BNPZRNK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGEYKTXHH4T0HQ15EN8G",
+          "blankStart": 13,
+          "blankEnd": 33,
+          "options": [
+            "still repaired being",
+            "repaired still being",
+            "being still repaired",
+            "still being repaired"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«repaired» đứng sau «being» theo trật tự «still being repaired».",
+            "«repaired» ở cuối cụm «still being repaired», sau «being».",
+            "Đặt «still» trước «being» trong cụm «still being repaired».",
+            "Trong câu này dùng «still being repaired». Ở cả hai dạng, từ đầu tiên là was, were hoặc had đóng vai trợ động từ. Muốn phủ định thì thêm not vào từ này: wasn't being, weren't being, hadn't been. Muốn hỏi thì chỉ đưa từ này lên trước chủ ngữ, còn being hoặc been và V3 giữ nguyên chỗ. Ví dụ: Had the invoice been paid when you called?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGEWCGX3P2DA5BNPZRNK-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGEYKTXHH4T0HQ15EN8H",
+          "tokens": [
+            "Had",
+            "the",
+            "been",
+            "invoice",
+            "paid",
+            "by",
+            "the",
+            "time",
+            "the",
+            "supplier",
+            "called?",
+            "-",
+            "No,",
+            "it",
+            "hadn't."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "invoice paid been",
+            "paid invoice been",
+            "invoice been paid"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «invoice» trước «been» trong cụm «invoice been paid». Ở cả hai dạng, từ đầu tiên là was, were hoặc had đóng vai trợ động từ. Muốn phủ định thì thêm not vào từ này: wasn't being, weren't being, hadn't been. Muốn hỏi thì chỉ đưa từ này lên trước chủ ngữ, còn being hoặc been và V3 giữ nguyên chỗ. Ví dụ: Had the invoice been paid when you called?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wasn't/weren't being + V3 · S + hadn't been + V3 · Was/Were + S + being + V3? · Had + S + been + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGEX1NTYJ0GNQ6304H6M",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ở cả hai dạng, từ đầu tiên là was, were hoặc had đóng vai trợ động từ. Muốn phủ định thì thêm not vào từ này: wasn't being, weren't being, hadn't been. Muốn hỏi thì chỉ đưa từ này lên trước chủ ngữ, còn being hoặc been và V3 giữ nguyên chỗ. Ví dụ: Had the invoice been paid when you called?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wasn't/weren't being + V3 · S + hadn't been + V3 · Was/Were + S + being + V3? · Had + S + been + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGEX1NTYJ0GNQ6304H6N": [
+            {
+              "start": 27,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGEYKTXHH4T0HQ15EN8G": [
+            {
+              "start": 13,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGEYKTXHH4T0HQ15EN8H": [
+            {
+              "start": 8,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGFBCY5JVAEK24KFHME6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGFBCY5JVAEK24KFHME6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGFCEVKC6BS8EYMETJ09",
+          "blankStart": 32,
+          "blankEnd": 49,
+          "options": [
+            "kitchen being was",
+            "being kitchen was",
+            "kitchen was being",
+            "was kitchen being"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«being» đứng sau «was» theo trật tự «kitchen was being».",
+            "«being» ở cuối cụm «kitchen was being», sau «was».",
+            "Trong câu này dùng «kitchen was being». Cùng một mốc như When I got home, hai dạng của bài tả hai cảnh khác nhau. Was/were being + V3 là việc đang được làm dở đúng lúc đó, còn had been + V3 là việc đã xong trước lúc đó. So sánh: When I arrived, the car was being washed (xe đang được rửa) và When I arrived, the car had been washed (xe đã rửa xong).",
+            "Đặt «kitchen» trước «was» trong cụm «kitchen was being»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGFBCY5JVAEK24KFHME6-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGFCEVKC6BS8EYMETJ0A",
+          "blankStart": 32,
+          "blankEnd": 48,
+          "options": [
+            "kitchen been had",
+            "had kitchen been",
+            "kitchen had been",
+            "been kitchen had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» đứng sau «had» theo trật tự «kitchen had been».",
+            "Đặt «kitchen» trước «had» trong cụm «kitchen had been».",
+            "Trong câu này dùng «kitchen had been». Cùng một mốc như When I got home, hai dạng của bài tả hai cảnh khác nhau. Was/were being + V3 là việc đang được làm dở đúng lúc đó, còn had been + V3 là việc đã xong trước lúc đó. So sánh: When I arrived, the car was being washed (xe đang được rửa) và When I arrived, the car had been washed (xe đã rửa xong).",
+            "«been» ở cuối cụm «kitchen had been», sau «had»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGFBCY5JVAEK24KFHME6-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGFDFA0WDSMY8R82E99D",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "we",
+            "got",
+            "to",
+            "the",
+            "airport,",
+            "our",
+            "had",
+            "flight",
+            "been",
+            "delayed",
+            "twice."
+          ],
+          "errorTokenStart": 9,
+          "errorTokenEnd": 12,
+          "correctionOptions": [
+            "flight been had",
+            "been flight had",
+            "flight had been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «flight» trước «had» trong cụm «flight had been». Cùng một mốc như When I got home, hai dạng của bài tả hai cảnh khác nhau. Was/were being + V3 là việc đang được làm dở đúng lúc đó, còn had been + V3 là việc đã xong trước lúc đó. So sánh: When I arrived, the car was being washed (xe đang được rửa) và When I arrived, the car had been washed (xe đã rửa xong)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When + S + V2, S + was/were being + V3 ↔ S + had been + V3 · (không có mốc sau: S + was/were + V3)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGFCEVKC6BS8EYMETJ09",
+        "anchorSpans": [
+          {
+            "start": 32,
+            "end": 49,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cùng một mốc như When I got home, hai dạng của bài tả hai cảnh khác nhau. Was/were being + V3 là việc đang được làm dở đúng lúc đó, còn had been + V3 là việc đã xong trước lúc đó. So sánh: When I arrived, the car was being washed (xe đang được rửa) và When I arrived, the car had been washed (xe đã rửa xong).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When + S + V2, S + was/were being + V3 ↔ S + had been + V3 · (không có mốc sau: S + was/were + V3)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGFCEVKC6BS8EYMETJ09": [
+            {
+              "start": 32,
+              "end": 49,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGFCEVKC6BS8EYMETJ0A": [
+            {
+              "start": 32,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGFDFA0WDSMY8R82E99D": [
+            {
+              "start": 39,
+              "end": 54,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGFS48X7DZ1ZW2WM6KRZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGFS48X7DZ1ZW2WM6KRZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGFTBTWZS67EJSZTXPNN",
+          "blankStart": 30,
+          "blankEnd": 44,
+          "options": [
+            "must been have",
+            "have must been",
+            "must have been",
+            "been must have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «must have been».",
+            "Đặt «must» trước «have» trong cụm «must have been».",
+            "Trong câu này dùng «must have been». Dùng khi bạn thấy một kết quả và gần như chắc chắn chuyện gì đã xảy ra với người hay vật làm chủ ngữ. Công thức là must + have been + V3 (quá khứ phân từ). Have been cho biết bạn đang đoán về quá khứ, còn V3 cho biết chủ ngữ chịu tác động chứ không tự làm. Ví dụ: My wallet isn't in my bag. It must have been stolen on the bus.",
+            "«been» ở cuối cụm «must have been», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGFS48X7DZ1ZW2WM6KRZ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGFV8PSCKEAB9DXET81N",
+          "blankStart": 42,
+          "blankEnd": 56,
+          "options": [
+            "must been have",
+            "have must been",
+            "been must have",
+            "must have been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «must have been».",
+            "Đặt «must» trước «have» trong cụm «must have been».",
+            "«been» ở cuối cụm «must have been», sau «have».",
+            "Trong câu này dùng «must have been». Dùng khi bạn thấy một kết quả và gần như chắc chắn chuyện gì đã xảy ra với người hay vật làm chủ ngữ. Công thức là must + have been + V3 (quá khứ phân từ). Have been cho biết bạn đang đoán về quá khứ, còn V3 cho biết chủ ngữ chịu tác động chứ không tự làm. Ví dụ: My wallet isn't in my bag. It must have been stolen on the bus."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGFS48X7DZ1ZW2WM6KRZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGFWR3TBH3C6K1WGE2KZ",
+          "tokens": [
+            "The",
+            "invoice",
+            "have",
+            "must",
+            "been",
+            "paid,",
+            "because",
+            "the",
+            "supplier",
+            "hasn't",
+            "called",
+            "again."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "been must have",
+            "must have been",
+            "must been have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «must» trước «have» trong cụm «must have been». Dùng khi bạn thấy một kết quả và gần như chắc chắn chuyện gì đã xảy ra với người hay vật làm chủ ngữ. Công thức là must + have been + V3 (quá khứ phân từ). Have been cho biết bạn đang đoán về quá khứ, còn V3 cho biết chủ ngữ chịu tác động chứ không tự làm. Ví dụ: My wallet isn't in my bag. It must have been stolen on the bus."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must have been + V3 (+ by O)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGFTBTWZS67EJSZTXPNN",
+        "anchorSpans": [
+          {
+            "start": 30,
+            "end": 44,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi bạn thấy một kết quả và gần như chắc chắn chuyện gì đã xảy ra với người hay vật làm chủ ngữ. Công thức là must + have been + V3 (quá khứ phân từ). Have been cho biết bạn đang đoán về quá khứ, còn V3 cho biết chủ ngữ chịu tác động chứ không tự làm. Ví dụ: My wallet isn't in my bag. It must have been stolen on the bus.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must have been + V3 (+ by O)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGFTBTWZS67EJSZTXPNN": [
+            {
+              "start": 30,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGFV8PSCKEAB9DXET81N": [
+            {
+              "start": 42,
+              "end": 56,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGFWR3TBH3C6K1WGE2KZ": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGGAHZTM8GCD5X43R9F7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGGAHZTM8GCD5X43R9F7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGGAHZTM8GCD5X43R9F8",
+          "blankStart": 31,
+          "blankEnd": 46,
+          "options": [
+            "have might been",
+            "might have been",
+            "been might have",
+            "might been have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «might» trước «have» trong cụm «might have been».",
+            "Trong câu này dùng «might have been». Dùng khi bạn đoán một việc có lẽ đã xảy ra với chủ ngữ nhưng không chắc lắm. Might, may và could đều dùng được, nghĩa gần như nhau. Công thức giống must: modal + have been + V3. Ví dụ: The file might have been deleted by mistake.",
+            "«been» ở cuối cụm «might have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «might have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGGAHZTM8GCD5X43R9F7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGGAHZTM8GCD5X43R9F9",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "have may been",
+            "may have been",
+            "may been have",
+            "been may have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «may» trước «have» trong cụm «may have been».",
+            "Trong câu này dùng «may have been». Dùng khi bạn đoán một việc có lẽ đã xảy ra với chủ ngữ nhưng không chắc lắm. Might, may và could đều dùng được, nghĩa gần như nhau. Công thức giống must: modal + have been + V3. Ví dụ: The file might have been deleted by mistake.",
+            "«been» đứng sau «have» theo trật tự «may have been».",
+            "«been» ở cuối cụm «may have been», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGGAHZTM8GCD5X43R9F7-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGGCKYFY7JCEDYNM40HV",
+          "tokens": [
+            "Your",
+            "application",
+            "have",
+            "could",
+            "been",
+            "lost",
+            "in",
+            "the",
+            "post."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "could have been",
+            "could been have",
+            "been could have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «could» trước «have» trong cụm «could have been». Dùng khi bạn đoán một việc có lẽ đã xảy ra với chủ ngữ nhưng không chắc lắm. Might, may và could đều dùng được, nghĩa gần như nhau. Công thức giống must: modal + have been + V3. Ví dụ: The file might have been deleted by mistake."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + might / may / could have been + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGGAHZTM8GCD5X43R9F8",
+        "anchorSpans": [
+          {
+            "start": 31,
+            "end": 46,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi bạn đoán một việc có lẽ đã xảy ra với chủ ngữ nhưng không chắc lắm. Might, may và could đều dùng được, nghĩa gần như nhau. Công thức giống must: modal + have been + V3. Ví dụ: The file might have been deleted by mistake.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + might / may / could have been + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGGAHZTM8GCD5X43R9F8": [
+            {
+              "start": 31,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGGAHZTM8GCD5X43R9F9": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGGCKYFY7JCEDYNM40HV": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGGTMNCBWY42VM9ZHG50",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGGTMNCBWY42VM9ZHG50-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGGXRMD26SB5XBEWM94Q",
+          "blankStart": 10,
+          "blankEnd": 24,
+          "options": [
+            "have might not",
+            "might have not",
+            "might not have",
+            "not might have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» ở cuối cụm «might not have», sau «not».",
+            "«have» đứng sau «not» theo trật tự «might not have».",
+            "Trong câu này dùng «might not have». Dùng can't have been hoặc couldn't have been + V3 khi bạn gần như chắc một việc đã không xảy ra với chủ ngữ, thường vì có lý do rõ ràng. Nếu bạn chỉ nghĩ là có lẽ không, hãy dùng might not have been hoặc may not have been. Ví dụ: The car can't have been stolen, because both keys are in my bag.",
+            "Đặt «might» trước «not» trong cụm «might not have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGGTMNCBWY42VM9ZHG50-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGGXRMD26SB5XBEWM94R",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "not may have",
+            "may have not",
+            "have may not",
+            "may not have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «may» trước «not» trong cụm «may not have».",
+            "«have» đứng sau «not» theo trật tự «may not have».",
+            "«have» ở cuối cụm «may not have», sau «not».",
+            "Trong câu này dùng «may not have». Dùng can't have been hoặc couldn't have been + V3 khi bạn gần như chắc một việc đã không xảy ra với chủ ngữ, thường vì có lý do rõ ràng. Nếu bạn chỉ nghĩ là có lẽ không, hãy dùng might not have been hoặc may not have been. Ví dụ: The car can't have been stolen, because both keys are in my bag."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGGTMNCBWY42VM9ZHG50-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGH1GXA2QEXF9DBQ2JR0",
+          "tokens": [
+            "The",
+            "parcel",
+            "not",
+            "might",
+            "have",
+            "been",
+            "sent",
+            "yet."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "have might not",
+            "might have not",
+            "might not have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «might» trước «not» trong cụm «might not have». Dùng can't have been hoặc couldn't have been + V3 khi bạn gần như chắc một việc đã không xảy ra với chủ ngữ, thường vì có lý do rõ ràng. Nếu bạn chỉ nghĩ là có lẽ không, hãy dùng might not have been hoặc may not have been. Ví dụ: The car can't have been stolen, because both keys are in my bag."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can't / couldn't have been + V3 · S + might not / may not have been + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGGVWNKEJXSRVM2YDAWA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng can't have been hoặc couldn't have been + V3 khi bạn gần như chắc một việc đã không xảy ra với chủ ngữ, thường vì có lý do rõ ràng. Nếu bạn chỉ nghĩ là có lẽ không, hãy dùng might not have been hoặc may not have been. Ví dụ: The car can't have been stolen, because both keys are in my bag.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can't / couldn't have been + V3 · S + might not / may not have been + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGGXRMD26SB5XBEWM94Q": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGGXRMD26SB5XBEWM94R": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGH9NRX24CHX81RTHPD7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGH9NRX24CHX81RTHPD7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGHASYWMK60JTBC0AZ3T",
+          "blankStart": 13,
+          "blankEnd": 29,
+          "options": [
+            "should have been",
+            "have should been",
+            "been should have",
+            "should been have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «should have been». Dùng should have been + V3 khi một việc lẽ ra nên được làm nhưng đã không được làm, và shouldn't have been + V3 khi việc đã được làm mà lẽ ra không nên. Câu bị động giúp bạn tiếc hay trách mà không cần nêu tên ai: The invoice should have been sent last week. Còn could have been + V3 nói việc lẽ ra đã có thể được làm hoặc tránh được, nhưng thực tế đã không.",
+            "Đặt «should» trước «have» trong cụm «should have been».",
+            "«been» ở cuối cụm «should have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «should have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGH9NRX24CHX81RTHPD7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGHASYWMK60JTBC0AZ3V",
+          "blankStart": 14,
+          "blankEnd": 30,
+          "options": [
+            "been should have",
+            "should have been",
+            "should been have",
+            "have should been"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» ở cuối cụm «should have been», sau «have».",
+            "Trong câu này dùng «should have been». Dùng should have been + V3 khi một việc lẽ ra nên được làm nhưng đã không được làm, và shouldn't have been + V3 khi việc đã được làm mà lẽ ra không nên. Câu bị động giúp bạn tiếc hay trách mà không cần nêu tên ai: The invoice should have been sent last week. Còn could have been + V3 nói việc lẽ ra đã có thể được làm hoặc tránh được, nhưng thực tế đã không.",
+            "«been» đứng sau «have» theo trật tự «should have been».",
+            "Đặt «should» trước «have» trong cụm «should have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGH9NRX24CHX81RTHPD7-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGHCPSNDPKS8P60XY9EN",
+          "tokens": [
+            "The",
+            "accident",
+            "have",
+            "could",
+            "been",
+            "avoided."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "been could have",
+            "could been have",
+            "could have been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «could» trước «have» trong cụm «could have been». Dùng should have been + V3 khi một việc lẽ ra nên được làm nhưng đã không được làm, và shouldn't have been + V3 khi việc đã được làm mà lẽ ra không nên. Câu bị động giúp bạn tiếc hay trách mà không cần nêu tên ai: The invoice should have been sent last week. Còn could have been + V3 nói việc lẽ ra đã có thể được làm hoặc tránh được, nhưng thực tế đã không."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + should have been + V3 ↔ S + shouldn't have been + V3 · S + could have been + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGHASYWMK60JTBC0AZ3T",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng should have been + V3 khi một việc lẽ ra nên được làm nhưng đã không được làm, và shouldn't have been + V3 khi việc đã được làm mà lẽ ra không nên. Câu bị động giúp bạn tiếc hay trách mà không cần nêu tên ai: The invoice should have been sent last week. Còn could have been + V3 nói việc lẽ ra đã có thể được làm hoặc tránh được, nhưng thực tế đã không.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + should have been + V3 ↔ S + shouldn't have been + V3 · S + could have been + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGHASYWMK60JTBC0AZ3T": [
+            {
+              "start": 13,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGHASYWMK60JTBC0AZ3V": [
+            {
+              "start": 14,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGHCPSNDPKS8P60XY9EN": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGHST87QHEJSC38B4S9S",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGHST87QHEJSC38B4S9S-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGHTFJG9X29JDD2D1WTB",
+          "blankStart": 32,
+          "blankEnd": 47,
+          "options": [
+            "would have been",
+            "would been have",
+            "have would been",
+            "been would have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would have been». Đây là câu điều kiện loại 3, nhưng vế kết quả ở dạng bị động vì chủ ngữ của vế đó là người hay vật chịu tác động. Vế if vẫn dùng had + V3, hoặc had been + V3 nếu vế if cũng bị động; vế kết quả dùng would have been + V3. Ví dụ: If Nam had worked harder, he would have been promoted.",
+            "«been» đứng sau «have» theo trật tự «would have been».",
+            "Đặt «would» trước «have» trong cụm «would have been».",
+            "«been» ở cuối cụm «would have been», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGHST87QHEJSC38B4S9S-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGHTFJG9X29JDD2D1WTC",
+          "blankStart": 46,
+          "blankEnd": 61,
+          "options": [
+            "would been have",
+            "been would have",
+            "have would been",
+            "would have been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «would have been».",
+            "«been» ở cuối cụm «would have been», sau «have».",
+            "Đặt «would» trước «have» trong cụm «would have been».",
+            "Trong câu này dùng «would have been». Đây là câu điều kiện loại 3, nhưng vế kết quả ở dạng bị động vì chủ ngữ của vế đó là người hay vật chịu tác động. Vế if vẫn dùng had + V3, hoặc had been + V3 nếu vế if cũng bị động; vế kết quả dùng would have been + V3. Ví dụ: If Nam had worked harder, he would have been promoted."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGHST87QHEJSC38B4S9S-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGHWJVBZ1M3WB1EAAP2K",
+          "tokens": [
+            "If",
+            "Sofia",
+            "had",
+            "arrived",
+            "on",
+            "time,",
+            "she",
+            "have",
+            "would",
+            "been",
+            "given",
+            "a",
+            "seat",
+            "at",
+            "the",
+            "front."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "been would have",
+            "would been have",
+            "would have been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «would» trước «have» trong cụm «would have been». Đây là câu điều kiện loại 3, nhưng vế kết quả ở dạng bị động vì chủ ngữ của vế đó là người hay vật chịu tác động. Vế if vẫn dùng had + V3, hoặc had been + V3 nếu vế if cũng bị động; vế kết quả dùng would have been + V3. Ví dụ: If Nam had worked harder, he would have been promoted."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + had (been) + V3, S + would (not) have been + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGHTFJG9X29JDD2D1WTB",
+        "anchorSpans": [
+          {
+            "start": 32,
+            "end": 47,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đây là câu điều kiện loại 3, nhưng vế kết quả ở dạng bị động vì chủ ngữ của vế đó là người hay vật chịu tác động. Vế if vẫn dùng had + V3, hoặc had been + V3 nếu vế if cũng bị động; vế kết quả dùng would have been + V3. Ví dụ: If Nam had worked harder, he would have been promoted.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + had (been) + V3, S + would (not) have been + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGHTFJG9X29JDD2D1WTB": [
+            {
+              "start": 32,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGHTFJG9X29JDD2D1WTC": [
+            {
+              "start": 46,
+              "end": 61,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGHWJVBZ1M3WB1EAAP2K": [
+            {
+              "start": 34,
+              "end": 49,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGDZ5XZFG3KQYA791WCN",
+        "sourceKey": "mixed-01M9N7YGDZ5XZFG3KQYA791WCN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGDZ5XZFG3KQYA791WCN",
+        "sourceKey": "mixed-01M9N7YGDZ5XZFG3KQYA791WCN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGEDKYB8PZEG81QC2E58",
+        "sourceKey": "mixed-01M9N7YGEDKYB8PZEG81QC2E58-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGEDKYB8PZEG81QC2E58",
+        "sourceKey": "mixed-01M9N7YGEDKYB8PZEG81QC2E58-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGEWCGX3P2DA5BNPZRNK",
+        "sourceKey": "mixed-01M9N7YGEWCGX3P2DA5BNPZRNK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGEWCGX3P2DA5BNPZRNK",
+        "sourceKey": "mixed-01M9N7YGEWCGX3P2DA5BNPZRNK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGFBCY5JVAEK24KFHME6",
+        "sourceKey": "mixed-01M9N7YGFBCY5JVAEK24KFHME6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGFBCY5JVAEK24KFHME6",
+        "sourceKey": "mixed-01M9N7YGFBCY5JVAEK24KFHME6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGFS48X7DZ1ZW2WM6KRZ",
+        "sourceKey": "mixed-01M9N7YGFS48X7DZ1ZW2WM6KRZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGFS48X7DZ1ZW2WM6KRZ",
+        "sourceKey": "mixed-01M9N7YGFS48X7DZ1ZW2WM6KRZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGGAHZTM8GCD5X43R9F7",
+        "sourceKey": "mixed-01M9N7YGGAHZTM8GCD5X43R9F7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGGAHZTM8GCD5X43R9F7",
+        "sourceKey": "mixed-01M9N7YGGAHZTM8GCD5X43R9F7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGGTMNCBWY42VM9ZHG50",
+        "sourceKey": "mixed-01M9N7YGGTMNCBWY42VM9ZHG50-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGGTMNCBWY42VM9ZHG50",
+        "sourceKey": "mixed-01M9N7YGGTMNCBWY42VM9ZHG50-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGH9NRX24CHX81RTHPD7",
+        "sourceKey": "mixed-01M9N7YGH9NRX24CHX81RTHPD7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGH9NRX24CHX81RTHPD7",
+        "sourceKey": "mixed-01M9N7YGH9NRX24CHX81RTHPD7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGHST87QHEJSC38B4S9S",
+        "sourceKey": "mixed-01M9N7YGHST87QHEJSC38B4S9S-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGHST87QHEJSC38B4S9S",
+        "sourceKey": "mixed-01M9N7YGHST87QHEJSC38B4S9S-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

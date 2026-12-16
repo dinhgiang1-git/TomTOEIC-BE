@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-may-well-could-well",
+  "lessonId": "01M9QYAKXTYQ2WZE9KRS55PFYB",
+  "sourceSha256": "ec00edd1af9f5d57f2479d63e690a17b8ea3361e5946e8ec4a5a313f19fe6b1f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAKXV2KW6DYA40MBVN0QT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKXV2KW6DYA40MBVN0QT-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKXW23QR37812WEA5D22",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "meeting well may",
+            "may meeting well",
+            "meeting may well",
+            "well meeting may"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«well» đứng sau «may» theo trật tự «meeting may well».",
+            "Đặt «meeting» trước «may» trong cụm «meeting may well».",
+            "Trong câu này dùng «meeting may well». May, might, could chỉ nói một việc có thể xảy ra, cũng có thể không. Khi bạn thấy khả năng khá cao, hãy đặt well ngay sau may, might hoặc could để nói rất có thể. Ở đây well không có nghĩa là tốt, nó chỉ làm khả năng mạnh lên: The meeting may well run over. Ba dạng may well, might well, could well gần như cùng nghĩa.",
+            "«well» ở cuối cụm «meeting may well», sau «may»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKXV2KW6DYA40MBVN0QT-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKXXPSTA7NBJCH6XH952",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "could rise well",
+            "could well rise",
+            "well could rise",
+            "rise could well"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«rise» đứng sau «well» theo trật tự «could well rise».",
+            "Trong câu này dùng «could well rise». May, might, could chỉ nói một việc có thể xảy ra, cũng có thể không. Khi bạn thấy khả năng khá cao, hãy đặt well ngay sau may, might hoặc could để nói rất có thể. Ở đây well không có nghĩa là tốt, nó chỉ làm khả năng mạnh lên: The meeting may well run over. Ba dạng may well, might well, could well gần như cùng nghĩa.",
+            "Đặt «could» trước «well» trong cụm «could well rise».",
+            "«rise» ở cuối cụm «could well rise», sau «well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKXV2KW6DYA40MBVN0QT-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKXY9F92ZJSREYDG9QGG",
+          "tokens": [
+            "Ask",
+            "Linh;",
+            "might",
+            "she",
+            "well",
+            "know",
+            "the",
+            "client's",
+            "new",
+            "address."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "well she might",
+            "she might well",
+            "she well might"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she» trước «might» trong cụm «she might well». May, might, could chỉ nói một việc có thể xảy ra, cũng có thể không. Khi bạn thấy khả năng khá cao, hãy đặt well ngay sau may, might hoặc could để nói rất có thể. Ở đây well không có nghĩa là tốt, nó chỉ làm khả năng mạnh lên: The meeting may well run over. Ba dạng may well, might well, could well gần như cùng nghĩa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may well / might well / could well + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKXW23QR37812WEA5D22",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "May, might, could chỉ nói một việc có thể xảy ra, cũng có thể không. Khi bạn thấy khả năng khá cao, hãy đặt well ngay sau may, might hoặc could để nói rất có thể. Ở đây well không có nghĩa là tốt, nó chỉ làm khả năng mạnh lên: The meeting may well run over. Ba dạng may well, might well, could well gần như cùng nghĩa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may well / might well / could well + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKXW23QR37812WEA5D22": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKXXPSTA7NBJCH6XH952": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKXY9F92ZJSREYDG9QGG": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKYFBAQ6XQ95YCWK8R6T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKYFBAQ6XQ95YCWK8R6T-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKYGF4AHJYBQBGQG6T50",
+          "blankStart": 13,
+          "blankEnd": 25,
+          "options": [
+            "may well not",
+            "well may not",
+            "may not well",
+            "not may well"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «may well not». Khi bạn nghĩ một việc rất có thể sẽ không xảy ra, hãy giữ nguyên cụm may well hoặc might well rồi đặt not ngay sau well. Động từ sau not vẫn ở dạng gốc. Ví dụ: The client may well not agree to these terms. Câu này nghĩa là khách hàng rất có thể không đồng ý.",
+            "Đặt «may» trước «well» trong cụm «may well not».",
+            "«not» đứng sau «well» theo trật tự «may well not».",
+            "«not» ở cuối cụm «may well not», sau «well»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKYFBAQ6XQ95YCWK8R6T-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKYH38N3SN8Q4JVNFC1N",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "well might not",
+            "not might well",
+            "might not well",
+            "might well not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «might» trước «well» trong cụm «might well not».",
+            "«not» ở cuối cụm «might well not», sau «well».",
+            "«not» đứng sau «well» theo trật tự «might well not».",
+            "Trong câu này dùng «might well not». Khi bạn nghĩ một việc rất có thể sẽ không xảy ra, hãy giữ nguyên cụm may well hoặc might well rồi đặt not ngay sau well. Động từ sau not vẫn ở dạng gốc. Ví dụ: The client may well not agree to these terms. Câu này nghĩa là khách hàng rất có thể không đồng ý."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKYFBAQ6XQ95YCWK8R6T-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKYJ4ZS5S88RXE9P9SX1",
+          "tokens": [
+            "Don't",
+            "wait",
+            "for",
+            "Jake;",
+            "he",
+            "well",
+            "may",
+            "not",
+            "come",
+            "at",
+            "all."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "not may well",
+            "may not well",
+            "may well not"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «may» trước «well» trong cụm «may well not». Khi bạn nghĩ một việc rất có thể sẽ không xảy ra, hãy giữ nguyên cụm may well hoặc might well rồi đặt not ngay sau well. Động từ sau not vẫn ở dạng gốc. Ví dụ: The client may well not agree to these terms. Câu này nghĩa là khách hàng rất có thể không đồng ý."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may well / might well + not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKYGF4AHJYBQBGQG6T50",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi bạn nghĩ một việc rất có thể sẽ không xảy ra, hãy giữ nguyên cụm may well hoặc might well rồi đặt not ngay sau well. Động từ sau not vẫn ở dạng gốc. Ví dụ: The client may well not agree to these terms. Câu này nghĩa là khách hàng rất có thể không đồng ý.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may well / might well + not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKYGF4AHJYBQBGQG6T50": [
+            {
+              "start": 13,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKYH38N3SN8Q4JVNFC1N": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKYJ4ZS5S88RXE9P9SX1": [
+            {
+              "start": 24,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKZ36PVM96745RY2SJX6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKZ36PVM96745RY2SJX6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKZ48E5A8J8HQHRQ819Y",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "may well have",
+            "have may well",
+            "may have well",
+            "well may have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «may well have». Khi đoán một việc đã qua mà bạn không biết chắc nhưng thấy khả năng cao, dùng may well, might well hoặc could well rồi thêm have và quá khứ phân từ (V3). Phần have + V3 cho biết việc nằm trong quá khứ, còn may well giữ nguyên. Ví dụ: The courier may well have left the parcel with a neighbour. Have không đổi thành has dù chủ ngữ là he hay she.",
+            "«have» ở cuối cụm «may well have», sau «well».",
+            "«have» đứng sau «well» theo trật tự «may well have».",
+            "Đặt «may» trước «well» trong cụm «may well have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKZ36PVM96745RY2SJX6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKZ5JW0RN66ZENKHA3R8",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "well might have",
+            "might well have",
+            "have might well",
+            "might have well"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «might» trước «well» trong cụm «might well have».",
+            "Trong câu này dùng «might well have». Khi đoán một việc đã qua mà bạn không biết chắc nhưng thấy khả năng cao, dùng may well, might well hoặc could well rồi thêm have và quá khứ phân từ (V3). Phần have + V3 cho biết việc nằm trong quá khứ, còn may well giữ nguyên. Ví dụ: The courier may well have left the parcel with a neighbour. Have không đổi thành has dù chủ ngữ là he hay she.",
+            "«have» ở cuối cụm «might well have», sau «well».",
+            "«have» đứng sau «well» theo trật tự «might well have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKZ36PVM96745RY2SJX6-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKZ5JW0RN66ZENKHA3R9",
+          "tokens": [
+            "The",
+            "invoice",
+            "well",
+            "could",
+            "have",
+            "gone",
+            "to",
+            "the",
+            "wrong",
+            "department."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "could have well",
+            "could well have",
+            "have could well"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «could» trước «well» trong cụm «could well have». Khi đoán một việc đã qua mà bạn không biết chắc nhưng thấy khả năng cao, dùng may well, might well hoặc could well rồi thêm have và quá khứ phân từ (V3). Phần have + V3 cho biết việc nằm trong quá khứ, còn may well giữ nguyên. Ví dụ: The courier may well have left the parcel with a neighbour. Have không đổi thành has dù chủ ngữ là he hay she."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may well / might well / could well + have + V3 · S + may well / might well + not + have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKZ48E5A8J8HQHRQ819Y",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đoán một việc đã qua mà bạn không biết chắc nhưng thấy khả năng cao, dùng may well, might well hoặc could well rồi thêm have và quá khứ phân từ (V3). Phần have + V3 cho biết việc nằm trong quá khứ, còn may well giữ nguyên. Ví dụ: The courier may well have left the parcel with a neighbour. Have không đổi thành has dù chủ ngữ là he hay she.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may well / might well / could well + have + V3 · S + may well / might well + not + have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKZ48E5A8J8HQHRQ819Y": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKZ5JW0RN66ZENKHA3R8": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKZ5JW0RN66ZENKHA3R9": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKZNS69A0ZH27G4C0FE4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKZNS69A0ZH27G4C0FE4-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKZRF1NCYTW7SQBTCZ30",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "like might not",
+            "might not like",
+            "not might like",
+            "might like not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«like» ở cuối cụm «might not like», sau «not».",
+            "Trong câu này dùng «might not like». Có lúc may hay might không dùng để đoán mà để công nhận một điều người nói đã biết là đúng, rồi đưa ra ý chính sau but. Vế đầu chỉ để mở lời, điều quan trọng nằm ở vế sau. Ví dụ: The hotel might be cheap, but it's miles from the city centre. Nghĩa là khách sạn rẻ thì có rẻ, nhưng ở rất xa trung tâm.",
+            "Đặt «might» trước «not» trong cụm «might not like».",
+            "«like» đứng sau «not» theo trật tự «might not like»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKZNS69A0ZH27G4C0FE4-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAKZVW0B6N5Y0HENYGDJG",
+          "blankStart": 9,
+          "blankEnd": 24,
+          "options": [
+            "there not might",
+            "might there not",
+            "there might not",
+            "not there might"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«not» đứng sau «might» theo trật tự «there might not».",
+            "Đặt «there» trước «might» trong cụm «there might not».",
+            "Trong câu này dùng «there might not». Có lúc may hay might không dùng để đoán mà để công nhận một điều người nói đã biết là đúng, rồi đưa ra ý chính sau but. Vế đầu chỉ để mở lời, điều quan trọng nằm ở vế sau. Ví dụ: The hotel might be cheap, but it's miles from the city centre. Nghĩa là khách sạn rẻ thì có rẻ, nhưng ở rất xa trung tâm.",
+            "«not» ở cuối cụm «there might not», sau «might»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKZNS69A0ZH27G4C0FE4-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAM02NMX04BEDAE0WAXFR",
+          "tokens": [
+            "This",
+            "might",
+            "job",
+            "not",
+            "pay",
+            "well,",
+            "but",
+            "I",
+            "learn",
+            "a",
+            "lot."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "job not might",
+            "not job might",
+            "job might not"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «job» trước «might» trong cụm «job might not». Có lúc may hay might không dùng để đoán mà để công nhận một điều người nói đã biết là đúng, rồi đưa ra ý chính sau but. Vế đầu chỉ để mở lời, điều quan trọng nằm ở vế sau. Ví dụ: The hotel might be cheap, but it's miles from the city centre. Nghĩa là khách sạn rẻ thì có rẻ, nhưng ở rất xa trung tâm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may / might (not) + V, but + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKZPAGQQVZGB5FCQ4BAX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Có lúc may hay might không dùng để đoán mà để công nhận một điều người nói đã biết là đúng, rồi đưa ra ý chính sau but. Vế đầu chỉ để mở lời, điều quan trọng nằm ở vế sau. Ví dụ: The hotel might be cheap, but it's miles from the city centre. Nghĩa là khách sạn rẻ thì có rẻ, nhưng ở rất xa trung tâm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may / might (not) + V, but + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKZRF1NCYTW7SQBTCZ30": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM07ZWQZ89W7PH3Z2EH0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM07ZWQZ89W7PH3Z2EH0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM0AH7JZS5EZYT05KGHB",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "well may have",
+            "have may well",
+            "may well have",
+            "may have well"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «may» trước «well» trong cụm «may well have».",
+            "«have» ở cuối cụm «may well have», sau «well».",
+            "Trong câu này dùng «may well have». Muốn công nhận một điều mạnh hơn, thay may, might bằng may well, might well: You may well be right, but we still need to check the figures. Nếu điều được công nhận đã xảy ra trong quá khứ, dùng may have hoặc might have + V3: He may have worked hard, but the results weren't good enough. Ý chính của người nói vẫn nằm sau but.",
+            "«have» đứng sau «well» theo trật tự «may well have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM07ZWQZ89W7PH3Z2EH0-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAM0D5KSEB2P0P2R2GB0K",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "might well have",
+            "well might have",
+            "might have well",
+            "have might well"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «might well have». Muốn công nhận một điều mạnh hơn, thay may, might bằng may well, might well: You may well be right, but we still need to check the figures. Nếu điều được công nhận đã xảy ra trong quá khứ, dùng may have hoặc might have + V3: He may have worked hard, but the results weren't good enough. Ý chính của người nói vẫn nằm sau but.",
+            "Đặt «might» trước «well» trong cụm «might well have».",
+            "«have» đứng sau «well» theo trật tự «might well have».",
+            "«have» ở cuối cụm «might well have», sau «well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM07ZWQZ89W7PH3Z2EH0-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM07ZWQZ89W7PH3Z2EH1",
+          "tokens": [
+            "You",
+            "well",
+            "may",
+            "be",
+            "right,",
+            "but",
+            "we",
+            "still",
+            "need",
+            "to",
+            "check",
+            "the",
+            "figures."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "may be well",
+            "be may well",
+            "may well be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «may» trước «well» trong cụm «may well be». Muốn công nhận một điều mạnh hơn, thay may, might bằng may well, might well: You may well be right, but we still need to check the figures. Nếu điều được công nhận đã xảy ra trong quá khứ, dùng may have hoặc might have + V3: He may have worked hard, but the results weren't good enough. Ý chính của người nói vẫn nằm sau but."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may well / might well + V, but … · S + may / might (well) + have + V3, but …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM07ZWQZ89W7PH3Z2EH1",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn công nhận một điều mạnh hơn, thay may, might bằng may well, might well: You may well be right, but we still need to check the figures. Nếu điều được công nhận đã xảy ra trong quá khứ, dùng may have hoặc might have + V3: He may have worked hard, but the results weren't good enough. Ý chính của người nói vẫn nằm sau but.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may well / might well + V, but … · S + may / might (well) + have + V3, but …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM0AH7JZS5EZYT05KGHB": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM07ZWQZ89W7PH3Z2EH1": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAKXV2KW6DYA40MBVN0QT",
+        "sourceKey": "mixed-01M9QYAKXV2KW6DYA40MBVN0QT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKXV2KW6DYA40MBVN0QT",
+        "sourceKey": "mixed-01M9QYAKXV2KW6DYA40MBVN0QT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKYFBAQ6XQ95YCWK8R6T",
+        "sourceKey": "mixed-01M9QYAKYFBAQ6XQ95YCWK8R6T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKYFBAQ6XQ95YCWK8R6T",
+        "sourceKey": "mixed-01M9QYAKYFBAQ6XQ95YCWK8R6T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKZ36PVM96745RY2SJX6",
+        "sourceKey": "mixed-01M9QYAKZ36PVM96745RY2SJX6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKZ36PVM96745RY2SJX6",
+        "sourceKey": "mixed-01M9QYAKZ36PVM96745RY2SJX6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKZNS69A0ZH27G4C0FE4",
+        "sourceKey": "mixed-01M9QYAKZNS69A0ZH27G4C0FE4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKZNS69A0ZH27G4C0FE4",
+        "sourceKey": "mixed-01M9QYAKZNS69A0ZH27G4C0FE4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM07ZWQZ89W7PH3Z2EH0",
+        "sourceKey": "mixed-01M9QYAM07ZWQZ89W7PH3Z2EH0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM07ZWQZ89W7PH3Z2EH0",
+        "sourceKey": "mixed-01M9QYAM07ZWQZ89W7PH3Z2EH0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

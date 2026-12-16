@@ -9,7 +9,7 @@ import org.springframework.stereotype.Component;
 @Component
 public class GrammarStudioSources {
     private final JdbcClient db;private final ObjectMapper json;private final GrammarQueryService queries;
-    public GrammarStudioSources(JdbcClient db,ObjectMapper json,GrammarQueryService queries){this.db=db;this.json=json;this.queries=queries;}
+    public GrammarStudioSources(JdbcClient db,ObjectMapper json,GrammarQueryService queries){this.db=db;this.json=json.copy().setSerializationInclusion(com.fasterxml.jackson.annotation.JsonInclude.Include.ALWAYS);this.queries=queries;}
     public record Parent(String book,String lesson,String pattern,String lessonId) {}
     public Parent parent(String pattern){return db.sql("SELECT b.slug AS book,l.slug AS lesson,p.slug AS pattern,l.id AS lesson_id FROM grammar.patterns p JOIN grammar.lessons l ON l.id=p.lesson_id JOIN grammar.books b ON b.id=l.book_id WHERE p.id=:id").param("id",pattern).query(Parent.class).optional().orElseThrow(()->GrammarStudioValidator.error(404,"Pattern not found."));}
     public JsonNode lesson(String book,String lesson){

@@ -1,0 +1,739 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-few-little",
+  "lessonId": "01M9M3J472QSXT05CNNGG9NCBY",
+  "sourceSha256": "8395547434a6d2692b66ffe283c1b95f971375646805ff5b326a1b7377dcc376",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J473YC3V9SXFMTEK1R61",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J473YC3V9SXFMTEK1R61-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J475RMQX2550ACCP65FG",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "time have little",
+            "have little time",
+            "little have time",
+            "have time little"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» ở cuối cụm «have little time», sau «little».",
+            "Trong câu này dùng «have little time». Few và little dùng khi muốn nói một thứ ít đến mức gần như không có. Few đi với danh từ đếm được ở số nhiều (few customers), còn little đi với danh từ không đếm được (little time). Câu có few, little mang ý phủ định dù không có not: Few people came to the training nghĩa là gần như chẳng ai đến buổi đào tạo.",
+            "Đặt «have» trước «little» trong cụm «have little time».",
+            "«time» đứng sau «little» theo trật tự «have little time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J473YC3V9SXFMTEK1R61-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J476TSHRJTVPRX2C1W8Z",
+          "blankStart": 16,
+          "blankEnd": 37,
+          "options": [
+            "has little experience",
+            "has experience little",
+            "experience has little",
+            "little has experience"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has little experience». Few và little dùng khi muốn nói một thứ ít đến mức gần như không có. Few đi với danh từ đếm được ở số nhiều (few customers), còn little đi với danh từ không đếm được (little time). Câu có few, little mang ý phủ định dù không có not: Few people came to the training nghĩa là gần như chẳng ai đến buổi đào tạo.",
+            "«experience» đứng sau «little» theo trật tự «has little experience».",
+            "«experience» ở cuối cụm «has little experience», sau «little».",
+            "Đặt «has» trước «little» trong cụm «has little experience»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J473YC3V9SXFMTEK1R61-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J479FKY1EFYMD89JPA8E",
+          "tokens": [
+            "She",
+            "little",
+            "showed",
+            "interest",
+            "in",
+            "the",
+            "job",
+            "offer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "showed interest little",
+            "showed little interest",
+            "interest showed little"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «showed» trước «little» trong cụm «showed little interest». Few và little dùng khi muốn nói một thứ ít đến mức gần như không có. Few đi với danh từ đếm được ở số nhiều (few customers), còn little đi với danh từ không đếm được (little time). Câu có few, little mang ý phủ định dù không có not: Few people came to the training nghĩa là gần như chẳng ai đến buổi đào tạo."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "few + N số nhiều · little + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J473YC3V9SXFMTEK1R62",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Few và little dùng khi muốn nói một thứ ít đến mức gần như không có. Few đi với danh từ đếm được ở số nhiều (few customers), còn little đi với danh từ không đếm được (little time). Câu có few, little mang ý phủ định dù không có not: Few people came to the training nghĩa là gần như chẳng ai đến buổi đào tạo.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc few + N số nhiều · little + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J475RMQX2550ACCP65FG": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J476TSHRJTVPRX2C1W8Z": [
+            {
+              "start": 16,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J47NY63ZH56D2PCX6P2E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J47NY63ZH56D2PCX6P2E-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J47NY63ZH56D2PCX6P2F",
+          "blankStart": 9,
+          "blankEnd": 24,
+          "options": [
+            "few a questions",
+            "a questions few",
+            "questions a few",
+            "a few questions"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «a» trước «few» trong cụm «a few questions».",
+            "«questions» đứng sau «few» theo trật tự «a few questions».",
+            "«questions» ở cuối cụm «a few questions», sau «few».",
+            "Trong câu này dùng «a few questions». Thêm a vào trước thì nghĩa đổi hẳn: a few và a little nói là vẫn có, tuy không nhiều. A few đi với danh từ số nhiều (a few questions), a little đi với danh từ không đếm được (a little sugar). Ví dụ: I have a few minutes, so I can help you nghĩa là tôi có vài phút, đủ để giúp bạn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J47NY63ZH56D2PCX6P2E-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J47RWQ9JMMFDN467H0TB",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "help a little",
+            "little a help",
+            "a help little",
+            "a little help"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«help» ở cuối cụm «a little help», sau «little».",
+            "Đặt «a» trước «little» trong cụm «a little help».",
+            "«help» đứng sau «little» theo trật tự «a little help».",
+            "Trong câu này dùng «a little help». Thêm a vào trước thì nghĩa đổi hẳn: a few và a little nói là vẫn có, tuy không nhiều. A few đi với danh từ số nhiều (a few questions), a little đi với danh từ không đếm được (a little sugar). Ví dụ: I have a few minutes, so I can help you nghĩa là tôi có vài phút, đủ để giúp bạn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J47NY63ZH56D2PCX6P2E-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J47RWQ9JMMFDN467H0TC",
+          "tokens": [
+            "There",
+            "are",
+            "few",
+            "a",
+            "seats",
+            "left",
+            "on",
+            "the",
+            "evening",
+            "flight."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "seats a few",
+            "a few seats",
+            "a seats few"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «few» trong cụm «a few seats». Thêm a vào trước thì nghĩa đổi hẳn: a few và a little nói là vẫn có, tuy không nhiều. A few đi với danh từ số nhiều (a few questions), a little đi với danh từ không đếm được (a little sugar). Ví dụ: I have a few minutes, so I can help you nghĩa là tôi có vài phút, đủ để giúp bạn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a few + N số nhiều · a little + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J47NY63ZH56D2PCX6P2F",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thêm a vào trước thì nghĩa đổi hẳn: a few và a little nói là vẫn có, tuy không nhiều. A few đi với danh từ số nhiều (a few questions), a little đi với danh từ không đếm được (a little sugar). Ví dụ: I have a few minutes, so I can help you nghĩa là tôi có vài phút, đủ để giúp bạn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a few + N số nhiều · a little + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J47NY63ZH56D2PCX6P2F": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J47RWQ9JMMFDN467H0TB": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J48604PCFTJPH6RNYAQR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J48604PCFTJPH6RNYAQR-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J48827D8SMZ8KDF78H0J",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "little had very",
+            "had very little",
+            "had little very",
+            "very had little"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«little» ở cuối cụm «had very little», sau «very».",
+            "Trong câu này dùng «had very little». Thêm very vào trước few hoặc little để nhấn mạnh hơn ý gần như không có. Very few đi với danh từ số nhiều, very little đi với danh từ không đếm được. Ví dụ: Very few customers use cash these days.",
+            "«little» đứng sau «very» theo trật tự «had very little».",
+            "Đặt «had» trước «very» trong cụm «had very little»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J48604PCFTJPH6RNYAQR-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J48926KVZACY9DTMWYCH",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "little is very",
+            "is little very",
+            "is very little",
+            "very is little"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«little» ở cuối cụm «is very little», sau «very».",
+            "«little» đứng sau «very» theo trật tự «is very little».",
+            "Trong câu này dùng «is very little». Thêm very vào trước few hoặc little để nhấn mạnh hơn ý gần như không có. Very few đi với danh từ số nhiều, very little đi với danh từ không đếm được. Ví dụ: Very few customers use cash these days.",
+            "Đặt «is» trước «very» trong cụm «is very little»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J48604PCFTJPH6RNYAQR-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J48926KVZACY9DTMWYCJ",
+          "tokens": [
+            "The",
+            "intern",
+            "very",
+            "made",
+            "few",
+            "mistakes",
+            "in",
+            "her",
+            "first",
+            "week."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "made very few",
+            "made few very",
+            "few made very"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «made» trước «very» trong cụm «made very few». Thêm very vào trước few hoặc little để nhấn mạnh hơn ý gần như không có. Very few đi với danh từ số nhiều, very little đi với danh từ không đếm được. Ví dụ: Very few customers use cash these days."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "very few + N số nhiều · very little + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J48768J10TJKJ4JT3MXF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thêm very vào trước few hoặc little để nhấn mạnh hơn ý gần như không có. Very few đi với danh từ số nhiều, very little đi với danh từ không đếm được. Ví dụ: Very few customers use cash these days.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc very few + N số nhiều · very little + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J48827D8SMZ8KDF78H0J": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J48926KVZACY9DTMWYCH": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J48926KVZACY9DTMWYCJ": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J48F78PDYXTVCM18T3HN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J48F78PDYXTVCM18T3HN-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J48P8TFMJSS3XPHAH0QD",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "only little a",
+            "a only little",
+            "only a little",
+            "little only a"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«little» đứng sau «a» theo trật tự «only a little».",
+            "Đặt «only» trước «a» trong cụm «only a little».",
+            "Trong câu này dùng «only a little». Only a few và only a little vẫn nói là có, nhưng nhấn vào chỗ số lượng nhỏ, ít hơn mong đợi. Only a few đi với danh từ số nhiều, only a little đi với danh từ không đếm được. Ví dụ: Only a few tickets are left, so book now.",
+            "«little» ở cuối cụm «only a little», sau «a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J48F78PDYXTVCM18T3HN-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J48P8TFMJSS3XPHAH0QF",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "only little a",
+            "only a little",
+            "a only little",
+            "little only a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«little» đứng sau «a» theo trật tự «only a little».",
+            "Trong câu này dùng «only a little». Only a few và only a little vẫn nói là có, nhưng nhấn vào chỗ số lượng nhỏ, ít hơn mong đợi. Only a few đi với danh từ số nhiều, only a little đi với danh từ không đếm được. Ví dụ: Only a few tickets are left, so book now.",
+            "Đặt «only» trước «a» trong cụm «only a little».",
+            "«little» ở cuối cụm «only a little», sau «a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J48F78PDYXTVCM18T3HN-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J48P8TFMJSS3XPHAH0QG",
+          "tokens": [
+            "The",
+            "sale",
+            "ends",
+            "in",
+            "a",
+            "only",
+            "few",
+            "days."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "only few a",
+            "few only a",
+            "only a few"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «only» trước «a» trong cụm «only a few». Only a few và only a little vẫn nói là có, nhưng nhấn vào chỗ số lượng nhỏ, ít hơn mong đợi. Only a few đi với danh từ số nhiều, only a little đi với danh từ không đếm được. Ví dụ: Only a few tickets are left, so book now."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "only a few + N số nhiều · only a little + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J48P8TFMJSS3XPHAH0QC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Only a few và only a little vẫn nói là có, nhưng nhấn vào chỗ số lượng nhỏ, ít hơn mong đợi. Only a few đi với danh từ số nhiều, only a little đi với danh từ không đếm được. Ví dụ: Only a few tickets are left, so book now.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc only a few + N số nhiều · only a little + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J48P8TFMJSS3XPHAH0QD": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J48P8TFMJSS3XPHAH0QF": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J48P8TFMJSS3XPHAH0QG": [
+            {
+              "start": 17,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4900JHR6PYJPBP0CHHG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4900JHR6PYJPBP0CHHG-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4900JHR6PYJPBP0CHHJ",
+          "blankStart": 23,
+          "blankEnd": 34,
+          "options": [
+            "a quite few",
+            "few quite a",
+            "quite a few",
+            "quite few a"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «quite» trước «a» trong cụm «quite a few».",
+            "«few» ở cuối cụm «quite a few», sau «a».",
+            "Trong câu này dùng «quite a few». Quite a few nghĩa là khá nhiều, không phải ít, dù trong cụm có chữ few. Cụm này đi với danh từ số nhiều và có thứ tự cố định: quite, rồi a, rồi few. Ví dụ: Quite a few people applied for the job.",
+            "«few» đứng sau «a» theo trật tự «quite a few»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4900JHR6PYJPBP0CHHG-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4900JHR6PYJPBP0CHHK",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "few quite a",
+            "quite few a",
+            "quite a few",
+            "a quite few"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«few» ở cuối cụm «quite a few», sau «a».",
+            "«few» đứng sau «a» theo trật tự «quite a few».",
+            "Trong câu này dùng «quite a few». Quite a few nghĩa là khá nhiều, không phải ít, dù trong cụm có chữ few. Cụm này đi với danh từ số nhiều và có thứ tự cố định: quite, rồi a, rồi few. Ví dụ: Quite a few people applied for the job.",
+            "Đặt «quite» trước «a» trong cụm «quite a few»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4900JHR6PYJPBP0CHHG-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4900JHR6PYJPBP0CHHN",
+          "tokens": [
+            "There",
+            "were",
+            "a",
+            "quite",
+            "few",
+            "mistakes",
+            "in",
+            "the",
+            "invoice."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "quite few a",
+            "quite a few",
+            "few quite a"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «quite» trước «a» trong cụm «quite a few». Quite a few nghĩa là khá nhiều, không phải ít, dù trong cụm có chữ few. Cụm này đi với danh từ số nhiều và có thứ tự cố định: quite, rồi a, rồi few. Ví dụ: Quite a few people applied for the job."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "quite a few + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4900JHR6PYJPBP0CHHH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Quite a few nghĩa là khá nhiều, không phải ít, dù trong cụm có chữ few. Cụm này đi với danh từ số nhiều và có thứ tự cố định: quite, rồi a, rồi few. Ví dụ: Quite a few people applied for the job.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc quite a few + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4900JHR6PYJPBP0CHHJ": [
+            {
+              "start": 23,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4900JHR6PYJPBP0CHHK": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4900JHR6PYJPBP0CHHN": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J49KTSV8R9F181VAJ1QP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J49KTSV8R9F181VAJ1QP-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J49KTSV8R9F181VAJ1QQ",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "a friends few",
+            "a few friends",
+            "friends a few",
+            "few a friends"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«friends» đứng sau «few» theo trật tự «a few friends».",
+            "Trong câu này dùng «a few friends». Cùng một số lượng, bạn có thể dùng few hoặc a few tuỳ vào điều mình muốn nhấn. Muốn nhấn là gần như không có, thiếu, thì bỏ a; muốn nhấn là vẫn có, đủ để làm gì đó thì giữ a. So sánh: We have a little time, so let's have a coffee là còn chút thời gian, đi uống cà phê; We have little time, so let's hurry là gần như hết thời gian, nhanh lên.",
+            "«friends» ở cuối cụm «a few friends», sau «few».",
+            "Đặt «a» trước «few» trong cụm «a few friends»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J49KTSV8R9F181VAJ1QP-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J49NAE5V5VT42ES8S6ZB",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "has friends few",
+            "has few friends",
+            "few has friends",
+            "friends has few"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«friends» đứng sau «few» theo trật tự «has few friends».",
+            "Trong câu này dùng «has few friends». Cùng một số lượng, bạn có thể dùng few hoặc a few tuỳ vào điều mình muốn nhấn. Muốn nhấn là gần như không có, thiếu, thì bỏ a; muốn nhấn là vẫn có, đủ để làm gì đó thì giữ a. So sánh: We have a little time, so let's have a coffee là còn chút thời gian, đi uống cà phê; We have little time, so let's hurry là gần như hết thời gian, nhanh lên.",
+            "Đặt «has» trước «few» trong cụm «has few friends».",
+            "«friends» ở cuối cụm «has few friends», sau «few»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J49KTSV8R9F181VAJ1QP-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J49P7832FMRC395XSNGB",
+          "tokens": [
+            "We've",
+            "got",
+            "little",
+            "a",
+            "money",
+            "left,",
+            "so",
+            "let's",
+            "take",
+            "a",
+            "taxi."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "a money little",
+            "money a little",
+            "a little money"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «a» trước «little» trong cụm «a little money». Cùng một số lượng, bạn có thể dùng few hoặc a few tuỳ vào điều mình muốn nhấn. Muốn nhấn là gần như không có, thiếu, thì bỏ a; muốn nhấn là vẫn có, đủ để làm gì đó thì giữ a. So sánh: We have a little time, so let's have a coffee là còn chút thời gian, đi uống cà phê; We have little time, so let's hurry là gần như hết thời gian, nhanh lên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "few / little (gần như không có) ↔ a few / a little (vẫn có)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J49KTSV8R9F181VAJ1QQ",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cùng một số lượng, bạn có thể dùng few hoặc a few tuỳ vào điều mình muốn nhấn. Muốn nhấn là gần như không có, thiếu, thì bỏ a; muốn nhấn là vẫn có, đủ để làm gì đó thì giữ a. So sánh: We have a little time, so let's have a coffee là còn chút thời gian, đi uống cà phê; We have little time, so let's hurry là gần như hết thời gian, nhanh lên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc few / little (gần như không có) ↔ a few / a little (vẫn có)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J49KTSV8R9F181VAJ1QQ": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J49NAE5V5VT42ES8S6ZB": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J49P7832FMRC395XSNGB": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J473YC3V9SXFMTEK1R61",
+        "sourceKey": "mixed-01M9M3J473YC3V9SXFMTEK1R61-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J473YC3V9SXFMTEK1R61",
+        "sourceKey": "mixed-01M9M3J473YC3V9SXFMTEK1R61-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J47NY63ZH56D2PCX6P2E",
+        "sourceKey": "mixed-01M9M3J47NY63ZH56D2PCX6P2E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J47NY63ZH56D2PCX6P2E",
+        "sourceKey": "mixed-01M9M3J47NY63ZH56D2PCX6P2E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J48604PCFTJPH6RNYAQR",
+        "sourceKey": "mixed-01M9M3J48604PCFTJPH6RNYAQR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J48604PCFTJPH6RNYAQR",
+        "sourceKey": "mixed-01M9M3J48604PCFTJPH6RNYAQR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J48F78PDYXTVCM18T3HN",
+        "sourceKey": "mixed-01M9M3J48F78PDYXTVCM18T3HN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J48F78PDYXTVCM18T3HN",
+        "sourceKey": "mixed-01M9M3J48F78PDYXTVCM18T3HN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4900JHR6PYJPBP0CHHG",
+        "sourceKey": "mixed-01M9M3J4900JHR6PYJPBP0CHHG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4900JHR6PYJPBP0CHHG",
+        "sourceKey": "mixed-01M9M3J4900JHR6PYJPBP0CHHG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J49KTSV8R9F181VAJ1QP",
+        "sourceKey": "mixed-01M9M3J49KTSV8R9F181VAJ1QP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J49KTSV8R9F181VAJ1QP",
+        "sourceKey": "mixed-01M9M3J49KTSV8R9F181VAJ1QP-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

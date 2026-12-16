@@ -1,0 +1,573 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-both-either-neither",
+  "lessonId": "01M9M3J4A4T3VPZ0BBG4R9Z7TC",
+  "sourceSha256": "0ccb74ecd6ca2c55ada8e65475c06ad3c2b03f45f09fa5d17f602074931e9e27",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4A51AX59838VEEG1SZT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4A51AX59838VEEG1SZT-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4A9MJRECFPQ0MQSSZDM",
+          "blankStart": 16,
+          "blankEnd": 29,
+          "options": [
+            "on both sides",
+            "sides on both",
+            "both on sides",
+            "on sides both"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «on both sides». Both, either, neither dùng khi nói về đúng hai người hoặc hai vật. Both nghĩa là cả hai, đi với danh từ số nhiều: Both rooms have a sea view. Either nghĩa là một trong hai, cái nào cũng được. Neither nghĩa là không cái nào trong hai. Hai từ này đi với danh từ số ít: You can use either door.",
+            "«sides» ở cuối cụm «on both sides», sau «both».",
+            "Đặt «on» trước «both» trong cụm «on both sides».",
+            "«sides» đứng sau «both» theo trật tự «on both sides»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4A51AX59838VEEG1SZT-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4A9MJRECFPQ0MQSSZDN",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "either at end",
+            "end at either",
+            "at either end",
+            "at end either"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «at» trước «either» trong cụm «at either end».",
+            "«end» ở cuối cụm «at either end», sau «either».",
+            "Trong câu này dùng «at either end». Both, either, neither dùng khi nói về đúng hai người hoặc hai vật. Both nghĩa là cả hai, đi với danh từ số nhiều: Both rooms have a sea view. Either nghĩa là một trong hai, cái nào cũng được. Neither nghĩa là không cái nào trong hai. Hai từ này đi với danh từ số ít: You can use either door.",
+            "«end» đứng sau «either» theo trật tự «at either end»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4A51AX59838VEEG1SZT-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4A67TXMS1MAR4Q4GNHA",
+          "tokens": [
+            "You",
+            "can",
+            "at",
+            "pay",
+            "either",
+            "counter."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "pay at either",
+            "pay either at",
+            "either pay at"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «pay» trước «at» trong cụm «pay at either». Both, either, neither dùng khi nói về đúng hai người hoặc hai vật. Both nghĩa là cả hai, đi với danh từ số nhiều: Both rooms have a sea view. Either nghĩa là một trong hai, cái nào cũng được. Neither nghĩa là không cái nào trong hai. Hai từ này đi với danh từ số ít: You can use either door."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "both + N số nhiều · either / neither + N số ít",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4A67TXMS1MAR4Q4GNH9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Both, either, neither dùng khi nói về đúng hai người hoặc hai vật. Both nghĩa là cả hai, đi với danh từ số nhiều: Both rooms have a sea view. Either nghĩa là một trong hai, cái nào cũng được. Neither nghĩa là không cái nào trong hai. Hai từ này đi với danh từ số ít: You can use either door.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc both + N số nhiều · either / neither + N số ít."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4A67TXMS1MAR4Q4GNHA": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4AKNNKPN382Z2RN1XW6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4AKNNKPN382Z2RN1XW6-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4APDP69B1NZPWJ63XVV",
+          "blankStart": 13,
+          "blankEnd": 25,
+          "options": [
+            "either of us",
+            "either us of",
+            "us either of",
+            "of either us"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «either of us». Khi hai người hay hai vật đã xác định, tức là có the, these, my, your hay tên có 's đứng trước, thì sau either, neither phải có of. Sau both thì có of hay không đều được: both (of) my sisters, neither of the reports. Sau of, danh từ ở số nhiều vì bạn đang nói về cả cặp. Trước đại từ thì luôn có of và dùng us, you, them: Neither of them called back.",
+            "«us» đứng sau «of» theo trật tự «either of us».",
+            "«us» ở cuối cụm «either of us», sau «of».",
+            "Đặt «either» trước «of» trong cụm «either of us»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4AKNNKPN382Z2RN1XW6-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4AWYKXNQMKRC06TJHYX",
+          "blankStart": 9,
+          "blankEnd": 21,
+          "options": [
+            "both of them",
+            "both them of",
+            "them both of",
+            "of both them"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «both of them». Khi hai người hay hai vật đã xác định, tức là có the, these, my, your hay tên có 's đứng trước, thì sau either, neither phải có of. Sau both thì có of hay không đều được: both (of) my sisters, neither of the reports. Sau of, danh từ ở số nhiều vì bạn đang nói về cả cặp. Trước đại từ thì luôn có of và dùng us, you, them: Neither of them called back.",
+            "«them» đứng sau «of» theo trật tự «both of them».",
+            "«them» ở cuối cụm «both of them», sau «of».",
+            "Đặt «both» trước «of» trong cụm «both of them»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4AKNNKPN382Z2RN1XW6-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4AXRHM0YN8XDRX7QVW9",
+          "tokens": [
+            "Did",
+            "of",
+            "either",
+            "you",
+            "see",
+            "my",
+            "keys?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "either you of",
+            "either of you",
+            "you either of"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «either» trước «of» trong cụm «either of you». Khi hai người hay hai vật đã xác định, tức là có the, these, my, your hay tên có 's đứng trước, thì sau either, neither phải có of. Sau both thì có of hay không đều được: both (of) my sisters, neither of the reports. Sau of, danh từ ở số nhiều vì bạn đang nói về cả cặp. Trước đại từ thì luôn có of và dùng us, you, them: Neither of them called back."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "both (of) / either of / neither of + the / my + N số nhiều · … of + us / you / them",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4AN3B2KZM12X56352MD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi hai người hay hai vật đã xác định, tức là có the, these, my, your hay tên có 's đứng trước, thì sau either, neither phải có of. Sau both thì có of hay không đều được: both (of) my sisters, neither of the reports. Sau of, danh từ ở số nhiều vì bạn đang nói về cả cặp. Trước đại từ thì luôn có of và dùng us, you, them: Neither of them called back.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc both (of) / either of / neither of + the / my + N số nhiều · … of + us / you / them."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4APDP69B1NZPWJ63XVV": [
+            {
+              "start": 13,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4B3GD7X6J7EEQ7PGT6S",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4B3GD7X6J7EEQ7PGT6S-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4B7BQ3DBQC47Y892JGA",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "both at be",
+            "be both at",
+            "at both be",
+            "both be at"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«at» đứng sau «be» theo trật tự «both be at».",
+            "Đặt «both» trước «be» trong cụm «both be at».",
+            "«at» ở cuối cụm «both be at», sau «be».",
+            "Trong câu này dùng «both be at». Thay vì nói Both of us …, bạn có thể đặt chủ ngữ trước rồi để both ở giữa câu, nghĩa là đều: We both work from home on Fridays. Both đứng sau be (They are both busy), sau trợ động từ hoặc động từ khuyết thiếu đầu tiên như have, will, can (They can both drive), và đứng trước động từ thường (We both live nearby)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4B3GD7X6J7EEQ7PGT6S-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4B3GD7X6J7EEQ7PGT6W",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "both have moved",
+            "moved have both",
+            "have moved both",
+            "have both moved"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «have» trước «both» trong cụm «have both moved».",
+            "«moved» ở cuối cụm «have both moved», sau «both».",
+            "«moved» đứng sau «both» theo trật tự «have both moved».",
+            "Trong câu này dùng «have both moved». Thay vì nói Both of us …, bạn có thể đặt chủ ngữ trước rồi để both ở giữa câu, nghĩa là đều: We both work from home on Fridays. Both đứng sau be (They are both busy), sau trợ động từ hoặc động từ khuyết thiếu đầu tiên như have, will, can (They can both drive), và đứng trước động từ thường (We both live nearby)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4B3GD7X6J7EEQ7PGT6S-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4B3GD7X6J7EEQ7PGT6X",
+          "tokens": [
+            "You",
+            "both",
+            "can",
+            "join",
+            "the",
+            "call",
+            "at",
+            "3",
+            "p.m."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "can join both",
+            "can both join",
+            "join can both"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «can» trước «both» trong cụm «can both join». Thay vì nói Both of us …, bạn có thể đặt chủ ngữ trước rồi để both ở giữa câu, nghĩa là đều: We both work from home on Fridays. Both đứng sau be (They are both busy), sau trợ động từ hoặc động từ khuyết thiếu đầu tiên như have, will, can (They can both drive), và đứng trước động từ thường (We both live nearby)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + both · S + trợ động từ / modal + both + V · S + both + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4B3GD7X6J7EEQ7PGT6T",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thay vì nói Both of us …, bạn có thể đặt chủ ngữ trước rồi để both ở giữa câu, nghĩa là đều: We both work from home on Fridays. Both đứng sau be (They are both busy), sau trợ động từ hoặc động từ khuyết thiếu đầu tiên như have, will, can (They can both drive), và đứng trước động từ thường (We both live nearby).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + both · S + trợ động từ / modal + both + V · S + both + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4B3GD7X6J7EEQ7PGT6W": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4B3GD7X6J7EEQ7PGT6X": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4BHFFX1CN2QYCR8PCQX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4BHFFX1CN2QYCR8PCQX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4BHFFX1CN2QYCR8PCR1",
+          "blankStart": 10,
+          "blankEnd": 27,
+          "options": [
+            "either book hotel",
+            "book either hotel",
+            "hotel book either",
+            "book hotel either"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «book» trước «either» trong cụm «book either hotel».",
+            "Trong câu này dùng «book either hotel». Neither đã mang nghĩa phủ định, nên động từ đi cùng giữ dạng khẳng định: Neither hotel has a pool. Either thì không phủ định. Khi câu đã có not (don't, didn't, can't, isn't), bạn dùng either để nói không cái nào trong hai: I didn't like either hotel. Hai câu I chose neither plan và I didn't choose either plan cùng nghĩa.",
+            "«hotel» ở cuối cụm «book either hotel», sau «either».",
+            "«hotel» đứng sau «either» theo trật tự «book either hotel»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4BHFFX1CN2QYCR8PCQX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4BHFFX1CN2QYCR8PCR2",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "accepted neither job",
+            "neither accepted job",
+            "accepted job neither",
+            "job accepted neither"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «accepted neither job». Neither đã mang nghĩa phủ định, nên động từ đi cùng giữ dạng khẳng định: Neither hotel has a pool. Either thì không phủ định. Khi câu đã có not (don't, didn't, can't, isn't), bạn dùng either để nói không cái nào trong hai: I didn't like either hotel. Hai câu I chose neither plan và I didn't choose either plan cùng nghĩa.",
+            "Đặt «accepted» trước «neither» trong cụm «accepted neither job».",
+            "«job» đứng sau «neither» theo trật tự «accepted neither job».",
+            "«job» ở cuối cụm «accepted neither job», sau «neither»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4BHFFX1CN2QYCR8PCQX-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4BPYKHNCKTZN7KJ7VCC",
+          "tokens": [
+            "I",
+            "don't",
+            "either",
+            "know",
+            "customer",
+            "personally."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "know either customer",
+            "customer know either",
+            "know customer either"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «know» trước «either» trong cụm «know either customer». Neither đã mang nghĩa phủ định, nên động từ đi cùng giữ dạng khẳng định: Neither hotel has a pool. Either thì không phủ định. Khi câu đã có not (don't, didn't, can't, isn't), bạn dùng either để nói không cái nào trong hai: I didn't like either hotel. Hai câu I chose neither plan và I didn't choose either plan cùng nghĩa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "neither (+ N) + V khẳng định ↔ S + don't / didn't / can't + V + either (+ N)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4BHFFX1CN2QYCR8PCQY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Neither đã mang nghĩa phủ định, nên động từ đi cùng giữ dạng khẳng định: Neither hotel has a pool. Either thì không phủ định. Khi câu đã có not (don't, didn't, can't, isn't), bạn dùng either để nói không cái nào trong hai: I didn't like either hotel. Hai câu I chose neither plan và I didn't choose either plan cùng nghĩa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc neither (+ N) + V khẳng định ↔ S + don't / didn't / can't + V + either (+ N)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4BHFFX1CN2QYCR8PCR1": [
+            {
+              "start": 10,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4BHFFX1CN2QYCR8PCR2": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4BX35PY1TDDV6948TQ3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4BX35PY1TDDV6948TQ3-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4BX35PY1TDDV6948TQ4",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "of applicants the",
+            "the of applicants",
+            "of the applicants",
+            "applicants of the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«applicants» đứng sau «the» theo trật tự «of the applicants».",
+            "Đặt «of» trước «the» trong cụm «of the applicants».",
+            "Trong câu này dùng «of the applicants». None nghĩa là không ai, không cái nào, dùng cho nhóm từ ba người hay vật trở lên; nhóm chỉ có hai thì dùng neither. Trước the, my, these hay us, them, bạn dùng none of: None of my colleagues smoke. Khi không có danh từ theo sau, none đứng một mình: How many calls did you get? - None. Còn trước danh từ trần thì dùng no: There were no taxis.",
+            "«applicants» ở cuối cụm «of the applicants», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4BX35PY1TDDV6948TQ3-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4BX35PY1TDDV6948TQ5",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "knew of us",
+            "us of knew",
+            "of us knew",
+            "of knew us"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«knew» ở cuối cụm «of us knew», sau «us».",
+            "Đặt «of» trước «us» trong cụm «of us knew».",
+            "Trong câu này dùng «of us knew». None nghĩa là không ai, không cái nào, dùng cho nhóm từ ba người hay vật trở lên; nhóm chỉ có hai thì dùng neither. Trước the, my, these hay us, them, bạn dùng none of: None of my colleagues smoke. Khi không có danh từ theo sau, none đứng một mình: How many calls did you get? - None. Còn trước danh từ trần thì dùng no: There were no taxis.",
+            "«knew» đứng sau «us» theo trật tự «of us knew»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4BX35PY1TDDV6948TQ3-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4BX35PY1TDDV6948TQ8",
+          "tokens": [
+            "None",
+            "my",
+            "of",
+            "emails",
+            "were",
+            "answered",
+            "yesterday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "emails of my",
+            "of emails my",
+            "of my emails"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «of» trước «my» trong cụm «of my emails». None nghĩa là không ai, không cái nào, dùng cho nhóm từ ba người hay vật trở lên; nhóm chỉ có hai thì dùng neither. Trước the, my, these hay us, them, bạn dùng none of: None of my colleagues smoke. Khi không có danh từ theo sau, none đứng một mình: How many calls did you get? - None. Còn trước danh từ trần thì dùng no: There were no taxis."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "none of + the / my / us / them (+ N số nhiều) · none (đứng một mình) · no + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4BX35PY1TDDV6948TQ4",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "None nghĩa là không ai, không cái nào, dùng cho nhóm từ ba người hay vật trở lên; nhóm chỉ có hai thì dùng neither. Trước the, my, these hay us, them, bạn dùng none of: None of my colleagues smoke. Khi không có danh từ theo sau, none đứng một mình: How many calls did you get? - None. Còn trước danh từ trần thì dùng no: There were no taxis.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc none of + the / my / us / them (+ N số nhiều) · none (đứng một mình) · no + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4BX35PY1TDDV6948TQ4": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4BX35PY1TDDV6948TQ5": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4BX35PY1TDDV6948TQ8": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4A51AX59838VEEG1SZT",
+        "sourceKey": "mixed-01M9M3J4A51AX59838VEEG1SZT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4A51AX59838VEEG1SZT",
+        "sourceKey": "mixed-01M9M3J4A51AX59838VEEG1SZT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4AKNNKPN382Z2RN1XW6",
+        "sourceKey": "mixed-01M9M3J4AKNNKPN382Z2RN1XW6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4AKNNKPN382Z2RN1XW6",
+        "sourceKey": "mixed-01M9M3J4AKNNKPN382Z2RN1XW6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4B3GD7X6J7EEQ7PGT6S",
+        "sourceKey": "mixed-01M9M3J4B3GD7X6J7EEQ7PGT6S-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4B3GD7X6J7EEQ7PGT6S",
+        "sourceKey": "mixed-01M9M3J4B3GD7X6J7EEQ7PGT6S-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4BHFFX1CN2QYCR8PCQX",
+        "sourceKey": "mixed-01M9M3J4BHFFX1CN2QYCR8PCQX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4BHFFX1CN2QYCR8PCQX",
+        "sourceKey": "mixed-01M9M3J4BHFFX1CN2QYCR8PCQX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4BX35PY1TDDV6948TQ3",
+        "sourceKey": "mixed-01M9M3J4BX35PY1TDDV6948TQ3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4BX35PY1TDDV6948TQ3",
+        "sourceKey": "mixed-01M9M3J4BX35PY1TDDV6948TQ3-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

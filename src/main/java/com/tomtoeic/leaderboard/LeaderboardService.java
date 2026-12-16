@@ -15,6 +15,7 @@ import static com.tomtoeic.leaderboard.LeaderboardModels.*;
 public class LeaderboardService {
     private final JdbcClient db;private final Clock clock;
     public LeaderboardService(JdbcClient db,@Qualifier("leaderboardClock") Clock clock) {this.db=db;this.clock=clock;}
+    private static final int TOP_LIMIT = 15;
     private static final String BASE="""
         WITH ordered_days AS (
             SELECT user_id,activity_date,activity_date-CAST(ROW_NUMBER() OVER(PARTITION BY user_id ORDER BY activity_date) AS integer) AS day_group
@@ -35,14 +36,14 @@ public class LeaderboardService {
         LocalDate today=clock.instant().atZone(LearningRewards.STUDY_ZONE).toLocalDate();
         String order=type.equals("points") ? "total_points DESC,current_streak DESC,user_id ASC" : "current_streak DESC,total_points DESC,user_id ASC";
         String ranked=BASE+", ranked AS (SELECT ROW_NUMBER() OVER(ORDER BY "+order+") AS rank,user_id,display_name,avatar_url,total_points,current_streak FROM participants) ";
-        // Count before filtering: top10 and self (even outside top10) come from one consistent ranking scan.
+        // Count before filtering: top entries and self (even outside the cutoff) come from one consistent ranking scan.
         record RankedEntry(long rank,String userId,String displayName,String avatarUrl,long totalPoints,long currentStreak,long totalParticipants) {
             Entry entry() {return new Entry(rank,userId,displayName,avatarUrl,totalPoints,currentStreak);}
         }
-        var rows=params(ranked+", counted AS (SELECT ranked.*,COUNT(*) OVER() AS total_participants FROM ranked) SELECT * FROM counted WHERE rank<=10 OR user_id=:user ORDER BY rank",today)
-            .param("user",user,java.sql.Types.VARCHAR).query(RankedEntry.class).list();
+        var rows=params(ranked+", counted AS (SELECT ranked.*,COUNT(*) OVER() AS total_participants FROM ranked) SELECT * FROM counted WHERE rank<=:topLimit OR user_id=:user ORDER BY rank",today)
+            .param("topLimit",TOP_LIMIT).param("user",user,java.sql.Types.VARCHAR).query(RankedEntry.class).list();
         long total=rows.isEmpty()?0:rows.getFirst().totalParticipants();
-        List<Entry> top=rows.stream().filter(r -> r.rank()<=10).map(RankedEntry::entry).toList();
+        List<Entry> top=rows.stream().filter(r -> r.rank()<=TOP_LIMIT).map(RankedEntry::entry).toList();
         Entry me=null;
         if (user!=null) {
             me=rows.stream().filter(r -> r.userId().equals(user)).map(RankedEntry::entry).findFirst().orElse(null);

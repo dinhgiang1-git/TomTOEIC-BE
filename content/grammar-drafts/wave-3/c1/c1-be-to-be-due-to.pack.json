@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-be-to-be-due-to",
+  "lessonId": "01M9QYAKTJ65NMQSZGKS2NHSKY",
+  "sourceSha256": "8f8b99da5873b64fa5c6952b545fa9902d7782c24ff21b42661754f21565c640",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAKTKBYWY0NFV2DEY1EX5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKTKBYWY0NFV2DEY1EX5-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9QYAKTZBEHSJTA5P1KMGQGD",
+          "blankStart": 12,
+          "blankEnd": 21,
+          "options": [
+            "to is not",
+            "is not to",
+            "not is to",
+            "is to not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is not to», sau «not».",
+            "Trong câu này dùng «is not to». Be to dùng khi một cơ quan, công ty hay chính phủ đã quyết định một việc sắp tới và công bố ra. Câu nghe chắc chắn và trang trọng, giống như đọc một lịch đã công bố: The CEO is to announce the results on Friday. Be chia theo chủ ngữ, còn động từ sau to luôn ở dạng nguyên thể. Trong tiêu đề báo, be thường bị bỏ đi, chỉ còn to + V.",
+            "Đặt «is» trước «not» trong cụm «is not to».",
+            "«to» đứng sau «not» theo trật tự «is not to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKTKBYWY0NFV2DEY1EX5-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9QYAKV7ZY1DDMQKNQB0M4DB",
+          "blankStart": 20,
+          "blankEnd": 29,
+          "options": [
+            "is to not",
+            "to is not",
+            "not is to",
+            "is not to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «not» theo trật tự «is not to».",
+            "«to» ở cuối cụm «is not to», sau «not».",
+            "Đặt «is» trước «not» trong cụm «is not to».",
+            "Trong câu này dùng «is not to». Be to dùng khi một cơ quan, công ty hay chính phủ đã quyết định một việc sắp tới và công bố ra. Câu nghe chắc chắn và trang trọng, giống như đọc một lịch đã công bố: The CEO is to announce the results on Friday. Be chia theo chủ ngữ, còn động từ sau to luôn ở dạng nguyên thể. Trong tiêu đề báo, be thường bị bỏ đi, chỉ còn to + V."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKTKBYWY0NFV2DEY1EX5-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAKTMMCCMC8RTT2HJMXST",
+          "tokens": [
+            "The",
+            "CEO",
+            "to",
+            "is",
+            "announce",
+            "the",
+            "annual",
+            "results",
+            "on",
+            "Friday."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is to announce",
+            "is announce to",
+            "announce is to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «to» trong cụm «is to announce». Be to dùng khi một cơ quan, công ty hay chính phủ đã quyết định một việc sắp tới và công bố ra. Câu nghe chắc chắn và trang trọng, giống như đọc một lịch đã công bố: The CEO is to announce the results on Friday. Be chia theo chủ ngữ, còn động từ sau to luôn ở dạng nguyên thể. Trong tiêu đề báo, be thường bị bỏ đi, chỉ còn to + V."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be to + V · S + be not to + V · to + V (tiêu đề báo)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKTMMCCMC8RTT2HJMXST",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Be to dùng khi một cơ quan, công ty hay chính phủ đã quyết định một việc sắp tới và công bố ra. Câu nghe chắc chắn và trang trọng, giống như đọc một lịch đã công bố: The CEO is to announce the results on Friday. Be chia theo chủ ngữ, còn động từ sau to luôn ở dạng nguyên thể. Trong tiêu đề báo, be thường bị bỏ đi, chỉ còn to + V.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be to + V · S + be not to + V · to + V (tiêu đề báo)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKTMMCCMC8RTT2HJMXST": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKV7ZY1DDMQKNQB0M4DC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKV7ZY1DDMQKNQB0M4DC-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAKV8Z7Q6NZEVYCB6DZS9",
+          "blankStart": 11,
+          "blankEnd": 21,
+          "options": [
+            "are not to",
+            "not are to",
+            "to are not",
+            "are to not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are not to». Be to còn dùng để ra lệnh hoặc nêu quy định. Người nói thường có quyền như sếp, giáo viên, bố mẹ, hoặc đó là một tờ thông báo. Are to nghĩa là phải làm, are not to nghĩa là không được làm: You are not to use your phone during the test. Câu nghe dứt khoát như một quyết định đã có sẵn, không phải lời khuyên.",
+            "Đặt «are» trước «not» trong cụm «are not to».",
+            "«to» ở cuối cụm «are not to», sau «not».",
+            "«to» đứng sau «not» theo trật tự «are not to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKV7ZY1DDMQKNQB0M4DC-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAKVCK2396555HMKTPST9",
+          "blankStart": 16,
+          "blankEnd": 26,
+          "options": [
+            "to you are",
+            "you to are",
+            "you are to",
+            "are you to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «you are to», sau «are».",
+            "«to» đứng sau «are» theo trật tự «you are to».",
+            "Trong câu này dùng «you are to». Be to còn dùng để ra lệnh hoặc nêu quy định. Người nói thường có quyền như sếp, giáo viên, bố mẹ, hoặc đó là một tờ thông báo. Are to nghĩa là phải làm, are not to nghĩa là không được làm: You are not to use your phone during the test. Câu nghe dứt khoát như một quyết định đã có sẵn, không phải lời khuyên.",
+            "Đặt «you» trước «are» trong cụm «you are to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKV7ZY1DDMQKNQB0M4DC-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9QYAKVFFBG1E7XBZ57BTE85",
+          "tokens": [
+            "Passengers",
+            "not",
+            "are",
+            "to",
+            "leave",
+            "their",
+            "bags",
+            "unattended."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to are not",
+            "are to not",
+            "are not to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «not» trong cụm «are not to». Be to còn dùng để ra lệnh hoặc nêu quy định. Người nói thường có quyền như sếp, giáo viên, bố mẹ, hoặc đó là một tờ thông báo. Are to nghĩa là phải làm, are not to nghĩa là không được làm: You are not to use your phone during the test. Câu nghe dứt khoát như một quyết định đã có sẵn, không phải lời khuyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "You are to + V ↔ You are not to + V · S + be (not) to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKV8Z7Q6NZEVYCB6DZS8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Be to còn dùng để ra lệnh hoặc nêu quy định. Người nói thường có quyền như sếp, giáo viên, bố mẹ, hoặc đó là một tờ thông báo. Are to nghĩa là phải làm, are not to nghĩa là không được làm: You are not to use your phone during the test. Câu nghe dứt khoát như một quyết định đã có sẵn, không phải lời khuyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc You are to + V ↔ You are not to + V · S + be (not) to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKV8Z7Q6NZEVYCB6DZS9": [
+            {
+              "start": 11,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKVCK2396555HMKTPST9": [
+            {
+              "start": 16,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKVWEQYY3E6SN77WVFGC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKVWEQYY3E6SN77WVFGC-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAKW0QF18AD5RVWNJNMWA",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "was to due",
+            "due was to",
+            "was due to",
+            "to was due"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «due» theo trật tự «was due to».",
+            "Đặt «was» trước «due» trong cụm «was due to».",
+            "Trong câu này dùng «was due to». Be due to dùng khi một việc đã có lịch hay giờ định sẵn, như tàu xe, chuyến bay, cuộc họp, hợp đồng. Due nghĩa là đến hạn, nên câu gắn với một lịch có sẵn: The train is due to arrive at 10.45. Be chia theo chủ ngữ, sau due to là động từ nguyên thể. Dạng quá khứ was due to cho biết lịch lúc đó đã định, nhưng việc có thể không diễn ra đúng như vậy.",
+            "«to» ở cuối cụm «was due to», sau «due»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKVWEQYY3E6SN77WVFGC-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAKW6VVWMNZ4766CPV8KS",
+          "blankStart": 15,
+          "blankEnd": 25,
+          "options": [
+            "was to due",
+            "to was due",
+            "was due to",
+            "due was to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «due» theo trật tự «was due to».",
+            "«to» ở cuối cụm «was due to», sau «due».",
+            "Trong câu này dùng «was due to». Be due to dùng khi một việc đã có lịch hay giờ định sẵn, như tàu xe, chuyến bay, cuộc họp, hợp đồng. Due nghĩa là đến hạn, nên câu gắn với một lịch có sẵn: The train is due to arrive at 10.45. Be chia theo chủ ngữ, sau due to là động từ nguyên thể. Dạng quá khứ was due to cho biết lịch lúc đó đã định, nhưng việc có thể không diễn ra đúng như vậy.",
+            "Đặt «was» trước «due» trong cụm «was due to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKVWEQYY3E6SN77WVFGC-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAKWD1KHTJ3W893Y2FJ85",
+          "tokens": [
+            "The",
+            "airport",
+            "bus",
+            "due",
+            "was",
+            "to",
+            "arrive",
+            "at",
+            "seven,",
+            "but",
+            "it",
+            "was",
+            "late."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "was to due",
+            "was due to",
+            "to was due"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «due» trong cụm «was due to». Be due to dùng khi một việc đã có lịch hay giờ định sẵn, như tàu xe, chuyến bay, cuộc họp, hợp đồng. Due nghĩa là đến hạn, nên câu gắn với một lịch có sẵn: The train is due to arrive at 10.45. Be chia theo chủ ngữ, sau due to là động từ nguyên thể. Dạng quá khứ was due to cho biết lịch lúc đó đã định, nhưng việc có thể không diễn ra đúng như vậy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be due to + V (+ giờ/ngày) · S + be not due to + V + until … · S + was due to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKVXCXS2D6SNJ8WBHRB3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Be due to dùng khi một việc đã có lịch hay giờ định sẵn, như tàu xe, chuyến bay, cuộc họp, hợp đồng. Due nghĩa là đến hạn, nên câu gắn với một lịch có sẵn: The train is due to arrive at 10.45. Be chia theo chủ ngữ, sau due to là động từ nguyên thể. Dạng quá khứ was due to cho biết lịch lúc đó đã định, nhưng việc có thể không diễn ra đúng như vậy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be due to + V (+ giờ/ngày) · S + be not due to + V + until … · S + was due to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKW0QF18AD5RVWNJNMWA": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKWF0BTTK3JGXRYV60XN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKWF0BTTK3JGXRYV60XN-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAKWGSFRT1HM156XC18M7",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "to are set",
+            "set are to",
+            "are to set",
+            "are set to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «are set to», sau «set».",
+            "Đặt «are» trước «set» trong cụm «are set to».",
+            "«to» đứng sau «set» theo trật tự «are set to».",
+            "Trong câu này dùng «are set to». Be set to dùng khi tin tức cho rằng một việc rất có khả năng sắp xảy ra vì mọi thứ đã sẵn sàng, dù không ai đặt lịch cho nó. Set nghĩa là sẵn sàng: Petrol prices are set to rise again next month. Be chia theo chủ ngữ, sau set to là động từ nguyên thể. Khác với be to, be set to dùng được cả cho việc không ai sắp đặt, như thời tiết."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKWF0BTTK3JGXRYV60XN-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAKWGSFRT1HM156XC18M8",
+          "blankStart": 11,
+          "blankEnd": 20,
+          "options": [
+            "is to set",
+            "to is set",
+            "is set to",
+            "set is to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «set» theo trật tự «is set to».",
+            "«to» ở cuối cụm «is set to», sau «set».",
+            "Trong câu này dùng «is set to». Be set to dùng khi tin tức cho rằng một việc rất có khả năng sắp xảy ra vì mọi thứ đã sẵn sàng, dù không ai đặt lịch cho nó. Set nghĩa là sẵn sàng: Petrol prices are set to rise again next month. Be chia theo chủ ngữ, sau set to là động từ nguyên thể. Khác với be to, be set to dùng được cả cho việc không ai sắp đặt, như thời tiết.",
+            "Đặt «is» trước «set» trong cụm «is set to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKWF0BTTK3JGXRYV60XN-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAKWHBQ5KQYYST2MQM3GH",
+          "tokens": [
+            "The",
+            "company",
+            "set",
+            "is",
+            "to",
+            "report",
+            "record",
+            "profits",
+            "this",
+            "year."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to is set",
+            "is to set",
+            "is set to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «set» trong cụm «is set to». Be set to dùng khi tin tức cho rằng một việc rất có khả năng sắp xảy ra vì mọi thứ đã sẵn sàng, dù không ai đặt lịch cho nó. Set nghĩa là sẵn sàng: Petrol prices are set to rise again next month. Be chia theo chủ ngữ, sau set to là động từ nguyên thể. Khác với be to, be set to dùng được cả cho việc không ai sắp đặt, như thời tiết."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be set to + V · Be + S + set to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKWGSFRT1HM156XC18M7",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Be set to dùng khi tin tức cho rằng một việc rất có khả năng sắp xảy ra vì mọi thứ đã sẵn sàng, dù không ai đặt lịch cho nó. Set nghĩa là sẵn sàng: Petrol prices are set to rise again next month. Be chia theo chủ ngữ, sau set to là động từ nguyên thể. Khác với be to, be set to dùng được cả cho việc không ai sắp đặt, như thời tiết.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be set to + V · Be + S + set to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKWGSFRT1HM156XC18M7": [
+            {
+              "start": 14,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKWGSFRT1HM156XC18M8": [
+            {
+              "start": 11,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKWHBQ5KQYYST2MQM3GH": [
+            {
+              "start": 12,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKX3B4FMCKQ271B897GP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKX3B4FMCKQ271B897GP-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAKX5G01EQZZH93HJAWJ7",
+          "blankStart": 26,
+          "blankEnd": 38,
+          "options": [
+            "was to never",
+            "to was never",
+            "never was to",
+            "was never to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «never» theo trật tự «was never to».",
+            "«to» ở cuối cụm «was never to», sau «never».",
+            "Đặt «was» trước «never» trong cụm «was never to».",
+            "Trong câu này dùng «was never to». Khi kể chuyện hay kể lại cuộc đời một người, người kể đứng ở một thời điểm trong câu chuyện rồi báo trước điều về sau sẽ xảy ra mà nhân vật lúc đó chưa biết. Was to nghĩa là về sau việc ấy đã xảy ra, was never to nghĩa là về sau việc ấy không bao giờ xảy ra: He left Hanoi in 1975 and was never to return. Thì quá khứ nằm ở was/were, còn động từ sau to vẫn ở dạng nguyên thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKX3B4FMCKQ271B897GP-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAKX7278RGDCF1SPJ9JXT",
+          "blankStart": 51,
+          "blankEnd": 64,
+          "options": [
+            "were to never",
+            "were never to",
+            "to were never",
+            "never were to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «never» theo trật tự «were never to».",
+            "Trong câu này dùng «were never to». Khi kể chuyện hay kể lại cuộc đời một người, người kể đứng ở một thời điểm trong câu chuyện rồi báo trước điều về sau sẽ xảy ra mà nhân vật lúc đó chưa biết. Was to nghĩa là về sau việc ấy đã xảy ra, was never to nghĩa là về sau việc ấy không bao giờ xảy ra: He left Hanoi in 1975 and was never to return. Thì quá khứ nằm ở was/were, còn động từ sau to vẫn ở dạng nguyên thể.",
+            "«to» ở cuối cụm «were never to», sau «never».",
+            "Đặt «were» trước «never» trong cụm «were never to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKX3B4FMCKQ271B897GP-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9QYAKXBKZBEM2K3KBA0TKQ3",
+          "tokens": [
+            "She",
+            "signed",
+            "the",
+            "contract",
+            "in",
+            "Tokyo,",
+            "a",
+            "city",
+            "she",
+            "never",
+            "was",
+            "to",
+            "see",
+            "again."
+          ],
+          "errorTokenStart": 9,
+          "errorTokenEnd": 12,
+          "correctionOptions": [
+            "was never to",
+            "was to never",
+            "to was never"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «never» trong cụm «was never to». Khi kể chuyện hay kể lại cuộc đời một người, người kể đứng ở một thời điểm trong câu chuyện rồi báo trước điều về sau sẽ xảy ra mà nhân vật lúc đó chưa biết. Was to nghĩa là về sau việc ấy đã xảy ra, was never to nghĩa là về sau việc ấy không bao giờ xảy ra: He left Hanoi in 1975 and was never to return. Thì quá khứ nằm ở was/were, còn động từ sau to vẫn ở dạng nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were to + V (về sau đã xảy ra) ↔ S + was/were never to + V (không bao giờ xảy ra)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKX4N78Q5VHBQ4HKJEGA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể chuyện hay kể lại cuộc đời một người, người kể đứng ở một thời điểm trong câu chuyện rồi báo trước điều về sau sẽ xảy ra mà nhân vật lúc đó chưa biết. Was to nghĩa là về sau việc ấy đã xảy ra, was never to nghĩa là về sau việc ấy không bao giờ xảy ra: He left Hanoi in 1975 and was never to return. Thì quá khứ nằm ở was/were, còn động từ sau to vẫn ở dạng nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were to + V (về sau đã xảy ra) ↔ S + was/were never to + V (không bao giờ xảy ra)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKX5G01EQZZH93HJAWJ7": [
+            {
+              "start": 26,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKX7278RGDCF1SPJ9JXT": [
+            {
+              "start": 51,
+              "end": 64,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAKTKBYWY0NFV2DEY1EX5",
+        "sourceKey": "mixed-01M9QYAKTKBYWY0NFV2DEY1EX5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKTKBYWY0NFV2DEY1EX5",
+        "sourceKey": "mixed-01M9QYAKTKBYWY0NFV2DEY1EX5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKV7ZY1DDMQKNQB0M4DC",
+        "sourceKey": "mixed-01M9QYAKV7ZY1DDMQKNQB0M4DC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKV7ZY1DDMQKNQB0M4DC",
+        "sourceKey": "mixed-01M9QYAKV7ZY1DDMQKNQB0M4DC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKVWEQYY3E6SN77WVFGC",
+        "sourceKey": "mixed-01M9QYAKVWEQYY3E6SN77WVFGC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKVWEQYY3E6SN77WVFGC",
+        "sourceKey": "mixed-01M9QYAKVWEQYY3E6SN77WVFGC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKWF0BTTK3JGXRYV60XN",
+        "sourceKey": "mixed-01M9QYAKWF0BTTK3JGXRYV60XN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKWF0BTTK3JGXRYV60XN",
+        "sourceKey": "mixed-01M9QYAKWF0BTTK3JGXRYV60XN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKX3B4FMCKQ271B897GP",
+        "sourceKey": "mixed-01M9QYAKX3B4FMCKQ271B897GP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKX3B4FMCKQ271B897GP",
+        "sourceKey": "mixed-01M9QYAKX3B4FMCKQ271B897GP-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

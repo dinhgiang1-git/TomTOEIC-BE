@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-it-is-easy-to-it-takes",
+  "lessonId": "01M9EYZ3EQFP8W7TBQ6Z7ZD2FK",
+  "sourceSha256": "3c18e8ea3fd7d7c7c76c422201ccfbe0cbf9b96f9984434d83653057f469883f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3ER0QQ1KHRCFYFMY2J0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3ER0QQ1KHRCFYFMY2J0-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3ET1BJMDA4VNXEA8WHK",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "was to great",
+            "great was to",
+            "was great to",
+            "to was great"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «great» theo trật tự «was great to».",
+            "Đặt «was» trước «great» trong cụm «was great to».",
+            "Trong câu này dùng «was great to». Để nhận xét một việc là dễ, khó, quan trọng, nguy hiểm…, tiếng Anh mở đầu câu bằng It is, tiếp theo là tính từ, rồi mới tới việc đó ở dạng to + động từ gốc. It không chỉ vật gì, nó chỉ giữ chỗ chủ ngữ; nội dung thật nằm ở cụm to V phía sau. Chuyện đã qua thì dùng It was.",
+            "«to» ở cuối cụm «was great to», sau «great»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3ER0QQ1KHRCFYFMY2J0-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3EV2EHPBW6PRE6GDJ3K",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "it possible to",
+            "to it possible",
+            "it to possible",
+            "possible it to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «it possible to». Để nhận xét một việc là dễ, khó, quan trọng, nguy hiểm…, tiếng Anh mở đầu câu bằng It is, tiếp theo là tính từ, rồi mới tới việc đó ở dạng to + động từ gốc. It không chỉ vật gì, nó chỉ giữ chỗ chủ ngữ; nội dung thật nằm ở cụm to V phía sau. Chuyện đã qua thì dùng It was.",
+            "«to» ở cuối cụm «it possible to», sau «possible».",
+            "«to» đứng sau «possible» theo trật tự «it possible to».",
+            "Đặt «it» trước «possible» trong cụm «it possible to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3ER0QQ1KHRCFYFMY2J0-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9EYZ3EYYERTKWSBWY2DPE77",
+          "tokens": [
+            "It",
+            "nice",
+            "was",
+            "to",
+            "talk",
+            "to",
+            "you."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was to nice",
+            "was nice to",
+            "to was nice"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «nice» trong cụm «was nice to». Để nhận xét một việc là dễ, khó, quan trọng, nguy hiểm…, tiếng Anh mở đầu câu bằng It is, tiếp theo là tính từ, rồi mới tới việc đó ở dạng to + động từ gốc. It không chỉ vật gì, nó chỉ giữ chỗ chủ ngữ; nội dung thật nằm ở cụm to V phía sau. Chuyện đã qua thì dùng It was."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It + is / was + Adj + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3ES4EX4PH35G5B33DNW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nhận xét một việc là dễ, khó, quan trọng, nguy hiểm…, tiếng Anh mở đầu câu bằng It is, tiếp theo là tính từ, rồi mới tới việc đó ở dạng to + động từ gốc. It không chỉ vật gì, nó chỉ giữ chỗ chủ ngữ; nội dung thật nằm ở cụm to V phía sau. Chuyện đã qua thì dùng It was.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It + is / was + Adj + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3ET1BJMDA4VNXEA8WHK": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3EV2EHPBW6PRE6GDJ3K": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3F9MAPVFRD678CBTR0W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3F9MAPVFRD678CBTR0W-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3F9MAPVFRD678CBTR0X",
+          "blankStart": 10,
+          "blankEnd": 19,
+          "options": [
+            "to for me",
+            "for to me",
+            "me for to",
+            "for me to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «for me to», sau «me».",
+            "«to» đứng sau «me» theo trật tự «for me to».",
+            "Đặt «for» trước «me» trong cụm «for me to».",
+            "Trong câu này dùng «for me to». Câu It's hard to speak in public nói chung cho mọi người. Muốn nói rõ việc đó khó, dễ hay quan trọng với ai, chèn for + người vào ngay trước to: It's hard for me to speak in public. Sau for có thể là tên, danh từ, hoặc đại từ ở dạng tân ngữ: me, you, him, her, us, them."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3F9MAPVFRD678CBTR0W-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3FAH4D23YKAHY6NSZ6N",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "for staff to",
+            "to for staff",
+            "staff for to",
+            "for to staff"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «for staff to». Câu It's hard to speak in public nói chung cho mọi người. Muốn nói rõ việc đó khó, dễ hay quan trọng với ai, chèn for + người vào ngay trước to: It's hard for me to speak in public. Sau for có thể là tên, danh từ, hoặc đại từ ở dạng tân ngữ: me, you, him, her, us, them.",
+            "«to» ở cuối cụm «for staff to», sau «staff».",
+            "Đặt «for» trước «staff» trong cụm «for staff to».",
+            "«to» đứng sau «staff» theo trật tự «for staff to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3F9MAPVFRD678CBTR0W-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3FAH4D23YKAHY6NSZ6P",
+          "tokens": [
+            "It",
+            "was",
+            "easy",
+            "them",
+            "for",
+            "to",
+            "find",
+            "our",
+            "office."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "for to them",
+            "to for them",
+            "for them to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «for» trước «them» trong cụm «for them to». Câu It's hard to speak in public nói chung cho mọi người. Muốn nói rõ việc đó khó, dễ hay quan trọng với ai, chèn for + người vào ngay trước to: It's hard for me to speak in public. Sau for có thể là tên, danh từ, hoặc đại từ ở dạng tân ngữ: me, you, him, her, us, them."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It + is + Adj + for + người + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3F9MAPVFRD678CBTR0X",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu It's hard to speak in public nói chung cho mọi người. Muốn nói rõ việc đó khó, dễ hay quan trọng với ai, chèn for + người vào ngay trước to: It's hard for me to speak in public. Sau for có thể là tên, danh từ, hoặc đại từ ở dạng tân ngữ: me, you, him, her, us, them.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It + is + Adj + for + người + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3F9MAPVFRD678CBTR0X": [
+            {
+              "start": 10,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3FAH4D23YKAHY6NSZ6N": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3FAH4D23YKAHY6NSZ6P": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3FS4CCBAWM62PY0BEJ9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3FS4CCBAWM62PY0BEJ9-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3FTHQ6YN7G59C64SAFA",
+          "blankStart": 10,
+          "blankEnd": 19,
+          "options": [
+            "of to you",
+            "you of to",
+            "to of you",
+            "of you to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «you» theo trật tự «of you to».",
+            "Đặt «of» trước «you» trong cụm «of you to».",
+            "«to» ở cuối cụm «of you to», sau «you».",
+            "Trong câu này dùng «of you to». Với những tính từ nói về tính cách hay cách cư xử của người làm việc đó, như kind, nice, good, clever, silly, rude, careless, người đứng sau of chứ không phải for. It's kind of you to help có cùng ý với You are kind: tính từ đang nhận xét về chính người đó qua việc họ làm."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3FS4CCBAWM62PY0BEJ9-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3FTHQ6YN7G59C64SAFB",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "careless was of",
+            "of was careless",
+            "was of careless",
+            "was careless of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «was» trước «careless» trong cụm «was careless of».",
+            "«of» ở cuối cụm «was careless of», sau «careless».",
+            "«of» đứng sau «careless» theo trật tự «was careless of».",
+            "Trong câu này dùng «was careless of». Với những tính từ nói về tính cách hay cách cư xử của người làm việc đó, như kind, nice, good, clever, silly, rude, careless, người đứng sau of chứ không phải for. It's kind of you to help có cùng ý với You are kind: tính từ đang nhận xét về chính người đó qua việc họ làm."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3FS4CCBAWM62PY0BEJ9-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ3FVM45A8GXBTK89YJ66",
+          "tokens": [
+            "It",
+            "rude",
+            "was",
+            "of",
+            "them",
+            "to",
+            "arrive",
+            "so",
+            "late."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was of rude",
+            "was rude of",
+            "of was rude"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «rude» trong cụm «was rude of». Với những tính từ nói về tính cách hay cách cư xử của người làm việc đó, như kind, nice, good, clever, silly, rude, careless, người đứng sau of chứ không phải for. It's kind of you to help có cùng ý với You are kind: tính từ đang nhận xét về chính người đó qua việc họ làm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It + is / was + Adj + of + người + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3FTHQ6YN7G59C64SAFA",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với những tính từ nói về tính cách hay cách cư xử của người làm việc đó, như kind, nice, good, clever, silly, rude, careless, người đứng sau of chứ không phải for. It's kind of you to help có cùng ý với You are kind: tính từ đang nhận xét về chính người đó qua việc họ làm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It + is / was + Adj + of + người + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3FTHQ6YN7G59C64SAFA": [
+            {
+              "start": 10,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3FTHQ6YN7G59C64SAFB": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3FVM45A8GXBTK89YJ66": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3GAJ7ZCN7R8M583S2W4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3GAJ7ZCN7R8M583S2W4-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3GB0NVRK25B06J9SBVA",
+          "blankStart": 26,
+          "blankEnd": 35,
+          "options": [
+            "to for us",
+            "for us to",
+            "for to us",
+            "us for to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «for us to», sau «us».",
+            "Trong câu này dùng «for us to». Cụm for + người + to V còn đứng được ngay sau một danh từ để nói người, vật, nơi chốn hay thời điểm đó dùng để, dành cho hoặc cần được ai làm gì: a quiet place for guests to wait (một chỗ yên tĩnh để khách ngồi đợi). Nếu không cần nêu ai làm thì bỏ phần for + người: a book to read.",
+            "«to» đứng sau «us» theo trật tự «for us to».",
+            "Đặt «for» trước «us» trong cụm «for us to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3GAJ7ZCN7R8M583S2W4-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3GCQJEE92A0B3EQ165M",
+          "blankStart": 27,
+          "blankEnd": 40,
+          "options": [
+            "for guests to",
+            "for to guests",
+            "to for guests",
+            "guests for to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «for guests to». Cụm for + người + to V còn đứng được ngay sau một danh từ để nói người, vật, nơi chốn hay thời điểm đó dùng để, dành cho hoặc cần được ai làm gì: a quiet place for guests to wait (một chỗ yên tĩnh để khách ngồi đợi). Nếu không cần nêu ai làm thì bỏ phần for + người: a book to read.",
+            "«to» đứng sau «guests» theo trật tự «for guests to».",
+            "«to» ở cuối cụm «for guests to», sau «guests».",
+            "Đặt «for» trước «guests» trong cụm «for guests to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3GAJ7ZCN7R8M583S2W4-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3GDJHEBF3D9SY5Q7KZ1",
+          "tokens": [
+            "Friday",
+            "is",
+            "the",
+            "best",
+            "day",
+            "me",
+            "for",
+            "to",
+            "visit."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "to for me",
+            "for me to",
+            "for to me"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «for» trước «me» trong cụm «for me to». Cụm for + người + to V còn đứng được ngay sau một danh từ để nói người, vật, nơi chốn hay thời điểm đó dùng để, dành cho hoặc cần được ai làm gì: a quiet place for guests to wait (một chỗ yên tĩnh để khách ngồi đợi). Nếu không cần nêu ai làm thì bỏ phần for + người: a book to read."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + (for + người) + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3GB0NVRK25B06J9SBVA",
+        "anchorSpans": [
+          {
+            "start": 26,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cụm for + người + to V còn đứng được ngay sau một danh từ để nói người, vật, nơi chốn hay thời điểm đó dùng để, dành cho hoặc cần được ai làm gì: a quiet place for guests to wait (một chỗ yên tĩnh để khách ngồi đợi). Nếu không cần nêu ai làm thì bỏ phần for + người: a book to read.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + (for + người) + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3GB0NVRK25B06J9SBVA": [
+            {
+              "start": 26,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3GCQJEE92A0B3EQ165M": [
+            {
+              "start": 27,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3GDJHEBF3D9SY5Q7KZ1": [
+            {
+              "start": 23,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3GX3TSJ8GPW32Z31NNW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3GX3TSJ8GPW32Z31NNW-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3H0JA6TBAQ8QT641MPR",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "to it take",
+            "it to take",
+            "it take to",
+            "take it to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «it take to», sau «take».",
+            "«to» đứng sau «take» theo trật tự «it take to».",
+            "Trong câu này dùng «it take to». Để nói một việc tốn bao nhiêu thời gian, dùng It takes + khoảng thời gian + to V. Muốn nói ai mất chừng đó thời gian thì đặt người ngay sau takes, trước thời gian: It takes me half an hour to drive to work. It là ngôi thứ ba số ít nên hiện tại là takes, quá khứ là took.",
+            "Đặt «it» trước «take» trong cụm «it take to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3GX3TSJ8GPW32Z31NNW-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3HBP8HJT12T3TGCQW52",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "it to take",
+            "take it to",
+            "it take to",
+            "to it take"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «take» theo trật tự «it take to».",
+            "Đặt «it» trước «take» trong cụm «it take to».",
+            "Trong câu này dùng «it take to». Để nói một việc tốn bao nhiêu thời gian, dùng It takes + khoảng thời gian + to V. Muốn nói ai mất chừng đó thời gian thì đặt người ngay sau takes, trước thời gian: It takes me half an hour to drive to work. It là ngôi thứ ba số ít nên hiện tại là takes, quá khứ là took.",
+            "«to» ở cuối cụm «it take to», sau «take»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3GX3TSJ8GPW32Z31NNW-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3GZAAQTZHKXWADC8YPR",
+          "tokens": [
+            "It",
+            "takes",
+            "about",
+            "ten",
+            "to",
+            "minutes",
+            "walk",
+            "to",
+            "the",
+            "station."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "minutes walk to",
+            "minutes to walk",
+            "walk minutes to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «minutes» trước «to» trong cụm «minutes to walk». Để nói một việc tốn bao nhiêu thời gian, dùng It takes + khoảng thời gian + to V. Muốn nói ai mất chừng đó thời gian thì đặt người ngay sau takes, trước thời gian: It takes me half an hour to drive to work. It là ngôi thứ ba số ít nên hiện tại là takes, quá khứ là took."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It takes + (người) + thời gian + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3GYF0WV4A99WZ6PYNY8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói một việc tốn bao nhiêu thời gian, dùng It takes + khoảng thời gian + to V. Muốn nói ai mất chừng đó thời gian thì đặt người ngay sau takes, trước thời gian: It takes me half an hour to drive to work. It là ngôi thứ ba số ít nên hiện tại là takes, quá khứ là took.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It takes + (người) + thời gian + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3H0JA6TBAQ8QT641MPR": [
+            {
+              "start": 14,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3GZAAQTZHKXWADC8YPR": [
+            {
+              "start": 19,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3ER0QQ1KHRCFYFMY2J0",
+        "sourceKey": "mixed-01M9EYZ3ER0QQ1KHRCFYFMY2J0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3ER0QQ1KHRCFYFMY2J0",
+        "sourceKey": "mixed-01M9EYZ3ER0QQ1KHRCFYFMY2J0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3F9MAPVFRD678CBTR0W",
+        "sourceKey": "mixed-01M9EYZ3F9MAPVFRD678CBTR0W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3F9MAPVFRD678CBTR0W",
+        "sourceKey": "mixed-01M9EYZ3F9MAPVFRD678CBTR0W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3FS4CCBAWM62PY0BEJ9",
+        "sourceKey": "mixed-01M9EYZ3FS4CCBAWM62PY0BEJ9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3FS4CCBAWM62PY0BEJ9",
+        "sourceKey": "mixed-01M9EYZ3FS4CCBAWM62PY0BEJ9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3GAJ7ZCN7R8M583S2W4",
+        "sourceKey": "mixed-01M9EYZ3GAJ7ZCN7R8M583S2W4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3GAJ7ZCN7R8M583S2W4",
+        "sourceKey": "mixed-01M9EYZ3GAJ7ZCN7R8M583S2W4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3GX3TSJ8GPW32Z31NNW",
+        "sourceKey": "mixed-01M9EYZ3GX3TSJ8GPW32Z31NNW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3GX3TSJ8GPW32Z31NNW",
+        "sourceKey": "mixed-01M9EYZ3GX3TSJ8GPW32Z31NNW-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

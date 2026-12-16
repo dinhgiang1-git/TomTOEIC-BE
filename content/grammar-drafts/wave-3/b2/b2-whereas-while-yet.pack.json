@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-whereas-while-yet",
+  "lessonId": "01M9N7YEPVJV8S5AG0WT3WBFF8",
+  "sourceSha256": "c048f6087935a2e31e7facb6be764a426d1ab280d82d3c96fe98db0f1c6918ee",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YEPVJV8S5AG0WT3WBFF9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEPVJV8S5AG0WT3WBFF9-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEPW4RQT930B8WYN72HD",
+          "blankStart": 33,
+          "blankEnd": 54,
+          "options": [
+            "the whereas Singapore",
+            "Singapore whereas the",
+            "whereas the Singapore",
+            "whereas Singapore the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «whereas» trước «the» trong cụm «whereas the Singapore».",
+            "«Singapore» ở cuối cụm «whereas the Singapore», sau «the».",
+            "Trong câu này dùng «whereas the Singapore». Whereas nghĩa là trong khi đó, còn. Bạn dùng nó khi đặt hai người, hai vật hay hai tình huống cạnh nhau để thấy chúng khác nhau. Hai vế thường nói về cùng một chuyện như giá cả, thói quen hay giờ giấc, và được ngăn bằng dấu phẩy: Mai prefers email, whereas her manager prefers phone calls. Mệnh đề có whereas đứng trước hay đứng sau đều được, ý so sánh vẫn giữ nguyên.",
+            "«Singapore» đứng sau «the» theo trật tự «whereas the Singapore»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEPVJV8S5AG0WT3WBFF9-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEPW4RQT930B8WYN72HF",
+          "blankStart": 37,
+          "blankEnd": 56,
+          "options": [
+            "her whereas manager",
+            "whereas her manager",
+            "manager whereas her",
+            "whereas manager her"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «whereas» trước «her» trong cụm «whereas her manager».",
+            "Trong câu này dùng «whereas her manager». Whereas nghĩa là trong khi đó, còn. Bạn dùng nó khi đặt hai người, hai vật hay hai tình huống cạnh nhau để thấy chúng khác nhau. Hai vế thường nói về cùng một chuyện như giá cả, thói quen hay giờ giấc, và được ngăn bằng dấu phẩy: Mai prefers email, whereas her manager prefers phone calls. Mệnh đề có whereas đứng trước hay đứng sau đều được, ý so sánh vẫn giữ nguyên.",
+            "«manager» ở cuối cụm «whereas her manager», sau «her».",
+            "«manager» đứng sau «her» theo trật tự «whereas her manager»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEPVJV8S5AG0WT3WBFF9-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YEPYE70K9T3Z8YZTV1TY",
+          "tokens": [
+            "Our",
+            "old",
+            "supplier",
+            "charged",
+            "for",
+            "delivery,",
+            "the",
+            "whereas",
+            "new",
+            "one",
+            "delivers",
+            "free",
+            "of",
+            "charge."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "whereas new the",
+            "whereas the new",
+            "new whereas the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «whereas» trước «the» trong cụm «whereas the new». Whereas nghĩa là trong khi đó, còn. Bạn dùng nó khi đặt hai người, hai vật hay hai tình huống cạnh nhau để thấy chúng khác nhau. Hai vế thường nói về cùng một chuyện như giá cả, thói quen hay giờ giấc, và được ngăn bằng dấu phẩy: Mai prefers email, whereas her manager prefers phone calls. Mệnh đề có whereas đứng trước hay đứng sau đều được, ý so sánh vẫn giữ nguyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V, whereas S + V · Whereas S + V, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEPW4RQT930B8WYN72HD",
+        "anchorSpans": [
+          {
+            "start": 33,
+            "end": 54,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Whereas nghĩa là trong khi đó, còn. Bạn dùng nó khi đặt hai người, hai vật hay hai tình huống cạnh nhau để thấy chúng khác nhau. Hai vế thường nói về cùng một chuyện như giá cả, thói quen hay giờ giấc, và được ngăn bằng dấu phẩy: Mai prefers email, whereas her manager prefers phone calls. Mệnh đề có whereas đứng trước hay đứng sau đều được, ý so sánh vẫn giữ nguyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V, whereas S + V · Whereas S + V, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEPW4RQT930B8WYN72HD": [
+            {
+              "start": 33,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEPW4RQT930B8WYN72HF": [
+            {
+              "start": 37,
+              "end": 56,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEPYE70K9T3Z8YZTV1TY": [
+            {
+              "start": 39,
+              "end": 54,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEQB9B1J9G6TR43YKEBZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEQB9B1J9G6TR43YKEBZ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEQC6A4ETRDWX205WXRN",
+          "blankStart": 27,
+          "blankEnd": 44,
+          "options": [
+            "while her husband",
+            "husband while her",
+            "while husband her",
+            "her while husband"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «while her husband». While cũng có thể mang nghĩa trong khi đó, còn, giống hệt whereas. Bạn dùng nó để đặt hai sự việc khác nhau cạnh nhau: Hoa takes the bus, while her husband rides a motorbike. Mệnh đề có while đứng trước hay sau đều được, hai vế thường ngăn bằng dấu phẩy. Khi nói chuyện hằng ngày, người ta dùng while nhiều hơn whereas.",
+            "«husband» ở cuối cụm «while her husband», sau «her».",
+            "«husband» đứng sau «her» theo trật tự «while her husband».",
+            "Đặt «while» trước «her» trong cụm «while her husband»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEQB9B1J9G6TR43YKEBZ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEQDMATMVQFRVVXPFPXD",
+          "blankStart": 42,
+          "blankEnd": 57,
+          "options": [
+            "I while usually",
+            "while I usually",
+            "usually while I",
+            "while usually I"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «while» trước «I» trong cụm «while I usually».",
+            "Trong câu này dùng «while I usually». While cũng có thể mang nghĩa trong khi đó, còn, giống hệt whereas. Bạn dùng nó để đặt hai sự việc khác nhau cạnh nhau: Hoa takes the bus, while her husband rides a motorbike. Mệnh đề có while đứng trước hay sau đều được, hai vế thường ngăn bằng dấu phẩy. Khi nói chuyện hằng ngày, người ta dùng while nhiều hơn whereas.",
+            "«usually» ở cuối cụm «while I usually», sau «I».",
+            "«usually» đứng sau «I» theo trật tự «while I usually»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEQB9B1J9G6TR43YKEBZ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEQDMATMVQFRVVXPFPXE",
+          "tokens": [
+            "Daniel",
+            "is",
+            "a",
+            "vegetarian,",
+            "his",
+            "while",
+            "wife",
+            "eats",
+            "almost",
+            "anything."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "while wife his",
+            "wife while his",
+            "while his wife"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «while» trước «his» trong cụm «while his wife». While cũng có thể mang nghĩa trong khi đó, còn, giống hệt whereas. Bạn dùng nó để đặt hai sự việc khác nhau cạnh nhau: Hoa takes the bus, while her husband rides a motorbike. Mệnh đề có while đứng trước hay sau đều được, hai vế thường ngăn bằng dấu phẩy. Khi nói chuyện hằng ngày, người ta dùng while nhiều hơn whereas."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V, while S + V · While S + V, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEQC6A4ETRDWX205WXRM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "While cũng có thể mang nghĩa trong khi đó, còn, giống hệt whereas. Bạn dùng nó để đặt hai sự việc khác nhau cạnh nhau: Hoa takes the bus, while her husband rides a motorbike. Mệnh đề có while đứng trước hay sau đều được, hai vế thường ngăn bằng dấu phẩy. Khi nói chuyện hằng ngày, người ta dùng while nhiều hơn whereas.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V, while S + V · While S + V, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEQC6A4ETRDWX205WXRN": [
+            {
+              "start": 27,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEQDMATMVQFRVVXPFPXD": [
+            {
+              "start": 42,
+              "end": 57,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEQDMATMVQFRVVXPFPXE": [
+            {
+              "start": 24,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEQS9D4AMCAD930GQY56",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEQS9D4AMCAD930GQY56-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEQVB2SH6TMAHBGEBMQC",
+          "blankStart": 22,
+          "blankEnd": 37,
+          "options": [
+            "the phone while",
+            "phone the while",
+            "while phone the",
+            "phone while the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «phone while the», sau «while».",
+            "«the» đứng sau «while» theo trật tự «phone while the».",
+            "Đặt «phone» trước «while» trong cụm «phone while the».",
+            "Trong câu này dùng «phone while the». While có hai nghĩa nhưng ghép câu giống nhau, nên bạn phải nhìn nội dung hai vế. Nếu hai vế là hai việc xảy ra cùng một lúc thì while nghĩa là trong lúc: Someone called while you were at lunch. Nếu hai vế là hai sự việc khác nhau đặt cạnh nhau để so sánh thì while nghĩa là trong khi đó, còn: I work in sales, while my husband works in IT."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEQS9D4AMCAD930GQY56-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEQW57RZXND5BBQSH9GS",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "called you while",
+            "you called while",
+            "while called you",
+            "called while you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«you» đứng sau «while» theo trật tự «called while you».",
+            "«you» ở cuối cụm «called while you», sau «while».",
+            "Đặt «called» trước «while» trong cụm «called while you».",
+            "Trong câu này dùng «called while you». While có hai nghĩa nhưng ghép câu giống nhau, nên bạn phải nhìn nội dung hai vế. Nếu hai vế là hai việc xảy ra cùng một lúc thì while nghĩa là trong lúc: Someone called while you were at lunch. Nếu hai vế là hai sự việc khác nhau đặt cạnh nhau để so sánh thì while nghĩa là trong khi đó, còn: I work in sales, while my husband works in IT."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEQS9D4AMCAD930GQY56-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YEQYAMHNAWYR0NPK3006",
+          "tokens": [
+            "Could",
+            "you",
+            "watch",
+            "my",
+            "while",
+            "bag",
+            "I",
+            "go",
+            "to",
+            "the",
+            "toilet?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "bag I while",
+            "I bag while",
+            "bag while I"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «bag» trước «while» trong cụm «bag while I». While có hai nghĩa nhưng ghép câu giống nhau, nên bạn phải nhìn nội dung hai vế. Nếu hai vế là hai việc xảy ra cùng một lúc thì while nghĩa là trong lúc: Someone called while you were at lunch. Nếu hai vế là hai sự việc khác nhau đặt cạnh nhau để so sánh thì while nghĩa là trong khi đó, còn: I work in sales, while my husband works in IT."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "while = trong khi đó (= whereas) ↔ while = trong lúc (≠ whereas)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEQT6GQYDPPWWTVWJBVC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "While có hai nghĩa nhưng ghép câu giống nhau, nên bạn phải nhìn nội dung hai vế. Nếu hai vế là hai việc xảy ra cùng một lúc thì while nghĩa là trong lúc: Someone called while you were at lunch. Nếu hai vế là hai sự việc khác nhau đặt cạnh nhau để so sánh thì while nghĩa là trong khi đó, còn: I work in sales, while my husband works in IT.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc while = trong khi đó (= whereas) ↔ while = trong lúc (≠ whereas)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEQVB2SH6TMAHBGEBMQC": [
+            {
+              "start": 22,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEQW57RZXND5BBQSH9GS": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YER722KHXV3J9TMSJ040",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YER722KHXV3J9TMSJ040-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YER9RQVJTP30NR3CR7ZZ",
+          "blankStart": 38,
+          "blankEnd": 48,
+          "options": [
+            "yet and he",
+            "and he yet",
+            "he and yet",
+            "and yet he"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «and» trước «yet» trong cụm «and yet he».",
+            "«he» đứng sau «yet» theo trật tự «and yet he».",
+            "«he» ở cuối cụm «and yet he», sau «yet».",
+            "Trong câu này dùng «and yet he». Yet hoặc and yet nghĩa là vậy mà. Bạn dùng nó khi vế sau là điều người nghe không ngờ tới sau khi nghe vế trước: The hotel was cheap, yet the rooms were very clean. Yet gần nghĩa với but nhưng nhấn mạnh sự bất ngờ hơn; thêm and thì câu nghe mạnh hơn một chút."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YER722KHXV3J9TMSJ040-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YERBEZM6RKPQG0TG2VXM",
+          "blankStart": 31,
+          "blankEnd": 42,
+          "options": [
+            "the and yet",
+            "yet and the",
+            "and yet the",
+            "and the yet"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «and yet the», sau «yet».",
+            "Đặt «and» trước «yet» trong cụm «and yet the».",
+            "Trong câu này dùng «and yet the». Yet hoặc and yet nghĩa là vậy mà. Bạn dùng nó khi vế sau là điều người nghe không ngờ tới sau khi nghe vế trước: The hotel was cheap, yet the rooms were very clean. Yet gần nghĩa với but nhưng nhấn mạnh sự bất ngờ hơn; thêm and thì câu nghe mạnh hơn một chút.",
+            "«the» đứng sau «yet» theo trật tự «and yet the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YER722KHXV3J9TMSJ040-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YERCR2GSAFKWEBG89R8K",
+          "tokens": [
+            "My",
+            "grandfather",
+            "is",
+            "eighty-five,",
+            "yet",
+            "and",
+            "he",
+            "still",
+            "drives",
+            "to",
+            "the",
+            "market",
+            "every",
+            "day."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "and he yet",
+            "and yet he",
+            "he and yet"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «and» trước «yet» trong cụm «and yet he». Yet hoặc and yet nghĩa là vậy mà. Bạn dùng nó khi vế sau là điều người nghe không ngờ tới sau khi nghe vế trước: The hotel was cheap, yet the rooms were very clean. Yet gần nghĩa với but nhưng nhấn mạnh sự bất ngờ hơn; thêm and thì câu nghe mạnh hơn một chút."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V, (and) yet S + V · S + V. Yet S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YER722KHXV3J9TMSJ041",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Yet hoặc and yet nghĩa là vậy mà. Bạn dùng nó khi vế sau là điều người nghe không ngờ tới sau khi nghe vế trước: The hotel was cheap, yet the rooms were very clean. Yet gần nghĩa với but nhưng nhấn mạnh sự bất ngờ hơn; thêm and thì câu nghe mạnh hơn một chút.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V, (and) yet S + V · S + V. Yet S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YER9RQVJTP30NR3CR7ZZ": [
+            {
+              "start": 38,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YERBEZM6RKPQG0TG2VXM": [
+            {
+              "start": 31,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YERN37W85SKNWHNDNFHT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YERN37W85SKNWHNDNFHT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YERRFDDCJ8JZCA0M7AV1",
+          "blankStart": 29,
+          "blankEnd": 40,
+          "options": [
+            "his and yet",
+            "yet and his",
+            "and his yet",
+            "and yet his"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«his» ở cuối cụm «and yet his», sau «yet».",
+            "Đặt «and» trước «yet» trong cụm «and yet his».",
+            "«his» đứng sau «yet» theo trật tự «and yet his».",
+            "Trong câu này dùng «and yet his». Cả ba từ đều nối hai vế trái chiều nên rất dễ chọn nhầm. Nếu hai vế nói về hai người hay hai vật khác nhau để so sánh thì dùng whereas hoặc while: Linh is a morning person, whereas her flatmate is a night owl. Nếu vế sau là điều bất ngờ so với vế trước thì dùng yet hoặc and yet: The course was short, yet I learnt a lot."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YERN37W85SKNWHNDNFHT-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YERVDBFJ30MDCMDX2VD4",
+          "blankStart": 25,
+          "blankEnd": 36,
+          "options": [
+            "yet and she",
+            "and she yet",
+            "and yet she",
+            "she and yet"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «and» trước «yet» trong cụm «and yet she».",
+            "«she» đứng sau «yet» theo trật tự «and yet she».",
+            "Trong câu này dùng «and yet she». Cả ba từ đều nối hai vế trái chiều nên rất dễ chọn nhầm. Nếu hai vế nói về hai người hay hai vật khác nhau để so sánh thì dùng whereas hoặc while: Linh is a morning person, whereas her flatmate is a night owl. Nếu vế sau là điều bất ngờ so với vế trước thì dùng yet hoặc and yet: The course was short, yet I learnt a lot.",
+            "«she» ở cuối cụm «and yet she», sau «yet»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YERN37W85SKNWHNDNFHT-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YERYMETBPNVZTGAFT3JD",
+          "tokens": [
+            "He",
+            "only",
+            "slept",
+            "for",
+            "four",
+            "hours,",
+            "yet",
+            "and",
+            "he",
+            "looked",
+            "completely",
+            "fresh",
+            "at",
+            "the",
+            "meeting."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "and he yet",
+            "he and yet",
+            "and yet he"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «and» trước «yet» trong cụm «and yet he». Cả ba từ đều nối hai vế trái chiều nên rất dễ chọn nhầm. Nếu hai vế nói về hai người hay hai vật khác nhau để so sánh thì dùng whereas hoặc while: Linh is a morning person, whereas her flatmate is a night owl. Nếu vế sau là điều bất ngờ so với vế trước thì dùng yet hoặc and yet: The course was short, yet I learnt a lot."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "hai điều khác nhau: whereas / while ↔ điều bất ngờ: (and) yet",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YERQ64EXY8FPTGASX431",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cả ba từ đều nối hai vế trái chiều nên rất dễ chọn nhầm. Nếu hai vế nói về hai người hay hai vật khác nhau để so sánh thì dùng whereas hoặc while: Linh is a morning person, whereas her flatmate is a night owl. Nếu vế sau là điều bất ngờ so với vế trước thì dùng yet hoặc and yet: The course was short, yet I learnt a lot.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc hai điều khác nhau: whereas / while ↔ điều bất ngờ: (and) yet."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YERRFDDCJ8JZCA0M7AV1": [
+            {
+              "start": 29,
+              "end": 40,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YEPVJV8S5AG0WT3WBFF9",
+        "sourceKey": "mixed-01M9N7YEPVJV8S5AG0WT3WBFF9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEPVJV8S5AG0WT3WBFF9",
+        "sourceKey": "mixed-01M9N7YEPVJV8S5AG0WT3WBFF9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEQB9B1J9G6TR43YKEBZ",
+        "sourceKey": "mixed-01M9N7YEQB9B1J9G6TR43YKEBZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEQB9B1J9G6TR43YKEBZ",
+        "sourceKey": "mixed-01M9N7YEQB9B1J9G6TR43YKEBZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEQS9D4AMCAD930GQY56",
+        "sourceKey": "mixed-01M9N7YEQS9D4AMCAD930GQY56-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEQS9D4AMCAD930GQY56",
+        "sourceKey": "mixed-01M9N7YEQS9D4AMCAD930GQY56-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YER722KHXV3J9TMSJ040",
+        "sourceKey": "mixed-01M9N7YER722KHXV3J9TMSJ040-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YER722KHXV3J9TMSJ040",
+        "sourceKey": "mixed-01M9N7YER722KHXV3J9TMSJ040-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YERN37W85SKNWHNDNFHT",
+        "sourceKey": "mixed-01M9N7YERN37W85SKNWHNDNFHT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YERN37W85SKNWHNDNFHT",
+        "sourceKey": "mixed-01M9N7YERN37W85SKNWHNDNFHT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

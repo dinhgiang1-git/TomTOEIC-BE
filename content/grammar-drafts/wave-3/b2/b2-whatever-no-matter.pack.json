@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-whatever-no-matter",
+  "lessonId": "01M9N7YES6N9XR1C0CSDZZB271",
+  "sourceSha256": "6633bb06ff21df7e725bceb4956c45ecde3561a01a9828bf3d12134e03ff6030",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YES6N9XR1C0CSDZZB272",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YES6N9XR1C0CSDZZB272-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YES820T4VEN9RWKQ5DZV",
+          "blankStart": 8,
+          "blankEnd": 26,
+          "options": [
+            "you order whatever",
+            "order you whatever",
+            "whatever order you",
+            "order whatever you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«you» ở cuối cụm «order whatever you», sau «whatever».",
+            "«you» đứng sau «whatever» theo trật tự «order whatever you».",
+            "Đặt «order» trước «whatever» trong cụm «order whatever you».",
+            "Trong câu này dùng «order whatever you». Whoever, whatever, whichever mở đầu một cụm có vai trò như một danh từ, nghĩa là bất cứ ai, bất cứ cái gì, bất cứ cái nào. Cả cụm này làm chủ ngữ, tân ngữ, hoặc đứng sau giới từ: Give the keys to whoever arrives first. Whoever dùng cho người, whatever cho vật hay việc bất kỳ, whichever khi chọn trong một nhóm đã biết."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YES6N9XR1C0CSDZZB272-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YES820T4VEN9RWKQ5DZW",
+          "blankStart": 37,
+          "blankEnd": 54,
+          "options": [
+            "is take whichever",
+            "take is whichever",
+            "whichever take is",
+            "take whichever is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» ở cuối cụm «take whichever is», sau «whichever».",
+            "«is» đứng sau «whichever» theo trật tự «take whichever is».",
+            "Đặt «take» trước «whichever» trong cụm «take whichever is».",
+            "Trong câu này dùng «take whichever is». Whoever, whatever, whichever mở đầu một cụm có vai trò như một danh từ, nghĩa là bất cứ ai, bất cứ cái gì, bất cứ cái nào. Cả cụm này làm chủ ngữ, tân ngữ, hoặc đứng sau giới từ: Give the keys to whoever arrives first. Whoever dùng cho người, whatever cho vật hay việc bất kỳ, whichever khi chọn trong một nhóm đã biết."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YES6N9XR1C0CSDZZB272-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YESA71Q5QF66STMVHC3T",
+          "tokens": [
+            "Please",
+            "send",
+            "the",
+            "report",
+            "whoever",
+            "to",
+            "is",
+            "in",
+            "charge",
+            "of",
+            "the",
+            "account."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "to is whoever",
+            "to whoever is",
+            "is to whoever"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «to» trước «whoever» trong cụm «to whoever is». Whoever, whatever, whichever mở đầu một cụm có vai trò như một danh từ, nghĩa là bất cứ ai, bất cứ cái gì, bất cứ cái nào. Cả cụm này làm chủ ngữ, tân ngữ, hoặc đứng sau giới từ: Give the keys to whoever arrives first. Whoever dùng cho người, whatever cho vật hay việc bất kỳ, whichever khi chọn trong một nhóm đã biết."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "whoever / whatever / whichever + (S) + V → làm S hoặc O của câu",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YES7RFPDD7VJHKYH56AV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Whoever, whatever, whichever mở đầu một cụm có vai trò như một danh từ, nghĩa là bất cứ ai, bất cứ cái gì, bất cứ cái nào. Cả cụm này làm chủ ngữ, tân ngữ, hoặc đứng sau giới từ: Give the keys to whoever arrives first. Whoever dùng cho người, whatever cho vật hay việc bất kỳ, whichever khi chọn trong một nhóm đã biết.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc whoever / whatever / whichever + (S) + V → làm S hoặc O của câu."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YES820T4VEN9RWKQ5DZV": [
+            {
+              "start": 8,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YES820T4VEN9RWKQ5DZW": [
+            {
+              "start": 37,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YESA71Q5QF66STMVHC3T": [
+            {
+              "start": 23,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YESP01S6FGB7V96ZR6GE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YESP01S6FGB7V96ZR6GE-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YESRV02NESNBRQCKHQK9",
+          "blankStart": 22,
+          "blankEnd": 39,
+          "options": [
+            "desk whenever you",
+            "you desk whenever",
+            "whenever desk you",
+            "desk you whenever"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «desk whenever you». Whenever nghĩa là bất cứ lúc nào, hoặc mỗi khi, mỗi lần. Wherever nghĩa là bất cứ ở đâu, đi đâu cũng. Sau hai từ này là một mệnh đề đầy đủ có chủ ngữ và động từ: Text me whenever you have a question. Mệnh đề đứng đầu câu thì có dấu phẩy, đứng sau mệnh đề chính thì thường không cần.",
+            "«you» ở cuối cụm «desk whenever you», sau «whenever».",
+            "Đặt «desk» trước «whenever» trong cụm «desk whenever you».",
+            "«you» đứng sau «whenever» theo trật tự «desk whenever you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YESP01S6FGB7V96ZR6GE-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YESS0JN642V3KWYS8E94",
+          "blankStart": 15,
+          "blankEnd": 28,
+          "options": [
+            "wherever me I",
+            "me wherever I",
+            "me I wherever",
+            "I me wherever"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «me» trước «wherever» trong cụm «me wherever I».",
+            "Trong câu này dùng «me wherever I». Whenever nghĩa là bất cứ lúc nào, hoặc mỗi khi, mỗi lần. Wherever nghĩa là bất cứ ở đâu, đi đâu cũng. Sau hai từ này là một mệnh đề đầy đủ có chủ ngữ và động từ: Text me whenever you have a question. Mệnh đề đứng đầu câu thì có dấu phẩy, đứng sau mệnh đề chính thì thường không cần.",
+            "«I» đứng sau «wherever» theo trật tự «me wherever I».",
+            "«I» ở cuối cụm «me wherever I», sau «wherever»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YESP01S6FGB7V96ZR6GE-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YESW69WSV21Q6XMXCG0F",
+          "tokens": [
+            "Feel",
+            "free",
+            "to",
+            "visit",
+            "whenever",
+            "us",
+            "you're",
+            "in",
+            "London."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "us whenever you're",
+            "you're us whenever",
+            "us you're whenever"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «us» trước «whenever» trong cụm «us whenever you're». Whenever nghĩa là bất cứ lúc nào, hoặc mỗi khi, mỗi lần. Wherever nghĩa là bất cứ ở đâu, đi đâu cũng. Sau hai từ này là một mệnh đề đầy đủ có chủ ngữ và động từ: Text me whenever you have a question. Mệnh đề đứng đầu câu thì có dấu phẩy, đứng sau mệnh đề chính thì thường không cần."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "whenever / wherever + S + V, mệnh đề chính · mệnh đề chính + whenever / wherever + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YESQ8F4P17242HB2M1NK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Whenever nghĩa là bất cứ lúc nào, hoặc mỗi khi, mỗi lần. Wherever nghĩa là bất cứ ở đâu, đi đâu cũng. Sau hai từ này là một mệnh đề đầy đủ có chủ ngữ và động từ: Text me whenever you have a question. Mệnh đề đứng đầu câu thì có dấu phẩy, đứng sau mệnh đề chính thì thường không cần.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc whenever / wherever + S + V, mệnh đề chính · mệnh đề chính + whenever / wherever + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YESRV02NESNBRQCKHQK9": [
+            {
+              "start": 22,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YESS0JN642V3KWYS8E94": [
+            {
+              "start": 15,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YET6C48T9P0MYY4WW8YD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YET6C48T9P0MYY4WW8YD-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YET9QD3K87WKWGY8PMJZ",
+          "blankStart": 23,
+          "blankEnd": 37,
+          "options": [
+            "no matter when",
+            "matter no when",
+            "when no matter",
+            "no when matter"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «no matter when». Mệnh đề với no matter what, who, where, when nói rằng kết quả ở mệnh đề chính không thay đổi, dù đó là gì, là ai, ở đâu hay lúc nào. Với nghĩa dù này, có thể thay bằng từ -ever cùng nghĩa: No matter what happens, stay calm = Whatever happens, stay calm. Mệnh đề này đứng trước hoặc sau mệnh đề chính.",
+            "Đặt «no» trước «matter» trong cụm «no matter when».",
+            "«when» ở cuối cụm «no matter when», sau «matter».",
+            "«when» đứng sau «matter» theo trật tự «no matter when»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YET6C48T9P0MYY4WW8YD-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YETDTS4TRCQMYJAR9S82",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "no matter who",
+            "no who matter",
+            "who no matter",
+            "matter no who"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «no matter who». Mệnh đề với no matter what, who, where, when nói rằng kết quả ở mệnh đề chính không thay đổi, dù đó là gì, là ai, ở đâu hay lúc nào. Với nghĩa dù này, có thể thay bằng từ -ever cùng nghĩa: No matter what happens, stay calm = Whatever happens, stay calm. Mệnh đề này đứng trước hoặc sau mệnh đề chính.",
+            "«who» đứng sau «matter» theo trật tự «no matter who».",
+            "«who» ở cuối cụm «no matter who», sau «matter».",
+            "Đặt «no» trước «matter» trong cụm «no matter who»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YET6C48T9P0MYY4WW8YD-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YET7CFSZR0PBN7C3T2AG",
+          "tokens": [
+            "No",
+            "what",
+            "matter",
+            "the",
+            "customer",
+            "says,",
+            "always",
+            "be",
+            "polite."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "matter what the",
+            "matter the what",
+            "the matter what"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «matter» trước «what» trong cụm «matter what the». Mệnh đề với no matter what, who, where, when nói rằng kết quả ở mệnh đề chính không thay đổi, dù đó là gì, là ai, ở đâu hay lúc nào. Với nghĩa dù này, có thể thay bằng từ -ever cùng nghĩa: No matter what happens, stay calm = Whatever happens, stay calm. Mệnh đề này đứng trước hoặc sau mệnh đề chính."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "no matter what / who / where / when + (S) + V · whatever / whoever / wherever / whenever + (S) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YET7CFSZR0PBN7C3T2AF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mệnh đề với no matter what, who, where, when nói rằng kết quả ở mệnh đề chính không thay đổi, dù đó là gì, là ai, ở đâu hay lúc nào. Với nghĩa dù này, có thể thay bằng từ -ever cùng nghĩa: No matter what happens, stay calm = Whatever happens, stay calm. Mệnh đề này đứng trước hoặc sau mệnh đề chính.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc no matter what / who / where / when + (S) + V · whatever / whoever / wherever / whenever + (S) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YET9QD3K87WKWGY8PMJZ": [
+            {
+              "start": 23,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YET7CFSZR0PBN7C3T2AG": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YETMZ24Z81GR3TBCYJ40",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YETMZ24Z81GR3TBCYJ40-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YETVCZ1P9KEMNJWD2TPT",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "no how matter",
+            "how no matter",
+            "matter no how",
+            "no matter how"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«how» đứng sau «matter» theo trật tự «no matter how».",
+            "«how» ở cuối cụm «no matter how», sau «matter».",
+            "Đặt «no» trước «matter» trong cụm «no matter how».",
+            "Trong câu này dùng «no matter how». Muốn nói dù … đến đâu thì kết quả vẫn không đổi, đặt however hoặc no matter how ngay trước tính từ hay trạng từ, rồi mới đến chủ ngữ và động từ theo trật tự câu khẳng định: However busy you are, eat some lunch. However và no matter how cùng nghĩa; no matter how nghe thân mật hơn một chút."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YETMZ24Z81GR3TBCYJ40-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YETP0BCPFJ98YV3CRHJR",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "matter how busy",
+            "matter busy how",
+            "busy matter how",
+            "how matter busy"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «matter how busy». Muốn nói dù … đến đâu thì kết quả vẫn không đổi, đặt however hoặc no matter how ngay trước tính từ hay trạng từ, rồi mới đến chủ ngữ và động từ theo trật tự câu khẳng định: However busy you are, eat some lunch. However và no matter how cùng nghĩa; no matter how nghe thân mật hơn một chút.",
+            "«busy» đứng sau «how» theo trật tự «matter how busy».",
+            "«busy» ở cuối cụm «matter how busy», sau «how».",
+            "Đặt «matter» trước «how» trong cụm «matter how busy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YETMZ24Z81GR3TBCYJ40-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YETQRFKJ4CXF38V9G96Q",
+          "tokens": [
+            "No",
+            "how",
+            "matter",
+            "carefully",
+            "we",
+            "pack",
+            "the",
+            "glasses,",
+            "some",
+            "always",
+            "break."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "matter carefully how",
+            "carefully matter how",
+            "matter how carefully"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «matter» trước «how» trong cụm «matter how carefully». Muốn nói dù … đến đâu thì kết quả vẫn không đổi, đặt however hoặc no matter how ngay trước tính từ hay trạng từ, rồi mới đến chủ ngữ và động từ theo trật tự câu khẳng định: However busy you are, eat some lunch. However và no matter how cùng nghĩa; no matter how nghe thân mật hơn một chút."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "however / no matter how + Adj / Adv + S + V, mệnh đề chính",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YETNXHXCP8J7DTYK44M2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói dù … đến đâu thì kết quả vẫn không đổi, đặt however hoặc no matter how ngay trước tính từ hay trạng từ, rồi mới đến chủ ngữ và động từ theo trật tự câu khẳng định: However busy you are, eat some lunch. However và no matter how cùng nghĩa; no matter how nghe thân mật hơn một chút.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc however / no matter how + Adj / Adv + S + V, mệnh đề chính."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YETP0BCPFJ98YV3CRHJR": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YETQRFKJ4CXF38V9G96Q": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEV4YJDH4JG41HPJMRMS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEV4YJDH4JG41HPJMRMS-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YEVCBPNN8X4CY3VNJZX7",
+          "blankStart": 36,
+          "blankEnd": 50,
+          "options": [
+            "whether or not",
+            "whether not or",
+            "not whether or",
+            "or whether not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «whether or not». Khi một việc có xảy ra hay không thì kết quả vẫn như nhau, dùng whether … or not, nghĩa là dù … hay không. Or not đặt ở cuối mệnh đề hoặc ngay sau whether, cả hai đều đúng: Whether or not you agree, the meeting is at seven. Mệnh đề này đứng trước hay sau mệnh đề chính đều được.",
+            "«not» đứng sau «or» theo trật tự «whether or not».",
+            "«not» ở cuối cụm «whether or not», sau «or».",
+            "Đặt «whether» trước «or» trong cụm «whether or not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEV4YJDH4JG41HPJMRMS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEV5GYP5F503WS3D9BCC",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "or not the",
+            "not or the",
+            "or the not",
+            "the or not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «or not the». Khi một việc có xảy ra hay không thì kết quả vẫn như nhau, dùng whether … or not, nghĩa là dù … hay không. Or not đặt ở cuối mệnh đề hoặc ngay sau whether, cả hai đều đúng: Whether or not you agree, the meeting is at seven. Mệnh đề này đứng trước hay sau mệnh đề chính đều được.",
+            "Đặt «or» trước «not» trong cụm «or not the».",
+            "«the» đứng sau «not» theo trật tự «or not the».",
+            "«the» ở cuối cụm «or not the», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEV4YJDH4JG41HPJMRMS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEV72894P5BPKFV5AQ85",
+          "tokens": [
+            "Whether",
+            "not",
+            "or",
+            "she",
+            "gets",
+            "the",
+            "promotion,",
+            "she'll",
+            "stay",
+            "with",
+            "the",
+            "company."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "she or not",
+            "or she not",
+            "or not she"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «or» trước «not» trong cụm «or not she». Khi một việc có xảy ra hay không thì kết quả vẫn như nhau, dùng whether … or not, nghĩa là dù … hay không. Or not đặt ở cuối mệnh đề hoặc ngay sau whether, cả hai đều đúng: Whether or not you agree, the meeting is at seven. Mệnh đề này đứng trước hay sau mệnh đề chính đều được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "whether + S + V + or not, mệnh đề chính · whether or not + S + V, mệnh đề chính",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEV4YJDH4JG41HPJMRMT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi một việc có xảy ra hay không thì kết quả vẫn như nhau, dùng whether … or not, nghĩa là dù … hay không. Or not đặt ở cuối mệnh đề hoặc ngay sau whether, cả hai đều đúng: Whether or not you agree, the meeting is at seven. Mệnh đề này đứng trước hay sau mệnh đề chính đều được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc whether + S + V + or not, mệnh đề chính · whether or not + S + V, mệnh đề chính."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEV5GYP5F503WS3D9BCC": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEV72894P5BPKFV5AQ85": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YES6N9XR1C0CSDZZB272",
+        "sourceKey": "mixed-01M9N7YES6N9XR1C0CSDZZB272-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YES6N9XR1C0CSDZZB272",
+        "sourceKey": "mixed-01M9N7YES6N9XR1C0CSDZZB272-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YESP01S6FGB7V96ZR6GE",
+        "sourceKey": "mixed-01M9N7YESP01S6FGB7V96ZR6GE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YESP01S6FGB7V96ZR6GE",
+        "sourceKey": "mixed-01M9N7YESP01S6FGB7V96ZR6GE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YET6C48T9P0MYY4WW8YD",
+        "sourceKey": "mixed-01M9N7YET6C48T9P0MYY4WW8YD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YET6C48T9P0MYY4WW8YD",
+        "sourceKey": "mixed-01M9N7YET6C48T9P0MYY4WW8YD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YETMZ24Z81GR3TBCYJ40",
+        "sourceKey": "mixed-01M9N7YETMZ24Z81GR3TBCYJ40-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YETMZ24Z81GR3TBCYJ40",
+        "sourceKey": "mixed-01M9N7YETMZ24Z81GR3TBCYJ40-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEV4YJDH4JG41HPJMRMS",
+        "sourceKey": "mixed-01M9N7YEV4YJDH4JG41HPJMRMS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEV4YJDH4JG41HPJMRMS",
+        "sourceKey": "mixed-01M9N7YEV4YJDH4JG41HPJMRMS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

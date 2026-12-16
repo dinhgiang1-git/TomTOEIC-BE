@@ -83,5 +83,5 @@ for pi,row in enumerate(source['patterns']):
         tokens=s.split();at=next(i for i,t in enumerate(tokens) if t==c or t.rstrip('?.!,')==c);suffix=tokens[at][len(c):];c=c+suffix;w=w+suffix;opts=[x+suffix for x in opts];tokens[at]=w;ordered=opts[qi%3:]+opts[:qi%3]
         out['errorSpots'].append({'sourceKey':f'a2-which-whose:p{pi+1}:error:{qi+1:02}',**source_ref(s),'tokens':tokens,'errorTokenStart':at,'errorTokenEnd':at+1,'correctionOptions':ordered,'correctIndex':ordered.index(c),'trap':trap,'explanationVi':f"Thay {w} bằng {c}. {rules[pi][1]}",'difficulty':2})
     pack['patterns'].append(out)
-    pack['bossQuiz']['items'] += [{'patternId':pid,'kind':'mcq','sourceKey':out['mcq'][-1]['sourceKey']},{'patternId':pid,'kind':'error_spot','sourceKey':out['errorSpots'][-1]['sourceKey']}]
+    pack['bossQuiz']['items'] += [{'patternId':pid,'kind':'mcq','sourceKey':out['mcq'][-1]['sourceKey']},{'patternId':pid,'kind':'error_spot','sourceKey':out['errorSpots'][-2 if pi==2 else -1]['sourceKey']}]
 path=Path('../data/grammar-studio/packs/a2/a2-which-whose.pack.json');path.parent.mkdir(parents=True,exist_ok=True);path.write_text(json.dumps(pack,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print(f'Wrote {path}: 4 blueprints,24 MCQ,16 errors,8 Boss items; agent-authored pilot, no AI.')

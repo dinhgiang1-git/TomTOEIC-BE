@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-adjective-order",
+  "lessonId": "01M9M3J3ZQ1F3RCFM9V12ENARG",
+  "sourceSha256": "2122475fefa5e012a8c669b9f2839aeba96e3bed4f5612164fa2842db39d1402",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J3ZTP48633HYXHHMV741",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J3ZTP48633HYXHHMV741-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J3ZTP48633HYXHHMV744",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "a blue beautiful",
+            "blue a beautiful",
+            "beautiful a blue",
+            "a beautiful blue"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«blue» đứng sau «beautiful» theo trật tự «a beautiful blue».",
+            "«blue» ở cuối cụm «a beautiful blue», sau «beautiful».",
+            "Đặt «a» trước «beautiful» trong cụm «a beautiful blue».",
+            "Trong câu này dùng «a beautiful blue». Tính từ trước danh từ chia hai loại lớn: loại nêu ý kiến của người nói (nice, lovely, beautiful, boring, comfortable) và loại nêu điều ai nhìn cũng thấy như nhau (kích thước, tuổi, màu sắc…). Khi có cả hai, tính từ ý kiến đứng trước: a lovely old room. Ý kiến là cái nhìn riêng về cả vật, còn đặc điểm khách quan gắn với vật hơn nên nằm gần danh từ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J3ZTP48633HYXHHMV741-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J409C4CN36RYDEWQ3XF3",
+          "blankStart": 8,
+          "blankEnd": 23,
+          "options": [
+            "big a beautiful",
+            "a beautiful big",
+            "beautiful a big",
+            "a big beautiful"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«big» ở cuối cụm «a beautiful big», sau «beautiful».",
+            "Trong câu này dùng «a beautiful big». Tính từ trước danh từ chia hai loại lớn: loại nêu ý kiến của người nói (nice, lovely, beautiful, boring, comfortable) và loại nêu điều ai nhìn cũng thấy như nhau (kích thước, tuổi, màu sắc…). Khi có cả hai, tính từ ý kiến đứng trước: a lovely old room. Ý kiến là cái nhìn riêng về cả vật, còn đặc điểm khách quan gắn với vật hơn nên nằm gần danh từ.",
+            "Đặt «a» trước «beautiful» trong cụm «a beautiful big».",
+            "«big» đứng sau «beautiful» theo trật tự «a beautiful big»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J3ZTP48633HYXHHMV741-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J3ZTP48633HYXHHMV742",
+          "tokens": [
+            "We",
+            "in",
+            "stayed",
+            "a",
+            "lovely",
+            "old",
+            "hotel."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "stayed a in",
+            "a stayed in",
+            "stayed in a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «stayed» trước «in» trong cụm «stayed in a». Tính từ trước danh từ chia hai loại lớn: loại nêu ý kiến của người nói (nice, lovely, beautiful, boring, comfortable) và loại nêu điều ai nhìn cũng thấy như nhau (kích thước, tuổi, màu sắc…). Khi có cả hai, tính từ ý kiến đứng trước: a lovely old room. Ý kiến là cái nhìn riêng về cả vật, còn đặc điểm khách quan gắn với vật hơn nên nằm gần danh từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "opinion Adj + fact Adj + N: a beautiful red dress",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J3ZTP48633HYXHHMV742",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tính từ trước danh từ chia hai loại lớn: loại nêu ý kiến của người nói (nice, lovely, beautiful, boring, comfortable) và loại nêu điều ai nhìn cũng thấy như nhau (kích thước, tuổi, màu sắc…). Khi có cả hai, tính từ ý kiến đứng trước: a lovely old room. Ý kiến là cái nhìn riêng về cả vật, còn đặc điểm khách quan gắn với vật hơn nên nằm gần danh từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc opinion Adj + fact Adj + N: a beautiful red dress."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J3ZTP48633HYXHHMV744": [
+            {
+              "start": 16,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J3ZTP48633HYXHHMV742": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J40GERB09THG2H0ZYWQ6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J40GERB09THG2H0ZYWQ6-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J40JZXZQQ6DF4W80B1B4",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "large is a",
+            "a is large",
+            "is a large",
+            "is large a"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«large» ở cuối cụm «is a large», sau «a».",
+            "Đặt «is» trước «a» trong cụm «is a large».",
+            "Trong câu này dùng «is a large». Sau ý kiến, các nhóm còn lại xếp theo thứ tự: kích thước (big, small), tuổi (old, new), hình dạng (round, square), màu (red, black), nguồn gốc (Italian, Japanese), chất liệu (wooden, leather), mục đích (running, sleeping). Nguyên tắc: từ nào càng cho biết vật thuộc loại gì thì càng sát danh từ. Kích thước chỉ là tương đối nên đứng xa; chất liệu thì không đổi nên đứng gần.",
+            "«large» đứng sau «a» theo trật tự «is a large»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J40GERB09THG2H0ZYWQ6-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J40KQGVQYAESKMDRXH00",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "a drives small",
+            "drives small a",
+            "small drives a",
+            "drives a small"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «drives» trước «a» trong cụm «drives a small».",
+            "«small» đứng sau «a» theo trật tự «drives a small».",
+            "«small» ở cuối cụm «drives a small», sau «a».",
+            "Trong câu này dùng «drives a small». Sau ý kiến, các nhóm còn lại xếp theo thứ tự: kích thước (big, small), tuổi (old, new), hình dạng (round, square), màu (red, black), nguồn gốc (Italian, Japanese), chất liệu (wooden, leather), mục đích (running, sleeping). Nguyên tắc: từ nào càng cho biết vật thuộc loại gì thì càng sát danh từ. Kích thước chỉ là tương đối nên đứng xa; chất liệu thì không đổi nên đứng gần."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J40GERB09THG2H0ZYWQ6-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J40KQGVQYAESKMDRXH01",
+          "tokens": [
+            "We",
+            "with",
+            "work",
+            "a",
+            "young",
+            "Korean",
+            "designer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "work a with",
+            "a work with",
+            "work with a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «work» trước «with» trong cụm «work with a». Sau ý kiến, các nhóm còn lại xếp theo thứ tự: kích thước (big, small), tuổi (old, new), hình dạng (round, square), màu (red, black), nguồn gốc (Italian, Japanese), chất liệu (wooden, leather), mục đích (running, sleeping). Nguyên tắc: từ nào càng cho biết vật thuộc loại gì thì càng sát danh từ. Kích thước chỉ là tương đối nên đứng xa; chất liệu thì không đổi nên đứng gần."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "opinion → size → age → shape → colour → origin → material → purpose + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J40JZXZQQ6DF4W80B1B4",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau ý kiến, các nhóm còn lại xếp theo thứ tự: kích thước (big, small), tuổi (old, new), hình dạng (round, square), màu (red, black), nguồn gốc (Italian, Japanese), chất liệu (wooden, leather), mục đích (running, sleeping). Nguyên tắc: từ nào càng cho biết vật thuộc loại gì thì càng sát danh từ. Kích thước chỉ là tương đối nên đứng xa; chất liệu thì không đổi nên đứng gần.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc opinion → size → age → shape → colour → origin → material → purpose + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J40JZXZQQ6DF4W80B1B4": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J40KQGVQYAESKMDRXH00": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J40KQGVQYAESKMDRXH01": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4131VE6ET3KAYTMP8E5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4131VE6ET3KAYTMP8E5-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J41MGGHD1FP1TD0J317W",
+          "blankStart": 7,
+          "blankEnd": 23,
+          "options": [
+            "my black leather",
+            "leather my black",
+            "black my leather",
+            "my leather black"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «my black leather». Ở vị trí chất liệu và mục đích, từ đứng trước danh từ chính thường là một danh từ khác (leather, cotton, plastic, office, business) hoặc V-ing (running, shopping, meeting). Chúng gắn với danh từ chính như một tên gọi: a leather bag, running shoes. Vì vậy mọi tính từ khác đều đứng trước cả cụm: a black leather bag, new running shoes.",
+            "«leather» ở cuối cụm «my black leather», sau «black».",
+            "Đặt «my» trước «black» trong cụm «my black leather».",
+            "«leather» đứng sau «black» theo trật tự «my black leather»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4131VE6ET3KAYTMP8E5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J414JWYVKKJERHTBVCD3",
+          "blankStart": 12,
+          "blankEnd": 27,
+          "options": [
+            "a brown leather",
+            "a leather brown",
+            "brown a leather",
+            "leather a brown"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a brown leather». Ở vị trí chất liệu và mục đích, từ đứng trước danh từ chính thường là một danh từ khác (leather, cotton, plastic, office, business) hoặc V-ing (running, shopping, meeting). Chúng gắn với danh từ chính như một tên gọi: a leather bag, running shoes. Vì vậy mọi tính từ khác đều đứng trước cả cụm: a black leather bag, new running shoes.",
+            "«leather» đứng sau «brown» theo trật tự «a brown leather».",
+            "Đặt «a» trước «brown» trong cụm «a brown leather».",
+            "«leather» ở cuối cụm «a brown leather», sau «brown»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4131VE6ET3KAYTMP8E5-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J416XH0D59X2FQV2ZQFR",
+          "tokens": [
+            "I",
+            "a",
+            "need",
+            "new",
+            "office",
+            "chair."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "new need a",
+            "need a new",
+            "need new a"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «need» trước «a» trong cụm «need a new». Ở vị trí chất liệu và mục đích, từ đứng trước danh từ chính thường là một danh từ khác (leather, cotton, plastic, office, business) hoặc V-ing (running, shopping, meeting). Chúng gắn với danh từ chính như một tên gọi: a leather bag, running shoes. Vì vậy mọi tính từ khác đều đứng trước cả cụm: a black leather bag, new running shoes."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj + N chất liệu / V-ing mục đích + N chính: a black leather bag",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J414JWYVKKJERHTBVCD3",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở vị trí chất liệu và mục đích, từ đứng trước danh từ chính thường là một danh từ khác (leather, cotton, plastic, office, business) hoặc V-ing (running, shopping, meeting). Chúng gắn với danh từ chính như một tên gọi: a leather bag, running shoes. Vì vậy mọi tính từ khác đều đứng trước cả cụm: a black leather bag, new running shoes.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj + N chất liệu / V-ing mục đích + N chính: a black leather bag."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J414JWYVKKJERHTBVCD3": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J416XH0D59X2FQV2ZQFR": [
+            {
+              "start": 2,
+              "end": 12,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J41THE7BMWHPGYKAN660",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J41THE7BMWHPGYKAN660-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J41ZXWRQDEC32FDYWAFB",
+          "blankStart": 19,
+          "blankEnd": 34,
+          "options": [
+            "and brown white",
+            "brown white and",
+            "white brown and",
+            "brown and white"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «brown» trước «and» trong cụm «brown and white».",
+            "«white» đứng sau «and» theo trật tự «brown and white».",
+            "«white» ở cuối cụm «brown and white», sau «and».",
+            "Trong câu này dùng «brown and white». Thứ tự tám nhóm áp dụng cho tính từ khác nhóm; chúng đứng liền nhau, không phẩy, không and: a small black bag. Khi hai tính từ cùng một nhóm, thường là hai ý kiến, thứ tự khá tự do và người ta tách bằng dấu phẩy hoặc nối bằng and: a friendly, helpful receptionist / a friendly and helpful receptionist. Hai màu thường nối bằng and: a blue and white shirt."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J41THE7BMWHPGYKAN660-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J426B6WAFWTHSJ8TKTMP",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "and a black",
+            "a black and",
+            "a and black",
+            "black a and"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«and» ở cuối cụm «a black and», sau «black».",
+            "Trong câu này dùng «a black and». Thứ tự tám nhóm áp dụng cho tính từ khác nhóm; chúng đứng liền nhau, không phẩy, không and: a small black bag. Khi hai tính từ cùng một nhóm, thường là hai ý kiến, thứ tự khá tự do và người ta tách bằng dấu phẩy hoặc nối bằng and: a friendly, helpful receptionist / a friendly and helpful receptionist. Hai màu thường nối bằng and: a blue and white shirt.",
+            "«and» đứng sau «black» theo trật tự «a black and».",
+            "Đặt «a» trước «black» trong cụm «a black and»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J41THE7BMWHPGYKAN660-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J42CV4NZEF4X6WFGB2DD",
+          "tokens": [
+            "There's",
+            "a",
+            "little",
+            "and",
+            "grey",
+            "white",
+            "cat",
+            "in",
+            "the",
+            "garden."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "white grey and",
+            "grey white and",
+            "grey and white"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «grey» trước «and» trong cụm «grey and white». Thứ tự tám nhóm áp dụng cho tính từ khác nhóm; chúng đứng liền nhau, không phẩy, không and: a small black bag. Khi hai tính từ cùng một nhóm, thường là hai ý kiến, thứ tự khá tự do và người ta tách bằng dấu phẩy hoặc nối bằng and: a friendly, helpful receptionist / a friendly and helpful receptionist. Hai màu thường nối bằng and: a blue and white shirt."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj, Adj + N · Adj and Adj + N (cùng nhóm) · black and white + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J41THE7BMWHPGYKAN661",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thứ tự tám nhóm áp dụng cho tính từ khác nhóm; chúng đứng liền nhau, không phẩy, không and: a small black bag. Khi hai tính từ cùng một nhóm, thường là hai ý kiến, thứ tự khá tự do và người ta tách bằng dấu phẩy hoặc nối bằng and: a friendly, helpful receptionist / a friendly and helpful receptionist. Hai màu thường nối bằng and: a blue and white shirt.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj, Adj + N · Adj and Adj + N (cùng nhóm) · black and white + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J3ZTP48633HYXHHMV741",
+        "sourceKey": "mixed-01M9M3J3ZTP48633HYXHHMV741-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J3ZTP48633HYXHHMV741",
+        "sourceKey": "mixed-01M9M3J3ZTP48633HYXHHMV741-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J40GERB09THG2H0ZYWQ6",
+        "sourceKey": "mixed-01M9M3J40GERB09THG2H0ZYWQ6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J40GERB09THG2H0ZYWQ6",
+        "sourceKey": "mixed-01M9M3J40GERB09THG2H0ZYWQ6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4131VE6ET3KAYTMP8E5",
+        "sourceKey": "mixed-01M9M3J4131VE6ET3KAYTMP8E5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4131VE6ET3KAYTMP8E5",
+        "sourceKey": "mixed-01M9M3J4131VE6ET3KAYTMP8E5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J41THE7BMWHPGYKAN660",
+        "sourceKey": "mixed-01M9M3J41THE7BMWHPGYKAN660-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J41THE7BMWHPGYKAN660",
+        "sourceKey": "mixed-01M9M3J41THE7BMWHPGYKAN660-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

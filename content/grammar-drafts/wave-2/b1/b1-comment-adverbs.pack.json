@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-comment-adverbs",
+  "lessonId": "01M9M3J6MN36RHKKQB105M8J3V",
+  "sourceSha256": "02e7a56b368bb54803fd2b2e315561f575e5c17089677cf8762681c214bfa136",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6MN36RHKKQB105M8J3W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6MN36RHKKQB105M8J3W-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6MN36RHKKQB105M8J3X",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "left laptop my",
+            "laptop left my",
+            "my left laptop",
+            "left my laptop"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«laptop» đứng sau «my» theo trật tự «left my laptop».",
+            "«laptop» ở cuối cụm «left my laptop», sau «my».",
+            "Đặt «left» trước «my» trong cụm «left my laptop».",
+            "Trong câu này dùng «left my laptop». Fortunately và Luckily đặt ở đầu câu khi bạn kể một chuyện tốt, nhất là sau một nỗi lo. Hai từ này nghĩa là may thay, may mà. Unfortunately thì ngược lại, nghĩa là tiếc là, không may là, dùng cho chuyện xấu. Những từ này không tả hành động mà bình luận cả câu, và khi viết thường có dấu phẩy ngay sau: Fortunately, the flight was on time."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6MN36RHKKQB105M8J3W-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6MN36RHKKQB105M8J3Y",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "is Mr Tanaka",
+            "Tanaka Mr is",
+            "Mr is Tanaka",
+            "Mr Tanaka is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» ở cuối cụm «Mr Tanaka is», sau «Tanaka».",
+            "Đặt «Mr» trước «Tanaka» trong cụm «Mr Tanaka is».",
+            "«is» đứng sau «Tanaka» theo trật tự «Mr Tanaka is».",
+            "Trong câu này dùng «Mr Tanaka is». Fortunately và Luckily đặt ở đầu câu khi bạn kể một chuyện tốt, nhất là sau một nỗi lo. Hai từ này nghĩa là may thay, may mà. Unfortunately thì ngược lại, nghĩa là tiếc là, không may là, dùng cho chuyện xấu. Những từ này không tả hành động mà bình luận cả câu, và khi viết thường có dấu phẩy ngay sau: Fortunately, the flight was on time."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6MN36RHKKQB105M8J3W-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6MN36RHKKQB105M8J3Z",
+          "tokens": [
+            "Luckily,",
+            "rain",
+            "the",
+            "stopped",
+            "before",
+            "the",
+            "outdoor",
+            "event."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the rain stopped",
+            "stopped the rain",
+            "the stopped rain"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «rain» trong cụm «the rain stopped». Fortunately và Luckily đặt ở đầu câu khi bạn kể một chuyện tốt, nhất là sau một nỗi lo. Hai từ này nghĩa là may thay, may mà. Unfortunately thì ngược lại, nghĩa là tiếc là, không may là, dùng cho chuyện xấu. Những từ này không tả hành động mà bình luận cả câu, và khi viết thường có dấu phẩy ngay sau: Fortunately, the flight was on time."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Fortunately / Luckily, S + V (chuyện may) ↔ Unfortunately, S + V (chuyện rủi)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6MN36RHKKQB105M8J3X",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Fortunately và Luckily đặt ở đầu câu khi bạn kể một chuyện tốt, nhất là sau một nỗi lo. Hai từ này nghĩa là may thay, may mà. Unfortunately thì ngược lại, nghĩa là tiếc là, không may là, dùng cho chuyện xấu. Những từ này không tả hành động mà bình luận cả câu, và khi viết thường có dấu phẩy ngay sau: Fortunately, the flight was on time.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Fortunately / Luckily, S + V (chuyện may) ↔ Unfortunately, S + V (chuyện rủi)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6MN36RHKKQB105M8J3X": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6MN36RHKKQB105M8J3Y": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6MN36RHKKQB105M8J3Z": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6N2E0PAZP5RD1BQK1EK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6N2E0PAZP5RD1BQK1EK-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6N5YB1D1B7JBETNCPV0",
+          "blankStart": 40,
+          "blankEnd": 57,
+          "options": [
+            "their perfect for",
+            "perfect for their",
+            "for perfect their",
+            "perfect their for"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«their» ở cuối cụm «perfect for their», sau «for».",
+            "Trong câu này dùng «perfect for their». Khi chuyện may hay rủi chỉ đến với một người hoặc một nhóm cụ thể, bạn thêm for và người đó ngay sau trạng từ. Luckily for me nghĩa là may cho tôi, Unfortunately for him nghĩa là không may cho anh ấy. Ví dụ: Luckily for us, the shop was still open.",
+            "Đặt «perfect» trước «for» trong cụm «perfect for their».",
+            "«their» đứng sau «for» theo trật tự «perfect for their»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6N2E0PAZP5RD1BQK1EK-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6NADP0EN8BN6Q6NGHPP",
+          "blankStart": 34,
+          "blankEnd": 49,
+          "options": [
+            "night broke the",
+            "broke night the",
+            "the broke night",
+            "broke the night"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«night» ở cuối cụm «broke the night», sau «the».",
+            "«night» đứng sau «the» theo trật tự «broke the night».",
+            "Đặt «broke» trước «the» trong cụm «broke the night».",
+            "Trong câu này dùng «broke the night». Khi chuyện may hay rủi chỉ đến với một người hoặc một nhóm cụ thể, bạn thêm for và người đó ngay sau trạng từ. Luckily for me nghĩa là may cho tôi, Unfortunately for him nghĩa là không may cho anh ấy. Ví dụ: Luckily for us, the shop was still open."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6N2E0PAZP5RD1BQK1EK-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6N2E0PAZP5RD1BQK1EN",
+          "tokens": [
+            "Unfortunately",
+            "for",
+            "Nam,",
+            "last",
+            "the",
+            "bus",
+            "had",
+            "already",
+            "left."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "bus the last",
+            "the last bus",
+            "the bus last"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «last» trong cụm «the last bus». Khi chuyện may hay rủi chỉ đến với một người hoặc một nhóm cụ thể, bạn thêm for và người đó ngay sau trạng từ. Luckily for me nghĩa là may cho tôi, Unfortunately for him nghĩa là không may cho anh ấy. Ví dụ: Luckily for us, the shop was still open."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Luckily / Fortunately / Unfortunately + for + O (me, us, him, the team…), S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6N2E0PAZP5RD1BQK1EM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi chuyện may hay rủi chỉ đến với một người hoặc một nhóm cụ thể, bạn thêm for và người đó ngay sau trạng từ. Luckily for me nghĩa là may cho tôi, Unfortunately for him nghĩa là không may cho anh ấy. Ví dụ: Luckily for us, the shop was still open.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Luckily / Fortunately / Unfortunately + for + O (me, us, him, the team…), S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6N2E0PAZP5RD1BQK1EN": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6NADP0EN8BN6Q6NGHPX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6NADP0EN8BN6Q6NGHPX-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6NGM26G8EF0H8FYJ0CZ",
+          "blankStart": 12,
+          "blankEnd": 22,
+          "options": [
+            "I we think",
+            "I think we",
+            "think I we",
+            "we I think"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«we» đứng sau «think» theo trật tự «I think we».",
+            "Trong câu này dùng «I think we». Ba từ này đứng đầu câu khi bạn muốn nói ý thật của mình. Honestly nghĩa là nói thật, thật lòng mà nói; Frankly là nói thẳng ra, thẳng hơn honestly và hay đứng trước một lời chê. Personally nghĩa là riêng tôi thì, dùng khi ý của bạn có thể khác người khác: Personally, I prefer the blue design.",
+            "Đặt «I» trước «think» trong cụm «I think we».",
+            "«we» ở cuối cụm «I think we», sau «think»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6NADP0EN8BN6Q6NGHPX-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6NGM26G8EF0H8FYJ0D0",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "of you think",
+            "you of think",
+            "think you of",
+            "you think of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» ở cuối cụm «you think of», sau «think».",
+            "«of» đứng sau «think» theo trật tự «you think of».",
+            "Đặt «you» trước «think» trong cụm «you think of».",
+            "Trong câu này dùng «you think of». Ba từ này đứng đầu câu khi bạn muốn nói ý thật của mình. Honestly nghĩa là nói thật, thật lòng mà nói; Frankly là nói thẳng ra, thẳng hơn honestly và hay đứng trước một lời chê. Personally nghĩa là riêng tôi thì, dùng khi ý của bạn có thể khác người khác: Personally, I prefer the blue design."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6NADP0EN8BN6Q6NGHPX-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6NGM26G8EF0H8FYJ0D1",
+          "tokens": [
+            "Personally,",
+            "prefer",
+            "I",
+            "working",
+            "from",
+            "home."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "I working prefer",
+            "I prefer working",
+            "working I prefer"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «I» trước «prefer» trong cụm «I prefer working». Ba từ này đứng đầu câu khi bạn muốn nói ý thật của mình. Honestly nghĩa là nói thật, thật lòng mà nói; Frankly là nói thẳng ra, thẳng hơn honestly và hay đứng trước một lời chê. Personally nghĩa là riêng tôi thì, dùng khi ý của bạn có thể khác người khác: Personally, I prefer the blue design."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Honestly / Frankly, S + V · Personally, I think / I prefer …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6NGM26G8EF0H8FYJ0CX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ba từ này đứng đầu câu khi bạn muốn nói ý thật của mình. Honestly nghĩa là nói thật, thật lòng mà nói; Frankly là nói thẳng ra, thẳng hơn honestly và hay đứng trước một lời chê. Personally nghĩa là riêng tôi thì, dùng khi ý của bạn có thể khác người khác: Personally, I prefer the blue design.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Honestly / Frankly, S + V · Personally, I think / I prefer …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6NGM26G8EF0H8FYJ0CZ": [
+            {
+              "start": 12,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6NGM26G8EF0H8FYJ0D0": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6NGM26G8EF0H8FYJ0D1": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6NXJDED2AHCN24X00JF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6NXJDED2AHCN24X00JF-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6NXJDED2AHCN24X00JG",
+          "blankStart": 9,
+          "blankEnd": 28,
+          "options": [
+            "the customer wasn't",
+            "the wasn't customer",
+            "customer the wasn't",
+            "wasn't the customer"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the customer wasn't». Clearly và obviously nghĩa là rõ ràng là: điều bạn nói ai cũng thấy hoặc ai cũng biết. Apparently thì khác hẳn, nghĩa là nghe nói, hình như: bạn chỉ nghe người khác kể, đọc được hoặc đoán ra nên chưa chắc chắn. Đặt ở đầu câu và theo sau là dấu phẩy: Apparently, the canteen is closing next month.",
+            "«wasn't» đứng sau «customer» theo trật tự «the customer wasn't».",
+            "Đặt «the» trước «customer» trong cụm «the customer wasn't».",
+            "«wasn't» ở cuối cụm «the customer wasn't», sau «customer»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6NXJDED2AHCN24X00JF-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6NXJDED2AHCN24X00JH",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "the director new",
+            "the new director",
+            "director the new",
+            "new the director"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«director» đứng sau «new» theo trật tự «the new director».",
+            "Trong câu này dùng «the new director». Clearly và obviously nghĩa là rõ ràng là: điều bạn nói ai cũng thấy hoặc ai cũng biết. Apparently thì khác hẳn, nghĩa là nghe nói, hình như: bạn chỉ nghe người khác kể, đọc được hoặc đoán ra nên chưa chắc chắn. Đặt ở đầu câu và theo sau là dấu phẩy: Apparently, the canteen is closing next month.",
+            "«director» ở cuối cụm «the new director», sau «new».",
+            "Đặt «the» trước «new» trong cụm «the new director»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6NXJDED2AHCN24X00JF-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6NXJDED2AHCN24X00JJ",
+          "tokens": [
+            "Obviously,",
+            "can't",
+            "we",
+            "finish",
+            "everything",
+            "by",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "finish we can't",
+            "we can't finish",
+            "we finish can't"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «we» trước «can't» trong cụm «we can't finish». Clearly và obviously nghĩa là rõ ràng là: điều bạn nói ai cũng thấy hoặc ai cũng biết. Apparently thì khác hẳn, nghĩa là nghe nói, hình như: bạn chỉ nghe người khác kể, đọc được hoặc đoán ra nên chưa chắc chắn. Đặt ở đầu câu và theo sau là dấu phẩy: Apparently, the canteen is closing next month."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Clearly / Obviously, S + V (ai cũng thấy) ↔ Apparently, S + V (nghe nói, hình như)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6NXJDED2AHCN24X00JG",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Clearly và obviously nghĩa là rõ ràng là: điều bạn nói ai cũng thấy hoặc ai cũng biết. Apparently thì khác hẳn, nghĩa là nghe nói, hình như: bạn chỉ nghe người khác kể, đọc được hoặc đoán ra nên chưa chắc chắn. Đặt ở đầu câu và theo sau là dấu phẩy: Apparently, the canteen is closing next month.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Clearly / Obviously, S + V (ai cũng thấy) ↔ Apparently, S + V (nghe nói, hình như)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6NXJDED2AHCN24X00JG": [
+            {
+              "start": 9,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6NXJDED2AHCN24X00JH": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6NXJDED2AHCN24X00JJ": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6P7GMSRQZ0WX8N7RCT0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6P7GMSRQZ0WX8N7RCT0-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6P7GMSRQZ0WX8N7RCT2",
+          "blankStart": 8,
+          "blankEnd": 31,
+          "options": [
+            "intern enjoys obviously",
+            "intern obviously enjoys",
+            "enjoys intern obviously",
+            "obviously intern enjoys"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«enjoys» đứng sau «obviously» theo trật tự «intern obviously enjoys».",
+            "Trong câu này dùng «intern obviously enjoys». Clearly, obviously, apparently cũng hay đứng giữa câu, và khi đó thường không có dấu phẩy. Chỗ đứng giống always, usually: sau be và trước động từ thường, ví dụ He clearly likes his new job. Ở câu phủ định, chúng đứng trước isn't, don't, didn't: The client apparently didn't get our email.",
+            "«enjoys» ở cuối cụm «intern obviously enjoys», sau «obviously».",
+            "Đặt «intern» trước «obviously» trong cụm «intern obviously enjoys»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6P7GMSRQZ0WX8N7RCT0-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6P7GMSRQZ0WX8N7RCT3",
+          "blankStart": 11,
+          "blankEnd": 33,
+          "options": [
+            "delayed was apparently",
+            "was delayed apparently",
+            "was apparently delayed",
+            "apparently was delayed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«delayed» ở cuối cụm «was apparently delayed», sau «apparently».",
+            "«delayed» đứng sau «apparently» theo trật tự «was apparently delayed».",
+            "Trong câu này dùng «was apparently delayed». Clearly, obviously, apparently cũng hay đứng giữa câu, và khi đó thường không có dấu phẩy. Chỗ đứng giống always, usually: sau be và trước động từ thường, ví dụ He clearly likes his new job. Ở câu phủ định, chúng đứng trước isn't, don't, didn't: The client apparently didn't get our email.",
+            "Đặt «was» trước «apparently» trong cụm «was apparently delayed»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6P7GMSRQZ0WX8N7RCT0-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6P7GMSRQZ0WX8N7RCT4",
+          "tokens": [
+            "Mr",
+            "apparently",
+            "Brown",
+            "doesn't",
+            "eat",
+            "meat."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "Brown apparently doesn't",
+            "doesn't Brown apparently",
+            "Brown doesn't apparently"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Brown» trước «apparently» trong cụm «Brown apparently doesn't». Clearly, obviously, apparently cũng hay đứng giữa câu, và khi đó thường không có dấu phẩy. Chỗ đứng giống always, usually: sau be và trước động từ thường, ví dụ He clearly likes his new job. Ở câu phủ định, chúng đứng trước isn't, don't, didn't: The client apparently didn't get our email."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + clearly / obviously / apparently + Adj · S + clearly + V · S + apparently + isn't / doesn't / didn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6P7GMSRQZ0WX8N7RCT1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Clearly, obviously, apparently cũng hay đứng giữa câu, và khi đó thường không có dấu phẩy. Chỗ đứng giống always, usually: sau be và trước động từ thường, ví dụ He clearly likes his new job. Ở câu phủ định, chúng đứng trước isn't, don't, didn't: The client apparently didn't get our email.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + clearly / obviously / apparently + Adj · S + clearly + V · S + apparently + isn't / doesn't / didn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6P7GMSRQZ0WX8N7RCT2": [
+            {
+              "start": 8,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6P7GMSRQZ0WX8N7RCT3": [
+            {
+              "start": 11,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6P7GMSRQZ0WX8N7RCT4": [
+            {
+              "start": 3,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6MN36RHKKQB105M8J3W",
+        "sourceKey": "mixed-01M9M3J6MN36RHKKQB105M8J3W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6MN36RHKKQB105M8J3W",
+        "sourceKey": "mixed-01M9M3J6MN36RHKKQB105M8J3W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6N2E0PAZP5RD1BQK1EK",
+        "sourceKey": "mixed-01M9M3J6N2E0PAZP5RD1BQK1EK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6N2E0PAZP5RD1BQK1EK",
+        "sourceKey": "mixed-01M9M3J6N2E0PAZP5RD1BQK1EK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6NADP0EN8BN6Q6NGHPX",
+        "sourceKey": "mixed-01M9M3J6NADP0EN8BN6Q6NGHPX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6NADP0EN8BN6Q6NGHPX",
+        "sourceKey": "mixed-01M9M3J6NADP0EN8BN6Q6NGHPX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6NXJDED2AHCN24X00JF",
+        "sourceKey": "mixed-01M9M3J6NXJDED2AHCN24X00JF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6NXJDED2AHCN24X00JF",
+        "sourceKey": "mixed-01M9M3J6NXJDED2AHCN24X00JF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6P7GMSRQZ0WX8N7RCT0",
+        "sourceKey": "mixed-01M9M3J6P7GMSRQZ0WX8N7RCT0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6P7GMSRQZ0WX8N7RCT0",
+        "sourceKey": "mixed-01M9M3J6P7GMSRQZ0WX8N7RCT0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-and-but-or-so-because",
+  "lessonId": "01M94NSM9ZV7N25NYVSMXT0E7H",
+  "sourceSha256": "e6f479abb9b766b0da54969da2cae6034a51436836fe689a9101ff80ade93e3e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSM9ZV7N25NYVSMXT0E7J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM9ZV7N25NYVSMXT0E7J-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMA9HS4CSX5ZR8PQ7WRQ",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "and clean the",
+            "clean the and",
+            "the clean and",
+            "clean and the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «clean» trước «and» trong cụm «clean and the».",
+            "«the» đứng sau «and» theo trật tự «clean and the».",
+            "«the» ở cuối cụm «clean and the», sau «and».",
+            "Trong câu này dùng «clean and the». And, but và or nối hai mệnh đề thành một câu. Chọn từ nào là tuỳ quan hệ giữa hai ý: and thêm một ý cùng chiều; but đưa ra ý trái ngược hoặc khác với điều người nghe chờ đợi; or nêu hai khả năng, mỗi lần chỉ xảy ra một trong hai."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM9ZV7N25NYVSMXT0E7J-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMABDAPRZ2M0CWW1ZW47",
+          "blankStart": 12,
+          "blankEnd": 21,
+          "options": [
+            "I six and",
+            "six and I",
+            "and six I",
+            "six I and"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«I» ở cuối cụm «six and I», sau «and».",
+            "Trong câu này dùng «six and I». And, but và or nối hai mệnh đề thành một câu. Chọn từ nào là tuỳ quan hệ giữa hai ý: and thêm một ý cùng chiều; but đưa ra ý trái ngược hoặc khác với điều người nghe chờ đợi; or nêu hai khả năng, mỗi lần chỉ xảy ra một trong hai.",
+            "Đặt «six» trước «and» trong cụm «six and I».",
+            "«I» đứng sau «and» theo trật tự «six and I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM9ZV7N25NYVSMXT0E7J-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMACWK60PJGP6ATJKGG6",
+          "tokens": [
+            "My",
+            "office",
+            "is",
+            "near",
+            "the",
+            "and",
+            "station",
+            "it",
+            "has",
+            "a",
+            "big",
+            "car",
+            "park."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "it station and",
+            "station and it",
+            "station it and"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «station» trước «and» trong cụm «station and it». And, but và or nối hai mệnh đề thành một câu. Chọn từ nào là tuỳ quan hệ giữa hai ý: and thêm một ý cùng chiều; but đưa ra ý trái ngược hoặc khác với điều người nghe chờ đợi; or nêu hai khả năng, mỗi lần chỉ xảy ra một trong hai."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "mệnh đề + and / but / or + mệnh đề",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM9ZV7N25NYVSMXT0E7K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "And, but và or nối hai mệnh đề thành một câu. Chọn từ nào là tuỳ quan hệ giữa hai ý: and thêm một ý cùng chiều; but đưa ra ý trái ngược hoặc khác với điều người nghe chờ đợi; or nêu hai khả năng, mỗi lần chỉ xảy ra một trong hai.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc mệnh đề + and / but / or + mệnh đề."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMA9HS4CSX5ZR8PQ7WRQ": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMAKRGYZ4RAZVCT25Z6T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMAKRGYZ4RAZVCT25Z6T-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMAKRGYZ4RAZVCT25Z6W",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "cooks I and",
+            "and cooks I",
+            "cooks and I",
+            "I cooks and"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«I» đứng sau «and» theo trật tự «cooks and I».",
+            "Đặt «cooks» trước «and» trong cụm «cooks and I».",
+            "Trong câu này dùng «cooks and I». Khi and, but, or nối hai mệnh đề, mỗi mệnh đề có chủ ngữ và động từ riêng. Động từ của mệnh đề nào chia theo chủ ngữ của mệnh đề đó: I like tea, but my brother likes coffee. Chủ ngữ là he, she, it hay danh từ số ít thì động từ thêm -s hoặc -es (have thành has) và be là is.",
+            "«I» ở cuối cụm «cooks and I», sau «and»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMAKRGYZ4RAZVCT25Z6T-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMAKRGYZ4RAZVCT25Z71",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "and English my",
+            "my English and",
+            "English my and",
+            "English and my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «English» trước «and» trong cụm «English and my».",
+            "«my» ở cuối cụm «English and my», sau «and».",
+            "«my» đứng sau «and» theo trật tự «English and my».",
+            "Trong câu này dùng «English and my». Khi and, but, or nối hai mệnh đề, mỗi mệnh đề có chủ ngữ và động từ riêng. Động từ của mệnh đề nào chia theo chủ ngữ của mệnh đề đó: I like tea, but my brother likes coffee. Chủ ngữ là he, she, it hay danh từ số ít thì động từ thêm -s hoặc -es (have thành has) và be là is."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMAKRGYZ4RAZVCT25Z6T-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMAKRGYZ4RAZVCT25Z75",
+          "tokens": [
+            "Anna",
+            "teaches",
+            "and",
+            "English",
+            "she",
+            "lives",
+            "near",
+            "the",
+            "school."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "she English and",
+            "English and she",
+            "English she and"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «English» trước «and» trong cụm «English and she». Khi and, but, or nối hai mệnh đề, mỗi mệnh đề có chủ ngữ và động từ riêng. Động từ của mệnh đề nào chia theo chủ ngữ của mệnh đề đó: I like tea, but my brother likes coffee. Chủ ngữ là he, she, it hay danh từ số ít thì động từ thêm -s hoặc -es (have thành has) và be là is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S1 + V1 + and / but / or + S2 + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMAKRGYZ4RAZVCT25Z6V",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi and, but, or nối hai mệnh đề, mỗi mệnh đề có chủ ngữ và động từ riêng. Động từ của mệnh đề nào chia theo chủ ngữ của mệnh đề đó: I like tea, but my brother likes coffee. Chủ ngữ là he, she, it hay danh từ số ít thì động từ thêm -s hoặc -es (have thành has) và be là is.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S1 + V1 + and / but / or + S2 + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMAKRGYZ4RAZVCT25Z6W": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMAZ57NJ3G8YE7KSSNMP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMAZ57NJ3G8YE7KSSNMP-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMAZ57NJ3G8YE7KSSNMR",
+          "blankStart": 9,
+          "blankEnd": 18,
+          "options": [
+            "room a or",
+            "room or a",
+            "or room a",
+            "a room or"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«a» đứng sau «or» theo trật tự «room or a».",
+            "Trong câu này dùng «room or a». Muốn người nghe chọn một trong hai thứ, đặt or giữa hai thứ đó: Tea or coffee? Đây là câu hỏi lựa chọn. Ở đây or nối hai từ hay hai cụm từ, không cần cả mệnh đề. Người nghe trả lời bằng chính thứ mình chọn, không trả lời Yes hay No.",
+            "Đặt «room» trước «or» trong cụm «room or a».",
+            "«a» ở cuối cụm «room or a», sau «or»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMAZ57NJ3G8YE7KSSNMP-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMB66V040NA7XWJ8K6YK",
+          "blankStart": 18,
+          "blankEnd": 28,
+          "options": [
+            "nine at or",
+            "nine or at",
+            "or nine at",
+            "at nine or"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» đứng sau «or» theo trật tự «nine or at».",
+            "Trong câu này dùng «nine or at». Muốn người nghe chọn một trong hai thứ, đặt or giữa hai thứ đó: Tea or coffee? Đây là câu hỏi lựa chọn. Ở đây or nối hai từ hay hai cụm từ, không cần cả mệnh đề. Người nghe trả lời bằng chính thứ mình chọn, không trả lời Yes hay No.",
+            "Đặt «nine» trước «or» trong cụm «nine or at».",
+            "«at» ở cuối cụm «nine or at», sau «or»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMAZ57NJ3G8YE7KSSNMP-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMB9F5M5Z1NXW5AXM36W",
+          "tokens": [
+            "The",
+            "morning",
+            "or",
+            "flight",
+            "the",
+            "evening",
+            "flight?",
+            "-",
+            "The",
+            "morning",
+            "flight."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "flight or the",
+            "the flight or",
+            "flight the or"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «flight» trước «or» trong cụm «flight or the». Muốn người nghe chọn một trong hai thứ, đặt or giữa hai thứ đó: Tea or coffee? Đây là câu hỏi lựa chọn. Ở đây or nối hai từ hay hai cụm từ, không cần cả mệnh đề. Người nghe trả lời bằng chính thứ mình chọn, không trả lời Yes hay No."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "A + or + B?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMAZ57NJ3G8YE7KSSNMQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn người nghe chọn một trong hai thứ, đặt or giữa hai thứ đó: Tea or coffee? Đây là câu hỏi lựa chọn. Ở đây or nối hai từ hay hai cụm từ, không cần cả mệnh đề. Người nghe trả lời bằng chính thứ mình chọn, không trả lời Yes hay No.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc A + or + B?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMAZ57NJ3G8YE7KSSNMR": [
+            {
+              "start": 9,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMB66V040NA7XWJ8K6YK": [
+            {
+              "start": 18,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMBJQ55118Z3419MWRN0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMBJQ55118Z3419MWRN0-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMBJQ55118Z3419MWRN1",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "my bus because",
+            "bus because my",
+            "because bus my",
+            "bus my because"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«my» ở cuối cụm «bus because my», sau «because».",
+            "Trong câu này dùng «bus because my». Because và so cùng nối một lý do với kết quả của nó nhưng đứng trước hai phần khác nhau: because đứng ngay trước lý do, so đứng ngay trước kết quả. Cùng một chuyện nói được hai cách: My office is far, so I take the bus hoặc I take the bus because my office is far.",
+            "Đặt «bus» trước «because» trong cụm «bus because my».",
+            "«my» đứng sau «because» theo trật tự «bus because my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMBJQ55118Z3419MWRN0-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMBJQ55118Z3419MWRN4",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "happy she because",
+            "happy because she",
+            "because happy she",
+            "she happy because"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«she» đứng sau «because» theo trật tự «happy because she».",
+            "Trong câu này dùng «happy because she». Because và so cùng nối một lý do với kết quả của nó nhưng đứng trước hai phần khác nhau: because đứng ngay trước lý do, so đứng ngay trước kết quả. Cùng một chuyện nói được hai cách: My office is far, so I take the bus hoặc I take the bus because my office is far.",
+            "Đặt «happy» trước «because» trong cụm «happy because she».",
+            "«she» ở cuối cụm «happy because she», sau «because»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMBJQ55118Z3419MWRN0-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMBJQ55118Z3419MWRN6",
+          "tokens": [
+            "We",
+            "need",
+            "because",
+            "umbrellas",
+            "it's",
+            "raining."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "umbrellas because it's",
+            "umbrellas it's because",
+            "it's umbrellas because"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «umbrellas» trước «because» trong cụm «umbrellas because it's». Because và so cùng nối một lý do với kết quả của nó nhưng đứng trước hai phần khác nhau: because đứng ngay trước lý do, so đứng ngay trước kết quả. Cùng một chuyện nói được hai cách: My office is far, so I take the bus hoặc I take the bus because my office is far."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "kết quả + because + lý do · lý do, so + kết quả",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMBJQ55118Z3419MWRN1",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Because và so cùng nối một lý do với kết quả của nó nhưng đứng trước hai phần khác nhau: because đứng ngay trước lý do, so đứng ngay trước kết quả. Cùng một chuyện nói được hai cách: My office is far, so I take the bus hoặc I take the bus because my office is far.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc kết quả + because + lý do · lý do, so + kết quả."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMBJQ55118Z3419MWRN1": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMBJQ55118Z3419MWRN4": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMBJQ55118Z3419MWRN6": [
+            {
+              "start": 8,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMC13M5ME2AB33FR8GWR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMC13M5ME2AB33FR8GWR-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMC2J0YG59YH9GAWE7JR",
+          "blankStart": 13,
+          "blankEnd": 30,
+          "options": [
+            "because early the",
+            "early because the",
+            "early the because",
+            "the early because"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «early» trước «because» trong cụm «early because the».",
+            "Trong câu này dùng «early because the». Because đã chỉ ra lý do, so đã chỉ ra kết quả, nên một cặp lý do và kết quả chỉ cần một từ nối. Câu Because it's cold, so I wear a coat sai vì có cả hai. Sửa bằng cách bỏ một từ: giữ because thì bỏ so, giữ so thì bỏ because; hoặc đưa mệnh đề because ra sau kết quả.",
+            "«the» đứng sau «because» theo trật tự «early because the».",
+            "«the» ở cuối cụm «early because the», sau «because»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMC13M5ME2AB33FR8GWR-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M94NSMC76V3YCYP4GPH0DG2S",
+          "blankStart": 11,
+          "blankEnd": 28,
+          "options": [
+            "home because it's",
+            "it's home because",
+            "because home it's",
+            "home it's because"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «home because it's». Because đã chỉ ra lý do, so đã chỉ ra kết quả, nên một cặp lý do và kết quả chỉ cần một từ nối. Câu Because it's cold, so I wear a coat sai vì có cả hai. Sửa bằng cách bỏ một từ: giữ because thì bỏ so, giữ so thì bỏ because; hoặc đưa mệnh đề because ra sau kết quả.",
+            "«it's» ở cuối cụm «home because it's», sau «because».",
+            "Đặt «home» trước «because» trong cụm «home because it's».",
+            "«it's» đứng sau «because» theo trật tự «home because it's»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMC13M5ME2AB33FR8GWR-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M94NSMC85J8F1K9S1SRRFKNJ",
+          "tokens": [
+            "Ben",
+            "stays",
+            "at",
+            "because",
+            "home",
+            "he",
+            "has",
+            "a",
+            "cold."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "he home because",
+            "home he because",
+            "home because he"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «home» trước «because» trong cụm «home because he». Because đã chỉ ra lý do, so đã chỉ ra kết quả, nên một cặp lý do và kết quả chỉ cần một từ nối. Câu Because it's cold, so I wear a coat sai vì có cả hai. Sửa bằng cách bỏ một từ: giữ because thì bỏ so, giữ so thì bỏ because; hoặc đưa mệnh đề because ra sau kết quả."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Because + lý do, kết quả · lý do, so + kết quả (chỉ chọn một)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMC13M5ME2AB33FR8GWS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Because đã chỉ ra lý do, so đã chỉ ra kết quả, nên một cặp lý do và kết quả chỉ cần một từ nối. Câu Because it's cold, so I wear a coat sai vì có cả hai. Sửa bằng cách bỏ một từ: giữ because thì bỏ so, giữ so thì bỏ because; hoặc đưa mệnh đề because ra sau kết quả.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Because + lý do, kết quả · lý do, so + kết quả (chỉ chọn một)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMC2J0YG59YH9GAWE7JR": [
+            {
+              "start": 13,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSM9ZV7N25NYVSMXT0E7J",
+        "sourceKey": "mixed-01M94NSM9ZV7N25NYVSMXT0E7J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM9ZV7N25NYVSMXT0E7J",
+        "sourceKey": "mixed-01M94NSM9ZV7N25NYVSMXT0E7J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMAKRGYZ4RAZVCT25Z6T",
+        "sourceKey": "mixed-01M94NSMAKRGYZ4RAZVCT25Z6T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMAKRGYZ4RAZVCT25Z6T",
+        "sourceKey": "mixed-01M94NSMAKRGYZ4RAZVCT25Z6T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMAZ57NJ3G8YE7KSSNMP",
+        "sourceKey": "mixed-01M94NSMAZ57NJ3G8YE7KSSNMP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMAZ57NJ3G8YE7KSSNMP",
+        "sourceKey": "mixed-01M94NSMAZ57NJ3G8YE7KSSNMP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMBJQ55118Z3419MWRN0",
+        "sourceKey": "mixed-01M94NSMBJQ55118Z3419MWRN0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMBJQ55118Z3419MWRN0",
+        "sourceKey": "mixed-01M94NSMBJQ55118Z3419MWRN0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMC13M5ME2AB33FR8GWR",
+        "sourceKey": "mixed-01M94NSMC13M5ME2AB33FR8GWR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMC13M5ME2AB33FR8GWR",
+        "sourceKey": "mixed-01M94NSMC13M5ME2AB33FR8GWR-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

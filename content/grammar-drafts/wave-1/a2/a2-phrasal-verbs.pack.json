@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-phrasal-verbs",
+  "lessonId": "01M9EYZ3S2EK067PPTQ6ZKR8HX",
+  "sourceSha256": "f9591948850f5e4d74195d2bfdaa6bed57b7e252bf4ab2d9197f3bcd95209b27",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3S35NNXJZNEWBJE072C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3S35NNXJZNEWBJE072C-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3S35NNXJZNEWBJE072D",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "up usually get",
+            "usually up get",
+            "get usually up",
+            "usually get up"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«up» ở cuối cụm «usually get up», sau «get».",
+            "«up» đứng sau «get» theo trật tự «usually get up».",
+            "Đặt «usually» trước «get» trong cụm «usually get up».",
+            "Trong câu này dùng «usually get up». Cụm động từ gồm một động từ và một từ nhỏ (up, down, out, back…) ghép lại thành một nghĩa riêng. Một số cụm diễn tả việc người ta tự làm nên không cần tân ngữ, câu có thể kết thúc ngay sau cụm: get up, sit down, stand up, go out, come back. Chỉ có động từ được chia theo thì và chủ ngữ, từ nhỏ giữ nguyên."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3S35NNXJZNEWBJE072C-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3S4A90NNYBCASPQ0WWC",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "sit down next",
+            "down sit next",
+            "sit next down",
+            "next sit down"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sit down next». Cụm động từ gồm một động từ và một từ nhỏ (up, down, out, back…) ghép lại thành một nghĩa riêng. Một số cụm diễn tả việc người ta tự làm nên không cần tân ngữ, câu có thể kết thúc ngay sau cụm: get up, sit down, stand up, go out, come back. Chỉ có động từ được chia theo thì và chủ ngữ, từ nhỏ giữ nguyên.",
+            "Đặt «sit» trước «down» trong cụm «sit down next».",
+            "«next» đứng sau «down» theo trật tự «sit down next».",
+            "«next» ở cuối cụm «sit down next», sau «down»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3S35NNXJZNEWBJE072C-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ3S5SZ4YGB4RY6KE8556",
+          "tokens": [
+            "We",
+            "go",
+            "don't",
+            "out",
+            "on",
+            "Sunday",
+            "evenings."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't out go",
+            "out don't go",
+            "don't go out"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «don't» trước «go» trong cụm «don't go out». Cụm động từ gồm một động từ và một từ nhỏ (up, down, out, back…) ghép lại thành một nghĩa riêng. Một số cụm diễn tả việc người ta tự làm nên không cần tân ngữ, câu có thể kết thúc ngay sau cụm: get up, sit down, stand up, go out, come back. Chỉ có động từ được chia theo thì và chủ ngữ, từ nhỏ giữ nguyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "get up · sit down · stand up · go out · come back (không có tân ngữ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3S35NNXJZNEWBJE072D",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cụm động từ gồm một động từ và một từ nhỏ (up, down, out, back…) ghép lại thành một nghĩa riêng. Một số cụm diễn tả việc người ta tự làm nên không cần tân ngữ, câu có thể kết thúc ngay sau cụm: get up, sit down, stand up, go out, come back. Chỉ có động từ được chia theo thì và chủ ngữ, từ nhỏ giữ nguyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc get up · sit down · stand up · go out · come back (không có tân ngữ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3S35NNXJZNEWBJE072D": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3S4A90NNYBCASPQ0WWC": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3S5SZ4YGB4RY6KE8556": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3SKFWX8RM0ATJW4F90V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3SKFWX8RM0ATJW4F90V-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3SMTNVGS6HRF5HWMMNR",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "the turn on",
+            "turn on the",
+            "on turn the",
+            "turn the on"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «turn on the», sau «on».",
+            "Trong câu này dùng «turn on the». Nhiều cụm động từ cần tân ngữ, và với một số cụm thì tân ngữ có thể chen vào giữa động từ và từ nhỏ: turn on, turn off, put on, take off, pick up. Nếu tân ngữ là danh từ, đặt ở giữa hay ở cuối đều đúng: turn off the TV = turn the TV off. Nếu tân ngữ là đại từ (it, them, him, her) thì bắt buộc đặt ở giữa: turn it off.",
+            "Đặt «turn» trước «on» trong cụm «turn on the».",
+            "«the» đứng sau «on» theo trật tự «turn on the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3SKFWX8RM0ATJW4F90V-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3SNGZCEQ12SC3Y2J5HT",
+          "blankStart": 10,
+          "blankEnd": 22,
+          "options": [
+            "shoes at off",
+            "shoes off at",
+            "at shoes off",
+            "off shoes at"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» đứng sau «off» theo trật tự «shoes off at».",
+            "Trong câu này dùng «shoes off at». Nhiều cụm động từ cần tân ngữ, và với một số cụm thì tân ngữ có thể chen vào giữa động từ và từ nhỏ: turn on, turn off, put on, take off, pick up. Nếu tân ngữ là danh từ, đặt ở giữa hay ở cuối đều đúng: turn off the TV = turn the TV off. Nếu tân ngữ là đại từ (it, them, him, her) thì bắt buộc đặt ở giữa: turn it off.",
+            "«at» ở cuối cụm «shoes off at», sau «off».",
+            "Đặt «shoes» trước «off» trong cụm «shoes off at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3SKFWX8RM0ATJW4F90V-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3SP30XADGWXH80839RF",
+          "tokens": [
+            "Your",
+            "badge",
+            "on",
+            "is",
+            "the",
+            "floor.",
+            "Pick",
+            "it",
+            "up."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is on the",
+            "is the on",
+            "the is on"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «on» trong cụm «is on the». Nhiều cụm động từ cần tân ngữ, và với một số cụm thì tân ngữ có thể chen vào giữa động từ và từ nhỏ: turn on, turn off, put on, take off, pick up. Nếu tân ngữ là danh từ, đặt ở giữa hay ở cuối đều đúng: turn off the TV = turn the TV off. Nếu tân ngữ là đại từ (it, them, him, her) thì bắt buộc đặt ở giữa: turn it off."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + N + on / off / up · V + on / off / up + N · V + it / them + on / off / up",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3SMTNVGS6HRF5HWMMNR",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Nhiều cụm động từ cần tân ngữ, và với một số cụm thì tân ngữ có thể chen vào giữa động từ và từ nhỏ: turn on, turn off, put on, take off, pick up. Nếu tân ngữ là danh từ, đặt ở giữa hay ở cuối đều đúng: turn off the TV = turn the TV off. Nếu tân ngữ là đại từ (it, them, him, her) thì bắt buộc đặt ở giữa: turn it off.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + N + on / off / up · V + on / off / up + N · V + it / them + on / off / up."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3SMTNVGS6HRF5HWMMNR": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3SNGZCEQ12SC3Y2J5HT": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3SP30XADGWXH80839RF": [
+            {
+              "start": 11,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3T6N163S71HRHC4HT52",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3T6N163S71HRHC4HT52-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3T72PW65HP9SJEZRXX6",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "you after look",
+            "look you after",
+            "you look after",
+            "after you look"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«after» đứng sau «look» theo trật tự «you look after».",
+            "Đặt «you» trước «look» trong cụm «you look after».",
+            "Trong câu này dùng «you look after». Có những cụm động từ mà tân ngữ không chen vào giữa được. Hai cụm rất thông dụng là look after (chăm sóc, trông coi) và look for (tìm). Tân ngữ luôn đứng sau cả cụm, dù là danh từ hay đại từ: look after the children, look after them; look for my keys, look for them.",
+            "«after» ở cuối cụm «you look after», sau «look»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3T6N163S71HRHC4HT52-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ3THVXZDDNXS2H74CPGC",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "doesn't after look",
+            "look doesn't after",
+            "after doesn't look",
+            "doesn't look after"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«after» đứng sau «look» theo trật tự «doesn't look after».",
+            "Đặt «doesn't» trước «look» trong cụm «doesn't look after».",
+            "«after» ở cuối cụm «doesn't look after», sau «look».",
+            "Trong câu này dùng «doesn't look after». Có những cụm động từ mà tân ngữ không chen vào giữa được. Hai cụm rất thông dụng là look after (chăm sóc, trông coi) và look for (tìm). Tân ngữ luôn đứng sau cả cụm, dù là danh từ hay đại từ: look after the children, look after them; look for my keys, look for them."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3T6N163S71HRHC4HT52-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ3TJAXHHWHCXP1J51XCT",
+          "tokens": [
+            "Can",
+            "look",
+            "you",
+            "after",
+            "the",
+            "children",
+            "this",
+            "evening?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you after look",
+            "you look after",
+            "after you look"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «look» trong cụm «you look after». Có những cụm động từ mà tân ngữ không chen vào giữa được. Hai cụm rất thông dụng là look after (chăm sóc, trông coi) và look for (tìm). Tân ngữ luôn đứng sau cả cụm, dù là danh từ hay đại từ: look after the children, look after them; look for my keys, look for them."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "look after + O · look for + O",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3T72PW65HP9SJEZRXX5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Có những cụm động từ mà tân ngữ không chen vào giữa được. Hai cụm rất thông dụng là look after (chăm sóc, trông coi) và look for (tìm). Tân ngữ luôn đứng sau cả cụm, dù là danh từ hay đại từ: look after the children, look after them; look for my keys, look for them.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc look after + O · look for + O."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3T72PW65HP9SJEZRXX6": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3TTJ9KWEBG2KJEKK7R4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3TTJ9KWEBG2KJEKK7R4-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3TWAC9WME6XMFW7J0V8",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "on get well",
+            "well get on",
+            "get well on",
+            "get on well"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «get» trước «on» trong cụm «get on well».",
+            "«well» ở cuối cụm «get on well», sau «on».",
+            "«well» đứng sau «on» theo trật tự «get on well».",
+            "Trong câu này dùng «get on well». Một số cụm động từ có ba từ: động từ, một từ nhỏ và một giới từ ở cuối. Hai cụm hay gặp là get on with (hoà thuận, hợp với ai) và run out of (dùng hết thứ gì). Tân ngữ luôn đứng sau cùng, ngay sau giới từ, kể cả khi là đại từ: I get on with them. We ran out of paper."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3TTJ9KWEBG2KJEKK7R4-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3TWAC9WME6XMFW7J0V9",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "get on with",
+            "on get with",
+            "get with on",
+            "with get on"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «get on with». Một số cụm động từ có ba từ: động từ, một từ nhỏ và một giới từ ở cuối. Hai cụm hay gặp là get on with (hoà thuận, hợp với ai) và run out of (dùng hết thứ gì). Tân ngữ luôn đứng sau cùng, ngay sau giới từ, kể cả khi là đại từ: I get on with them. We ran out of paper.",
+            "Đặt «get» trước «on» trong cụm «get on with».",
+            "«with» đứng sau «on» theo trật tự «get on with».",
+            "«with» ở cuối cụm «get on with», sau «on»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3TTJ9KWEBG2KJEKK7R4-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3TY0XTHB83F7ECYWTYQ",
+          "tokens": [
+            "Tom",
+            "is",
+            "my",
+            "flatmate.",
+            "I",
+            "on",
+            "get",
+            "with",
+            "him."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "get on with",
+            "get with on",
+            "with get on"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «get» trước «on» trong cụm «get on with». Một số cụm động từ có ba từ: động từ, một từ nhỏ và một giới từ ở cuối. Hai cụm hay gặp là get on with (hoà thuận, hợp với ai) và run out of (dùng hết thứ gì). Tân ngữ luôn đứng sau cùng, ngay sau giới từ, kể cả khi là đại từ: I get on with them. We ran out of paper."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "get on (well) with + O · run out of + O",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3TWAC9WME6XMFW7J0V8",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số cụm động từ có ba từ: động từ, một từ nhỏ và một giới từ ở cuối. Hai cụm hay gặp là get on with (hoà thuận, hợp với ai) và run out of (dùng hết thứ gì). Tân ngữ luôn đứng sau cùng, ngay sau giới từ, kể cả khi là đại từ: I get on with them. We ran out of paper.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc get on (well) with + O · run out of + O."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3TWAC9WME6XMFW7J0V8": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3TWAC9WME6XMFW7J0V9": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3TY0XTHB83F7ECYWTYQ": [
+            {
+              "start": 22,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3S35NNXJZNEWBJE072C",
+        "sourceKey": "mixed-01M9EYZ3S35NNXJZNEWBJE072C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3S35NNXJZNEWBJE072C",
+        "sourceKey": "mixed-01M9EYZ3S35NNXJZNEWBJE072C-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3SKFWX8RM0ATJW4F90V",
+        "sourceKey": "mixed-01M9EYZ3SKFWX8RM0ATJW4F90V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3SKFWX8RM0ATJW4F90V",
+        "sourceKey": "mixed-01M9EYZ3SKFWX8RM0ATJW4F90V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3T6N163S71HRHC4HT52",
+        "sourceKey": "mixed-01M9EYZ3T6N163S71HRHC4HT52-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3T6N163S71HRHC4HT52",
+        "sourceKey": "mixed-01M9EYZ3T6N163S71HRHC4HT52-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3TTJ9KWEBG2KJEKK7R4",
+        "sourceKey": "mixed-01M9EYZ3TTJ9KWEBG2KJEKK7R4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3TTJ9KWEBG2KJEKK7R4",
+        "sourceKey": "mixed-01M9EYZ3TTJ9KWEBG2KJEKK7R4-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

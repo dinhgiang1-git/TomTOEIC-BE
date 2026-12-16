@@ -1,0 +1,928 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-can",
+  "lessonId": "01M94NSMEJRA5KHY4YDVTQN2R6",
+  "sourceSha256": "77a1df9a9f9dabe51a5b904a19a20755ff4a0881aca7be193a3494d098194605",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMEJRA5KHY4YDVTQN2R7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMEJRA5KHY4YDVTQN2R7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMEK394R7S4PZEV5WA80",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "Thu speak can",
+            "speak Thu can",
+            "can Thu speak",
+            "Thu can speak"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«speak» đứng sau «can» theo trật tự «Thu can speak».",
+            "«speak» ở cuối cụm «Thu can speak», sau «can».",
+            "Đặt «Thu» trước «can» trong cụm «Thu can speak».",
+            "Trong câu này dùng «Thu can speak». Can dùng để nói về kỹ năng, tức là việc ai đó biết làm nhờ học hay luyện tập: bơi, lái xe, nấu ăn, chơi nhạc cụ, nói một thứ tiếng. Can cũng nói việc người hay vật làm được nói chung, và việc bạn làm được ngay lúc này như nhìn thấy, nghe thấy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMEJRA5KHY4YDVTQN2R7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMENW2G366M2KZ3B2JC1",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "son count can",
+            "son can count",
+            "count son can",
+            "can son count"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«count» đứng sau «can» theo trật tự «son can count».",
+            "Trong câu này dùng «son can count». Can dùng để nói về kỹ năng, tức là việc ai đó biết làm nhờ học hay luyện tập: bơi, lái xe, nấu ăn, chơi nhạc cụ, nói một thứ tiếng. Can cũng nói việc người hay vật làm được nói chung, và việc bạn làm được ngay lúc này như nhìn thấy, nghe thấy.",
+            "«count» ở cuối cụm «son can count», sau «can».",
+            "Đặt «son» trước «can» trong cụm «son can count»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMEJRA5KHY4YDVTQN2R7-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMEQ323T1SPF83D5MJ3X",
+          "tokens": [
+            "My",
+            "can",
+            "father",
+            "drive",
+            "a",
+            "lorry."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "father drive can",
+            "father can drive",
+            "drive father can"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «father» trước «can» trong cụm «father can drive». Can dùng để nói về kỹ năng, tức là việc ai đó biết làm nhờ học hay luyện tập: bơi, lái xe, nấu ăn, chơi nhạc cụ, nói một thứ tiếng. Can cũng nói việc người hay vật làm được nói chung, và việc bạn làm được ngay lúc này như nhìn thấy, nghe thấy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMEK394R7S4PZEV5WA80",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Can dùng để nói về kỹ năng, tức là việc ai đó biết làm nhờ học hay luyện tập: bơi, lái xe, nấu ăn, chơi nhạc cụ, nói một thứ tiếng. Can cũng nói việc người hay vật làm được nói chung, và việc bạn làm được ngay lúc này như nhìn thấy, nghe thấy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMEK394R7S4PZEV5WA80": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMENW2G366M2KZ3B2JC1": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMF2M2RENJ59TE4XCCNG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMF2M2RENJ59TE4XCCNG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMF3B58C6HWAKGQM62QN",
+          "blankStart": 3,
+          "blankEnd": 22,
+          "options": [
+            "grandfather use can",
+            "grandfather can use",
+            "can grandfather use",
+            "use grandfather can"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«use» đứng sau «can» theo trật tự «grandfather can use».",
+            "Trong câu này dùng «grandfather can use». Can chỉ có một dạng cho mọi chủ ngữ: I can, she can, they can. Ở hiện tại đơn, động từ đi với he, she, it phải thêm -s (she swims), nhưng can thì không bao giờ thêm -s. Động từ đứng ngay sau can cũng ở dạng gốc: không thêm -s và không có to.",
+            "Đặt «grandfather» trước «can» trong cụm «grandfather can use».",
+            "«use» ở cuối cụm «grandfather can use», sau «can»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMF2M2RENJ59TE4XCCNG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMF4SN9510QV5JXHEG4D",
+          "blankStart": 8,
+          "blankEnd": 27,
+          "options": [
+            "assistant speak can",
+            "speak assistant can",
+            "can assistant speak",
+            "assistant can speak"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«speak» đứng sau «can» theo trật tự «assistant can speak».",
+            "«speak» ở cuối cụm «assistant can speak», sau «can».",
+            "Đặt «assistant» trước «can» trong cụm «assistant can speak».",
+            "Trong câu này dùng «assistant can speak». Can chỉ có một dạng cho mọi chủ ngữ: I can, she can, they can. Ở hiện tại đơn, động từ đi với he, she, it phải thêm -s (she swims), nhưng can thì không bao giờ thêm -s. Động từ đứng ngay sau can cũng ở dạng gốc: không thêm -s và không có to."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMF2M2RENJ59TE4XCCNG-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMF5JHEV4BSXNVXHTPBD",
+          "tokens": [
+            "This",
+            "can",
+            "robot",
+            "clean",
+            "the",
+            "whole",
+            "floor."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "clean robot can",
+            "robot clean can",
+            "robot can clean"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «robot» trước «can» trong cụm «robot can clean». Can chỉ có một dạng cho mọi chủ ngữ: I can, she can, they can. Ở hiện tại đơn, động từ đi với he, she, it phải thêm -s (she swims), nhưng can thì không bao giờ thêm -s. Động từ đứng ngay sau can cũng ở dạng gốc: không thêm -s và không có to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / he / she / they + can + V (không -s, không to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMF3B58C6HWAKGQM62QM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Can chỉ có một dạng cho mọi chủ ngữ: I can, she can, they can. Ở hiện tại đơn, động từ đi với he, she, it phải thêm -s (she swims), nhưng can thì không bao giờ thêm -s. Động từ đứng ngay sau can cũng ở dạng gốc: không thêm -s và không có to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / he / she / they + can + V (không -s, không to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMF3B58C6HWAKGQM62QN": [
+            {
+              "start": 3,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMF4SN9510QV5JXHEG4D": [
+            {
+              "start": 8,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMF5JHEV4BSXNVXHTPBD": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMFD0FZE6M1T31XMAAEQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMFD0FZE6M1T31XMAAEQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMFJ6WP5CH5QXJ5E6N04",
+          "blankStart": 5,
+          "blankEnd": 24,
+          "options": [
+            "without cannot live",
+            "live cannot without",
+            "cannot without live",
+            "cannot live without"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«without» ở cuối cụm «cannot live without», sau «live».",
+            "Đặt «cannot» trước «live» trong cụm «cannot live without».",
+            "«without» đứng sau «live» theo trật tự «cannot live without».",
+            "Trong câu này dùng «cannot live without». Để nói ai đó không biết làm hoặc không làm được một việc, thêm not ngay sau can. Can và not viết liền thành một từ là cannot; khi nói và viết thân mật dùng dạng gọn can't. Sau can't và cannot, động từ vẫn ở dạng gốc, không -s, không to."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMFD0FZE6M1T31XMAAEQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMFD0FZE6M1T31XMAAER",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "can't drive a",
+            "can't a drive",
+            "drive can't a",
+            "a can't drive"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «can't drive a». Để nói ai đó không biết làm hoặc không làm được một việc, thêm not ngay sau can. Can và not viết liền thành một từ là cannot; khi nói và viết thân mật dùng dạng gọn can't. Sau can't và cannot, động từ vẫn ở dạng gốc, không -s, không to.",
+            "«a» đứng sau «drive» theo trật tự «can't drive a».",
+            "Đặt «can't» trước «drive» trong cụm «can't drive a».",
+            "«a» ở cuối cụm «can't drive a», sau «drive»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMFD0FZE6M1T31XMAAEQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMFD0FZE6M1T31XMAAES",
+          "tokens": [
+            "My",
+            "can't",
+            "husband",
+            "cook",
+            "at",
+            "all."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "husband can't cook",
+            "cook husband can't",
+            "husband cook can't"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «husband» trước «can't» trong cụm «husband can't cook». Để nói ai đó không biết làm hoặc không làm được một việc, thêm not ngay sau can. Can và not viết liền thành một từ là cannot; khi nói và viết thân mật dùng dạng gọn can't. Sau can't và cannot, động từ vẫn ở dạng gốc, không -s, không to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can't / cannot + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMFD0FZE6M1T31XMAAER",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói ai đó không biết làm hoặc không làm được một việc, thêm not ngay sau can. Can và not viết liền thành một từ là cannot; khi nói và viết thân mật dùng dạng gọn can't. Sau can't và cannot, động từ vẫn ở dạng gốc, không -s, không to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can't / cannot + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMFJ6WP5CH5QXJ5E6N04": [
+            {
+              "start": 5,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMFD0FZE6M1T31XMAAER": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMFD0FZE6M1T31XMAAES": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMFYWXX915CRY5DT47V2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMFYWXX915CRY5DT47V2-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMFZ6X9P7BHX1F308P8C",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "the staff new",
+            "the new staff",
+            "new the staff",
+            "staff the new"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«staff» đứng sau «new» theo trật tự «the new staff».",
+            "Trong câu này dùng «the new staff». Để hỏi ai đó có biết làm một việc không, đưa Can lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn chỉ gồm Yes hoặc No, đại từ và can hoặc can't, không nhắc lại động từ chính: Yes, I can. / No, he can't.",
+            "Đặt «the» trước «new» trong cụm «the new staff».",
+            "«staff» ở cuối cụm «the new staff», sau «new»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMFYWXX915CRY5DT47V2-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMG0NTHN6S6PYN5F9D0T",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "you speak two",
+            "speak you two",
+            "you two speak",
+            "two you speak"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«speak» đứng sau «two» theo trật tự «you two speak».",
+            "«speak» ở cuối cụm «you two speak», sau «two».",
+            "Trong câu này dùng «you two speak». Để hỏi ai đó có biết làm một việc không, đưa Can lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn chỉ gồm Yes hoặc No, đại từ và can hoặc can't, không nhắc lại động từ chính: Yes, I can. / No, he can't.",
+            "Đặt «you» trước «two» trong cụm «you two speak»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMFYWXX915CRY5DT47V2-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMG2BR4ZR9TJP3NVGS8X",
+          "tokens": [
+            "Can",
+            "play",
+            "she",
+            "the",
+            "guitar?",
+            "-",
+            "Yes,",
+            "she",
+            "can."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the she play",
+            "she the play",
+            "she play the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «she» trước «play» trong cụm «she play the». Để hỏi ai đó có biết làm một việc không, đưa Can lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn chỉ gồm Yes hoặc No, đại từ và can hoặc can't, không nhắc lại động từ chính: Yes, I can. / No, he can't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Can + S + V? · Yes, S + can · No, S + can't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMFYWXX915CRY5DT47V3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để hỏi ai đó có biết làm một việc không, đưa Can lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Câu trả lời ngắn chỉ gồm Yes hoặc No, đại từ và can hoặc can't, không nhắc lại động từ chính: Yes, I can. / No, he can't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Can + S + V? · Yes, S + can · No, S + can't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMFZ6X9P7BHX1F308P8C": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMG0NTHN6S6PYN5F9D0T": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMG950FJRP5KBKNFC6FW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMG950FJRP5KBKNFC6FW-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMGPTWERWCKT1NTWM7J9",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "daughter stay can",
+            "stay daughter can",
+            "daughter can stay",
+            "can daughter stay"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«stay» đứng sau «can» theo trật tự «daughter can stay».",
+            "«stay» ở cuối cụm «daughter can stay», sau «can».",
+            "Trong câu này dùng «daughter can stay». Can còn dùng để nói một việc được phép làm, và can't để nói một việc không được phép. Nghĩa này hay gặp khi nói về nội quy công ty, quy định ở nhà hay biển báo. Cách tạo câu giống hệt khi nói khả năng: can giữ nguyên với mọi chủ ngữ, động từ sau ở dạng gốc.",
+            "Đặt «daughter» trước «can» trong cụm «daughter can stay»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMG950FJRP5KBKNFC6FW-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMG950FJRP5KBKNFC6FX",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "can your leave",
+            "leave can your",
+            "your can leave",
+            "can leave your"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«your» đứng sau «leave» theo trật tự «can leave your».",
+            "Đặt «can» trước «leave» trong cụm «can leave your».",
+            "«your» ở cuối cụm «can leave your», sau «leave».",
+            "Trong câu này dùng «can leave your». Can còn dùng để nói một việc được phép làm, và can't để nói một việc không được phép. Nghĩa này hay gặp khi nói về nội quy công ty, quy định ở nhà hay biển báo. Cách tạo câu giống hệt khi nói khả năng: can giữ nguyên với mọi chủ ngữ, động từ sau ở dạng gốc."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMG950FJRP5KBKNFC6FW-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMG950FJRP5KBKNFC6FZ",
+          "tokens": [
+            "Staff",
+            "work",
+            "can",
+            "from",
+            "home",
+            "on",
+            "Fridays."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "from can work",
+            "can work from",
+            "can from work"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «can» trước «work» trong cụm «can work from». Can còn dùng để nói một việc được phép làm, và can't để nói một việc không được phép. Nghĩa này hay gặp khi nói về nội quy công ty, quy định ở nhà hay biển báo. Cách tạo câu giống hệt khi nói khả năng: can giữ nguyên với mọi chủ ngữ, động từ sau ở dạng gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can + V · S + can't / cannot + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMG950FJRP5KBKNFC6FX",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Can còn dùng để nói một việc được phép làm, và can't để nói một việc không được phép. Nghĩa này hay gặp khi nói về nội quy công ty, quy định ở nhà hay biển báo. Cách tạo câu giống hệt khi nói khả năng: can giữ nguyên với mọi chủ ngữ, động từ sau ở dạng gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can + V · S + can't / cannot + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMG950FJRP5KBKNFC6FX": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMG950FJRP5KBKNFC6FZ": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMGQBYKP4E4TNC31YVMG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMGQBYKP4E4TNC31YVMG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMGR7227CMTGENFHHKQM",
+          "blankStart": 5,
+          "blankEnd": 13,
+          "options": [
+            "can I go",
+            "can go I",
+            "I can go",
+            "go can I"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «can I go». Khi muốn làm một việc và cần người khác đồng ý, hỏi bằng Can I rồi đến động từ dạng gốc. Ở đây can mang nghĩa được phép. Người trả lời nói về người hỏi nên dùng you: Yes, you can. / No, you can't. Có thể đáp thân thiện hơn bằng Yes, of course hoặc Sure.",
+            "«go» đứng sau «I» theo trật tự «can I go».",
+            "Đặt «can» trước «I» trong cụm «can I go».",
+            "«go» ở cuối cụm «can I go», sau «I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMGQBYKP4E4TNC31YVMG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMGV5GQHNETWZ8HQ90FH",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "can watch I",
+            "watch can I",
+            "can I watch",
+            "I can watch"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«watch» đứng sau «I» theo trật tự «can I watch».",
+            "«watch» ở cuối cụm «can I watch», sau «I».",
+            "Trong câu này dùng «can I watch». Khi muốn làm một việc và cần người khác đồng ý, hỏi bằng Can I rồi đến động từ dạng gốc. Ở đây can mang nghĩa được phép. Người trả lời nói về người hỏi nên dùng you: Yes, you can. / No, you can't. Có thể đáp thân thiện hơn bằng Yes, of course hoặc Sure.",
+            "Đặt «can» trước «I» trong cụm «can I watch»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMGQBYKP4E4TNC31YVMG-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMGV5GQHNETWZ8HQ90G2",
+          "tokens": [
+            "Can",
+            "call",
+            "I",
+            "you",
+            "tonight?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "I call you",
+            "you I call",
+            "I you call"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «I» trước «call» trong cụm «I call you». Khi muốn làm một việc và cần người khác đồng ý, hỏi bằng Can I rồi đến động từ dạng gốc. Ở đây can mang nghĩa được phép. Người trả lời nói về người hỏi nên dùng you: Yes, you can. / No, you can't. Có thể đáp thân thiện hơn bằng Yes, of course hoặc Sure."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Can I + V …? — Yes, you can · No, you can't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMGR7227CMTGENFHHKQK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn làm một việc và cần người khác đồng ý, hỏi bằng Can I rồi đến động từ dạng gốc. Ở đây can mang nghĩa được phép. Người trả lời nói về người hỏi nên dùng you: Yes, you can. / No, you can't. Có thể đáp thân thiện hơn bằng Yes, of course hoặc Sure.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Can I + V …? — Yes, you can · No, you can't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMGR7227CMTGENFHHKQM": [
+            {
+              "start": 5,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMGV5GQHNETWZ8HQ90FH": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMH6QCQZK2N7FQH9VYGK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMH6QCQZK2N7FQH9VYGK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMH75DQT822CV08S1KG1",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "speak you please",
+            "please you speak",
+            "you speak please",
+            "you please speak"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«speak» ở cuối cụm «you please speak», sau «please».",
+            "Đặt «you» trước «please» trong cụm «you please speak».",
+            "«speak» đứng sau «please» theo trật tự «you please speak».",
+            "Trong câu này dùng «you please speak». Khi muốn người nghe làm giúp một việc, hỏi bằng Can you rồi đến động từ dạng gốc. Chủ ngữ là you vì người làm việc đó là người nghe. Thêm please ở cuối câu hoặc ngay sau you thì lịch sự hơn. Người được nhờ nói về chính mình nên trả lời bằng I: Yes, I can. / Sorry, I can't. Cũng hay đáp Sure hoặc Of course."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMH6QCQZK2N7FQH9VYGK-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMH75DQT822CV08S1KGA",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "check you please",
+            "you please check",
+            "please you check",
+            "you check please"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«check» ở cuối cụm «you please check», sau «please».",
+            "Trong câu này dùng «you please check». Khi muốn người nghe làm giúp một việc, hỏi bằng Can you rồi đến động từ dạng gốc. Chủ ngữ là you vì người làm việc đó là người nghe. Thêm please ở cuối câu hoặc ngay sau you thì lịch sự hơn. Người được nhờ nói về chính mình nên trả lời bằng I: Yes, I can. / Sorry, I can't. Cũng hay đáp Sure hoặc Of course.",
+            "Đặt «you» trước «please» trong cụm «you please check».",
+            "«check» đứng sau «please» theo trật tự «you please check»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMH6QCQZK2N7FQH9VYGK-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMH6QCQZK2N7FQH9VYGM",
+          "tokens": [
+            "Can",
+            "send",
+            "you",
+            "me",
+            "the",
+            "file,",
+            "please?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you me send",
+            "me you send",
+            "you send me"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «send» trong cụm «you send me». Khi muốn người nghe làm giúp một việc, hỏi bằng Can you rồi đến động từ dạng gốc. Chủ ngữ là you vì người làm việc đó là người nghe. Thêm please ở cuối câu hoặc ngay sau you thì lịch sự hơn. Người được nhờ nói về chính mình nên trả lời bằng I: Yes, I can. / Sorry, I can't. Cũng hay đáp Sure hoặc Of course."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Can you + V … (, please)? — Yes, I can · Sorry, I can't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMH6QCQZK2N7FQH9VYGM",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn người nghe làm giúp một việc, hỏi bằng Can you rồi đến động từ dạng gốc. Chủ ngữ là you vì người làm việc đó là người nghe. Thêm please ở cuối câu hoặc ngay sau you thì lịch sự hơn. Người được nhờ nói về chính mình nên trả lời bằng I: Yes, I can. / Sorry, I can't. Cũng hay đáp Sure hoặc Of course.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Can you + V … (, please)? — Yes, I can · Sorry, I can't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMH75DQT822CV08S1KG1": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMH6QCQZK2N7FQH9VYGM": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMHJHHGBCRDHPB228D9R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMHJHHGBCRDHPB228D9R-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMHJHHGBCRDHPB228DA0",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "help I you",
+            "I you help",
+            "I help you",
+            "you I help"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «I» trước «help» trong cụm «I help you».",
+            "«you» đứng sau «help» theo trật tự «I help you».",
+            "Trong câu này dùng «I help you». Không phải câu Can I nào cũng là xin phép. Can I help you? là lời đề nghị giúp đỡ, nhân viên bán hàng và lễ tân rất hay nói. Khi việc bạn hỏi là việc làm cho người nghe (xách hộ, mở cửa hộ…) thì Can I…? cũng là lời đề nghị. Người nghe nhận lời bằng Yes, please hoặc từ chối bằng No, thanks.",
+            "«you» ở cuối cụm «I help you», sau «help»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMHJHHGBCRDHPB228D9R-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMHVVQ8JKHSF55311AMN",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "I help you",
+            "you I help",
+            "I you help",
+            "help I you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I help you». Không phải câu Can I nào cũng là xin phép. Can I help you? là lời đề nghị giúp đỡ, nhân viên bán hàng và lễ tân rất hay nói. Khi việc bạn hỏi là việc làm cho người nghe (xách hộ, mở cửa hộ…) thì Can I…? cũng là lời đề nghị. Người nghe nhận lời bằng Yes, please hoặc từ chối bằng No, thanks.",
+            "«you» ở cuối cụm «I help you», sau «help».",
+            "«you» đứng sau «help» theo trật tự «I help you».",
+            "Đặt «I» trước «help» trong cụm «I help you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMHJHHGBCRDHPB228D9R-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMHVVQ8JKHSF55311AMS",
+          "tokens": [
+            "Can",
+            "I",
+            "cook",
+            "for",
+            "dinner",
+            "you",
+            "tonight?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "you dinner for",
+            "dinner for you",
+            "dinner you for"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «dinner» trước «for» trong cụm «dinner for you». Không phải câu Can I nào cũng là xin phép. Can I help you? là lời đề nghị giúp đỡ, nhân viên bán hàng và lễ tân rất hay nói. Khi việc bạn hỏi là việc làm cho người nghe (xách hộ, mở cửa hộ…) thì Can I…? cũng là lời đề nghị. Người nghe nhận lời bằng Yes, please hoặc từ chối bằng No, thanks."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Can I help you? · Can I + V … for you?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMHJHHGBCRDHPB228D9S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Không phải câu Can I nào cũng là xin phép. Can I help you? là lời đề nghị giúp đỡ, nhân viên bán hàng và lễ tân rất hay nói. Khi việc bạn hỏi là việc làm cho người nghe (xách hộ, mở cửa hộ…) thì Can I…? cũng là lời đề nghị. Người nghe nhận lời bằng Yes, please hoặc từ chối bằng No, thanks.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Can I help you? · Can I + V … for you?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMEJRA5KHY4YDVTQN2R7",
+        "sourceKey": "mixed-01M94NSMEJRA5KHY4YDVTQN2R7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMEJRA5KHY4YDVTQN2R7",
+        "sourceKey": "mixed-01M94NSMEJRA5KHY4YDVTQN2R7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMF2M2RENJ59TE4XCCNG",
+        "sourceKey": "mixed-01M94NSMF2M2RENJ59TE4XCCNG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMF2M2RENJ59TE4XCCNG",
+        "sourceKey": "mixed-01M94NSMF2M2RENJ59TE4XCCNG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMFD0FZE6M1T31XMAAEQ",
+        "sourceKey": "mixed-01M94NSMFD0FZE6M1T31XMAAEQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMFD0FZE6M1T31XMAAEQ",
+        "sourceKey": "mixed-01M94NSMFD0FZE6M1T31XMAAEQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMFYWXX915CRY5DT47V2",
+        "sourceKey": "mixed-01M94NSMFYWXX915CRY5DT47V2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMFYWXX915CRY5DT47V2",
+        "sourceKey": "mixed-01M94NSMFYWXX915CRY5DT47V2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMG950FJRP5KBKNFC6FW",
+        "sourceKey": "mixed-01M94NSMG950FJRP5KBKNFC6FW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMG950FJRP5KBKNFC6FW",
+        "sourceKey": "mixed-01M94NSMG950FJRP5KBKNFC6FW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMGQBYKP4E4TNC31YVMG",
+        "sourceKey": "mixed-01M94NSMGQBYKP4E4TNC31YVMG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMGQBYKP4E4TNC31YVMG",
+        "sourceKey": "mixed-01M94NSMGQBYKP4E4TNC31YVMG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMH6QCQZK2N7FQH9VYGK",
+        "sourceKey": "mixed-01M94NSMH6QCQZK2N7FQH9VYGK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMH6QCQZK2N7FQH9VYGK",
+        "sourceKey": "mixed-01M94NSMH6QCQZK2N7FQH9VYGK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMHJHHGBCRDHPB228D9R",
+        "sourceKey": "mixed-01M94NSMHJHHGBCRDHPB228D9R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMHJHHGBCRDHPB228D9R",
+        "sourceKey": "mixed-01M94NSMHJHHGBCRDHPB228D9R-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

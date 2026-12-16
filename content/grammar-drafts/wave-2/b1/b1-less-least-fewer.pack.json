@@ -1,0 +1,639 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-less-least-fewer",
+  "lessonId": "01M9M3J6GK9W0X24W9DFRNNSXY",
+  "sourceSha256": "094ce42ba7cfb9de6ab03dbfad8b491b330cb5647211db64748648b5e0c88914",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6GK9W0X24W9DFRNNSXZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6GK9W0X24W9DFRNNSXZ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6GK9W0X24W9DFRNNSY0",
+          "blankStart": 14,
+          "blankEnd": 33,
+          "options": [
+            "expensive less than",
+            "less expensive than",
+            "than less expensive",
+            "less than expensive"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «less» trước «expensive» trong cụm «less expensive than».",
+            "Trong câu này dùng «less expensive than». Đặt less trước tính từ khi muốn nói một người hay vật kém hơn thứ khác ở một tính chất nào đó. Đây là chiều ngược của so sánh hơn: more expensive là đắt hơn, còn less expensive là ít đắt hơn, tức là rẻ hơn. Thứ được so đứng sau than, và có thể bỏ khi người nghe đã rõ: This chair is less comfortable than the old one.",
+            "«than» ở cuối cụm «less expensive than», sau «expensive».",
+            "«than» đứng sau «expensive» theo trật tự «less expensive than»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6GK9W0X24W9DFRNNSXZ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6GK9W0X24W9DFRNNSY1",
+          "blankStart": 20,
+          "blankEnd": 41,
+          "options": [
+            "less complicated than",
+            "less than complicated",
+            "complicated less than",
+            "than less complicated"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «less complicated than». Đặt less trước tính từ khi muốn nói một người hay vật kém hơn thứ khác ở một tính chất nào đó. Đây là chiều ngược của so sánh hơn: more expensive là đắt hơn, còn less expensive là ít đắt hơn, tức là rẻ hơn. Thứ được so đứng sau than, và có thể bỏ khi người nghe đã rõ: This chair is less comfortable than the old one.",
+            "«than» đứng sau «complicated» theo trật tự «less complicated than».",
+            "Đặt «less» trước «complicated» trong cụm «less complicated than».",
+            "«than» ở cuối cụm «less complicated than», sau «complicated»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6GK9W0X24W9DFRNNSXZ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6GP3FS8PCSFYMC7FBZ8",
+          "tokens": [
+            "Is",
+            "the",
+            "train",
+            "comfortable",
+            "less",
+            "than",
+            "the",
+            "coach?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "less than comfortable",
+            "less comfortable than",
+            "than less comfortable"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «less» trước «comfortable» trong cụm «less comfortable than». Đặt less trước tính từ khi muốn nói một người hay vật kém hơn thứ khác ở một tính chất nào đó. Đây là chiều ngược của so sánh hơn: more expensive là đắt hơn, còn less expensive là ít đắt hơn, tức là rẻ hơn. Thứ được so đứng sau than, và có thể bỏ khi người nghe đã rõ: This chair is less comfortable than the old one."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + less + Adj + (than + N)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6GK9W0X24W9DFRNNSY0",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đặt less trước tính từ khi muốn nói một người hay vật kém hơn thứ khác ở một tính chất nào đó. Đây là chiều ngược của so sánh hơn: more expensive là đắt hơn, còn less expensive là ít đắt hơn, tức là rẻ hơn. Thứ được so đứng sau than, và có thể bỏ khi người nghe đã rõ: This chair is less comfortable than the old one.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + less + Adj + (than + N)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6GK9W0X24W9DFRNNSY0": [
+            {
+              "start": 14,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6GK9W0X24W9DFRNNSY1": [
+            {
+              "start": 20,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6GP3FS8PCSFYMC7FBZ8": [
+            {
+              "start": 13,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6GWX4QMP25WAH20RX08",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6GWX4QMP25WAH20RX08-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6GWX4QMP25WAH20RX09",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "least is the",
+            "is least the",
+            "the is least",
+            "is the least"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«least» ở cuối cụm «is the least», sau «the».",
+            "«least» đứng sau «the» theo trật tự «is the least».",
+            "Đặt «is» trước «the» trong cụm «is the least».",
+            "Trong câu này dùng «is the least». Dùng the least trước tính từ khi so một người hay vật với cả một nhóm và nó kém nhất. Đây là chiều ngược của so sánh nhất: the most expensive là đắt nhất, còn the least expensive là ít đắt nhất, tức là rẻ nhất. Phần nói về nhóm đặt ở sau: This is the least expensive room in the hotel."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6GWX4QMP25WAH20RX08-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6GWX4QMP25WAH20RX0A",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "the is least",
+            "is least the",
+            "is the least",
+            "least is the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «the» trong cụm «is the least».",
+            "«least» đứng sau «the» theo trật tự «is the least».",
+            "Trong câu này dùng «is the least». Dùng the least trước tính từ khi so một người hay vật với cả một nhóm và nó kém nhất. Đây là chiều ngược của so sánh nhất: the most expensive là đắt nhất, còn the least expensive là ít đắt nhất, tức là rẻ nhất. Phần nói về nhóm đặt ở sau: This is the least expensive room in the hotel.",
+            "«least» ở cuối cụm «is the least», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6GWX4QMP25WAH20RX08-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6GWX4QMP25WAH20RX0B",
+          "tokens": [
+            "Which",
+            "option",
+            "the",
+            "is",
+            "least",
+            "risky?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is least the",
+            "least is the",
+            "is the least"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «the» trong cụm «is the least». Dùng the least trước tính từ khi so một người hay vật với cả một nhóm và nó kém nhất. Đây là chiều ngược của so sánh nhất: the most expensive là đắt nhất, còn the least expensive là ít đắt nhất, tức là rẻ nhất. Phần nói về nhóm đặt ở sau: This is the least expensive room in the hotel."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the least + Adj + (N) + (in / of + nhóm)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6GWX4QMP25WAH20RX09",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng the least trước tính từ khi so một người hay vật với cả một nhóm và nó kém nhất. Đây là chiều ngược của so sánh nhất: the most expensive là đắt nhất, còn the least expensive là ít đắt nhất, tức là rẻ nhất. Phần nói về nhóm đặt ở sau: This is the least expensive room in the hotel.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the least + Adj + (N) + (in / of + nhóm)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6GWX4QMP25WAH20RX09": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6GWX4QMP25WAH20RX0A": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6GWX4QMP25WAH20RX0B": [
+            {
+              "start": 13,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6H7X1PZ3WWQT9RRKPZE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6H7X1PZ3WWQT9RRKPZE-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6HSF9J270TEQJ1XBM17",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "rooms fewer than",
+            "fewer rooms than",
+            "than fewer rooms",
+            "fewer than rooms"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «fewer» trước «rooms» trong cụm «fewer rooms than».",
+            "Trong câu này dùng «fewer rooms than». Trước danh từ, ta dùng fewer hoặc less để nói có ít hơn, và chọn theo loại danh từ. Fewer đi với danh từ đếm được số nhiều như orders, people, mistakes; less đi với danh từ không đếm được như time, money, coffee. Ví dụ: We've got fewer orders this month, but I spend less time on emails.",
+            "«than» ở cuối cụm «fewer rooms than», sau «rooms».",
+            "«than» đứng sau «rooms» theo trật tự «fewer rooms than»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6H7X1PZ3WWQT9RRKPZE-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6H7X1PZ3WWQT9RRKPZF",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "got orders fewer",
+            "got fewer orders",
+            "orders got fewer",
+            "fewer got orders"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«orders» đứng sau «fewer» theo trật tự «got fewer orders».",
+            "Trong câu này dùng «got fewer orders». Trước danh từ, ta dùng fewer hoặc less để nói có ít hơn, và chọn theo loại danh từ. Fewer đi với danh từ đếm được số nhiều như orders, people, mistakes; less đi với danh từ không đếm được như time, money, coffee. Ví dụ: We've got fewer orders this month, but I spend less time on emails.",
+            "«orders» ở cuối cụm «got fewer orders», sau «fewer».",
+            "Đặt «got» trước «fewer» trong cụm «got fewer orders»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6H7X1PZ3WWQT9RRKPZE-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6H7X1PZ3WWQT9RRKPZG",
+          "tokens": [
+            "I",
+            "less",
+            "spend",
+            "time",
+            "on",
+            "emails",
+            "now."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "spend time less",
+            "time spend less",
+            "spend less time"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «spend» trước «less» trong cụm «spend less time». Trước danh từ, ta dùng fewer hoặc less để nói có ít hơn, và chọn theo loại danh từ. Fewer đi với danh từ đếm được số nhiều như orders, people, mistakes; less đi với danh từ không đếm được như time, money, coffee. Ví dụ: We've got fewer orders this month, but I spend less time on emails."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "fewer + N số nhiều ↔ less + N không đếm được (+ than …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6H7X1PZ3WWQT9RRKPZF",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trước danh từ, ta dùng fewer hoặc less để nói có ít hơn, và chọn theo loại danh từ. Fewer đi với danh từ đếm được số nhiều như orders, people, mistakes; less đi với danh từ không đếm được như time, money, coffee. Ví dụ: We've got fewer orders this month, but I spend less time on emails.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc fewer + N số nhiều ↔ less + N không đếm được (+ than …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6H7X1PZ3WWQT9RRKPZF": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6H7X1PZ3WWQT9RRKPZG": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6HVTZ8AGS24SFMHEY2R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6HVTZ8AGS24SFMHEY2R-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6HVTZ8AGS24SFMHEY2S",
+          "blankStart": 10,
+          "blankEnd": 22,
+          "options": [
+            "is than less",
+            "less is than",
+            "than is less",
+            "is less than"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«than» đứng sau «less» theo trật tự «is less than».",
+            "Đặt «is» trước «less» trong cụm «is less than».",
+            "«than» ở cuối cụm «is less than», sau «less».",
+            "Trong câu này dùng «is less than». Khi thời gian, tiền hay quãng đường được nêu bằng một con số, ta dùng less than dù danh từ ở số nhiều. Lý do là ta đang nói về một lượng chung, không đếm từng phút hay từng đồng. Tiếng Việt thường dịch là chưa đến, chưa đầy, dưới: The hotel is less than five minutes from the station."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6HVTZ8AGS24SFMHEY2R-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6HVTZ8AGS24SFMHEY2T",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "less paid than",
+            "paid less than",
+            "than paid less",
+            "paid than less"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «paid» trước «less» trong cụm «paid less than».",
+            "Trong câu này dùng «paid less than». Khi thời gian, tiền hay quãng đường được nêu bằng một con số, ta dùng less than dù danh từ ở số nhiều. Lý do là ta đang nói về một lượng chung, không đếm từng phút hay từng đồng. Tiếng Việt thường dịch là chưa đến, chưa đầy, dưới: The hotel is less than five minutes from the station.",
+            "«than» ở cuối cụm «paid less than», sau «less».",
+            "«than» đứng sau «less» theo trật tự «paid less than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6HVTZ8AGS24SFMHEY2R-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6HVTZ8AGS24SFMHEY2V",
+          "tokens": [
+            "The",
+            "office",
+            "less",
+            "is",
+            "than",
+            "two",
+            "kilometres",
+            "from",
+            "my",
+            "house."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "than is less",
+            "is less than",
+            "is than less"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «less» trong cụm «is less than». Khi thời gian, tiền hay quãng đường được nêu bằng một con số, ta dùng less than dù danh từ ở số nhiều. Lý do là ta đang nói về một lượng chung, không đếm từng phút hay từng đồng. Tiếng Việt thường dịch là chưa đến, chưa đầy, dưới: The hotel is less than five minutes from the station."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "less than + số + thời gian / tiền / quãng đường",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6HVTZ8AGS24SFMHEY2S",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi thời gian, tiền hay quãng đường được nêu bằng một con số, ta dùng less than dù danh từ ở số nhiều. Lý do là ta đang nói về một lượng chung, không đếm từng phút hay từng đồng. Tiếng Việt thường dịch là chưa đến, chưa đầy, dưới: The hotel is less than five minutes from the station.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc less than + số + thời gian / tiền / quãng đường."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6HVTZ8AGS24SFMHEY2S": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6HVTZ8AGS24SFMHEY2T": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6HVTZ8AGS24SFMHEY2V": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6J7CPE5MSKMZWTJ1NXT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6J7CPE5MSKMZWTJ1NXT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6J7CPE5MSKMZWTJ1NXV",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "have much as",
+            "have as much",
+            "much have as",
+            "as have much"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«much» đứng sau «as» theo trật tự «have as much».",
+            "Trong câu này dùng «have as much». Đặt as many hoặc as much trước danh từ, rồi dùng as trước thứ được so, để nói nhiều bằng. Thêm not vào câu thì nghĩa là không nhiều bằng, tức là ít hơn. Many đi với danh từ số nhiều, much đi với danh từ không đếm được: I don't have as much free time as my colleagues.",
+            "«much» ở cuối cụm «have as much», sau «as».",
+            "Đặt «have» trước «as» trong cụm «have as much»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6J7CPE5MSKMZWTJ1NXT-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6J7CPE5MSKMZWTJ1NXW",
+          "blankStart": 20,
+          "blankEnd": 31,
+          "options": [
+            "get as many",
+            "many get as",
+            "as get many",
+            "get many as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «get as many». Đặt as many hoặc as much trước danh từ, rồi dùng as trước thứ được so, để nói nhiều bằng. Thêm not vào câu thì nghĩa là không nhiều bằng, tức là ít hơn. Many đi với danh từ số nhiều, much đi với danh từ không đếm được: I don't have as much free time as my colleagues.",
+            "«many» ở cuối cụm «get as many», sau «as».",
+            "Đặt «get» trước «as» trong cụm «get as many».",
+            "«many» đứng sau «as» theo trật tự «get as many»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6J7CPE5MSKMZWTJ1NXT-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6J7CPE5MSKMZWTJ1NXX",
+          "tokens": [
+            "There",
+            "as",
+            "weren't",
+            "many",
+            "people",
+            "at",
+            "the",
+            "conference",
+            "as",
+            "last",
+            "year."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "weren't many as",
+            "many weren't as",
+            "weren't as many"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «weren't» trước «as» trong cụm «weren't as many». Đặt as many hoặc as much trước danh từ, rồi dùng as trước thứ được so, để nói nhiều bằng. Thêm not vào câu thì nghĩa là không nhiều bằng, tức là ít hơn. Many đi với danh từ số nhiều, much đi với danh từ không đếm được: I don't have as much free time as my colleagues."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(not) as many + N số nhiều + as · (not) as much + N không đếm được + as",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6J7CPE5MSKMZWTJ1NXV",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đặt as many hoặc as much trước danh từ, rồi dùng as trước thứ được so, để nói nhiều bằng. Thêm not vào câu thì nghĩa là không nhiều bằng, tức là ít hơn. Many đi với danh từ số nhiều, much đi với danh từ không đếm được: I don't have as much free time as my colleagues.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (not) as many + N số nhiều + as · (not) as much + N không đếm được + as."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6J7CPE5MSKMZWTJ1NXV": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6J7CPE5MSKMZWTJ1NXW": [
+            {
+              "start": 20,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6J7CPE5MSKMZWTJ1NXX": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6GK9W0X24W9DFRNNSXZ",
+        "sourceKey": "mixed-01M9M3J6GK9W0X24W9DFRNNSXZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6GK9W0X24W9DFRNNSXZ",
+        "sourceKey": "mixed-01M9M3J6GK9W0X24W9DFRNNSXZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6GWX4QMP25WAH20RX08",
+        "sourceKey": "mixed-01M9M3J6GWX4QMP25WAH20RX08-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6GWX4QMP25WAH20RX08",
+        "sourceKey": "mixed-01M9M3J6GWX4QMP25WAH20RX08-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6H7X1PZ3WWQT9RRKPZE",
+        "sourceKey": "mixed-01M9M3J6H7X1PZ3WWQT9RRKPZE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6H7X1PZ3WWQT9RRKPZE",
+        "sourceKey": "mixed-01M9M3J6H7X1PZ3WWQT9RRKPZE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6HVTZ8AGS24SFMHEY2R",
+        "sourceKey": "mixed-01M9M3J6HVTZ8AGS24SFMHEY2R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6HVTZ8AGS24SFMHEY2R",
+        "sourceKey": "mixed-01M9M3J6HVTZ8AGS24SFMHEY2R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6J7CPE5MSKMZWTJ1NXT",
+        "sourceKey": "mixed-01M9M3J6J7CPE5MSKMZWTJ1NXT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6J7CPE5MSKMZWTJ1NXT",
+        "sourceKey": "mixed-01M9M3J6J7CPE5MSKMZWTJ1NXT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

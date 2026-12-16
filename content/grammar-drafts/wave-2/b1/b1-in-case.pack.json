@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-in-case",
+  "lessonId": "01M9M3J63TTNE2VW7N2DQJ9Y44",
+  "sourceSha256": "5df94b21e80f1b14c6d5aba4b894413c982d54f474ae503fe2c36bd9e5ba0e7f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J63TTNE2VW7N2DQJ9Y45",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J63TTNE2VW7N2DQJ9Y45-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J63TTNE2VW7N2DQJ9Y46",
+          "blankStart": 11,
+          "blankEnd": 27,
+          "options": [
+            "passport in case",
+            "passport case in",
+            "case passport in",
+            "in passport case"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «passport in case». Dùng in case khi bạn làm một việc từ trước để phòng một chuyện có thể xảy ra. Mệnh đề chính nói việc bạn làm, vế in case nêu chuyện có thể xảy ra. Vế in case dùng thì hiện tại đơn dù chuyện đó ở tương lai, giống vế if trong câu điều kiện loại 1: Take an umbrella in case it rains.",
+            "«case» đứng sau «in» theo trật tự «passport in case».",
+            "«case» ở cuối cụm «passport in case», sau «in».",
+            "Đặt «passport» trước «in» trong cụm «passport in case»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J63TTNE2VW7N2DQJ9Y45-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J63TTNE2VW7N2DQJ9Y47",
+          "blankStart": 24,
+          "blankEnd": 38,
+          "options": [
+            "report in case",
+            "report case in",
+            "case report in",
+            "in report case"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «report in case». Dùng in case khi bạn làm một việc từ trước để phòng một chuyện có thể xảy ra. Mệnh đề chính nói việc bạn làm, vế in case nêu chuyện có thể xảy ra. Vế in case dùng thì hiện tại đơn dù chuyện đó ở tương lai, giống vế if trong câu điều kiện loại 1: Take an umbrella in case it rains.",
+            "«case» đứng sau «in» theo trật tự «report in case».",
+            "«case» ở cuối cụm «report in case», sau «in».",
+            "Đặt «report» trước «in» trong cụm «report in case»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J63TTNE2VW7N2DQJ9Y45-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J63TTNE2VW7N2DQJ9Y48",
+          "tokens": [
+            "You",
+            "should",
+            "leave",
+            "in",
+            "early",
+            "case",
+            "there's",
+            "a",
+            "traffic",
+            "jam."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "case early in",
+            "early case in",
+            "early in case"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «early» trước «in» trong cụm «early in case». Dùng in case khi bạn làm một việc từ trước để phòng một chuyện có thể xảy ra. Mệnh đề chính nói việc bạn làm, vế in case nêu chuyện có thể xảy ra. Vế in case dùng thì hiện tại đơn dù chuyện đó ở tương lai, giống vế if trong câu điều kiện loại 1: Take an umbrella in case it rains."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + in case + S + V (hiện tại đơn) · In case + S + V, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J63TTNE2VW7N2DQJ9Y46",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng in case khi bạn làm một việc từ trước để phòng một chuyện có thể xảy ra. Mệnh đề chính nói việc bạn làm, vế in case nêu chuyện có thể xảy ra. Vế in case dùng thì hiện tại đơn dù chuyện đó ở tương lai, giống vế if trong câu điều kiện loại 1: Take an umbrella in case it rains.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + in case + S + V (hiện tại đơn) · In case + S + V, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J63TTNE2VW7N2DQJ9Y46": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J63TTNE2VW7N2DQJ9Y47": [
+            {
+              "start": 24,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J63TTNE2VW7N2DQJ9Y48": [
+            {
+              "start": 17,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J643S4XCWPR1ZC8QGE21",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J643S4XCWPR1ZC8QGE21-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J643S4XCWPR1ZC8QGE22",
+          "blankStart": 23,
+          "blankEnd": 37,
+          "options": [
+            "cinema case in",
+            "in cinema case",
+            "cinema in case",
+            "case cinema in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«case» đứng sau «in» theo trật tự «cinema in case».",
+            "Đặt «cinema» trước «in» trong cụm «cinema in case».",
+            "Trong câu này dùng «cinema in case». Khi kể lại một việc đã làm để phòng, mệnh đề chính ở quá khứ đơn. Nếu chuyện cần phòng cũng thuộc về lúc đó, vế in case cũng chuyển sang quá khứ đơn. Ví dụ: I took my charger to the conference in case my laptop ran out of battery.",
+            "«case» ở cuối cụm «cinema in case», sau «in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J643S4XCWPR1ZC8QGE21-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J643S4XCWPR1ZC8QGE23",
+          "blankStart": 18,
+          "blankEnd": 34,
+          "options": [
+            "in handouts case",
+            "case handouts in",
+            "handouts case in",
+            "handouts in case"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «handouts» trước «in» trong cụm «handouts in case».",
+            "«case» ở cuối cụm «handouts in case», sau «in».",
+            "«case» đứng sau «in» theo trật tự «handouts in case».",
+            "Trong câu này dùng «handouts in case». Khi kể lại một việc đã làm để phòng, mệnh đề chính ở quá khứ đơn. Nếu chuyện cần phòng cũng thuộc về lúc đó, vế in case cũng chuyển sang quá khứ đơn. Ví dụ: I took my charger to the conference in case my laptop ran out of battery."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J643S4XCWPR1ZC8QGE21-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J643S4XCWPR1ZC8QGE24",
+          "tokens": [
+            "Last",
+            "night",
+            "I",
+            "left",
+            "the",
+            "porch",
+            "light",
+            "in",
+            "on",
+            "case",
+            "my",
+            "son",
+            "came",
+            "home",
+            "late."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "on case in",
+            "case on in",
+            "on in case"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «on» trước «in» trong cụm «on in case». Khi kể lại một việc đã làm để phòng, mệnh đề chính ở quá khứ đơn. Nếu chuyện cần phòng cũng thuộc về lúc đó, vế in case cũng chuyển sang quá khứ đơn. Ví dụ: I took my charger to the conference in case my laptop ran out of battery."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V2 + in case + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J643S4XCWPR1ZC8QGE22",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 37,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại một việc đã làm để phòng, mệnh đề chính ở quá khứ đơn. Nếu chuyện cần phòng cũng thuộc về lúc đó, vế in case cũng chuyển sang quá khứ đơn. Ví dụ: I took my charger to the conference in case my laptop ran out of battery.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V2 + in case + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J643S4XCWPR1ZC8QGE22": [
+            {
+              "start": 23,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J643S4XCWPR1ZC8QGE23": [
+            {
+              "start": 18,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J643S4XCWPR1ZC8QGE24": [
+            {
+              "start": 34,
+              "end": 44,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J64QTYFBD2Q099KHRHDH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J64QTYFBD2Q099KHRHDH-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J64QTYFBD2Q099KHRHDJ",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "case cloud in",
+            "cloud in case",
+            "cloud case in",
+            "in cloud case"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«case» ở cuối cụm «cloud in case», sau «in».",
+            "Trong câu này dùng «cloud in case». Vế in case luôn nêu chính chuyện có thể xảy ra mà bạn muốn phòng, thường là chuyện không mong muốn như quên, lạc, hỏng, trễ. Ví dụ: Make a list in case you forget something nghĩa là lập danh sách phòng khi bạn quên. Nếu muốn nói mục đích, tức là để không quên, thì dùng so that đã học: so that you won't forget anything.",
+            "«case» đứng sau «in» theo trật tự «cloud in case».",
+            "Đặt «cloud» trước «in» trong cụm «cloud in case»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J64QTYFBD2Q099KHRHDH-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J64QTYFBD2Q099KHRHDK",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "that cloud so",
+            "cloud so that",
+            "cloud that so",
+            "so cloud that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«that» ở cuối cụm «cloud so that», sau «so».",
+            "Trong câu này dùng «cloud so that». Vế in case luôn nêu chính chuyện có thể xảy ra mà bạn muốn phòng, thường là chuyện không mong muốn như quên, lạc, hỏng, trễ. Ví dụ: Make a list in case you forget something nghĩa là lập danh sách phòng khi bạn quên. Nếu muốn nói mục đích, tức là để không quên, thì dùng so that đã học: so that you won't forget anything.",
+            "«that» đứng sau «so» theo trật tự «cloud so that».",
+            "Đặt «cloud» trước «so» trong cụm «cloud so that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J64QTYFBD2Q099KHRHDH-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J64QTYFBD2Q099KHRHDM",
+          "tokens": [
+            "Put",
+            "a",
+            "name",
+            "tag",
+            "on",
+            "your",
+            "in",
+            "suitcase",
+            "case",
+            "it",
+            "gets",
+            "lost."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "suitcase case in",
+            "case suitcase in",
+            "suitcase in case"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «suitcase» trước «in» trong cụm «suitcase in case». Vế in case luôn nêu chính chuyện có thể xảy ra mà bạn muốn phòng, thường là chuyện không mong muốn như quên, lạc, hỏng, trễ. Ví dụ: Make a list in case you forget something nghĩa là lập danh sách phòng khi bạn quên. Nếu muốn nói mục đích, tức là để không quên, thì dùng so that đã học: so that you won't forget anything."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "in case + S + V (điều có thể xảy ra) ↔ so that + S + won't / can + V (mục đích)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J64QTYFBD2Q099KHRHDJ",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Vế in case luôn nêu chính chuyện có thể xảy ra mà bạn muốn phòng, thường là chuyện không mong muốn như quên, lạc, hỏng, trễ. Ví dụ: Make a list in case you forget something nghĩa là lập danh sách phòng khi bạn quên. Nếu muốn nói mục đích, tức là để không quên, thì dùng so that đã học: so that you won't forget anything.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc in case + S + V (điều có thể xảy ra) ↔ so that + S + won't / can + V (mục đích)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J64QTYFBD2Q099KHRHDJ": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J64QTYFBD2Q099KHRHDK": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J64QTYFBD2Q099KHRHDM": [
+            {
+              "start": 23,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J655QC5XBX6HGYC36N35",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J655QC5XBX6HGYC36N35-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J655QC5XBX6HGYC36N36",
+          "blankStart": 19,
+          "blankEnd": 31,
+          "options": [
+            "case room in",
+            "room case in",
+            "in room case",
+            "room in case"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«case» ở cuối cụm «room in case», sau «in».",
+            "«case» đứng sau «in» theo trật tự «room in case».",
+            "Đặt «room» trước «in» trong cụm «room in case».",
+            "Trong câu này dùng «room in case». In case và if đều đi với một chuyện có thể xảy ra, nhưng khác nhau ở lúc làm việc ở vế chính. Với in case, bạn làm trước, dù chuyện kia có xảy ra hay không: I'll take some cash in case the shop doesn't accept cards. Với if, bạn đợi chuyện kia xảy ra rồi mới làm: I'll pay in cash if the shop doesn't accept cards."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J655QC5XBX6HGYC36N35-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J655QC5XBX6HGYC36N38",
+          "blankStart": 10,
+          "blankEnd": 26,
+          "options": [
+            "case swimsuit in",
+            "in swimsuit case",
+            "swimsuit in case",
+            "swimsuit case in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«case» ở cuối cụm «swimsuit in case», sau «in».",
+            "Đặt «swimsuit» trước «in» trong cụm «swimsuit in case».",
+            "Trong câu này dùng «swimsuit in case». In case và if đều đi với một chuyện có thể xảy ra, nhưng khác nhau ở lúc làm việc ở vế chính. Với in case, bạn làm trước, dù chuyện kia có xảy ra hay không: I'll take some cash in case the shop doesn't accept cards. Với if, bạn đợi chuyện kia xảy ra rồi mới làm: I'll pay in cash if the shop doesn't accept cards.",
+            "«case» đứng sau «in» theo trật tự «swimsuit in case»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J655QC5XBX6HGYC36N35-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J657AEFEY55YQ88TSHX7",
+          "tokens": [
+            "I'll",
+            "stay",
+            "in",
+            "the",
+            "office",
+            "at",
+            "in",
+            "lunchtime",
+            "case",
+            "the",
+            "parcel",
+            "arrives."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "lunchtime in case",
+            "case lunchtime in",
+            "lunchtime case in"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «lunchtime» trước «in» trong cụm «lunchtime in case». In case và if đều đi với một chuyện có thể xảy ra, nhưng khác nhau ở lúc làm việc ở vế chính. Với in case, bạn làm trước, dù chuyện kia có xảy ra hay không: I'll take some cash in case the shop doesn't accept cards. Với if, bạn đợi chuyện kia xảy ra rồi mới làm: I'll pay in cash if the shop doesn't accept cards."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + in case + S + V (làm trước) ↔ S + V + if + S + V (đợi rồi mới làm)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J655QC5XBX6HGYC36N36",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "In case và if đều đi với một chuyện có thể xảy ra, nhưng khác nhau ở lúc làm việc ở vế chính. Với in case, bạn làm trước, dù chuyện kia có xảy ra hay không: I'll take some cash in case the shop doesn't accept cards. Với if, bạn đợi chuyện kia xảy ra rồi mới làm: I'll pay in cash if the shop doesn't accept cards.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + in case + S + V (làm trước) ↔ S + V + if + S + V (đợi rồi mới làm)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J655QC5XBX6HGYC36N36": [
+            {
+              "start": 19,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J655QC5XBX6HGYC36N38": [
+            {
+              "start": 10,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J657AEFEY55YQ88TSHX7": [
+            {
+              "start": 27,
+              "end": 44,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J63TTNE2VW7N2DQJ9Y45",
+        "sourceKey": "mixed-01M9M3J63TTNE2VW7N2DQJ9Y45-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J63TTNE2VW7N2DQJ9Y45",
+        "sourceKey": "mixed-01M9M3J63TTNE2VW7N2DQJ9Y45-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J643S4XCWPR1ZC8QGE21",
+        "sourceKey": "mixed-01M9M3J643S4XCWPR1ZC8QGE21-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J643S4XCWPR1ZC8QGE21",
+        "sourceKey": "mixed-01M9M3J643S4XCWPR1ZC8QGE21-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J64QTYFBD2Q099KHRHDH",
+        "sourceKey": "mixed-01M9M3J64QTYFBD2Q099KHRHDH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J64QTYFBD2Q099KHRHDH",
+        "sourceKey": "mixed-01M9M3J64QTYFBD2Q099KHRHDH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J655QC5XBX6HGYC36N35",
+        "sourceKey": "mixed-01M9M3J655QC5XBX6HGYC36N35-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J655QC5XBX6HGYC36N35",
+        "sourceKey": "mixed-01M9M3J655QC5XBX6HGYC36N35-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

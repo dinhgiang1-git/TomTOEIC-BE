@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-linking-words-however-therefore",
+  "lessonId": "01M9M3J67Y0G84F87NF3T8J9RG",
+  "sourceSha256": "c31056eff0b524e78b6ab61a10704ea2fe8bfa21570a7a493e56548cdd387e9f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J67Y0G84F87NF3T8J9RH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J67Y0G84F87NF3T8J9RH-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J685C96SNRCNSM7B90V4",
+          "blankStart": 10,
+          "blankEnd": 22,
+          "options": [
+            "the you when",
+            "you when the",
+            "when you the",
+            "you the when"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «you when the», sau «when».",
+            "Trong câu này dùng «you when the». Mệnh đề chính là một cụm có chủ ngữ và động từ, đứng một mình thành câu được, như the bus was late. Khi viết, hai mệnh đề chính không được nối với nhau chỉ bằng một dấu phẩy. Bạn hãy tách thành hai câu bằng dấu chấm, thêm and, but, so sau dấu phẩy, hoặc mở đầu một vế bằng because, although, when: The bus was late, so I took a taxi.",
+            "Đặt «you» trước «when» trong cụm «you when the».",
+            "«the» đứng sau «when» theo trật tự «you when the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J67Y0G84F87NF3T8J9RH-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J685C96SNRCNSM7B90V8",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "when report I",
+            "I report when",
+            "report when I",
+            "report I when"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «report» trước «when» trong cụm «report when I».",
+            "«I» ở cuối cụm «report when I», sau «when».",
+            "Trong câu này dùng «report when I». Mệnh đề chính là một cụm có chủ ngữ và động từ, đứng một mình thành câu được, như the bus was late. Khi viết, hai mệnh đề chính không được nối với nhau chỉ bằng một dấu phẩy. Bạn hãy tách thành hai câu bằng dấu chấm, thêm and, but, so sau dấu phẩy, hoặc mở đầu một vế bằng because, although, when: The bus was late, so I took a taxi.",
+            "«I» đứng sau «when» theo trật tự «report when I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J67Y0G84F87NF3T8J9RH-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J685C96SNRCNSM7B90VD",
+          "tokens": [
+            "We",
+            "stayed",
+            "because",
+            "in",
+            "it",
+            "was",
+            "raining",
+            "heavily."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "it in because",
+            "in because it",
+            "in it because"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «because» trong cụm «in because it». Mệnh đề chính là một cụm có chủ ngữ và động từ, đứng một mình thành câu được, như the bus was late. Khi viết, hai mệnh đề chính không được nối với nhau chỉ bằng một dấu phẩy. Bạn hãy tách thành hai câu bằng dấu chấm, thêm and, but, so sau dấu phẩy, hoặc mở đầu một vế bằng because, although, when: The bus was late, so I took a taxi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V. S + V · S + V, and/but/so + S + V · Because/When/Although + S + V, S + V (sai: S + V, S + V)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J67Y0G84F87NF3T8J9RJ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mệnh đề chính là một cụm có chủ ngữ và động từ, đứng một mình thành câu được, như the bus was late. Khi viết, hai mệnh đề chính không được nối với nhau chỉ bằng một dấu phẩy. Bạn hãy tách thành hai câu bằng dấu chấm, thêm and, but, so sau dấu phẩy, hoặc mở đầu một vế bằng because, although, when: The bus was late, so I took a taxi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V. S + V · S + V, and/but/so + S + V · Because/When/Although + S + V, S + V (sai: S + V, S + V)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J685C96SNRCNSM7B90V4": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J68FAC77DVBCSBJ5JJRZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J68FAC77DVBCSBJ5JJRZ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J68FAC77DVBCSBJ5JJS0",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "out printer is",
+            "printer out is",
+            "is printer out",
+            "printer is out"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«out» ở cuối cụm «printer is out», sau «is».",
+            "«out» đứng sau «is» theo trật tự «printer is out».",
+            "Đặt «printer» trước «is» trong cụm «printer is out».",
+            "Trong câu này dùng «printer is out». Khi hai mệnh đề chính gắn chặt với nhau và bạn muốn giữ chúng trong một câu, hãy đặt dấu chấm phẩy (;) giữa chúng thay cho dấu phẩy. Sau dấu chấm phẩy, vế sau viết chữ thường vì vẫn nằm trong cùng một câu: The office is closed today; everyone is working from home."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J68FAC77DVBCSBJ5JJRZ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J68FAC77DVBCSBJ5JJS1",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "is manager very",
+            "manager is very",
+            "very manager is",
+            "manager very is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «manager» trước «is» trong cụm «manager is very».",
+            "Trong câu này dùng «manager is very». Khi hai mệnh đề chính gắn chặt với nhau và bạn muốn giữ chúng trong một câu, hãy đặt dấu chấm phẩy (;) giữa chúng thay cho dấu phẩy. Sau dấu chấm phẩy, vế sau viết chữ thường vì vẫn nằm trong cùng một câu: The office is closed today; everyone is working from home.",
+            "«very» ở cuối cụm «manager is very», sau «is».",
+            "«very» đứng sau «is» theo trật tự «manager is very»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J68FAC77DVBCSBJ5JJRZ-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J68FAC77DVBCSBJ5JJS2",
+          "tokens": [
+            "The",
+            "parcel",
+            "didn't",
+            "arrive;",
+            "phoned",
+            "I",
+            "the",
+            "delivery",
+            "company."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "I the phoned",
+            "the I phoned",
+            "I phoned the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «I» trước «phoned» trong cụm «I phoned the». Khi hai mệnh đề chính gắn chặt với nhau và bạn muốn giữ chúng trong một câu, hãy đặt dấu chấm phẩy (;) giữa chúng thay cho dấu phẩy. Sau dấu chấm phẩy, vế sau viết chữ thường vì vẫn nằm trong cùng một câu: The office is closed today; everyone is working from home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V; S + V (vế sau ; viết chữ thường)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J68FAC77DVBCSBJ5JJS0",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi hai mệnh đề chính gắn chặt với nhau và bạn muốn giữ chúng trong một câu, hãy đặt dấu chấm phẩy (;) giữa chúng thay cho dấu phẩy. Sau dấu chấm phẩy, vế sau viết chữ thường vì vẫn nằm trong cùng một câu: The office is closed today; everyone is working from home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V; S + V (vế sau ; viết chữ thường)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J68FAC77DVBCSBJ5JJS0": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J68FAC77DVBCSBJ5JJS1": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J68FAC77DVBCSBJ5JJS2": [
+            {
+              "start": 26,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J68RD0ZT49SD5SG6NM34",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J68RD0ZT49SD5SG6NM34-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J68YDZJJR8PN42HCR567",
+          "blankStart": 28,
+          "blankEnd": 37,
+          "options": [
+            "it but is",
+            "but it is",
+            "but is it",
+            "is but it"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «but» trước «it» trong cụm «but it is».",
+            "Trong câu này dùng «but it is». However nghĩa là tuy nhiên, gần nghĩa với but nhưng trang trọng hơn, hay dùng trong email và báo cáo. However là trạng từ nối, tức là từ cho biết ý sau liên quan thế nào với ý trước, chứ không nối được hai mệnh đề như but. Vì vậy trước however phải là dấu chấm hoặc chấm phẩy, sau nó có dấu phẩy: The price is high. However, the quality is excellent.",
+            "«is» đứng sau «it» theo trật tự «but it is».",
+            "«is» ở cuối cụm «but it is», sau «it»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J68RD0ZT49SD5SG6NM34-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J693SQ2DT632795RY9AF",
+          "blankStart": 18,
+          "blankEnd": 30,
+          "options": [
+            "still but it",
+            "it but still",
+            "but it still",
+            "but still it"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«still» ở cuối cụm «but it still», sau «it».",
+            "Đặt «but» trước «it» trong cụm «but it still».",
+            "Trong câu này dùng «but it still». However nghĩa là tuy nhiên, gần nghĩa với but nhưng trang trọng hơn, hay dùng trong email và báo cáo. However là trạng từ nối, tức là từ cho biết ý sau liên quan thế nào với ý trước, chứ không nối được hai mệnh đề như but. Vì vậy trước however phải là dấu chấm hoặc chấm phẩy, sau nó có dấu phẩy: The price is high. However, the quality is excellent.",
+            "«still» đứng sau «it» theo trật tự «but it still»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J68RD0ZT49SD5SG6NM34-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J697YDVKD38CD53YS85T",
+          "tokens": [
+            "He's",
+            "good",
+            "at",
+            "English,",
+            "he",
+            "but",
+            "doesn't",
+            "like",
+            "speaking",
+            "in",
+            "public."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "but he doesn't",
+            "but doesn't he",
+            "doesn't but he"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «but» trước «he» trong cụm «but he doesn't». However nghĩa là tuy nhiên, gần nghĩa với but nhưng trang trọng hơn, hay dùng trong email và báo cáo. However là trạng từ nối, tức là từ cho biết ý sau liên quan thế nào với ý trước, chứ không nối được hai mệnh đề như but. Vì vậy trước however phải là dấu chấm hoặc chấm phẩy, sau nó có dấu phẩy: The price is high. However, the quality is excellent."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V. However, S + V · S + V; however, S + V ↔ S + V, but S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J68RD0ZT49SD5SG6NM35",
+        "anchorSpans": [],
+        "bulletRules": [
+          "However nghĩa là tuy nhiên, gần nghĩa với but nhưng trang trọng hơn, hay dùng trong email và báo cáo. However là trạng từ nối, tức là từ cho biết ý sau liên quan thế nào với ý trước, chứ không nối được hai mệnh đề như but. Vì vậy trước however phải là dấu chấm hoặc chấm phẩy, sau nó có dấu phẩy: The price is high. However, the quality is excellent.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V. However, S + V · S + V; however, S + V ↔ S + V, but S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J68YDZJJR8PN42HCR567": [
+            {
+              "start": 28,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J69AHA0C1V6TJS6M3Q44",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J69AHA0C1V6TJS6M3Q44-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J69CJK80K7P147ZTYTYP",
+          "blankStart": 34,
+          "blankEnd": 51,
+          "options": [
+            "and therefore she",
+            "she and therefore",
+            "and she therefore",
+            "therefore and she"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «and therefore she». Therefore (vì vậy), as a result (kết quả là) và consequently (do đó) cho biết vế sau là kết quả của vế trước, giống so nhưng trang trọng hơn. Chúng cũng là trạng từ nối như however, nên trước chúng cần dấu chấm hoặc chấm phẩy, sau chúng thường có dấu phẩy: The flight was full. Therefore, we booked the next one.",
+            "«she» ở cuối cụm «and therefore she», sau «therefore».",
+            "«she» đứng sau «therefore» theo trật tự «and therefore she».",
+            "Đặt «and» trước «therefore» trong cụm «and therefore she»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J69AHA0C1V6TJS6M3Q44-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J69F88WYTWY337HKZCY2",
+          "blankStart": 29,
+          "blankEnd": 45,
+          "options": [
+            "it and therefore",
+            "and it therefore",
+            "therefore and it",
+            "and therefore it"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«it» ở cuối cụm «and therefore it», sau «therefore».",
+            "«it» đứng sau «therefore» theo trật tự «and therefore it».",
+            "Đặt «and» trước «therefore» trong cụm «and therefore it».",
+            "Trong câu này dùng «and therefore it». Therefore (vì vậy), as a result (kết quả là) và consequently (do đó) cho biết vế sau là kết quả của vế trước, giống so nhưng trang trọng hơn. Chúng cũng là trạng từ nối như however, nên trước chúng cần dấu chấm hoặc chấm phẩy, sau chúng thường có dấu phẩy: The flight was full. Therefore, we booked the next one."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J69AHA0C1V6TJS6M3Q44-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J69JRWA7EGCX42GRQFDP",
+          "tokens": [
+            "Emma",
+            "has",
+            "lived",
+            "in",
+            "Hanoi",
+            "for",
+            "ten",
+            "years,",
+            "as",
+            "and",
+            "a",
+            "result",
+            "she",
+            "speaks",
+            "Vietnamese",
+            "well."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "and a as",
+            "a and as",
+            "and as a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «and» trước «as» trong cụm «and as a». Therefore (vì vậy), as a result (kết quả là) và consequently (do đó) cho biết vế sau là kết quả của vế trước, giống so nhưng trang trọng hơn. Chúng cũng là trạng từ nối như however, nên trước chúng cần dấu chấm hoặc chấm phẩy, sau chúng thường có dấu phẩy: The flight was full. Therefore, we booked the next one."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V. Therefore, S + V · S + V; as a result, S + V · S + V, and therefore S + V ↔ S + V, so S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J69AHA0C1V6TJS6M3Q45",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Therefore (vì vậy), as a result (kết quả là) và consequently (do đó) cho biết vế sau là kết quả của vế trước, giống so nhưng trang trọng hơn. Chúng cũng là trạng từ nối như however, nên trước chúng cần dấu chấm hoặc chấm phẩy, sau chúng thường có dấu phẩy: The flight was full. Therefore, we booked the next one.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V. Therefore, S + V · S + V; as a result, S + V · S + V, and therefore S + V ↔ S + V, so S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J69CJK80K7P147ZTYTYP": [
+            {
+              "start": 34,
+              "end": 51,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J69QBJFXG5HEY40D1CYP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J69QBJFXG5HEY40D1CYP-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J69QBJFXG5HEY40D1CYZ",
+          "blankStart": 7,
+          "blankEnd": 25,
+          "options": [
+            "worked customer in",
+            "customer worked in",
+            "in worked customer",
+            "worked in customer"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«customer» đứng sau «in» theo trật tự «worked in customer».",
+            "«customer» ở cuối cụm «worked in customer», sau «in».",
+            "Đặt «worked» trước «in» trong cụm «worked in customer».",
+            "Trong câu này dùng «worked in customer». Moreover, in addition và furthermore đều nghĩa là hơn nữa, ngoài ra. Dùng chúng khi vế sau thêm một ý cùng chiều với vế trước, thường để đưa thêm lý do hay ưu điểm. Dấu câu giống however: dấu chấm hoặc chấm phẩy ở trước, dấu phẩy ở sau: The flat is cheap. In addition, it has a big balcony."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J69QBJFXG5HEY40D1CYP-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J6A131QNYA7QJ7ZPZM77",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "food in this",
+            "food this in",
+            "in food this",
+            "this food in"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «food in this». Moreover, in addition và furthermore đều nghĩa là hơn nữa, ngoài ra. Dùng chúng khi vế sau thêm một ý cùng chiều với vế trước, thường để đưa thêm lý do hay ưu điểm. Dấu câu giống however: dấu chấm hoặc chấm phẩy ở trước, dấu phẩy ở sau: The flat is cheap. In addition, it has a big balcony.",
+            "«this» đứng sau «in» theo trật tự «food in this».",
+            "Đặt «food» trước «in» trong cụm «food in this».",
+            "«this» ở cuối cụm «food in this», sau «in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J69QBJFXG5HEY40D1CYP-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J6A131QNYA7QJ7ZPZM7A",
+          "tokens": [
+            "You",
+            "should",
+            "study",
+            "English",
+            "every",
+            "day.",
+            "In",
+            "addition,",
+            "films",
+            "watch",
+            "in",
+            "English."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "watch films in",
+            "in watch films",
+            "watch in films"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «watch» trước «films» trong cụm «watch films in». Moreover, in addition và furthermore đều nghĩa là hơn nữa, ngoài ra. Dùng chúng khi vế sau thêm một ý cùng chiều với vế trước, thường để đưa thêm lý do hay ưu điểm. Dấu câu giống however: dấu chấm hoặc chấm phẩy ở trước, dấu phẩy ở sau: The flat is cheap. In addition, it has a big balcony."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V. Moreover / In addition / Furthermore, S + V · S + V; moreover, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J69QBJFXG5HEY40D1CYQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Moreover, in addition và furthermore đều nghĩa là hơn nữa, ngoài ra. Dùng chúng khi vế sau thêm một ý cùng chiều với vế trước, thường để đưa thêm lý do hay ưu điểm. Dấu câu giống however: dấu chấm hoặc chấm phẩy ở trước, dấu phẩy ở sau: The flat is cheap. In addition, it has a big balcony.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V. Moreover / In addition / Furthermore, S + V · S + V; moreover, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J6A131QNYA7QJ7ZPZM7F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6A131QNYA7QJ7ZPZM7F-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6A131QNYA7QJ7ZPZM7H",
+          "blankStart": 30,
+          "blankEnd": 42,
+          "options": [
+            "the On other",
+            "On the other",
+            "On other the",
+            "other On the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «On» trước «the» trong cụm «On the other».",
+            "Trong câu này dùng «On the other». Ngoài however, có ba trạng từ nối đối lập với sắc thái riêng. Nevertheless (dù vậy) nói một việc vẫn xảy ra bất chấp điều vừa nói. On the other hand (mặt khác) nêu mặt kia của cùng một chuyện, như cái lợi và cái hại. In contrast (ngược lại) nhấn mạnh sự khác nhau rõ giữa hai người, hai nơi hay hai thời điểm: Hanoi is cold in winter. In contrast, Ho Chi Minh City is warm all year.",
+            "«other» đứng sau «the» theo trật tự «On the other».",
+            "«other» ở cuối cụm «On the other», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6A131QNYA7QJ7ZPZM7F-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6A131QNYA7QJ7ZPZM7M",
+          "blankStart": 34,
+          "blankEnd": 46,
+          "options": [
+            "other On the",
+            "On other the",
+            "On the other",
+            "the On other"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«other» ở cuối cụm «On the other», sau «the».",
+            "«other» đứng sau «the» theo trật tự «On the other».",
+            "Trong câu này dùng «On the other». Ngoài however, có ba trạng từ nối đối lập với sắc thái riêng. Nevertheless (dù vậy) nói một việc vẫn xảy ra bất chấp điều vừa nói. On the other hand (mặt khác) nêu mặt kia của cùng một chuyện, như cái lợi và cái hại. In contrast (ngược lại) nhấn mạnh sự khác nhau rõ giữa hai người, hai nơi hay hai thời điểm: Hanoi is cold in winter. In contrast, Ho Chi Minh City is warm all year.",
+            "Đặt «On» trước «the» trong cụm «On the other»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6A131QNYA7QJ7ZPZM7F-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6A131QNYA7QJ7ZPZM7Q",
+          "tokens": [
+            "A",
+            "city",
+            "centre",
+            "hotel",
+            "is",
+            "convenient.",
+            "the",
+            "On",
+            "other",
+            "hand,",
+            "it",
+            "is",
+            "usually",
+            "noisy."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "On the other",
+            "On other the",
+            "other On the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «On» trước «the» trong cụm «On the other». Ngoài however, có ba trạng từ nối đối lập với sắc thái riêng. Nevertheless (dù vậy) nói một việc vẫn xảy ra bất chấp điều vừa nói. On the other hand (mặt khác) nêu mặt kia của cùng một chuyện, như cái lợi và cái hại. In contrast (ngược lại) nhấn mạnh sự khác nhau rõ giữa hai người, hai nơi hay hai thời điểm: Hanoi is cold in winter. In contrast, Ho Chi Minh City is warm all year."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V. Nevertheless, S + V · S + V. On the other hand, S + V · S + V; in contrast, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6A131QNYA7QJ7ZPZM7G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ngoài however, có ba trạng từ nối đối lập với sắc thái riêng. Nevertheless (dù vậy) nói một việc vẫn xảy ra bất chấp điều vừa nói. On the other hand (mặt khác) nêu mặt kia của cùng một chuyện, như cái lợi và cái hại. In contrast (ngược lại) nhấn mạnh sự khác nhau rõ giữa hai người, hai nơi hay hai thời điểm: Hanoi is cold in winter. In contrast, Ho Chi Minh City is warm all year.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V. Nevertheless, S + V · S + V. On the other hand, S + V · S + V; in contrast, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6A131QNYA7QJ7ZPZM7H": [
+            {
+              "start": 30,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6A131QNYA7QJ7ZPZM7M": [
+            {
+              "start": 34,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J67Y0G84F87NF3T8J9RH",
+        "sourceKey": "mixed-01M9M3J67Y0G84F87NF3T8J9RH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J67Y0G84F87NF3T8J9RH",
+        "sourceKey": "mixed-01M9M3J67Y0G84F87NF3T8J9RH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J68FAC77DVBCSBJ5JJRZ",
+        "sourceKey": "mixed-01M9M3J68FAC77DVBCSBJ5JJRZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J68FAC77DVBCSBJ5JJRZ",
+        "sourceKey": "mixed-01M9M3J68FAC77DVBCSBJ5JJRZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J68RD0ZT49SD5SG6NM34",
+        "sourceKey": "mixed-01M9M3J68RD0ZT49SD5SG6NM34-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J68RD0ZT49SD5SG6NM34",
+        "sourceKey": "mixed-01M9M3J68RD0ZT49SD5SG6NM34-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J69AHA0C1V6TJS6M3Q44",
+        "sourceKey": "mixed-01M9M3J69AHA0C1V6TJS6M3Q44-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J69AHA0C1V6TJS6M3Q44",
+        "sourceKey": "mixed-01M9M3J69AHA0C1V6TJS6M3Q44-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J69QBJFXG5HEY40D1CYP",
+        "sourceKey": "mixed-01M9M3J69QBJFXG5HEY40D1CYP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J69QBJFXG5HEY40D1CYP",
+        "sourceKey": "mixed-01M9M3J69QBJFXG5HEY40D1CYP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6A131QNYA7QJ7ZPZM7F",
+        "sourceKey": "mixed-01M9M3J6A131QNYA7QJ7ZPZM7F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6A131QNYA7QJ7ZPZM7F",
+        "sourceKey": "mixed-01M9M3J6A131QNYA7QJ7ZPZM7F-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

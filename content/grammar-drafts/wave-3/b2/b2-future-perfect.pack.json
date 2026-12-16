@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-future-perfect",
+  "lessonId": "01M9N7YF4FVDHXGDVREE90HHAN",
+  "sourceSha256": "493c5668e6b700d659e3ab4b69231c8ac5f13a90c2c04f557feb32369a3b5a40",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YF4FVDHXGDVREE90HHAP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF4FVDHXGDVREE90HHAP-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF4GVFRKS744RKFV2297",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "builders have will",
+            "builders will have",
+            "have builders will",
+            "will builders have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «will» theo trật tự «builders will have».",
+            "Trong câu này dùng «builders will have». Dùng khi bạn đứng ở một mốc trong tương lai rồi nhìn lại và nói lúc đó việc đã xong rồi. Công thức gồm will, have và quá khứ phân từ (V3) của động từ chính: I'll have sent the report by noon. Tiếng Việt thường dịch là sẽ … xong trước …, hoặc đến lúc đó … đã … rồi.",
+            "«have» ở cuối cụm «builders will have», sau «will».",
+            "Đặt «builders» trước «will» trong cụm «builders will have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF4FVDHXGDVREE90HHAP-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF4HP6FWGVNZM3GCZ27C",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "moved will have",
+            "will moved have",
+            "will have moved",
+            "have will moved"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«moved» ở cuối cụm «will have moved», sau «have».",
+            "«moved» đứng sau «have» theo trật tự «will have moved».",
+            "Trong câu này dùng «will have moved». Dùng khi bạn đứng ở một mốc trong tương lai rồi nhìn lại và nói lúc đó việc đã xong rồi. Công thức gồm will, have và quá khứ phân từ (V3) của động từ chính: I'll have sent the report by noon. Tiếng Việt thường dịch là sẽ … xong trước …, hoặc đến lúc đó … đã … rồi.",
+            "Đặt «will» trước «have» trong cụm «will have moved»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF4FVDHXGDVREE90HHAP-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF4HP6FWGVNZM3GCZ27D",
+          "tokens": [
+            "Our",
+            "flight",
+            "lands",
+            "at",
+            "nine,",
+            "by",
+            "so",
+            "then",
+            "the",
+            "meeting",
+            "will",
+            "have",
+            "started."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "so then by",
+            "so by then",
+            "then so by"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «so» trước «by» trong cụm «so by then». Dùng khi bạn đứng ở một mốc trong tương lai rồi nhìn lại và nói lúc đó việc đã xong rồi. Công thức gồm will, have và quá khứ phân từ (V3) của động từ chính: I'll have sent the report by noon. Tiếng Việt thường dịch là sẽ … xong trước …, hoặc đến lúc đó … đã … rồi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will have + V3 + by + mốc · by then",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF4GVFRKS744RKFV2296",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi bạn đứng ở một mốc trong tương lai rồi nhìn lại và nói lúc đó việc đã xong rồi. Công thức gồm will, have và quá khứ phân từ (V3) của động từ chính: I'll have sent the report by noon. Tiếng Việt thường dịch là sẽ … xong trước …, hoặc đến lúc đó … đã … rồi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will have + V3 + by + mốc · by then."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF4GVFRKS744RKFV2297": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF4HP6FWGVNZM3GCZ27C": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF4HP6FWGVNZM3GCZ27D": [
+            {
+              "start": 26,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF4YTC1YDXTPFVNMY1KM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF4YTC1YDXTPFVNMY1KM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF50CWJN8W58BMGN4ZP1",
+          "blankStart": 15,
+          "blankEnd": 28,
+          "options": [
+            "you will have",
+            "have will you",
+            "will you have",
+            "will have you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «will» trước «you» trong cụm «will you have».",
+            "«have» ở cuối cụm «will you have», sau «you».",
+            "Trong câu này dùng «will you have». Phủ định thêm not sau will, thường viết gọn là won't have + V3, nghĩa là đến mốc đó việc vẫn chưa xong: I won't have finished the slides by the meeting. Câu hỏi chỉ đưa will lên trước chủ ngữ, have vẫn đứng sau chủ ngữ: Will you have checked the invoices by three? Tiếng Việt hay dịch là đến … đã … chưa?",
+            "«have» đứng sau «you» theo trật tự «will you have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF4YTC1YDXTPFVNMY1KM-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF547RNN1A4RWCW22E55",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "will you have",
+            "you will have",
+            "have will you",
+            "will have you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will you have». Phủ định thêm not sau will, thường viết gọn là won't have + V3, nghĩa là đến mốc đó việc vẫn chưa xong: I won't have finished the slides by the meeting. Câu hỏi chỉ đưa will lên trước chủ ngữ, have vẫn đứng sau chủ ngữ: Will you have checked the invoices by three? Tiếng Việt hay dịch là đến … đã … chưa?",
+            "Đặt «will» trước «you» trong cụm «will you have».",
+            "«have» ở cuối cụm «will you have», sau «you».",
+            "«have» đứng sau «you» theo trật tự «will you have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF4YTC1YDXTPFVNMY1KM-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF5938TA9XT0A2M7TX4G",
+          "tokens": [
+            "How",
+            "much",
+            "money",
+            "you",
+            "will",
+            "have",
+            "spent",
+            "by",
+            "the",
+            "end",
+            "of",
+            "the",
+            "trip?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "will have you",
+            "will you have",
+            "have will you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «will» trước «you» trong cụm «will you have». Phủ định thêm not sau will, thường viết gọn là won't have + V3, nghĩa là đến mốc đó việc vẫn chưa xong: I won't have finished the slides by the meeting. Câu hỏi chỉ đưa will lên trước chủ ngữ, have vẫn đứng sau chủ ngữ: Will you have checked the invoices by three? Tiếng Việt hay dịch là đến … đã … chưa?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + won't have + V3 · Will + S + have + V3 (…)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF4YTC1YDXTPFVNMY1KN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Phủ định thêm not sau will, thường viết gọn là won't have + V3, nghĩa là đến mốc đó việc vẫn chưa xong: I won't have finished the slides by the meeting. Câu hỏi chỉ đưa will lên trước chủ ngữ, have vẫn đứng sau chủ ngữ: Will you have checked the invoices by three? Tiếng Việt hay dịch là đến … đã … chưa?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + won't have + V3 · Will + S + have + V3 (…)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF50CWJN8W58BMGN4ZP1": [
+            {
+              "start": 15,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF5B9EWDQ0ZN01GXHA8J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF5B9EWDQ0ZN01GXHA8J-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF5C0FT9XFMCJA2DKQR8",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "have I will",
+            "I have will",
+            "will I have",
+            "I will have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» ở cuối cụm «I will have», sau «will».",
+            "«have» đứng sau «will» theo trật tự «I will have».",
+            "Đặt «I» trước «will» trong cụm «I will have».",
+            "Trong câu này dùng «I will have». Thì này còn dùng để nói đến một mốc trong tương lai thì một việc đã kéo dài được bao lâu, với for và một khoảng thời gian. Việc đó có thể vẫn tiếp tục sau mốc, giống hiện tại hoàn thành I've worked here for two years nhưng dời mốc sang tương lai: Next month, I will have worked here for five years. Tiếng Việt hay nói là đến … là … được … năm."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF5B9EWDQ0ZN01GXHA8J-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF5C0FT9XFMCJA2DKQR9",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "will Nam have",
+            "Nam will have",
+            "have Nam will",
+            "Nam have will"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «Nam» trước «will» trong cụm «Nam will have».",
+            "Trong câu này dùng «Nam will have». Thì này còn dùng để nói đến một mốc trong tương lai thì một việc đã kéo dài được bao lâu, với for và một khoảng thời gian. Việc đó có thể vẫn tiếp tục sau mốc, giống hiện tại hoàn thành I've worked here for two years nhưng dời mốc sang tương lai: Next month, I will have worked here for five years. Tiếng Việt hay nói là đến … là … được … năm.",
+            "«have» ở cuối cụm «Nam will have», sau «will».",
+            "«have» đứng sau «will» theo trật tự «Nam will have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF5B9EWDQ0ZN01GXHA8J-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF5DCM8BPT823DN81YMJ",
+          "tokens": [
+            "By",
+            "the",
+            "end",
+            "of",
+            "this",
+            "year,",
+            "the",
+            "will",
+            "company",
+            "have",
+            "been",
+            "in",
+            "business",
+            "for",
+            "half",
+            "a",
+            "century."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "have company will",
+            "company have will",
+            "company will have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «company» trước «will» trong cụm «company will have». Thì này còn dùng để nói đến một mốc trong tương lai thì một việc đã kéo dài được bao lâu, với for và một khoảng thời gian. Việc đó có thể vẫn tiếp tục sau mốc, giống hiện tại hoàn thành I've worked here for two years nhưng dời mốc sang tương lai: Next month, I will have worked here for five years. Tiếng Việt hay nói là đến … là … được … năm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(By/In/Next + mốc,) S + will have + V3 + for + khoảng thời gian",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF5C0FT9XFMCJA2DKQR8",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thì này còn dùng để nói đến một mốc trong tương lai thì một việc đã kéo dài được bao lâu, với for và một khoảng thời gian. Việc đó có thể vẫn tiếp tục sau mốc, giống hiện tại hoàn thành I've worked here for two years nhưng dời mốc sang tương lai: Next month, I will have worked here for five years. Tiếng Việt hay nói là đến … là … được … năm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (By/In/Next + mốc,) S + will have + V3 + for + khoảng thời gian."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF5C0FT9XFMCJA2DKQR8": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF5C0FT9XFMCJA2DKQR9": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF5DCM8BPT823DN81YMJ": [
+            {
+              "start": 29,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF5V0PVADHZHGNASEPVY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF5V0PVADHZHGNASEPVY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF5XYRX0Y1C4H6956CFA",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "the by time",
+            "time by the",
+            "by the time",
+            "by time the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «by» trước «the» trong cụm «by the time».",
+            "«time» ở cuối cụm «by the time», sau «the».",
+            "Trong câu này dùng «by the time». Khi mốc tương lai là một việc khác chứ không phải một giờ hay một ngày, ta dùng by the time (đến lúc) cùng một mệnh đề. Mệnh đề này dùng thì hiện tại, thường là hiện tại đơn, còn ý tương lai nằm ở vế will have: By the time you get to the office, I'll have printed the documents. Khi việc sau by the time xảy ra, việc đi với will have đã xong.",
+            "«time» đứng sau «the» theo trật tự «by the time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF5V0PVADHZHGNASEPVY-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF61Z6KCV03J2HNETGXK",
+          "blankStart": 26,
+          "blankEnd": 37,
+          "options": [
+            "by time the",
+            "by the time",
+            "time by the",
+            "the by time"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» đứng sau «the» theo trật tự «by the time».",
+            "Trong câu này dùng «by the time». Khi mốc tương lai là một việc khác chứ không phải một giờ hay một ngày, ta dùng by the time (đến lúc) cùng một mệnh đề. Mệnh đề này dùng thì hiện tại, thường là hiện tại đơn, còn ý tương lai nằm ở vế will have: By the time you get to the office, I'll have printed the documents. Khi việc sau by the time xảy ra, việc đi với will have đã xong.",
+            "«time» ở cuối cụm «by the time», sau «the».",
+            "Đặt «by» trước «the» trong cụm «by the time»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF5V0PVADHZHGNASEPVY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF633NEPC3M0XR2G5AW7",
+          "tokens": [
+            "Most",
+            "people",
+            "will",
+            "have",
+            "gone",
+            "home",
+            "the",
+            "by",
+            "time",
+            "the",
+            "meeting",
+            "ends."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "time by the",
+            "by time the",
+            "by the time"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «by» trước «the» trong cụm «by the time». Khi mốc tương lai là một việc khác chứ không phải một giờ hay một ngày, ta dùng by the time (đến lúc) cùng một mệnh đề. Mệnh đề này dùng thì hiện tại, thường là hiện tại đơn, còn ý tương lai nằm ở vế will have: By the time you get to the office, I'll have printed the documents. Khi việc sau by the time xảy ra, việc đi với will have đã xong."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "By the time + S + V (hiện tại), S + will have + V3 · S + will have + V3 + by the time + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF5V0PVADHZHGNASEPVZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi mốc tương lai là một việc khác chứ không phải một giờ hay một ngày, ta dùng by the time (đến lúc) cùng một mệnh đề. Mệnh đề này dùng thì hiện tại, thường là hiện tại đơn, còn ý tương lai nằm ở vế will have: By the time you get to the office, I'll have printed the documents. Khi việc sau by the time xảy ra, việc đi với will have đã xong.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc By the time + S + V (hiện tại), S + will have + V3 · S + will have + V3 + by the time + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF5XYRX0Y1C4H6956CFA": [
+            {
+              "start": 27,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF6AH0VDSQF07BV5DVYY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF6AH0VDSQF07BV5DVYY-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YF6FM75MBWDQ44F096XS",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "you have will",
+            "have you will",
+            "will you have",
+            "you will have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» đứng sau «will» theo trật tự «you will have».",
+            "«have» ở cuối cụm «you will have», sau «will».",
+            "Đặt «you» trước «will» trong cụm «you will have».",
+            "Trong câu này dùng «you will have». Will have + V3 còn dùng để đoán một việc đã xảy ra tính tới lúc đang nói, dựa vào giờ giấc hay thói quen mà bạn biết. Ở đây will không nói về tương lai mà cho thấy người nói khá tin vào lời đoán: It's half past six, so Mai will have left the office by now. Tiếng Việt hay dịch là chắc … đã … rồi, giờ này chắc …."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF6AH0VDSQF07BV5DVYY-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YF6GPT5VTQ72GKCWSC4K",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "have you will",
+            "will you have",
+            "you will have",
+            "you have will"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» ở cuối cụm «you will have», sau «will».",
+            "Đặt «you» trước «will» trong cụm «you will have».",
+            "Trong câu này dùng «you will have». Will have + V3 còn dùng để đoán một việc đã xảy ra tính tới lúc đang nói, dựa vào giờ giấc hay thói quen mà bạn biết. Ở đây will không nói về tương lai mà cho thấy người nói khá tin vào lời đoán: It's half past six, so Mai will have left the office by now. Tiếng Việt hay dịch là chắc … đã … rồi, giờ này chắc ….",
+            "«have» đứng sau «will» theo trật tự «you will have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF6AH0VDSQF07BV5DVYY-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YF6Q880MKJEJGJXMHV36",
+          "tokens": [
+            "As",
+            "will",
+            "you",
+            "have",
+            "read",
+            "in",
+            "my",
+            "email,",
+            "the",
+            "meeting",
+            "has",
+            "moved",
+            "to",
+            "Thursday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you will have",
+            "you have will",
+            "have you will"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «will» trong cụm «you will have». Will have + V3 còn dùng để đoán một việc đã xảy ra tính tới lúc đang nói, dựa vào giờ giấc hay thói quen mà bạn biết. Ở đây will không nói về tương lai mà cho thấy người nói khá tin vào lời đoán: It's half past six, so Mai will have left the office by now. Tiếng Việt hay dịch là chắc … đã … rồi, giờ này chắc …."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will have + V3 (+ by now) · As you will have + V3, …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF6B9DB8B64NFDZF9NKH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Will have + V3 còn dùng để đoán một việc đã xảy ra tính tới lúc đang nói, dựa vào giờ giấc hay thói quen mà bạn biết. Ở đây will không nói về tương lai mà cho thấy người nói khá tin vào lời đoán: It's half past six, so Mai will have left the office by now. Tiếng Việt hay dịch là chắc … đã … rồi, giờ này chắc ….",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will have + V3 (+ by now) · As you will have + V3, …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9N7YF6Q880MKJEJGJXMHV39",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF6Q880MKJEJGJXMHV39-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF6STRG97EAGZNCJR0BN",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "been will have",
+            "have will been",
+            "will have been",
+            "will been have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "Trong câu này dùng «will have been». Khi chủ ngữ là thứ chịu tác động, như hàng hoá, phòng ốc, giấy tờ, ta dùng câu bị động: will have been + V3. Be đứng sau will have nên đổi thành been, rồi mới đến V3 của động từ chính: All the orders will have been shipped by Friday. Người làm việc đó thường không cần nhắc tới.",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF6Q880MKJEJGJXMHV39-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF6STRG97EAGZNCJR0BP",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "will have been",
+            "have will been",
+            "been will have",
+            "will been have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will have been». Khi chủ ngữ là thứ chịu tác động, như hàng hoá, phòng ốc, giấy tờ, ta dùng câu bị động: will have been + V3. Be đứng sau will have nên đổi thành been, rồi mới đến V3 của động từ chính: All the orders will have been shipped by Friday. Người làm việc đó thường không cần nhắc tới.",
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF6Q880MKJEJGJXMHV39-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF6STRG97EAGZNCJR0BQ",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "you",
+            "arrive,",
+            "the",
+            "documents",
+            "have",
+            "will",
+            "been",
+            "signed."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "been will have",
+            "will been have",
+            "will have been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have been». Khi chủ ngữ là thứ chịu tác động, như hàng hoá, phòng ốc, giấy tờ, ta dùng câu bị động: will have been + V3. Be đứng sau will have nên đổi thành been, rồi mới đến V3 của động từ chính: All the orders will have been shipped by Friday. Người làm việc đó thường không cần nhắc tới."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will have been + V3 (+ by + mốc) · S + won't have been + V3 · Will + S + have been + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF6STRG97EAGZNCJR0BN",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ là thứ chịu tác động, như hàng hoá, phòng ốc, giấy tờ, ta dùng câu bị động: will have been + V3. Be đứng sau will have nên đổi thành been, rồi mới đến V3 của động từ chính: All the orders will have been shipped by Friday. Người làm việc đó thường không cần nhắc tới.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will have been + V3 (+ by + mốc) · S + won't have been + V3 · Will + S + have been + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF6STRG97EAGZNCJR0BN": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF6STRG97EAGZNCJR0BP": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF6STRG97EAGZNCJR0BQ": [
+            {
+              "start": 38,
+              "end": 52,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YF4FVDHXGDVREE90HHAP",
+        "sourceKey": "mixed-01M9N7YF4FVDHXGDVREE90HHAP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF4FVDHXGDVREE90HHAP",
+        "sourceKey": "mixed-01M9N7YF4FVDHXGDVREE90HHAP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF4YTC1YDXTPFVNMY1KM",
+        "sourceKey": "mixed-01M9N7YF4YTC1YDXTPFVNMY1KM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF4YTC1YDXTPFVNMY1KM",
+        "sourceKey": "mixed-01M9N7YF4YTC1YDXTPFVNMY1KM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF5B9EWDQ0ZN01GXHA8J",
+        "sourceKey": "mixed-01M9N7YF5B9EWDQ0ZN01GXHA8J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF5B9EWDQ0ZN01GXHA8J",
+        "sourceKey": "mixed-01M9N7YF5B9EWDQ0ZN01GXHA8J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF5V0PVADHZHGNASEPVY",
+        "sourceKey": "mixed-01M9N7YF5V0PVADHZHGNASEPVY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF5V0PVADHZHGNASEPVY",
+        "sourceKey": "mixed-01M9N7YF5V0PVADHZHGNASEPVY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF6AH0VDSQF07BV5DVYY",
+        "sourceKey": "mixed-01M9N7YF6AH0VDSQF07BV5DVYY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF6AH0VDSQF07BV5DVYY",
+        "sourceKey": "mixed-01M9N7YF6AH0VDSQF07BV5DVYY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF6Q880MKJEJGJXMHV39",
+        "sourceKey": "mixed-01M9N7YF6Q880MKJEJGJXMHV39-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF6Q880MKJEJGJXMHV39",
+        "sourceKey": "mixed-01M9N7YF6Q880MKJEJGJXMHV39-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

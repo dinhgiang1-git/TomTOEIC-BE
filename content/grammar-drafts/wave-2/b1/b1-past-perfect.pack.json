@@ -1,0 +1,1236 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-past-perfect",
+  "lessonId": "01M9M3J4V5E7JZ80YPDX3A9GT5",
+  "sourceSha256": "4971bc58601e271efe7e78ba67af6d0141d440a118e1f6841559aeb005bfd5ab",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4V5E7JZ80YPDX3A9GT6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4V5E7JZ80YPDX3A9GT6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4V5E7JZ80YPDX3A9GT7",
+          "blankStart": 21,
+          "blankEnd": 38,
+          "options": [
+            "Everyone gone had",
+            "gone Everyone had",
+            "had Everyone gone",
+            "Everyone had gone"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«gone» đứng sau «had» theo trật tự «Everyone had gone».",
+            "«gone» ở cuối cụm «Everyone had gone», sau «had».",
+            "Đặt «Everyone» trước «had» trong cụm «Everyone had gone».",
+            "Trong câu này dùng «Everyone had gone». Khi kể chuyện quá khứ, ta thường có một mốc, tức là lúc câu chuyện đang nói tới, kể bằng quá khứ đơn. Việc nào xảy ra trước mốc đó thì dùng quá khứ hoàn thành: had + quá khứ phân từ (V3). Mọi chủ ngữ đều dùng had, khi nói thì hay viết gọn thành I'd, she'd, they'd. Ví dụ: I couldn't call you because my phone had died."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4V5E7JZ80YPDX3A9GT6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4V5E7JZ80YPDX3A9GT8",
+          "blankStart": 33,
+          "blankEnd": 43,
+          "options": [
+            "I left had",
+            "left I had",
+            "I had left",
+            "had I left"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«left» đứng sau «had» theo trật tự «I had left».",
+            "«left» ở cuối cụm «I had left», sau «had».",
+            "Trong câu này dùng «I had left». Khi kể chuyện quá khứ, ta thường có một mốc, tức là lúc câu chuyện đang nói tới, kể bằng quá khứ đơn. Việc nào xảy ra trước mốc đó thì dùng quá khứ hoàn thành: had + quá khứ phân từ (V3). Mọi chủ ngữ đều dùng had, khi nói thì hay viết gọn thành I'd, she'd, they'd. Ví dụ: I couldn't call you because my phone had died.",
+            "Đặt «I» trước «had» trong cụm «I had left»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4V5E7JZ80YPDX3A9GT6-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4VDHQCR0GY3H9MYDJQD",
+          "tokens": [
+            "The",
+            "customer",
+            "was",
+            "angry",
+            "because",
+            "had",
+            "we",
+            "sent",
+            "the",
+            "wrong",
+            "order."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "sent we had",
+            "we sent had",
+            "we had sent"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «we» trước «had» trong cụm «we had sent». Khi kể chuyện quá khứ, ta thường có một mốc, tức là lúc câu chuyện đang nói tới, kể bằng quá khứ đơn. Việc nào xảy ra trước mốc đó thì dùng quá khứ hoàn thành: had + quá khứ phân từ (V3). Mọi chủ ngữ đều dùng had, khi nói thì hay viết gọn thành I'd, she'd, they'd. Ví dụ: I couldn't call you because my phone had died."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had ('d) + V3 · mốc: S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4V5E7JZ80YPDX3A9GT7",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 38,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện quá khứ, ta thường có một mốc, tức là lúc câu chuyện đang nói tới, kể bằng quá khứ đơn. Việc nào xảy ra trước mốc đó thì dùng quá khứ hoàn thành: had + quá khứ phân từ (V3). Mọi chủ ngữ đều dùng had, khi nói thì hay viết gọn thành I'd, she'd, they'd. Ví dụ: I couldn't call you because my phone had died.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had ('d) + V3 · mốc: S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4V5E7JZ80YPDX3A9GT7": [
+            {
+              "start": 21,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4V5E7JZ80YPDX3A9GT8": [
+            {
+              "start": 33,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4VDHQCR0GY3H9MYDJQD": [
+            {
+              "start": 31,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4VHW4NWV3M9QTNYY50X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4VHW4NWV3M9QTNYY50X-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4VSB8AGMV2X4GFDRARQ",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "had paid not",
+            "not had paid",
+            "paid had not",
+            "had not paid"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«paid» đứng sau «not» theo trật tự «had not paid».",
+            "Đặt «had» trước «not» trong cụm «had not paid».",
+            "«paid» ở cuối cụm «had not paid», sau «not».",
+            "Trong câu này dùng «had not paid». Muốn nói một việc chưa xảy ra trước mốc trong quá khứ, ta thêm not sau had: had not + V3, khi nói và viết thông thường thì gọn thành hadn't. Chủ ngữ nào cũng dùng hadn't. Ví dụ: I failed the test because I hadn't studied."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4VHW4NWV3M9QTNYY50X-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4VX11EB8FQJT8DD7YRT",
+          "blankStart": 36,
+          "blankEnd": 48,
+          "options": [
+            "team not had",
+            "team had not",
+            "not team had",
+            "had team not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«not» đứng sau «had» theo trật tự «team had not».",
+            "Trong câu này dùng «team had not». Muốn nói một việc chưa xảy ra trước mốc trong quá khứ, ta thêm not sau had: had not + V3, khi nói và viết thông thường thì gọn thành hadn't. Chủ ngữ nào cũng dùng hadn't. Ví dụ: I failed the test because I hadn't studied.",
+            "«not» ở cuối cụm «team had not», sau «had».",
+            "Đặt «team» trước «had» trong cụm «team had not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4VHW4NWV3M9QTNYY50X-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4VHW4NWV3M9QTNYY50Y",
+          "tokens": [
+            "I",
+            "was",
+            "hungry",
+            "at",
+            "the",
+            "meeting",
+            "because",
+            "hadn't",
+            "I",
+            "had",
+            "breakfast."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "had I hadn't",
+            "I had hadn't",
+            "I hadn't had"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «I» trước «hadn't» trong cụm «I hadn't had». Muốn nói một việc chưa xảy ra trước mốc trong quá khứ, ta thêm not sau had: had not + V3, khi nói và viết thông thường thì gọn thành hadn't. Chủ ngữ nào cũng dùng hadn't. Ví dụ: I failed the test because I hadn't studied."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + hadn't (had not) + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4VHW4NWV3M9QTNYY50Y",
+        "anchorSpans": [
+          {
+            "start": 36,
+            "end": 48,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói một việc chưa xảy ra trước mốc trong quá khứ, ta thêm not sau had: had not + V3, khi nói và viết thông thường thì gọn thành hadn't. Chủ ngữ nào cũng dùng hadn't. Ví dụ: I failed the test because I hadn't studied.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + hadn't (had not) + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4VSB8AGMV2X4GFDRARQ": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4VHW4NWV3M9QTNYY50Y": [
+            {
+              "start": 36,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4W3QVF2MY1GBZZ78N0J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4W3QVF2MY1GBZZ78N0J-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4W3QVF2MY1GBZZ78N0N",
+          "blankStart": 34,
+          "blankEnd": 45,
+          "options": [
+            "Why had she",
+            "Why she had",
+            "had Why she",
+            "she Why had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Why had she». Để hỏi, ta đưa had lên trước chủ ngữ, động từ chính vẫn là V3: Had the meeting started when you arrived? Câu trả lời ngắn nhắc lại had: Yes, I had hoặc No, I hadn't. Câu hỏi có từ để hỏi thì đặt had ngay sau từ để hỏi: Where had you left your bag?",
+            "«she» đứng sau «had» theo trật tự «Why had she».",
+            "Đặt «Why» trước «had» trong cụm «Why had she».",
+            "«she» ở cuối cụm «Why had she», sau «had»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4W3QVF2MY1GBZZ78N0J-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4W3QVF2MY1GBZZ78N0V",
+          "blankStart": 22,
+          "blankEnd": 33,
+          "options": [
+            "had What he",
+            "What he had",
+            "he What had",
+            "What had he"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «What» trước «had» trong cụm «What had he».",
+            "«he» đứng sau «had» theo trật tự «What had he».",
+            "«he» ở cuối cụm «What had he», sau «had».",
+            "Trong câu này dùng «What had he». Để hỏi, ta đưa had lên trước chủ ngữ, động từ chính vẫn là V3: Had the meeting started when you arrived? Câu trả lời ngắn nhắc lại had: Yes, I had hoặc No, I hadn't. Câu hỏi có từ để hỏi thì đặt had ngay sau từ để hỏi: Where had you left your bag?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4W3QVF2MY1GBZZ78N0J-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4W3QVF2MY1GBZZ78N10",
+          "tokens": [
+            "How",
+            "many",
+            "had",
+            "interviews",
+            "she",
+            "done",
+            "before",
+            "she",
+            "got",
+            "this",
+            "job?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "she interviews had",
+            "interviews had she",
+            "interviews she had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «interviews» trước «had» trong cụm «interviews had she». Để hỏi, ta đưa had lên trước chủ ngữ, động từ chính vẫn là V3: Had the meeting started when you arrived? Câu trả lời ngắn nhắc lại had: Yes, I had hoặc No, I hadn't. Câu hỏi có từ để hỏi thì đặt had ngay sau từ để hỏi: Where had you left your bag?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Had + S + V3? · Yes, S had. / No, S hadn't. · Wh- + had + S + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4W3QVF2MY1GBZZ78N0K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để hỏi, ta đưa had lên trước chủ ngữ, động từ chính vẫn là V3: Had the meeting started when you arrived? Câu trả lời ngắn nhắc lại had: Yes, I had hoặc No, I hadn't. Câu hỏi có từ để hỏi thì đặt had ngay sau từ để hỏi: Where had you left your bag?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Had + S + V3? · Yes, S had. / No, S hadn't. · Wh- + had + S + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4W3QVF2MY1GBZZ78N0N": [
+            {
+              "start": 34,
+              "end": 45,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4WC918ZRZ4FQH33HW4H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4WC918ZRZ4FQH33HW4H-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4WHSNSTFCQMJ0TJEBDB",
+          "blankStart": 18,
+          "blankEnd": 33,
+          "options": [
+            "had she already",
+            "she had already",
+            "already she had",
+            "she already had"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «she» trước «had» trong cụm «she had already».",
+            "Trong câu này dùng «she had already». Already (đã … rồi) đứng giữa had và V3, nhấn mạnh việc đã xong sớm hơn mốc: We got to the station, but the train had already gone. Never … before (trước đó chưa bao giờ) dùng để nói tới lúc đó là lần đầu: I had never seen snow before that trip.",
+            "«already» ở cuối cụm «she had already», sau «had».",
+            "«already» đứng sau «had» theo trật tự «she had already»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4WC918ZRZ4FQH33HW4H-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4WHSNSTFCQMJ0TJEBDC",
+          "blankStart": 27,
+          "blankEnd": 45,
+          "options": [
+            "already People had",
+            "People already had",
+            "had People already",
+            "People had already"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«already» ở cuối cụm «People had already», sau «had».",
+            "«already» đứng sau «had» theo trật tự «People had already».",
+            "Đặt «People» trước «had» trong cụm «People had already».",
+            "Trong câu này dùng «People had already». Already (đã … rồi) đứng giữa had và V3, nhấn mạnh việc đã xong sớm hơn mốc: We got to the station, but the train had already gone. Never … before (trước đó chưa bao giờ) dùng để nói tới lúc đó là lần đầu: I had never seen snow before that trip."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4WC918ZRZ4FQH33HW4H-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4WHSNSTFCQMJ0TJEBDD",
+          "tokens": [
+            "My",
+            "grandmother",
+            "was",
+            "nervous",
+            "because",
+            "had",
+            "she",
+            "never",
+            "flown",
+            "before."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "never she had",
+            "she had never",
+            "she never had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she» trước «had» trong cụm «she had never». Already (đã … rồi) đứng giữa had và V3, nhấn mạnh việc đã xong sớm hơn mốc: We got to the station, but the train had already gone. Never … before (trước đó chưa bao giờ) dùng để nói tới lúc đó là lần đầu: I had never seen snow before that trip."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had already + V3 · S + had never + V3 (+ before)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4WHSNSTFCQMJ0TJEBDB",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Already (đã … rồi) đứng giữa had và V3, nhấn mạnh việc đã xong sớm hơn mốc: We got to the station, but the train had already gone. Never … before (trước đó chưa bao giờ) dùng để nói tới lúc đó là lần đầu: I had never seen snow before that trip.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had already + V3 · S + had never + V3 (+ before)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4WHSNSTFCQMJ0TJEBDB": [
+            {
+              "start": 18,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4WHSNSTFCQMJ0TJEBDC": [
+            {
+              "start": 27,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4WHSNSTFCQMJ0TJEBDD": [
+            {
+              "start": 35,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4WWZTXGZ7EHJJYZ42S4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4WWZTXGZ7EHJJYZ42S4-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4WXH8S9CASJC6XXPENZ",
+          "blankStart": 26,
+          "blankEnd": 37,
+          "options": [
+            "time by the",
+            "the by time",
+            "by the time",
+            "by time the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«time» ở cuối cụm «by the time», sau «the».",
+            "Đặt «by» trước «the» trong cụm «by the time».",
+            "Trong câu này dùng «by the time». Vế có when hoặc by the time nêu mốc, dùng quá khứ đơn. Vế còn lại kể việc đã xong trước mốc, dùng had + V3, hay kèm already. Ví dụ: By the time the taxi came, the rain had stopped. By the time nghĩa là tính đến lúc đó, nhấn mạnh việc kia đã xong rồi.",
+            "«time» đứng sau «the» theo trật tự «by the time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4WWZTXGZ7EHJJYZ42S4-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4X11VNJW0QWXM2PJ391",
+          "blankStart": 19,
+          "blankEnd": 30,
+          "options": [
+            "the by time",
+            "time by the",
+            "by the time",
+            "by time the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «by» trước «the» trong cụm «by the time».",
+            "«time» ở cuối cụm «by the time», sau «the».",
+            "Trong câu này dùng «by the time». Vế có when hoặc by the time nêu mốc, dùng quá khứ đơn. Vế còn lại kể việc đã xong trước mốc, dùng had + V3, hay kèm already. Ví dụ: By the time the taxi came, the rain had stopped. By the time nghĩa là tính đến lúc đó, nhấn mạnh việc kia đã xong rồi.",
+            "«time» đứng sau «the» theo trật tự «by the time»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4WWZTXGZ7EHJJYZ42S4-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4X6MPXSKRS8E4MDZ6A3",
+          "tokens": [
+            "The",
+            "children",
+            "had",
+            "fallen",
+            "asleep",
+            "the",
+            "by",
+            "time",
+            "we",
+            "got",
+            "home."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "time by the",
+            "by time the",
+            "by the time"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «by» trước «the» trong cụm «by the time». Vế có when hoặc by the time nêu mốc, dùng quá khứ đơn. Vế còn lại kể việc đã xong trước mốc, dùng had + V3, hay kèm already. Ví dụ: By the time the taxi came, the rain had stopped. By the time nghĩa là tính đến lúc đó, nhấn mạnh việc kia đã xong rồi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When / By the time + S + V2, S + had (already) + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4WXH8S9CASJC6XXPENT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Vế có when hoặc by the time nêu mốc, dùng quá khứ đơn. Vế còn lại kể việc đã xong trước mốc, dùng had + V3, hay kèm already. Ví dụ: By the time the taxi came, the rain had stopped. By the time nghĩa là tính đến lúc đó, nhấn mạnh việc kia đã xong rồi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When / By the time + S + V2, S + had (already) + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4WXH8S9CASJC6XXPENZ": [
+            {
+              "start": 26,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4X6MPXSKRS8E4MDZ6A4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4X6MPXSKRS8E4MDZ6A4-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4XB1N07G5G0VMQ5D2MJ",
+          "blankStart": 23,
+          "blankEnd": 35,
+          "options": [
+            "had after we",
+            "after had we",
+            "after we had",
+            "we after had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«had» ở cuối cụm «after we had», sau «we».",
+            "«had» đứng sau «we» theo trật tự «after we had».",
+            "Trong câu này dùng «after we had». Before (trước khi) đi với việc xảy ra sau, dùng quá khứ đơn; vế còn lại là việc xảy ra trước, dùng had + V3: I had saved the file before the computer crashed. After (sau khi) thì ngược lại: vế after chứa việc xảy ra trước, dùng had + V3, vế kia dùng quá khứ đơn: After she had signed the contract, she sent it to the client.",
+            "Đặt «after» trước «we» trong cụm «after we had»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4X6MPXSKRS8E4MDZ6A4-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4X6MPXSKRS8E4MDZ6A5",
+          "blankStart": 26,
+          "blankEnd": 40,
+          "options": [
+            "before twice I",
+            "twice I before",
+            "I twice before",
+            "twice before I"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «twice» trước «before» trong cụm «twice before I».",
+            "«I» đứng sau «before» theo trật tự «twice before I».",
+            "«I» ở cuối cụm «twice before I», sau «before».",
+            "Trong câu này dùng «twice before I». Before (trước khi) đi với việc xảy ra sau, dùng quá khứ đơn; vế còn lại là việc xảy ra trước, dùng had + V3: I had saved the file before the computer crashed. After (sau khi) thì ngược lại: vế after chứa việc xảy ra trước, dùng had + V3, vế kia dùng quá khứ đơn: After she had signed the contract, she sent it to the client."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4X6MPXSKRS8E4MDZ6A4-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4XB1N07G5G0VMQ5D2MG",
+          "tokens": [
+            "Lan",
+            "had",
+            "worked",
+            "in",
+            "a",
+            "hotel",
+            "for",
+            "five",
+            "before",
+            "years",
+            "she",
+            "became",
+            "a",
+            "manager."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "years before she",
+            "years she before",
+            "she years before"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «years» trước «before» trong cụm «years before she». Before (trước khi) đi với việc xảy ra sau, dùng quá khứ đơn; vế còn lại là việc xảy ra trước, dùng had + V3: I had saved the file before the computer crashed. After (sau khi) thì ngược lại: vế after chứa việc xảy ra trước, dùng had + V3, vế kia dùng quá khứ đơn: After she had signed the contract, she sent it to the client."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had + V3 + before + S + V2 · After + S + had + V3, S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4X6MPXSKRS8E4MDZ6A5",
+        "anchorSpans": [
+          {
+            "start": 26,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Before (trước khi) đi với việc xảy ra sau, dùng quá khứ đơn; vế còn lại là việc xảy ra trước, dùng had + V3: I had saved the file before the computer crashed. After (sau khi) thì ngược lại: vế after chứa việc xảy ra trước, dùng had + V3, vế kia dùng quá khứ đơn: After she had signed the contract, she sent it to the client.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had + V3 + before + S + V2 · After + S + had + V3, S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4XB1N07G5G0VMQ5D2MJ": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4X6MPXSKRS8E4MDZ6A5": [
+            {
+              "start": 26,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4XB1N07G5G0VMQ5D2MG": [
+            {
+              "start": 35,
+              "end": 51,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4XM3PXXG3X9A67YZ699",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4XM3PXXG3X9A67YZ699-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J4XZXMTCNVZ3HEPRN4TD",
+          "blankStart": 15,
+          "blankEnd": 30,
+          "options": [
+            "then client and",
+            "client and then",
+            "and client then",
+            "client then and"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«then» ở cuối cụm «client and then», sau «and».",
+            "Trong câu này dùng «client and then». Khi kể lại một chuỗi việc trong quá khứ theo đúng thứ tự chúng xảy ra, bạn dùng quá khứ đơn (V2) cho tất cả. Người nghe tự hiểu việc kể trước thì xảy ra trước, việc kể sau thì xảy ra sau, nên không cần had. Ví dụ: I got up, had breakfast and left for work.",
+            "Đặt «client» trước «and» trong cụm «client and then».",
+            "«then» đứng sau «and» theo trật tự «client and then»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4XM3PXXG3X9A67YZ699-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4XPY9C3K43ZHGAKP9H2",
+          "blankStart": 28,
+          "blankEnd": 43,
+          "options": [
+            "and room called",
+            "called room and",
+            "room and called",
+            "room called and"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «room» trước «and» trong cụm «room and called».",
+            "«called» ở cuối cụm «room and called», sau «and».",
+            "Trong câu này dùng «room and called». Khi kể lại một chuỗi việc trong quá khứ theo đúng thứ tự chúng xảy ra, bạn dùng quá khứ đơn (V2) cho tất cả. Người nghe tự hiểu việc kể trước thì xảy ra trước, việc kể sau thì xảy ra sau, nên không cần had. Ví dụ: I got up, had breakfast and left for work.",
+            "«called» đứng sau «and» theo trật tự «room and called»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4XM3PXXG3X9A67YZ699-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4XPY9C3K43ZHGAKP9H4",
+          "tokens": [
+            "Linh",
+            "read",
+            "the",
+            "email,",
+            "replied",
+            "to",
+            "the",
+            "and",
+            "client",
+            "closed",
+            "her",
+            "laptop."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "closed client and",
+            "client closed and",
+            "client and closed"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «client» trước «and» trong cụm «client and closed». Khi kể lại một chuỗi việc trong quá khứ theo đúng thứ tự chúng xảy ra, bạn dùng quá khứ đơn (V2) cho tất cả. Người nghe tự hiểu việc kể trước thì xảy ra trước, việc kể sau thì xảy ra sau, nên không cần had. Ví dụ: I got up, had breakfast and left for work."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V2, (then) S + V2 and S + V2 (kể đúng thứ tự)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4XPY9C3K43ZHGAKP9H2",
+        "anchorSpans": [
+          {
+            "start": 28,
+            "end": 43,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại một chuỗi việc trong quá khứ theo đúng thứ tự chúng xảy ra, bạn dùng quá khứ đơn (V2) cho tất cả. Người nghe tự hiểu việc kể trước thì xảy ra trước, việc kể sau thì xảy ra sau, nên không cần had. Ví dụ: I got up, had breakfast and left for work.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V2, (then) S + V2 and S + V2 (kể đúng thứ tự)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4XPY9C3K43ZHGAKP9H2": [
+            {
+              "start": 28,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4XPY9C3K43ZHGAKP9H4": [
+            {
+              "start": 36,
+              "end": 53,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4XZXMTCNVZ3HEPRN4TE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4XZXMTCNVZ3HEPRN4TE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4XZXMTCNVZ3HEPRN4TF",
+          "blankStart": 34,
+          "blankEnd": 49,
+          "options": [
+            "had I forgotten",
+            "forgotten I had",
+            "I had forgotten",
+            "I forgotten had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «I» trước «had» trong cụm «I had forgotten».",
+            "«forgotten» ở cuối cụm «I had forgotten», sau «had».",
+            "Trong câu này dùng «I had forgotten». Khi đang kể chuyện quá khứ mà bạn quay lại nói một việc xảy ra sớm hơn, hãy dùng had + V3 (quá khứ phân từ) cho việc đó. Had báo cho người nghe biết câu chuyện đang lùi về trước. Ví dụ: I couldn't open the door. I had left my keys in the office.",
+            "«forgotten» đứng sau «had» theo trật tự «I had forgotten»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4XZXMTCNVZ3HEPRN4TE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4XZXMTCNVZ3HEPRN4TG",
+          "blankStart": 16,
+          "blankEnd": 33,
+          "options": [
+            "taken Someone had",
+            "had Someone taken",
+            "Someone taken had",
+            "Someone had taken"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«taken» ở cuối cụm «Someone had taken», sau «had».",
+            "Đặt «Someone» trước «had» trong cụm «Someone had taken».",
+            "«taken» đứng sau «had» theo trật tự «Someone had taken».",
+            "Trong câu này dùng «Someone had taken». Khi đang kể chuyện quá khứ mà bạn quay lại nói một việc xảy ra sớm hơn, hãy dùng had + V3 (quá khứ phân từ) cho việc đó. Had báo cho người nghe biết câu chuyện đang lùi về trước. Ví dụ: I couldn't open the door. I had left my keys in the office."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4XZXMTCNVZ3HEPRN4TE-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4XZXMTCNVZ3HEPRN4TM",
+          "tokens": [
+            "Was",
+            "the",
+            "restaurant",
+            "full?",
+            "-",
+            "Yes,",
+            "but",
+            "luckily",
+            "had",
+            "I",
+            "booked",
+            "a",
+            "table."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "booked I had",
+            "I had booked",
+            "I booked had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «I» trước «had» trong cụm «I had booked». Khi đang kể chuyện quá khứ mà bạn quay lại nói một việc xảy ra sớm hơn, hãy dùng had + V3 (quá khứ phân từ) cho việc đó. Had báo cho người nghe biết câu chuyện đang lùi về trước. Ví dụ: I couldn't open the door. I had left my keys in the office."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V2 (việc sau) … S + had + V3 (việc xảy ra trước)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4XZXMTCNVZ3HEPRN4TF",
+        "anchorSpans": [
+          {
+            "start": 34,
+            "end": 49,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đang kể chuyện quá khứ mà bạn quay lại nói một việc xảy ra sớm hơn, hãy dùng had + V3 (quá khứ phân từ) cho việc đó. Had báo cho người nghe biết câu chuyện đang lùi về trước. Ví dụ: I couldn't open the door. I had left my keys in the office.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V2 (việc sau) … S + had + V3 (việc xảy ra trước)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4XZXMTCNVZ3HEPRN4TF": [
+            {
+              "start": 34,
+              "end": 49,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4XZXMTCNVZ3HEPRN4TG": [
+            {
+              "start": 16,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4XZXMTCNVZ3HEPRN4TM": [
+            {
+              "start": 44,
+              "end": 56,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4YCPGWYX0FCPJ729Z5Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4YCPGWYX0FCPJ729Z5Z-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4YCPGWYX0FCPJ729Z63",
+          "blankStart": 25,
+          "blankEnd": 38,
+          "options": [
+            "had Anna sent",
+            "sent Anna had",
+            "Anna had sent",
+            "Anna sent had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Anna» trước «had» trong cụm «Anna had sent».",
+            "«sent» ở cuối cụm «Anna had sent», sau «had».",
+            "Trong câu này dùng «Anna had sent». When nối hai việc trong quá khứ nhưng tự nó không nói việc nào xảy ra trước. Vế when là mốc và dùng quá khứ đơn. Nếu vế còn lại cũng là quá khứ đơn, việc đó xảy ra ngay khi hoặc ngay sau mốc: When I arrived, he left (tôi đến rồi anh ấy mới đi). Nếu vế còn lại là had + V3, việc đó đã xong trước mốc: When I arrived, he had left (anh ấy đi trước khi tôi đến).",
+            "«sent» đứng sau «had» theo trật tự «Anna had sent»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4YCPGWYX0FCPJ729Z5Z-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4YCPGWYX0FCPJ729Z64",
+          "blankStart": 31,
+          "blankEnd": 45,
+          "options": [
+            "they given had",
+            "had they given",
+            "they had given",
+            "given they had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«given» đứng sau «had» theo trật tự «they had given».",
+            "Đặt «they» trước «had» trong cụm «they had given».",
+            "Trong câu này dùng «they had given». When nối hai việc trong quá khứ nhưng tự nó không nói việc nào xảy ra trước. Vế when là mốc và dùng quá khứ đơn. Nếu vế còn lại cũng là quá khứ đơn, việc đó xảy ra ngay khi hoặc ngay sau mốc: When I arrived, he left (tôi đến rồi anh ấy mới đi). Nếu vế còn lại là had + V3, việc đó đã xong trước mốc: When I arrived, he had left (anh ấy đi trước khi tôi đến).",
+            "«given» ở cuối cụm «they had given», sau «had»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4YCPGWYX0FCPJ729Z5Z-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4YK3D2WBYXY14KBGPM4",
+          "tokens": [
+            "Had",
+            "the",
+            "plane",
+            "taken",
+            "when",
+            "off",
+            "you",
+            "reached",
+            "the",
+            "gate?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "you off when",
+            "off you when",
+            "off when you"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «off» trước «when» trong cụm «off when you». When nối hai việc trong quá khứ nhưng tự nó không nói việc nào xảy ra trước. Vế when là mốc và dùng quá khứ đơn. Nếu vế còn lại cũng là quá khứ đơn, việc đó xảy ra ngay khi hoặc ngay sau mốc: When I arrived, he left (tôi đến rồi anh ấy mới đi). Nếu vế còn lại là had + V3, việc đó đã xong trước mốc: When I arrived, he had left (anh ấy đi trước khi tôi đến)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When + S + V2, S + V2 (ngay lúc / ngay sau) ↔ When + S + V2, S + had + V3 (đã xong trước)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4YCPGWYX0FCPJ729Z60",
+        "anchorSpans": [],
+        "bulletRules": [
+          "When nối hai việc trong quá khứ nhưng tự nó không nói việc nào xảy ra trước. Vế when là mốc và dùng quá khứ đơn. Nếu vế còn lại cũng là quá khứ đơn, việc đó xảy ra ngay khi hoặc ngay sau mốc: When I arrived, he left (tôi đến rồi anh ấy mới đi). Nếu vế còn lại là had + V3, việc đó đã xong trước mốc: When I arrived, he had left (anh ấy đi trước khi tôi đến).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When + S + V2, S + V2 (ngay lúc / ngay sau) ↔ When + S + V2, S + had + V3 (đã xong trước)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4YCPGWYX0FCPJ729Z63": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4YCPGWYX0FCPJ729Z64": [
+            {
+              "start": 31,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4YK3D2WBYXY14KBGPM4": [
+            {
+              "start": 20,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4YXZXHPPN78J83NNHPY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4YXZXHPPN78J83NNHPY-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4YXZXHPPN78J83NNHQ1",
+          "blankStart": 22,
+          "blankEnd": 36,
+          "options": [
+            "twice I before",
+            "before twice I",
+            "I twice before",
+            "twice before I"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«I» đứng sau «before» theo trật tự «twice before I».",
+            "Đặt «twice» trước «before» trong cụm «twice before I».",
+            "«I» ở cuối cụm «twice before I», sau «before».",
+            "Trong câu này dùng «twice before I». After (sau khi) và before (trước khi) tự nói rõ việc nào xảy ra trước, nên dùng quá khứ đơn cho cả hai vế là đúng: After she finished the report, she went home. Nếu muốn nhấn mạnh việc xảy ra trước đã xong hẳn, bạn có thể dùng had + V3 cho việc ấy: After she had finished the report, she went home."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4YXZXHPPN78J83NNHPY-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4YXZXHPPN78J83NNHQ2",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "had he paid",
+            "he paid had",
+            "paid he had",
+            "he had paid"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «he» trước «had» trong cụm «he had paid».",
+            "«paid» đứng sau «had» theo trật tự «he had paid».",
+            "«paid» ở cuối cụm «he had paid», sau «had».",
+            "Trong câu này dùng «he had paid». After (sau khi) và before (trước khi) tự nói rõ việc nào xảy ra trước, nên dùng quá khứ đơn cho cả hai vế là đúng: After she finished the report, she went home. Nếu muốn nhấn mạnh việc xảy ra trước đã xong hẳn, bạn có thể dùng had + V3 cho việc ấy: After she had finished the report, she went home."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4YXZXHPPN78J83NNHPY-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4YXZXHPPN78J83NNHQ3",
+          "tokens": [
+            "She",
+            "didn't",
+            "take",
+            "the",
+            "after",
+            "job",
+            "she",
+            "read",
+            "the",
+            "contract."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "job she after",
+            "job after she",
+            "she job after"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «job» trước «after» trong cụm «job after she». After (sau khi) và before (trước khi) tự nói rõ việc nào xảy ra trước, nên dùng quá khứ đơn cho cả hai vế là đúng: After she finished the report, she went home. Nếu muốn nhấn mạnh việc xảy ra trước đã xong hẳn, bạn có thể dùng had + V3 cho việc ấy: After she had finished the report, she went home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "After + S + V2 / had + V3, S + V2 · S + V2 / had + V3 + before + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4YXZXHPPN78J83NNHPZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "After (sau khi) và before (trước khi) tự nói rõ việc nào xảy ra trước, nên dùng quá khứ đơn cho cả hai vế là đúng: After she finished the report, she went home. Nếu muốn nhấn mạnh việc xảy ra trước đã xong hẳn, bạn có thể dùng had + V3 cho việc ấy: After she had finished the report, she went home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc After + S + V2 / had + V3, S + V2 · S + V2 / had + V3 + before + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4YXZXHPPN78J83NNHQ1": [
+            {
+              "start": 22,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4YXZXHPPN78J83NNHQ2": [
+            {
+              "start": 27,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4YXZXHPPN78J83NNHQ3": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4V5E7JZ80YPDX3A9GT6",
+        "sourceKey": "mixed-01M9M3J4V5E7JZ80YPDX3A9GT6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4V5E7JZ80YPDX3A9GT6",
+        "sourceKey": "mixed-01M9M3J4V5E7JZ80YPDX3A9GT6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4VHW4NWV3M9QTNYY50X",
+        "sourceKey": "mixed-01M9M3J4VHW4NWV3M9QTNYY50X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4VHW4NWV3M9QTNYY50X",
+        "sourceKey": "mixed-01M9M3J4VHW4NWV3M9QTNYY50X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4W3QVF2MY1GBZZ78N0J",
+        "sourceKey": "mixed-01M9M3J4W3QVF2MY1GBZZ78N0J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4W3QVF2MY1GBZZ78N0J",
+        "sourceKey": "mixed-01M9M3J4W3QVF2MY1GBZZ78N0J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4WC918ZRZ4FQH33HW4H",
+        "sourceKey": "mixed-01M9M3J4WC918ZRZ4FQH33HW4H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4WC918ZRZ4FQH33HW4H",
+        "sourceKey": "mixed-01M9M3J4WC918ZRZ4FQH33HW4H-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4WWZTXGZ7EHJJYZ42S4",
+        "sourceKey": "mixed-01M9M3J4WWZTXGZ7EHJJYZ42S4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4WWZTXGZ7EHJJYZ42S4",
+        "sourceKey": "mixed-01M9M3J4WWZTXGZ7EHJJYZ42S4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4X6MPXSKRS8E4MDZ6A4",
+        "sourceKey": "mixed-01M9M3J4X6MPXSKRS8E4MDZ6A4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4X6MPXSKRS8E4MDZ6A4",
+        "sourceKey": "mixed-01M9M3J4X6MPXSKRS8E4MDZ6A4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4XM3PXXG3X9A67YZ699",
+        "sourceKey": "mixed-01M9M3J4XM3PXXG3X9A67YZ699-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4XM3PXXG3X9A67YZ699",
+        "sourceKey": "mixed-01M9M3J4XM3PXXG3X9A67YZ699-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4XZXMTCNVZ3HEPRN4TE",
+        "sourceKey": "mixed-01M9M3J4XZXMTCNVZ3HEPRN4TE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4XZXMTCNVZ3HEPRN4TE",
+        "sourceKey": "mixed-01M9M3J4XZXMTCNVZ3HEPRN4TE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4YCPGWYX0FCPJ729Z5Z",
+        "sourceKey": "mixed-01M9M3J4YCPGWYX0FCPJ729Z5Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4YCPGWYX0FCPJ729Z5Z",
+        "sourceKey": "mixed-01M9M3J4YCPGWYX0FCPJ729Z5Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4YXZXHPPN78J83NNHPY",
+        "sourceKey": "mixed-01M9M3J4YXZXHPPN78J83NNHPY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4YXZXHPPN78J83NNHPY",
+        "sourceKey": "mixed-01M9M3J4YXZXHPPN78J83NNHPY-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

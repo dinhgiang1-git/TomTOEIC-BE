@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-first-conditional",
+  "lessonId": "01M9EYZ403K4QAJ7Z1GQ01399P",
+  "sourceSha256": "4d51b7d234ef85aed21d461d2baba37dd76d491decf3c716b09e3f002028aef2",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ404BFKTME7SV1AJJHNP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ404BFKTME7SV1AJJHNP-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ404BFKTME7SV1AJJHNQ",
+          "blankStart": 22,
+          "blankEnd": 33,
+          "options": [
+            "I will stay",
+            "I stay will",
+            "stay I will",
+            "will I stay"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I will stay». Câu điều kiện loại 1 nói về một việc có thể xảy ra ở hiện tại hoặc tương lai và kết quả của nó. Vế if nêu điều kiện, dùng thì hiện tại đơn dù nói về tương lai. Vế chính nêu kết quả, dùng will + động từ nguyên thể: If it rains, I will stay at home.",
+            "«stay» đứng sau «will» theo trật tự «I will stay».",
+            "«stay» ở cuối cụm «I will stay», sau «will».",
+            "Đặt «I» trước «will» trong cụm «I will stay»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ404BFKTME7SV1AJJHNP-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ405YE4WB5W86RPYKW9K",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "pass you will",
+            "you pass will",
+            "will you pass",
+            "you will pass"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«pass» ở cuối cụm «you will pass», sau «will».",
+            "«pass» đứng sau «will» theo trật tự «you will pass».",
+            "Đặt «you» trước «will» trong cụm «you will pass».",
+            "Trong câu này dùng «you will pass». Câu điều kiện loại 1 nói về một việc có thể xảy ra ở hiện tại hoặc tương lai và kết quả của nó. Vế if nêu điều kiện, dùng thì hiện tại đơn dù nói về tương lai. Vế chính nêu kết quả, dùng will + động từ nguyên thể: If it rains, I will stay at home."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ404BFKTME7SV1AJJHNP-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4068JHKKG5GAKTTAWAA",
+          "tokens": [
+            "We",
+            "will",
+            "miss",
+            "the",
+            "if",
+            "train",
+            "we",
+            "leave",
+            "now."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "train we if",
+            "we train if",
+            "train if we"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «train» trước «if» trong cụm «train if we». Câu điều kiện loại 1 nói về một việc có thể xảy ra ở hiện tại hoặc tương lai và kết quả của nó. Vế if nêu điều kiện, dùng thì hiện tại đơn dù nói về tương lai. Vế chính nêu kết quả, dùng will + động từ nguyên thể: If it rains, I will stay at home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V (hiện tại đơn), S + will + V · S + will + V + if + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ404BFKTME7SV1AJJHNQ",
+        "anchorSpans": [
+          {
+            "start": 22,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu điều kiện loại 1 nói về một việc có thể xảy ra ở hiện tại hoặc tương lai và kết quả của nó. Vế if nêu điều kiện, dùng thì hiện tại đơn dù nói về tương lai. Vế chính nêu kết quả, dùng will + động từ nguyên thể: If it rains, I will stay at home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V (hiện tại đơn), S + will + V · S + will + V + if + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ404BFKTME7SV1AJJHNQ": [
+            {
+              "start": 22,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ405YE4WB5W86RPYKW9K": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4068JHKKG5GAKTTAWAA": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ40NPZZFW9GMGDT00004",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ40NPZZFW9GMGDT00004-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ40NPZZFW9GMGDT00005",
+          "blankStart": 20,
+          "blankEnd": 31,
+          "options": [
+            "will you be",
+            "you will be",
+            "be you will",
+            "you be will"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «will» trong cụm «you will be».",
+            "Trong câu này dùng «you will be». Mỗi vế của câu loại 1 có thể ở dạng phủ định. Vế if phủ định dùng don't / doesn't (hoặc isn't / aren't với be): If you don't hurry, you'll be late. Vế chính phủ định dùng won't (= will not): If it rains, we won't go out. Cả hai vế cũng có thể cùng phủ định.",
+            "«be» ở cuối cụm «you will be», sau «will».",
+            "«be» đứng sau «will» theo trật tự «you will be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ40NPZZFW9GMGDT00004-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ40QC4PE2046X607TGS8",
+          "blankStart": 19,
+          "blankEnd": 30,
+          "options": [
+            "if exam you",
+            "you exam if",
+            "exam if you",
+            "exam you if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «exam» trước «if» trong cụm «exam if you».",
+            "«you» ở cuối cụm «exam if you», sau «if».",
+            "Trong câu này dùng «exam if you». Mỗi vế của câu loại 1 có thể ở dạng phủ định. Vế if phủ định dùng don't / doesn't (hoặc isn't / aren't với be): If you don't hurry, you'll be late. Vế chính phủ định dùng won't (= will not): If it rains, we won't go out. Cả hai vế cũng có thể cùng phủ định.",
+            "«you» đứng sau «if» theo trật tự «exam if you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ40NPZZFW9GMGDT00004-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ40R5E0T9Z6M953EX9VA",
+          "tokens": [
+            "I",
+            "won't",
+            "be",
+            "if",
+            "angry",
+            "you",
+            "tell",
+            "me",
+            "the",
+            "truth."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "angry you if",
+            "angry if you",
+            "you angry if"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «angry» trước «if» trong cụm «angry if you». Mỗi vế của câu loại 1 có thể ở dạng phủ định. Vế if phủ định dùng don't / doesn't (hoặc isn't / aren't với be): If you don't hurry, you'll be late. Vế chính phủ định dùng won't (= will not): If it rains, we won't go out. Cả hai vế cũng có thể cùng phủ định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + don't / doesn't + V, S + will + V · If + S + V, S + won't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ40NPZZFW9GMGDT00005",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mỗi vế của câu loại 1 có thể ở dạng phủ định. Vế if phủ định dùng don't / doesn't (hoặc isn't / aren't với be): If you don't hurry, you'll be late. Vế chính phủ định dùng won't (= will not): If it rains, we won't go out. Cả hai vế cũng có thể cùng phủ định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + don't / doesn't + V, S + will + V · If + S + V, S + won't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ40NPZZFW9GMGDT00005": [
+            {
+              "start": 20,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ40QC4PE2046X607TGS8": [
+            {
+              "start": 19,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ40R5E0T9Z6M953EX9VA": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ414MSDK641R4G1G0HE0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ414MSDK641R4G1G0HE0-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ418RSBEWJWN3WBX4PN2",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "will if happen",
+            "if will happen",
+            "will happen if",
+            "happen will if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«if» đứng sau «happen» theo trật tự «will happen if».",
+            "«if» ở cuối cụm «will happen if», sau «happen».",
+            "Trong câu này dùng «will happen if». Để đặt câu hỏi với câu điều kiện loại 1, chỉ đổi vế chính thành câu hỏi: đưa will lên trước chủ ngữ. Vế if giữ nguyên trật tự câu kể và vẫn ở hiện tại đơn: Will you help me if I ask you? Từ để hỏi (What, Where, How…) đứng đầu câu: What will you do if you miss the bus?",
+            "Đặt «will» trước «happen» trong cụm «will happen if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ414MSDK641R4G1G0HE0-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ41JVJVWXMHCM6Q08Q4G",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "will happen if",
+            "happen will if",
+            "if will happen",
+            "will if happen"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will happen if». Để đặt câu hỏi với câu điều kiện loại 1, chỉ đổi vế chính thành câu hỏi: đưa will lên trước chủ ngữ. Vế if giữ nguyên trật tự câu kể và vẫn ở hiện tại đơn: Will you help me if I ask you? Từ để hỏi (What, Where, How…) đứng đầu câu: What will you do if you miss the bus?",
+            "Đặt «will» trước «happen» trong cụm «will happen if».",
+            "«if» ở cuối cụm «will happen if», sau «happen».",
+            "«if» đứng sau «happen» theo trật tự «will happen if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ414MSDK641R4G1G0HE0-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ416REGG2H3J31FWKZSE",
+          "tokens": [
+            "What",
+            "will",
+            "you",
+            "if",
+            "do",
+            "you",
+            "miss",
+            "the",
+            "last",
+            "bus?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "do if you",
+            "do you if",
+            "you do if"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «do» trước «if» trong cụm «do if you». Để đặt câu hỏi với câu điều kiện loại 1, chỉ đổi vế chính thành câu hỏi: đưa will lên trước chủ ngữ. Vế if giữ nguyên trật tự câu kể và vẫn ở hiện tại đơn: Will you help me if I ask you? Từ để hỏi (What, Where, How…) đứng đầu câu: What will you do if you miss the bus?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Will + S + V + if + S + V? · Wh- + will + S + V + if + S + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ416REGG2H3J31FWKZSE",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để đặt câu hỏi với câu điều kiện loại 1, chỉ đổi vế chính thành câu hỏi: đưa will lên trước chủ ngữ. Vế if giữ nguyên trật tự câu kể và vẫn ở hiện tại đơn: Will you help me if I ask you? Từ để hỏi (What, Where, How…) đứng đầu câu: What will you do if you miss the bus?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Will + S + V + if + S + V? · Wh- + will + S + V + if + S + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ418RSBEWJWN3WBX4PN2": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ416REGG2H3J31FWKZSE": [
+            {
+              "start": 14,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ41P1Y8NGJ32GJZDY1DS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ41P1Y8NGJ32GJZDY1DS-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ41P1Y8NGJ32GJZDY1DT",
+          "blankStart": 21,
+          "blankEnd": 31,
+          "options": [
+            "you go can",
+            "go you can",
+            "can you go",
+            "you can go"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«go» đứng sau «can» theo trật tự «you can go».",
+            "«go» ở cuối cụm «you can go», sau «can».",
+            "Đặt «you» trước «can» trong cụm «you can go».",
+            "Trong câu này dùng «you can go». Vế chính của câu loại 1 không nhất thiết dùng will. Có thể thay bằng can để nói khả năng hoặc sự cho phép, might / may để nói kết quả chỉ có thể xảy ra chứ không chắc, và should để đưa lời khuyên. Vế if vẫn ở hiện tại đơn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ41P1Y8NGJ32GJZDY1DS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ41QYQN0VXJQ4MWZ9JX1",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "stay we might",
+            "might we stay",
+            "we stay might",
+            "we might stay"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«stay» ở cuối cụm «we might stay», sau «might».",
+            "Đặt «we» trước «might» trong cụm «we might stay».",
+            "«stay» đứng sau «might» theo trật tự «we might stay».",
+            "Trong câu này dùng «we might stay». Vế chính của câu loại 1 không nhất thiết dùng will. Có thể thay bằng can để nói khả năng hoặc sự cho phép, might / may để nói kết quả chỉ có thể xảy ra chứ không chắc, và should để đưa lời khuyên. Vế if vẫn ở hiện tại đơn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ41P1Y8NGJ32GJZDY1DS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ41RF3A9YSCGBK3HF4MR",
+          "tokens": [
+            "If",
+            "you",
+            "feel",
+            "ill,",
+            "should",
+            "you",
+            "see",
+            "a",
+            "doctor."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "see you should",
+            "you should see",
+            "you see should"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «should» trong cụm «you should see». Vế chính của câu loại 1 không nhất thiết dùng will. Có thể thay bằng can để nói khả năng hoặc sự cho phép, might / may để nói kết quả chỉ có thể xảy ra chứ không chắc, và should để đưa lời khuyên. Vế if vẫn ở hiện tại đơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V (hiện tại đơn), S + can / might / may / should + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ41P1Y8NGJ32GJZDY1DT",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Vế chính của câu loại 1 không nhất thiết dùng will. Có thể thay bằng can để nói khả năng hoặc sự cho phép, might / may để nói kết quả chỉ có thể xảy ra chứ không chắc, và should để đưa lời khuyên. Vế if vẫn ở hiện tại đơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V (hiện tại đơn), S + can / might / may / should + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ41P1Y8NGJ32GJZDY1DT": [
+            {
+              "start": 21,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ41QYQN0VXJQ4MWZ9JX1": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ41RF3A9YSCGBK3HF4MR": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ404BFKTME7SV1AJJHNP",
+        "sourceKey": "mixed-01M9EYZ404BFKTME7SV1AJJHNP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ404BFKTME7SV1AJJHNP",
+        "sourceKey": "mixed-01M9EYZ404BFKTME7SV1AJJHNP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ40NPZZFW9GMGDT00004",
+        "sourceKey": "mixed-01M9EYZ40NPZZFW9GMGDT00004-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ40NPZZFW9GMGDT00004",
+        "sourceKey": "mixed-01M9EYZ40NPZZFW9GMGDT00004-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ414MSDK641R4G1G0HE0",
+        "sourceKey": "mixed-01M9EYZ414MSDK641R4G1G0HE0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ414MSDK641R4G1G0HE0",
+        "sourceKey": "mixed-01M9EYZ414MSDK641R4G1G0HE0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ41P1Y8NGJ32GJZDY1DS",
+        "sourceKey": "mixed-01M9EYZ41P1Y8NGJ32GJZDY1DS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ41P1Y8NGJ32GJZDY1DS",
+        "sourceKey": "mixed-01M9EYZ41P1Y8NGJ32GJZDY1DS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

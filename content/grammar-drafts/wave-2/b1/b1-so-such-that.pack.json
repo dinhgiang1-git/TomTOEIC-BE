@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-so-such-that",
+  "lessonId": "01M9M3J6CH941D0KVBB0H55Q3F",
+  "sourceSha256": "9fa324920012daf6bf91c375358f806c6807512993422d1008cd99bc0f0cc892",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6CH941D0KVBB0H55Q3G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6CH941D0KVBB0H55Q3G-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6CH941D0KVBB0H55Q3H",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "so long that",
+            "so that long",
+            "long so that",
+            "that so long"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «so long that». Dùng khi muốn nói một tính chất cao đến mức gây ra một kết quả. Đặt so ngay trước tính từ hoặc trạng từ, rồi thêm that và mệnh đề kết quả, tức là một vế có chủ ngữ và động từ riêng nói chuyện gì xảy ra: The meeting was so long that I missed lunch. That có thể bỏ, nhất là khi nói, mà nghĩa không đổi.",
+            "«that» đứng sau «long» theo trật tự «so long that».",
+            "Đặt «so» trước «long» trong cụm «so long that».",
+            "«that» ở cuối cụm «so long that», sau «long»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6CH941D0KVBB0H55Q3G-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6CM21EQYRJ67FRMD9T6",
+          "blankStart": 23,
+          "blankEnd": 35,
+          "options": [
+            "so fast that",
+            "that so fast",
+            "so that fast",
+            "fast so that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «so fast that». Dùng khi muốn nói một tính chất cao đến mức gây ra một kết quả. Đặt so ngay trước tính từ hoặc trạng từ, rồi thêm that và mệnh đề kết quả, tức là một vế có chủ ngữ và động từ riêng nói chuyện gì xảy ra: The meeting was so long that I missed lunch. That có thể bỏ, nhất là khi nói, mà nghĩa không đổi.",
+            "«that» ở cuối cụm «so fast that», sau «fast».",
+            "«that» đứng sau «fast» theo trật tự «so fast that».",
+            "Đặt «so» trước «fast» trong cụm «so fast that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6CH941D0KVBB0H55Q3G-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6CM21EQYRJ67FRMD9T8",
+          "tokens": [
+            "The",
+            "hotel",
+            "room",
+            "was",
+            "noisy",
+            "so",
+            "that",
+            "we",
+            "asked",
+            "for",
+            "another",
+            "one."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "so noisy that",
+            "so that noisy",
+            "that so noisy"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «so» trước «noisy» trong cụm «so noisy that». Dùng khi muốn nói một tính chất cao đến mức gây ra một kết quả. Đặt so ngay trước tính từ hoặc trạng từ, rồi thêm that và mệnh đề kết quả, tức là một vế có chủ ngữ và động từ riêng nói chuyện gì xảy ra: The meeting was so long that I missed lunch. That có thể bỏ, nhất là khi nói, mà nghĩa không đổi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + so + Adj + (that) + S + V · S + V + so + Adv + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6CH941D0KVBB0H55Q3H",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi muốn nói một tính chất cao đến mức gây ra một kết quả. Đặt so ngay trước tính từ hoặc trạng từ, rồi thêm that và mệnh đề kết quả, tức là một vế có chủ ngữ và động từ riêng nói chuyện gì xảy ra: The meeting was so long that I missed lunch. That có thể bỏ, nhất là khi nói, mà nghĩa không đổi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + so + Adj + (that) + S + V · S + V + so + Adv + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6CH941D0KVBB0H55Q3H": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6CM21EQYRJ67FRMD9T6": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6CM21EQYRJ67FRMD9T8": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6CXBFFM32ZMM8N8881Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6CXBFFM32ZMM8N8881Z-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6CXBFFM32ZMM8N88821",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "an is such",
+            "such is an",
+            "is an such",
+            "is such an"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«an» ở cuối cụm «is such an», sau «such».",
+            "Đặt «is» trước «such» trong cụm «is such an».",
+            "«an» đứng sau «such» theo trật tự «is such an».",
+            "Trong câu này dùng «is such an». Khi phần bạn nhấn mạnh có danh từ, bạn dùng such thay cho so. Phần đó là một cụm danh từ, tức là danh từ cùng các từ đứng trước nó như a, an và tính từ. Sau đó vẫn là that và mệnh đề kết quả: It was such a long day that I went straight to bed."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6CXBFFM32ZMM8N8881Z-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6CXBFFM32ZMM8N88825",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "an was such",
+            "was such an",
+            "such was an",
+            "was an such"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«an» ở cuối cụm «was such an», sau «such».",
+            "Trong câu này dùng «was such an». Khi phần bạn nhấn mạnh có danh từ, bạn dùng such thay cho so. Phần đó là một cụm danh từ, tức là danh từ cùng các từ đứng trước nó như a, an và tính từ. Sau đó vẫn là that và mệnh đề kết quả: It was such a long day that I went straight to bed.",
+            "Đặt «was» trước «such» trong cụm «was such an».",
+            "«an» đứng sau «such» theo trật tự «was such an»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6CXBFFM32ZMM8N8881Z-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6D4ES9A4858Y893KXQ4",
+          "tokens": [
+            "It",
+            "such",
+            "was",
+            "an",
+            "important",
+            "meeting",
+            "that",
+            "nobody",
+            "was",
+            "allowed",
+            "to",
+            "leave",
+            "early."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was an such",
+            "was such an",
+            "an was such"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «such» trong cụm «was such an». Khi phần bạn nhấn mạnh có danh từ, bạn dùng such thay cho so. Phần đó là một cụm danh từ, tức là danh từ cùng các từ đứng trước nó như a, an và tính từ. Sau đó vẫn là that và mệnh đề kết quả: It was such a long day that I went straight to bed."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "such + a/an + (Adj) + N số ít + (that) + S + V · such + (Adj) + N số nhiều / không đếm được + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6CXBFFM32ZMM8N88820",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi phần bạn nhấn mạnh có danh từ, bạn dùng such thay cho so. Phần đó là một cụm danh từ, tức là danh từ cùng các từ đứng trước nó như a, an và tính từ. Sau đó vẫn là that và mệnh đề kết quả: It was such a long day that I went straight to bed.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc such + a/an + (Adj) + N số ít + (that) + S + V · such + (Adj) + N số nhiều / không đếm được + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6CXBFFM32ZMM8N88821": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6CXBFFM32ZMM8N88825": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6D4ES9A4858Y893KXQQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6D4ES9A4858Y893KXQQ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6DDVY4JHB59JCCGK8BN",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "many were so",
+            "were many so",
+            "were so many",
+            "so were many"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«many» ở cuối cụm «were so many», sau «so».",
+            "«many» đứng sau «so» theo trật tự «were so many».",
+            "Trong câu này dùng «were so many». Khi điều bạn nhấn mạnh là số lượng, rất nhiều hoặc rất ít đến mức gây ra một kết quả, hãy đặt so trước many, much, few hoặc little, rồi đến danh từ và mệnh đề kết quả. Dù phía sau có danh từ, ở đây vẫn dùng so, vì so đang nói mức của many, much chứ không phải của danh từ: There were so many people that we couldn't get a table.",
+            "Đặt «were» trước «so» trong cụm «were so many»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6D4ES9A4858Y893KXQQ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6DDVY4JHB59JCCGK8BP",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "have much so",
+            "much have so",
+            "so have much",
+            "have so much"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«much» đứng sau «so» theo trật tự «have so much».",
+            "«much» ở cuối cụm «have so much», sau «so».",
+            "Đặt «have» trước «so» trong cụm «have so much».",
+            "Trong câu này dùng «have so much». Khi điều bạn nhấn mạnh là số lượng, rất nhiều hoặc rất ít đến mức gây ra một kết quả, hãy đặt so trước many, much, few hoặc little, rồi đến danh từ và mệnh đề kết quả. Dù phía sau có danh từ, ở đây vẫn dùng so, vì so đang nói mức của many, much chứ không phải của danh từ: There were so many people that we couldn't get a table."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6D4ES9A4858Y893KXQQ-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6DDVY4JHB59JCCGK8BR",
+          "tokens": [
+            "We",
+            "so",
+            "had",
+            "little",
+            "time",
+            "that",
+            "we",
+            "skipped",
+            "breakfast."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had little so",
+            "had so little",
+            "little had so"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «had» trước «so» trong cụm «had so little». Khi điều bạn nhấn mạnh là số lượng, rất nhiều hoặc rất ít đến mức gây ra một kết quả, hãy đặt so trước many, much, few hoặc little, rồi đến danh từ và mệnh đề kết quả. Dù phía sau có danh từ, ở đây vẫn dùng so, vì so đang nói mức của many, much chứ không phải của danh từ: There were so many people that we couldn't get a table."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "so many / so few + N số nhiều + (that) + S + V · so much / so little + N không đếm được + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6DDVY4JHB59JCCGK8BN",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi điều bạn nhấn mạnh là số lượng, rất nhiều hoặc rất ít đến mức gây ra một kết quả, hãy đặt so trước many, much, few hoặc little, rồi đến danh từ và mệnh đề kết quả. Dù phía sau có danh từ, ở đây vẫn dùng so, vì so đang nói mức của many, much chứ không phải của danh từ: There were so many people that we couldn't get a table.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc so many / so few + N số nhiều + (that) + S + V · so much / so little + N không đếm được + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6DDVY4JHB59JCCGK8BN": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6DDVY4JHB59JCCGK8BP": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6DDVY4JHB59JCCGK8BR": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6DMMAM92C48B82MKJ9P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6DMMAM92C48B82MKJ9P-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6DS4MR82B9Q9BXFY5V9",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "an was such",
+            "was such an",
+            "was an such",
+            "such was an"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«an» ở cuối cụm «was such an», sau «such».",
+            "Trong câu này dùng «was such an». So và such cùng nhấn mạnh mức độ và cùng dẫn tới mệnh đề kết quả, chỉ khác phía sau. Nếu sau tính từ không có danh từ thì dùng so: The presentation was so interesting that nobody checked their phones. Nếu sau tính từ còn danh từ thì dùng such: It was such an interesting presentation that nobody checked their phones. Hai câu cùng nghĩa, chỉ khác cách tạo câu.",
+            "«an» đứng sau «such» theo trật tự «was such an».",
+            "Đặt «was» trước «such» trong cụm «was such an»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6DMMAM92C48B82MKJ9P-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6DMMAM92C48B82MKJ9Q",
+          "blankStart": 17,
+          "blankEnd": 35,
+          "options": [
+            "so was interesting",
+            "interesting was so",
+            "was interesting so",
+            "was so interesting"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «was» trước «so» trong cụm «was so interesting».",
+            "«interesting» ở cuối cụm «was so interesting», sau «so».",
+            "«interesting» đứng sau «so» theo trật tự «was so interesting».",
+            "Trong câu này dùng «was so interesting». So và such cùng nhấn mạnh mức độ và cùng dẫn tới mệnh đề kết quả, chỉ khác phía sau. Nếu sau tính từ không có danh từ thì dùng so: The presentation was so interesting that nobody checked their phones. Nếu sau tính từ còn danh từ thì dùng such: It was such an interesting presentation that nobody checked their phones. Hai câu cùng nghĩa, chỉ khác cách tạo câu."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6DMMAM92C48B82MKJ9P-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6DS4MR82B9Q9BXFY5VA",
+          "tokens": [
+            "Our",
+            "new",
+            "office",
+            "so",
+            "is",
+            "bright",
+            "that",
+            "we",
+            "rarely",
+            "turn",
+            "on",
+            "the",
+            "lights."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "bright is so",
+            "is so bright",
+            "is bright so"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «so» trong cụm «is so bright». So và such cùng nhấn mạnh mức độ và cùng dẫn tới mệnh đề kết quả, chỉ khác phía sau. Nếu sau tính từ không có danh từ thì dùng so: The presentation was so interesting that nobody checked their phones. Nếu sau tính từ còn danh từ thì dùng such: It was such an interesting presentation that nobody checked their phones. Hai câu cùng nghĩa, chỉ khác cách tạo câu."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "so + Adj / Adv (không có N theo sau) ↔ such + (a/an) + Adj + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6DMMAM92C48B82MKJ9Q",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "So và such cùng nhấn mạnh mức độ và cùng dẫn tới mệnh đề kết quả, chỉ khác phía sau. Nếu sau tính từ không có danh từ thì dùng so: The presentation was so interesting that nobody checked their phones. Nếu sau tính từ còn danh từ thì dùng such: It was such an interesting presentation that nobody checked their phones. Hai câu cùng nghĩa, chỉ khác cách tạo câu.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc so + Adj / Adv (không có N theo sau) ↔ such + (a/an) + Adj + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6DS4MR82B9Q9BXFY5V9": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6DMMAM92C48B82MKJ9Q": [
+            {
+              "start": 17,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6DS4MR82B9Q9BXFY5VA": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6E31114WY5HX6T1GZKS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6E31114WY5HX6T1GZKS-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6E8M60TEPPTYA6G8T9P",
+          "blankStart": 36,
+          "blankEnd": 46,
+          "options": [
+            "use for it",
+            "it use for",
+            "use it for",
+            "for use it"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«for» đứng sau «it» theo trật tự «use it for».",
+            "Đặt «use» trước «it» trong cụm «use it for».",
+            "Trong câu này dùng «use it for». Câu too… to đã học và câu so… that có thể cùng nói một ý: mức độ cao đến nỗi ai đó không làm được việc gì. Cách đổi: too thành so, thêm that cùng chủ ngữ là người không làm được, rồi to V thành can't (hiện tại) hoặc couldn't (quá khứ) cùng động từ nguyên thể. Ví dụ: The suitcase was too heavy for me to carry → The suitcase was so heavy that I couldn't carry it.",
+            "«for» ở cuối cụm «use it for», sau «it»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6E31114WY5HX6T1GZKS-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6E8M60TEPPTYA6G8T9N",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "that so cold",
+            "so cold that",
+            "so that cold",
+            "cold so that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«that» ở cuối cụm «so cold that», sau «cold».",
+            "Trong câu này dùng «so cold that». Câu too… to đã học và câu so… that có thể cùng nói một ý: mức độ cao đến nỗi ai đó không làm được việc gì. Cách đổi: too thành so, thêm that cùng chủ ngữ là người không làm được, rồi to V thành can't (hiện tại) hoặc couldn't (quá khứ) cùng động từ nguyên thể. Ví dụ: The suitcase was too heavy for me to carry → The suitcase was so heavy that I couldn't carry it.",
+            "«that» đứng sau «cold» theo trật tự «so cold that».",
+            "Đặt «so» trước «cold» trong cụm «so cold that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6E31114WY5HX6T1GZKS-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6E8M60TEPPTYA6G8T9Q",
+          "tokens": [
+            "The",
+            "new",
+            "manager",
+            "was",
+            "busy",
+            "so",
+            "that",
+            "she",
+            "couldn't",
+            "see",
+            "me."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "that so busy",
+            "so that busy",
+            "so busy that"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «so» trước «busy» trong cụm «so busy that». Câu too… to đã học và câu so… that có thể cùng nói một ý: mức độ cao đến nỗi ai đó không làm được việc gì. Cách đổi: too thành so, thêm that cùng chủ ngữ là người không làm được, rồi to V thành can't (hiện tại) hoặc couldn't (quá khứ) cùng động từ nguyên thể. Ví dụ: The suitcase was too heavy for me to carry → The suitcase was so heavy that I couldn't carry it."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + too + Adj + (for O) + to V → S + be + so + Adj + that + S + can't / couldn't + V (+ it / them / him / her)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6E31114WY5HX6T1GZKT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu too… to đã học và câu so… that có thể cùng nói một ý: mức độ cao đến nỗi ai đó không làm được việc gì. Cách đổi: too thành so, thêm that cùng chủ ngữ là người không làm được, rồi to V thành can't (hiện tại) hoặc couldn't (quá khứ) cùng động từ nguyên thể. Ví dụ: The suitcase was too heavy for me to carry → The suitcase was so heavy that I couldn't carry it.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + too + Adj + (for O) + to V → S + be + so + Adj + that + S + can't / couldn't + V (+ it / them / him / her)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6CH941D0KVBB0H55Q3G",
+        "sourceKey": "mixed-01M9M3J6CH941D0KVBB0H55Q3G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6CH941D0KVBB0H55Q3G",
+        "sourceKey": "mixed-01M9M3J6CH941D0KVBB0H55Q3G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6CXBFFM32ZMM8N8881Z",
+        "sourceKey": "mixed-01M9M3J6CXBFFM32ZMM8N8881Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6CXBFFM32ZMM8N8881Z",
+        "sourceKey": "mixed-01M9M3J6CXBFFM32ZMM8N8881Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6D4ES9A4858Y893KXQQ",
+        "sourceKey": "mixed-01M9M3J6D4ES9A4858Y893KXQQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6D4ES9A4858Y893KXQQ",
+        "sourceKey": "mixed-01M9M3J6D4ES9A4858Y893KXQQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6DMMAM92C48B82MKJ9P",
+        "sourceKey": "mixed-01M9M3J6DMMAM92C48B82MKJ9P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6DMMAM92C48B82MKJ9P",
+        "sourceKey": "mixed-01M9M3J6DMMAM92C48B82MKJ9P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6E31114WY5HX6T1GZKS",
+        "sourceKey": "mixed-01M9M3J6E31114WY5HX6T1GZKS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6E31114WY5HX6T1GZKS",
+        "sourceKey": "mixed-01M9M3J6E31114WY5HX6T1GZKS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

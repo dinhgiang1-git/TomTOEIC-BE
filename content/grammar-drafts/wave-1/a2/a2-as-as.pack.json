@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-as-as",
+  "lessonId": "01M9EYZ0Q7KWDPG5D0T1GV8V79",
+  "sourceSha256": "04b87beb8cf5795ff60981c8e984574080fd07ee8bd47a9e6a7ee20205d410b8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ0Q8G7R9PJSNPRPJBXFA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0Q8G7R9PJSNPRPJBXFA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0Q90VPSNJTTS9BYHXZG",
+          "blankStart": 10,
+          "blankEnd": 19,
+          "options": [
+            "as is big",
+            "big is as",
+            "is big as",
+            "is as big"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «as» trong cụm «is as big».",
+            "«big» ở cuối cụm «is as big», sau «as».",
+            "«big» đứng sau «as» theo trật tự «is as big».",
+            "Trong câu này dùng «is as big». Để nói hai người hay hai vật bằng nhau ở một mặt nào đó, đặt tính từ hoặc trạng từ ở dạng gốc vào giữa hai chữ as. Dùng tính từ khi nói người, vật thế nào (thường sau be): as tall as. Dùng trạng từ khi nói ai làm việc gì ra sao: as fast as, as carefully as."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0Q8G7R9PJSNPRPJBXFA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0QAVCZASE4B03VZ6CCK",
+          "blankStart": 17,
+          "blankEnd": 32,
+          "options": [
+            "is expensive as",
+            "as is expensive",
+            "is as expensive",
+            "expensive is as"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«expensive» đứng sau «as» theo trật tự «is as expensive».",
+            "Đặt «is» trước «as» trong cụm «is as expensive».",
+            "Trong câu này dùng «is as expensive». Để nói hai người hay hai vật bằng nhau ở một mặt nào đó, đặt tính từ hoặc trạng từ ở dạng gốc vào giữa hai chữ as. Dùng tính từ khi nói người, vật thế nào (thường sau be): as tall as. Dùng trạng từ khi nói ai làm việc gì ra sao: as fast as, as carefully as.",
+            "«expensive» ở cuối cụm «is as expensive», sau «as»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0Q8G7R9PJSNPRPJBXFA-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0QBF2ZWNSQA8YBBSP8E",
+          "tokens": [
+            "Minh",
+            "as",
+            "is",
+            "tall",
+            "as",
+            "his",
+            "father."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "tall is as",
+            "is as tall",
+            "is tall as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «as» trong cụm «is as tall». Để nói hai người hay hai vật bằng nhau ở một mặt nào đó, đặt tính từ hoặc trạng từ ở dạng gốc vào giữa hai chữ as. Dùng tính từ khi nói người, vật thế nào (thường sau be): as tall as. Dùng trạng từ khi nói ai làm việc gì ra sao: as fast as, as carefully as."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + as + Adj + as … · S + V + as + Adv + as …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0Q90VPSNJTTS9BYHXZG",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói hai người hay hai vật bằng nhau ở một mặt nào đó, đặt tính từ hoặc trạng từ ở dạng gốc vào giữa hai chữ as. Dùng tính từ khi nói người, vật thế nào (thường sau be): as tall as. Dùng trạng từ khi nói ai làm việc gì ra sao: as fast as, as carefully as.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + as + Adj + as … · S + V + as + Adv + as …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0Q90VPSNJTTS9BYHXZG": [
+            {
+              "start": 10,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0QAVCZASE4B03VZ6CCK": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0QBF2ZWNSQA8YBBSP8E": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0QZ5JD4NG0EH52JCPWS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0QZ5JD4NG0EH52JCPWS-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0R04WDMT3FZ02B2CZY8",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "isn't as clean",
+            "as isn't clean",
+            "clean isn't as",
+            "isn't clean as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «isn't as clean». Thêm not vào câu có as … as để nói bên đứng trước kém bên đứng sau: Tom isn't as tall as Ben nghĩa là Ben cao hơn Tom. Not đứng ở chỗ quen thuộc của câu phủ định: isn't / wasn't với be, don't / doesn't / didn't với động từ thường, can't với can.",
+            "Đặt «isn't» trước «as» trong cụm «isn't as clean».",
+            "«clean» ở cuối cụm «isn't as clean», sau «as».",
+            "«clean» đứng sau «as» theo trật tự «isn't as clean»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0QZ5JD4NG0EH52JCPWS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0R145FHBH28J9NAP7MG",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "fast isn't as",
+            "as isn't fast",
+            "isn't fast as",
+            "isn't as fast"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«fast» ở cuối cụm «isn't as fast», sau «as».",
+            "Đặt «isn't» trước «as» trong cụm «isn't as fast».",
+            "«fast» đứng sau «as» theo trật tự «isn't as fast».",
+            "Trong câu này dùng «isn't as fast». Thêm not vào câu có as … as để nói bên đứng trước kém bên đứng sau: Tom isn't as tall as Ben nghĩa là Ben cao hơn Tom. Not đứng ở chỗ quen thuộc của câu phủ định: isn't / wasn't với be, don't / doesn't / didn't với động từ thường, can't với can."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0QZ5JD4NG0EH52JCPWS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0R2YP6XGRXBGVKRR5H6",
+          "tokens": [
+            "I",
+            "don't",
+            "get",
+            "as",
+            "up",
+            "early",
+            "as",
+            "my",
+            "wife."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "up as early",
+            "up early as",
+            "early up as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «up» trước «as» trong cụm «up as early». Thêm not vào câu có as … as để nói bên đứng trước kém bên đứng sau: Tom isn't as tall as Ben nghĩa là Ben cao hơn Tom. Not đứng ở chỗ quen thuộc của câu phủ định: isn't / wasn't với be, don't / doesn't / didn't với động từ thường, can't với can."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be not / don't V / can't V + as + Adj / Adv + as …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0R04WDMT3FZ02B2CZY8",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thêm not vào câu có as … as để nói bên đứng trước kém bên đứng sau: Tom isn't as tall as Ben nghĩa là Ben cao hơn Tom. Not đứng ở chỗ quen thuộc của câu phủ định: isn't / wasn't với be, don't / doesn't / didn't với động từ thường, can't với can.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be not / don't V / can't V + as + Adj / Adv + as …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0R04WDMT3FZ02B2CZY8": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0R145FHBH28J9NAP7MG": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0R2YP6XGRXBGVKRR5H6": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0RPTE76B22SFCKDM23W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0RPTE76B22SFCKDM23W-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0RRB7MEYHRYNQZ8MNDM",
+          "blankStart": 11,
+          "blankEnd": 28,
+          "options": [
+            "early as possible",
+            "early possible as",
+            "as early possible",
+            "possible early as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «early as possible». Mẫu as … as possible nói một việc được làm (hoặc cần được làm) ở mức cao nhất có thể: nhanh nhất, sớm nhất, cẩn thận nhất có thể. Từ ở giữa vẫn ở dạng gốc và thường là trạng từ vì mẫu này hay đi với một hành động: as soon as possible, as quickly as possible.",
+            "«possible» đứng sau «as» theo trật tự «early as possible».",
+            "Đặt «early» trước «as» trong cụm «early as possible».",
+            "«possible» ở cuối cụm «early as possible», sau «as»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0RPTE76B22SFCKDM23W-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0RQKPE2MCJMVK6D1TVN",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "email soon as",
+            "soon email as",
+            "email as soon",
+            "as email soon"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«soon» đứng sau «as» theo trật tự «email as soon».",
+            "«soon» ở cuối cụm «email as soon», sau «as».",
+            "Trong câu này dùng «email as soon». Mẫu as … as possible nói một việc được làm (hoặc cần được làm) ở mức cao nhất có thể: nhanh nhất, sớm nhất, cẩn thận nhất có thể. Từ ở giữa vẫn ở dạng gốc và thường là trạng từ vì mẫu này hay đi với một hành động: as soon as possible, as quickly as possible.",
+            "Đặt «email» trước «as» trong cụm «email as soon»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0RPTE76B22SFCKDM23W-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0RT4PFX5SWKFWYTY0SM",
+          "tokens": [
+            "We",
+            "finished",
+            "the",
+            "as",
+            "report",
+            "quickly",
+            "as",
+            "possible."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "report quickly as",
+            "report as quickly",
+            "quickly report as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «report» trước «as» trong cụm «report as quickly». Mẫu as … as possible nói một việc được làm (hoặc cần được làm) ở mức cao nhất có thể: nhanh nhất, sớm nhất, cẩn thận nhất có thể. Từ ở giữa vẫn ở dạng gốc và thường là trạng từ vì mẫu này hay đi với một hành động: as soon as possible, as quickly as possible."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "as + Adj / Adv + as possible",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0RQKPE2MCJMVK6D1TVN",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mẫu as … as possible nói một việc được làm (hoặc cần được làm) ở mức cao nhất có thể: nhanh nhất, sớm nhất, cẩn thận nhất có thể. Từ ở giữa vẫn ở dạng gốc và thường là trạng từ vì mẫu này hay đi với một hành động: as soon as possible, as quickly as possible.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc as + Adj / Adv + as possible."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0RRB7MEYHRYNQZ8MNDM": [
+            {
+              "start": 11,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0RQKPE2MCJMVK6D1TVN": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0RT4PFX5SWKFWYTY0SM": [
+            {
+              "start": 16,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0SDAQ6J9C2MRG4FKBCE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0SDAQ6J9C2MRG4FKBCE-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0SEKG43N36AJQW35YCJ",
+          "blankStart": 13,
+          "blankEnd": 24,
+          "options": [
+            "same the as",
+            "the as same",
+            "as the same",
+            "the same as"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «the» trước «same» trong cụm «the same as».",
+            "«as» đứng sau «same» theo trật tự «the same as».",
+            "«as» ở cuối cụm «the same as», sau «same».",
+            "Trong câu này dùng «the same as». Ba cụm để nói giống hay khác, mỗi cụm có một từ đi kèm riêng cần học thuộc: the same as (giống hệt), similar to (gần giống), different from (khác với). Same luôn có the đứng trước và có thể kèm danh từ ở giữa: the same age as me, the same hotel as us."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0SDAQ6J9C2MRG4FKBCE-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ0SQ4DG0E7NXTDYSVQ66",
+          "blankStart": 22,
+          "blankEnd": 40,
+          "options": [
+            "different the from",
+            "the different from",
+            "different from the",
+            "from different the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «from» theo trật tự «different from the».",
+            "«the» ở cuối cụm «different from the», sau «from».",
+            "Trong câu này dùng «different from the». Ba cụm để nói giống hay khác, mỗi cụm có một từ đi kèm riêng cần học thuộc: the same as (giống hệt), similar to (gần giống), different from (khác với). Same luôn có the đứng trước và có thể kèm danh từ ở giữa: the same age as me, the same hotel as us.",
+            "Đặt «different» trước «from» trong cụm «different from the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0SDAQ6J9C2MRG4FKBCE-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ0SRKBATZBCM7ZG0GV15",
+          "tokens": [
+            "This",
+            "dress",
+            "is",
+            "to",
+            "similar",
+            "the",
+            "one",
+            "in",
+            "the",
+            "shop",
+            "window."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "similar to the",
+            "similar the to",
+            "the similar to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «similar» trước «to» trong cụm «similar to the». Ba cụm để nói giống hay khác, mỗi cụm có một từ đi kèm riêng cần học thuộc: the same as (giống hệt), similar to (gần giống), different from (khác với). Same luôn có the đứng trước và có thể kèm danh từ ở giữa: the same age as me, the same hotel as us."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the same (+ N) as · similar to · different from",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0SEKG43N36AJQW35YCJ",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ba cụm để nói giống hay khác, mỗi cụm có một từ đi kèm riêng cần học thuộc: the same as (giống hệt), similar to (gần giống), different from (khác với). Same luôn có the đứng trước và có thể kèm danh từ ở giữa: the same age as me, the same hotel as us.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the same (+ N) as · similar to · different from."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0SEKG43N36AJQW35YCJ": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0T5PCTN0PT686TG0C46",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0T5PCTN0PT686TG0C46-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0T7AVPFZGCQ09S8R0A3",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "sound like your",
+            "sound your like",
+            "your sound like",
+            "like sound your"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sound like your». Like còn có nghĩa \"giống như\"; khi đó nó không phải động từ \"thích\" và theo sau là danh từ hoặc đại từ tân ngữ: like her mum, like me. Hay gặp nhất là look like (trông giống). Like cũng đi sau các động từ như taste, sound; sau be, like nói hai người, vật giống nhau, với người thì thường là về tính cách.",
+            "«your» đứng sau «like» theo trật tự «sound like your».",
+            "«your» ở cuối cụm «sound like your», sau «like».",
+            "Đặt «sound» trước «like» trong cụm «sound like your»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0T5PCTN0PT686TG0C46-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0T8D9YTTJK9P3V43FFZ",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "doesn't look like",
+            "doesn't like look",
+            "look doesn't like",
+            "like doesn't look"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «doesn't look like». Like còn có nghĩa \"giống như\"; khi đó nó không phải động từ \"thích\" và theo sau là danh từ hoặc đại từ tân ngữ: like her mum, like me. Hay gặp nhất là look like (trông giống). Like cũng đi sau các động từ như taste, sound; sau be, like nói hai người, vật giống nhau, với người thì thường là về tính cách.",
+            "«like» đứng sau «look» theo trật tự «doesn't look like».",
+            "Đặt «doesn't» trước «look» trong cụm «doesn't look like».",
+            "«like» ở cuối cụm «doesn't look like», sau «look»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0T5PCTN0PT686TG0C46-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0TFC8E6F146NS68R3MX",
+          "tokens": [
+            "Does",
+            "this",
+            "look",
+            "room",
+            "like",
+            "the",
+            "photo?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "room look like",
+            "like room look",
+            "room like look"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «room» trước «look» trong cụm «room look like». Like còn có nghĩa \"giống như\"; khi đó nó không phải động từ \"thích\" và theo sau là danh từ hoặc đại từ tân ngữ: like her mum, like me. Hay gặp nhất là look like (trông giống). Like cũng đi sau các động từ như taste, sound; sau be, like nói hai người, vật giống nhau, với người thì thường là về tính cách."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "look / taste / sound / be + like + N / đại từ tân ngữ",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0T6BDESP9BHSVSZDA08",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Like còn có nghĩa \"giống như\"; khi đó nó không phải động từ \"thích\" và theo sau là danh từ hoặc đại từ tân ngữ: like her mum, like me. Hay gặp nhất là look like (trông giống). Like cũng đi sau các động từ như taste, sound; sau be, like nói hai người, vật giống nhau, với người thì thường là về tính cách.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc look / taste / sound / be + like + N / đại từ tân ngữ."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0T7AVPFZGCQ09S8R0A3": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0T8D9YTTJK9P3V43FFZ": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ0Q8G7R9PJSNPRPJBXFA",
+        "sourceKey": "mixed-01M9EYZ0Q8G7R9PJSNPRPJBXFA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0Q8G7R9PJSNPRPJBXFA",
+        "sourceKey": "mixed-01M9EYZ0Q8G7R9PJSNPRPJBXFA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0QZ5JD4NG0EH52JCPWS",
+        "sourceKey": "mixed-01M9EYZ0QZ5JD4NG0EH52JCPWS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0QZ5JD4NG0EH52JCPWS",
+        "sourceKey": "mixed-01M9EYZ0QZ5JD4NG0EH52JCPWS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0RPTE76B22SFCKDM23W",
+        "sourceKey": "mixed-01M9EYZ0RPTE76B22SFCKDM23W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0RPTE76B22SFCKDM23W",
+        "sourceKey": "mixed-01M9EYZ0RPTE76B22SFCKDM23W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0SDAQ6J9C2MRG4FKBCE",
+        "sourceKey": "mixed-01M9EYZ0SDAQ6J9C2MRG4FKBCE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0SDAQ6J9C2MRG4FKBCE",
+        "sourceKey": "mixed-01M9EYZ0SDAQ6J9C2MRG4FKBCE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0T5PCTN0PT686TG0C46",
+        "sourceKey": "mixed-01M9EYZ0T5PCTN0PT686TG0C46-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0T5PCTN0PT686TG0C46",
+        "sourceKey": "mixed-01M9EYZ0T5PCTN0PT686TG0C46-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-much-bigger-bigger-and-bigger",
+  "lessonId": "01M9M3J6ED6YCNQK7QTD6Q4QRS",
+  "sourceSha256": "33262409cfb5111d86959c92c4439f16cb8cd3aa6ab408ed143e63b6254881d1",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6ED6YCNQK7QTD6Q4QRT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6ED6YCNQK7QTD6Q4QRT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6EJ4Q7NWT561HK67WM3",
+          "blankStart": 13,
+          "blankEnd": 29,
+          "options": [
+            "slightly is more",
+            "more is slightly",
+            "is more slightly",
+            "is slightly more"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «slightly» trong cụm «is slightly more».",
+            "«more» ở cuối cụm «is slightly more», sau «slightly».",
+            "«more» đứng sau «slightly» theo trật tự «is slightly more».",
+            "Trong câu này dùng «is slightly more». Khi so sánh hai thứ, bạn có thể nói rõ chúng chênh nhau nhiều hay ít bằng cách đặt thêm một từ ngay trước so sánh hơn. Much, far, a lot nghĩa là hơn nhiều; a bit, slightly nghĩa là hơn một chút. Với tính từ dài, từ đó đứng trước more: This phone is much lighter than my old one, The taxi was slightly more expensive."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6ED6YCNQK7QTD6Q4QRT-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6EQCAXRGXT9VJP8KD9R",
+          "blankStart": 15,
+          "blankEnd": 26,
+          "options": [
+            "is far more",
+            "far is more",
+            "more is far",
+            "is more far"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is far more». Khi so sánh hai thứ, bạn có thể nói rõ chúng chênh nhau nhiều hay ít bằng cách đặt thêm một từ ngay trước so sánh hơn. Much, far, a lot nghĩa là hơn nhiều; a bit, slightly nghĩa là hơn một chút. Với tính từ dài, từ đó đứng trước more: This phone is much lighter than my old one, The taxi was slightly more expensive.",
+            "Đặt «is» trước «far» trong cụm «is far more».",
+            "«more» ở cuối cụm «is far more», sau «far».",
+            "«more» đứng sau «far» theo trật tự «is far more»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6ED6YCNQK7QTD6Q4QRT-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6ESCE42BG29XWM52YNX",
+          "tokens": [
+            "Is",
+            "the",
+            "7",
+            "o'clock",
+            "flight",
+            "lot",
+            "a",
+            "more",
+            "expensive?"
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "more a lot",
+            "a more lot",
+            "a lot more"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «a» trước «lot» trong cụm «a lot more». Khi so sánh hai thứ, bạn có thể nói rõ chúng chênh nhau nhiều hay ít bằng cách đặt thêm một từ ngay trước so sánh hơn. Much, far, a lot nghĩa là hơn nhiều; a bit, slightly nghĩa là hơn một chút. Với tính từ dài, từ đó đứng trước more: This phone is much lighter than my old one, The taxi was slightly more expensive."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "much / far / a lot · a bit / slightly + Adj-er / more Adj (+ than …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6EJ4Q7NWT561HK67WM1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi so sánh hai thứ, bạn có thể nói rõ chúng chênh nhau nhiều hay ít bằng cách đặt thêm một từ ngay trước so sánh hơn. Much, far, a lot nghĩa là hơn nhiều; a bit, slightly nghĩa là hơn một chút. Với tính từ dài, từ đó đứng trước more: This phone is much lighter than my old one, The taxi was slightly more expensive.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc much / far / a lot · a bit / slightly + Adj-er / more Adj (+ than …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6EJ4Q7NWT561HK67WM3": [
+            {
+              "start": 13,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6EYTG8GKMS3Q0DZ0ZWZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6EYTG8GKMS3Q0DZ0ZWZ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6F0VT6N46N2G7K3728J",
+          "blankStart": 50,
+          "blankEnd": 63,
+          "options": [
+            "was even more",
+            "more was even",
+            "even was more",
+            "was more even"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was even more». Dùng even trước so sánh hơn khi cái thứ nhất đã khá … rồi, mà cái thứ hai còn hơn thế nữa. Cách lập: even + so sánh hơn, với tính từ dài là even more + tính từ. Ví dụ: The old printer was slow, but the new one is even slower, nghĩa là cả hai máy đều chậm.",
+            "«more» ở cuối cụm «was even more», sau «even».",
+            "Đặt «was» trước «even» trong cụm «was even more».",
+            "«more» đứng sau «even» theo trật tự «was even more»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6EYTG8GKMS3Q0DZ0ZWZ-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6F59EN0CBES3WMX6TNQ",
+          "blankStart": 50,
+          "blankEnd": 63,
+          "options": [
+            "are more even",
+            "even are more",
+            "more are even",
+            "are even more"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«more» đứng sau «even» theo trật tự «are even more».",
+            "Đặt «are» trước «even» trong cụm «are even more».",
+            "«more» ở cuối cụm «are even more», sau «even».",
+            "Trong câu này dùng «are even more». Dùng even trước so sánh hơn khi cái thứ nhất đã khá … rồi, mà cái thứ hai còn hơn thế nữa. Cách lập: even + so sánh hơn, với tính từ dài là even more + tính từ. Ví dụ: The old printer was slow, but the new one is even slower, nghĩa là cả hai máy đều chậm."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6EYTG8GKMS3Q0DZ0ZWZ-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6F59EN0CBES3WMX6TNR",
+          "tokens": [
+            "Don't",
+            "take",
+            "the",
+            "side",
+            "roads;",
+            "they",
+            "even",
+            "are",
+            "more",
+            "crowded",
+            "than",
+            "the",
+            "motorway."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "are more even",
+            "more are even",
+            "are even more"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «even» trong cụm «are even more». Dùng even trước so sánh hơn khi cái thứ nhất đã khá … rồi, mà cái thứ hai còn hơn thế nữa. Cách lập: even + so sánh hơn, với tính từ dài là even more + tính từ. Ví dụ: The old printer was slow, but the new one is even slower, nghĩa là cả hai máy đều chậm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "even + Adj-er / more Adj (+ than …) · (still + Adj-er · Adj-er + still)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6EYTG8GKMS3Q0DZ0ZX0",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng even trước so sánh hơn khi cái thứ nhất đã khá … rồi, mà cái thứ hai còn hơn thế nữa. Cách lập: even + so sánh hơn, với tính từ dài là even more + tính từ. Ví dụ: The old printer was slow, but the new one is even slower, nghĩa là cả hai máy đều chậm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc even + Adj-er / more Adj (+ than …) · (still + Adj-er · Adj-er + still)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6F0VT6N46N2G7K3728J": [
+            {
+              "start": 50,
+              "end": 63,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6FBV266X62V6WNTKCHE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6FBV266X62V6WNTKCHE-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J6FBV266X62V6WNTKCHW",
+          "blankStart": 39,
+          "blankEnd": 54,
+          "options": [
+            "more become and",
+            "and become more",
+            "become and more",
+            "become more and"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «become» trước «more» trong cụm «become more and».",
+            "«and» ở cuối cụm «become more and», sau «more».",
+            "«and» đứng sau «more» theo trật tự «become more and».",
+            "Trong câu này dùng «become more and». Muốn nói một tính chất cứ tăng dần theo thời gian, bạn lặp lại so sánh hơn và nối bằng and. Tính từ ngắn thì lặp cả chữ: colder and colder, better and better. Tính từ dài thì chỉ lặp more, còn tính từ đứng sau một lần ở dạng thường: more and more popular. Ví dụ: My daughter is getting taller and taller."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6FBV266X62V6WNTKCHE-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6FBV266X62V6WNTKCHG",
+          "blankStart": 19,
+          "blankEnd": 36,
+          "options": [
+            "becoming more and",
+            "and becoming more",
+            "becoming and more",
+            "more becoming and"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «becoming more and». Muốn nói một tính chất cứ tăng dần theo thời gian, bạn lặp lại so sánh hơn và nối bằng and. Tính từ ngắn thì lặp cả chữ: colder and colder, better and better. Tính từ dài thì chỉ lặp more, còn tính từ đứng sau một lần ở dạng thường: more and more popular. Ví dụ: My daughter is getting taller and taller.",
+            "«and» ở cuối cụm «becoming more and», sau «more».",
+            "«and» đứng sau «more» theo trật tự «becoming more and».",
+            "Đặt «becoming» trước «more» trong cụm «becoming more and»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6FBV266X62V6WNTKCHE-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6FBV266X62V6WNTKCHK",
+          "tokens": [
+            "Flights",
+            "to",
+            "Da",
+            "Nang",
+            "are",
+            "more",
+            "getting",
+            "and",
+            "more",
+            "expensive."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "getting and more",
+            "getting more and",
+            "and getting more"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «getting» trước «more» trong cụm «getting more and». Muốn nói một tính chất cứ tăng dần theo thời gian, bạn lặp lại so sánh hơn và nối bằng and. Tính từ ngắn thì lặp cả chữ: colder and colder, better and better. Tính từ dài thì chỉ lặp more, còn tính từ đứng sau một lần ở dạng thường: more and more popular. Ví dụ: My daughter is getting taller and taller."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj-er and Adj-er · more and more + Adj · (get / become + …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6FBV266X62V6WNTKCHF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói một tính chất cứ tăng dần theo thời gian, bạn lặp lại so sánh hơn và nối bằng and. Tính từ ngắn thì lặp cả chữ: colder and colder, better and better. Tính từ dài thì chỉ lặp more, còn tính từ đứng sau một lần ở dạng thường: more and more popular. Ví dụ: My daughter is getting taller and taller.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj-er and Adj-er · more and more + Adj · (get / become + …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6FBV266X62V6WNTKCHG": [
+            {
+              "start": 19,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6FBV266X62V6WNTKCHK": [
+            {
+              "start": 23,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6FRBQ1CFSE74XZ22KSK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6FRBQ1CFSE74XZ22KSK-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6FRBQ1CFSE74XZ22KSM",
+          "blankStart": 25,
+          "blankEnd": 39,
+          "options": [
+            "as three times",
+            "three times as",
+            "three as times",
+            "times three as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«as» ở cuối cụm «three times as», sau «times».",
+            "Trong câu này dùng «three times as». Muốn nói thứ này gấp mấy lần thứ kia, bạn đặt số lần ngay trước cụm as … as đã học. Gấp đôi là twice, từ gấp ba trở đi là số + times: three times, ten times. Ví dụ: My new flat is twice as big as my old one.",
+            "«as» đứng sau «times» theo trật tự «three times as».",
+            "Đặt «three» trước «times» trong cụm «three times as»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6FRBQ1CFSE74XZ22KSK-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6FRBQ1CFSE74XZ22KSV",
+          "blankStart": 28,
+          "blankEnd": 42,
+          "options": [
+            "times three as",
+            "three as times",
+            "three times as",
+            "as three times"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «three» trước «times» trong cụm «three times as».",
+            "«as» đứng sau «times» theo trật tự «three times as».",
+            "Trong câu này dùng «three times as». Muốn nói thứ này gấp mấy lần thứ kia, bạn đặt số lần ngay trước cụm as … as đã học. Gấp đôi là twice, từ gấp ba trở đi là số + times: three times, ten times. Ví dụ: My new flat is twice as big as my old one.",
+            "«as» ở cuối cụm «three times as», sau «times»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6FRBQ1CFSE74XZ22KSK-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6FZA9MJS600JJQ1Z059",
+          "tokens": [
+            "Is",
+            "a",
+            "business-class",
+            "ticket",
+            "times",
+            "three",
+            "as",
+            "expensive",
+            "as",
+            "an",
+            "economy",
+            "one?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "three as times",
+            "as three times",
+            "three times as"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «three» trước «times» trong cụm «three times as». Muốn nói thứ này gấp mấy lần thứ kia, bạn đặt số lần ngay trước cụm as … as đã học. Gấp đôi là twice, từ gấp ba trở đi là số + times: three times, ten times. Ví dụ: My new flat is twice as big as my old one."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "twice / three times / N times + as + Adj + as … · (three times + Adj-er + than …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6FRBQ1CFSE74XZ22KSM",
+        "anchorSpans": [
+          {
+            "start": 25,
+            "end": 39,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói thứ này gấp mấy lần thứ kia, bạn đặt số lần ngay trước cụm as … as đã học. Gấp đôi là twice, từ gấp ba trở đi là số + times: three times, ten times. Ví dụ: My new flat is twice as big as my old one.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc twice / three times / N times + as + Adj + as … · (three times + Adj-er + than …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6FRBQ1CFSE74XZ22KSM": [
+            {
+              "start": 25,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6FZA9MJS600JJQ1Z05Q",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6FZA9MJS600JJQ1Z05Q-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6FZA9MJS600JJQ1Z05R",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "far by the",
+            "by the far",
+            "the by far",
+            "by far the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «by» trước «far» trong cụm «by far the».",
+            "«the» đứng sau «far» theo trật tự «by far the».",
+            "«the» ở cuối cụm «by far the», sau «far».",
+            "Trong câu này dùng «by far the». Thêm by far vào so sánh nhất khi muốn nói một người hay vật không chỉ đứng đầu mà còn bỏ xa phần còn lại. By far đứng ngay trước the: This is by far the best offer. Bạn cũng có thể đặt by far ở cuối cụm: the best offer by far."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6FZA9MJS600JJQ1Z05Q-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6FZA9MJS600JJQ1Z05S",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "far by the",
+            "by far the",
+            "by the far",
+            "the by far"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «by» trước «far» trong cụm «by far the».",
+            "Trong câu này dùng «by far the». Thêm by far vào so sánh nhất khi muốn nói một người hay vật không chỉ đứng đầu mà còn bỏ xa phần còn lại. By far đứng ngay trước the: This is by far the best offer. Bạn cũng có thể đặt by far ở cuối cụm: the best offer by far.",
+            "«the» đứng sau «far» theo trật tự «by far the».",
+            "«the» ở cuối cụm «by far the», sau «far»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6FZA9MJS600JJQ1Z05Q-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6FZA9MJS600JJQ1Z05T",
+          "tokens": [
+            "Anna",
+            "was",
+            "far",
+            "by",
+            "the",
+            "most",
+            "experienced",
+            "candidate."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the by far",
+            "by the far",
+            "by far the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «by» trước «far» trong cụm «by far the». Thêm by far vào so sánh nhất khi muốn nói một người hay vật không chỉ đứng đầu mà còn bỏ xa phần còn lại. By far đứng ngay trước the: This is by far the best offer. Bạn cũng có thể đặt by far ở cuối cụm: the best offer by far."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "by far + the + Adj-est / the most Adj · the + Adj-est (+ N) + by far",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6FZA9MJS600JJQ1Z05R",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thêm by far vào so sánh nhất khi muốn nói một người hay vật không chỉ đứng đầu mà còn bỏ xa phần còn lại. By far đứng ngay trước the: This is by far the best offer. Bạn cũng có thể đặt by far ở cuối cụm: the best offer by far.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc by far + the + Adj-est / the most Adj · the + Adj-est (+ N) + by far."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6FZA9MJS600JJQ1Z05R": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6FZA9MJS600JJQ1Z05S": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6FZA9MJS600JJQ1Z05T": [
+            {
+              "start": 9,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6ED6YCNQK7QTD6Q4QRT",
+        "sourceKey": "mixed-01M9M3J6ED6YCNQK7QTD6Q4QRT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6ED6YCNQK7QTD6Q4QRT",
+        "sourceKey": "mixed-01M9M3J6ED6YCNQK7QTD6Q4QRT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6EYTG8GKMS3Q0DZ0ZWZ",
+        "sourceKey": "mixed-01M9M3J6EYTG8GKMS3Q0DZ0ZWZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6EYTG8GKMS3Q0DZ0ZWZ",
+        "sourceKey": "mixed-01M9M3J6EYTG8GKMS3Q0DZ0ZWZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6FBV266X62V6WNTKCHE",
+        "sourceKey": "mixed-01M9M3J6FBV266X62V6WNTKCHE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6FBV266X62V6WNTKCHE",
+        "sourceKey": "mixed-01M9M3J6FBV266X62V6WNTKCHE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6FRBQ1CFSE74XZ22KSK",
+        "sourceKey": "mixed-01M9M3J6FRBQ1CFSE74XZ22KSK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6FRBQ1CFSE74XZ22KSK",
+        "sourceKey": "mixed-01M9M3J6FRBQ1CFSE74XZ22KSK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6FZA9MJS600JJQ1Z05Q",
+        "sourceKey": "mixed-01M9M3J6FZA9MJS600JJQ1Z05Q-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6FZA9MJS600JJQ1Z05Q",
+        "sourceKey": "mixed-01M9M3J6FZA9MJS600JJQ1Z05Q-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

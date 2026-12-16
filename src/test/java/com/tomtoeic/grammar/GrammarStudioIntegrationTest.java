@@ -19,7 +19,7 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 import static org.assertj.core.api.Assertions.*;
 
 @SpringBootTest(properties={"app.grammar.import-folder=false","spring.datasource.url=jdbc:h2:mem:grammarstudio;MODE=PostgreSQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1"}) @AutoConfigureMockMvc @ActiveProfiles("test")
-@Sql({"/grammar-api-test.sql","/grammar-mcq-test.sql","/grammar-studio-test.sql"}) @Transactional
+@Sql({"/grammar-api-test.sql","/grammar-mcq-test.sql","/grammar-studio-test.sql","/mixed-test.sql"}) @Transactional
 class GrammarStudioIntegrationTest {
     @Autowired MockMvc mvc;@Autowired JdbcClient db;@Autowired ObjectMapper json;@Autowired GrammarStudioSources sources;@Autowired GrammarStudioStore store;
     String book,lesson,pattern,example,exercise;
@@ -56,6 +56,97 @@ class GrammarStudioIntegrationTest {
     @Test void staleBossManifestDoesNotFallBackToAnUnreviewedRound()throws Exception{
         db.sql("INSERT INTO grammar.lesson_boss_blueprints(lesson_id,document,source_sha256) VALUES(:id,'{\"items\":[]}',:sha)").param("id",lesson).param("sha","0".repeat(64)).update();
         var quiz=getJson("/api/grammar/lessons/"+lesson+"/boss-quiz");assertThat(quiz.path("available").asBoolean()).isFalse();assertThat(quiz.path("coverage").path("coveredPatternCount").asInt()).isZero();
+    }
+
+
+    JsonNode signed(String path,String token,JsonNode data,int status)throws Exception{
+        var r=data==null?get(path):post(path).contentType(MediaType.APPLICATION_JSON).content(json.writeValueAsString(data));
+        return body(mvc.perform(r.header("Authorization",token)).andExpect(status().is(status)).andReturn());
+    }
+    ObjectNode submission(JsonNode q,String answer){
+        var d=json.createObjectNode().put("reviewSessionId",q.path("reviewSessionId").asText()).put("version",q.path("version").asText()).put("requestId",UUID.randomUUID().toString()).put("durationMs",4500);
+        var list=d.putArray("answers");
+        for(var i:q.path("items"))list.addObject().put("id",i.path("id").asText()).put("answer",answer);
+        return d;
+    }
+    @Test void mixedAccounts()throws Exception{
+        String a=admin(),b=admin(),url="/api/grammar/lessons/"+lesson+"/boss-quiz",status="/api/grammar/me/boss-status?book="+book;
+        mvc.perform(get(status)).andExpect(status().isUnauthorized());
+        var q=getJson(url+"?attemptSeed=abc");
+        assertThat(q.path("items").get(0).at("/question/tokens").size()).isGreaterThan(3);
+        var d=submission(q,"Wrong");
+        var wrong=signed(url+"/check",a,d,200);
+        assertThat(wrong.at("/items/0/referenceSentence").asText()).isEqualTo("I am here.");
+        assertThat(wrong.at("/items/0/explanationVi").asText()).isNotBlank();
+        assertThat(signed(status,a,null,200).path("weakPatternCount").asInt()).isOne();
+        assertThat(signed(status,b,null,200).path("lessons").size()).isZero();
+        String u="/api/grammar/books/"+book+"/review-quiz";
+        var in=json.createObjectNode().put("mode","weak").put("count",10);
+
+        var w=signed(u,a,in,200);
+        assertThat(w.path("available").asBoolean()).isTrue();
+        assertThat(signed(u,b,in,200).path("available").asBoolean()).isFalse();
+
+        assertThat(signed(u+"/check",a,submission(w,"I am here."),200).path("crownAwarded").asBoolean()).isFalse();
+        d=submission(q,"I am here.");
+        assertThat(signed(url+"/check",a,d,200).path("pointsAwarded").asInt()).isOne();
+        assertThat(signed(url+"/check",a,d,200).path("pointsAwarded").asInt()).isZero();
+        assertThat(signed(url+"/check",a,d.put("requestId",UUID.randomUUID().toString()),200).path("pointsAwarded").asInt()).isZero();
+        signed(u+"/check",b,submission(w,"I am here."),409);postJson(u,in,401);signed(url+"/check",a,d.put("durationMs",1),409);
+        assertThat(db.sql("SELECT count(*) FROM grammar.boss_attempts").query(Integer.class).single()).isEqualTo(4);
+        assertThat(db.sql("SELECT count(*) FROM analytics.learning_events WHERE skill_tag='boss_sentence_order'").query(Integer.class).single()).isEqualTo(9);
+        assertThat(signed(status,a,null,200).at("/lessons/"+lesson+"/bestPercent").asInt()).isEqualTo(100);
+        assertThat(signed(status,a,null,200).path("weakPatternCount").asInt()).isZero();
+    }
+    @Test void mixedKinds()throws Exception{
+        mcq(true);store.saveError(pattern,input(errorDoc()));
+        String url="/api/grammar/lessons/"+lesson+"/boss-quiz";
+        Set<String> kinds=new HashSet<>();
+        for(int n=0;n<30&&kinds.size()<3;n++){
+            var q=getJson(url+"?attemptSeed=case"+n);
+            assertThat(q.toString()).doesNotContain("correctIndex","explanationVi","errorTokenStart","referenceSentence","canonical");
+            var d=submission(q,"am");
+            for(var i:q.path("items")){
+                String k=i.path("kind").asText();kinds.add(k);
+                var a=(ObjectNode)d.path("answers").get(0);
+                for(var v:d.path("answers"))if(v.path("id").equals(i.path("id")))a=(ObjectNode)v;
+                if(!k.equals("cloze"))a.put("selectedIndex",0);
+                if(k.equals("error_spot"))a.put("errorTokenStart",1).put("errorTokenEnd",2);
+            }
+            assertThat(body(postJson(url+"/check",d,200)).path("correct").asInt()).isEqualTo(2);
+            postJson(url+"/check",d.put("version","stale"),409);
+        }
+        assertThat(kinds).containsExactlyInAnyOrder("cloze","mcq","error_spot");
+        var trap=body(postJson("/api/grammar/books/"+book+"/review-quiz",Map.of("mode","trap","trap","SV_AGREEMENT","count",10),200));
+        assertThat(trap.path("items").size()).isEqualTo(2);
+        var drill=body(postJson("/api/grammar/lessons/"+lesson+"/weak-drill",Map.of("patternIds",List.of(pattern)),200));
+        assertThat(drill.path("mode").asText()).isEqualTo("drill");
+        postJson("/api/grammar/lessons/"+lesson+"/weak-drill",Map.of("patternIds",List.of(id())),400);
+    }
+
+
+    @Test void quickAndExampleFallback()throws Exception{
+        for(int n=0;n<9;n++){
+            String pid=id();
+            db.sql("INSERT INTO grammar.patterns(id,lesson_id,slug,position,structure,short_meaning,definition,details_loaded) VALUES(:p,:l,:p,:n,'S + be','Meaning','Rule',true)").param("p",pid).param("l",lesson).param("n",n+1).update();
+            for(int j=0;j<2;j++)db.sql("INSERT INTO grammar.examples(id,pattern_id,position,example_en,example_vi) VALUES(:id,:p,:j,:en,'Chào bạn')").param("id",id()).param("p",pid).param("j",j).param("en",j==0?"We are here.":"I am here.").update();
+        }
+        String u="/api/grammar/lessons/"+lesson+"/boss-quiz";
+        var q=getJson(u+"?mode=quick&attemptSeed=demo");
+        assertThat(q.path("items").size()).isEqualTo(10);
+        assertThat(getJson(u).path("items").size()).isEqualTo(20);
+        var a=submission(q,"I am here.");
+        for(int i=0;i<q.path("items").size();i++){
+            var tokens=q.path("items").get(i).at("/question/tokens");
+            for(var token:tokens)if("We".equals(token.path("text").asText()))
+                ((ObjectNode)a.path("answers").get(i)).put("answer","We are here.");
+        }
+        var r=body(postJson(u+"/check",a,200));
+        assertThat(r.path("passed").asBoolean()).isTrue();
+        assertThat(r.path("crownAwarded").asBoolean()).isFalse();
+        postJson(u+"/check",a.put("reviewSessionId",q.path("reviewSessionId").asText()+"a"),409);
+        var bookQuiz=body(postJson("/api/grammar/books/"+book+"/review-quiz",Map.of("mode","mixed","count",15),200));
+        assertThat(bookQuiz.path("items").size()).isEqualTo(15);
     }
 
 }

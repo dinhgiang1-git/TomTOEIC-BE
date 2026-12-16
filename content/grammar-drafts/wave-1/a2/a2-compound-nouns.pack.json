@@ -1,0 +1,623 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-compound-nouns",
+  "lessonId": "01M9EYZ2VN0W2P9KHMN3SCFV7M",
+  "sourceSha256": "cf8cdb5ceeae9ef82a8e0322e2019e8492af285c691da62840f7f9cf0856daa4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2VPMSJN1XH19F80CV28",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2VPMSJN1XH19F80CV28-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2VQSQSHQ1WD784WQESB",
+          "blankStart": 6,
+          "blankEnd": 14,
+          "options": [
+            "car is a",
+            "is a car",
+            "a is car",
+            "is car a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«car» ở cuối cụm «is a car», sau «a».",
+            "Trong câu này dùng «is a car». Danh từ ghép là hai từ đi liền nhau tạo thành tên của một thứ. Từ đứng sau luôn là danh từ; từ đứng trước có thể là một danh từ (bus stop, bedroom), một tính từ (fast food, whiteboard) hoặc một động từ thêm -ing (washing machine, waiting room). Với V-ing, từ đứng trước cho biết vật đó dùng để làm gì: a waiting room là phòng để ngồi chờ.",
+            "Đặt «is» trước «a» trong cụm «is a car».",
+            "«car» đứng sau «a» theo trật tự «is a car»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2VPMSJN1XH19F80CV28-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2VRVY6DMKVP1WYV80G5",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "usually by pay",
+            "by usually pay",
+            "pay usually by",
+            "usually pay by"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«by» đứng sau «pay» theo trật tự «usually pay by».",
+            "«by» ở cuối cụm «usually pay by», sau «pay».",
+            "Đặt «usually» trước «pay» trong cụm «usually pay by».",
+            "Trong câu này dùng «usually pay by». Danh từ ghép là hai từ đi liền nhau tạo thành tên của một thứ. Từ đứng sau luôn là danh từ; từ đứng trước có thể là một danh từ (bus stop, bedroom), một tính từ (fast food, whiteboard) hoặc một động từ thêm -ing (washing machine, waiting room). Với V-ing, từ đứng trước cho biết vật đó dùng để làm gì: a waiting room là phòng để ngồi chờ."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2VPMSJN1XH19F80CV28-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2VRVY6DMKVP1WYV80G6",
+          "tokens": [
+            "Please",
+            "your",
+            "write",
+            "name",
+            "on",
+            "the",
+            "whiteboard."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "name write your",
+            "write name your",
+            "write your name"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «write» trước «your» trong cụm «write your name». Danh từ ghép là hai từ đi liền nhau tạo thành tên của một thứ. Từ đứng sau luôn là danh từ; từ đứng trước có thể là một danh từ (bus stop, bedroom), một tính từ (fast food, whiteboard) hoặc một động từ thêm -ing (washing machine, waiting room). Với V-ing, từ đứng trước cho biết vật đó dùng để làm gì: a waiting room là phòng để ngồi chờ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + N · Adj + N · V-ing + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2VQSQSHQ1WD784WQESB",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Danh từ ghép là hai từ đi liền nhau tạo thành tên của một thứ. Từ đứng sau luôn là danh từ; từ đứng trước có thể là một danh từ (bus stop, bedroom), một tính từ (fast food, whiteboard) hoặc một động từ thêm -ing (washing machine, waiting room). Với V-ing, từ đứng trước cho biết vật đó dùng để làm gì: a waiting room là phòng để ngồi chờ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + N · Adj + N · V-ing + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2VQSQSHQ1WD784WQESB": [
+            {
+              "start": 6,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2VRVY6DMKVP1WYV80G5": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2VRVY6DMKVP1WYV80G6": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2W9XGNRQ8RMV05RMS3X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2W9XGNRQ8RMV05RMS3X-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ2W9XGNRQ8RMV05RMS3Y",
+          "blankStart": 15,
+          "blankEnd": 23,
+          "options": [
+            "cup a of",
+            "a of cup",
+            "a cup of",
+            "of a cup"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «a» trước «cup» trong cụm «a cup of».",
+            "«of» đứng sau «cup» theo trật tự «a cup of».",
+            "Trong câu này dùng «a cup of». Trong danh từ ghép, từ đứng sau là danh từ chính, chỉ người hay vật thật sự được nói tới; từ đứng trước chỉ nói rõ thêm loại hay công dụng, giống một tính từ. Vì vậy đổi chỗ hai từ là đổi nghĩa: milk chocolate là sô-cô-la sữa, còn chocolate milk là sữa sô-cô-la; a shop window là tủ kính trưng bày của cửa hàng. A coffee cup là cái cốc dùng để uống cà phê (có thể đang rỗng), còn a cup of coffee là một cốc có cà phê bên trong.",
+            "«of» ở cuối cụm «a cup of», sau «cup»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2W9XGNRQ8RMV05RMS3X-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ2WNX0ZD5J9DXZMQJ4S9",
+          "blankStart": 9,
+          "blankEnd": 17,
+          "options": [
+            "a of cup",
+            "cup a of",
+            "of a cup",
+            "a cup of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» đứng sau «cup» theo trật tự «a cup of».",
+            "Đặt «a» trước «cup» trong cụm «a cup of».",
+            "«of» ở cuối cụm «a cup of», sau «cup».",
+            "Trong câu này dùng «a cup of». Trong danh từ ghép, từ đứng sau là danh từ chính, chỉ người hay vật thật sự được nói tới; từ đứng trước chỉ nói rõ thêm loại hay công dụng, giống một tính từ. Vì vậy đổi chỗ hai từ là đổi nghĩa: milk chocolate là sô-cô-la sữa, còn chocolate milk là sữa sô-cô-la; a shop window là tủ kính trưng bày của cửa hàng. A coffee cup là cái cốc dùng để uống cà phê (có thể đang rỗng), còn a cup of coffee là một cốc có cà phê bên trong."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2W9XGNRQ8RMV05RMS3X-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ2WE0FJJ9FB7TM6B1EF8",
+          "tokens": [
+            "I",
+            "drank",
+            "two",
+            "of",
+            "cups",
+            "tea",
+            "this",
+            "morning."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "tea cups of",
+            "cups tea of",
+            "cups of tea"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «cups» trước «of» trong cụm «cups of tea». Trong danh từ ghép, từ đứng sau là danh từ chính, chỉ người hay vật thật sự được nói tới; từ đứng trước chỉ nói rõ thêm loại hay công dụng, giống một tính từ. Vì vậy đổi chỗ hai từ là đổi nghĩa: milk chocolate là sô-cô-la sữa, còn chocolate milk là sữa sô-cô-la; a shop window là tủ kính trưng bày của cửa hàng. A coffee cup là cái cốc dùng để uống cà phê (có thể đang rỗng), còn a cup of coffee là một cốc có cà phê bên trong."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N phụ + N chính · a coffee cup ↔ a cup of coffee",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2W9XGNRQ8RMV05RMS3Y",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong danh từ ghép, từ đứng sau là danh từ chính, chỉ người hay vật thật sự được nói tới; từ đứng trước chỉ nói rõ thêm loại hay công dụng, giống một tính từ. Vì vậy đổi chỗ hai từ là đổi nghĩa: milk chocolate là sô-cô-la sữa, còn chocolate milk là sữa sô-cô-la; a shop window là tủ kính trưng bày của cửa hàng. A coffee cup là cái cốc dùng để uống cà phê (có thể đang rỗng), còn a cup of coffee là một cốc có cà phê bên trong.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N phụ + N chính · a coffee cup ↔ a cup of coffee."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2W9XGNRQ8RMV05RMS3Y": [
+            {
+              "start": 15,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2WVXPJW3452FH16C3E3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2WVXPJW3452FH16C3E3-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2WWJB1EK0Q9AJXM3JQ8",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "are two bus",
+            "are bus two",
+            "bus are two",
+            "two are bus"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are two bus». Khi nói từ hai cái trở lên, chỉ danh từ chính, tức là từ đứng sau, đổi sang số nhiều: bus stop → bus stops, credit card → credit cards. Từ đứng trước thường giữ số ít dù nghĩa của nó là nhiều: cửa hàng bán rất nhiều giày vẫn là a shoe shop. Danh từ chính đổi sang số nhiều theo quy tắc viết thông thường: toothbrush → toothbrushes, sandwich box → sandwich boxes.",
+            "«bus» đứng sau «two» theo trật tự «are two bus».",
+            "«bus» ở cuối cụm «are two bus», sau «two».",
+            "Đặt «are» trước «two» trong cụm «are two bus»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2WVXPJW3452FH16C3E3-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2WXCX2AJWD1STYHA1MS",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "need three more",
+            "need more three",
+            "three need more",
+            "more need three"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «need three more». Khi nói từ hai cái trở lên, chỉ danh từ chính, tức là từ đứng sau, đổi sang số nhiều: bus stop → bus stops, credit card → credit cards. Từ đứng trước thường giữ số ít dù nghĩa của nó là nhiều: cửa hàng bán rất nhiều giày vẫn là a shoe shop. Danh từ chính đổi sang số nhiều theo quy tắc viết thông thường: toothbrush → toothbrushes, sandwich box → sandwich boxes.",
+            "«more» đứng sau «three» theo trật tự «need three more».",
+            "Đặt «need» trước «three» trong cụm «need three more».",
+            "«more» ở cuối cụm «need three more», sau «three»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2WVXPJW3452FH16C3E3-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2WXCX2AJWD1STYHA1MT",
+          "tokens": [
+            "She",
+            "two",
+            "has",
+            "credit",
+            "cards."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "has two credit",
+            "has credit two",
+            "credit has two"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «has» trước «two» trong cụm «has two credit». Khi nói từ hai cái trở lên, chỉ danh từ chính, tức là từ đứng sau, đổi sang số nhiều: bus stop → bus stops, credit card → credit cards. Từ đứng trước thường giữ số ít dù nghĩa của nó là nhiều: cửa hàng bán rất nhiều giày vẫn là a shoe shop. Danh từ chính đổi sang số nhiều theo quy tắc viết thông thường: toothbrush → toothbrushes, sandwich box → sandwich boxes."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (số ít) + N chính + -s / -es",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2WWJB1EK0Q9AJXM3JQ8",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nói từ hai cái trở lên, chỉ danh từ chính, tức là từ đứng sau, đổi sang số nhiều: bus stop → bus stops, credit card → credit cards. Từ đứng trước thường giữ số ít dù nghĩa của nó là nhiều: cửa hàng bán rất nhiều giày vẫn là a shoe shop. Danh từ chính đổi sang số nhiều theo quy tắc viết thông thường: toothbrush → toothbrushes, sandwich box → sandwich boxes.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (số ít) + N chính + -s / -es."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2WWJB1EK0Q9AJXM3JQ8": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2WXCX2AJWD1STYHA1MS": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2WXCX2AJWD1STYHA1MT": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2XDRP7ET5P0VS0KENAB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2XDRP7ET5P0VS0KENAB-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2XEH7E2GQ45WXPWFHFE",
+          "blankStart": 26,
+          "blankEnd": 38,
+          "options": [
+            "break ten at",
+            "break at ten",
+            "ten break at",
+            "at break ten"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«ten» đứng sau «at» theo trật tự «break at ten».",
+            "Trong câu này dùng «break at ten». Để nói một thứ kéo dài bao lâu, bao nhiêu tuổi hay lớn cỡ nào, có thể đặt một con số cùng một danh từ ngay trước danh từ chính: a ten-minute break, a two-day course, a six-year-old girl. Cụm này đóng vai trò như tính từ nên danh từ trong cụm luôn ở số ít dù con số lớn hơn một, và các từ trong cụm được nối bằng dấu gạch nối. A / an ở đầu đi với danh từ chính.",
+            "«ten» ở cuối cụm «break at ten», sau «at».",
+            "Đặt «break» trước «at» trong cụm «break at ten»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2XDRP7ET5P0VS0KENAB-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2XF815751RHBRGYFNQR",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "daughter three is",
+            "daughter is three",
+            "is daughter three",
+            "three daughter is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«three» đứng sau «is» theo trật tự «daughter is three».",
+            "Trong câu này dùng «daughter is three». Để nói một thứ kéo dài bao lâu, bao nhiêu tuổi hay lớn cỡ nào, có thể đặt một con số cùng một danh từ ngay trước danh từ chính: a ten-minute break, a two-day course, a six-year-old girl. Cụm này đóng vai trò như tính từ nên danh từ trong cụm luôn ở số ít dù con số lớn hơn một, và các từ trong cụm được nối bằng dấu gạch nối. A / an ở đầu đi với danh từ chính.",
+            "Đặt «daughter» trước «is» trong cụm «daughter is three».",
+            "«three» ở cuối cụm «daughter is three», sau «is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2XDRP7ET5P0VS0KENAB-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2XG6THEN5G9MA70WD1E",
+          "tokens": [
+            "We",
+            "in",
+            "stayed",
+            "a",
+            "five-star",
+            "hotel."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "stayed in a",
+            "stayed a in",
+            "a stayed in"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «stayed» trước «in» trong cụm «stayed in a». Để nói một thứ kéo dài bao lâu, bao nhiêu tuổi hay lớn cỡ nào, có thể đặt một con số cùng một danh từ ngay trước danh từ chính: a ten-minute break, a two-day course, a six-year-old girl. Cụm này đóng vai trò như tính từ nên danh từ trong cụm luôn ở số ít dù con số lớn hơn một, và các từ trong cụm được nối bằng dấu gạch nối. A / an ở đầu đi với danh từ chính."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an + số-N (số ít) + N · a five-year-old + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2XEH7E2GQ45WXPWFHFE",
+        "anchorSpans": [
+          {
+            "start": 26,
+            "end": 38,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói một thứ kéo dài bao lâu, bao nhiêu tuổi hay lớn cỡ nào, có thể đặt một con số cùng một danh từ ngay trước danh từ chính: a ten-minute break, a two-day course, a six-year-old girl. Cụm này đóng vai trò như tính từ nên danh từ trong cụm luôn ở số ít dù con số lớn hơn một, và các từ trong cụm được nối bằng dấu gạch nối. A / an ở đầu đi với danh từ chính.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an + số-N (số ít) + N · a five-year-old + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2XEH7E2GQ45WXPWFHFE": [
+            {
+              "start": 26,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2XF815751RHBRGYFNQR": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2XG6THEN5G9MA70WD1E": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2XZ1BKA5HMKC7RKEKPS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2XZ1BKA5HMKC7RKEKPS-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2Y039GRNQ3APKSVFHFR",
+          "blankStart": 9,
+          "blankEnd": 25,
+          "options": [
+            "seen week's this",
+            "this seen week's",
+            "seen this week's",
+            "week's seen this"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«week's» đứng sau «this» theo trật tự «seen this week's».",
+            "Đặt «seen» trước «this» trong cụm «seen this week's».",
+            "Trong câu này dùng «seen this week's». Sở hữu cách còn dùng với từ chỉ thời gian theo hai cách. Cách một gắn sự vật với một thời điểm cụ thể: today's meeting (cuộc họp hôm nay), tomorrow's flight, this week's schedule. Cách hai nói sự việc kéo dài bao lâu: a week's holiday (kỳ nghỉ một tuần), two weeks' holiday. Danh từ số nhiều tận cùng bằng -s chỉ thêm dấu nháy, và khi con số từ hai trở lên thì không có a.",
+            "«week's» ở cuối cụm «seen this week's», sau «this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2XZ1BKA5HMKC7RKEKPS-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2Y039GRNQ3APKSVFHFQ",
+          "blankStart": 8,
+          "blankEnd": 25,
+          "options": [
+            "at meeting starts",
+            "meeting starts at",
+            "starts meeting at",
+            "meeting at starts"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» ở cuối cụm «meeting starts at», sau «starts».",
+            "Trong câu này dùng «meeting starts at». Sở hữu cách còn dùng với từ chỉ thời gian theo hai cách. Cách một gắn sự vật với một thời điểm cụ thể: today's meeting (cuộc họp hôm nay), tomorrow's flight, this week's schedule. Cách hai nói sự việc kéo dài bao lâu: a week's holiday (kỳ nghỉ một tuần), two weeks' holiday. Danh từ số nhiều tận cùng bằng -s chỉ thêm dấu nháy, và khi con số từ hai trở lên thì không có a.",
+            "Đặt «meeting» trước «starts» trong cụm «meeting starts at».",
+            "«at» đứng sau «starts» theo trật tự «meeting starts at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2XZ1BKA5HMKC7RKEKPS-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ2Y039GRNQ3APKSVFHFS",
+          "tokens": [
+            "I'm",
+            "a",
+            "taking",
+            "week's",
+            "holiday",
+            "in",
+            "July."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "taking a week's",
+            "taking week's a",
+            "week's taking a"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «taking» trước «a» trong cụm «taking a week's». Sở hữu cách còn dùng với từ chỉ thời gian theo hai cách. Cách một gắn sự vật với một thời điểm cụ thể: today's meeting (cuộc họp hôm nay), tomorrow's flight, this week's schedule. Cách hai nói sự việc kéo dài bao lâu: a week's holiday (kỳ nghỉ một tuần), two weeks' holiday. Danh từ số nhiều tận cùng bằng -s chỉ thêm dấu nháy, và khi con số từ hai trở lên thì không có a."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "today's / this week's + N · a week's + N · two weeks' + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2Y039GRNQ3APKSVFHFQ",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sở hữu cách còn dùng với từ chỉ thời gian theo hai cách. Cách một gắn sự vật với một thời điểm cụ thể: today's meeting (cuộc họp hôm nay), tomorrow's flight, this week's schedule. Cách hai nói sự việc kéo dài bao lâu: a week's holiday (kỳ nghỉ một tuần), two weeks' holiday. Danh từ số nhiều tận cùng bằng -s chỉ thêm dấu nháy, và khi con số từ hai trở lên thì không có a.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc today's / this week's + N · a week's + N · two weeks' + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2Y039GRNQ3APKSVFHFR": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2Y039GRNQ3APKSVFHFQ": [
+            {
+              "start": 8,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2Y039GRNQ3APKSVFHFS": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2VPMSJN1XH19F80CV28",
+        "sourceKey": "mixed-01M9EYZ2VPMSJN1XH19F80CV28-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2VPMSJN1XH19F80CV28",
+        "sourceKey": "mixed-01M9EYZ2VPMSJN1XH19F80CV28-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2W9XGNRQ8RMV05RMS3X",
+        "sourceKey": "mixed-01M9EYZ2W9XGNRQ8RMV05RMS3X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2W9XGNRQ8RMV05RMS3X",
+        "sourceKey": "mixed-01M9EYZ2W9XGNRQ8RMV05RMS3X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2WVXPJW3452FH16C3E3",
+        "sourceKey": "mixed-01M9EYZ2WVXPJW3452FH16C3E3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2WVXPJW3452FH16C3E3",
+        "sourceKey": "mixed-01M9EYZ2WVXPJW3452FH16C3E3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2XDRP7ET5P0VS0KENAB",
+        "sourceKey": "mixed-01M9EYZ2XDRP7ET5P0VS0KENAB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2XDRP7ET5P0VS0KENAB",
+        "sourceKey": "mixed-01M9EYZ2XDRP7ET5P0VS0KENAB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2XZ1BKA5HMKC7RKEKPS",
+        "sourceKey": "mixed-01M9EYZ2XZ1BKA5HMKC7RKEKPS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2XZ1BKA5HMKC7RKEKPS",
+        "sourceKey": "mixed-01M9EYZ2XZ1BKA5HMKC7RKEKPS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

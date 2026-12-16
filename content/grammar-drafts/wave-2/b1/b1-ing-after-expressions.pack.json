@@ -1,0 +1,686 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-ing-after-expressions",
+  "lessonId": "01M9M3J5MMD5V1JQQ491RSACSY",
+  "sourceSha256": "ccb51c47bcb9ccfc27883f5a548b14523b99444c47b0ba047ad7878aa77ed16c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5MQBRTPR07CZK27KN60",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5MQBRTPR07CZK27KN60-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5MQBRTPR07CZK27KN62",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "is reading worth",
+            "is worth reading",
+            "reading is worth",
+            "worth is reading"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«reading» đứng sau «worth» theo trật tự «is worth reading».",
+            "Trong câu này dùng «is worth reading». Be worth nghĩa là đáng, dùng để nhận xét một việc có đáng làm hay không. Việc đó đứng ngay sau worth và luôn ở dạng -ing, vì worth đứng trước được một danh từ (worth the money), nên việc làm cũng mang dạng danh từ là V-ing. Ví dụ: The new café is worth trying.",
+            "«reading» ở cuối cụm «is worth reading», sau «worth».",
+            "Đặt «is» trước «worth» trong cụm «is worth reading»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5MQBRTPR07CZK27KN60-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5MS26R4WRS1FGKQX6S0",
+          "blankStart": 10,
+          "blankEnd": 33,
+          "options": [
+            "definitely seeing worth",
+            "worth definitely seeing",
+            "definitely worth seeing",
+            "seeing definitely worth"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«seeing» đứng sau «worth» theo trật tự «definitely worth seeing».",
+            "Đặt «definitely» trước «worth» trong cụm «definitely worth seeing».",
+            "Trong câu này dùng «definitely worth seeing». Be worth nghĩa là đáng, dùng để nhận xét một việc có đáng làm hay không. Việc đó đứng ngay sau worth và luôn ở dạng -ing, vì worth đứng trước được một danh từ (worth the money), nên việc làm cũng mang dạng danh từ là V-ing. Ví dụ: The new café is worth trying.",
+            "«seeing» ở cuối cụm «definitely worth seeing», sau «worth»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5MQBRTPR07CZK27KN60-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5MWF3W4QK4HQ076JXPV",
+          "tokens": [
+            "Her",
+            "advice",
+            "is",
+            "worth",
+            "always",
+            "listening",
+            "to."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "always listening worth",
+            "listening always worth",
+            "always worth listening"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «always» trước «worth» trong cụm «always worth listening». Be worth nghĩa là đáng, dùng để nhận xét một việc có đáng làm hay không. Việc đó đứng ngay sau worth và luôn ở dạng -ing, vì worth đứng trước được một danh từ (worth the money), nên việc làm cũng mang dạng danh từ là V-ing. Ví dụ: The new café is worth trying."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + (not) worth + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5MQBRTPR07CZK27KN61",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Be worth nghĩa là đáng, dùng để nhận xét một việc có đáng làm hay không. Việc đó đứng ngay sau worth và luôn ở dạng -ing, vì worth đứng trước được một danh từ (worth the money), nên việc làm cũng mang dạng danh từ là V-ing. Ví dụ: The new café is worth trying.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + (not) worth + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5MQBRTPR07CZK27KN62": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5MS26R4WRS1FGKQX6S0": [
+            {
+              "start": 10,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5N3MNEJFBRP4T6P0FVK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5N3MNEJFBRP4T6P0FVK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5N5EPBGDAZY1BE0R9NM",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "no in point",
+            "no point in",
+            "in no point",
+            "point no in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» đứng sau «point» theo trật tự «no point in».",
+            "Trong câu này dùng «no point in». Can't help + V-ing nghĩa là không nhịn được, không kìm được việc gì; nói về quá khứ thì dùng couldn't help. It's no use + V-ing và there's no point (in) + V-ing đều nghĩa là làm việc đó cũng vô ích, chẳng được gì. Ví dụ: It's no use calling him now.",
+            "«in» ở cuối cụm «no point in», sau «point».",
+            "Đặt «no» trước «point» trong cụm «no point in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5N3MNEJFBRP4T6P0FVK-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5N7CVD9RK0DXE5J6D8X",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "no in point",
+            "no point in",
+            "point no in",
+            "in no point"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» đứng sau «point» theo trật tự «no point in».",
+            "Trong câu này dùng «no point in». Can't help + V-ing nghĩa là không nhịn được, không kìm được việc gì; nói về quá khứ thì dùng couldn't help. It's no use + V-ing và there's no point (in) + V-ing đều nghĩa là làm việc đó cũng vô ích, chẳng được gì. Ví dụ: It's no use calling him now.",
+            "Đặt «no» trước «point» trong cụm «no point in».",
+            "«in» ở cuối cụm «no point in», sau «point»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5N3MNEJFBRP4T6P0FVK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5ND2V3F5R6CYZYBS40Z",
+          "tokens": [
+            "There's",
+            "point",
+            "no",
+            "in",
+            "waiting",
+            "any",
+            "longer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "no in point",
+            "in no point",
+            "no point in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «no» trước «point» trong cụm «no point in». Can't help + V-ing nghĩa là không nhịn được, không kìm được việc gì; nói về quá khứ thì dùng couldn't help. It's no use + V-ing và there's no point (in) + V-ing đều nghĩa là làm việc đó cũng vô ích, chẳng được gì. Ví dụ: It's no use calling him now."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "can't help + V-ing · it's no use + V-ing · there's no point (in) + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5N4X78PB152M9F1HVSH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Can't help + V-ing nghĩa là không nhịn được, không kìm được việc gì; nói về quá khứ thì dùng couldn't help. It's no use + V-ing và there's no point (in) + V-ing đều nghĩa là làm việc đó cũng vô ích, chẳng được gì. Ví dụ: It's no use calling him now.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc can't help + V-ing · it's no use + V-ing · there's no point (in) + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5N5EPBGDAZY1BE0R9NM": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5ND2V3F5R6CYZYBS416",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5ND2V3F5R6CYZYBS416-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5ND2V3F5R6CYZYBS41C",
+          "blankStart": 20,
+          "blankEnd": 38,
+          "options": [
+            "in have difficulty",
+            "difficulty have in",
+            "have in difficulty",
+            "have difficulty in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«in» ở cuối cụm «have difficulty in», sau «difficulty».",
+            "Đặt «have» trước «difficulty» trong cụm «have difficulty in».",
+            "«in» đứng sau «difficulty» theo trật tự «have difficulty in».",
+            "Trong câu này dùng «have difficulty in». Have difficulty và have trouble dùng khi muốn nói làm một việc gì đó thấy khó, vất vả. Việc làm đứng ngay sau và ở dạng -ing; có thể thêm in ở giữa nhưng câu không có in hay gặp hơn. Ví dụ: I have trouble remembering new names."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5ND2V3F5R6CYZYBS416-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5ND2V3F5R6CYZYBS417",
+          "blankStart": 2,
+          "blankEnd": 29,
+          "options": [
+            "remembering have difficulty",
+            "difficulty have remembering",
+            "have remembering difficulty",
+            "have difficulty remembering"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«remembering» ở cuối cụm «have difficulty remembering», sau «difficulty».",
+            "Đặt «have» trước «difficulty» trong cụm «have difficulty remembering».",
+            "«remembering» đứng sau «difficulty» theo trật tự «have difficulty remembering».",
+            "Trong câu này dùng «have difficulty remembering». Have difficulty và have trouble dùng khi muốn nói làm một việc gì đó thấy khó, vất vả. Việc làm đứng ngay sau và ở dạng -ing; có thể thêm in ở giữa nhưng câu không có in hay gặp hơn. Ví dụ: I have trouble remembering new names."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5ND2V3F5R6CYZYBS416-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5ND2V3F5R6CYZYBS41B",
+          "tokens": [
+            "Many",
+            "new",
+            "have",
+            "staff",
+            "trouble",
+            "using",
+            "the",
+            "booking",
+            "system."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "staff trouble have",
+            "staff have trouble",
+            "trouble staff have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «staff» trước «have» trong cụm «staff have trouble». Have difficulty và have trouble dùng khi muốn nói làm một việc gì đó thấy khó, vất vả. Việc làm đứng ngay sau và ở dạng -ing; có thể thêm in ở giữa nhưng câu không có in hay gặp hơn. Ví dụ: I have trouble remembering new names."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have difficulty (in) + V-ing · S + have trouble (in) + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5ND2V3F5R6CYZYBS417",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Have difficulty và have trouble dùng khi muốn nói làm một việc gì đó thấy khó, vất vả. Việc làm đứng ngay sau và ở dạng -ing; có thể thêm in ở giữa nhưng câu không có in hay gặp hơn. Ví dụ: I have trouble remembering new names.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have difficulty (in) + V-ing · S + have trouble (in) + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5ND2V3F5R6CYZYBS41C": [
+            {
+              "start": 20,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ND2V3F5R6CYZYBS417": [
+            {
+              "start": 2,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ND2V3F5R6CYZYBS41B": [
+            {
+              "start": 9,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5NTKF59XS4D8AFQMD8B",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5NTKF59XS4D8AFQMD8B-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5P1X5HG2FZYMAHSH48D",
+          "blankStart": 16,
+          "blankEnd": 30,
+          "options": [
+            "waste on money",
+            "money waste on",
+            "waste money on",
+            "on waste money"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«on» đứng sau «money» theo trật tự «waste money on».",
+            "Đặt «waste» trước «money» trong cụm «waste money on».",
+            "Trong câu này dùng «waste money on». Spend là bỏ ra, dành; waste là phí, lãng phí. Sau spend hoặc waste là thời gian hay tiền, rồi đến việc làm ở dạng -ing. Ví dụ: I spent an hour looking for my keys.",
+            "«on» ở cuối cụm «waste money on», sau «money»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5NTKF59XS4D8AFQMD8B-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5NTKF59XS4D8AFQMD8G",
+          "blankStart": 6,
+          "blankEnd": 25,
+          "options": [
+            "worrying waste time",
+            "time waste worrying",
+            "waste worrying time",
+            "waste time worrying"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«worrying» ở cuối cụm «waste time worrying», sau «time».",
+            "Đặt «waste» trước «time» trong cụm «waste time worrying».",
+            "«worrying» đứng sau «time» theo trật tự «waste time worrying».",
+            "Trong câu này dùng «waste time worrying». Spend là bỏ ra, dành; waste là phí, lãng phí. Sau spend hoặc waste là thời gian hay tiền, rồi đến việc làm ở dạng -ing. Ví dụ: I spent an hour looking for my keys."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5NTKF59XS4D8AFQMD8B-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5P1X5HG2FZYMAHSH487",
+          "tokens": [
+            "Don't",
+            "time",
+            "waste",
+            "waiting",
+            "for",
+            "him."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "waiting waste time",
+            "waste time waiting",
+            "waste waiting time"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «waste» trước «time» trong cụm «waste time waiting». Spend là bỏ ra, dành; waste là phí, lãng phí. Sau spend hoặc waste là thời gian hay tiền, rồi đến việc làm ở dạng -ing. Ví dụ: I spent an hour looking for my keys."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + spend / waste + time/money + V-ing · spend / waste + time/money + on + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5NTKF59XS4D8AFQMD8C",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Spend là bỏ ra, dành; waste là phí, lãng phí. Sau spend hoặc waste là thời gian hay tiền, rồi đến việc làm ở dạng -ing. Ví dụ: I spent an hour looking for my keys.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + spend / waste + time/money + V-ing · spend / waste + time/money + on + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5NTKF59XS4D8AFQMD8G": [
+            {
+              "start": 6,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5P1X5HG2FZYMAHSH48G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5P1X5HG2FZYMAHSH48G-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5PBZ5Z8JP7P4NRW121P",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "take it to",
+            "it to take",
+            "it take to",
+            "to it take"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «it» trước «take» trong cụm «it take to».",
+            "«to» đứng sau «take» theo trật tự «it take to».",
+            "Trong câu này dùng «it take to». Muốn nói một việc mất bao lâu, bạn có hai cách. Cách một bắt đầu bằng It takes, sau đó là người, thời gian và to V: It took me two hours to finish the report. Cách hai đưa người lên làm chủ ngữ và dùng spend + thời gian + V-ing: I spent two hours finishing the report.",
+            "«to» ở cuối cụm «it take to», sau «take»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5P1X5HG2FZYMAHSH48G-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5P1X5HG2FZYMAHSH48M",
+          "blankStart": 9,
+          "blankEnd": 20,
+          "options": [
+            "take did it",
+            "did it take",
+            "it did take",
+            "did take it"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«take» ở cuối cụm «did it take», sau «it».",
+            "Trong câu này dùng «did it take». Muốn nói một việc mất bao lâu, bạn có hai cách. Cách một bắt đầu bằng It takes, sau đó là người, thời gian và to V: It took me two hours to finish the report. Cách hai đưa người lên làm chủ ngữ và dùng spend + thời gian + V-ing: I spent two hours finishing the report.",
+            "Đặt «did» trước «it» trong cụm «did it take».",
+            "«take» đứng sau «it» theo trật tự «did it take»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5P1X5HG2FZYMAHSH48G-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5PBZ5Z8JP7P4NRW121X",
+          "tokens": [
+            "Did",
+            "take",
+            "it",
+            "him",
+            "long",
+            "to",
+            "learn",
+            "Vietnamese?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it take him",
+            "him it take",
+            "it him take"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «it» trước «take» trong cụm «it take him». Muốn nói một việc mất bao lâu, bạn có hai cách. Cách một bắt đầu bằng It takes, sau đó là người, thời gian và to V: It took me two hours to finish the report. Cách hai đưa người lên làm chủ ngữ và dùng spend + thời gian + V-ing: I spent two hours finishing the report."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It + take + (O) + time + to V ↔ S + spend + time + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5P1X5HG2FZYMAHSH48H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói một việc mất bao lâu, bạn có hai cách. Cách một bắt đầu bằng It takes, sau đó là người, thời gian và to V: It took me two hours to finish the report. Cách hai đưa người lên làm chủ ngữ và dùng spend + thời gian + V-ing: I spent two hours finishing the report.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It + take + (O) + time + to V ↔ S + spend + time + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5P1X5HG2FZYMAHSH48M": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5PBZ5Z8JP7P4NRW1228",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5PBZ5Z8JP7P4NRW1228-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5PBZ5Z8JP7P4NRW1229",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "look forward to",
+            "look to forward",
+            "forward look to",
+            "to look forward"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «look forward to». Trong một số cụm cố định, to không phải to của động từ nguyên thể mà là giới từ, giống in hay at. Sau giới từ, việc làm ở dạng -ing, nên ta viết I look forward to seeing you. Bốn cụm cần nhớ: look forward to (mong chờ), object to (phản đối), be accustomed to (quen với), when it comes to (cứ nói đến).",
+            "«to» đứng sau «forward» theo trật tự «look forward to».",
+            "Đặt «look» trước «forward» trong cụm «look forward to».",
+            "«to» ở cuối cụm «look forward to», sau «forward»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5PBZ5Z8JP7P4NRW1228-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5PMCYXRQM24S1S7KVQ1",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "to it comes",
+            "it comes to",
+            "it to comes",
+            "comes it to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «it comes to», sau «comes».",
+            "Trong câu này dùng «it comes to». Trong một số cụm cố định, to không phải to của động từ nguyên thể mà là giới từ, giống in hay at. Sau giới từ, việc làm ở dạng -ing, nên ta viết I look forward to seeing you. Bốn cụm cần nhớ: look forward to (mong chờ), object to (phản đối), be accustomed to (quen với), when it comes to (cứ nói đến).",
+            "«to» đứng sau «comes» theo trật tự «it comes to».",
+            "Đặt «it» trước «comes» trong cụm «it comes to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5PBZ5Z8JP7P4NRW1228-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5PMCYXRQM24S1S7KVQ3",
+          "tokens": [
+            "We",
+            "forward",
+            "look",
+            "to",
+            "working",
+            "with",
+            "your",
+            "company."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "look forward to",
+            "look to forward",
+            "to look forward"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «look» trước «forward» trong cụm «look forward to». Trong một số cụm cố định, to không phải to của động từ nguyên thể mà là giới từ, giống in hay at. Sau giới từ, việc làm ở dạng -ing, nên ta viết I look forward to seeing you. Bốn cụm cần nhớ: look forward to (mong chờ), object to (phản đối), be accustomed to (quen với), when it comes to (cứ nói đến)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "look forward to · object to · be accustomed to · when it comes to + V-ing / N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5PBZ5Z8JP7P4NRW1229",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong một số cụm cố định, to không phải to của động từ nguyên thể mà là giới từ, giống in hay at. Sau giới từ, việc làm ở dạng -ing, nên ta viết I look forward to seeing you. Bốn cụm cần nhớ: look forward to (mong chờ), object to (phản đối), be accustomed to (quen với), when it comes to (cứ nói đến).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc look forward to · object to · be accustomed to · when it comes to + V-ing / N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5PBZ5Z8JP7P4NRW1229": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5PMCYXRQM24S1S7KVQ1": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5MQBRTPR07CZK27KN60",
+        "sourceKey": "mixed-01M9M3J5MQBRTPR07CZK27KN60-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5MQBRTPR07CZK27KN60",
+        "sourceKey": "mixed-01M9M3J5MQBRTPR07CZK27KN60-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5N3MNEJFBRP4T6P0FVK",
+        "sourceKey": "mixed-01M9M3J5N3MNEJFBRP4T6P0FVK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5N3MNEJFBRP4T6P0FVK",
+        "sourceKey": "mixed-01M9M3J5N3MNEJFBRP4T6P0FVK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5ND2V3F5R6CYZYBS416",
+        "sourceKey": "mixed-01M9M3J5ND2V3F5R6CYZYBS416-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5ND2V3F5R6CYZYBS416",
+        "sourceKey": "mixed-01M9M3J5ND2V3F5R6CYZYBS416-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5NTKF59XS4D8AFQMD8B",
+        "sourceKey": "mixed-01M9M3J5NTKF59XS4D8AFQMD8B-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5NTKF59XS4D8AFQMD8B",
+        "sourceKey": "mixed-01M9M3J5NTKF59XS4D8AFQMD8B-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5P1X5HG2FZYMAHSH48G",
+        "sourceKey": "mixed-01M9M3J5P1X5HG2FZYMAHSH48G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5P1X5HG2FZYMAHSH48G",
+        "sourceKey": "mixed-01M9M3J5P1X5HG2FZYMAHSH48G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5PBZ5Z8JP7P4NRW1228",
+        "sourceKey": "mixed-01M9M3J5PBZ5Z8JP7P4NRW1228-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5PBZ5Z8JP7P4NRW1228",
+        "sourceKey": "mixed-01M9M3J5PBZ5Z8JP7P4NRW1228-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

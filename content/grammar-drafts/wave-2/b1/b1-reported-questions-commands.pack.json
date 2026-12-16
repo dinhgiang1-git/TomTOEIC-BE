@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-reported-questions-commands",
+  "lessonId": "01M9M3J7ERF7DG7ET9K7NS4HN4",
+  "sourceSha256": "e8b7e0e7832b30c822a54118bd13d0b036d15fc2a9df8a3bd95cffcca727e6a7",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7ERF7DG7ET9K7NS4HN5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7ERF7DG7ET9K7NS4HN5-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7ERF7DG7ET9K7NS4HN7",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "manager asked whether",
+            "manager whether asked",
+            "asked manager whether",
+            "whether manager asked"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «manager asked whether». Khi kể lại một câu hỏi Yes/No (loại câu trả lời có hoặc không), bạn dùng asked rồi thêm if hoặc whether, nghĩa là liệu … có … không. If ở đây không có nghĩa là nếu. Sau if là chủ ngữ rồi đến động từ như câu kể bình thường, bỏ do, does, did dùng để hỏi, và động từ lùi một bậc: Are you busy? thành She asked me if I was busy.",
+            "«whether» đứng sau «asked» theo trật tự «manager asked whether».",
+            "Đặt «manager» trước «asked» trong cụm «manager asked whether».",
+            "«whether» ở cuối cụm «manager asked whether», sau «asked»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7ERF7DG7ET9K7NS4HN5-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7ERF7DG7ET9K7NS4HN8",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "if customer asked",
+            "customer if asked",
+            "asked customer if",
+            "customer asked if"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«if» ở cuối cụm «customer asked if», sau «asked».",
+            "«if» đứng sau «asked» theo trật tự «customer asked if».",
+            "Đặt «customer» trước «asked» trong cụm «customer asked if».",
+            "Trong câu này dùng «customer asked if». Khi kể lại một câu hỏi Yes/No (loại câu trả lời có hoặc không), bạn dùng asked rồi thêm if hoặc whether, nghĩa là liệu … có … không. If ở đây không có nghĩa là nếu. Sau if là chủ ngữ rồi đến động từ như câu kể bình thường, bỏ do, does, did dùng để hỏi, và động từ lùi một bậc: Are you busy? thành She asked me if I was busy."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7ERF7DG7ET9K7NS4HN5-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7EXZKF2DYNX7NX11Y2Q",
+          "tokens": [
+            "David",
+            "if",
+            "asked",
+            "the",
+            "meeting",
+            "room",
+            "was",
+            "free",
+            "that",
+            "afternoon."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the asked if",
+            "asked the if",
+            "asked if the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «asked» trước «if» trong cụm «asked if the». Khi kể lại một câu hỏi Yes/No (loại câu trả lời có hoặc không), bạn dùng asked rồi thêm if hoặc whether, nghĩa là liệu … có … không. If ở đây không có nghĩa là nếu. Sau if là chủ ngữ rồi đến động từ như câu kể bình thường, bỏ do, does, did dùng để hỏi, và động từ lùi một bậc: Are you busy? thành She asked me if I was busy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + asked (+ O) + if / whether + S + V (lùi thì)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7ERF7DG7ET9K7NS4HN6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể lại một câu hỏi Yes/No (loại câu trả lời có hoặc không), bạn dùng asked rồi thêm if hoặc whether, nghĩa là liệu … có … không. If ở đây không có nghĩa là nếu. Sau if là chủ ngữ rồi đến động từ như câu kể bình thường, bỏ do, does, did dùng để hỏi, và động từ lùi một bậc: Are you busy? thành She asked me if I was busy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + asked (+ O) + if / whether + S + V (lùi thì)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7ERF7DG7ET9K7NS4HN7": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7ERF7DG7ET9K7NS4HN8": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7EXZKF2DYNX7NX11Y2Q": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7F8H8J9PBBG5E2QM7VE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7F8H8J9PBBG5E2QM7VE-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7F8H8J9PBBG5E2QM7VK",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "what asked time",
+            "asked time what",
+            "time asked what",
+            "asked what time"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «asked» trước «what» trong cụm «asked what time».",
+            "«time» đứng sau «what» theo trật tự «asked what time».",
+            "«time» ở cuối cụm «asked what time», sau «what».",
+            "Trong câu này dùng «asked what time». Khi câu hỏi gốc bắt đầu bằng từ để hỏi như where, what, when, why, how, bạn giữ nguyên từ đó và đặt sau asked hoặc sau người được hỏi, không dùng if. Phần sau từ để hỏi theo trật tự câu kể: chủ ngữ trước, động từ sau, bỏ do, does, did và lùi thì. Ví dụ Where do you work? thành He asked me where I worked."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7F8H8J9PBBG5E2QM7VE-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J7F8H8J9PBBG5E2QM7VV",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "asked time what",
+            "asked what time",
+            "what asked time",
+            "time asked what"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» đứng sau «what» theo trật tự «asked what time».",
+            "Trong câu này dùng «asked what time». Khi câu hỏi gốc bắt đầu bằng từ để hỏi như where, what, when, why, how, bạn giữ nguyên từ đó và đặt sau asked hoặc sau người được hỏi, không dùng if. Phần sau từ để hỏi theo trật tự câu kể: chủ ngữ trước, động từ sau, bỏ do, does, did và lùi thì. Ví dụ Where do you work? thành He asked me where I worked.",
+            "Đặt «asked» trước «what» trong cụm «asked what time».",
+            "«time» ở cuối cụm «asked what time», sau «what»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7F8H8J9PBBG5E2QM7VE-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J7FHEXZPTP826AV1WJJY",
+          "tokens": [
+            "My",
+            "wife",
+            "what",
+            "asked",
+            "time",
+            "I",
+            "would",
+            "be",
+            "home."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "time asked what",
+            "asked what time",
+            "asked time what"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «asked» trước «what» trong cụm «asked what time». Khi câu hỏi gốc bắt đầu bằng từ để hỏi như where, what, when, why, how, bạn giữ nguyên từ đó và đặt sau asked hoặc sau người được hỏi, không dùng if. Phần sau từ để hỏi theo trật tự câu kể: chủ ngữ trước, động từ sau, bỏ do, does, did và lùi thì. Ví dụ Where do you work? thành He asked me where I worked."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + asked (+ O) + where / what / when / why / how / what time … + S + V (lùi thì)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7F8H8J9PBBG5E2QM7VF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi câu hỏi gốc bắt đầu bằng từ để hỏi như where, what, when, why, how, bạn giữ nguyên từ đó và đặt sau asked hoặc sau người được hỏi, không dùng if. Phần sau từ để hỏi theo trật tự câu kể: chủ ngữ trước, động từ sau, bỏ do, does, did và lùi thì. Ví dụ Where do you work? thành He asked me where I worked.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + asked (+ O) + where / what / when / why / how / what time … + S + V (lùi thì)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7F8H8J9PBBG5E2QM7VK": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7FHEXZPTP826AV1WJK4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7FHEXZPTP826AV1WJK4-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J7FHEXZPTP826AV1WJK5",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "boss who asked",
+            "boss asked who",
+            "asked boss who",
+            "who boss asked"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«who» đứng sau «asked» theo trật tự «boss asked who».",
+            "Trong câu này dùng «boss asked who». Có những câu hỏi mà chính từ để hỏi là chủ ngữ, tức là người hoặc vật làm hành động, như Who called? hay Which team won? Câu loại này không có chủ ngữ nào khác nên không có gì để đảo. Khi tường thuật, bạn giữ nguyên trật tự từ để hỏi rồi động từ, chỉ lùi thì: Who has the key? thành She asked who had the key.",
+            "Đặt «boss» trước «asked» trong cụm «boss asked who».",
+            "«who» ở cuối cụm «boss asked who», sau «asked»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7FHEXZPTP826AV1WJK4-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J7FHEXZPTP826AV1WJK6",
+          "blankStart": 4,
+          "blankEnd": 26,
+          "options": [
+            "asked receptionist who",
+            "receptionist who asked",
+            "who receptionist asked",
+            "receptionist asked who"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «receptionist» trước «asked» trong cụm «receptionist asked who».",
+            "«who» đứng sau «asked» theo trật tự «receptionist asked who».",
+            "«who» ở cuối cụm «receptionist asked who», sau «asked».",
+            "Trong câu này dùng «receptionist asked who». Có những câu hỏi mà chính từ để hỏi là chủ ngữ, tức là người hoặc vật làm hành động, như Who called? hay Which team won? Câu loại này không có chủ ngữ nào khác nên không có gì để đảo. Khi tường thuật, bạn giữ nguyên trật tự từ để hỏi rồi động từ, chỉ lùi thì: Who has the key? thành She asked who had the key."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7FHEXZPTP826AV1WJK4-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J7FHEXZPTP826AV1WJK7",
+          "tokens": [
+            "A",
+            "passenger",
+            "which",
+            "asked",
+            "train",
+            "stopped",
+            "at",
+            "Oxford."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "asked which train",
+            "asked train which",
+            "train asked which"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «asked» trước «which» trong cụm «asked which train». Có những câu hỏi mà chính từ để hỏi là chủ ngữ, tức là người hoặc vật làm hành động, như Who called? hay Which team won? Câu loại này không có chủ ngữ nào khác nên không có gì để đảo. Khi tường thuật, bạn giữ nguyên trật tự từ để hỏi rồi động từ, chỉ lùi thì: Who has the key? thành She asked who had the key."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + asked + who / what / which (+ N) + V (lùi thì)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7FHEXZPTP826AV1WJK5",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có những câu hỏi mà chính từ để hỏi là chủ ngữ, tức là người hoặc vật làm hành động, như Who called? hay Which team won? Câu loại này không có chủ ngữ nào khác nên không có gì để đảo. Khi tường thuật, bạn giữ nguyên trật tự từ để hỏi rồi động từ, chỉ lùi thì: Who has the key? thành She asked who had the key.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + asked + who / what / which (+ N) + V (lùi thì)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7FHEXZPTP826AV1WJK5": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7FHEXZPTP826AV1WJK6": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7FHEXZPTP826AV1WJK7": [
+            {
+              "start": 12,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7FW2JNQMFEEZDYAS2KQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7FW2JNQMFEEZDYAS2KQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7FW2JNQMFEEZDYAS2KR",
+          "blankStart": 17,
+          "blankEnd": 31,
+          "options": [
+            "I received had",
+            "had I received",
+            "I had received",
+            "received I had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«received» đứng sau «had» theo trật tự «I had received».",
+            "Đặt «I» trước «had» trong cụm «I had received».",
+            "Trong câu này dùng «I had received». Khi động từ tường thuật ở quá khứ (asked), động từ trong câu hỏi lùi một bậc giống như khi tường thuật câu kể. Điểm riêng của câu hỏi là do, does, did bị bỏ đi, nên động từ chính phải tự mang thì: Do you live here? thành if I lived here, Did you see it? thành if I had seen it. Đại từ và mốc thời gian cũng đổi theo, như tomorrow thành the next day.",
+            "«received» ở cuối cụm «I had received», sau «had»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7FW2JNQMFEEZDYAS2KQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7FW2JNQMFEEZDYAS2KS",
+          "blankStart": 24,
+          "blankEnd": 38,
+          "options": [
+            "had we shipped",
+            "we had shipped",
+            "we shipped had",
+            "shipped we had"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «we» trước «had» trong cụm «we had shipped».",
+            "Trong câu này dùng «we had shipped». Khi động từ tường thuật ở quá khứ (asked), động từ trong câu hỏi lùi một bậc giống như khi tường thuật câu kể. Điểm riêng của câu hỏi là do, does, did bị bỏ đi, nên động từ chính phải tự mang thì: Do you live here? thành if I lived here, Did you see it? thành if I had seen it. Đại từ và mốc thời gian cũng đổi theo, như tomorrow thành the next day.",
+            "«shipped» đứng sau «had» theo trật tự «we had shipped».",
+            "«shipped» ở cuối cụm «we had shipped», sau «had»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7FW2JNQMFEEZDYAS2KQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7FW2JNQMFEEZDYAS2KV",
+          "tokens": [
+            "The",
+            "client",
+            "is",
+            "asking",
+            "if",
+            "can",
+            "we",
+            "send",
+            "a",
+            "sample."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "we can send",
+            "we send can",
+            "send we can"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «we» trước «can» trong cụm «we can send». Khi động từ tường thuật ở quá khứ (asked), động từ trong câu hỏi lùi một bậc giống như khi tường thuật câu kể. Điểm riêng của câu hỏi là do, does, did bị bỏ đi, nên động từ chính phải tự mang thì: Do you live here? thành if I lived here, Did you see it? thành if I had seen it. Đại từ và mốc thời gian cũng đổi theo, như tomorrow thành the next day."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "do / does + V → V2 · did + V / have + V3 → had + V3 · will / can → would / could · asks → không lùi",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7FW2JNQMFEEZDYAS2KR",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi động từ tường thuật ở quá khứ (asked), động từ trong câu hỏi lùi một bậc giống như khi tường thuật câu kể. Điểm riêng của câu hỏi là do, does, did bị bỏ đi, nên động từ chính phải tự mang thì: Do you live here? thành if I lived here, Did you see it? thành if I had seen it. Đại từ và mốc thời gian cũng đổi theo, như tomorrow thành the next day.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc do / does + V → V2 · did + V / have + V3 → had + V3 · will / can → would / could · asks → không lùi."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7FW2JNQMFEEZDYAS2KR": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7FW2JNQMFEEZDYAS2KS": [
+            {
+              "start": 24,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7FW2JNQMFEEZDYAS2KV": [
+            {
+              "start": 24,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7GDPWHFB2155DS8RMK2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7GDPWHFB2155DS8RMK2-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7GDPWHFB2155DS8RMK3",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "wanted know to",
+            "know wanted to",
+            "to wanted know",
+            "wanted to know"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«know» đứng sau «to» theo trật tự «wanted to know».",
+            "«know» ở cuối cụm «wanted to know», sau «to».",
+            "Đặt «wanted» trước «to» trong cụm «wanted to know».",
+            "Trong câu này dùng «wanted to know». Ngoài asked, bạn có thể kể lại câu hỏi bằng wanted to know (muốn biết) hoặc wondered (tự hỏi). Phần phía sau giống hệt sau asked: if hoặc whether cho câu hỏi Yes/No, từ để hỏi cho câu hỏi có từ để hỏi, rồi chủ ngữ, động từ và lùi thì. Ví dụ: The guest wanted to know if the pool was open."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7GDPWHFB2155DS8RMK2-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7GFT1W0DBYWN14BVW3J",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "know wanted to",
+            "to wanted know",
+            "wanted to know",
+            "wanted know to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«know» ở cuối cụm «wanted to know», sau «to».",
+            "Đặt «wanted» trước «to» trong cụm «wanted to know».",
+            "Trong câu này dùng «wanted to know». Ngoài asked, bạn có thể kể lại câu hỏi bằng wanted to know (muốn biết) hoặc wondered (tự hỏi). Phần phía sau giống hệt sau asked: if hoặc whether cho câu hỏi Yes/No, từ để hỏi cho câu hỏi có từ để hỏi, rồi chủ ngữ, động từ và lùi thì. Ví dụ: The guest wanted to know if the pool was open.",
+            "«know» đứng sau «to» theo trật tự «wanted to know»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7GDPWHFB2155DS8RMK2-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7GFT1W0DBYWN14BVW3M",
+          "tokens": [
+            "The",
+            "journalist",
+            "to",
+            "wanted",
+            "know",
+            "how",
+            "many",
+            "people",
+            "worked",
+            "at",
+            "the",
+            "factory."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "wanted to know",
+            "wanted know to",
+            "know wanted to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «wanted» trước «to» trong cụm «wanted to know». Ngoài asked, bạn có thể kể lại câu hỏi bằng wanted to know (muốn biết) hoặc wondered (tự hỏi). Phần phía sau giống hệt sau asked: if hoặc whether cho câu hỏi Yes/No, từ để hỏi cho câu hỏi có từ để hỏi, rồi chủ ngữ, động từ và lùi thì. Ví dụ: The guest wanted to know if the pool was open."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wanted to know / wondered + if / whether / wh- + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7GDPWHFB2155DS8RMK3",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ngoài asked, bạn có thể kể lại câu hỏi bằng wanted to know (muốn biết) hoặc wondered (tự hỏi). Phần phía sau giống hệt sau asked: if hoặc whether cho câu hỏi Yes/No, từ để hỏi cho câu hỏi có từ để hỏi, rồi chủ ngữ, động từ và lùi thì. Ví dụ: The guest wanted to know if the pool was open.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wanted to know / wondered + if / whether / wh- + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7GDPWHFB2155DS8RMK3": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7GFT1W0DBYWN14BVW3J": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7GFT1W0DBYWN14BVW3M": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7GSCNMQH2Q2E08T7GZD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7GSCNMQH2Q2E08T7GZD-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7GSCNMQH2Q2E08T7GZE",
+          "blankStart": 12,
+          "blankEnd": 22,
+          "options": [
+            "us told to",
+            "to told us",
+            "told to us",
+            "told us to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «told» trước «us» trong cụm «told us to».",
+            "«to» ở cuối cụm «told us to», sau «us».",
+            "«to» đứng sau «us» theo trật tự «told us to».",
+            "Trong câu này dùng «told us to». Khi kể lại một mệnh lệnh hay lời chỉ dẫn, tức câu mở đầu bằng động từ như Wait here, Sign this form, ta dùng told (quá khứ của tell, nghĩa là bảo). Sau told là người được bảo, rồi đến to và động từ dạng gốc. Ví dụ, lễ tân nói Wait here thì kể lại là She told me to wait. Động từ sau to luôn giữ dạng gốc, không lùi thì như câu tường thuật câu kể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7GSCNMQH2Q2E08T7GZD-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7GSCNMQH2Q2E08T7GZH",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "told me to",
+            "told to me",
+            "me told to",
+            "to told me"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «told me to». Khi kể lại một mệnh lệnh hay lời chỉ dẫn, tức câu mở đầu bằng động từ như Wait here, Sign this form, ta dùng told (quá khứ của tell, nghĩa là bảo). Sau told là người được bảo, rồi đến to và động từ dạng gốc. Ví dụ, lễ tân nói Wait here thì kể lại là She told me to wait. Động từ sau to luôn giữ dạng gốc, không lùi thì như câu tường thuật câu kể.",
+            "«to» đứng sau «me» theo trật tự «told me to».",
+            "Đặt «told» trước «me» trong cụm «told me to».",
+            "«to» ở cuối cụm «told me to», sau «me»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7GSCNMQH2Q2E08T7GZD-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7GSCNMQH2Q2E08T7GZK",
+          "tokens": [
+            "What",
+            "did",
+            "the",
+            "receptionist",
+            "tell",
+            "you",
+            "to",
+            "do?",
+            "-",
+            "She",
+            "me",
+            "told",
+            "to",
+            "wait",
+            "in",
+            "the",
+            "lobby."
+          ],
+          "errorTokenStart": 10,
+          "errorTokenEnd": 13,
+          "correctionOptions": [
+            "to told me",
+            "told me to",
+            "told to me"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «told» trước «me» trong cụm «told me to». Khi kể lại một mệnh lệnh hay lời chỉ dẫn, tức câu mở đầu bằng động từ như Wait here, Sign this form, ta dùng told (quá khứ của tell, nghĩa là bảo). Sau told là người được bảo, rồi đến to và động từ dạng gốc. Ví dụ, lễ tân nói Wait here thì kể lại là She told me to wait. Động từ sau to luôn giữ dạng gốc, không lùi thì như câu tường thuật câu kể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + told + O + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7GSCNMQH2Q2E08T7GZE",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại một mệnh lệnh hay lời chỉ dẫn, tức câu mở đầu bằng động từ như Wait here, Sign this form, ta dùng told (quá khứ của tell, nghĩa là bảo). Sau told là người được bảo, rồi đến to và động từ dạng gốc. Ví dụ, lễ tân nói Wait here thì kể lại là She told me to wait. Động từ sau to luôn giữ dạng gốc, không lùi thì như câu tường thuật câu kể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + told + O + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7GSCNMQH2Q2E08T7GZE": [
+            {
+              "start": 12,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7GSCNMQH2Q2E08T7GZH": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7GSCNMQH2Q2E08T7GZK": [
+            {
+              "start": 48,
+              "end": 58,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7H5BX2RKHA359JT6ZS6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7H5BX2RKHA359JT6ZS6-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7H76JMYRCPQTNC12K5T",
+          "blankStart": 13,
+          "blankEnd": 24,
+          "options": [
+            "asked me to",
+            "asked to me",
+            "to asked me",
+            "me asked to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «asked me to». Khi lời gốc là một lời nhờ lịch sự như Please…, Can you…?, Could you…?, ta kể lại bằng asked (nhờ, đề nghị). Câu lập giống hệt câu với told: asked + người được nhờ + to V. Please và khung câu hỏi Could you…? bị bỏ đi, ví dụ Could you help me? thành She asked me to help her.",
+            "«to» đứng sau «me» theo trật tự «asked me to».",
+            "«to» ở cuối cụm «asked me to», sau «me».",
+            "Đặt «asked» trước «me» trong cụm «asked me to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7H5BX2RKHA359JT6ZS6-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7H8MYGD5Y26CGPJ769J",
+          "blankStart": 13,
+          "blankEnd": 24,
+          "options": [
+            "us asked to",
+            "to asked us",
+            "asked us to",
+            "asked to us"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «asked» trước «us» trong cụm «asked us to».",
+            "«to» ở cuối cụm «asked us to», sau «us».",
+            "Trong câu này dùng «asked us to». Khi lời gốc là một lời nhờ lịch sự như Please…, Can you…?, Could you…?, ta kể lại bằng asked (nhờ, đề nghị). Câu lập giống hệt câu với told: asked + người được nhờ + to V. Please và khung câu hỏi Could you…? bị bỏ đi, ví dụ Could you help me? thành She asked me to help her.",
+            "«to» đứng sau «us» theo trật tự «asked us to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7H5BX2RKHA359JT6ZS6-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7H8MYGD5Y26CGPJ769K",
+          "tokens": [
+            "The",
+            "client",
+            "us",
+            "asked",
+            "to",
+            "send",
+            "the",
+            "quote",
+            "by",
+            "email."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "asked to us",
+            "asked us to",
+            "to asked us"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «asked» trước «us» trong cụm «asked us to». Khi lời gốc là một lời nhờ lịch sự như Please…, Can you…?, Could you…?, ta kể lại bằng asked (nhờ, đề nghị). Câu lập giống hệt câu với told: asked + người được nhờ + to V. Please và khung câu hỏi Could you…? bị bỏ đi, ví dụ Could you help me? thành She asked me to help her."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + asked + O + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7H76JMYRCPQTNC12K5T",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi lời gốc là một lời nhờ lịch sự như Please…, Can you…?, Could you…?, ta kể lại bằng asked (nhờ, đề nghị). Câu lập giống hệt câu với told: asked + người được nhờ + to V. Please và khung câu hỏi Could you…? bị bỏ đi, ví dụ Could you help me? thành She asked me to help her.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + asked + O + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7H76JMYRCPQTNC12K5T": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7H8MYGD5Y26CGPJ769J": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7H8MYGD5Y26CGPJ769K": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7HKCQM9NA8MJF4FA3QA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7HKCQM9NA8MJF4FA3QA-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7HM6Z7SD5BV3FQR598Y",
+          "blankStart": 14,
+          "blankEnd": 25,
+          "options": [
+            "tell not to",
+            "not tell to",
+            "not to tell",
+            "to not tell"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«tell» ở cuối cụm «not to tell», sau «to».",
+            "«tell» đứng sau «to» theo trật tự «not to tell».",
+            "Trong câu này dùng «not to tell». Lời gốc bắt đầu bằng Don't hay Please don't là lời dặn hoặc lời nhờ đừng làm gì. Khi kể lại, bỏ don't và đặt not ngay trước to: Don't be late thành He told me not to be late. Nếu là lời nhờ lịch sự như Please don't park here thì dùng asked: She asked us not to park there.",
+            "Đặt «not» trước «to» trong cụm «not to tell»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7HKCQM9NA8MJF4FA3QA-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7HKCQM9NA8MJF4FA3QB",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "mother not to",
+            "to mother not",
+            "not mother to",
+            "mother to not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «mother not to». Lời gốc bắt đầu bằng Don't hay Please don't là lời dặn hoặc lời nhờ đừng làm gì. Khi kể lại, bỏ don't và đặt not ngay trước to: Don't be late thành He told me not to be late. Nếu là lời nhờ lịch sự như Please don't park here thì dùng asked: She asked us not to park there.",
+            "«to» ở cuối cụm «mother not to», sau «not».",
+            "Đặt «mother» trước «not» trong cụm «mother not to».",
+            "«to» đứng sau «not» theo trật tự «mother not to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7HKCQM9NA8MJF4FA3QA-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7HM6Z7SD5BV3FQR598W",
+          "tokens": [
+            "My",
+            "boss",
+            "told",
+            "not",
+            "me",
+            "to",
+            "worry",
+            "about",
+            "the",
+            "mistake."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "me to not",
+            "me not to",
+            "to me not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «me» trước «not» trong cụm «me not to». Lời gốc bắt đầu bằng Don't hay Please don't là lời dặn hoặc lời nhờ đừng làm gì. Khi kể lại, bỏ don't và đặt not ngay trước to: Don't be late thành He told me not to be late. Nếu là lời nhờ lịch sự như Please don't park here thì dùng asked: She asked us not to park there."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + told / asked + O + not to V ↔ S + didn't tell / ask + O + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7HKCQM9NA8MJF4FA3QB",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Lời gốc bắt đầu bằng Don't hay Please don't là lời dặn hoặc lời nhờ đừng làm gì. Khi kể lại, bỏ don't và đặt not ngay trước to: Don't be late thành He told me not to be late. Nếu là lời nhờ lịch sự như Please don't park here thì dùng asked: She asked us not to park there.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + told / asked + O + not to V ↔ S + didn't tell / ask + O + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7HM6Z7SD5BV3FQR598Y": [
+            {
+              "start": 14,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7HKCQM9NA8MJF4FA3QB": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7HM6Z7SD5BV3FQR598W": [
+            {
+              "start": 13,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7HWBXV3P25T2T8BQ78P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7HWBXV3P25T2T8BQ78P-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7HWBXV3P25T2T8BQ78Q",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "to customer asked",
+            "asked customer to",
+            "customer to asked",
+            "customer asked to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «customer asked to», sau «asked».",
+            "Đặt «customer» trước «asked» trong cụm «customer asked to».",
+            "«to» đứng sau «asked» theo trật tự «customer asked to».",
+            "Trong câu này dùng «customer asked to». Người đứng sau asked là người sẽ làm việc đó. Nếu sau asked không có người mà đi thẳng tới to V, câu có nghĩa là chính chủ ngữ xin được làm việc ấy. Ví dụ, khách nói Can I see the manager? thì kể lại là He asked to see the manager, còn He asked me to call the manager là anh ấy nhờ tôi gọi quản lý."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7HWBXV3P25T2T8BQ78P-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7J1FB4JF51V6Q61A6NV",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "leave asked to",
+            "to asked leave",
+            "asked to leave",
+            "asked leave to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«leave» ở cuối cụm «asked to leave», sau «to».",
+            "Đặt «asked» trước «to» trong cụm «asked to leave».",
+            "Trong câu này dùng «asked to leave». Người đứng sau asked là người sẽ làm việc đó. Nếu sau asked không có người mà đi thẳng tới to V, câu có nghĩa là chính chủ ngữ xin được làm việc ấy. Ví dụ, khách nói Can I see the manager? thì kể lại là He asked to see the manager, còn He asked me to call the manager là anh ấy nhờ tôi gọi quản lý.",
+            "«leave» đứng sau «to» theo trật tự «asked to leave»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7HWBXV3P25T2T8BQ78P-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J7J1FB4JF51V6Q61A6NW",
+          "tokens": [
+            "The",
+            "asked",
+            "candidate",
+            "to",
+            "see",
+            "the",
+            "job",
+            "description",
+            "again."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "candidate asked to",
+            "candidate to asked",
+            "to candidate asked"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «candidate» trước «asked» trong cụm «candidate asked to». Người đứng sau asked là người sẽ làm việc đó. Nếu sau asked không có người mà đi thẳng tới to V, câu có nghĩa là chính chủ ngữ xin được làm việc ấy. Ví dụ, khách nói Can I see the manager? thì kể lại là He asked to see the manager, còn He asked me to call the manager là anh ấy nhờ tôi gọi quản lý."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + asked to V ↔ S + asked + O + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7HWBXV3P25T2T8BQ78Q",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Người đứng sau asked là người sẽ làm việc đó. Nếu sau asked không có người mà đi thẳng tới to V, câu có nghĩa là chính chủ ngữ xin được làm việc ấy. Ví dụ, khách nói Can I see the manager? thì kể lại là He asked to see the manager, còn He asked me to call the manager là anh ấy nhờ tôi gọi quản lý.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + asked to V ↔ S + asked + O + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7HWBXV3P25T2T8BQ78Q": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7J1FB4JF51V6Q61A6NV": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7J1FB4JF51V6Q61A6NW": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7ERF7DG7ET9K7NS4HN5",
+        "sourceKey": "mixed-01M9M3J7ERF7DG7ET9K7NS4HN5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7ERF7DG7ET9K7NS4HN5",
+        "sourceKey": "mixed-01M9M3J7ERF7DG7ET9K7NS4HN5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7F8H8J9PBBG5E2QM7VE",
+        "sourceKey": "mixed-01M9M3J7F8H8J9PBBG5E2QM7VE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7F8H8J9PBBG5E2QM7VE",
+        "sourceKey": "mixed-01M9M3J7F8H8J9PBBG5E2QM7VE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7FHEXZPTP826AV1WJK4",
+        "sourceKey": "mixed-01M9M3J7FHEXZPTP826AV1WJK4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7FHEXZPTP826AV1WJK4",
+        "sourceKey": "mixed-01M9M3J7FHEXZPTP826AV1WJK4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7FW2JNQMFEEZDYAS2KQ",
+        "sourceKey": "mixed-01M9M3J7FW2JNQMFEEZDYAS2KQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7FW2JNQMFEEZDYAS2KQ",
+        "sourceKey": "mixed-01M9M3J7FW2JNQMFEEZDYAS2KQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7GDPWHFB2155DS8RMK2",
+        "sourceKey": "mixed-01M9M3J7GDPWHFB2155DS8RMK2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7GDPWHFB2155DS8RMK2",
+        "sourceKey": "mixed-01M9M3J7GDPWHFB2155DS8RMK2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7GSCNMQH2Q2E08T7GZD",
+        "sourceKey": "mixed-01M9M3J7GSCNMQH2Q2E08T7GZD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7GSCNMQH2Q2E08T7GZD",
+        "sourceKey": "mixed-01M9M3J7GSCNMQH2Q2E08T7GZD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7H5BX2RKHA359JT6ZS6",
+        "sourceKey": "mixed-01M9M3J7H5BX2RKHA359JT6ZS6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7H5BX2RKHA359JT6ZS6",
+        "sourceKey": "mixed-01M9M3J7H5BX2RKHA359JT6ZS6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7HKCQM9NA8MJF4FA3QA",
+        "sourceKey": "mixed-01M9M3J7HKCQM9NA8MJF4FA3QA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7HKCQM9NA8MJF4FA3QA",
+        "sourceKey": "mixed-01M9M3J7HKCQM9NA8MJF4FA3QA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7HWBXV3P25T2T8BQ78P",
+        "sourceKey": "mixed-01M9M3J7HWBXV3P25T2T8BQ78P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7HWBXV3P25T2T8BQ78P",
+        "sourceKey": "mixed-01M9M3J7HWBXV3P25T2T8BQ78P-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

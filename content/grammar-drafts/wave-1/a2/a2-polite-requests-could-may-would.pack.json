@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-polite-requests-could-may-would",
+  "lessonId": "01M9EYZ1XMV9PN1MR7KHCAZVCY",
+  "sourceSha256": "a61eef1ad85c51534c128ef571038a4256ae0b4a0b2d3bd0f355b834baa2b33f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1XMV9PN1MR7KHCAZVCZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1XMV9PN1MR7KHCAZVCZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1XPEA5GBQ106NRMJWCY",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "speak you please",
+            "please you speak",
+            "you speak please",
+            "you please speak"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«speak» ở cuối cụm «you please speak», sau «please».",
+            "Đặt «you» trước «please» trong cụm «you please speak».",
+            "«speak» đứng sau «please» theo trật tự «you please speak».",
+            "Trong câu này dùng «you please speak». Để nhờ người nghe làm một việc một cách lịch sự, đặt Could you hoặc Would you trước động từ dạng gốc. Hai cách này nhẹ nhàng hơn Can you, hợp khi nói với người lạ, khách hàng, cấp trên. Could you là cách nhờ lịch sự phổ biến nhất."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1XMV9PN1MR7KHCAZVCZ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1XR68EAWZ3WGMPCSPV2",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "could call you",
+            "you could call",
+            "call could you",
+            "could you call"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«call» đứng sau «you» theo trật tự «could you call».",
+            "Đặt «could» trước «you» trong cụm «could you call».",
+            "«call» ở cuối cụm «could you call», sau «you».",
+            "Trong câu này dùng «could you call». Để nhờ người nghe làm một việc một cách lịch sự, đặt Could you hoặc Would you trước động từ dạng gốc. Hai cách này nhẹ nhàng hơn Can you, hợp khi nói với người lạ, khách hàng, cấp trên. Could you là cách nhờ lịch sự phổ biến nhất."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1XMV9PN1MR7KHCAZVCZ-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1XVWDGNCWQN7RSJCE6W",
+          "tokens": [
+            "Could",
+            "please",
+            "you",
+            "check",
+            "the",
+            "price?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you please check",
+            "you check please",
+            "check you please"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «please» trong cụm «you please check». Để nhờ người nghe làm một việc một cách lịch sự, đặt Could you hoặc Would you trước động từ dạng gốc. Hai cách này nhẹ nhàng hơn Can you, hợp khi nói với người lạ, khách hàng, cấp trên. Could you là cách nhờ lịch sự phổ biến nhất."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Could you + V …(, please)? · Would you + V …(, please)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1XNSJ5WW8ETETKC5CM2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nhờ người nghe làm một việc một cách lịch sự, đặt Could you hoặc Would you trước động từ dạng gốc. Hai cách này nhẹ nhàng hơn Can you, hợp khi nói với người lạ, khách hàng, cấp trên. Could you là cách nhờ lịch sự phổ biến nhất.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Could you + V …(, please)? · Would you + V …(, please)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1XPEA5GBQ106NRMJWCY": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1XR68EAWZ3WGMPCSPV2": [
+            {
+              "start": 7,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1Y66XFB7HEMRGTE8DB2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1Y66XFB7HEMRGTE8DB2-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1Y98YA28GTS1P548N1Z",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "in we check",
+            "we in check",
+            "check we in",
+            "we check in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«in» ở cuối cụm «we check in», sau «check».",
+            "«in» đứng sau «check» theo trật tự «we check in».",
+            "Đặt «we» trước «check» trong cụm «we check in».",
+            "Trong câu này dùng «we check in». Khi chính bạn muốn làm một việc và cần người khác cho phép, hỏi bằng Could I hoặc May I rồi đến động từ dạng gốc; xin cho cả nhóm thì dùng Could we, May we. Could I lịch sự và dùng được ở hầu hết tình huống. May I trang trọng hơn, hay gặp ở cửa hàng, khách sạn, khi nói với khách hay cấp trên. Might I rất trang trọng và nay ít dùng."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1Y66XFB7HEMRGTE8DB2-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1YAZYRZYDNPBBQKKW4F",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "the we start",
+            "we start the",
+            "we the start",
+            "start we the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «we start the», sau «start».",
+            "Trong câu này dùng «we start the». Khi chính bạn muốn làm một việc và cần người khác cho phép, hỏi bằng Could I hoặc May I rồi đến động từ dạng gốc; xin cho cả nhóm thì dùng Could we, May we. Could I lịch sự và dùng được ở hầu hết tình huống. May I trang trọng hơn, hay gặp ở cửa hàng, khách sạn, khi nói với khách hay cấp trên. Might I rất trang trọng và nay ít dùng.",
+            "«the» đứng sau «start» theo trật tự «we start the».",
+            "Đặt «we» trước «start» trong cụm «we start the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1Y66XFB7HEMRGTE8DB2-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1YC6DN78TZT1MGVKXGZ",
+          "tokens": [
+            "Could",
+            "have",
+            "we",
+            "some",
+            "more",
+            "water,",
+            "please?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "we some have",
+            "some we have",
+            "we have some"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «we» trước «have» trong cụm «we have some». Khi chính bạn muốn làm một việc và cần người khác cho phép, hỏi bằng Could I hoặc May I rồi đến động từ dạng gốc; xin cho cả nhóm thì dùng Could we, May we. Could I lịch sự và dùng được ở hầu hết tình huống. May I trang trọng hơn, hay gặp ở cửa hàng, khách sạn, khi nói với khách hay cấp trên. Might I rất trang trọng và nay ít dùng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Could I / we + V …? · May I / we + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1Y66XFB7HEMRGTE8DB3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi chính bạn muốn làm một việc và cần người khác cho phép, hỏi bằng Could I hoặc May I rồi đến động từ dạng gốc; xin cho cả nhóm thì dùng Could we, May we. Could I lịch sự và dùng được ở hầu hết tình huống. May I trang trọng hơn, hay gặp ở cửa hàng, khách sạn, khi nói với khách hay cấp trên. Might I rất trang trọng và nay ít dùng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Could I / we + V …? · May I / we + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1Y98YA28GTS1P548N1Z": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1YAZYRZYDNPBBQKKW4F": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1YPXS2YA79S64NQE2XM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1YPXS2YA79S64NQE2XM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1YQ92BFZ4RHP2HTYEZ1",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "confirm you the",
+            "you confirm the",
+            "you the confirm",
+            "the you confirm"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «confirm» trong cụm «you confirm the».",
+            "Trong câu này dùng «you confirm the». Sau could, would, may và might, động từ luôn ở dạng gốc: không có to phía trước, không thêm -s, -ed hay -ing. Dù could là dạng quá khứ của can, động từ sau nó vẫn không chia quá khứ: Could you help me?, không phải Could you helped me? Trong câu hỏi nhờ và xin phép, could, would, may đứng trước chủ ngữ.",
+            "«the» đứng sau «confirm» theo trật tự «you confirm the».",
+            "«the» ở cuối cụm «you confirm the», sau «confirm»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1YPXS2YA79S64NQE2XM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1YR58F5ZE3WRVTGDCXH",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "change I my",
+            "I change my",
+            "I my change",
+            "my I change"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «I» trước «change» trong cụm «I change my».",
+            "Trong câu này dùng «I change my». Sau could, would, may và might, động từ luôn ở dạng gốc: không có to phía trước, không thêm -s, -ed hay -ing. Dù could là dạng quá khứ của can, động từ sau nó vẫn không chia quá khứ: Could you help me?, không phải Could you helped me? Trong câu hỏi nhờ và xin phép, could, would, may đứng trước chủ ngữ.",
+            "«my» đứng sau «change» theo trật tự «I change my».",
+            "«my» ở cuối cụm «I change my», sau «change»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1YPXS2YA79S64NQE2XM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1YR58F5ZE3WRVTGDCXJ",
+          "tokens": [
+            "Would",
+            "fill",
+            "you",
+            "in",
+            "this",
+            "form,",
+            "please?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you in fill",
+            "in you fill",
+            "you fill in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «fill» trong cụm «you fill in». Sau could, would, may và might, động từ luôn ở dạng gốc: không có to phía trước, không thêm -s, -ed hay -ing. Dù could là dạng quá khứ của can, động từ sau nó vẫn không chia quá khứ: Could you help me?, không phải Could you helped me? Trong câu hỏi nhờ và xin phép, could, would, may đứng trước chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Could / Would / May / Might + S + V (dạng gốc) …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1YQ92BFZ4RHP2HTYEZ1",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau could, would, may và might, động từ luôn ở dạng gốc: không có to phía trước, không thêm -s, -ed hay -ing. Dù could là dạng quá khứ của can, động từ sau nó vẫn không chia quá khứ: Could you help me?, không phải Could you helped me? Trong câu hỏi nhờ và xin phép, could, would, may đứng trước chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Could / Would / May / Might + S + V (dạng gốc) …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1YQ92BFZ4RHP2HTYEZ1": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1YR58F5ZE3WRVTGDCXH": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1YR58F5ZE3WRVTGDCXJ": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1Z864FS5CYS8R8DCTBT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1Z864FS5CYS8R8DCTBT-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1ZBCR3T3ZZ11Y1T9E1T",
+          "blankStart": 37,
+          "blankEnd": 50,
+          "options": [
+            "course of you",
+            "of course you",
+            "of you course",
+            "you of course"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «of» trước «course» trong cụm «of course you».",
+            "Trong câu này dùng «of course you». Đồng ý với lời nhờ hay lời xin phép thì đáp Of course hoặc Yes, of course. Khi từ chối, người ta mở đầu bằng I'm afraid (tôi e là) cho nhẹ nhàng, rồi thường thêm một lý do ngắn. Từ chối lời nhờ (người khác muốn bạn làm): I'm afraid I can't. Từ chối lời xin phép (người khác muốn tự làm): I'm afraid you can't.",
+            "«you» đứng sau «course» theo trật tự «of course you».",
+            "«you» ở cuối cụm «of course you», sau «course»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1Z864FS5CYS8R8DCTBT-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1ZHG4WWM1CCSNGG7PSD",
+          "blankStart": 28,
+          "blankEnd": 41,
+          "options": [
+            "course of you",
+            "of course you",
+            "of you course",
+            "you of course"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «of» trước «course» trong cụm «of course you».",
+            "Trong câu này dùng «of course you». Đồng ý với lời nhờ hay lời xin phép thì đáp Of course hoặc Yes, of course. Khi từ chối, người ta mở đầu bằng I'm afraid (tôi e là) cho nhẹ nhàng, rồi thường thêm một lý do ngắn. Từ chối lời nhờ (người khác muốn bạn làm): I'm afraid I can't. Từ chối lời xin phép (người khác muốn tự làm): I'm afraid you can't.",
+            "«you» đứng sau «course» theo trật tự «of course you».",
+            "«you» ở cuối cụm «of course you», sau «course»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1Z864FS5CYS8R8DCTBT-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1ZM61BG4TZPB9THW579",
+          "tokens": [
+            "May",
+            "I",
+            "come",
+            "in?",
+            "-",
+            "Yes,",
+            "course",
+            "of",
+            "you",
+            "can."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "you of course",
+            "of you course",
+            "of course you"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «of» trước «course» trong cụm «of course you». Đồng ý với lời nhờ hay lời xin phép thì đáp Of course hoặc Yes, of course. Khi từ chối, người ta mở đầu bằng I'm afraid (tôi e là) cho nhẹ nhàng, rồi thường thêm một lý do ngắn. Từ chối lời nhờ (người khác muốn bạn làm): I'm afraid I can't. Từ chối lời xin phép (người khác muốn tự làm): I'm afraid you can't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Of course · I'm afraid I can't · I'm afraid you can't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1Z864FS5CYS8R8DCTBV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đồng ý với lời nhờ hay lời xin phép thì đáp Of course hoặc Yes, of course. Khi từ chối, người ta mở đầu bằng I'm afraid (tôi e là) cho nhẹ nhàng, rồi thường thêm một lý do ngắn. Từ chối lời nhờ (người khác muốn bạn làm): I'm afraid I can't. Từ chối lời xin phép (người khác muốn tự làm): I'm afraid you can't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Of course · I'm afraid I can't · I'm afraid you can't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1ZBCR3T3ZZ11Y1T9E1T": [
+            {
+              "start": 37,
+              "end": 50,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1XMV9PN1MR7KHCAZVCZ",
+        "sourceKey": "mixed-01M9EYZ1XMV9PN1MR7KHCAZVCZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1XMV9PN1MR7KHCAZVCZ",
+        "sourceKey": "mixed-01M9EYZ1XMV9PN1MR7KHCAZVCZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1Y66XFB7HEMRGTE8DB2",
+        "sourceKey": "mixed-01M9EYZ1Y66XFB7HEMRGTE8DB2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1Y66XFB7HEMRGTE8DB2",
+        "sourceKey": "mixed-01M9EYZ1Y66XFB7HEMRGTE8DB2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1YPXS2YA79S64NQE2XM",
+        "sourceKey": "mixed-01M9EYZ1YPXS2YA79S64NQE2XM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1YPXS2YA79S64NQE2XM",
+        "sourceKey": "mixed-01M9EYZ1YPXS2YA79S64NQE2XM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1Z864FS5CYS8R8DCTBT",
+        "sourceKey": "mixed-01M9EYZ1Z864FS5CYS8R8DCTBT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1Z864FS5CYS8R8DCTBT",
+        "sourceKey": "mixed-01M9EYZ1Z864FS5CYS8R8DCTBT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

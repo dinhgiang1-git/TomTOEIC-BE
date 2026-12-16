@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-so-that-in-order-to",
+  "lessonId": "01M9M3J61KPFVQ7DAJF19FMBB8",
+  "sourceSha256": "26224a9ae5a20fb9ba2c44c070a0116c90e0022a792348302804cf83333aaa48",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J61KPFVQ7DAJF19FMBB9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J61KPFVQ7DAJF19FMBB9-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J61KPFVQ7DAJF19FMBBA",
+          "blankStart": 21,
+          "blankEnd": 36,
+          "options": [
+            "address so that",
+            "address that so",
+            "so address that",
+            "that address so"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «address so that». So that nghĩa là để, để cho. Sau nó là một mệnh đề đầy đủ, nghĩa là có chủ ngữ và động từ riêng. Khi mệnh đề chính ở hiện tại, tương lai hoặc hiện tại hoàn thành, ta dùng can (để làm được việc gì) hoặc will (để một việc sẽ xảy ra), rồi đến động từ nguyên thể. Ví dụ: I'm saving the file on my laptop so that I can work at home.",
+            "«that» đứng sau «so» theo trật tự «address so that».",
+            "Đặt «address» trước «so» trong cụm «address so that».",
+            "«that» ở cuối cụm «address so that», sau «so»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J61KPFVQ7DAJF19FMBB9-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J61XHGRDVRCEGM1NWGPN",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "that louder so",
+            "louder that so",
+            "louder so that",
+            "so louder that"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«that» ở cuối cụm «louder so that», sau «so».",
+            "«that» đứng sau «so» theo trật tự «louder so that».",
+            "Trong câu này dùng «louder so that». So that nghĩa là để, để cho. Sau nó là một mệnh đề đầy đủ, nghĩa là có chủ ngữ và động từ riêng. Khi mệnh đề chính ở hiện tại, tương lai hoặc hiện tại hoàn thành, ta dùng can (để làm được việc gì) hoặc will (để một việc sẽ xảy ra), rồi đến động từ nguyên thể. Ví dụ: I'm saving the file on my laptop so that I can work at home.",
+            "Đặt «louder» trước «so» trong cụm «louder so that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J61KPFVQ7DAJF19FMBB9-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J61XHGRDVRCEGM1NWGPP",
+          "tokens": [
+            "I'll",
+            "email",
+            "you",
+            "the",
+            "report",
+            "so",
+            "tonight",
+            "that",
+            "you",
+            "can",
+            "read",
+            "it",
+            "before",
+            "the",
+            "meeting."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "tonight so that",
+            "tonight that so",
+            "that tonight so"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «tonight» trước «so» trong cụm «tonight so that». So that nghĩa là để, để cho. Sau nó là một mệnh đề đầy đủ, nghĩa là có chủ ngữ và động từ riêng. Khi mệnh đề chính ở hiện tại, tương lai hoặc hiện tại hoàn thành, ta dùng can (để làm được việc gì) hoặc will (để một việc sẽ xảy ra), rồi đến động từ nguyên thể. Ví dụ: I'm saving the file on my laptop so that I can work at home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + so that + S + can / will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J61KPFVQ7DAJF19FMBBA",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 36,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "So that nghĩa là để, để cho. Sau nó là một mệnh đề đầy đủ, nghĩa là có chủ ngữ và động từ riêng. Khi mệnh đề chính ở hiện tại, tương lai hoặc hiện tại hoàn thành, ta dùng can (để làm được việc gì) hoặc will (để một việc sẽ xảy ra), rồi đến động từ nguyên thể. Ví dụ: I'm saving the file on my laptop so that I can work at home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + so that + S + can / will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J61KPFVQ7DAJF19FMBBA": [
+            {
+              "start": 21,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J61XHGRDVRCEGM1NWGPN": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J61XHGRDVRCEGM1NWGPP": [
+            {
+              "start": 26,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J629V40AG3X77MZ08CDJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J629V40AG3X77MZ08CDJ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J629V40AG3X77MZ08CDK",
+          "blankStart": 23,
+          "blankEnd": 35,
+          "options": [
+            "that four so",
+            "so four that",
+            "four so that",
+            "four that so"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«that» ở cuối cụm «four so that», sau «so».",
+            "Đặt «four» trước «so» trong cụm «four so that».",
+            "Trong câu này dùng «four so that». Khi mệnh đề chính ở quá khứ đơn hoặc quá khứ tiếp diễn, phần so that cũng lùi về quá khứ theo: can thành could, will thành would. Could nói để ai đó làm được việc gì lúc đó, would nói để một việc sẽ xảy ra lúc đó. Ví dụ: I left early so that I could rest.",
+            "«that» đứng sau «so» theo trật tự «four so that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J629V40AG3X77MZ08CDJ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J629V40AG3X77MZ08CDM",
+          "blankStart": 15,
+          "blankEnd": 28,
+          "options": [
+            "so hotel that",
+            "that hotel so",
+            "hotel so that",
+            "hotel that so"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «hotel» trước «so» trong cụm «hotel so that».",
+            "«that» ở cuối cụm «hotel so that», sau «so».",
+            "Trong câu này dùng «hotel so that». Khi mệnh đề chính ở quá khứ đơn hoặc quá khứ tiếp diễn, phần so that cũng lùi về quá khứ theo: can thành could, will thành would. Could nói để ai đó làm được việc gì lúc đó, would nói để một việc sẽ xảy ra lúc đó. Ví dụ: I left early so that I could rest.",
+            "«that» đứng sau «so» theo trật tự «hotel so that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J629V40AG3X77MZ08CDJ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J629V40AG3X77MZ08CDN",
+          "tokens": [
+            "We",
+            "sat",
+            "near",
+            "the",
+            "so",
+            "front",
+            "that",
+            "we",
+            "could",
+            "see",
+            "the",
+            "slides",
+            "clearly."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "front that so",
+            "that front so",
+            "front so that"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «front» trước «so» trong cụm «front so that». Khi mệnh đề chính ở quá khứ đơn hoặc quá khứ tiếp diễn, phần so that cũng lùi về quá khứ theo: can thành could, will thành would. Could nói để ai đó làm được việc gì lúc đó, would nói để một việc sẽ xảy ra lúc đó. Ví dụ: I left early so that I could rest."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (quá khứ) + so that + S + could / would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J629V40AG3X77MZ08CDK",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi mệnh đề chính ở quá khứ đơn hoặc quá khứ tiếp diễn, phần so that cũng lùi về quá khứ theo: can thành could, will thành would. Could nói để ai đó làm được việc gì lúc đó, would nói để một việc sẽ xảy ra lúc đó. Ví dụ: I left early so that I could rest.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (quá khứ) + so that + S + could / would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J629V40AG3X77MZ08CDK": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J629V40AG3X77MZ08CDM": [
+            {
+              "start": 15,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J629V40AG3X77MZ08CDN": [
+            {
+              "start": 16,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J62PZ1EVAE2Z8DEF6MJA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J62PZ1EVAE2Z8DEF6MJA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J62PZ1EVAE2Z8DEF6MJB",
+          "blankStart": 43,
+          "blankEnd": 54,
+          "options": [
+            "to in order",
+            "order in to",
+            "in to order",
+            "in order to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «in order to», sau «order».",
+            "Đặt «in» trước «order» trong cụm «in order to».",
+            "«to» đứng sau «order» theo trật tự «in order to».",
+            "Trong câu này dùng «in order to». In order to và so as to cũng nghĩa là để, giống to chỉ mục đích đã học, nhưng nghe rõ ý và trang trọng hơn, nên hay gặp trong email công việc và thông báo. Sau chúng luôn là động từ nguyên thể, kể cả khi câu nói về quá khứ. Ví dụ: We hired two more drivers in order to deliver orders faster."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J62PZ1EVAE2Z8DEF6MJA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J62PZ1EVAE2Z8DEF6MJC",
+          "blankStart": 31,
+          "blankEnd": 39,
+          "options": [
+            "so as to",
+            "so to as",
+            "to so as",
+            "as so to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «so as to». In order to và so as to cũng nghĩa là để, giống to chỉ mục đích đã học, nhưng nghe rõ ý và trang trọng hơn, nên hay gặp trong email công việc và thông báo. Sau chúng luôn là động từ nguyên thể, kể cả khi câu nói về quá khứ. Ví dụ: We hired two more drivers in order to deliver orders faster.",
+            "«to» đứng sau «as» theo trật tự «so as to».",
+            "«to» ở cuối cụm «so as to», sau «as».",
+            "Đặt «so» trước «as» trong cụm «so as to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J62PZ1EVAE2Z8DEF6MJA-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J62PZ1EVAE2Z8DEF6MJE",
+          "tokens": [
+            "I",
+            "took",
+            "an",
+            "evening",
+            "course",
+            "order",
+            "in",
+            "to",
+            "improve",
+            "my",
+            "English."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "in to order",
+            "to in order",
+            "in order to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «in» trước «order» trong cụm «in order to». In order to và so as to cũng nghĩa là để, giống to chỉ mục đích đã học, nhưng nghe rõ ý và trang trọng hơn, nên hay gặp trong email công việc và thông báo. Sau chúng luôn là động từ nguyên thể, kể cả khi câu nói về quá khứ. Ví dụ: We hired two more drivers in order to deliver orders faster."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + in order to / so as to + V · In order to + V, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J62PZ1EVAE2Z8DEF6MJB",
+        "anchorSpans": [
+          {
+            "start": 43,
+            "end": 54,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "In order to và so as to cũng nghĩa là để, giống to chỉ mục đích đã học, nhưng nghe rõ ý và trang trọng hơn, nên hay gặp trong email công việc và thông báo. Sau chúng luôn là động từ nguyên thể, kể cả khi câu nói về quá khứ. Ví dụ: We hired two more drivers in order to deliver orders faster.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + in order to / so as to + V · In order to + V, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J62PZ1EVAE2Z8DEF6MJB": [
+            {
+              "start": 43,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J62PZ1EVAE2Z8DEF6MJC": [
+            {
+              "start": 31,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J62PZ1EVAE2Z8DEF6MJE": [
+            {
+              "start": 25,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J634SGM0PV2YGVN2VNMJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J634SGM0PV2YGVN2VNMJ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J635B3DHE7AFZ1Y87F77",
+          "blankStart": 18,
+          "blankEnd": 27,
+          "options": [
+            "so not as",
+            "as so not",
+            "not so as",
+            "so as not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«not» đứng sau «as» theo trật tự «so as not».",
+            "Đặt «so» trước «as» trong cụm «so as not».",
+            "«not» ở cuối cụm «so as not», sau «as».",
+            "Trong câu này dùng «so as not». Muốn nói làm việc gì để tránh một điều, ta đặt not ngay trước to: in order not to hoặc so as not to, rồi đến động từ nguyên thể. Người tránh việc đó chính là chủ ngữ của câu. Ví dụ: I set two alarms in order not to oversleep."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J634SGM0PV2YGVN2VNMJ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J635B3DHE7AFZ1Y87F78",
+          "blankStart": 38,
+          "blankEnd": 50,
+          "options": [
+            "order in not",
+            "not in order",
+            "in not order",
+            "in order not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «in» trước «order» trong cụm «in order not».",
+            "«not» ở cuối cụm «in order not», sau «order».",
+            "«not» đứng sau «order» theo trật tự «in order not».",
+            "Trong câu này dùng «in order not». Muốn nói làm việc gì để tránh một điều, ta đặt not ngay trước to: in order not to hoặc so as not to, rồi đến động từ nguyên thể. Người tránh việc đó chính là chủ ngữ của câu. Ví dụ: I set two alarms in order not to oversleep."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J634SGM0PV2YGVN2VNMJ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J635B3DHE7AFZ1Y87F79",
+          "tokens": [
+            "I",
+            "left",
+            "home",
+            "at",
+            "6",
+            "a.m.",
+            "order",
+            "in",
+            "not",
+            "to",
+            "miss",
+            "my",
+            "flight."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "not in order",
+            "in order not",
+            "in not order"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «order» trong cụm «in order not». Muốn nói làm việc gì để tránh một điều, ta đặt not ngay trước to: in order not to hoặc so as not to, rồi đến động từ nguyên thể. Người tránh việc đó chính là chủ ngữ của câu. Ví dụ: I set two alarms in order not to oversleep."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + in order not to / so as not to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J635B3DHE7AFZ1Y87F77",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói làm việc gì để tránh một điều, ta đặt not ngay trước to: in order not to hoặc so as not to, rồi đến động từ nguyên thể. Người tránh việc đó chính là chủ ngữ của câu. Ví dụ: I set two alarms in order not to oversleep.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + in order not to / so as not to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J635B3DHE7AFZ1Y87F77": [
+            {
+              "start": 18,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J635B3DHE7AFZ1Y87F78": [
+            {
+              "start": 38,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J635B3DHE7AFZ1Y87F79": [
+            {
+              "start": 22,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J63GAH6HWWM1NMY67TD1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J63GAH6HWWM1NMY67TD1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J63GAH6HWWM1NMY67TD2",
+          "blankStart": 23,
+          "blankEnd": 33,
+          "options": [
+            "go so that",
+            "go that so",
+            "so go that",
+            "that go so"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «go so that». Khi muốn nói để một người khác không làm gì, hoặc để một việc không xảy ra, ta dùng so that với won't (hoặc can't nếu muốn nói không thể), vì in order not to không có chỗ cho chủ ngữ riêng. Mệnh đề chính ở quá khứ thì lùi thành wouldn't, couldn't. Ví dụ: I'll text him the address so that he won't get lost.",
+            "«that» đứng sau «so» theo trật tự «go so that».",
+            "Đặt «go» trước «so» trong cụm «go so that».",
+            "«that» ở cuối cụm «go so that», sau «so»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J63GAH6HWWM1NMY67TD1-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J63GAH6HWWM1NMY67TD3",
+          "blankStart": 25,
+          "blankEnd": 39,
+          "options": [
+            "fridge that so",
+            "that fridge so",
+            "so fridge that",
+            "fridge so that"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«that» đứng sau «so» theo trật tự «fridge so that».",
+            "«that» ở cuối cụm «fridge so that», sau «so».",
+            "Đặt «fridge» trước «so» trong cụm «fridge so that».",
+            "Trong câu này dùng «fridge so that». Khi muốn nói để một người khác không làm gì, hoặc để một việc không xảy ra, ta dùng so that với won't (hoặc can't nếu muốn nói không thể), vì in order not to không có chỗ cho chủ ngữ riêng. Mệnh đề chính ở quá khứ thì lùi thành wouldn't, couldn't. Ví dụ: I'll text him the address so that he won't get lost."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J63GAH6HWWM1NMY67TD1-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J63GAH6HWWM1NMY67TD4",
+          "tokens": [
+            "She",
+            "hid",
+            "the",
+            "so",
+            "presents",
+            "that",
+            "the",
+            "children",
+            "wouldn't",
+            "find",
+            "them."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "presents so that",
+            "presents that so",
+            "that presents so"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «presents» trước «so» trong cụm «presents so that». Khi muốn nói để một người khác không làm gì, hoặc để một việc không xảy ra, ta dùng so that với won't (hoặc can't nếu muốn nói không thể), vì in order not to không có chỗ cho chủ ngữ riêng. Mệnh đề chính ở quá khứ thì lùi thành wouldn't, couldn't. Ví dụ: I'll text him the address so that he won't get lost."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "so that + S + won't / can't + V · (quá khứ) so that + S + wouldn't / couldn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J63GAH6HWWM1NMY67TD2",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn nói để một người khác không làm gì, hoặc để một việc không xảy ra, ta dùng so that với won't (hoặc can't nếu muốn nói không thể), vì in order not to không có chỗ cho chủ ngữ riêng. Mệnh đề chính ở quá khứ thì lùi thành wouldn't, couldn't. Ví dụ: I'll text him the address so that he won't get lost.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc so that + S + won't / can't + V · (quá khứ) so that + S + wouldn't / couldn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J63GAH6HWWM1NMY67TD2": [
+            {
+              "start": 23,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J63GAH6HWWM1NMY67TD3": [
+            {
+              "start": 25,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J63GAH6HWWM1NMY67TD4": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J61KPFVQ7DAJF19FMBB9",
+        "sourceKey": "mixed-01M9M3J61KPFVQ7DAJF19FMBB9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J61KPFVQ7DAJF19FMBB9",
+        "sourceKey": "mixed-01M9M3J61KPFVQ7DAJF19FMBB9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J629V40AG3X77MZ08CDJ",
+        "sourceKey": "mixed-01M9M3J629V40AG3X77MZ08CDJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J629V40AG3X77MZ08CDJ",
+        "sourceKey": "mixed-01M9M3J629V40AG3X77MZ08CDJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J62PZ1EVAE2Z8DEF6MJA",
+        "sourceKey": "mixed-01M9M3J62PZ1EVAE2Z8DEF6MJA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J62PZ1EVAE2Z8DEF6MJA",
+        "sourceKey": "mixed-01M9M3J62PZ1EVAE2Z8DEF6MJA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J634SGM0PV2YGVN2VNMJ",
+        "sourceKey": "mixed-01M9M3J634SGM0PV2YGVN2VNMJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J634SGM0PV2YGVN2VNMJ",
+        "sourceKey": "mixed-01M9M3J634SGM0PV2YGVN2VNMJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J63GAH6HWWM1NMY67TD1",
+        "sourceKey": "mixed-01M9M3J63GAH6HWWM1NMY67TD1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J63GAH6HWWM1NMY67TD1",
+        "sourceKey": "mixed-01M9M3J63GAH6HWWM1NMY67TD1-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

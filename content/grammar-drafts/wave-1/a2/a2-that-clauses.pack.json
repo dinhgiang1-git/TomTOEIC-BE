@@ -1,0 +1,491 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-that-clauses",
+  "lessonId": "01M9EYZ4DKZCS1T0YEYBQRGF24",
+  "sourceSha256": "0f491e67c11478b3d446dcbb9d099a700d15e6a990fb66a772f5e6fc5fc58001",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ4DMRY8Q061N435T0RDJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4DMRY8Q061N435T0RDJ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4DNG5QJ7KKHAHNPE24M",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "think that this",
+            "this think that",
+            "think this that",
+            "that think this"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «think that this». Sau say, think, know, hope, believe, để nêu cả một ý được nói, nghĩ, biết, mong hay tin, ta đặt một mệnh đề đầy đủ gồm chủ ngữ và động từ. That mở đầu mệnh đề này và có thể bỏ đi mà nghĩa không đổi: I think that it's late = I think it's late.",
+            "«this» ở cuối cụm «think that this», sau «that».",
+            "«this» đứng sau «that» theo trật tự «think that this».",
+            "Đặt «think» trước «that» trong cụm «think that this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4DMRY8Q061N435T0RDJ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4DQNMH3DZN71NWK3CKY",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "that hope you",
+            "hope you that",
+            "hope that you",
+            "you hope that"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «hope» trước «that» trong cụm «hope that you».",
+            "«you» đứng sau «that» theo trật tự «hope that you».",
+            "Trong câu này dùng «hope that you». Sau say, think, know, hope, believe, để nêu cả một ý được nói, nghĩ, biết, mong hay tin, ta đặt một mệnh đề đầy đủ gồm chủ ngữ và động từ. That mở đầu mệnh đề này và có thể bỏ đi mà nghĩa không đổi: I think that it's late = I think it's late.",
+            "«you» ở cuối cụm «hope that you», sau «that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4DMRY8Q061N435T0RDJ-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ4E198C5A58HSF2YDSYT",
+          "tokens": [
+            "I",
+            "that",
+            "know",
+            "he",
+            "is",
+            "busy."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "know he that",
+            "he know that",
+            "know that he"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «know» trước «that» trong cụm «know that he». Sau say, think, know, hope, believe, để nêu cả một ý được nói, nghĩ, biết, mong hay tin, ta đặt một mệnh đề đầy đủ gồm chủ ngữ và động từ. That mở đầu mệnh đề này và có thể bỏ đi mà nghĩa không đổi: I think that it's late = I think it's late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + say / think / know / hope / believe + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4DNG5QJ7KKHAHNPE24M",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau say, think, know, hope, believe, để nêu cả một ý được nói, nghĩ, biết, mong hay tin, ta đặt một mệnh đề đầy đủ gồm chủ ngữ và động từ. That mở đầu mệnh đề này và có thể bỏ đi mà nghĩa không đổi: I think that it's late = I think it's late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + say / think / know / hope / believe + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4DNG5QJ7KKHAHNPE24M": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4DQNMH3DZN71NWK3CKY": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4E68BH7FSZTG9YC74ZE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4E68BH7FSZTG9YC74ZE-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4E68BH7FSZTG9YC74ZF",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "he sure that",
+            "sure he that",
+            "sure that he",
+            "that sure he"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«he» ở cuối cụm «sure that he», sau «that».",
+            "«he» đứng sau «that» theo trật tự «sure that he».",
+            "Trong câu này dùng «sure that he». Mệnh đề that cũng đứng sau ba tính từ sure, afraid và glad. Vì là tính từ nên trước chúng phải có be chia theo chủ ngữ: I'm sure, she is glad, we are afraid. Be sure: tin chắc một điều là đúng. Be glad: vui về một điều. Be afraid that: mở lời lịch sự trước một tin không vui.",
+            "Đặt «sure» trước «that» trong cụm «sure that he»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4E68BH7FSZTG9YC74ZE-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4E7TYC96QNCV121EKH1",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "afraid that the",
+            "afraid the that",
+            "the afraid that",
+            "that afraid the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «afraid that the». Mệnh đề that cũng đứng sau ba tính từ sure, afraid và glad. Vì là tính từ nên trước chúng phải có be chia theo chủ ngữ: I'm sure, she is glad, we are afraid. Be sure: tin chắc một điều là đúng. Be glad: vui về một điều. Be afraid that: mở lời lịch sự trước một tin không vui.",
+            "«the» đứng sau «that» theo trật tự «afraid that the».",
+            "«the» ở cuối cụm «afraid that the», sau «that».",
+            "Đặt «afraid» trước «that» trong cụm «afraid that the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4E68BH7FSZTG9YC74ZE-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4E8PK6JSJ8Y0PP6B840",
+          "tokens": [
+            "We",
+            "glad",
+            "are",
+            "that",
+            "you",
+            "are",
+            "here."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "are glad that",
+            "that are glad",
+            "are that glad"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «are» trước «glad» trong cụm «are glad that». Mệnh đề that cũng đứng sau ba tính từ sure, afraid và glad. Vì là tính từ nên trước chúng phải có be chia theo chủ ngữ: I'm sure, she is glad, we are afraid. Be sure: tin chắc một điều là đúng. Be glad: vui về một điều. Be afraid that: mở lời lịch sự trước một tin không vui."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + sure / afraid / glad + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4E68BH7FSZTG9YC74ZF",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mệnh đề that cũng đứng sau ba tính từ sure, afraid và glad. Vì là tính từ nên trước chúng phải có be chia theo chủ ngữ: I'm sure, she is glad, we are afraid. Be sure: tin chắc một điều là đúng. Be glad: vui về một điều. Be afraid that: mở lời lịch sự trước một tin không vui.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + sure / afraid / glad + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4E68BH7FSZTG9YC74ZF": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4E7TYC96QNCV121EKH1": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4E8PK6JSJ8Y0PP6B840": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4EMHQR2F56BH371XPMR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4EMHQR2F56BH371XPMR-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4EMHQR2F56BH371XPMS",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "think don't the",
+            "the don't think",
+            "don't think the",
+            "don't the think"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «don't» trước «think» trong cụm «don't think the».",
+            "«the» ở cuối cụm «don't think the», sau «think».",
+            "Trong câu này dùng «don't think the». Muốn nói mình nghĩ một điều là không đúng, tiếng Anh thường đặt not ở think chứ không đặt ở mệnh đề sau: I don't think Tom is at home nghe tự nhiên hơn I think Tom isn't at home, dù cả hai đều đúng. Vì not đã nằm ở don't think, mệnh đề sau giữ dạng khẳng định.",
+            "«the» đứng sau «think» theo trật tự «don't think the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4EMHQR2F56BH371XPMR-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4ENBVJ4FV3ZXPDNEPM4",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "think don't this",
+            "don't think this",
+            "don't this think",
+            "this don't think"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «don't» trước «think» trong cụm «don't think this».",
+            "Trong câu này dùng «don't think this». Muốn nói mình nghĩ một điều là không đúng, tiếng Anh thường đặt not ở think chứ không đặt ở mệnh đề sau: I don't think Tom is at home nghe tự nhiên hơn I think Tom isn't at home, dù cả hai đều đúng. Vì not đã nằm ở don't think, mệnh đề sau giữ dạng khẳng định.",
+            "«this» đứng sau «think» theo trật tự «don't think this».",
+            "«this» ở cuối cụm «don't think this», sau «think»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4EMHQR2F56BH371XPMR-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4ENBVJ4FV3ZXPDNEPM5",
+          "tokens": [
+            "She",
+            "think",
+            "doesn't",
+            "the",
+            "price",
+            "is",
+            "fair."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "doesn't think the",
+            "doesn't the think",
+            "the doesn't think"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «doesn't» trước «think» trong cụm «doesn't think the». Muốn nói mình nghĩ một điều là không đúng, tiếng Anh thường đặt not ở think chứ không đặt ở mệnh đề sau: I don't think Tom is at home nghe tự nhiên hơn I think Tom isn't at home, dù cả hai đều đúng. Vì not đã nằm ở don't think, mệnh đề sau giữ dạng khẳng định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't think + (that) + S + V (khẳng định)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4EMHQR2F56BH371XPMS",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói mình nghĩ một điều là không đúng, tiếng Anh thường đặt not ở think chứ không đặt ở mệnh đề sau: I don't think Tom is at home nghe tự nhiên hơn I think Tom isn't at home, dù cả hai đều đúng. Vì not đã nằm ở don't think, mệnh đề sau giữ dạng khẳng định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't think + (that) + S + V (khẳng định)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4EMHQR2F56BH371XPMS": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4ENBVJ4FV3ZXPDNEPM4": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4ENBVJ4FV3ZXPDNEPM5": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4F4X9QZ83065YWD63ZM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4F4X9QZ83065YWD63ZM-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4F63PEPE5VV4NN69QN5",
+          "blankStart": 27,
+          "blankEnd": 40,
+          "options": [
+            "don't I think",
+            "I think don't",
+            "think I don't",
+            "I don't think"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «I» trước «don't» trong cụm «I don't think».",
+            "«think» đứng sau «don't» theo trật tự «I don't think».",
+            "«think» ở cuối cụm «I don't think», sau «don't».",
+            "Trong câu này dùng «I don't think». Khi trả lời, so thay cho cả mệnh đề không muốn nhắc lại: Is the bank open? - I think so. Tương tự có I hope so, I'm afraid so, I suppose so (suppose = đoán là). Để trả lời theo hướng \"không\": think dùng I don't think so; hope và be afraid đặt not ở sau (I hope not, I'm afraid not); believe có I don't believe so hoặc I believe not; suppose có I suppose not hoặc I don't suppose so."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4F4X9QZ83065YWD63ZM-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ4FBYA73DTRATAE3K1WT",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "I think don't",
+            "think I don't",
+            "I don't think",
+            "don't I think"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«think» đứng sau «don't» theo trật tự «I don't think».",
+            "«think» ở cuối cụm «I don't think», sau «don't».",
+            "Trong câu này dùng «I don't think». Khi trả lời, so thay cho cả mệnh đề không muốn nhắc lại: Is the bank open? - I think so. Tương tự có I hope so, I'm afraid so, I suppose so (suppose = đoán là). Để trả lời theo hướng \"không\": think dùng I don't think so; hope và be afraid đặt not ở sau (I hope not, I'm afraid not); believe có I don't believe so hoặc I believe not; suppose có I suppose not hoặc I don't suppose so.",
+            "Đặt «I» trước «don't» trong cụm «I don't think»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4F4X9QZ83065YWD63ZM-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ4FGG4VNSBGKGXGGF9RN",
+          "tokens": [
+            "Is",
+            "the",
+            "bank",
+            "open",
+            "on",
+            "Sunday?",
+            "-",
+            "don't",
+            "I",
+            "think",
+            "so."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "I don't think",
+            "think I don't",
+            "I think don't"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «I» trước «don't» trong cụm «I don't think». Khi trả lời, so thay cho cả mệnh đề không muốn nhắc lại: Is the bank open? - I think so. Tương tự có I hope so, I'm afraid so, I suppose so (suppose = đoán là). Để trả lời theo hướng \"không\": think dùng I don't think so; hope và be afraid đặt not ở sau (I hope not, I'm afraid not); believe có I don't believe so hoặc I believe not; suppose có I suppose not hoặc I don't suppose so."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I think so · I don't think so · I hope so / not · I'm afraid so / not · I suppose so",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4F4X9QZ83065YWD63ZN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi trả lời, so thay cho cả mệnh đề không muốn nhắc lại: Is the bank open? - I think so. Tương tự có I hope so, I'm afraid so, I suppose so (suppose = đoán là). Để trả lời theo hướng \"không\": think dùng I don't think so; hope và be afraid đặt not ở sau (I hope not, I'm afraid not); believe có I don't believe so hoặc I believe not; suppose có I suppose not hoặc I don't suppose so.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I think so · I don't think so · I hope so / not · I'm afraid so / not · I suppose so."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4F63PEPE5VV4NN69QN5": [
+            {
+              "start": 27,
+              "end": 40,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ4DMRY8Q061N435T0RDJ",
+        "sourceKey": "mixed-01M9EYZ4DMRY8Q061N435T0RDJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4DMRY8Q061N435T0RDJ",
+        "sourceKey": "mixed-01M9EYZ4DMRY8Q061N435T0RDJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4E68BH7FSZTG9YC74ZE",
+        "sourceKey": "mixed-01M9EYZ4E68BH7FSZTG9YC74ZE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4E68BH7FSZTG9YC74ZE",
+        "sourceKey": "mixed-01M9EYZ4E68BH7FSZTG9YC74ZE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4EMHQR2F56BH371XPMR",
+        "sourceKey": "mixed-01M9EYZ4EMHQR2F56BH371XPMR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4EMHQR2F56BH371XPMR",
+        "sourceKey": "mixed-01M9EYZ4EMHQR2F56BH371XPMR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4F4X9QZ83065YWD63ZM",
+        "sourceKey": "mixed-01M9EYZ4F4X9QZ83065YWD63ZM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4F4X9QZ83065YWD63ZM",
+        "sourceKey": "mixed-01M9EYZ4F4X9QZ83065YWD63ZM-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

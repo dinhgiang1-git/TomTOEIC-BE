@@ -1,0 +1,576 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-wish-past-would",
+  "lessonId": "01M9N7YFXKWYVZRXTAK2KCJG34",
+  "sourceSha256": "f3ef54cf592ff96d3309aae282d648770b95380057cefc11d60e5763310a99df",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFXNSVPSFNFDZDC3CWWA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFXNSVPSFNFDZDC3CWWA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFXPQN0PXC0MXS3YKC3C",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "I only could",
+            "could only I",
+            "only could I",
+            "only I could"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «only» trước «I» trong cụm «only I could».",
+            "«could» ở cuối cụm «only I could», sau «I».",
+            "«could» đứng sau «I» theo trật tự «only I could».",
+            "Trong câu này dùng «only I could». If only nghĩa là giá mà. Nó dùng để ước một điều trái với bây giờ, giống wish nhưng tha thiết hơn, như một lời than. Sau if only, động từ lùi về dạng quá khứ dù ý vẫn nói về hiện tại: If only I had a car! nghĩa là lúc này tôi không có xe. Với be thì dùng were cho mọi chủ ngữ; muốn ước làm được một việc thì dùng could + động từ nguyên thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFXNSVPSFNFDZDC3CWWA-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFXS3VS8F9ZS6815FDK0",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "could only we",
+            "we only could",
+            "only could we",
+            "only we could"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«could» ở cuối cụm «only we could», sau «we».",
+            "Đặt «only» trước «we» trong cụm «only we could».",
+            "«could» đứng sau «we» theo trật tự «only we could».",
+            "Trong câu này dùng «only we could». If only nghĩa là giá mà. Nó dùng để ước một điều trái với bây giờ, giống wish nhưng tha thiết hơn, như một lời than. Sau if only, động từ lùi về dạng quá khứ dù ý vẫn nói về hiện tại: If only I had a car! nghĩa là lúc này tôi không có xe. Với be thì dùng were cho mọi chủ ngữ; muốn ước làm được một việc thì dùng could + động từ nguyên thể."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFXNSVPSFNFDZDC3CWWA-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFXW577KK371SQWK8S42",
+          "tokens": [
+            "If",
+            "I",
+            "only",
+            "could",
+            "remember",
+            "the",
+            "Wi-Fi",
+            "password!"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "only could I",
+            "only I could",
+            "could only I"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «only» trước «I» trong cụm «only I could». If only nghĩa là giá mà. Nó dùng để ước một điều trái với bây giờ, giống wish nhưng tha thiết hơn, như một lời than. Sau if only, động từ lùi về dạng quá khứ dù ý vẫn nói về hiện tại: If only I had a car! nghĩa là lúc này tôi không có xe. Với be thì dùng were cho mọi chủ ngữ; muốn ước làm được một việc thì dùng could + động từ nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if only + S + V2 · if only + S + were · if only + S + could + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFXNSVPSFNFDZDC3CWWB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "If only nghĩa là giá mà. Nó dùng để ước một điều trái với bây giờ, giống wish nhưng tha thiết hơn, như một lời than. Sau if only, động từ lùi về dạng quá khứ dù ý vẫn nói về hiện tại: If only I had a car! nghĩa là lúc này tôi không có xe. Với be thì dùng were cho mọi chủ ngữ; muốn ước làm được một việc thì dùng could + động từ nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if only + S + V2 · if only + S + were · if only + S + could + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFXPQN0PXC0MXS3YKC3C": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFY3Y1GPP2E63C04HFG4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFY3Y1GPP2E63C04HFG4-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFY68PKR6V32WRZQJYN1",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "I have could",
+            "I could have",
+            "could I have",
+            "have I could"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «could» theo trật tự «I could have».",
+            "Trong câu này dùng «I could have». Khi tiếc một việc đã qua, ta dùng wish hoặc if only cùng had hoặc hadn't + V3 (quá khứ phân từ). Câu ước luôn ngược với sự thật: thật ra đã không làm thì dùng had, đã làm rồi thì dùng hadn't. Ví dụ I wish I had known nghĩa là lúc đó tôi đã không biết. Muốn tiếc vì đã không làm được một việc thì dùng could have + V3.",
+            "Đặt «I» trước «could» trong cụm «I could have».",
+            "«have» ở cuối cụm «I could have», sau «could»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFY3Y1GPP2E63C04HFG4-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFYA4DVNSXSH88AKEHRF",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "I have could",
+            "I could have",
+            "have I could",
+            "could I have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «could» theo trật tự «I could have».",
+            "Trong câu này dùng «I could have». Khi tiếc một việc đã qua, ta dùng wish hoặc if only cùng had hoặc hadn't + V3 (quá khứ phân từ). Câu ước luôn ngược với sự thật: thật ra đã không làm thì dùng had, đã làm rồi thì dùng hadn't. Ví dụ I wish I had known nghĩa là lúc đó tôi đã không biết. Muốn tiếc vì đã không làm được một việc thì dùng could have + V3.",
+            "«have» ở cuối cụm «I could have», sau «could».",
+            "Đặt «I» trước «could» trong cụm «I could have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFY3Y1GPP2E63C04HFG4-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFYEZJKKEZRW8ZTK1X26",
+          "tokens": [
+            "I",
+            "wish",
+            "could",
+            "I",
+            "have",
+            "met",
+            "you",
+            "at",
+            "the",
+            "airport."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "I could have",
+            "have I could",
+            "I have could"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «I» trước «could» trong cụm «I could have». Khi tiếc một việc đã qua, ta dùng wish hoặc if only cùng had hoặc hadn't + V3 (quá khứ phân từ). Câu ước luôn ngược với sự thật: thật ra đã không làm thì dùng had, đã làm rồi thì dùng hadn't. Ví dụ I wish I had known nghĩa là lúc đó tôi đã không biết. Muốn tiếc vì đã không làm được một việc thì dùng could have + V3."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wish + S + had (not) V3 · if only + S + had (not) V3 · S + wish + S + could have V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFY4MNST0JQRWCNA7G72",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi tiếc một việc đã qua, ta dùng wish hoặc if only cùng had hoặc hadn't + V3 (quá khứ phân từ). Câu ước luôn ngược với sự thật: thật ra đã không làm thì dùng had, đã làm rồi thì dùng hadn't. Ví dụ I wish I had known nghĩa là lúc đó tôi đã không biết. Muốn tiếc vì đã không làm được một việc thì dùng could have + V3.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wish + S + had (not) V3 · if only + S + had (not) V3 · S + wish + S + could have V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFY68PKR6V32WRZQJYN1": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFYGF9QZSDGZXJ509HWQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFYGF9QZSDGZXJ509HWQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFYMCGXABXRSRC3MVJD4",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "not regret taking",
+            "regret taking not",
+            "taking regret not",
+            "regret not taking"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «regret» trước «not» trong cụm «regret not taking».",
+            "«taking» đứng sau «not» theo trật tự «regret not taking».",
+            "«taking» ở cuối cụm «regret not taking», sau «not».",
+            "Trong câu này dùng «regret not taking». Regret nghĩa là hối tiếc, cũng dùng để nói về một việc đã qua. Sau regret là V-ing, dù việc đó đã xảy ra rồi; muốn nói đã không làm thì đặt not ngay trước V-ing. Ví dụ I regret not saving money có cùng nghĩa với I wish I had saved money."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFYGF9QZSDGZXJ509HWQ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFYNF0NE8TSF17DSPPPF",
+          "blankStart": 5,
+          "blankEnd": 23,
+          "options": [
+            "booking regret not",
+            "not regret booking",
+            "regret not booking",
+            "regret booking not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«booking» ở cuối cụm «regret not booking», sau «not».",
+            "Đặt «regret» trước «not» trong cụm «regret not booking».",
+            "Trong câu này dùng «regret not booking». Regret nghĩa là hối tiếc, cũng dùng để nói về một việc đã qua. Sau regret là V-ing, dù việc đó đã xảy ra rồi; muốn nói đã không làm thì đặt not ngay trước V-ing. Ví dụ I regret not saving money có cùng nghĩa với I wish I had saved money.",
+            "«booking» đứng sau «not» theo trật tự «regret not booking»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFYGF9QZSDGZXJ509HWQ-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFYR1TK71JHT0KRNQ0DB",
+          "tokens": [
+            "We",
+            "not",
+            "regret",
+            "asking",
+            "for",
+            "a",
+            "receipt."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "asking regret not",
+            "regret asking not",
+            "regret not asking"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «regret» trước «not» trong cụm «regret not asking». Regret nghĩa là hối tiếc, cũng dùng để nói về một việc đã qua. Sau regret là V-ing, dù việc đó đã xảy ra rồi; muốn nói đã không làm thì đặt not ngay trước V-ing. Ví dụ I regret not saving money có cùng nghĩa với I wish I had saved money."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + regret + V-ing ↔ S + wish + S + hadn't V3 · S + regret + not V-ing ↔ S + wish + S + had V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFYHQ4FNEKW3NXN3YTVQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Regret nghĩa là hối tiếc, cũng dùng để nói về một việc đã qua. Sau regret là V-ing, dù việc đó đã xảy ra rồi; muốn nói đã không làm thì đặt not ngay trước V-ing. Ví dụ I regret not saving money có cùng nghĩa với I wish I had saved money.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + regret + V-ing ↔ S + wish + S + hadn't V3 · S + regret + not V-ing ↔ S + wish + S + had V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFYMCGXABXRSRC3MVJD4": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFYYGDXXVBN4JGZRBE0E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFYYGDXXVBN4JGZRBE0E-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFYZFRV4G8B9AHMNTZVJ",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "would wish you",
+            "wish would you",
+            "wish you would",
+            "you wish would"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«would» ở cuối cụm «wish you would», sau «you».",
+            "«would» đứng sau «you» theo trật tự «wish you would».",
+            "Trong câu này dùng «wish you would». Khi người khác làm bạn khó chịu và bạn mong họ chịu làm hoặc thôi làm một việc, dùng wish + người đó + would + động từ nguyên thể. Câu thường mang ý phàn nàn: I wish you would answer your phone nghĩa là bạn hay không nghe máy và tôi muốn bạn thay đổi. Muốn người kia thôi một việc thì dùng wouldn't. Với thời tiết hay đồ vật không chịu như ý mình, cũng dùng would: I wish it would stop raining.",
+            "Đặt «wish» trước «you» trong cụm «wish you would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFYYGDXXVBN4JGZRBE0E-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFZ0DY9FP0DS33MWZYY7",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "only it would",
+            "would only it",
+            "it only would",
+            "only would it"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «only it would». Khi người khác làm bạn khó chịu và bạn mong họ chịu làm hoặc thôi làm một việc, dùng wish + người đó + would + động từ nguyên thể. Câu thường mang ý phàn nàn: I wish you would answer your phone nghĩa là bạn hay không nghe máy và tôi muốn bạn thay đổi. Muốn người kia thôi một việc thì dùng wouldn't. Với thời tiết hay đồ vật không chịu như ý mình, cũng dùng would: I wish it would stop raining.",
+            "«would» ở cuối cụm «only it would», sau «it».",
+            "Đặt «only» trước «it» trong cụm «only it would».",
+            "«would» đứng sau «it» theo trật tự «only it would»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFYYGDXXVBN4JGZRBE0E-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFZ7N38BNZC21W3TB71S",
+          "tokens": [
+            "I",
+            "you",
+            "wish",
+            "would",
+            "stop",
+            "complaining."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "would wish you",
+            "wish you would",
+            "wish would you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «wish» trước «you» trong cụm «wish you would». Khi người khác làm bạn khó chịu và bạn mong họ chịu làm hoặc thôi làm một việc, dùng wish + người đó + would + động từ nguyên thể. Câu thường mang ý phàn nàn: I wish you would answer your phone nghĩa là bạn hay không nghe máy và tôi muốn bạn thay đổi. Muốn người kia thôi một việc thì dùng wouldn't. Với thời tiết hay đồ vật không chịu như ý mình, cũng dùng would: I wish it would stop raining."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wish + S2 + would (not) + V · if only + S2 + would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFYZFRV4G8B9AHMNTZVJ",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi người khác làm bạn khó chịu và bạn mong họ chịu làm hoặc thôi làm một việc, dùng wish + người đó + would + động từ nguyên thể. Câu thường mang ý phàn nàn: I wish you would answer your phone nghĩa là bạn hay không nghe máy và tôi muốn bạn thay đổi. Muốn người kia thôi một việc thì dùng wouldn't. Với thời tiết hay đồ vật không chịu như ý mình, cũng dùng would: I wish it would stop raining.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wish + S2 + would (not) + V · if only + S2 + would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFYZFRV4G8B9AHMNTZVJ": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFZ0DY9FP0DS33MWZYY7": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFZC2RE1FFCFE9Y5WEGZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFZC2RE1FFCFE9Y5WEGZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFZDCCTK54J9N33ECZ4G",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "could wish I",
+            "I wish could",
+            "wish could I",
+            "wish I could"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«could» ở cuối cụm «wish I could», sau «I».",
+            "Đặt «wish» trước «I» trong cụm «wish I could».",
+            "«could» đứng sau «I» theo trật tự «wish I could».",
+            "Trong câu này dùng «wish I could». Wish … would chỉ dùng khi mong người hay vật khác chịu thay đổi. Khi ước cho chính mình (I wish I…), không dùng would: muốn làm được việc gì thì dùng could, muốn hoàn cảnh khác đi thì dùng dạng quá khứ, như I wish I could drive. Trạng thái không ai tự đổi được như có, biết, cao, rộng thì cũng dùng dạng quá khứ, kể cả khi nói về người hay vật khác: I wish my flat were bigger."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFZC2RE1FFCFE9Y5WEGZ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFZDCCTK54J9N33ECZ4H",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "were wish I",
+            "wish I were",
+            "I wish were",
+            "wish were I"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«were» ở cuối cụm «wish I were», sau «I».",
+            "Trong câu này dùng «wish I were». Wish … would chỉ dùng khi mong người hay vật khác chịu thay đổi. Khi ước cho chính mình (I wish I…), không dùng would: muốn làm được việc gì thì dùng could, muốn hoàn cảnh khác đi thì dùng dạng quá khứ, như I wish I could drive. Trạng thái không ai tự đổi được như có, biết, cao, rộng thì cũng dùng dạng quá khứ, kể cả khi nói về người hay vật khác: I wish my flat were bigger.",
+            "Đặt «wish» trước «I» trong cụm «wish I were».",
+            "«were» đứng sau «I» theo trật tự «wish I were»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFZC2RE1FFCFE9Y5WEGZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFZFKCS4K8VFXCNW4KFK",
+          "tokens": [
+            "We",
+            "we",
+            "wish",
+            "could",
+            "afford",
+            "a",
+            "new",
+            "car."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "could wish we",
+            "wish could we",
+            "wish we could"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «wish» trước «we» trong cụm «wish we could». Wish … would chỉ dùng khi mong người hay vật khác chịu thay đổi. Khi ước cho chính mình (I wish I…), không dùng would: muốn làm được việc gì thì dùng could, muốn hoàn cảnh khác đi thì dùng dạng quá khứ, như I wish I could drive. Trạng thái không ai tự đổi được như có, biết, cao, rộng thì cũng dùng dạng quá khứ, kể cả khi nói về người hay vật khác: I wish my flat were bigger."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I wish + I + could + V / V2 (không dùng would) · S + wish + S + were / V2 (trạng thái)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFZDCCTK54J9N33ECZ4G",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Wish … would chỉ dùng khi mong người hay vật khác chịu thay đổi. Khi ước cho chính mình (I wish I…), không dùng would: muốn làm được việc gì thì dùng could, muốn hoàn cảnh khác đi thì dùng dạng quá khứ, như I wish I could drive. Trạng thái không ai tự đổi được như có, biết, cao, rộng thì cũng dùng dạng quá khứ, kể cả khi nói về người hay vật khác: I wish my flat were bigger.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I wish + I + could + V / V2 (không dùng would) · S + wish + S + were / V2 (trạng thái)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFZDCCTK54J9N33ECZ4G": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFZDCCTK54J9N33ECZ4H": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFZFKCS4K8VFXCNW4KFK": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFXNSVPSFNFDZDC3CWWA",
+        "sourceKey": "mixed-01M9N7YFXNSVPSFNFDZDC3CWWA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFXNSVPSFNFDZDC3CWWA",
+        "sourceKey": "mixed-01M9N7YFXNSVPSFNFDZDC3CWWA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFY3Y1GPP2E63C04HFG4",
+        "sourceKey": "mixed-01M9N7YFY3Y1GPP2E63C04HFG4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFY3Y1GPP2E63C04HFG4",
+        "sourceKey": "mixed-01M9N7YFY3Y1GPP2E63C04HFG4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFYGF9QZSDGZXJ509HWQ",
+        "sourceKey": "mixed-01M9N7YFYGF9QZSDGZXJ509HWQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFYGF9QZSDGZXJ509HWQ",
+        "sourceKey": "mixed-01M9N7YFYGF9QZSDGZXJ509HWQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFYYGDXXVBN4JGZRBE0E",
+        "sourceKey": "mixed-01M9N7YFYYGDXXVBN4JGZRBE0E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFYYGDXXVBN4JGZRBE0E",
+        "sourceKey": "mixed-01M9N7YFYYGDXXVBN4JGZRBE0E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFZC2RE1FFCFE9Y5WEGZ",
+        "sourceKey": "mixed-01M9N7YFZC2RE1FFCFE9Y5WEGZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFZC2RE1FFCFE9Y5WEGZ",
+        "sourceKey": "mixed-01M9N7YFZC2RE1FFCFE9Y5WEGZ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

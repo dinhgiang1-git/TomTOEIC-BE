@@ -143,4 +143,164 @@ class ExamIntegrationTest {
         var attemptPublish=draft.deepCopy().put("published",true);assertThatThrownBy(()->store.normalize(attemptPublish)).isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
     }
 
+    @Test void sampleTotalsCountStartsAcrossAccountsOnce() throws Exception {
+        String path = "/api/exams/sample-stats";
+        long before = body(send("GET", path, user, null).andReturn()).path("1").asLong();
+        var starts = json.readTree("[{\"paper\":1,\"start\":1000}]");
+        send("GET", path, null, null).andExpect(status().isUnauthorized());
+        send("POST", path, user, starts).andExpect(status().isOk());
+        send("POST", path, user, starts).andExpect(status().isOk());
+        var totals = body(send("POST", path, other, starts).andExpect(status().isOk()).andReturn());
+        assertThat(totals.path("1").asLong()).isEqualTo(before + 2);
+        send("POST", path, user, json.readTree("[{\"paper\":11,\"start\":1000}]")).andExpect(status().isBadRequest());
+    }
+    @Test void learnersDiscussOnlyTheSelectedPaperAndCanRetrySafely() throws Exception {
+        String path = "/api/exams/sample/2/comments";
+        var draft = json.createObjectNode().put("body", "Why is B correct?").put("requestId", UUID.randomUUID().toString());
+        send("POST", path, null, draft).andExpect(status().isUnauthorized());
+        JsonNode question = body(send("POST", path, user, draft).andExpect(status().isOk()).andReturn());
+        long id = question.path("id").asLong();
+        assertThat(id).isPositive();
+        assertThat(question.path("name").asText()).isEqualTo("Exam test");
+        assertThat(question.path("createdAt").asText()).isNotBlank();
+        send("POST", path, user, draft).andExpect(jsonPath("$.id").value((int)id));
+        var reply = json.createObjectNode().put("parentId", id).put("body","See the last sentence.").put("requestId",UUID.randomUUID().toString());
+        send("POST","/api/exams/sample/3/comments",other,reply).andExpect(status().isNotFound());
+        send("POST",path,other,reply).andExpect(status().isOk());
+        send("GET",path,user,null).andExpect(jsonPath("$.items[0].replies").value(1));
+        send("GET",path+"?parentId="+id,user,null).andExpect(jsonPath("$.items[0].body").value("See the last sentence."));
+        send("GET",path+"?before="+id,user,null).andExpect(jsonPath("$.items[?(@.id == "+id+")]").isEmpty());
+        send("POST",path,user,draft.deepCopy().put("body","Changed content")).andExpect(status().isConflict());
+        var invalid = draft.deepCopy().put("requestId", UUID.randomUUID().toString()).put("body", "a".repeat(2001));
+        send("POST",path,user,invalid).andExpect(status().isBadRequest());
+        for (int i = 0; i < 21; i++) {
+            var entry = json.createObjectNode().put("body", "Page item " + i).put("requestId", UUID.randomUUID().toString());
+            send("POST",path,user,entry).andExpect(status().isOk());
+        }
+        var firstPage = body(send("GET",path,user,null).andReturn());
+        assertThat(firstPage.path("items").size()).isEqualTo(20);
+        assertThat(firstPage.path("more").asBoolean()).isTrue();
+        long cursor = firstPage.path("items").get(19).path("id").asLong();
+        var secondPage = body(send("GET",path+"?before="+cursor,user,null).andReturn());
+        for (var item : secondPage.path("items")) assertThat(item.path("id").asLong()).isLessThan(cursor);
+        assertThat(secondPage.path("items").findValuesAsText("body")).contains("Why is B correct?");
+        send("POST",path,user,draft.put("body","   ")).andExpect(status().isBadRequest());
+    }
+    @Test void repliesCanTargetOtherRepliesInTheSameThread() throws Exception {
+        String path = "/api/exams/sample/7/comments";
+        var rootDraft = json.createObjectNode().put("body", "Question").put("requestId", UUID.randomUUID().toString());
+        long root = body(send("POST",path,user,rootDraft).andReturn()).path("id").asLong();
+        var replyDraft = json.createObjectNode().put("body","First reply").put("parentId",root).put("requestId",UUID.randomUUID().toString());
+        long first = body(send("POST",path,other,replyDraft).andReturn()).path("id").asLong();
+        var followup = json.createObjectNode().put("body","Follow-up").put("parentId",root)
+            .put("replyToId",first).put("requestId",UUID.randomUUID().toString());
+        var saved = body(send("POST",path,user,followup).andExpect(status().isOk()).andReturn());
+        assertThat(saved.path("parentId").asLong()).isEqualTo(root);
+        assertThat(saved.path("replyToId").asLong()).isEqualTo(first);
+        assertThat(saved.path("replyToName").asText()).isEqualTo("Exam test");
+        send("POST",path,user,followup).andExpect(jsonPath("$.id").value(saved.path("id").asInt()));
+        send("POST",path,user,followup.deepCopy().put("replyToId",root)).andExpect(status().isNotFound());
+        var otherRoot = rootDraft.deepCopy().put("requestId",UUID.randomUUID().toString());
+        long differentRoot = body(send("POST",path,other,otherRoot).andReturn()).path("id").asLong();
+        send("POST",path,user,followup.deepCopy().put("parentId",differentRoot)).andExpect(status().isNotFound());
+        var next = followup.deepCopy().put("replyToId",saved.path("id").asLong()).put("requestId",UUID.randomUUID().toString());
+        send("POST",path,other,next).andExpect(status().isOk());
+        send("GET",path+"?parentId="+root,user,null)
+            .andExpect(jsonPath("$.items.length()").value(1))
+            .andExpect(jsonPath("$.items[0].id").value((int)first))
+            .andExpect(jsonPath("$.items[0].replies").value(1));
+        send("GET",path+"?parentId="+first,user,null)
+            .andExpect(jsonPath("$.items[0].id").value(saved.path("id").asInt()));
+        send("GET",path+"?parentId="+saved.path("id").asLong(),user,null)
+            .andExpect(jsonPath("$.items[0].body").value("Follow-up"));
+        var sibling = replyDraft.deepCopy().put("requestId",UUID.randomUUID().toString()).put("body","Another direct reply");
+        long siblingId = body(send("POST",path,other,sibling).andReturn()).path("id").asLong();
+        send("GET",path+"?parentId="+root,user,null)
+            .andExpect(jsonPath("$.items.length()").value(2))
+            .andExpect(jsonPath("$.items[0].id").value((int)first))
+            .andExpect(jsonPath("$.items[1].id").value((int)siblingId));
+        send("GET",path+"?parentId="+root+"&after="+first,user,null)
+            .andExpect(jsonPath("$.items.length()").value(1))
+            .andExpect(jsonPath("$.items[0].id").value((int)siblingId));
+    }
+
+    @Test void importedStudy4TestSupportsConfiguredServerAttempts() throws Exception {
+        var raw = (ObjectNode)json.readTree(java.nio.file.Path.of("content/exams/toeic-lr-collection-1-test-1/exam.json").toFile());
+        raw.put("slug","qa-study4-import");
+        assertThat(store.imports(raw).path("outcome").asText()).isEqualTo("inserted");
+        assertThat(store.imports(raw).path("outcome").asText()).isEqualTo("unchanged");
+        String slug = raw.path("slug").asText();
+        String setup = "/api/exams/" + slug + "/setup";
+        send("GET", setup, user, null).andExpect(status().isOk())
+            .andExpect(jsonPath("$.questionCount").value(200))
+            .andExpect(jsonPath("$.durationMinutes").value(120))
+            .andExpect(jsonPath("$.parts.length()").value(7));
+        var full = start(slug);
+        var config = json.createObjectNode().put("requestId", UUID.randomUUID().toString())
+            .put("durationMinutes",75).put("newAttempt",true);
+        config.putArray("parts").add(5).add(6).add(7);
+        String endpoint = "/api/exams/" + slug + "/attempts";
+        var reading = body(send("POST",endpoint,user,config).andExpect(status().isOk()).andReturn());
+        String attempt = reading.path("id").asText();
+        assertThat(attempt).isNotEqualTo(full.path("id").asText());
+        int total = 0;
+        for (var group : reading.path("groups")) {
+            assertThat(group.path("part").asInt()).isBetween(5,7);
+            total += group.path("questions").size();
+        }
+        assertThat(total).isEqualTo(100);
+        assertThat(reading.toString()).doesNotContain("correctKey","explanationVi","transcript");
+        assertThat(Duration.between(OffsetDateTime.parse(reading.path("startedAt").asText()),OffsetDateTime.parse(reading.path("expiresAt").asText())).toMinutes()).isEqualTo(75);
+        send("POST",endpoint,user,config).andExpect(jsonPath("$.id").value(attempt));
+        send("POST",endpoint,user,config.deepCopy().put("durationMinutes",30)).andExpect(status().isConflict());
+        var invalid = config.deepCopy().put("requestId",UUID.randomUUID().toString());
+        invalid.putArray("parts").add(5).add(5);
+        send("POST",endpoint,user,invalid).andExpect(status().isBadRequest());
+        send("GET","/api/exams/attempts/"+attempt,other,null).andExpect(status().isNotFound());
+        var first = reading.path("groups").get(0).path("questions").get(0);
+        String correct = null;
+        for (var group : raw.path("groups")) for (var question : group.path("questions"))
+            if (question.path("questionNumber").asInt()==first.path("questionNumber").asInt()) correct=question.path("correctKey").asText();
+        var save = input(0);
+        answer(save,first.path("id").asText(),correct,false);
+        send("PUT","/api/exams/attempts/"+attempt+"/answers",user,save).andExpect(status().isOk());
+        send("POST","/api/exams/attempts/"+attempt+"/submit",user,input(1)).andExpect(status().isOk())
+            .andExpect(jsonPath("$.questionCount").value(100))
+            .andExpect(jsonPath("$.correctCount").value(1));
+        send("GET",setup,user,null).andExpect(jsonPath("$.totalAttemptCount").value(2));
+    }
+
+    @Test void importedCollectionTestsUseTheExistingApiWithoutLeakingAnswers() throws Exception {
+        var slugs = new ArrayList<String>(List.of("toeic-lr-collection-1-test-2", "toeic-lr-collection-1-test-3"));
+        for (int i=4;i<=10;i++) slugs.add("toeic-lr-collection-3-test-"+i);
+        for (int i=1;i<=10;i++) slugs.add("toeic-lr-collection-4-test-"+i);
+        for (String sourceSlug : slugs) {
+            var raw=(ObjectNode)json.readTree(java.nio.file.Path.of("content/exams",sourceSlug,"exam.json").toFile());
+            String slug="qa-"+sourceSlug;
+            raw.put("slug",slug);
+            assertThat(store.imports(raw).path("outcome").asText()).isEqualTo("inserted");
+            assertThat(store.imports(raw).path("outcome").asText()).isEqualTo("unchanged");
+            send("GET","/api/exams/"+slug+"/setup",user,null).andExpect(status().isOk())
+                .andExpect(jsonPath("$.questionCount").value(200)).andExpect(jsonPath("$.parts.length()").value(7));
+            var attempt=start(slug);
+            assertThat(attempt.toString()).doesNotContain("correctKey","explanationVi","transcript");
+            int count=0; var audio=new HashSet<String>();
+            for(var group:attempt.path("groups")) {
+                count+=group.path("questions").size();
+                if(group.path("part").asInt()<=4) audio.add(group.path("audioUrl").asText());
+            }
+            assertThat(count).isEqualTo(200);
+            assertThat(audio).hasSize(1);
+            assertThat(audio.iterator().next()).startsWith("https://s4-media1.study4.com/");
+            String id=attempt.path("id").asText();
+            var save=input(0);
+            answer(save,attempt.path("groups").get(0).path("questions").get(0).path("id").asText(),
+                raw.path("groups").get(0).path("questions").get(0).path("correctKey").asText(),false);
+            send("PUT","/api/exams/attempts/"+id+"/answers",user,save).andExpect(status().isOk());
+            send("POST","/api/exams/attempts/"+id+"/submit",user,input(1)).andExpect(status().isOk())
+                .andExpect(jsonPath("$.correctCount").value(1)).andExpect(jsonPath("$.questionCount").value(200));
+            send("GET","/api/exams/attempts/"+id+"/review",user,null).andExpect(status().isOk());
+        }
+    }
+
 }

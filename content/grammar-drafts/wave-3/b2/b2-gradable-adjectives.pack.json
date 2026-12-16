@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-gradable-adjectives",
+  "lessonId": "01M9N7YE3KVF9877FASQC2QMHH",
+  "sourceSha256": "e4c854e6a3345f60910df4bb6fc277f30dabfb9b0fd7b186f67d2cb23a2f1696",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YE3MBWPYPVWPVB4DKQGW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE3MBWPYPVWPVB4DKQGW-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE3N1G5H48Q4B617535T",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "bit a tired",
+            "a bit tired",
+            "tired a bit",
+            "a tired bit"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «a» trước «bit» trong cụm «a bit tired».",
+            "Trong câu này dùng «a bit tired». Tính từ thường (gradable adjective) là tính từ có nhiều mức, như cold, tired, expensive. Một thứ có thể hơi lạnh, rất lạnh hay cực kỳ lạnh. Để nói rõ mức nào, bạn đặt a bit (hơi), very (rất) hoặc extremely (cực kỳ, mạnh hơn very) ngay trước tính từ: This client is extremely important.",
+            "«tired» ở cuối cụm «a bit tired», sau «bit».",
+            "«tired» đứng sau «bit» theo trật tự «a bit tired»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE3MBWPYPVWPVB4DKQGW-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE3Q7GKEEG60GA23DM14",
+          "blankStart": 12,
+          "blankEnd": 34,
+          "options": [
+            "important is extremely",
+            "is extremely important",
+            "is important extremely",
+            "extremely is important"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«important» ở cuối cụm «is extremely important», sau «extremely».",
+            "Trong câu này dùng «is extremely important». Tính từ thường (gradable adjective) là tính từ có nhiều mức, như cold, tired, expensive. Một thứ có thể hơi lạnh, rất lạnh hay cực kỳ lạnh. Để nói rõ mức nào, bạn đặt a bit (hơi), very (rất) hoặc extremely (cực kỳ, mạnh hơn very) ngay trước tính từ: This client is extremely important.",
+            "«important» đứng sau «extremely» theo trật tự «is extremely important».",
+            "Đặt «is» trước «extremely» trong cụm «is extremely important»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE3MBWPYPVWPVB4DKQGW-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE3Q7GKEEG60GA23DM15",
+          "tokens": [
+            "We",
+            "had",
+            "very",
+            "a",
+            "busy",
+            "week",
+            "at",
+            "the",
+            "office."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "a busy very",
+            "a very busy",
+            "busy a very"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «very» trong cụm «a very busy». Tính từ thường (gradable adjective) là tính từ có nhiều mức, như cold, tired, expensive. Một thứ có thể hơi lạnh, rất lạnh hay cực kỳ lạnh. Để nói rõ mức nào, bạn đặt a bit (hơi), very (rất) hoặc extremely (cực kỳ, mạnh hơn very) ngay trước tính từ: This client is extremely important."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a bit / very / extremely + Adj · very / extremely + Adj + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE3N1G5H48Q4B617535T",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tính từ thường (gradable adjective) là tính từ có nhiều mức, như cold, tired, expensive. Một thứ có thể hơi lạnh, rất lạnh hay cực kỳ lạnh. Để nói rõ mức nào, bạn đặt a bit (hơi), very (rất) hoặc extremely (cực kỳ, mạnh hơn very) ngay trước tính từ: This client is extremely important.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a bit / very / extremely + Adj · very / extremely + Adj + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE3N1G5H48Q4B617535T": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE3Q7GKEEG60GA23DM14": [
+            {
+              "start": 12,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE3Q7GKEEG60GA23DM15": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE4A8F99EJN6MAAD13Y9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE4A8F99EJN6MAAD13Y9-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE4K9RBWEW3EXH71K9TG",
+          "blankStart": 24,
+          "blankEnd": 36,
+          "options": [
+            "huge a house",
+            "a house huge",
+            "a huge house",
+            "house a huge"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «a» trước «huge» trong cụm «a huge house».",
+            "«house» đứng sau «huge» theo trật tự «a huge house».",
+            "Trong câu này dùng «a huge house». Tính từ cực mạnh (extreme adjective) là tính từ đã mang sẵn nghĩa rất, nên tự nó đã đủ mạnh. Dễ nhớ nhất là học theo cặp: cold → freezing, hot → boiling, tired → exhausted, hungry → starving, big → huge, enormous, small → tiny, good → amazing, brilliant, bad → awful, terrible, angry → furious, scared → terrified. Ví dụ: After the night shift, I was exhausted.",
+            "«house» ở cuối cụm «a huge house», sau «huge»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE4A8F99EJN6MAAD13Y9-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE4MJQ2W2QP8CJNFDPY2",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "weather awful in",
+            "weather in awful",
+            "in weather awful",
+            "awful weather in"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «weather awful in». Tính từ cực mạnh (extreme adjective) là tính từ đã mang sẵn nghĩa rất, nên tự nó đã đủ mạnh. Dễ nhớ nhất là học theo cặp: cold → freezing, hot → boiling, tired → exhausted, hungry → starving, big → huge, enormous, small → tiny, good → amazing, brilliant, bad → awful, terrible, angry → furious, scared → terrified. Ví dụ: After the night shift, I was exhausted.",
+            "«in» đứng sau «awful» theo trật tự «weather awful in».",
+            "«in» ở cuối cụm «weather awful in», sau «awful».",
+            "Đặt «weather» trước «awful» trong cụm «weather awful in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE4A8F99EJN6MAAD13Y9-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE4B2XV2V9CY9H00TZS5",
+          "tokens": [
+            "It's",
+            "in",
+            "freezing",
+            "this",
+            "meeting",
+            "room.",
+            "Can",
+            "we",
+            "turn",
+            "the",
+            "heating",
+            "on?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "this freezing in",
+            "freezing this in",
+            "freezing in this"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «freezing» trước «in» trong cụm «freezing in this». Tính từ cực mạnh (extreme adjective) là tính từ đã mang sẵn nghĩa rất, nên tự nó đã đủ mạnh. Dễ nhớ nhất là học theo cặp: cold → freezing, hot → boiling, tired → exhausted, hungry → starving, big → huge, enormous, small → tiny, good → amazing, brilliant, bad → awful, terrible, angry → furious, scared → terrified. Ví dụ: After the night shift, I was exhausted."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "cold → freezing · hot → boiling · tired → exhausted · big → huge · good → amazing · bad → awful",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE4B2XV2V9CY9H00TZS5",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tính từ cực mạnh (extreme adjective) là tính từ đã mang sẵn nghĩa rất, nên tự nó đã đủ mạnh. Dễ nhớ nhất là học theo cặp: cold → freezing, hot → boiling, tired → exhausted, hungry → starving, big → huge, enormous, small → tiny, good → amazing, brilliant, bad → awful, terrible, angry → furious, scared → terrified. Ví dụ: After the night shift, I was exhausted.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc cold → freezing · hot → boiling · tired → exhausted · big → huge · good → amazing · bad → awful."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE4B2XV2V9CY9H00TZS5": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE4XQ7DD1NZXBG13SB2N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE4XQ7DD1NZXBG13SB2N-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE50NS8B5P0D7PQRAGGR",
+          "blankStart": 4,
+          "blankEnd": 30,
+          "options": [
+            "completely exhausted after",
+            "exhausted completely after",
+            "after completely exhausted",
+            "completely after exhausted"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «completely exhausted after». Tính từ cực mạnh đã ở mức cao nhất, nên very hay extremely không đẩy lên được nữa. Muốn nhấn thêm, bạn đặt absolutely (hoàn toàn, hết sức) ngay trước nó: The new airport is absolutely huge. Completely cũng nghĩa là hoàn toàn và hay đi với exhausted, terrified.",
+            "Đặt «completely» trước «exhausted» trong cụm «completely exhausted after».",
+            "«after» ở cuối cụm «completely exhausted after», sau «exhausted».",
+            "«after» đứng sau «exhausted» theo trật tự «completely exhausted after»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE4XQ7DD1NZXBG13SB2N-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE532NPRVS5KDQH484WE",
+          "blankStart": 5,
+          "blankEnd": 29,
+          "options": [
+            "completely you terrified",
+            "terrified you completely",
+            "you terrified completely",
+            "you completely terrified"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «you» trước «completely» trong cụm «you completely terrified».",
+            "«terrified» ở cuối cụm «you completely terrified», sau «completely».",
+            "«terrified» đứng sau «completely» theo trật tự «you completely terrified».",
+            "Trong câu này dùng «you completely terrified». Tính từ cực mạnh đã ở mức cao nhất, nên very hay extremely không đẩy lên được nữa. Muốn nhấn thêm, bạn đặt absolutely (hoàn toàn, hết sức) ngay trước nó: The new airport is absolutely huge. Completely cũng nghĩa là hoàn toàn và hay đi với exhausted, terrified."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE4XQ7DD1NZXBG13SB2N-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE55VW0759QM2TF3JGQG",
+          "tokens": [
+            "The",
+            "kids",
+            "completely",
+            "were",
+            "exhausted",
+            "after",
+            "the",
+            "trip",
+            "to",
+            "the",
+            "zoo."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "exhausted were completely",
+            "were exhausted completely",
+            "were completely exhausted"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «were» trước «completely» trong cụm «were completely exhausted». Tính từ cực mạnh đã ở mức cao nhất, nên very hay extremely không đẩy lên được nữa. Muốn nhấn thêm, bạn đặt absolutely (hoàn toàn, hết sức) ngay trước nó: The new airport is absolutely huge. Completely cũng nghĩa là hoàn toàn và hay đi với exhausted, terrified."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "absolutely + Adj cực mạnh · completely + exhausted / terrified",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE4YTW3AJAS6HR3E5GXT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Tính từ cực mạnh đã ở mức cao nhất, nên very hay extremely không đẩy lên được nữa. Muốn nhấn thêm, bạn đặt absolutely (hoàn toàn, hết sức) ngay trước nó: The new airport is absolutely huge. Completely cũng nghĩa là hoàn toàn và hay đi với exhausted, terrified.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc absolutely + Adj cực mạnh · completely + exhausted / terrified."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE50NS8B5P0D7PQRAGGR": [
+            {
+              "start": 4,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE532NPRVS5KDQH484WE": [
+            {
+              "start": 5,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE5KZ65PAHEF2QZACQP1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE5KZ65PAHEF2QZACQP1-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE5NETHCEMQG0CCCA3ZQ",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "sure you absolutely",
+            "absolutely you sure",
+            "you absolutely sure",
+            "you sure absolutely"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«sure» ở cuối cụm «you absolutely sure», sau «absolutely».",
+            "Đặt «you» trước «absolutely» trong cụm «you absolutely sure».",
+            "Trong câu này dùng «you absolutely sure». Một số tính từ thường có điểm hết, tức là có một mức trọn vẹn: full (đầy), empty (trống), different (khác), sure (chắc chắn). Chiếc xe buýt có thể rất đông, cũng có thể đầy hẳn. Vì vậy những từ này đi được với cả very lẫn absolutely hay completely: The car park is completely full.",
+            "«sure» đứng sau «absolutely» theo trật tự «you absolutely sure»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE5KZ65PAHEF2QZACQP1-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE5NETHCEMQG0CCCA3ZR",
+          "blankStart": 11,
+          "blankEnd": 30,
+          "options": [
+            "completely is empty",
+            "is empty completely",
+            "empty is completely",
+            "is completely empty"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «completely» trong cụm «is completely empty».",
+            "«empty» đứng sau «completely» theo trật tự «is completely empty».",
+            "«empty» ở cuối cụm «is completely empty», sau «completely».",
+            "Trong câu này dùng «is completely empty». Một số tính từ thường có điểm hết, tức là có một mức trọn vẹn: full (đầy), empty (trống), different (khác), sure (chắc chắn). Chiếc xe buýt có thể rất đông, cũng có thể đầy hẳn. Vì vậy những từ này đi được với cả very lẫn absolutely hay completely: The car park is completely full."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE5KZ65PAHEF2QZACQP1-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE5P559QPMR72VXG2MSB",
+          "tokens": [
+            "Working",
+            "from",
+            "home",
+            "very",
+            "is",
+            "different",
+            "from",
+            "working",
+            "in",
+            "an",
+            "office."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "is very different",
+            "different is very",
+            "is different very"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «very» trong cụm «is very different». Một số tính từ thường có điểm hết, tức là có một mức trọn vẹn: full (đầy), empty (trống), different (khác), sure (chắc chắn). Chiếc xe buýt có thể rất đông, cũng có thể đầy hẳn. Vì vậy những từ này đi được với cả very lẫn absolutely hay completely: The car park is completely full."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "very / absolutely / completely + full · empty · different · sure",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE5MD6YMV8MZXVE1PE3R",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số tính từ thường có điểm hết, tức là có một mức trọn vẹn: full (đầy), empty (trống), different (khác), sure (chắc chắn). Chiếc xe buýt có thể rất đông, cũng có thể đầy hẳn. Vì vậy những từ này đi được với cả very lẫn absolutely hay completely: The car park is completely full.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc very / absolutely / completely + full · empty · different · sure."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE5NETHCEMQG0CCCA3ZQ": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE5NETHCEMQG0CCCA3ZR": [
+            {
+              "start": 11,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE5P559QPMR72VXG2MSB": [
+            {
+              "start": 18,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE683QW141ZK735WP2SM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE683QW141ZK735WP2SM-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE6HT76BCRCZ2YHSD8ST",
+          "blankStart": 7,
+          "blankEnd": 25,
+          "options": [
+            "brilliant a really",
+            "a brilliant really",
+            "a really brilliant",
+            "really a brilliant"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«brilliant» ở cuối cụm «a really brilliant», sau «really».",
+            "«brilliant» đứng sau «really» theo trật tự «a really brilliant».",
+            "Trong câu này dùng «a really brilliant». Really là từ an toàn nhất trong bài vì nó đi được với cả hai loại tính từ: really cold và really freezing đều đúng. Trước tính từ thường, really nghĩa gần như very; trước tính từ cực mạnh, nó nhấn thêm giống absolutely. Ví dụ: The hotel was really nice, and the pool was really amazing.",
+            "Đặt «a» trước «really» trong cụm «a really brilliant»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE683QW141ZK735WP2SM-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE6HT76BCRCZ2YHSD8SW",
+          "blankStart": 15,
+          "blankEnd": 33,
+          "options": [
+            "furious was really",
+            "was really furious",
+            "really was furious",
+            "was furious really"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«furious» ở cuối cụm «was really furious», sau «really».",
+            "Trong câu này dùng «was really furious». Really là từ an toàn nhất trong bài vì nó đi được với cả hai loại tính từ: really cold và really freezing đều đúng. Trước tính từ thường, really nghĩa gần như very; trước tính từ cực mạnh, nó nhấn thêm giống absolutely. Ví dụ: The hotel was really nice, and the pool was really amazing.",
+            "Đặt «was» trước «really» trong cụm «was really furious».",
+            "«furious» đứng sau «really» theo trật tự «was really furious»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE683QW141ZK735WP2SM-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE6K9ZJRFWMFBW07MRJK",
+          "tokens": [
+            "Is",
+            "the",
+            "new",
+            "really",
+            "software",
+            "difficult",
+            "to",
+            "use?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "software really difficult",
+            "difficult software really",
+            "software difficult really"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «software» trước «really» trong cụm «software really difficult». Really là từ an toàn nhất trong bài vì nó đi được với cả hai loại tính từ: really cold và really freezing đều đúng. Trước tính từ thường, really nghĩa gần như very; trước tính từ cực mạnh, nó nhấn thêm giống absolutely. Ví dụ: The hotel was really nice, and the pool was really amazing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "really + Adj thường · really + Adj cực mạnh",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE69CSESV7EYQA469WS4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Really là từ an toàn nhất trong bài vì nó đi được với cả hai loại tính từ: really cold và really freezing đều đúng. Trước tính từ thường, really nghĩa gần như very; trước tính từ cực mạnh, nó nhấn thêm giống absolutely. Ví dụ: The hotel was really nice, and the pool was really amazing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc really + Adj thường · really + Adj cực mạnh."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YE3MBWPYPVWPVB4DKQGW",
+        "sourceKey": "mixed-01M9N7YE3MBWPYPVWPVB4DKQGW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE3MBWPYPVWPVB4DKQGW",
+        "sourceKey": "mixed-01M9N7YE3MBWPYPVWPVB4DKQGW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE4A8F99EJN6MAAD13Y9",
+        "sourceKey": "mixed-01M9N7YE4A8F99EJN6MAAD13Y9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE4A8F99EJN6MAAD13Y9",
+        "sourceKey": "mixed-01M9N7YE4A8F99EJN6MAAD13Y9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE4XQ7DD1NZXBG13SB2N",
+        "sourceKey": "mixed-01M9N7YE4XQ7DD1NZXBG13SB2N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE4XQ7DD1NZXBG13SB2N",
+        "sourceKey": "mixed-01M9N7YE4XQ7DD1NZXBG13SB2N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE5KZ65PAHEF2QZACQP1",
+        "sourceKey": "mixed-01M9N7YE5KZ65PAHEF2QZACQP1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE5KZ65PAHEF2QZACQP1",
+        "sourceKey": "mixed-01M9N7YE5KZ65PAHEF2QZACQP1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE683QW141ZK735WP2SM",
+        "sourceKey": "mixed-01M9N7YE683QW141ZK735WP2SM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE683QW141ZK735WP2SM",
+        "sourceKey": "mixed-01M9N7YE683QW141ZK735WP2SM-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

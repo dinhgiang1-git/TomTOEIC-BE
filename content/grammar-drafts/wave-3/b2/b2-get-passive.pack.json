@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-get-passive",
+  "lessonId": "01M9N7YGJ8B1N81F7569GWPCSG",
+  "sourceSha256": "a2828a51de11a3c8d106384afdee47b0eea9af48455740c282611f390a39b6a1",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGJ9HDFMT67ZDF18ZKX7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGJ9HDFMT67ZDF18ZKX7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGJD0WW7ME16J232E0W3",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "hit got by",
+            "got by hit",
+            "got hit by",
+            "by got hit"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «got» trước «hit» trong cụm «got hit by».",
+            "«by» đứng sau «hit» theo trật tự «got hit by».",
+            "Trong câu này dùng «got hit by». Khi nói chuyện hằng ngày, người bản ngữ hay dùng get thay cho be trong câu bị động để kể một việc xảy đến với chủ ngữ, nhất là việc bất ngờ hoặc việc tốt, xấu với chủ ngữ: bị thương, bị mất, được trả lương, được thăng chức. Cách lập rất đơn giản: lấy câu bị động với be rồi thay be bằng get, quá khứ phân từ (V3) giữ nguyên. Get là động từ thường nên đổi theo thì và chủ ngữ: hiện tại đơn là get hoặc gets, quá khứ đơn là got, ví dụ My wallet got stolen.",
+            "«by» ở cuối cụm «got hit by», sau «hit»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGJ9HDFMT67ZDF18ZKX7-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGJH0JV0ZW1DX2Y9W62W",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "got bitten by",
+            "got by bitten",
+            "by got bitten",
+            "bitten got by"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «got bitten by». Khi nói chuyện hằng ngày, người bản ngữ hay dùng get thay cho be trong câu bị động để kể một việc xảy đến với chủ ngữ, nhất là việc bất ngờ hoặc việc tốt, xấu với chủ ngữ: bị thương, bị mất, được trả lương, được thăng chức. Cách lập rất đơn giản: lấy câu bị động với be rồi thay be bằng get, quá khứ phân từ (V3) giữ nguyên. Get là động từ thường nên đổi theo thì và chủ ngữ: hiện tại đơn là get hoặc gets, quá khứ đơn là got, ví dụ My wallet got stolen.",
+            "«by» đứng sau «bitten» theo trật tự «got bitten by».",
+            "«by» ở cuối cụm «got bitten by», sau «bitten».",
+            "Đặt «got» trước «bitten» trong cụm «got bitten by»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGJ9HDFMT67ZDF18ZKX7-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGJQ9HXFW59VQ5SPF5Z7",
+          "tokens": [
+            "Our",
+            "drivers",
+            "stopped",
+            "get",
+            "by",
+            "the",
+            "police",
+            "quite",
+            "often."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "get by stopped",
+            "get stopped by",
+            "by get stopped"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «get» trước «stopped» trong cụm «get stopped by». Khi nói chuyện hằng ngày, người bản ngữ hay dùng get thay cho be trong câu bị động để kể một việc xảy đến với chủ ngữ, nhất là việc bất ngờ hoặc việc tốt, xấu với chủ ngữ: bị thương, bị mất, được trả lương, được thăng chức. Cách lập rất đơn giản: lấy câu bị động với be rồi thay be bằng get, quá khứ phân từ (V3) giữ nguyên. Get là động từ thường nên đổi theo thì và chủ ngữ: hiện tại đơn là get hoặc gets, quá khứ đơn là got, ví dụ My wallet got stolen."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + get/gets + V3 (+ by …) · S + got + V3 (+ by …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGJARHAH8V6RR9ZRPS5G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói chuyện hằng ngày, người bản ngữ hay dùng get thay cho be trong câu bị động để kể một việc xảy đến với chủ ngữ, nhất là việc bất ngờ hoặc việc tốt, xấu với chủ ngữ: bị thương, bị mất, được trả lương, được thăng chức. Cách lập rất đơn giản: lấy câu bị động với be rồi thay be bằng get, quá khứ phân từ (V3) giữ nguyên. Get là động từ thường nên đổi theo thì và chủ ngữ: hiện tại đơn là get hoặc gets, quá khứ đơn là got, ví dụ My wallet got stolen.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + get/gets + V3 (+ by …) · S + got + V3 (+ by …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGJD0WW7ME16J232E0W3": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGJTZ48MKD4B1DEFZVR6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGJTZ48MKD4B1DEFZVR6-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGK22QT1HY7TPHTW36KG",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "did you get",
+            "you did get",
+            "did get you",
+            "get did you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «did you get». Be tự làm được câu phủ định và câu hỏi, nhưng get là động từ thường nên ở hiện tại đơn và quá khứ đơn phải mượn do, does hoặc did, rồi get về dạng gốc. Ví dụ: I didn't get paid last month, Did anyone get hurt? Câu trả lời ngắn nhắc lại do, does, did chứ không nhắc lại get: Yes, they do.",
+            "Đặt «did» trước «you» trong cụm «did you get».",
+            "«get» đứng sau «you» theo trật tự «did you get».",
+            "«get» ở cuối cụm «did you get», sau «you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGJTZ48MKD4B1DEFZVR6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGJTZ48MKD4B1DEFZVR7",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "get didn't paid",
+            "paid didn't get",
+            "didn't get paid",
+            "didn't paid get"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «didn't» trước «get» trong cụm «didn't get paid».",
+            "«paid» ở cuối cụm «didn't get paid», sau «get».",
+            "Trong câu này dùng «didn't get paid». Be tự làm được câu phủ định và câu hỏi, nhưng get là động từ thường nên ở hiện tại đơn và quá khứ đơn phải mượn do, does hoặc did, rồi get về dạng gốc. Ví dụ: I didn't get paid last month, Did anyone get hurt? Câu trả lời ngắn nhắc lại do, does, did chứ không nhắc lại get: Yes, they do.",
+            "«paid» đứng sau «get» theo trật tự «didn't get paid»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGJTZ48MKD4B1DEFZVR6-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGJTZ48MKD4B1DEFZVR8",
+          "tokens": [
+            "Did",
+            "get",
+            "anyone",
+            "hurt",
+            "in",
+            "the",
+            "accident?",
+            "-",
+            "No,",
+            "luckily",
+            "nobody",
+            "did."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "anyone hurt get",
+            "hurt anyone get",
+            "anyone get hurt"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «anyone» trước «get» trong cụm «anyone get hurt». Be tự làm được câu phủ định và câu hỏi, nhưng get là động từ thường nên ở hiện tại đơn và quá khứ đơn phải mượn do, does hoặc did, rồi get về dạng gốc. Ví dụ: I didn't get paid last month, Did anyone get hurt? Câu trả lời ngắn nhắc lại do, does, did chứ không nhắc lại get: Yes, they do."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't/doesn't/didn't + get + V3 · Do/Does/Did + S + get + V3? · Yes, S + did / No, S + didn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGJTZ48MKD4B1DEFZVR7",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Be tự làm được câu phủ định và câu hỏi, nhưng get là động từ thường nên ở hiện tại đơn và quá khứ đơn phải mượn do, does hoặc did, rồi get về dạng gốc. Ví dụ: I didn't get paid last month, Did anyone get hurt? Câu trả lời ngắn nhắc lại do, does, did chứ không nhắc lại get: Yes, they do.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't/doesn't/didn't + get + V3 · Do/Does/Did + S + get + V3? · Yes, S + did / No, S + didn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGJTZ48MKD4B1DEFZVR7": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGJTZ48MKD4B1DEFZVR8": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGK8XT9S83E1349E8NT0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGK8XT9S83E1349E8NT0-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGKHT3RPXYTZ35JFT5VH",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "get going to",
+            "going get to",
+            "going to get",
+            "to going get"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«get» ở cuối cụm «going to get», sau «to».",
+            "«get» đứng sau «to» theo trật tự «going to get».",
+            "Trong câu này dùng «going to get». Get bị động cũng dùng được ở thì hiện tại tiếp diễn và sau các động từ khuyết thiếu, y như be bị động. Ở thì tiếp diễn, be của thì tiếp diễn vẫn ở lại, chỉ có get thêm -ing: The kitchen is getting repainted. Sau will, can, might, should hay be going to, get giữ dạng gốc: Be careful, you might get hurt.",
+            "Đặt «going» trước «to» trong cụm «going to get»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGK8XT9S83E1349E8NT0-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGKQSE338ZWJFDWTR67V",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "going to get",
+            "to going get",
+            "going get to",
+            "get going to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «going to get». Get bị động cũng dùng được ở thì hiện tại tiếp diễn và sau các động từ khuyết thiếu, y như be bị động. Ở thì tiếp diễn, be của thì tiếp diễn vẫn ở lại, chỉ có get thêm -ing: The kitchen is getting repainted. Sau will, can, might, should hay be going to, get giữ dạng gốc: Be careful, you might get hurt.",
+            "Đặt «going» trước «to» trong cụm «going to get».",
+            "«get» đứng sau «to» theo trật tự «going to get».",
+            "«get» ở cuối cụm «going to get», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGK8XT9S83E1349E8NT0-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGK9K1B7NDZ6HCDN4AGD",
+          "tokens": [
+            "Our",
+            "is",
+            "kitchen",
+            "getting",
+            "repainted",
+            "this",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "getting kitchen is",
+            "kitchen is getting",
+            "kitchen getting is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «kitchen» trước «is» trong cụm «kitchen is getting». Get bị động cũng dùng được ở thì hiện tại tiếp diễn và sau các động từ khuyết thiếu, y như be bị động. Ở thì tiếp diễn, be của thì tiếp diễn vẫn ở lại, chỉ có get thêm -ing: The kitchen is getting repainted. Sau will, can, might, should hay be going to, get giữ dạng gốc: Be careful, you might get hurt."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am/is/are + getting + V3 · S + will/can/might/should + get + V3 · S + be going to + get + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGK9K1B7NDZ6HCDN4AGD",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Get bị động cũng dùng được ở thì hiện tại tiếp diễn và sau các động từ khuyết thiếu, y như be bị động. Ở thì tiếp diễn, be của thì tiếp diễn vẫn ở lại, chỉ có get thêm -ing: The kitchen is getting repainted. Sau will, can, might, should hay be going to, get giữ dạng gốc: Be careful, you might get hurt.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am/is/are + getting + V3 · S + will/can/might/should + get + V3 · S + be going to + get + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGK9K1B7NDZ6HCDN4AGD": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGKSJBR27HSANG7YH5PR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGKSJBR27HSANG7YH5PR-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGKV01D82B9B2J2WXS3M",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "daughter was born",
+            "daughter born was",
+            "was daughter born",
+            "born daughter was"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «daughter was born». Get luôn kể một việc xảy ra hoặc một sự thay đổi: trước đó chưa vậy, rồi việc đó đến với chủ ngữ. Khi chỉ tả tình trạng của người hay vật, ta dùng be. So sánh: The screen got cracked when I dropped my phone kể lúc màn hình bị nứt, còn The screen is cracked chỉ tả màn hình đang nứt, không nói nứt lúc nào.",
+            "«born» đứng sau «was» theo trật tự «daughter was born».",
+            "Đặt «daughter» trước «was» trong cụm «daughter was born».",
+            "«born» ở cuối cụm «daughter was born», sau «was»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGKSJBR27HSANG7YH5PR-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGKZ4ZENZ6AE0FAH2KFC",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "Hung was born",
+            "born Hung was",
+            "Hung born was",
+            "was Hung born"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Hung was born». Get luôn kể một việc xảy ra hoặc một sự thay đổi: trước đó chưa vậy, rồi việc đó đến với chủ ngữ. Khi chỉ tả tình trạng của người hay vật, ta dùng be. So sánh: The screen got cracked when I dropped my phone kể lúc màn hình bị nứt, còn The screen is cracked chỉ tả màn hình đang nứt, không nói nứt lúc nào.",
+            "«born» ở cuối cụm «Hung was born», sau «was».",
+            "«born» đứng sau «was» theo trật tự «Hung was born».",
+            "Đặt «Hung» trước «was» trong cụm «Hung was born»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGKSJBR27HSANG7YH5PR-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGM3QDWDHPY1NXWJCA0N",
+          "tokens": [
+            "I",
+            "born",
+            "was",
+            "in",
+            "Hue."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was born in",
+            "in was born",
+            "was in born"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «born» trong cụm «was born in». Get luôn kể một việc xảy ra hoặc một sự thay đổi: trước đó chưa vậy, rồi việc đó đến với chủ ngữ. Khi chỉ tả tình trạng của người hay vật, ta dùng be. So sánh: The screen got cracked when I dropped my phone kể lúc màn hình bị nứt, còn The screen is cracked chỉ tả màn hình đang nứt, không nói nứt lúc nào."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + got + V3 (việc xảy ra) ↔ S + am/is/are/was + V3 (trạng thái) · S + was/were born",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGKTHRP2V8EYA6PPHWSF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Get luôn kể một việc xảy ra hoặc một sự thay đổi: trước đó chưa vậy, rồi việc đó đến với chủ ngữ. Khi chỉ tả tình trạng của người hay vật, ta dùng be. So sánh: The screen got cracked when I dropped my phone kể lúc màn hình bị nứt, còn The screen is cracked chỉ tả màn hình đang nứt, không nói nứt lúc nào.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + got + V3 (việc xảy ra) ↔ S + am/is/are/was + V3 (trạng thái) · S + was/were born."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGKV01D82B9B2J2WXS3M": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGJ9HDFMT67ZDF18ZKX7",
+        "sourceKey": "mixed-01M9N7YGJ9HDFMT67ZDF18ZKX7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGJ9HDFMT67ZDF18ZKX7",
+        "sourceKey": "mixed-01M9N7YGJ9HDFMT67ZDF18ZKX7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGJTZ48MKD4B1DEFZVR6",
+        "sourceKey": "mixed-01M9N7YGJTZ48MKD4B1DEFZVR6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGJTZ48MKD4B1DEFZVR6",
+        "sourceKey": "mixed-01M9N7YGJTZ48MKD4B1DEFZVR6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGK8XT9S83E1349E8NT0",
+        "sourceKey": "mixed-01M9N7YGK8XT9S83E1349E8NT0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGK8XT9S83E1349E8NT0",
+        "sourceKey": "mixed-01M9N7YGK8XT9S83E1349E8NT0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGKSJBR27HSANG7YH5PR",
+        "sourceKey": "mixed-01M9N7YGKSJBR27HSANG7YH5PR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGKSJBR27HSANG7YH5PR",
+        "sourceKey": "mixed-01M9N7YGKSJBR27HSANG7YH5PR-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

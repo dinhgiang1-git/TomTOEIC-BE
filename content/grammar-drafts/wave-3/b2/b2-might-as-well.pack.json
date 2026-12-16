@@ -1,0 +1,672 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-might-as-well",
+  "lessonId": "01M9N7YFK47X4979QR2JBH7D3E",
+  "sourceSha256": "ba7b742a56ba4b5c6c4b0280856aa177827aad7aa4dcd8c260373326fb694937",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFK5RWMN36R92Q5C9WV6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFK5RWMN36R92Q5C9WV6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFK6Z17HPE2KKGFX2YK0",
+          "blankStart": 34,
+          "blankEnd": 47,
+          "options": [
+            "as might well",
+            "might as well",
+            "might well as",
+            "well might as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "Trong câu này dùng «might as well». Dùng might as well khi mọi việc không như ý hoặc chẳng có lựa chọn nào hay hơn, nên bạn quyết định làm một việc cho rồi. Nghĩa gần với thôi thì cứ… hay … cho rồi. Cách lập: chủ ngữ + might as well + động từ nguyên thể không to, ví dụ The bus still hasn't come, so we might as well walk.",
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "«well» ở cuối cụm «might as well», sau «as»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFK5RWMN36R92Q5C9WV6-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFK6Z17HPE2KKGFX2YK1",
+          "blankStart": 28,
+          "blankEnd": 41,
+          "options": [
+            "might well as",
+            "might as well",
+            "well might as",
+            "as might well"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "Trong câu này dùng «might as well». Dùng might as well khi mọi việc không như ý hoặc chẳng có lựa chọn nào hay hơn, nên bạn quyết định làm một việc cho rồi. Nghĩa gần với thôi thì cứ… hay … cho rồi. Cách lập: chủ ngữ + might as well + động từ nguyên thể không to, ví dụ The bus still hasn't come, so we might as well walk.",
+            "«well» ở cuối cụm «might as well», sau «as».",
+            "Đặt «might» trước «as» trong cụm «might as well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFK5RWMN36R92Q5C9WV6-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFK7NEDEK2KTKCHXPZYK",
+          "tokens": [
+            "There's",
+            "nothing",
+            "on",
+            "TV,",
+            "so",
+            "I",
+            "as",
+            "might",
+            "well",
+            "go",
+            "to",
+            "bed",
+            "early."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "might as well",
+            "might well as",
+            "well might as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «might» trước «as» trong cụm «might as well». Dùng might as well khi mọi việc không như ý hoặc chẳng có lựa chọn nào hay hơn, nên bạn quyết định làm một việc cho rồi. Nghĩa gần với thôi thì cứ… hay … cho rồi. Cách lập: chủ ngữ + might as well + động từ nguyên thể không to, ví dụ The bus still hasn't come, so we might as well walk."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + might as well + V (nguyên thể)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFK6Z17HPE2KKGFX2YK0",
+        "anchorSpans": [
+          {
+            "start": 34,
+            "end": 47,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng might as well khi mọi việc không như ý hoặc chẳng có lựa chọn nào hay hơn, nên bạn quyết định làm một việc cho rồi. Nghĩa gần với thôi thì cứ… hay … cho rồi. Cách lập: chủ ngữ + might as well + động từ nguyên thể không to, ví dụ The bus still hasn't come, so we might as well walk.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + might as well + V (nguyên thể)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFK6Z17HPE2KKGFX2YK0": [
+            {
+              "start": 34,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFK6Z17HPE2KKGFX2YK1": [
+            {
+              "start": 28,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFK7NEDEK2KTKCHXPZYK": [
+            {
+              "start": 28,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFKK069DD1H55ZGB4CVY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFKK069DD1H55ZGB4CVY-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFKMHQG9C6E36E6TY62E",
+          "blankStart": 36,
+          "blankEnd": 47,
+          "options": [
+            "as may well",
+            "may as well",
+            "well may as",
+            "may well as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «may» trước «as» trong cụm «may as well».",
+            "Trong câu này dùng «may as well». Might as well còn dùng khi bạn đã có sẵn dịp và chẳng có lý do gì để không làm một việc, nghĩa là tiện thì làm luôn. May as well có cùng nghĩa và cũng đúng, chỉ ít gặp hơn might as well một chút. Động từ sau vẫn là nguyên thể không to, ví dụ We're already in town, so we may as well pick up the parcel.",
+            "«well» ở cuối cụm «may as well», sau «as».",
+            "«well» đứng sau «as» theo trật tự «may as well»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFKK069DD1H55ZGB4CVY-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFKMHQG9C6E36E6TY62F",
+          "blankStart": 47,
+          "blankEnd": 60,
+          "options": [
+            "might well as",
+            "might as well",
+            "well might as",
+            "as might well"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "Trong câu này dùng «might as well». Might as well còn dùng khi bạn đã có sẵn dịp và chẳng có lý do gì để không làm một việc, nghĩa là tiện thì làm luôn. May as well có cùng nghĩa và cũng đúng, chỉ ít gặp hơn might as well một chút. Động từ sau vẫn là nguyên thể không to, ví dụ We're already in town, so we may as well pick up the parcel.",
+            "«well» ở cuối cụm «might as well», sau «as».",
+            "Đặt «might» trước «as» trong cụm «might as well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFKK069DD1H55ZGB4CVY-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFKN32C4P0JRVP8600AK",
+          "tokens": [
+            "I've",
+            "got",
+            "my",
+            "laptop",
+            "with",
+            "me,",
+            "so",
+            "I",
+            "as",
+            "may",
+            "well",
+            "check",
+            "my",
+            "emails",
+            "while",
+            "I",
+            "wait."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "well may as",
+            "may well as",
+            "may as well"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «may» trước «as» trong cụm «may as well». Might as well còn dùng khi bạn đã có sẵn dịp và chẳng có lý do gì để không làm một việc, nghĩa là tiện thì làm luôn. May as well có cùng nghĩa và cũng đúng, chỉ ít gặp hơn might as well một chút. Động từ sau vẫn là nguyên thể không to, ví dụ We're already in town, so we may as well pick up the parcel."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may as well + V · S + might as well + V (đã sẵn dịp)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFKMHQG9C6E36E6TY62E",
+        "anchorSpans": [
+          {
+            "start": 36,
+            "end": 47,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Might as well còn dùng khi bạn đã có sẵn dịp và chẳng có lý do gì để không làm một việc, nghĩa là tiện thì làm luôn. May as well có cùng nghĩa và cũng đúng, chỉ ít gặp hơn might as well một chút. Động từ sau vẫn là nguyên thể không to, ví dụ We're already in town, so we may as well pick up the parcel.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may as well + V · S + might as well + V (đã sẵn dịp)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFKMHQG9C6E36E6TY62E": [
+            {
+              "start": 36,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFKMHQG9C6E36E6TY62F": [
+            {
+              "start": 47,
+              "end": 60,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFKN32C4P0JRVP8600AK": [
+            {
+              "start": 33,
+              "end": 44,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFM2J5JQCFJZ5B6A9MC8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFM2J5JQCFJZ5B6A9MC8-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFM2J5JQCFJZ5B6A9MC9",
+          "blankStart": 34,
+          "blankEnd": 47,
+          "options": [
+            "might as well",
+            "might well as",
+            "as might well",
+            "well might as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «might as well». Khi thấy một việc hoàn toàn vô ích, bạn đặt sau might as well một việc rõ ràng vô lý, như talk to a wall hay throw money away. Câu không khuyên làm việc vô lý ấy, mà nói việc đang bàn cũng vô ích y như vậy. Cách lập câu giống hệt mẫu trên, ví dụ My boss never reads my reports. I might as well throw them in the bin.",
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "«well» ở cuối cụm «might as well», sau «as»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFM2J5JQCFJZ5B6A9MC8-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFM31HY2CWVAWDX5M0B5",
+          "blankStart": 53,
+          "blankEnd": 66,
+          "options": [
+            "might as well",
+            "as might well",
+            "well might as",
+            "might well as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «might as well». Khi thấy một việc hoàn toàn vô ích, bạn đặt sau might as well một việc rõ ràng vô lý, như talk to a wall hay throw money away. Câu không khuyên làm việc vô lý ấy, mà nói việc đang bàn cũng vô ích y như vậy. Cách lập câu giống hệt mẫu trên, ví dụ My boss never reads my reports. I might as well throw them in the bin.",
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "«well» ở cuối cụm «might as well», sau «as».",
+            "«well» đứng sau «as» theo trật tự «might as well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFM2J5JQCFJZ5B6A9MC8-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFM31HY2CWVAWDX5M0B6",
+          "tokens": [
+            "My",
+            "son",
+            "never",
+            "listens",
+            "to",
+            "my",
+            "advice.",
+            "I",
+            "as",
+            "might",
+            "well",
+            "talk",
+            "to",
+            "the",
+            "fridge."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "might as well",
+            "well might as",
+            "might well as"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «might» trước «as» trong cụm «might as well». Khi thấy một việc hoàn toàn vô ích, bạn đặt sau might as well một việc rõ ràng vô lý, như talk to a wall hay throw money away. Câu không khuyên làm việc vô lý ấy, mà nói việc đang bàn cũng vô ích y như vậy. Cách lập câu giống hệt mẫu trên, ví dụ My boss never reads my reports. I might as well throw them in the bin."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + might as well + V (một việc vô lý)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFM2J5JQCFJZ5B6A9MC9",
+        "anchorSpans": [
+          {
+            "start": 34,
+            "end": 47,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi thấy một việc hoàn toàn vô ích, bạn đặt sau might as well một việc rõ ràng vô lý, như talk to a wall hay throw money away. Câu không khuyên làm việc vô lý ấy, mà nói việc đang bàn cũng vô ích y như vậy. Cách lập câu giống hệt mẫu trên, ví dụ My boss never reads my reports. I might as well throw them in the bin.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + might as well + V (một việc vô lý)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFM2J5JQCFJZ5B6A9MC9": [
+            {
+              "start": 34,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFM31HY2CWVAWDX5M0B5": [
+            {
+              "start": 53,
+              "end": 66,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFM31HY2CWVAWDX5M0B6": [
+            {
+              "start": 37,
+              "end": 50,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFMHXRVSKQ5HTYF2ZDNJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFMHXRVSKQ5HTYF2ZDNJ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFMJSNQRM0NMYVNAJR2F",
+          "blankStart": 35,
+          "blankEnd": 48,
+          "options": [
+            "might well as",
+            "well might as",
+            "as might well",
+            "might as well"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "«well» ở cuối cụm «might as well», sau «as».",
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "Trong câu này dùng «might as well». Khi nhìn lại một việc đã làm và thấy nó chẳng mang lại gì, giá làm khác đi thì kết quả cũng vậy, bạn dùng might as well have + quá khứ phân từ (V3). Nghĩa gần với biết thế thì… cho xong. Ví dụ: The client cancelled at the last minute, so we might as well have stayed in the office."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFMHXRVSKQ5HTYF2ZDNJ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFMJSNQRM0NMYVNAJR2G",
+          "blankStart": 37,
+          "blankEnd": 50,
+          "options": [
+            "might as well",
+            "as might well",
+            "might well as",
+            "well might as"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «might as well». Khi nhìn lại một việc đã làm và thấy nó chẳng mang lại gì, giá làm khác đi thì kết quả cũng vậy, bạn dùng might as well have + quá khứ phân từ (V3). Nghĩa gần với biết thế thì… cho xong. Ví dụ: The client cancelled at the last minute, so we might as well have stayed in the office.",
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "«well» ở cuối cụm «might as well», sau «as»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFMHXRVSKQ5HTYF2ZDNJ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFMKSRMNCSWG857EJJZ6",
+          "tokens": [
+            "Nobody",
+            "tried",
+            "the",
+            "cake.",
+            "Mai",
+            "as",
+            "might",
+            "well",
+            "have",
+            "bought",
+            "one",
+            "from",
+            "the",
+            "shop."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "might well as",
+            "might as well",
+            "well might as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «might» trước «as» trong cụm «might as well». Khi nhìn lại một việc đã làm và thấy nó chẳng mang lại gì, giá làm khác đi thì kết quả cũng vậy, bạn dùng might as well have + quá khứ phân từ (V3). Nghĩa gần với biết thế thì… cho xong. Ví dụ: The client cancelled at the last minute, so we might as well have stayed in the office."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + might as well have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFMJSNQRM0NMYVNAJR2F",
+        "anchorSpans": [
+          {
+            "start": 35,
+            "end": 48,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nhìn lại một việc đã làm và thấy nó chẳng mang lại gì, giá làm khác đi thì kết quả cũng vậy, bạn dùng might as well have + quá khứ phân từ (V3). Nghĩa gần với biết thế thì… cho xong. Ví dụ: The client cancelled at the last minute, so we might as well have stayed in the office.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + might as well have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFMJSNQRM0NMYVNAJR2F": [
+            {
+              "start": 35,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFMJSNQRM0NMYVNAJR2G": [
+            {
+              "start": 37,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFMKSRMNCSWG857EJJZ6": [
+            {
+              "start": 27,
+              "end": 40,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFN116JAV7E94R0Q8HXJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFN116JAV7E94R0Q8HXJ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFN2N4S926SPHP5523PW",
+          "blankStart": 31,
+          "blankEnd": 44,
+          "options": [
+            "might well as",
+            "well might as",
+            "as might well",
+            "might as well"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«well» đứng sau «as» theo trật tự «might as well».",
+            "«well» ở cuối cụm «might as well», sau «as».",
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "Trong câu này dùng «might as well». Đừng bỏ as well, vì nghĩa sẽ đổi hẳn. Might have + V3 là lời đoán về quá khứ, nghĩa là có lẽ đã: She might have missed the bus. Còn might as well have + V3 nói giá làm việc đó thì kết quả cũng vậy, nên việc đã làm là phí công: We might as well have taken the bus."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFN116JAV7E94R0Q8HXJ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFN3SJ0KPRPRDTRVW6XX",
+          "blankStart": 40,
+          "blankEnd": 53,
+          "options": [
+            "well might as",
+            "as might well",
+            "might as well",
+            "might well as"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«well» ở cuối cụm «might as well», sau «as».",
+            "Đặt «might» trước «as» trong cụm «might as well».",
+            "Trong câu này dùng «might as well». Đừng bỏ as well, vì nghĩa sẽ đổi hẳn. Might have + V3 là lời đoán về quá khứ, nghĩa là có lẽ đã: She might have missed the bus. Còn might as well have + V3 nói giá làm việc đó thì kết quả cũng vậy, nên việc đã làm là phí công: We might as well have taken the bus.",
+            "«well» đứng sau «as» theo trật tự «might as well»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFN116JAV7E94R0Q8HXJ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFN4RTV2BKBAD5VTM8HS",
+          "tokens": [
+            "The",
+            "sale",
+            "ended",
+            "before",
+            "we",
+            "got",
+            "there.",
+            "We",
+            "as",
+            "might",
+            "well",
+            "have",
+            "stayed",
+            "in",
+            "bed."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "well might as",
+            "might well as",
+            "might as well"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «might» trước «as» trong cụm «might as well». Đừng bỏ as well, vì nghĩa sẽ đổi hẳn. Might have + V3 là lời đoán về quá khứ, nghĩa là có lẽ đã: She might have missed the bus. Còn might as well have + V3 nói giá làm việc đó thì kết quả cũng vậy, nên việc đã làm là phí công: We might as well have taken the bus."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "might have + V3 ↔ might as well have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFN116JAV7E94R0Q8HXK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đừng bỏ as well, vì nghĩa sẽ đổi hẳn. Might have + V3 là lời đoán về quá khứ, nghĩa là có lẽ đã: She might have missed the bus. Còn might as well have + V3 nói giá làm việc đó thì kết quả cũng vậy, nên việc đã làm là phí công: We might as well have taken the bus.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc might have + V3 ↔ might as well have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFN2N4S926SPHP5523PW": [
+            {
+              "start": 31,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFN3SJ0KPRPRDTRVW6XX": [
+            {
+              "start": 40,
+              "end": 53,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFN4RTV2BKBAD5VTM8HS": [
+            {
+              "start": 39,
+              "end": 52,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFK5RWMN36R92Q5C9WV6",
+        "sourceKey": "mixed-01M9N7YFK5RWMN36R92Q5C9WV6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFK5RWMN36R92Q5C9WV6",
+        "sourceKey": "mixed-01M9N7YFK5RWMN36R92Q5C9WV6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFKK069DD1H55ZGB4CVY",
+        "sourceKey": "mixed-01M9N7YFKK069DD1H55ZGB4CVY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFKK069DD1H55ZGB4CVY",
+        "sourceKey": "mixed-01M9N7YFKK069DD1H55ZGB4CVY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFM2J5JQCFJZ5B6A9MC8",
+        "sourceKey": "mixed-01M9N7YFM2J5JQCFJZ5B6A9MC8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFM2J5JQCFJZ5B6A9MC8",
+        "sourceKey": "mixed-01M9N7YFM2J5JQCFJZ5B6A9MC8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFMHXRVSKQ5HTYF2ZDNJ",
+        "sourceKey": "mixed-01M9N7YFMHXRVSKQ5HTYF2ZDNJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFMHXRVSKQ5HTYF2ZDNJ",
+        "sourceKey": "mixed-01M9N7YFMHXRVSKQ5HTYF2ZDNJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFN116JAV7E94R0Q8HXJ",
+        "sourceKey": "mixed-01M9N7YFN116JAV7E94R0Q8HXJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFN116JAV7E94R0Q8HXJ",
+        "sourceKey": "mixed-01M9N7YFN116JAV7E94R0Q8HXJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

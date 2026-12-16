@@ -1,0 +1,867 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-possessives",
+  "lessonId": "01M94NSK58JBS86EV2FB8WRM47",
+  "sourceSha256": "9bd9a0d0af085040473760138718236370c681535ac45f84858e3f52f7f05c7e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSK5CAE0AY3QB97QA07FS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK5CAE0AY3QB97QA07FS-0",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M94NSK5E3MQH1QRKE8SZ7PG6",
+          "blankStart": 8,
+          "blankEnd": 17,
+          "options": [
+            "is in its",
+            "is its in",
+            "its is in",
+            "in is its"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is in its». Tính từ sở hữu cho biết người hay vật thuộc về ai. Mỗi đại từ có một tính từ sở hữu riêng: I - my, you - your, he - his, she - her, it - its, we - our, they - their. Tính từ sở hữu luôn đứng trước một danh từ; giữa hai từ có thể có thêm tính từ: my new desk.",
+            "«its» đứng sau «in» theo trật tự «is in its».",
+            "«its» ở cuối cụm «is in its», sau «in».",
+            "Đặt «is» trước «in» trong cụm «is in its»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK5CAE0AY3QB97QA07FS-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M94NSK5RF7PGXV483GPQWEZM",
+          "blankStart": 14,
+          "blankEnd": 22,
+          "options": [
+            "my is in",
+            "is in my",
+            "in is my",
+            "is my in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«my» ở cuối cụm «is in my», sau «in».",
+            "Trong câu này dùng «is in my». Tính từ sở hữu cho biết người hay vật thuộc về ai. Mỗi đại từ có một tính từ sở hữu riêng: I - my, you - your, he - his, she - her, it - its, we - our, they - their. Tính từ sở hữu luôn đứng trước một danh từ; giữa hai từ có thể có thêm tính từ: my new desk.",
+            "Đặt «is» trước «in» trong cụm «is in my».",
+            "«my» đứng sau «in» theo trật tự «is in my»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK5CAE0AY3QB97QA07FS-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSK5E3MQH1QRKE8SZ7PFT",
+          "tokens": [
+            "Your",
+            "is",
+            "coffee",
+            "on",
+            "the",
+            "table."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "coffee on is",
+            "on coffee is",
+            "coffee is on"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «coffee» trước «is» trong cụm «coffee is on». Tính từ sở hữu cho biết người hay vật thuộc về ai. Mỗi đại từ có một tính từ sở hữu riêng: I - my, you - your, he - his, she - her, it - its, we - our, they - their. Tính từ sở hữu luôn đứng trước một danh từ; giữa hai từ có thể có thêm tính từ: my new desk."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "my · your · his · her · its · our · their + (Adj) + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK5CAE0AY3QB97QA07FT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Tính từ sở hữu cho biết người hay vật thuộc về ai. Mỗi đại từ có một tính từ sở hữu riêng: I - my, you - your, he - his, she - her, it - its, we - our, they - their. Tính từ sở hữu luôn đứng trước một danh từ; giữa hai từ có thể có thêm tính từ: my new desk.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc my · your · his · her · its · our · their + (Adj) + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK5E3MQH1QRKE8SZ7PFT": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK5RF7PGXV483GPQWEZQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK5RF7PGXV483GPQWEZQ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK5RF7PGXV483GPQWEZR",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "wife and his",
+            "and wife his",
+            "his and wife",
+            "and his wife"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«wife» ở cuối cụm «and his wife», sau «his».",
+            "«wife» đứng sau «his» theo trật tự «and his wife».",
+            "Đặt «and» trước «his» trong cụm «and his wife».",
+            "Trong câu này dùng «and his wife». Tính từ sở hữu được chọn theo người sở hữu, không theo danh từ đứng sau. Người sở hữu là nam thì dùng his, là nữ thì dùng her, dù thứ được sở hữu là gì: em gái của Tom là his sister, anh trai của Anna là her brother. Nhiều người cùng sở hữu thì dùng their; có tôi trong đó thì dùng our."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK5RF7PGXV483GPQWEZQ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK5RF7PGXV483GPQWEZS",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "at airport the",
+            "at the airport",
+            "airport at the",
+            "the at airport"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«airport» đứng sau «the» theo trật tự «at the airport».",
+            "Trong câu này dùng «at the airport». Tính từ sở hữu được chọn theo người sở hữu, không theo danh từ đứng sau. Người sở hữu là nam thì dùng his, là nữ thì dùng her, dù thứ được sở hữu là gì: em gái của Tom là his sister, anh trai của Anna là her brother. Nhiều người cùng sở hữu thì dùng their; có tôi trong đó thì dùng our.",
+            "«airport» ở cuối cụm «at the airport», sau «the».",
+            "Đặt «at» trước «the» trong cụm «at the airport»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK5RF7PGXV483GPQWEZQ-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK5RF7PGXV483GPQWEZT",
+          "tokens": [
+            "The",
+            "hotel",
+            "is",
+            "old,",
+            "its",
+            "but",
+            "rooms",
+            "are",
+            "clean."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "but rooms its",
+            "but its rooms",
+            "rooms but its"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «but» trước «its» trong cụm «but its rooms». Tính từ sở hữu được chọn theo người sở hữu, không theo danh từ đứng sau. Người sở hữu là nam thì dùng his, là nữ thì dùng her, dù thứ được sở hữu là gì: em gái của Tom là his sister, anh trai của Anna là her brother. Nhiều người cùng sở hữu thì dùng their; có tôi trong đó thì dùng our."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Tom → his + N · Anna → her + N · the shop → its + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK5RF7PGXV483GPQWEZR",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tính từ sở hữu được chọn theo người sở hữu, không theo danh từ đứng sau. Người sở hữu là nam thì dùng his, là nữ thì dùng her, dù thứ được sở hữu là gì: em gái của Tom là his sister, anh trai của Anna là her brother. Nhiều người cùng sở hữu thì dùng their; có tôi trong đó thì dùng our.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Tom → his + N · Anna → her + N · the shop → its + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK5RF7PGXV483GPQWEZR": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK5RF7PGXV483GPQWEZS": [
+            {
+              "start": 7,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK5RF7PGXV483GPQWEZT": [
+            {
+              "start": 18,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK6BYCWF708F2KN7NPH7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK6BYCWF708F2KN7NPH7-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK6CMX3S35EAMV91MMAW",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "desk near is",
+            "near desk is",
+            "desk is near",
+            "is desk near"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«near» đứng sau «is» theo trật tự «desk is near».",
+            "«near» ở cuối cụm «desk is near», sau «is».",
+            "Trong câu này dùng «desk is near». Để nói một thứ thuộc về ai, thêm 's vào sau danh từ chỉ người đó rồi đặt thứ được sở hữu ngay sau: Tom's bike (xe đạp của Tom). Người sở hữu có thể là tên riêng hoặc một cụm danh từ như my brother, the manager; khi đó 's gắn vào từ cuối: my brother's car. Thứ tự ngược với tiếng Việt: người sở hữu đứng trước, vật đứng sau.",
+            "Đặt «desk» trước «is» trong cụm «desk is near»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK6BYCWF708F2KN7NPH7-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK6CMX3S35EAMV91MMAX",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "office father's is",
+            "is father's office",
+            "father's is office",
+            "father's office is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «father's» trước «office» trong cụm «father's office is».",
+            "«is» ở cuối cụm «father's office is», sau «office».",
+            "«is» đứng sau «office» theo trật tự «father's office is».",
+            "Trong câu này dùng «father's office is». Để nói một thứ thuộc về ai, thêm 's vào sau danh từ chỉ người đó rồi đặt thứ được sở hữu ngay sau: Tom's bike (xe đạp của Tom). Người sở hữu có thể là tên riêng hoặc một cụm danh từ như my brother, the manager; khi đó 's gắn vào từ cuối: my brother's car. Thứ tự ngược với tiếng Việt: người sở hữu đứng trước, vật đứng sau."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK6BYCWF708F2KN7NPH7-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK6D180JT6ZM1S8XGK66",
+          "tokens": [
+            "The",
+            "car",
+            "manager's",
+            "is",
+            "black."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "manager's is car",
+            "is manager's car",
+            "manager's car is"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «manager's» trước «car» trong cụm «manager's car is». Để nói một thứ thuộc về ai, thêm 's vào sau danh từ chỉ người đó rồi đặt thứ được sở hữu ngay sau: Tom's bike (xe đạp của Tom). Người sở hữu có thể là tên riêng hoặc một cụm danh từ như my brother, the manager; khi đó 's gắn vào từ cuối: my brother's car. Thứ tự ngược với tiếng Việt: người sở hữu đứng trước, vật đứng sau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (người sở hữu) + 's + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK6CMX3S35EAMV91MMAW",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói một thứ thuộc về ai, thêm 's vào sau danh từ chỉ người đó rồi đặt thứ được sở hữu ngay sau: Tom's bike (xe đạp của Tom). Người sở hữu có thể là tên riêng hoặc một cụm danh từ như my brother, the manager; khi đó 's gắn vào từ cuối: my brother's car. Thứ tự ngược với tiếng Việt: người sở hữu đứng trước, vật đứng sau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (người sở hữu) + 's + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK6CMX3S35EAMV91MMAW": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK6CMX3S35EAMV91MMAX": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK6D180JT6ZM1S8XGK66": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK6RQXK3NS697EP6VPKR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK6RQXK3NS697EP6VPKR-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK6RQXK3NS697EP6VPKS",
+          "blankStart": 12,
+          "blankEnd": 24,
+          "options": [
+            "flat near is",
+            "is flat near",
+            "flat is near",
+            "near flat is"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«near» đứng sau «is» theo trật tự «flat is near».",
+            "Đặt «flat» trước «is» trong cụm «flat is near».",
+            "Trong câu này dùng «flat is near». Với danh từ số nhiều, cách thêm tuỳ vào chữ cuối. Danh từ số nhiều đã tận cùng bằng -s (parents, friends, students) chỉ thêm dấu nháy sau chữ s, không thêm một chữ s nữa: my parents' house. Danh từ số nhiều bất quy tắc không tận cùng bằng -s (children, people, men, women) thì thêm 's như danh từ số ít: the children's room.",
+            "«near» ở cuối cụm «flat is near», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK6RQXK3NS697EP6VPKR-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK6RQXK3NS697EP6VPKT",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "are children's books",
+            "children's books are",
+            "children's are books",
+            "books children's are"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«are» ở cuối cụm «children's books are», sau «books».",
+            "Trong câu này dùng «children's books are». Với danh từ số nhiều, cách thêm tuỳ vào chữ cuối. Danh từ số nhiều đã tận cùng bằng -s (parents, friends, students) chỉ thêm dấu nháy sau chữ s, không thêm một chữ s nữa: my parents' house. Danh từ số nhiều bất quy tắc không tận cùng bằng -s (children, people, men, women) thì thêm 's như danh từ số ít: the children's room.",
+            "«are» đứng sau «books» theo trật tự «children's books are».",
+            "Đặt «children's» trước «books» trong cụm «children's books are»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK6RQXK3NS697EP6VPKR-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK6RQXK3NS697EP6VPKV",
+          "tokens": [
+            "The",
+            "students'",
+            "are",
+            "bags",
+            "in",
+            "the",
+            "hall."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "bags in are",
+            "bags are in",
+            "in bags are"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «bags» trước «are» trong cụm «bags are in». Với danh từ số nhiều, cách thêm tuỳ vào chữ cuối. Danh từ số nhiều đã tận cùng bằng -s (parents, friends, students) chỉ thêm dấu nháy sau chữ s, không thêm một chữ s nữa: my parents' house. Danh từ số nhiều bất quy tắc không tận cùng bằng -s (children, people, men, women) thì thêm 's như danh từ số ít: the children's room."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N số nhiều có -s + ' · N số nhiều bất quy tắc + 's",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK6RQXK3NS697EP6VPKS",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với danh từ số nhiều, cách thêm tuỳ vào chữ cuối. Danh từ số nhiều đã tận cùng bằng -s (parents, friends, students) chỉ thêm dấu nháy sau chữ s, không thêm một chữ s nữa: my parents' house. Danh từ số nhiều bất quy tắc không tận cùng bằng -s (children, people, men, women) thì thêm 's như danh từ số ít: the children's room.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N số nhiều có -s + ' · N số nhiều bất quy tắc + 's."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK6RQXK3NS697EP6VPKS": [
+            {
+              "start": 12,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK6RQXK3NS697EP6VPKT": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK6RQXK3NS697EP6VPKV": [
+            {
+              "start": 14,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK7AWXSF8CK78JRNX31E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK7AWXSF8CK78JRNX31E-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK7CW6M9ZBMWZ96TXEF5",
+          "blankStart": 6,
+          "blankEnd": 25,
+          "options": [
+            "sister's husband is",
+            "husband sister's is",
+            "is sister's husband",
+            "sister's is husband"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sister's husband is». Khi người sở hữu được gọi qua một người khác (anh trai của Tom, bạn của mẹ tôi), ta nối hai sở hữu cách liền nhau: Tom's brother's wife (vợ của anh trai Tom). Cụm này đọc hiểu từ trái sang phải: Tom's brother là anh trai của Tom, thêm 's vào brother rồi đến wife. Mỗi người sở hữu đều phải có dấu nháy riêng, kể cả người đứng giữa.",
+            "Đặt «sister's» trước «husband» trong cụm «sister's husband is».",
+            "«is» ở cuối cụm «sister's husband is», sau «husband».",
+            "«is» đứng sau «husband» theo trật tự «sister's husband is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK7AWXSF8CK78JRNX31E-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK7DR0VCE11JCXT86CMP",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "boss's wife's name",
+            "wife's boss's name",
+            "name boss's wife's",
+            "boss's name wife's"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «boss's wife's name». Khi người sở hữu được gọi qua một người khác (anh trai của Tom, bạn của mẹ tôi), ta nối hai sở hữu cách liền nhau: Tom's brother's wife (vợ của anh trai Tom). Cụm này đọc hiểu từ trái sang phải: Tom's brother là anh trai của Tom, thêm 's vào brother rồi đến wife. Mỗi người sở hữu đều phải có dấu nháy riêng, kể cả người đứng giữa.",
+            "Đặt «boss's» trước «wife's» trong cụm «boss's wife's name».",
+            "«name» ở cuối cụm «boss's wife's name», sau «wife's».",
+            "«name» đứng sau «wife's» theo trật tự «boss's wife's name»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK7AWXSF8CK78JRNX31E-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK7DR0VCE11JCXT86CMQ",
+          "tokens": [
+            "My",
+            "friend's",
+            "dad's",
+            "shop",
+            "is",
+            "near",
+            "here."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "dad's shop friend's",
+            "dad's friend's shop",
+            "shop dad's friend's"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «dad's» trước «friend's» trong cụm «dad's friend's shop». Khi người sở hữu được gọi qua một người khác (anh trai của Tom, bạn của mẹ tôi), ta nối hai sở hữu cách liền nhau: Tom's brother's wife (vợ của anh trai Tom). Cụm này đọc hiểu từ trái sang phải: Tom's brother là anh trai của Tom, thêm 's vào brother rồi đến wife. Mỗi người sở hữu đều phải có dấu nháy riêng, kể cả người đứng giữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + 's + N + 's + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK7CW6M9ZBMWZ96TXEF5",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi người sở hữu được gọi qua một người khác (anh trai của Tom, bạn của mẹ tôi), ta nối hai sở hữu cách liền nhau: Tom's brother's wife (vợ của anh trai Tom). Cụm này đọc hiểu từ trái sang phải: Tom's brother là anh trai của Tom, thêm 's vào brother rồi đến wife. Mỗi người sở hữu đều phải có dấu nháy riêng, kể cả người đứng giữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + 's + N + 's + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK7CW6M9ZBMWZ96TXEF5": [
+            {
+              "start": 6,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK7DR0VCE11JCXT86CMP": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK7DR0VCE11JCXT86CMQ": [
+            {
+              "start": 3,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK7S8BD6NASVJG08F8J6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK7S8BD6NASVJG08F8J6-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK7WWRS20SKX4JHF1H6W",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "the name of",
+            "of name the",
+            "name the of",
+            "name of the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «name of the», sau «of».",
+            "Đặt «name» trước «of» trong cụm «name of the».",
+            "«the» đứng sau «of» theo trật tự «name of the».",
+            "Trong câu này dùng «name of the». 's thường dùng khi người sở hữu là người hoặc con vật. Khi nói về một phần hay một đặc điểm của đồ vật, nơi chốn (cửa của căn phòng, tên của khách sạn, cuối con phố), người ta thường dùng of. Thứ tự với of ngược với 's và giống tiếng Việt: phần được nói tới đứng trước, rồi of, rồi đến đồ vật hay nơi chốn: the door of the room. Hai danh từ thường đều có the."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK7S8BD6NASVJG08F8J6-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK7X0BRVRVCYV8WZWCD7",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "door the of",
+            "the door of",
+            "door of the",
+            "of door the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «of» theo trật tự «door of the».",
+            "«the» ở cuối cụm «door of the», sau «of».",
+            "Trong câu này dùng «door of the». 's thường dùng khi người sở hữu là người hoặc con vật. Khi nói về một phần hay một đặc điểm của đồ vật, nơi chốn (cửa của căn phòng, tên của khách sạn, cuối con phố), người ta thường dùng of. Thứ tự với of ngược với 's và giống tiếng Việt: phần được nói tới đứng trước, rồi of, rồi đến đồ vật hay nơi chốn: the door of the room. Hai danh từ thường đều có the.",
+            "Đặt «door» trước «of» trong cụm «door of the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK7S8BD6NASVJG08F8J6-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK7X0BRVRVCYV8WZWCD8",
+          "tokens": [
+            "The",
+            "of",
+            "end",
+            "the",
+            "film",
+            "is",
+            "very",
+            "funny."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "end of the",
+            "end the of",
+            "the end of"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «end» trước «of» trong cụm «end of the». 's thường dùng khi người sở hữu là người hoặc con vật. Khi nói về một phần hay một đặc điểm của đồ vật, nơi chốn (cửa của căn phòng, tên của khách sạn, cuối con phố), người ta thường dùng of. Thứ tự với of ngược với 's và giống tiếng Việt: phần được nói tới đứng trước, rồi of, rồi đến đồ vật hay nơi chốn: the door of the room. Hai danh từ thường đều có the."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + N + of + the + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK7WWRS20SKX4JHF1H6W",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "'s thường dùng khi người sở hữu là người hoặc con vật. Khi nói về một phần hay một đặc điểm của đồ vật, nơi chốn (cửa của căn phòng, tên của khách sạn, cuối con phố), người ta thường dùng of. Thứ tự với of ngược với 's và giống tiếng Việt: phần được nói tới đứng trước, rồi of, rồi đến đồ vật hay nơi chốn: the door of the room. Hai danh từ thường đều có the.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + N + of + the + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK7WWRS20SKX4JHF1H6W": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK7X0BRVRVCYV8WZWCD7": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK7X0BRVRVCYV8WZWCD8": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK8B5SKYEDN6W8Q026ZS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK8B5SKYEDN6W8Q026ZS-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSK8C4T08DCSPP1H9Q4DY",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "Its office is",
+            "is Its office",
+            "Its is office",
+            "office Its is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Its office is». He's, it's, they're có dấu nháy vì là dạng viết gọn của he is, it is, they are (he's, it's cũng có thể là he has, it has, ví dụ He's got a car). His, its, their là tính từ sở hữu, không bao giờ có dấu nháy và luôn đứng trước danh từ. Khi phân vân, hãy đọc thử thành he is / he has, it is / it has, they are: câu vẫn đúng thì viết dạng có dấu nháy, câu sai thì dùng tính từ sở hữu.",
+            "«is» ở cuối cụm «Its office is», sau «office».",
+            "«is» đứng sau «office» theo trật tự «Its office is».",
+            "Đặt «Its» trước «office» trong cụm «Its office is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK8B5SKYEDN6W8Q026ZS-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSK8DYBQ5A4MJKAY115AM",
+          "blankStart": 21,
+          "blankEnd": 32,
+          "options": [
+            "His name is",
+            "is His name",
+            "His is name",
+            "name His is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «His name is». He's, it's, they're có dấu nháy vì là dạng viết gọn của he is, it is, they are (he's, it's cũng có thể là he has, it has, ví dụ He's got a car). His, its, their là tính từ sở hữu, không bao giờ có dấu nháy và luôn đứng trước danh từ. Khi phân vân, hãy đọc thử thành he is / he has, it is / it has, they are: câu vẫn đúng thì viết dạng có dấu nháy, câu sai thì dùng tính từ sở hữu.",
+            "«is» ở cuối cụm «His name is», sau «name».",
+            "«is» đứng sau «name» theo trật tự «His name is».",
+            "Đặt «His» trước «name» trong cụm «His name is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK8B5SKYEDN6W8Q026ZS-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSK8E1F8C6RD1Y06QX15M",
+          "tokens": [
+            "They're",
+            "on",
+            "holiday.",
+            "shop",
+            "Their",
+            "is",
+            "closed."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "is Their shop",
+            "Their shop is",
+            "Their is shop"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Their» trước «shop» trong cụm «Their shop is». He's, it's, they're có dấu nháy vì là dạng viết gọn của he is, it is, they are (he's, it's cũng có thể là he has, it has, ví dụ He's got a car). His, its, their là tính từ sở hữu, không bao giờ có dấu nháy và luôn đứng trước danh từ. Khi phân vân, hãy đọc thử thành he is / he has, it is / it has, they are: câu vẫn đúng thì viết dạng có dấu nháy, câu sai thì dùng tính từ sở hữu."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "his ≠ he's · its ≠ it's · their ≠ they're",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK8C4T08DCSPP1H9Q4DY",
+        "anchorSpans": [
+          {
+            "start": 22,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "He's, it's, they're có dấu nháy vì là dạng viết gọn của he is, it is, they are (he's, it's cũng có thể là he has, it has, ví dụ He's got a car). His, its, their là tính từ sở hữu, không bao giờ có dấu nháy và luôn đứng trước danh từ. Khi phân vân, hãy đọc thử thành he is / he has, it is / it has, they are: câu vẫn đúng thì viết dạng có dấu nháy, câu sai thì dùng tính từ sở hữu.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc his ≠ he's · its ≠ it's · their ≠ they're."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK8C4T08DCSPP1H9Q4DY": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK8DYBQ5A4MJKAY115AM": [
+            {
+              "start": 21,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK8E1F8C6RD1Y06QX15M": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSK5CAE0AY3QB97QA07FS",
+        "sourceKey": "mixed-01M94NSK5CAE0AY3QB97QA07FS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK5CAE0AY3QB97QA07FS",
+        "sourceKey": "mixed-01M94NSK5CAE0AY3QB97QA07FS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK5RF7PGXV483GPQWEZQ",
+        "sourceKey": "mixed-01M94NSK5RF7PGXV483GPQWEZQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK5RF7PGXV483GPQWEZQ",
+        "sourceKey": "mixed-01M94NSK5RF7PGXV483GPQWEZQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK6BYCWF708F2KN7NPH7",
+        "sourceKey": "mixed-01M94NSK6BYCWF708F2KN7NPH7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK6BYCWF708F2KN7NPH7",
+        "sourceKey": "mixed-01M94NSK6BYCWF708F2KN7NPH7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK6RQXK3NS697EP6VPKR",
+        "sourceKey": "mixed-01M94NSK6RQXK3NS697EP6VPKR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK6RQXK3NS697EP6VPKR",
+        "sourceKey": "mixed-01M94NSK6RQXK3NS697EP6VPKR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK7AWXSF8CK78JRNX31E",
+        "sourceKey": "mixed-01M94NSK7AWXSF8CK78JRNX31E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK7AWXSF8CK78JRNX31E",
+        "sourceKey": "mixed-01M94NSK7AWXSF8CK78JRNX31E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK7S8BD6NASVJG08F8J6",
+        "sourceKey": "mixed-01M94NSK7S8BD6NASVJG08F8J6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK7S8BD6NASVJG08F8J6",
+        "sourceKey": "mixed-01M94NSK7S8BD6NASVJG08F8J6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK8B5SKYEDN6W8Q026ZS",
+        "sourceKey": "mixed-01M94NSK8B5SKYEDN6W8Q026ZS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK8B5SKYEDN6W8Q026ZS",
+        "sourceKey": "mixed-01M94NSK8B5SKYEDN6W8Q026ZS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

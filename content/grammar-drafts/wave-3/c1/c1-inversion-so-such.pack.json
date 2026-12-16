@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-inversion-so-such",
+  "lessonId": "01M9QYAN0BJSKTEW1WZ9YSK19M",
+  "sourceSha256": "c24cd700e86a048a77871faa9ca22daec092a58c939f01ebab5d52e01fce29ad",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAN0BJSKTEW1WZ9YSK19N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN0BJSKTEW1WZ9YSK19N-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN0D4GNP9FT8XEE0T311",
+          "blankStart": 17,
+          "blankEnd": 31,
+          "options": [
+            "traffic I that",
+            "traffic that I",
+            "that traffic I",
+            "I traffic that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«I» đứng sau «that» theo trật tự «traffic that I».",
+            "Trong câu này dùng «traffic that I». Khi muốn nhấn mạnh một tính chất mạnh đến mức gây ra kết quả, bạn đưa cả cụm so + tính từ lên đầu câu, rồi đặt be lên trước chủ ngữ. Câu thường The traffic was so heavy that I missed the meeting sẽ thành So heavy was the traffic that I missed the meeting. Be đổi chỗ thẳng lên trước chủ ngữ, không thêm do. Mệnh đề sau that vẫn giữ trật tự bình thường.",
+            "Đặt «traffic» trước «that» trong cụm «traffic that I».",
+            "«I» ở cuối cụm «traffic that I», sau «that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN0BJSKTEW1WZ9YSK19N-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN0D4GNP9FT8XEE0T312",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "the menu that",
+            "menu the that",
+            "that menu the",
+            "menu that the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «menu that the», sau «that».",
+            "«the» đứng sau «that» theo trật tự «menu that the».",
+            "Đặt «menu» trước «that» trong cụm «menu that the».",
+            "Trong câu này dùng «menu that the». Khi muốn nhấn mạnh một tính chất mạnh đến mức gây ra kết quả, bạn đưa cả cụm so + tính từ lên đầu câu, rồi đặt be lên trước chủ ngữ. Câu thường The traffic was so heavy that I missed the meeting sẽ thành So heavy was the traffic that I missed the meeting. Be đổi chỗ thẳng lên trước chủ ngữ, không thêm do. Mệnh đề sau that vẫn giữ trật tự bình thường."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN0BJSKTEW1WZ9YSK19N-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN0D4GNP9FT8XEE0T313",
+          "tokens": [
+            "So",
+            "cold",
+            "was",
+            "the",
+            "that",
+            "office",
+            "everyone",
+            "kept",
+            "their",
+            "coats",
+            "on."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "everyone office that",
+            "office that everyone",
+            "office everyone that"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «office» trước «that» trong cụm «office that everyone». Khi muốn nhấn mạnh một tính chất mạnh đến mức gây ra kết quả, bạn đưa cả cụm so + tính từ lên đầu câu, rồi đặt be lên trước chủ ngữ. Câu thường The traffic was so heavy that I missed the meeting sẽ thành So heavy was the traffic that I missed the meeting. Be đổi chỗ thẳng lên trước chủ ngữ, không thêm do. Mệnh đề sau that vẫn giữ trật tự bình thường."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "so + Adj + be + S + that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN0D4GNP9FT8XEE0T311",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn nhấn mạnh một tính chất mạnh đến mức gây ra kết quả, bạn đưa cả cụm so + tính từ lên đầu câu, rồi đặt be lên trước chủ ngữ. Câu thường The traffic was so heavy that I missed the meeting sẽ thành So heavy was the traffic that I missed the meeting. Be đổi chỗ thẳng lên trước chủ ngữ, không thêm do. Mệnh đề sau that vẫn giữ trật tự bình thường.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc so + Adj + be + S + that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN0D4GNP9FT8XEE0T311": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN0D4GNP9FT8XEE0T312": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN0D4GNP9FT8XEE0T313": [
+            {
+              "start": 16,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN0R3Q664FDEXHB27ZB3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN0R3Q664FDEXHB27ZB3-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAN10AEDBMCX1DP9HFAFY",
+          "blankStart": 29,
+          "blankEnd": 41,
+          "options": [
+            "job that the",
+            "that job the",
+            "the job that",
+            "job the that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «job that the». Khi muốn nhấn mạnh bằng một danh từ như tiếng ồn, nhu cầu hay áp lực, bạn đặt Such ở đầu câu, be theo ngay sau, rồi mới đến cụm danh từ làm chủ ngữ. Ở đây such nghĩa là đến mức ấy: câu thường The demand was such that we ran out of stock thành Such was the demand that we ran out of stock (Nhu cầu lớn đến mức chúng tôi hết hàng). Cụm danh từ có the, my, her, the company's… phía trước, không có a, an.",
+            "Đặt «job» trước «that» trong cụm «job that the».",
+            "«the» ở cuối cụm «job that the», sau «that».",
+            "«the» đứng sau «that» theo trật tự «job that the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN0R3Q664FDEXHB27ZB3-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAN11Q4BT3BHZRSV2JEAE",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "the rain that",
+            "rain the that",
+            "rain that the",
+            "that rain the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «rain that the», sau «that».",
+            "«the» đứng sau «that» theo trật tự «rain that the».",
+            "Trong câu này dùng «rain that the». Khi muốn nhấn mạnh bằng một danh từ như tiếng ồn, nhu cầu hay áp lực, bạn đặt Such ở đầu câu, be theo ngay sau, rồi mới đến cụm danh từ làm chủ ngữ. Ở đây such nghĩa là đến mức ấy: câu thường The demand was such that we ran out of stock thành Such was the demand that we ran out of stock (Nhu cầu lớn đến mức chúng tôi hết hàng). Cụm danh từ có the, my, her, the company's… phía trước, không có a, an.",
+            "Đặt «rain» trước «that» trong cụm «rain that the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN0R3Q664FDEXHB27ZB3-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAN13N2T12F0SSK96G0S4",
+          "tokens": [
+            "Such",
+            "was",
+            "the",
+            "smoke",
+            "from",
+            "the",
+            "that",
+            "kitchen",
+            "the",
+            "fire",
+            "alarm",
+            "went",
+            "off."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "kitchen that the",
+            "the kitchen that",
+            "kitchen the that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «kitchen» trước «that» trong cụm «kitchen that the». Khi muốn nhấn mạnh bằng một danh từ như tiếng ồn, nhu cầu hay áp lực, bạn đặt Such ở đầu câu, be theo ngay sau, rồi mới đến cụm danh từ làm chủ ngữ. Ở đây such nghĩa là đến mức ấy: câu thường The demand was such that we ran out of stock thành Such was the demand that we ran out of stock (Nhu cầu lớn đến mức chúng tôi hết hàng). Cụm danh từ có the, my, her, the company's… phía trước, không có a, an."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "such + be + the/my N + that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN0T4KQJN6T24N99MANA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nhấn mạnh bằng một danh từ như tiếng ồn, nhu cầu hay áp lực, bạn đặt Such ở đầu câu, be theo ngay sau, rồi mới đến cụm danh từ làm chủ ngữ. Ở đây such nghĩa là đến mức ấy: câu thường The demand was such that we ran out of stock thành Such was the demand that we ran out of stock (Nhu cầu lớn đến mức chúng tôi hết hàng). Cụm danh từ có the, my, her, the company's… phía trước, không có a, an.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc such + be + the/my N + that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9QYAN16HD6S7AXGTPDS688H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN16HD6S7AXGTPDS688H-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAN16HD6S7AXGTPDS688J",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "were icy the",
+            "the icy were",
+            "icy the were",
+            "icy were the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «icy» trước «were» trong cụm «icy were the».",
+            "«the» ở cuối cụm «icy were the», sau «were».",
+            "«the» đứng sau «were» theo trật tự «icy were the».",
+            "Trong câu này dùng «icy were the». Trong cả hai kiểu đảo ngữ, chủ ngữ đứng sau be, nhưng be vẫn phải chia theo chủ ngữ ấy và theo thì của câu. Chủ ngữ số nhiều thì dùng are hoặc were: So crowded were the trains that we took a taxi. Với Such cũng vậy: Such were the queues that we left. Trước khi chọn is/are hay was/were, hãy nhìn cụm danh từ đứng ngay sau be."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN16HD6S7AXGTPDS688H-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAN178XS85Y271EVQASQ6",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "are high the",
+            "high the are",
+            "the high are",
+            "high are the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «high» trước «are» trong cụm «high are the».",
+            "«the» đứng sau «are» theo trật tự «high are the».",
+            "«the» ở cuối cụm «high are the», sau «are».",
+            "Trong câu này dùng «high are the». Trong cả hai kiểu đảo ngữ, chủ ngữ đứng sau be, nhưng be vẫn phải chia theo chủ ngữ ấy và theo thì của câu. Chủ ngữ số nhiều thì dùng are hoặc were: So crowded were the trains that we took a taxi. Với Such cũng vậy: Such were the queues that we left. Trước khi chọn is/are hay was/were, hãy nhìn cụm danh từ đứng ngay sau be."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN16HD6S7AXGTPDS688H-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAN193TZXMPEVNGVDG2X2",
+          "tokens": [
+            "So",
+            "were",
+            "good",
+            "this",
+            "quarter's",
+            "results",
+            "that",
+            "everyone",
+            "got",
+            "a",
+            "bonus."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "good this were",
+            "this good were",
+            "good were this"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «good» trước «were» trong cụm «good were this». Trong cả hai kiểu đảo ngữ, chủ ngữ đứng sau be, nhưng be vẫn phải chia theo chủ ngữ ấy và theo thì của câu. Chủ ngữ số nhiều thì dùng are hoặc were: So crowded were the trains that we took a taxi. Với Such cũng vậy: Such were the queues that we left. Trước khi chọn is/are hay was/were, hãy nhìn cụm danh từ đứng ngay sau be."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "so + Adj + is/are/was/were + S · such + is/are/was/were + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN16HD6S7AXGTPDS688J",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong cả hai kiểu đảo ngữ, chủ ngữ đứng sau be, nhưng be vẫn phải chia theo chủ ngữ ấy và theo thì của câu. Chủ ngữ số nhiều thì dùng are hoặc were: So crowded were the trains that we took a taxi. Với Such cũng vậy: Such were the queues that we left. Trước khi chọn is/are hay was/were, hãy nhìn cụm danh từ đứng ngay sau be.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc so + Adj + is/are/was/were + S · such + is/are/was/were + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN16HD6S7AXGTPDS688J": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN178XS85Y271EVQASQ6": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN193TZXMPEVNGVDG2X2": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN1MZ4HEZHNT0MSTBX8D",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN1MZ4HEZHNT0MSTBX8D-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAN1N67AHP8BSWGVGM97J",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "busy the was",
+            "was busy the",
+            "the busy was",
+            "busy was the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «was» theo trật tự «busy was the».",
+            "Đặt «busy» trước «was» trong cụm «busy was the».",
+            "«the» ở cuối cụm «busy was the», sau «was».",
+            "Trong câu này dùng «busy was the». Khi đổi câu It was such a + tính từ + danh từ + that sang đảo ngữ, chữ It biến mất vì danh từ lên làm chủ ngữ sau be. Cách luôn giữ được nghĩa là dùng So: đưa tính từ lên cùng so, danh từ đi với the, ví dụ It was such a long flight that… thành So long was the flight that…. Dùng Such thì phải bỏ a và cả tính từ, nên chỉ được khi danh từ tự nó đã có mức độ (Such was the storm that…), hoặc khi bạn đổi sang danh từ gọi tên chính tính chất ấy: It was such a hot day that… thành Such was the heat that…."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN1MZ4HEZHNT0MSTBX8D-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAN1N67AHP8BSWGVGM97K",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "the was heat",
+            "was the heat",
+            "heat was the",
+            "was heat the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «was» trước «the» trong cụm «was the heat».",
+            "Trong câu này dùng «was the heat». Khi đổi câu It was such a + tính từ + danh từ + that sang đảo ngữ, chữ It biến mất vì danh từ lên làm chủ ngữ sau be. Cách luôn giữ được nghĩa là dùng So: đưa tính từ lên cùng so, danh từ đi với the, ví dụ It was such a long flight that… thành So long was the flight that…. Dùng Such thì phải bỏ a và cả tính từ, nên chỉ được khi danh từ tự nó đã có mức độ (Such was the storm that…), hoặc khi bạn đổi sang danh từ gọi tên chính tính chất ấy: It was such a hot day that… thành Such was the heat that….",
+            "«heat» ở cuối cụm «was the heat», sau «the».",
+            "«heat» đứng sau «the» theo trật tự «was the heat»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN1MZ4HEZHNT0MSTBX8D-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAN1P2TXQNSPTHWTNEGX3",
+          "tokens": [
+            "So",
+            "was",
+            "boring",
+            "the",
+            "training",
+            "session",
+            "that",
+            "several",
+            "people",
+            "checked",
+            "their",
+            "phones",
+            "the",
+            "whole",
+            "time."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "boring the was",
+            "the boring was",
+            "boring was the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «boring» trước «was» trong cụm «boring was the». Khi đổi câu It was such a + tính từ + danh từ + that sang đảo ngữ, chữ It biến mất vì danh từ lên làm chủ ngữ sau be. Cách luôn giữ được nghĩa là dùng So: đưa tính từ lên cùng so, danh từ đi với the, ví dụ It was such a long flight that… thành So long was the flight that…. Dùng Such thì phải bỏ a và cả tính từ, nên chỉ được khi danh từ tự nó đã có mức độ (Such was the storm that…), hoặc khi bạn đổi sang danh từ gọi tên chính tính chất ấy: It was such a hot day that… thành Such was the heat that…."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It was such a + Adj + N that… → so + Adj + was + the N that… · such + was + the N that…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN1N67AHP8BSWGVGM97J",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đổi câu It was such a + tính từ + danh từ + that sang đảo ngữ, chữ It biến mất vì danh từ lên làm chủ ngữ sau be. Cách luôn giữ được nghĩa là dùng So: đưa tính từ lên cùng so, danh từ đi với the, ví dụ It was such a long flight that… thành So long was the flight that…. Dùng Such thì phải bỏ a và cả tính từ, nên chỉ được khi danh từ tự nó đã có mức độ (Such was the storm that…), hoặc khi bạn đổi sang danh từ gọi tên chính tính chất ấy: It was such a hot day that… thành Such was the heat that….",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It was such a + Adj + N that… → so + Adj + was + the N that… · such + was + the N that…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN1N67AHP8BSWGVGM97J": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN1N67AHP8BSWGVGM97K": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN1P2TXQNSPTHWTNEGX3": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAN0BJSKTEW1WZ9YSK19N",
+        "sourceKey": "mixed-01M9QYAN0BJSKTEW1WZ9YSK19N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN0BJSKTEW1WZ9YSK19N",
+        "sourceKey": "mixed-01M9QYAN0BJSKTEW1WZ9YSK19N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN0R3Q664FDEXHB27ZB3",
+        "sourceKey": "mixed-01M9QYAN0R3Q664FDEXHB27ZB3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN0R3Q664FDEXHB27ZB3",
+        "sourceKey": "mixed-01M9QYAN0R3Q664FDEXHB27ZB3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN16HD6S7AXGTPDS688H",
+        "sourceKey": "mixed-01M9QYAN16HD6S7AXGTPDS688H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN16HD6S7AXGTPDS688H",
+        "sourceKey": "mixed-01M9QYAN16HD6S7AXGTPDS688H-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN1MZ4HEZHNT0MSTBX8D",
+        "sourceKey": "mixed-01M9QYAN1MZ4HEZHNT0MSTBX8D-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN1MZ4HEZHNT0MSTBX8D",
+        "sourceKey": "mixed-01M9QYAN1MZ4HEZHNT0MSTBX8D-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

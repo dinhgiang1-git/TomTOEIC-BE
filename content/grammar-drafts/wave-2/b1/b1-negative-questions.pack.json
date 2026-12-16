@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-negative-questions",
+  "lessonId": "01M9M3J7M7BWZ6SSK7K0ME6DF3",
+  "sourceSha256": "926b63f1da24b13513bb0ffed83adb049626bc200bd55df93f15ddb3f35fccaf",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7M8MG6F3P1XW08W3Q46",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7M8MG6F3P1XW08W3Q46-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7M8MG6F3P1XW08W3Q47",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "on the printer",
+            "the printer on",
+            "printer the on",
+            "the on printer"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«on» ở cuối cụm «the printer on», sau «printer».",
+            "Trong câu này dùng «the printer on». Câu hỏi phủ định là câu hỏi yes/no có thêm not. Bạn lập câu hỏi như bình thường, chọn đúng từ đứng đầu câu (is, are, do, does, did, have, has…), rồi gắn n't vào từ đó: Is the bank open? → Isn't the bank open? Cả khối Isn't, Don't, Haven't đứng trước chủ ngữ, phần còn lại giữ nguyên như câu hỏi thường.",
+            "Đặt «the» trước «printer» trong cụm «the printer on».",
+            "«on» đứng sau «printer» theo trật tự «the printer on»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7M8MG6F3P1XW08W3Q46-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7M8MG6F3P1XW08W3Q48",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "to you coming",
+            "coming you to",
+            "you to coming",
+            "you coming to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «you coming to», sau «coming».",
+            "Đặt «you» trước «coming» trong cụm «you coming to».",
+            "«to» đứng sau «coming» theo trật tự «you coming to».",
+            "Trong câu này dùng «you coming to». Câu hỏi phủ định là câu hỏi yes/no có thêm not. Bạn lập câu hỏi như bình thường, chọn đúng từ đứng đầu câu (is, are, do, does, did, have, has…), rồi gắn n't vào từ đó: Is the bank open? → Isn't the bank open? Cả khối Isn't, Don't, Haven't đứng trước chủ ngữ, phần còn lại giữ nguyên như câu hỏi thường."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7M8MG6F3P1XW08W3Q46-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7M8MG6F3P1XW08W3Q49",
+          "tokens": [
+            "Doesn't",
+            "Brown",
+            "Mr",
+            "work",
+            "in",
+            "the",
+            "sales",
+            "department?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "work Mr Brown",
+            "Mr Brown work",
+            "Mr work Brown"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Mr» trước «Brown» trong cụm «Mr Brown work». Câu hỏi phủ định là câu hỏi yes/no có thêm not. Bạn lập câu hỏi như bình thường, chọn đúng từ đứng đầu câu (is, are, do, does, did, have, has…), rồi gắn n't vào từ đó: Is the bank open? → Isn't the bank open? Cả khối Isn't, Don't, Haven't đứng trước chủ ngữ, phần còn lại giữ nguyên như câu hỏi thường."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "isn't / aren't / wasn't / weren't + S + …? · don't / doesn't / didn't + S + V? · haven't / hasn't + S + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7M8MG6F3P1XW08W3Q47",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu hỏi phủ định là câu hỏi yes/no có thêm not. Bạn lập câu hỏi như bình thường, chọn đúng từ đứng đầu câu (is, are, do, does, did, have, has…), rồi gắn n't vào từ đó: Is the bank open? → Isn't the bank open? Cả khối Isn't, Don't, Haven't đứng trước chủ ngữ, phần còn lại giữ nguyên như câu hỏi thường.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc isn't / aren't / wasn't / weren't + S + …? · don't / doesn't / didn't + S + V? · haven't / hasn't + S + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7M8MG6F3P1XW08W3Q47": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7M8MG6F3P1XW08W3Q48": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7M8MG6F3P1XW08W3Q49": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7MH6P6PHWVR69GYMXMZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7MH6P6PHWVR69GYMXMZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7MH6P6PHWVR69GYMXN0",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "it too not",
+            "it not too",
+            "too it not",
+            "not it too"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«too» đứng sau «not» theo trật tự «it not too».",
+            "Trong câu này dùng «it not too». Dạng viết đủ tách not ra và đặt not ngay sau chủ ngữ: Is it not…?, Do you not…?, Have they not…? Nghĩa giống hệt dạng gọn, chỉ nghe trang trọng hơn, hợp với email công việc hay lúc nói nghiêm túc. Riêng với I và am: dạng gọn là Aren't I…?, dạng đủ là Am I not…?, ví dụ Aren't I on the list?",
+            "«too» ở cuối cụm «it not too», sau «not».",
+            "Đặt «it» trước «not» trong cụm «it not too»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7MH6P6PHWVR69GYMXMZ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7MH6P6PHWVR69GYMXN1",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "you agree not",
+            "you not agree",
+            "agree you not",
+            "not you agree"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«agree» đứng sau «not» theo trật tự «you not agree».",
+            "Trong câu này dùng «you not agree». Dạng viết đủ tách not ra và đặt not ngay sau chủ ngữ: Is it not…?, Do you not…?, Have they not…? Nghĩa giống hệt dạng gọn, chỉ nghe trang trọng hơn, hợp với email công việc hay lúc nói nghiêm túc. Riêng với I và am: dạng gọn là Aren't I…?, dạng đủ là Am I not…?, ví dụ Aren't I on the list?",
+            "«agree» ở cuối cụm «you not agree», sau «not».",
+            "Đặt «you» trước «not» trong cụm «you not agree»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7MH6P6PHWVR69GYMXMZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7MH6P6PHWVR69GYMXN3",
+          "tokens": [
+            "Am",
+            "not",
+            "I",
+            "the",
+            "person",
+            "in",
+            "charge",
+            "of",
+            "this",
+            "project?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "I the not",
+            "I not the",
+            "the I not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «I» trước «not» trong cụm «I not the». Dạng viết đủ tách not ra và đặt not ngay sau chủ ngữ: Is it not…?, Do you not…?, Have they not…? Nghĩa giống hệt dạng gọn, chỉ nghe trang trọng hơn, hợp với email công việc hay lúc nói nghiêm túc. Riêng với I và am: dạng gọn là Aren't I…?, dạng đủ là Am I not…?, ví dụ Aren't I on the list?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "is / do / have + S + not + …? · aren't I …? ↔ am I not …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7MH6P6PHWVR69GYMXN0",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dạng viết đủ tách not ra và đặt not ngay sau chủ ngữ: Is it not…?, Do you not…?, Have they not…? Nghĩa giống hệt dạng gọn, chỉ nghe trang trọng hơn, hợp với email công việc hay lúc nói nghiêm túc. Riêng với I và am: dạng gọn là Aren't I…?, dạng đủ là Am I not…?, ví dụ Aren't I on the list?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc is / do / have + S + not + …? · aren't I …? ↔ am I not …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7MH6P6PHWVR69GYMXN0": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7MH6P6PHWVR69GYMXN1": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7MH6P6PHWVR69GYMXN3": [
+            {
+              "start": 3,
+              "end": 12,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7MX2Z1M9JCY74RV6ZZH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7MX2Z1M9JCY74RV6ZZH-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7MX2Z1M9JCY74RV6ZZM",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "you think the",
+            "the you think",
+            "think you the",
+            "you the think"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you think the». Câu hỏi thường như Is the room big? không nghiêng về bên nào vì người hỏi chưa biết. Khi hỏi Isn't the room big?, bạn đã nghĩ là có và muốn người nghe đồng ý hoặc xác nhận. Dù có not, ý câu vẫn là tôi nghĩ là có, đúng không? Ví dụ: Isn't the view amazing? nghĩa là Cảnh đẹp tuyệt, nhỉ?",
+            "«the» ở cuối cụm «you think the», sau «think».",
+            "Đặt «you» trước «think» trong cụm «you think the».",
+            "«the» đứng sau «think» theo trật tự «you think the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7MX2Z1M9JCY74RV6ZZH-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7MX2Z1M9JCY74RV6ZZT",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "you this love",
+            "love you this",
+            "this you love",
+            "you love this"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«this» đứng sau «love» theo trật tự «you love this».",
+            "Đặt «you» trước «love» trong cụm «you love this».",
+            "«this» ở cuối cụm «you love this», sau «love».",
+            "Trong câu này dùng «you love this». Câu hỏi thường như Is the room big? không nghiêng về bên nào vì người hỏi chưa biết. Khi hỏi Isn't the room big?, bạn đã nghĩ là có và muốn người nghe đồng ý hoặc xác nhận. Dù có not, ý câu vẫn là tôi nghĩ là có, đúng không? Ví dụ: Isn't the view amazing? nghĩa là Cảnh đẹp tuyệt, nhỉ?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7MX2Z1M9JCY74RV6ZZH-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7MX2Z1M9JCY74RV6ZZV",
+          "tokens": [
+            "Didn't",
+            "work",
+            "you",
+            "in",
+            "Singapore",
+            "before?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you in work",
+            "in you work",
+            "you work in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «work» trong cụm «you work in». Câu hỏi thường như Is the room big? không nghiêng về bên nào vì người hỏi chưa biết. Khi hỏi Isn't the room big?, bạn đã nghĩ là có và muốn người nghe đồng ý hoặc xác nhận. Dù có not, ý câu vẫn là tôi nghĩ là có, đúng không? Ví dụ: Isn't the view amazing? nghĩa là Cảnh đẹp tuyệt, nhỉ?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "isn't + S + Adj? · don't you + V? (người hỏi nghĩ là có)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7MX2Z1M9JCY74RV6ZZJ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi thường như Is the room big? không nghiêng về bên nào vì người hỏi chưa biết. Khi hỏi Isn't the room big?, bạn đã nghĩ là có và muốn người nghe đồng ý hoặc xác nhận. Dù có not, ý câu vẫn là tôi nghĩ là có, đúng không? Ví dụ: Isn't the view amazing? nghĩa là Cảnh đẹp tuyệt, nhỉ?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc isn't + S + Adj? · don't you + V? (người hỏi nghĩ là có)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7MX2Z1M9JCY74RV6ZZM": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7N6QWZ2K0EY778N9RPB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7N6QWZ2K0EY778N9RPB-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7N95YJJMPP90B4WGXMP",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "your still at",
+            "at still your",
+            "still your at",
+            "still at your"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«your» ở cuối cụm «still at your», sau «at».",
+            "Đặt «still» trước «at» trong cụm «still at your».",
+            "«your» đứng sau «at» theo trật tự «still at your».",
+            "Trong câu này dùng «still at your». Câu hỏi phủ định cũng dùng khi bạn ngạc nhiên. Bạn vốn nghĩ là có, nhưng điều vừa thấy hoặc vừa nghe lại cho thấy có lẽ là không, nên bạn hỏi lại cho chắc. Ví dụ: 7 giờ tối thấy đồng nghiệp vẫn ngồi ở bàn, bạn hỏi Aren't you going home? nghĩa là Bạn không về nhà à?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7N6QWZ2K0EY778N9RPB-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7N95YJJMPP90B4WGXMQ",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "you finished the",
+            "finished you the",
+            "the you finished",
+            "you the finished"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you finished the». Câu hỏi phủ định cũng dùng khi bạn ngạc nhiên. Bạn vốn nghĩ là có, nhưng điều vừa thấy hoặc vừa nghe lại cho thấy có lẽ là không, nên bạn hỏi lại cho chắc. Ví dụ: 7 giờ tối thấy đồng nghiệp vẫn ngồi ở bàn, bạn hỏi Aren't you going home? nghĩa là Bạn không về nhà à?",
+            "Đặt «you» trước «finished» trong cụm «you finished the».",
+            "«the» ở cuối cụm «you finished the», sau «finished».",
+            "«the» đứng sau «finished» theo trật tự «you finished the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7N6QWZ2K0EY778N9RPB-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7N95YJJMPP90B4WGXMR",
+          "tokens": [
+            "The",
+            "lights",
+            "are",
+            "off.",
+            "the",
+            "Isn't",
+            "shop",
+            "open",
+            "today?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "Isn't the shop",
+            "Isn't shop the",
+            "shop Isn't the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Isn't» trước «the» trong cụm «Isn't the shop». Câu hỏi phủ định cũng dùng khi bạn ngạc nhiên. Bạn vốn nghĩ là có, nhưng điều vừa thấy hoặc vừa nghe lại cho thấy có lẽ là không, nên bạn hỏi lại cho chắc. Ví dụ: 7 giờ tối thấy đồng nghiệp vẫn ngồi ở bàn, bạn hỏi Aren't you going home? nghĩa là Bạn không về nhà à?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(dấu hiệu là không) + aren't / don't / haven't + S + … (yet)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7N95YJJMPP90B4WGXMP",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu hỏi phủ định cũng dùng khi bạn ngạc nhiên. Bạn vốn nghĩ là có, nhưng điều vừa thấy hoặc vừa nghe lại cho thấy có lẽ là không, nên bạn hỏi lại cho chắc. Ví dụ: 7 giờ tối thấy đồng nghiệp vẫn ngồi ở bàn, bạn hỏi Aren't you going home? nghĩa là Bạn không về nhà à?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (dấu hiệu là không) + aren't / don't / haven't + S + … (yet)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7N95YJJMPP90B4WGXMP": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7N95YJJMPP90B4WGXMQ": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7N95YJJMPP90B4WGXMR": [
+            {
+              "start": 20,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7NFSVMJT2APQHYMNR0V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7NFSVMJT2APQHYMNR0V-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J7NPJCGVS3PNT4BZTDKB",
+          "blankStart": 47,
+          "blankEnd": 57,
+          "options": [
+            "it I'll do",
+            "I'll do it",
+            "do I'll it",
+            "I'll it do"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«it» ở cuối cụm «I'll do it», sau «do».",
+            "Trong câu này dùng «I'll do it». Trả lời câu hỏi phủ định theo sự thật, giống hệt khi trả lời câu hỏi thường; chữ not trong câu hỏi không làm đổi câu trả lời. Có thật thì Yes + câu ngắn khẳng định (Yes, I do / Yes, she is / Yes, I have); không thì No + câu ngắn phủ định (No, I don't / No, she isn't). Ví dụ: Don't you eat meat? - No, I don't. I'm a vegetarian.",
+            "Đặt «I'll» trước «do» trong cụm «I'll do it».",
+            "«it» đứng sau «do» theo trật tự «I'll do it»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7NFSVMJT2APQHYMNR0V-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7NFSVMJT2APQHYMNR0Y",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "you our met",
+            "you met our",
+            "met you our",
+            "our you met"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«our» đứng sau «met» theo trật tự «you met our».",
+            "Trong câu này dùng «you met our». Trả lời câu hỏi phủ định theo sự thật, giống hệt khi trả lời câu hỏi thường; chữ not trong câu hỏi không làm đổi câu trả lời. Có thật thì Yes + câu ngắn khẳng định (Yes, I do / Yes, she is / Yes, I have); không thì No + câu ngắn phủ định (No, I don't / No, she isn't). Ví dụ: Don't you eat meat? - No, I don't. I'm a vegetarian.",
+            "Đặt «you» trước «met» trong cụm «you met our».",
+            "«our» ở cuối cụm «you met our», sau «met»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7NFSVMJT2APQHYMNR0V-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7NFSVMJT2APQHYMNR0Z",
+          "tokens": [
+            "Didn't",
+            "get",
+            "you",
+            "a",
+            "receipt?",
+            "-",
+            "No,",
+            "I",
+            "didn't.",
+            "The",
+            "cashier",
+            "forgot",
+            "to",
+            "give",
+            "me",
+            "one."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a you get",
+            "you get a",
+            "you a get"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «get» trong cụm «you get a». Trả lời câu hỏi phủ định theo sự thật, giống hệt khi trả lời câu hỏi thường; chữ not trong câu hỏi không làm đổi câu trả lời. Có thật thì Yes + câu ngắn khẳng định (Yes, I do / Yes, she is / Yes, I have); không thì No + câu ngắn phủ định (No, I don't / No, she isn't). Ví dụ: Don't you eat meat? - No, I don't. I'm a vegetarian."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "don't you + V? - yes, I do (có) ↔ no, I don't (không)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7NFSVMJT2APQHYMNR0W",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trả lời câu hỏi phủ định theo sự thật, giống hệt khi trả lời câu hỏi thường; chữ not trong câu hỏi không làm đổi câu trả lời. Có thật thì Yes + câu ngắn khẳng định (Yes, I do / Yes, she is / Yes, I have); không thì No + câu ngắn phủ định (No, I don't / No, she isn't). Ví dụ: Don't you eat meat? - No, I don't. I'm a vegetarian.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc don't you + V? - yes, I do (có) ↔ no, I don't (không)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7NFSVMJT2APQHYMNR0Y": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7NFSVMJT2APQHYMNR0Z": [
+            {
+              "start": 7,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7M8MG6F3P1XW08W3Q46",
+        "sourceKey": "mixed-01M9M3J7M8MG6F3P1XW08W3Q46-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7M8MG6F3P1XW08W3Q46",
+        "sourceKey": "mixed-01M9M3J7M8MG6F3P1XW08W3Q46-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7MH6P6PHWVR69GYMXMZ",
+        "sourceKey": "mixed-01M9M3J7MH6P6PHWVR69GYMXMZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7MH6P6PHWVR69GYMXMZ",
+        "sourceKey": "mixed-01M9M3J7MH6P6PHWVR69GYMXMZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7MX2Z1M9JCY74RV6ZZH",
+        "sourceKey": "mixed-01M9M3J7MX2Z1M9JCY74RV6ZZH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7MX2Z1M9JCY74RV6ZZH",
+        "sourceKey": "mixed-01M9M3J7MX2Z1M9JCY74RV6ZZH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7N6QWZ2K0EY778N9RPB",
+        "sourceKey": "mixed-01M9M3J7N6QWZ2K0EY778N9RPB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7N6QWZ2K0EY778N9RPB",
+        "sourceKey": "mixed-01M9M3J7N6QWZ2K0EY778N9RPB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7NFSVMJT2APQHYMNR0V",
+        "sourceKey": "mixed-01M9M3J7NFSVMJT2APQHYMNR0V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7NFSVMJT2APQHYMNR0V",
+        "sourceKey": "mixed-01M9M3J7NFSVMJT2APQHYMNR0V-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

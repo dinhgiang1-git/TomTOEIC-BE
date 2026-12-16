@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-noun-clauses",
+  "lessonId": "01M9N7YGWHAA2NHX99CNMEDF7X",
+  "sourceSha256": "c02e61439b137da9b042eeee618b30e3d379d728ab34d2003f907261d196b07c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGWHAA2NHX99CNMEDF7Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGWHAA2NHX99CNMEDF7Y-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGWJVQJMYD7DNGX3X6VB",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "what repeat you",
+            "you repeat what",
+            "repeat what you",
+            "repeat you what"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «repeat» trước «what» trong cụm «repeat what you».",
+            "«you» ở cuối cụm «repeat what you», sau «what».",
+            "Trong câu này dùng «repeat what you». What mở đầu một mệnh đề nói về một điều hay một thứ mà không cần gọi tên nó ra, nghĩa là điều mà, những gì. Mệnh đề sau what luôn thiếu một phần (thiếu tân ngữ, chủ ngữ hoặc phần sau be), và what đứng vào đúng chỗ trống đó: I didn't hear what she said. Cả cụm what she said đóng vai một danh từ, ở đây là tân ngữ của hear.",
+            "«you» đứng sau «what» theo trật tự «repeat what you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGWHAA2NHX99CNMEDF7Y-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGWKC7NSFH24RG3EGJD9",
+          "blankStart": 20,
+          "blankEnd": 36,
+          "options": [
+            "receive what she",
+            "she receive what",
+            "receive she what",
+            "what receive she"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «receive what she». What mở đầu một mệnh đề nói về một điều hay một thứ mà không cần gọi tên nó ra, nghĩa là điều mà, những gì. Mệnh đề sau what luôn thiếu một phần (thiếu tân ngữ, chủ ngữ hoặc phần sau be), và what đứng vào đúng chỗ trống đó: I didn't hear what she said. Cả cụm what she said đóng vai một danh từ, ở đây là tân ngữ của hear.",
+            "«she» ở cuối cụm «receive what she», sau «what».",
+            "«she» đứng sau «what» theo trật tự «receive what she».",
+            "Đặt «receive» trước «what» trong cụm «receive what she»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGWHAA2NHX99CNMEDF7Y-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGWKC7NSFH24RG3EGJDA",
+          "tokens": [
+            "Nobody",
+            "what",
+            "knows",
+            "happened",
+            "to",
+            "the",
+            "missing",
+            "parcel."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "knows what happened",
+            "happened knows what",
+            "knows happened what"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «knows» trước «what» trong cụm «knows what happened». What mở đầu một mệnh đề nói về một điều hay một thứ mà không cần gọi tên nó ra, nghĩa là điều mà, những gì. Mệnh đề sau what luôn thiếu một phần (thiếu tân ngữ, chủ ngữ hoặc phần sau be), và what đứng vào đúng chỗ trống đó: I didn't hear what she said. Cả cụm what she said đóng vai một danh từ, ở đây là tân ngữ của hear."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + what + S + V (thiếu tân ngữ) · V + what + V (what làm chủ ngữ) · what + S + be",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGWJVQJMYD7DNGX3X6VB",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "What mở đầu một mệnh đề nói về một điều hay một thứ mà không cần gọi tên nó ra, nghĩa là điều mà, những gì. Mệnh đề sau what luôn thiếu một phần (thiếu tân ngữ, chủ ngữ hoặc phần sau be), và what đứng vào đúng chỗ trống đó: I didn't hear what she said. Cả cụm what she said đóng vai một danh từ, ở đây là tân ngữ của hear.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + what + S + V (thiếu tân ngữ) · V + what + V (what làm chủ ngữ) · what + S + be."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGWJVQJMYD7DNGX3X6VB": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGWKC7NSFH24RG3EGJD9": [
+            {
+              "start": 20,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGWKC7NSFH24RG3EGJDA": [
+            {
+              "start": 7,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGX0GTV9H2EVYQ0KA0ZW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGX0GTV9H2EVYQ0KA0ZW-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGX1FSGZFP3RK2F103SQ",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "said the client",
+            "the said client",
+            "client the said",
+            "the client said"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«said» ở cuối cụm «the client said», sau «client».",
+            "«said» đứng sau «client» theo trật tự «the client said».",
+            "Đặt «the» trước «client» trong cụm «the client said».",
+            "Trong câu này dùng «the client said». Cả một mệnh đề có thể đứng đầu câu làm chủ ngữ, giống như một danh từ. That nêu một sự việc (việc ...), What nói về một điều (điều mà ...), Whether nói về việc chưa biết có hay không (liệu ... có ... không): Whether the client signs depends on the price. Cả mệnh đề được tính là một việc, nên động từ chính chia như ngôi thứ ba số ít."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGX0GTV9H2EVYQ0KA0ZW-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGX1FSGZFP3RK2F103SR",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "fell sales last",
+            "sales fell last",
+            "sales last fell",
+            "last sales fell"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «sales» trước «fell» trong cụm «sales fell last».",
+            "Trong câu này dùng «sales fell last». Cả một mệnh đề có thể đứng đầu câu làm chủ ngữ, giống như một danh từ. That nêu một sự việc (việc ...), What nói về một điều (điều mà ...), Whether nói về việc chưa biết có hay không (liệu ... có ... không): Whether the client signs depends on the price. Cả mệnh đề được tính là một việc, nên động từ chính chia như ngôi thứ ba số ít.",
+            "«last» đứng sau «fell» theo trật tự «sales fell last».",
+            "«last» ở cuối cụm «sales fell last», sau «fell»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGX0GTV9H2EVYQ0KA0ZW-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGX2J2RW6FH3ATAJ7Q6Z",
+          "tokens": [
+            "Whether",
+            "get",
+            "we",
+            "the",
+            "contract",
+            "depends",
+            "on",
+            "next",
+            "week's",
+            "meeting."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the we get",
+            "we get the",
+            "we the get"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «we» trước «get» trong cụm «we get the». Cả một mệnh đề có thể đứng đầu câu làm chủ ngữ, giống như một danh từ. That nêu một sự việc (việc ...), What nói về một điều (điều mà ...), Whether nói về việc chưa biết có hay không (liệu ... có ... không): Whether the client signs depends on the price. Cả mệnh đề được tính là một việc, nên động từ chính chia như ngôi thứ ba số ít."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "That + S + V + V(số ít) · What + (S) + V + V(số ít) · Whether + S + V + V(số ít)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGX1FSGZFP3RK2F103SQ",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cả một mệnh đề có thể đứng đầu câu làm chủ ngữ, giống như một danh từ. That nêu một sự việc (việc ...), What nói về một điều (điều mà ...), Whether nói về việc chưa biết có hay không (liệu ... có ... không): Whether the client signs depends on the price. Cả mệnh đề được tính là một việc, nên động từ chính chia như ngôi thứ ba số ít.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc That + S + V + V(số ít) · What + (S) + V + V(số ít) · Whether + S + V + V(số ít)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGX1FSGZFP3RK2F103SQ": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGX1FSGZFP3RK2F103SR": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGX2J2RW6FH3ATAJ7Q6Z": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGXF7RYCZV38TYANVDPE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGXF7RYCZV38TYANVDPE-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YGXF7RYCZV38TYANVDPF",
+          "blankStart": 40,
+          "blankEnd": 53,
+          "options": [
+            "that the fact",
+            "fact the that",
+            "the fact that",
+            "the that fact"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«that» ở cuối cụm «the fact that», sau «fact».",
+            "Đặt «the» trước «fact» trong cụm «the fact that».",
+            "Trong câu này dùng «the fact that». The fact that nghĩa là việc ..., đặt trước một mệnh đề đủ ý để biến cả sự việc thành một danh từ. Nó cần nhất sau giới từ như despite, because of, about, vì mệnh đề that không được đứng ngay sau giới từ: We flew despite the fact that there was a storm. Ở đầu câu, The fact that nghe tự nhiên hơn That đứng một mình, và động từ chính chia số ít vì danh từ chính là fact.",
+            "«that» đứng sau «fact» theo trật tự «the fact that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGXF7RYCZV38TYANVDPE-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YGXGSV9Y1D64AEFCGMV5",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "the fact that",
+            "fact that the",
+            "that fact the",
+            "fact the that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «fact that the», sau «that».",
+            "Trong câu này dùng «fact that the». The fact that nghĩa là việc ..., đặt trước một mệnh đề đủ ý để biến cả sự việc thành một danh từ. Nó cần nhất sau giới từ như despite, because of, about, vì mệnh đề that không được đứng ngay sau giới từ: We flew despite the fact that there was a storm. Ở đầu câu, The fact that nghe tự nhiên hơn That đứng một mình, và động từ chính chia số ít vì danh từ chính là fact.",
+            "Đặt «fact» trước «that» trong cụm «fact that the».",
+            "«the» đứng sau «that» theo trật tự «fact that the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGXF7RYCZV38TYANVDPE-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YGXGSV9Y1D64AEFCGMV6",
+          "tokens": [
+            "I'm",
+            "worried",
+            "about",
+            "fact",
+            "the",
+            "that",
+            "the",
+            "shipment",
+            "hasn't",
+            "arrived."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the fact that",
+            "the that fact",
+            "that the fact"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «fact» trong cụm «the fact that». The fact that nghĩa là việc ..., đặt trước một mệnh đề đủ ý để biến cả sự việc thành một danh từ. Nó cần nhất sau giới từ như despite, because of, about, vì mệnh đề that không được đứng ngay sau giới từ: We flew despite the fact that there was a storm. Ở đầu câu, The fact that nghe tự nhiên hơn That đứng một mình, và động từ chính chia số ít vì danh từ chính là fact."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "prep + the fact that + S + V · The fact that + S + V + V(số ít)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGXF7RYCZV38TYANVDPF",
+        "anchorSpans": [
+          {
+            "start": 40,
+            "end": 53,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "The fact that nghĩa là việc ..., đặt trước một mệnh đề đủ ý để biến cả sự việc thành một danh từ. Nó cần nhất sau giới từ như despite, because of, about, vì mệnh đề that không được đứng ngay sau giới từ: We flew despite the fact that there was a storm. Ở đầu câu, The fact that nghe tự nhiên hơn That đứng một mình, và động từ chính chia số ít vì danh từ chính là fact.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc prep + the fact that + S + V · The fact that + S + V + V(số ít)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGXF7RYCZV38TYANVDPF": [
+            {
+              "start": 40,
+              "end": 53,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGXGSV9Y1D64AEFCGMV5": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGXGSV9Y1D64AEFCGMV6": [
+            {
+              "start": 18,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGXXQHGY3BJCPRGXBPW0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGXXQHGY3BJCPRGXBPW0-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGXY9DEHSYGB70W5P8AD",
+          "blankStart": 18,
+          "blankEnd": 29,
+          "options": [
+            "many on how",
+            "on how many",
+            "on many how",
+            "how on many"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«many» ở cuối cụm «on how many», sau «how».",
+            "Trong câu này dùng «on how many». Sau giới từ như about, on, in, with, at có thể đặt thẳng một mệnh đề mở đầu bằng what, how, whether hoặc where, who, when mà không cần the fact: We talked about what the client wanted. How much, how long nghĩa là bao nhiêu, bao lâu. Mệnh đề này theo trật tự câu khẳng định: chủ ngữ rồi đến động từ, không có do, does, did.",
+            "«many» đứng sau «how» theo trật tự «on how many».",
+            "Đặt «on» trước «how» trong cụm «on how many»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGXXQHGY3BJCPRGXBPW0-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGXY9DEHSYGB70W5P8AE",
+          "blankStart": 25,
+          "blankEnd": 41,
+          "options": [
+            "about whether we",
+            "about we whether",
+            "whether about we",
+            "we about whether"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «about whether we». Sau giới từ như about, on, in, with, at có thể đặt thẳng một mệnh đề mở đầu bằng what, how, whether hoặc where, who, when mà không cần the fact: We talked about what the client wanted. How much, how long nghĩa là bao nhiêu, bao lâu. Mệnh đề này theo trật tự câu khẳng định: chủ ngữ rồi đến động từ, không có do, does, did.",
+            "«we» đứng sau «whether» theo trật tự «about whether we».",
+            "Đặt «about» trước «whether» trong cụm «about whether we».",
+            "«we» ở cuối cụm «about whether we», sau «whether»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGXXQHGY3BJCPRGXBPW0-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGXZ9YRXMC7GKS9ASX5H",
+          "tokens": [
+            "I'm",
+            "interested",
+            "what",
+            "in",
+            "you",
+            "said",
+            "about",
+            "the",
+            "training",
+            "course."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "you in what",
+            "in what you",
+            "in you what"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «what» trong cụm «in what you». Sau giới từ như about, on, in, with, at có thể đặt thẳng một mệnh đề mở đầu bằng what, how, whether hoặc where, who, when mà không cần the fact: We talked about what the client wanted. How much, how long nghĩa là bao nhiêu, bao lâu. Mệnh đề này theo trật tự câu khẳng định: chủ ngữ rồi đến động từ, không có do, does, did."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "prep + what / how / whether / where / who + S + V · prep + what / who + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGXY9DEHSYGB70W5P8AD",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau giới từ như about, on, in, with, at có thể đặt thẳng một mệnh đề mở đầu bằng what, how, whether hoặc where, who, when mà không cần the fact: We talked about what the client wanted. How much, how long nghĩa là bao nhiêu, bao lâu. Mệnh đề này theo trật tự câu khẳng định: chủ ngữ rồi đến động từ, không có do, does, did.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc prep + what / how / whether / where / who + S + V · prep + what / who + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGXY9DEHSYGB70W5P8AD": [
+            {
+              "start": 18,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGXY9DEHSYGB70W5P8AE": [
+            {
+              "start": 25,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGXZ9YRXMC7GKS9ASX5H": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGYBNDFTZTP423JCX1VN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGYBNDFTZTP423JCX1VN-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGYCD1NT8N04XQQDWZPB",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "or whether not",
+            "not whether or",
+            "whether or not",
+            "whether not or"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «whether» trước «or» trong cụm «whether or not».",
+            "«not» ở cuối cụm «whether or not», sau «or».",
+            "Trong câu này dùng «whether or not». Với nghĩa liệu ... có ... không, sau ask, know, wonder, check, not sure có thể dùng if hoặc whether. Nhưng có chỗ chỉ dùng whether: ngay trước to V (nghĩa là có nên ... hay không) và khi or not đứng liền sau: I can't decide whether to accept the offer. Nếu or not nằm ở cuối mệnh đề thì if hay whether đều được.",
+            "«not» đứng sau «or» theo trật tự «whether or not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGYBNDFTZTP423JCX1VN-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YGYEJF7J4RF2RAK3V1MS",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "not whether or",
+            "or whether not",
+            "whether or not",
+            "whether not or"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«not» ở cuối cụm «whether or not», sau «or».",
+            "Đặt «whether» trước «or» trong cụm «whether or not».",
+            "Trong câu này dùng «whether or not». Với nghĩa liệu ... có ... không, sau ask, know, wonder, check, not sure có thể dùng if hoặc whether. Nhưng có chỗ chỉ dùng whether: ngay trước to V (nghĩa là có nên ... hay không) và khi or not đứng liền sau: I can't decide whether to accept the offer. Nếu or not nằm ở cuối mệnh đề thì if hay whether đều được.",
+            "«not» đứng sau «or» theo trật tự «whether or not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGYBNDFTZTP423JCX1VN-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YGYG83SDCNQW5WEG5KMB",
+          "tokens": [
+            "They're",
+            "still",
+            "discussing",
+            "or",
+            "whether",
+            "not",
+            "to",
+            "hire",
+            "a",
+            "new",
+            "designer."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "not whether or",
+            "whether not or",
+            "whether or not"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «whether» trước «or» trong cụm «whether or not». Với nghĩa liệu ... có ... không, sau ask, know, wonder, check, not sure có thể dùng if hoặc whether. Nhưng có chỗ chỉ dùng whether: ngay trước to V (nghĩa là có nên ... hay không) và khi or not đứng liền sau: I can't decide whether to accept the offer. Nếu or not nằm ở cuối mệnh đề thì if hay whether đều được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "whether + to V · whether or not + (to V / S + V) · if / whether + S + V + (or not)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGYBNDFTZTP423JCX1VP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với nghĩa liệu ... có ... không, sau ask, know, wonder, check, not sure có thể dùng if hoặc whether. Nhưng có chỗ chỉ dùng whether: ngay trước to V (nghĩa là có nên ... hay không) và khi or not đứng liền sau: I can't decide whether to accept the offer. Nếu or not nằm ở cuối mệnh đề thì if hay whether đều được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc whether + to V · whether or not + (to V / S + V) · if / whether + S + V + (or not)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGYCD1NT8N04XQQDWZPB": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGYEJF7J4RF2RAK3V1MS": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGWHAA2NHX99CNMEDF7Y",
+        "sourceKey": "mixed-01M9N7YGWHAA2NHX99CNMEDF7Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGWHAA2NHX99CNMEDF7Y",
+        "sourceKey": "mixed-01M9N7YGWHAA2NHX99CNMEDF7Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGX0GTV9H2EVYQ0KA0ZW",
+        "sourceKey": "mixed-01M9N7YGX0GTV9H2EVYQ0KA0ZW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGX0GTV9H2EVYQ0KA0ZW",
+        "sourceKey": "mixed-01M9N7YGX0GTV9H2EVYQ0KA0ZW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGXF7RYCZV38TYANVDPE",
+        "sourceKey": "mixed-01M9N7YGXF7RYCZV38TYANVDPE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGXF7RYCZV38TYANVDPE",
+        "sourceKey": "mixed-01M9N7YGXF7RYCZV38TYANVDPE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGXXQHGY3BJCPRGXBPW0",
+        "sourceKey": "mixed-01M9N7YGXXQHGY3BJCPRGXBPW0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGXXQHGY3BJCPRGXBPW0",
+        "sourceKey": "mixed-01M9N7YGXXQHGY3BJCPRGXBPW0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGYBNDFTZTP423JCX1VN",
+        "sourceKey": "mixed-01M9N7YGYBNDFTZTP423JCX1VN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGYBNDFTZTP423JCX1VN",
+        "sourceKey": "mixed-01M9N7YGYBNDFTZTP423JCX1VN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

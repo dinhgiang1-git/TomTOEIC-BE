@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-may-might",
+  "lessonId": "01M9EYZ1VGPMEG4J5X5XV1NKAN",
+  "sourceSha256": "830526dc9379508367aae707a662f622c70e724717f08a9bc884d2e500b837bc",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1VHQN661WP7EB8TJGKC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1VHQN661WP7EB8TJGKC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1VJAB8TCT8JYD5JS3AJ",
+          "blankStart": 18,
+          "blankEnd": 30,
+          "options": [
+            "be She might",
+            "might She be",
+            "She might be",
+            "She be might"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» ở cuối cụm «She might be», sau «might».",
+            "Đặt «She» trước «might» trong cụm «She might be».",
+            "Trong câu này dùng «She might be». May và might dùng khi bạn đoán một việc mà chưa chắc: việc đó có thể xảy ra, cũng có thể không. Việc được đoán có thể thuộc tương lai (ngày mai, tối nay, tuần sau) hoặc là điều có thể đang đúng ngay lúc này (ai đó có thể đang ở đâu, đang bận, đang biết điều gì).",
+            "«be» đứng sau «might» theo trật tự «She might be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1VHQN661WP7EB8TJGKC-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1VMJCFZESZ505RNT9GQ",
+          "blankStart": 21,
+          "blankEnd": 33,
+          "options": [
+            "She be might",
+            "might She be",
+            "She might be",
+            "be She might"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» đứng sau «might» theo trật tự «She might be».",
+            "Đặt «She» trước «might» trong cụm «She might be».",
+            "Trong câu này dùng «She might be». May và might dùng khi bạn đoán một việc mà chưa chắc: việc đó có thể xảy ra, cũng có thể không. Việc được đoán có thể thuộc tương lai (ngày mai, tối nay, tuần sau) hoặc là điều có thể đang đúng ngay lúc này (ai đó có thể đang ở đâu, đang bận, đang biết điều gì).",
+            "«be» ở cuối cụm «She might be», sau «might»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1VHQN661WP7EB8TJGKC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1VNE4YGKJ696ZRVW1FR",
+          "tokens": [
+            "The",
+            "might",
+            "flight",
+            "be",
+            "late",
+            "because",
+            "of",
+            "the",
+            "fog."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "flight might be",
+            "be flight might",
+            "flight be might"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «flight» trước «might» trong cụm «flight might be». May và might dùng khi bạn đoán một việc mà chưa chắc: việc đó có thể xảy ra, cũng có thể không. Việc được đoán có thể thuộc tương lai (ngày mai, tối nay, tuần sau) hoặc là điều có thể đang đúng ngay lúc này (ai đó có thể đang ở đâu, đang bận, đang biết điều gì)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may / might + V · S + may / might + be + …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1VHQN661WP7EB8TJGKD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "May và might dùng khi bạn đoán một việc mà chưa chắc: việc đó có thể xảy ra, cũng có thể không. Việc được đoán có thể thuộc tương lai (ngày mai, tối nay, tuần sau) hoặc là điều có thể đang đúng ngay lúc này (ai đó có thể đang ở đâu, đang bận, đang biết điều gì).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may / might + V · S + may / might + be + …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1VJAB8TCT8JYD5JS3AJ": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1VMJCFZESZ505RNT9GQ": [
+            {
+              "start": 21,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1W15B70NT3SV4FNGHMC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1W15B70NT3SV4FNGHMC-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1WBRKBA0JS5A8DCCJQE",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "to may move",
+            "may to move",
+            "may move to",
+            "move may to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «may move to», sau «move».",
+            "«to» đứng sau «move» theo trật tự «may move to».",
+            "Trong câu này dùng «may move to». May và might là động từ khuyết thiếu như can, will: chúng giữ nguyên với mọi chủ ngữ và theo sau luôn là động từ nguyên thể. Với he, she, it cũng không thêm -s vào might hay vào động từ sau nó: She might go. Am, is, are trở về dạng gốc là be. Giữa might và động từ không có to.",
+            "Đặt «may» trước «move» trong cụm «may move to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1W15B70NT3SV4FNGHMC-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1WDDXMSR77GRNCBJ4JG",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "might to come",
+            "to might come",
+            "might come to",
+            "come might to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «come» theo trật tự «might come to».",
+            "«to» ở cuối cụm «might come to», sau «come».",
+            "Trong câu này dùng «might come to». May và might là động từ khuyết thiếu như can, will: chúng giữ nguyên với mọi chủ ngữ và theo sau luôn là động từ nguyên thể. Với he, she, it cũng không thêm -s vào might hay vào động từ sau nó: She might go. Am, is, are trở về dạng gốc là be. Giữa might và động từ không có to.",
+            "Đặt «might» trước «come» trong cụm «might come to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1W15B70NT3SV4FNGHMC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1WGN6218SRN6H21J7QC",
+          "tokens": [
+            "We",
+            "go",
+            "might",
+            "to",
+            "Hue",
+            "in",
+            "October."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "might go to",
+            "to might go",
+            "might to go"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «might» trước «go» trong cụm «might go to». May và might là động từ khuyết thiếu như can, will: chúng giữ nguyên với mọi chủ ngữ và theo sau luôn là động từ nguyên thể. Với he, she, it cũng không thêm -s vào might hay vào động từ sau nó: She might go. Am, is, are trở về dạng gốc là be. Giữa might và động từ không có to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may / might + V nguyên thể (không -s, không to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1W2V77X72MSJ35FNJ44",
+        "anchorSpans": [],
+        "bulletRules": [
+          "May và might là động từ khuyết thiếu như can, will: chúng giữ nguyên với mọi chủ ngữ và theo sau luôn là động từ nguyên thể. Với he, she, it cũng không thêm -s vào might hay vào động từ sau nó: She might go. Am, is, are trở về dạng gốc là be. Giữa might và động từ không có to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may / might + V nguyên thể (không -s, không to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ1WKAKTNRN13RSVF94JP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1WKAKTNRN13RSVF94JP-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1WKAKTNRN13RSVF94JQ",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "not might be",
+            "be might not",
+            "might not be",
+            "might be not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «might» trước «not» trong cụm «might not be».",
+            "«be» ở cuối cụm «might not be», sau «not».",
+            "Trong câu này dùng «might not be». Muốn nói một việc có thể không xảy ra hoặc có thể không đúng, đặt not ngay sau may hoặc might rồi đến động từ nguyên thể. May và might tự tạo câu phủ định như will, nên không mượn don't hay doesn't. Câu vẫn để ngỏ: việc đó có thể không xảy ra, nhưng cũng có thể vẫn xảy ra.",
+            "«be» đứng sau «not» theo trật tự «might not be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1WKAKTNRN13RSVF94JP-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1WMB9NVNKPACK51QRP6",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "bank not may",
+            "not bank may",
+            "may bank not",
+            "bank may not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«not» đứng sau «may» theo trật tự «bank may not».",
+            "«not» ở cuối cụm «bank may not», sau «may».",
+            "Đặt «bank» trước «may» trong cụm «bank may not».",
+            "Trong câu này dùng «bank may not». Muốn nói một việc có thể không xảy ra hoặc có thể không đúng, đặt not ngay sau may hoặc might rồi đến động từ nguyên thể. May và might tự tạo câu phủ định như will, nên không mượn don't hay doesn't. Câu vẫn để ngỏ: việc đó có thể không xảy ra, nhưng cũng có thể vẫn xảy ra."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1WKAKTNRN13RSVF94JP-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1WN7CQYEFMJQWZEYM1A",
+          "tokens": [
+            "Book",
+            "early.",
+            "might",
+            "There",
+            "not",
+            "be",
+            "any",
+            "seats",
+            "later."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "There might not",
+            "not There might",
+            "There not might"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «There» trước «might» trong cụm «There might not». Muốn nói một việc có thể không xảy ra hoặc có thể không đúng, đặt not ngay sau may hoặc might rồi đến động từ nguyên thể. May và might tự tạo câu phủ định như will, nên không mượn don't hay doesn't. Câu vẫn để ngỏ: việc đó có thể không xảy ra, nhưng cũng có thể vẫn xảy ra."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may not / might not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1WKAKTNRN13RSVF94JQ",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói một việc có thể không xảy ra hoặc có thể không đúng, đặt not ngay sau may hoặc might rồi đến động từ nguyên thể. May và might tự tạo câu phủ định như will, nên không mượn don't hay doesn't. Câu vẫn để ngỏ: việc đó có thể không xảy ra, nhưng cũng có thể vẫn xảy ra.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may not / might not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1WKAKTNRN13RSVF94JQ": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1WMB9NVNKPACK51QRP6": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1WN7CQYEFMJQWZEYM1A": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1X35CNQYMJ6S03808PZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1X35CNQYMJ6S03808PZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1X5XDHG64JKFY1J8Y7Y",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "shop will probably",
+            "probably shop will",
+            "will shop probably",
+            "shop probably will"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «shop will probably». Khi đoán về tương lai, bạn chọn từ theo mức chắc chắn của mình. Tin chắc việc đó xảy ra thì dùng will, tin chắc không xảy ra thì dùng won't. Khá chắc nhưng chưa hoàn toàn thì thêm probably (chắc là). Còn nếu chưa chắc, có thể có mà cũng có thể không, thì dùng may hoặc might (may not, might not).",
+            "«probably» ở cuối cụm «shop will probably», sau «will».",
+            "Đặt «shop» trước «will» trong cụm «shop will probably».",
+            "«probably» đứng sau «will» theo trật tự «shop will probably»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1X35CNQYMJ6S03808PZ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1XA0E542C2VYHASMNXH",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "will probably get",
+            "probably will get",
+            "will get probably",
+            "get will probably"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will probably get». Khi đoán về tương lai, bạn chọn từ theo mức chắc chắn của mình. Tin chắc việc đó xảy ra thì dùng will, tin chắc không xảy ra thì dùng won't. Khá chắc nhưng chưa hoàn toàn thì thêm probably (chắc là). Còn nếu chưa chắc, có thể có mà cũng có thể không, thì dùng may hoặc might (may not, might not).",
+            "Đặt «will» trước «probably» trong cụm «will probably get».",
+            "«get» đứng sau «probably» theo trật tự «will probably get».",
+            "«get» ở cuối cụm «will probably get», sau «probably»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1X35CNQYMJ6S03808PZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1X4K4VDQJET17FTMRGR",
+          "tokens": [
+            "The",
+            "new",
+            "will",
+            "office",
+            "open",
+            "next",
+            "month."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "office will open",
+            "office open will",
+            "open office will"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «office» trước «will» trong cụm «office will open». Khi đoán về tương lai, bạn chọn từ theo mức chắc chắn của mình. Tin chắc việc đó xảy ra thì dùng will, tin chắc không xảy ra thì dùng won't. Khá chắc nhưng chưa hoàn toàn thì thêm probably (chắc là). Còn nếu chưa chắc, có thể có mà cũng có thể không, thì dùng may hoặc might (may not, might not)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "will / won't · will probably / probably won't · may / might",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1X4K4VDQJET17FTMRGR",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đoán về tương lai, bạn chọn từ theo mức chắc chắn của mình. Tin chắc việc đó xảy ra thì dùng will, tin chắc không xảy ra thì dùng won't. Khá chắc nhưng chưa hoàn toàn thì thêm probably (chắc là). Còn nếu chưa chắc, có thể có mà cũng có thể không, thì dùng may hoặc might (may not, might not).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc will / won't · will probably / probably won't · may / might."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1X5XDHG64JKFY1J8Y7Y": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1X4K4VDQJET17FTMRGR": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1VHQN661WP7EB8TJGKC",
+        "sourceKey": "mixed-01M9EYZ1VHQN661WP7EB8TJGKC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1VHQN661WP7EB8TJGKC",
+        "sourceKey": "mixed-01M9EYZ1VHQN661WP7EB8TJGKC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1W15B70NT3SV4FNGHMC",
+        "sourceKey": "mixed-01M9EYZ1W15B70NT3SV4FNGHMC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1W15B70NT3SV4FNGHMC",
+        "sourceKey": "mixed-01M9EYZ1W15B70NT3SV4FNGHMC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1WKAKTNRN13RSVF94JP",
+        "sourceKey": "mixed-01M9EYZ1WKAKTNRN13RSVF94JP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1WKAKTNRN13RSVF94JP",
+        "sourceKey": "mixed-01M9EYZ1WKAKTNRN13RSVF94JP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1X35CNQYMJ6S03808PZ",
+        "sourceKey": "mixed-01M9EYZ1X35CNQYMJ6S03808PZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1X35CNQYMJ6S03808PZ",
+        "sourceKey": "mixed-01M9EYZ1X35CNQYMJ6S03808PZ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

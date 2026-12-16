@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-wh-questions",
+  "lessonId": "01M94NSKXYKBQMWMEF74EXPQC5",
+  "sourceSha256": "ce0a19e213a3f20687a6ab17f98355dbfe591fbb6c22e4098e2b3a5a53f61893",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKXYKBQMWMEF74EXPQC6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKXYKBQMWMEF74EXPQC6-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M94NSKY0G1PR6F9KZ90XM7J3",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "the is meeting",
+            "is meeting the",
+            "meeting is the",
+            "is the meeting"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «the» trong cụm «is the meeting».",
+            "«meeting» đứng sau «the» theo trật tự «is the meeting».",
+            "«meeting» ở cuối cụm «is the meeting», sau «the».",
+            "Trong câu này dùng «is the meeting». Từ để hỏi đứng đầu câu và cho biết bạn muốn hỏi loại thông tin nào. What hỏi vật hay việc, Where hỏi nơi chốn, When hỏi thời gian, Why hỏi lý do, Who hỏi người, How hỏi cách làm hoặc tình trạng. Trước khi đặt câu hỏi, hãy nghĩ xem mình muốn biết điều gì rồi chọn từ cho đúng."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKXYKBQMWMEF74EXPQC6-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M94NSKY1NQ0DQTA6WPKYSMAE",
+          "blankStart": 20,
+          "blankEnd": 39,
+          "options": [
+            "the Because traffic",
+            "Because traffic the",
+            "Because the traffic",
+            "traffic Because the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Because» trước «the» trong cụm «Because the traffic».",
+            "«traffic» đứng sau «the» theo trật tự «Because the traffic».",
+            "Trong câu này dùng «Because the traffic». Từ để hỏi đứng đầu câu và cho biết bạn muốn hỏi loại thông tin nào. What hỏi vật hay việc, Where hỏi nơi chốn, When hỏi thời gian, Why hỏi lý do, Who hỏi người, How hỏi cách làm hoặc tình trạng. Trước khi đặt câu hỏi, hãy nghĩ xem mình muốn biết điều gì rồi chọn từ cho đúng.",
+            "«traffic» ở cuối cụm «Because the traffic», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKXYKBQMWMEF74EXPQC6-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M94NSKY375KBMTXZ38AZ0HPJ",
+          "tokens": [
+            "What",
+            "in",
+            "is",
+            "the",
+            "box?",
+            "-",
+            "Some",
+            "new",
+            "printer",
+            "paper."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is the in",
+            "the is in",
+            "is in the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «in» trong cụm «is in the». Từ để hỏi đứng đầu câu và cho biết bạn muốn hỏi loại thông tin nào. What hỏi vật hay việc, Where hỏi nơi chốn, When hỏi thời gian, Why hỏi lý do, Who hỏi người, How hỏi cách làm hoặc tình trạng. Trước khi đặt câu hỏi, hãy nghĩ xem mình muốn biết điều gì rồi chọn từ cho đúng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "what · where · when · why · who · how",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKY0G1PR6F9KZ90XM7J3",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Từ để hỏi đứng đầu câu và cho biết bạn muốn hỏi loại thông tin nào. What hỏi vật hay việc, Where hỏi nơi chốn, When hỏi thời gian, Why hỏi lý do, Who hỏi người, How hỏi cách làm hoặc tình trạng. Trước khi đặt câu hỏi, hãy nghĩ xem mình muốn biết điều gì rồi chọn từ cho đúng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc what · where · when · why · who · how."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKY0G1PR6F9KZ90XM7J3": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKY1NQ0DQTA6WPKYSMAE": [
+            {
+              "start": 20,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKY375KBMTXZ38AZ0HPJ": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKYNMN8SY389QV64NCG5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKYNMN8SY389QV64NCG5-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKYNMN8SY389QV64NCG6",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "is nearest the",
+            "is the nearest",
+            "the is nearest",
+            "nearest is the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«nearest» đứng sau «the» theo trật tự «is the nearest».",
+            "Trong câu này dùng «is the nearest». Trong câu hỏi dùng be, be đứng ngay sau từ để hỏi rồi mới đến chủ ngữ: Where is she? Trật tự này giống câu hỏi Yes / No (Is she at home?), chỉ thêm từ để hỏi lên đầu. Be vẫn chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are.",
+            "Đặt «is» trước «the» trong cụm «is the nearest».",
+            "«nearest» ở cuối cụm «is the nearest», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKYNMN8SY389QV64NCG5-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKYQXJNQAAHTEN4JS7PV",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "is lift the",
+            "lift is the",
+            "is the lift",
+            "the is lift"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«lift» đứng sau «the» theo trật tự «is the lift».",
+            "«lift» ở cuối cụm «is the lift», sau «the».",
+            "Trong câu này dùng «is the lift». Trong câu hỏi dùng be, be đứng ngay sau từ để hỏi rồi mới đến chủ ngữ: Where is she? Trật tự này giống câu hỏi Yes / No (Is she at home?), chỉ thêm từ để hỏi lên đầu. Be vẫn chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are.",
+            "Đặt «is» trước «the» trong cụm «is the lift»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKYNMN8SY389QV64NCG5-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSKYTTZSKMFKWVW5EYF7B",
+          "tokens": [
+            "When",
+            "your",
+            "is",
+            "next",
+            "day",
+            "off?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "next is your",
+            "is next your",
+            "is your next"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «your» trong cụm «is your next». Trong câu hỏi dùng be, be đứng ngay sau từ để hỏi rồi mới đến chủ ngữ: Where is she? Trật tự này giống câu hỏi Yes / No (Is she at home?), chỉ thêm từ để hỏi lên đầu. Be vẫn chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "từ để hỏi + am / is / are + S + …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKYNMN8SY389QV64NCG6",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong câu hỏi dùng be, be đứng ngay sau từ để hỏi rồi mới đến chủ ngữ: Where is she? Trật tự này giống câu hỏi Yes / No (Is she at home?), chỉ thêm từ để hỏi lên đầu. Be vẫn chọn theo chủ ngữ: I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc từ để hỏi + am / is / are + S + …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKYNMN8SY389QV64NCG6": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKYQXJNQAAHTEN4JS7PV": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKZBK6WYM6GSFTB3Q36T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKZBK6WYM6GSFTB3Q36T-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKZCA1TZFGPHG23V1T3V",
+          "blankStart": 8,
+          "blankEnd": 17,
+          "options": [
+            "at you do",
+            "you at do",
+            "do you at",
+            "you do at"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«at» ở cuối cụm «you do at», sau «do».",
+            "«at» đứng sau «do» theo trật tự «you do at».",
+            "Đặt «you» trước «do» trong cụm «you do at».",
+            "Trong câu này dùng «you do at». Với động từ thường (work, live, like…) ở hiện tại đơn, đặt trợ động từ do hoặc does ngay sau từ để hỏi, rồi đến chủ ngữ và động từ nguyên thể. He, she, it và danh từ số ít dùng does; I, you, we, they và danh từ số nhiều dùng do. Thiếu do / does thì câu chỉ còn trật tự câu khẳng định nên không thành câu hỏi. Ngoại lệ: khi Who / What làm chủ ngữ thì không dùng do / does, ví dụ Who works here?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKZBK6WYM6GSFTB3Q36T-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKZCA1TZFGPHG23V1T3T",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "Sato does Mr",
+            "does Mr Sato",
+            "Mr does Sato",
+            "does Sato Mr"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Sato» ở cuối cụm «does Mr Sato», sau «Mr».",
+            "Trong câu này dùng «does Mr Sato». Với động từ thường (work, live, like…) ở hiện tại đơn, đặt trợ động từ do hoặc does ngay sau từ để hỏi, rồi đến chủ ngữ và động từ nguyên thể. He, she, it và danh từ số ít dùng does; I, you, we, they và danh từ số nhiều dùng do. Thiếu do / does thì câu chỉ còn trật tự câu khẳng định nên không thành câu hỏi. Ngoại lệ: khi Who / What làm chủ ngữ thì không dùng do / does, ví dụ Who works here?",
+            "Đặt «does» trước «Mr» trong cụm «does Mr Sato».",
+            "«Sato» đứng sau «Mr» theo trật tự «does Mr Sato»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKZBK6WYM6GSFTB3Q36T-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKZERHGV06E23Y7RVGZH",
+          "tokens": [
+            "How",
+            "you",
+            "do",
+            "get",
+            "to",
+            "work?",
+            "-",
+            "By",
+            "motorbike."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "do get you",
+            "do you get",
+            "get do you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «do» trước «you» trong cụm «do you get». Với động từ thường (work, live, like…) ở hiện tại đơn, đặt trợ động từ do hoặc does ngay sau từ để hỏi, rồi đến chủ ngữ và động từ nguyên thể. He, she, it và danh từ số ít dùng does; I, you, we, they và danh từ số nhiều dùng do. Thiếu do / does thì câu chỉ còn trật tự câu khẳng định nên không thành câu hỏi. Ngoại lệ: khi Who / What làm chủ ngữ thì không dùng do / does, ví dụ Who works here?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "từ để hỏi + do / does + S + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKZCA1TZFGPHG23V1T3T",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với động từ thường (work, live, like…) ở hiện tại đơn, đặt trợ động từ do hoặc does ngay sau từ để hỏi, rồi đến chủ ngữ và động từ nguyên thể. He, she, it và danh từ số ít dùng does; I, you, we, they và danh từ số nhiều dùng do. Thiếu do / does thì câu chỉ còn trật tự câu khẳng định nên không thành câu hỏi. Ngoại lệ: khi Who / What làm chủ ngữ thì không dùng do / does, ví dụ Who works here?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc từ để hỏi + do / does + S + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKZCA1TZFGPHG23V1T3V": [
+            {
+              "start": 8,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKZCA1TZFGPHG23V1T3T": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKZERHGV06E23Y7RVGZH": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKZZ2090X7DACGT0TJJZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKZZ2090X7DACGT0TJJZ-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM01Y4G3MKD7HX3N7YAP",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "does time the",
+            "the time does",
+            "time does the",
+            "time the does"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «time» trước «does» trong cụm «time does the».",
+            "«the» ở cuối cụm «time does the», sau «does».",
+            "Trong câu này dùng «time does the». What có thể đứng ngay trước một danh từ để hỏi cụ thể hơn: What time (mấy giờ), What colour (màu gì), What kind of + danh từ (loại gì), hoặc What + danh từ khác như What size, What day. Cả cụm What + danh từ đứng đầu câu như một từ để hỏi; phần sau vẫn là trật tự câu hỏi: be đứng trước chủ ngữ, hoặc thêm do / does với động từ thường.",
+            "«the» đứng sau «does» theo trật tự «time does the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKZZ2090X7DACGT0TJJZ-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM03M3CDSK0CATBYNYHZ",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "kind food of",
+            "of kind food",
+            "kind of food",
+            "food kind of"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«food» đứng sau «of» theo trật tự «kind of food».",
+            "Đặt «kind» trước «of» trong cụm «kind of food».",
+            "Trong câu này dùng «kind of food». What có thể đứng ngay trước một danh từ để hỏi cụ thể hơn: What time (mấy giờ), What colour (màu gì), What kind of + danh từ (loại gì), hoặc What + danh từ khác như What size, What day. Cả cụm What + danh từ đứng đầu câu như một từ để hỏi; phần sau vẫn là trật tự câu hỏi: be đứng trước chủ ngữ, hoặc thêm do / does với động từ thường.",
+            "«food» ở cuối cụm «kind of food», sau «of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKZZ2090X7DACGT0TJJZ-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSM05KDZGFK1Y6JGGT962",
+          "tokens": [
+            "What",
+            "do",
+            "time",
+            "you",
+            "finish",
+            "work?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "time you do",
+            "time do you",
+            "you time do"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «time» trước «do» trong cụm «time do you». What có thể đứng ngay trước một danh từ để hỏi cụ thể hơn: What time (mấy giờ), What colour (màu gì), What kind of + danh từ (loại gì), hoặc What + danh từ khác như What size, What day. Cả cụm What + danh từ đứng đầu câu như một từ để hỏi; phần sau vẫn là trật tự câu hỏi: be đứng trước chủ ngữ, hoặc thêm do / does với động từ thường."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What time / What colour / What kind of + N + be / do / does + S …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM01Y4G3MKD7HX3N7YAP",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "What có thể đứng ngay trước một danh từ để hỏi cụ thể hơn: What time (mấy giờ), What colour (màu gì), What kind of + danh từ (loại gì), hoặc What + danh từ khác như What size, What day. Cả cụm What + danh từ đứng đầu câu như một từ để hỏi; phần sau vẫn là trật tự câu hỏi: be đứng trước chủ ngữ, hoặc thêm do / does với động từ thường.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What time / What colour / What kind of + N + be / do / does + S …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM01Y4G3MKD7HX3N7YAP": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM03M3CDSK0CATBYNYHZ": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM0KJRX3ZPB2GFTPW0C7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM0KJRX3ZPB2GFTPW0C7-0",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSM0SD30ZD6E1GXXYYE74",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "weather in like",
+            "like weather in",
+            "weather like in",
+            "in weather like"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«in» đứng sau «like» theo trật tự «weather like in».",
+            "Đặt «weather» trước «like» trong cụm «weather like in».",
+            "Trong câu này dùng «weather like in». Hai câu hỏi trông giống nhau nhưng hỏi hai điều khác nhau. Trong What is she like?, động từ là is, còn like nghĩa là \"giống như\": câu hỏi về tính cách, đặc điểm của người, vật hay nơi chốn, và thường trả lời bằng tính từ (kind, quiet, big). Trong What does she like?, like là động từ \"thích\" nên cần do / does: câu hỏi về sở thích, trả lời bằng thứ người đó thích.",
+            "«in» ở cuối cụm «weather like in», sau «like»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM0KJRX3ZPB2GFTPW0C7-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSM0YZM8PW31ZJ0W99V24",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "food at like",
+            "food like at",
+            "like food at",
+            "at food like"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» đứng sau «like» theo trật tự «food like at».",
+            "Trong câu này dùng «food like at». Hai câu hỏi trông giống nhau nhưng hỏi hai điều khác nhau. Trong What is she like?, động từ là is, còn like nghĩa là \"giống như\": câu hỏi về tính cách, đặc điểm của người, vật hay nơi chốn, và thường trả lời bằng tính từ (kind, quiet, big). Trong What does she like?, like là động từ \"thích\" nên cần do / does: câu hỏi về sở thích, trả lời bằng thứ người đó thích.",
+            "Đặt «food» trước «like» trong cụm «food like at».",
+            "«at» ở cuối cụm «food like at», sau «like»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM0KJRX3ZPB2GFTPW0C7-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSM10D4A55J9YAVNFJ74T",
+          "tokens": [
+            "What's",
+            "like",
+            "London",
+            "in",
+            "winter?",
+            "-",
+            "It's",
+            "cold",
+            "and",
+            "grey."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "in London like",
+            "London in like",
+            "London like in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «London» trước «like» trong cụm «London like in». Hai câu hỏi trông giống nhau nhưng hỏi hai điều khác nhau. Trong What is she like?, động từ là is, còn like nghĩa là \"giống như\": câu hỏi về tính cách, đặc điểm của người, vật hay nơi chốn, và thường trả lời bằng tính từ (kind, quiet, big). Trong What does she like?, like là động từ \"thích\" nên cần do / does: câu hỏi về sở thích, trả lời bằng thứ người đó thích."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What + be + S + like? ↔ What + do / does + S + like?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM0N5DPBJ104WGSQC4EY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hai câu hỏi trông giống nhau nhưng hỏi hai điều khác nhau. Trong What is she like?, động từ là is, còn like nghĩa là \"giống như\": câu hỏi về tính cách, đặc điểm của người, vật hay nơi chốn, và thường trả lời bằng tính từ (kind, quiet, big). Trong What does she like?, like là động từ \"thích\" nên cần do / does: câu hỏi về sở thích, trả lời bằng thứ người đó thích.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What + be + S + like? ↔ What + do / does + S + like?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKXYKBQMWMEF74EXPQC6",
+        "sourceKey": "mixed-01M94NSKXYKBQMWMEF74EXPQC6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKXYKBQMWMEF74EXPQC6",
+        "sourceKey": "mixed-01M94NSKXYKBQMWMEF74EXPQC6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKYNMN8SY389QV64NCG5",
+        "sourceKey": "mixed-01M94NSKYNMN8SY389QV64NCG5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKYNMN8SY389QV64NCG5",
+        "sourceKey": "mixed-01M94NSKYNMN8SY389QV64NCG5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKZBK6WYM6GSFTB3Q36T",
+        "sourceKey": "mixed-01M94NSKZBK6WYM6GSFTB3Q36T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKZBK6WYM6GSFTB3Q36T",
+        "sourceKey": "mixed-01M94NSKZBK6WYM6GSFTB3Q36T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKZZ2090X7DACGT0TJJZ",
+        "sourceKey": "mixed-01M94NSKZZ2090X7DACGT0TJJZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKZZ2090X7DACGT0TJJZ",
+        "sourceKey": "mixed-01M94NSKZZ2090X7DACGT0TJJZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM0KJRX3ZPB2GFTPW0C7",
+        "sourceKey": "mixed-01M94NSM0KJRX3ZPB2GFTPW0C7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM0KJRX3ZPB2GFTPW0C7",
+        "sourceKey": "mixed-01M94NSM0KJRX3ZPB2GFTPW0C7-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

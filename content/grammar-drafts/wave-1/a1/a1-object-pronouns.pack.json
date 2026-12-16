@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-object-pronouns",
+  "lessonId": "01M94NSKVW551QGZ54SMHYN5AY",
+  "sourceSha256": "7caec7a1a5a94cd1fecdcee081558ddbe2a80789d59679422c02f9a16d864fcf",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKVYVEJ152VDPF25G3G9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKVYVEJ152VDPF25G3G9-0",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M94NSKWFNJHHQ141JSTH9E0X",
+          "blankStart": 28,
+          "blankEnd": 40,
+          "options": [
+            "We visit her",
+            "We her visit",
+            "visit We her",
+            "her We visit"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «We visit her». Mỗi đại từ chủ ngữ có một dạng tân ngữ, dùng khi người hay vật đó chịu tác động của hành động: I - me, you - you, he - him, she - her, it - it, we - us, they - them. You và it giữ nguyên; năm từ còn lại đổi dạng nên cần học theo cặp.",
+            "«her» đứng sau «visit» theo trật tự «We visit her».",
+            "Đặt «We» trước «visit» trong cụm «We visit her».",
+            "«her» ở cuối cụm «We visit her», sau «visit»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKVYVEJ152VDPF25G3G9-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKVZ61DKPGSS26NNK2T7",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "emails me every",
+            "emails every me",
+            "every emails me",
+            "me emails every"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «emails me every». Mỗi đại từ chủ ngữ có một dạng tân ngữ, dùng khi người hay vật đó chịu tác động của hành động: I - me, you - you, he - him, she - her, it - it, we - us, they - them. You và it giữ nguyên; năm từ còn lại đổi dạng nên cần học theo cặp.",
+            "«every» đứng sau «me» theo trật tự «emails me every».",
+            "«every» ở cuối cụm «emails me every», sau «me».",
+            "Đặt «emails» trước «me» trong cụm «emails me every»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKVYVEJ152VDPF25G3G9-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKW0JYJVS1KWBEHPSD07",
+          "tokens": [
+            "This",
+            "is",
+            "Ms",
+            "Hoa.",
+            "you",
+            "Do",
+            "know",
+            "her?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "know Do you",
+            "Do you know",
+            "Do know you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Do» trước «you» trong cụm «Do you know». Mỗi đại từ chủ ngữ có một dạng tân ngữ, dùng khi người hay vật đó chịu tác động của hành động: I - me, you - you, he - him, she - her, it - it, we - us, they - them. You và it giữ nguyên; năm từ còn lại đổi dạng nên cần học theo cặp."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I → me · he → him · she → her · we → us · they → them · you, it",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKVZ61DKPGSS26NNK2T7",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mỗi đại từ chủ ngữ có một dạng tân ngữ, dùng khi người hay vật đó chịu tác động của hành động: I - me, you - you, he - him, she - her, it - it, we - us, they - them. You và it giữ nguyên; năm từ còn lại đổi dạng nên cần học theo cặp.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I → me · he → him · she → her · we → us · they → them · you, it."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKVZ61DKPGSS26NNK2T7": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKW0JYJVS1KWBEHPSD07": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKWKT2WAKST64GY50SJS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKWKT2WAKST64GY50SJS-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKWN1TAAV2GSVHKNJPF6",
+          "blankStart": 15,
+          "blankEnd": 26,
+          "options": [
+            "us to every",
+            "to every us",
+            "every to us",
+            "to us every"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «to» trước «us» trong cụm «to us every».",
+            "«every» đứng sau «us» theo trật tự «to us every».",
+            "«every» ở cuối cụm «to us every», sau «us».",
+            "Trong câu này dùng «to us every». Đại từ tân ngữ đứng ở ba vị trí: ngay sau động từ (helps us), sau giới từ như with, for, to, about (with me, for her), và sau It's trong câu ngắn để cho biết mình là ai (It's me). Các động từ như like, love, need cần có tân ngữ, nên khi vật đã được nhắc đến thì thay bằng đại từ chứ không bỏ trống."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKWKT2WAKST64GY50SJS-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M94NSKX0J95ME36880YVNR9K",
+          "blankStart": 22,
+          "blankEnd": 33,
+          "options": [
+            "it need for",
+            "for need it",
+            "need for it",
+            "need it for"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «need» trước «it» trong cụm «need it for».",
+            "«for» ở cuối cụm «need it for», sau «it».",
+            "«for» đứng sau «it» theo trật tự «need it for».",
+            "Trong câu này dùng «need it for». Đại từ tân ngữ đứng ở ba vị trí: ngay sau động từ (helps us), sau giới từ như with, for, to, about (with me, for her), và sau It's trong câu ngắn để cho biết mình là ai (It's me). Các động từ như like, love, need cần có tân ngữ, nên khi vật đã được nhắc đến thì thay bằng đại từ chứ không bỏ trống."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKWKT2WAKST64GY50SJS-2",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M94NSKWZTP69QJ6G0KANQCTR",
+          "tokens": [
+            "Can",
+            "you",
+            "send",
+            "the",
+            "to",
+            "report",
+            "me",
+            "today?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "me report to",
+            "report to me",
+            "report me to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «report» trước «to» trong cụm «report to me». Đại từ tân ngữ đứng ở ba vị trí: ngay sau động từ (helps us), sau giới từ như with, for, to, about (with me, for her), và sau It's trong câu ngắn để cho biết mình là ai (It's me). Các động từ như like, love, need cần có tân ngữ, nên khi vật đã được nhắc đến thì thay bằng đại từ chứ không bỏ trống."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + me / him / us · giới từ + me / her / them · It's me",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKWN1TAAV2GSVHKNJPF6",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đại từ tân ngữ đứng ở ba vị trí: ngay sau động từ (helps us), sau giới từ như with, for, to, about (with me, for her), và sau It's trong câu ngắn để cho biết mình là ai (It's me). Các động từ như like, love, need cần có tân ngữ, nên khi vật đã được nhắc đến thì thay bằng đại từ chứ không bỏ trống.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + me / him / us · giới từ + me / her / them · It's me."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKWN1TAAV2GSVHKNJPF6": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKX9VBCC3D9YYC6S33H5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKX9VBCC3D9YYC6S33H5-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKXED7T3VGVB4X00GHXD",
+          "blankStart": 33,
+          "blankEnd": 45,
+          "options": [
+            "take they us",
+            "they us take",
+            "us they take",
+            "they take us"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «they» trước «take» trong cụm «they take us».",
+            "«us» đứng sau «take» theo trật tự «they take us».",
+            "«us» ở cuối cụm «they take us», sau «take».",
+            "Trong câu này dùng «they take us». Cùng một người nhưng đại từ đổi dạng theo vai trò trong câu. Người thực hiện hành động là chủ ngữ, đứng trước động từ: I, he, she, we, they. Người chịu tác động là tân ngữ, đứng sau động từ hoặc sau giới từ: me, him, her, us, them. Ví dụ: She helps him, và He helps her."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKX9VBCC3D9YYC6S33H5-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKXBS8Y5W9DRSND9SF4A",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "every call him",
+            "him call every",
+            "call every him",
+            "call him every"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«every» ở cuối cụm «call him every», sau «him».",
+            "Đặt «call» trước «him» trong cụm «call him every».",
+            "«every» đứng sau «him» theo trật tự «call him every».",
+            "Trong câu này dùng «call him every». Cùng một người nhưng đại từ đổi dạng theo vai trò trong câu. Người thực hiện hành động là chủ ngữ, đứng trước động từ: I, he, she, we, they. Người chịu tác động là tân ngữ, đứng sau động từ hoặc sau giới từ: me, him, her, us, them. Ví dụ: She helps him, và He helps her."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKX9VBCC3D9YYC6S33H5-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKXBS8Y5W9DRSND9SF4B",
+          "tokens": [
+            "He",
+            "me",
+            "calls",
+            "every",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "every calls me",
+            "calls me every",
+            "calls every me"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «calls» trước «me» trong cụm «calls me every». Cùng một người nhưng đại từ đổi dạng theo vai trò trong câu. Người thực hiện hành động là chủ ngữ, đứng trước động từ: I, he, she, we, they. Người chịu tác động là tân ngữ, đứng sau động từ hoặc sau giới từ: me, him, her, us, them. Ví dụ: She helps him, và He helps her."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / he / she / we / they + V · V / giới từ + me / him / her / us / them",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKXBS8Y5W9DRSND9SF4A",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cùng một người nhưng đại từ đổi dạng theo vai trò trong câu. Người thực hiện hành động là chủ ngữ, đứng trước động từ: I, he, she, we, they. Người chịu tác động là tân ngữ, đứng sau động từ hoặc sau giới từ: me, him, her, us, them. Ví dụ: She helps him, và He helps her.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / he / she / we / they + V · V / giới từ + me / him / her / us / them."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKXED7T3VGVB4X00GHXD": [
+            {
+              "start": 33,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKXBS8Y5W9DRSND9SF4A": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKXBS8Y5W9DRSND9SF4B": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKVYVEJ152VDPF25G3G9",
+        "sourceKey": "mixed-01M94NSKVYVEJ152VDPF25G3G9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKVYVEJ152VDPF25G3G9",
+        "sourceKey": "mixed-01M94NSKVYVEJ152VDPF25G3G9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKWKT2WAKST64GY50SJS",
+        "sourceKey": "mixed-01M94NSKWKT2WAKST64GY50SJS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKWKT2WAKST64GY50SJS",
+        "sourceKey": "mixed-01M94NSKWKT2WAKST64GY50SJS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKX9VBCC3D9YYC6S33H5",
+        "sourceKey": "mixed-01M94NSKX9VBCC3D9YYC6S33H5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKX9VBCC3D9YYC6S33H5",
+        "sourceKey": "mixed-01M94NSKX9VBCC3D9YYC6S33H5-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-prepositions-time",
+  "lessonId": "01M94NSKFM5EW84SKZGWE7KVDA",
+  "sourceSha256": "ffbe6db21ecfeeb23fbfc97e003b318e2770f691134cb68dc3f690606352a817",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKFM5EW84SKZGWE7KVDB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKFM5EW84SKZGWE7KVDB-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKFNAJ7CV6KGKQ8ACX21",
+          "blankStart": 12,
+          "blankEnd": 21,
+          "options": [
+            "ten is at",
+            "at is ten",
+            "is ten at",
+            "is at ten"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«ten» ở cuối cụm «is at ten», sau «at».",
+            "Đặt «is» trước «at» trong cụm «is at ten».",
+            "«ten» đứng sau «at» theo trật tự «is at ten».",
+            "Trong câu này dùng «is at ten». Để nói một việc diễn ra lúc mấy giờ, dùng at: at nine o'clock. Để nói việc đó diễn ra vào thứ mấy hay ngày nào trong tháng, dùng on: on Monday, on the third of June. At đi với một thời điểm ngắn trên đồng hồ, còn on đi với cả một ngày."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKFM5EW84SKZGWE7KVDB-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKFPF0D9BFJA9V0EM7WC",
+          "blankStart": 11,
+          "blankEnd": 20,
+          "options": [
+            "is on the",
+            "the is on",
+            "is the on",
+            "on is the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is on the». Để nói một việc diễn ra lúc mấy giờ, dùng at: at nine o'clock. Để nói việc đó diễn ra vào thứ mấy hay ngày nào trong tháng, dùng on: on Monday, on the third of June. At đi với một thời điểm ngắn trên đồng hồ, còn on đi với cả một ngày.",
+            "«the» ở cuối cụm «is on the», sau «on».",
+            "«the» đứng sau «on» theo trật tự «is on the».",
+            "Đặt «is» trước «on» trong cụm «is on the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKFM5EW84SKZGWE7KVDB-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKFRDP5F4Q1QAXPDPNP2",
+          "tokens": [
+            "Lunch",
+            "at",
+            "is",
+            "half",
+            "past",
+            "twelve."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "half is at",
+            "is at half",
+            "is half at"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «at» trong cụm «is at half». Để nói một việc diễn ra lúc mấy giờ, dùng at: at nine o'clock. Để nói việc đó diễn ra vào thứ mấy hay ngày nào trong tháng, dùng on: on Monday, on the third of June. At đi với một thời điểm ngắn trên đồng hồ, còn on đi với cả một ngày."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "at + giờ · on + thứ / ngày",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKFNAJ7CV6KGKQ8ACX21",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói một việc diễn ra lúc mấy giờ, dùng at: at nine o'clock. Để nói việc đó diễn ra vào thứ mấy hay ngày nào trong tháng, dùng on: on Monday, on the third of June. At đi với một thời điểm ngắn trên đồng hồ, còn on đi với cả một ngày.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc at + giờ · on + thứ / ngày."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKFNAJ7CV6KGKQ8ACX21": [
+            {
+              "start": 12,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKFPF0D9BFJA9V0EM7WC": [
+            {
+              "start": 11,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKFRDP5F4Q1QAXPDPNP2": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKG19WZ31T9JYEG97KXH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKG19WZ31T9JYEG97KXH-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKG19WZ31T9JYEG97KXP",
+          "blankStart": 15,
+          "blankEnd": 26,
+          "options": [
+            "in full the",
+            "full in the",
+            "the full in",
+            "full the in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «full» trước «in» trong cụm «full in the».",
+            "Trong câu này dùng «full in the». Tháng, năm và mùa là những khoảng thời gian dài, gồm nhiều ngày, nên dùng in: in June, in 2025, in summer. Với mùa có thể nói in winter hoặc in the winter, hai cách cùng nghĩa và đều đúng.",
+            "«the» ở cuối cụm «full in the», sau «in».",
+            "«the» đứng sau «in» theo trật tự «full in the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKG19WZ31T9JYEG97KXH-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKG19WZ31T9JYEG97KXX",
+          "blankStart": 30,
+          "blankEnd": 41,
+          "options": [
+            "City in the",
+            "in City the",
+            "City the in",
+            "the City in"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «City in the». Tháng, năm và mùa là những khoảng thời gian dài, gồm nhiều ngày, nên dùng in: in June, in 2025, in summer. Với mùa có thể nói in winter hoặc in the winter, hai cách cùng nghĩa và đều đúng.",
+            "Đặt «City» trước «in» trong cụm «City in the».",
+            "«the» đứng sau «in» theo trật tự «City in the».",
+            "«the» ở cuối cụm «City in the», sau «in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKG19WZ31T9JYEG97KXH-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKG19WZ31T9JYEG97KXJ",
+          "tokens": [
+            "Our",
+            "company",
+            "is",
+            "trip",
+            "in",
+            "July."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "trip is in",
+            "trip in is",
+            "in trip is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «trip» trước «is» trong cụm «trip is in». Tháng, năm và mùa là những khoảng thời gian dài, gồm nhiều ngày, nên dùng in: in June, in 2025, in summer. Với mùa có thể nói in winter hoặc in the winter, hai cách cùng nghĩa và đều đúng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "in + tháng / năm / mùa",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKG19WZ31T9JYEG97KXJ",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tháng, năm và mùa là những khoảng thời gian dài, gồm nhiều ngày, nên dùng in: in June, in 2025, in summer. Với mùa có thể nói in winter hoặc in the winter, hai cách cùng nghĩa và đều đúng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc in + tháng / năm / mùa."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKG19WZ31T9JYEG97KXP": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKG19WZ31T9JYEG97KXJ": [
+            {
+              "start": 12,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKGGXNDDTQJJ0C1HZDP6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKGGXNDDTQJJ0C1HZDP6-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSKGH7VYVGMQC9APGH74M",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "the busy in",
+            "in busy the",
+            "busy the in",
+            "busy in the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «busy in the», sau «in».",
+            "Đặt «busy» trước «in» trong cụm «busy in the».",
+            "«the» đứng sau «in» theo trật tự «busy in the».",
+            "Trong câu này dùng «busy in the». Ba buổi trong ngày dùng in và có the: in the morning, in the afternoon, in the evening. Ban đêm thì nói at night, không có the. Cuối tuần là at the weekend. Đây là các cụm cố định, nên học thuộc cả cụm."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKGGXNDDTQJJ0C1HZDP6-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSKGH7VYVGMQC9APGH74N",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "quiet the in",
+            "quiet in the",
+            "the quiet in",
+            "in quiet the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «in» theo trật tự «quiet in the».",
+            "Trong câu này dùng «quiet in the». Ba buổi trong ngày dùng in và có the: in the morning, in the afternoon, in the evening. Ban đêm thì nói at night, không có the. Cuối tuần là at the weekend. Đây là các cụm cố định, nên học thuộc cả cụm.",
+            "«the» ở cuối cụm «quiet in the», sau «in».",
+            "Đặt «quiet» trước «in» trong cụm «quiet in the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKGGXNDDTQJJ0C1HZDP6-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSKGJ1VFK34WH8D237D89",
+          "tokens": [
+            "The",
+            "restaurant",
+            "is",
+            "in",
+            "open",
+            "the",
+            "evening."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the open in",
+            "open in the",
+            "open the in"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «open» trước «in» trong cụm «open in the». Ba buổi trong ngày dùng in và có the: in the morning, in the afternoon, in the evening. Ban đêm thì nói at night, không có the. Cuối tuần là at the weekend. Đây là các cụm cố định, nên học thuộc cả cụm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "in the morning / afternoon / evening · at night · at the weekend",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKGH7VYVGMQC9APGH74M",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ba buổi trong ngày dùng in và có the: in the morning, in the afternoon, in the evening. Ban đêm thì nói at night, không có the. Cuối tuần là at the weekend. Đây là các cụm cố định, nên học thuộc cả cụm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc in the morning / afternoon / evening · at night · at the weekend."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKGH7VYVGMQC9APGH74M": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKGH7VYVGMQC9APGH74N": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKGJ1VFK34WH8D237D89": [
+            {
+              "start": 18,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKGYR7NT6VMCG068QHM8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKGYR7NT6VMCG068QHM8-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKH6F81HMH773HR3EGP4",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "London in last",
+            "last in London",
+            "in last London",
+            "in London last"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «in» trước «London» trong cụm «in London last».",
+            "«last» ở cuối cụm «in London last», sau «London».",
+            "«last» đứng sau «London» theo trật tự «in London last».",
+            "Trong câu này dùng «in London last». Khi cụm chỉ thời gian bắt đầu bằng next, last, this hoặc every thì không đặt at, on, in ở trước: next week, last month, this Friday, every day. Những từ này đã đủ cho biết đó là lúc nào nên câu không cần giới từ nữa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKGYR7NT6VMCG068QHM8-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKHA2MBHB1RT6NYK0C4F",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "Hanoi in last",
+            "last in Hanoi",
+            "in last Hanoi",
+            "in Hanoi last"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «in» trước «Hanoi» trong cụm «in Hanoi last».",
+            "«last» ở cuối cụm «in Hanoi last», sau «Hanoi».",
+            "«last» đứng sau «Hanoi» theo trật tự «in Hanoi last».",
+            "Trong câu này dùng «in Hanoi last». Khi cụm chỉ thời gian bắt đầu bằng next, last, this hoặc every thì không đặt at, on, in ở trước: next week, last month, this Friday, every day. Những từ này đã đủ cho biết đó là lúc nào nên câu không cần giới từ nữa."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKGYR7NT6VMCG068QHM8-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKGZK8F78ZSBPHCXA19S",
+          "tokens": [
+            "The",
+            "is",
+            "meeting",
+            "next",
+            "Tuesday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "meeting is next",
+            "meeting next is",
+            "next meeting is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «meeting» trước «is» trong cụm «meeting is next». Khi cụm chỉ thời gian bắt đầu bằng next, last, this hoặc every thì không đặt at, on, in ở trước: next week, last month, this Friday, every day. Những từ này đã đủ cho biết đó là lúc nào nên câu không cần giới từ nữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "next / last / this / every + thời gian (không có at, on, in)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKGZK8F78ZSBPHCXA19S",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi cụm chỉ thời gian bắt đầu bằng next, last, this hoặc every thì không đặt at, on, in ở trước: next week, last month, this Friday, every day. Những từ này đã đủ cho biết đó là lúc nào nên câu không cần giới từ nữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc next / last / this / every + thời gian (không có at, on, in)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKGZK8F78ZSBPHCXA19S": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKFM5EW84SKZGWE7KVDB",
+        "sourceKey": "mixed-01M94NSKFM5EW84SKZGWE7KVDB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKFM5EW84SKZGWE7KVDB",
+        "sourceKey": "mixed-01M94NSKFM5EW84SKZGWE7KVDB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKG19WZ31T9JYEG97KXH",
+        "sourceKey": "mixed-01M94NSKG19WZ31T9JYEG97KXH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKG19WZ31T9JYEG97KXH",
+        "sourceKey": "mixed-01M94NSKG19WZ31T9JYEG97KXH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKGGXNDDTQJJ0C1HZDP6",
+        "sourceKey": "mixed-01M94NSKGGXNDDTQJJ0C1HZDP6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKGGXNDDTQJJ0C1HZDP6",
+        "sourceKey": "mixed-01M94NSKGGXNDDTQJJ0C1HZDP6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKGYR7NT6VMCG068QHM8",
+        "sourceKey": "mixed-01M94NSKGYR7NT6VMCG068QHM8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKGYR7NT6VMCG068QHM8",
+        "sourceKey": "mixed-01M94NSKGYR7NT6VMCG068QHM8-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

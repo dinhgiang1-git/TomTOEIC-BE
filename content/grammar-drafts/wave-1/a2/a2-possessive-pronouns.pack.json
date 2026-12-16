@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-possessive-pronouns",
+  "lessonId": "01M9EYYZZ4KQ5N76WYEWP526XX",
+  "sourceSha256": "502d2f65ec0a753a30574ba5b2778c71d77dcfc671a13afb70acceacb8b470e0",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYYZZ8RP8AY34PGKANJZHZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYYZZ8RP8AY34PGKANJZHZ-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYYZZXV6BCVE2QRMGNE6Q4",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "but is theirs",
+            "is but theirs",
+            "theirs but is",
+            "but theirs is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» đứng sau «theirs» theo trật tự «but theirs is».",
+            "«is» ở cuối cụm «but theirs is», sau «theirs».",
+            "Đặt «but» trước «theirs» trong cụm «but theirs is».",
+            "Trong câu này dùng «but theirs is». Đại từ sở hữu thay cho cả cụm tính từ sở hữu + danh từ để khỏi lặp lại danh từ: my coat → mine. Bốn từ chỉ thêm -s: yours, hers, ours, theirs; còn my thành mine, his giữ nguyên là his. Chọn theo người sở hữu, giống như chọn tính từ sở hữu; vật được sở hữu là một hay nhiều thì đại từ không đổi."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYYZZ8RP8AY34PGKANJZHZ-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ00BVDYGMZRW6QMG4XJ2",
+          "blankStart": 32,
+          "blankEnd": 45,
+          "options": [
+            "theirs and is",
+            "and is theirs",
+            "and theirs is",
+            "is and theirs"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «and» trước «theirs» trong cụm «and theirs is».",
+            "«is» đứng sau «theirs» theo trật tự «and theirs is».",
+            "Trong câu này dùng «and theirs is». Đại từ sở hữu thay cho cả cụm tính từ sở hữu + danh từ để khỏi lặp lại danh từ: my coat → mine. Bốn từ chỉ thêm -s: yours, hers, ours, theirs; còn my thành mine, his giữ nguyên là his. Chọn theo người sở hữu, giống như chọn tính từ sở hữu; vật được sở hữu là một hay nhiều thì đại từ không đổi.",
+            "«is» ở cuối cụm «and theirs is», sau «theirs»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYYZZ8RP8AY34PGKANJZHZ-2",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ00DA5PW26HJBAM0DEHE",
+          "tokens": [
+            "Is",
+            "this",
+            "hers",
+            "coat",
+            "or",
+            "yours?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "coat hers or",
+            "coat or hers",
+            "or coat hers"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «coat» trước «hers» trong cụm «coat hers or». Đại từ sở hữu thay cho cả cụm tính từ sở hữu + danh từ để khỏi lặp lại danh từ: my coat → mine. Bốn từ chỉ thêm -s: yours, hers, ours, theirs; còn my thành mine, his giữ nguyên là his. Chọn theo người sở hữu, giống như chọn tính từ sở hữu; vật được sở hữu là một hay nhiều thì đại từ không đổi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "my → mine · your → yours · his → his · her → hers · our → ours · their → theirs",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYYZZF5C9K1PEVB5S2ZSA2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đại từ sở hữu thay cho cả cụm tính từ sở hữu + danh từ để khỏi lặp lại danh từ: my coat → mine. Bốn từ chỉ thêm -s: yours, hers, ours, theirs; còn my thành mine, his giữ nguyên là his. Chọn theo người sở hữu, giống như chọn tính từ sở hữu; vật được sở hữu là một hay nhiều thì đại từ không đổi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc my → mine · your → yours · his → his · her → hers · our → ours · their → theirs."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYYZZXV6BCVE2QRMGNE6Q4": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ010VJAE07XA6P5ND2G1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ010VJAE07XA6P5ND2G1-0",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ01K08AEXSN96N9KHG91",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "this ticket your",
+            "ticket this your",
+            "this your ticket",
+            "your this ticket"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«ticket» đứng sau «your» theo trật tự «this your ticket».",
+            "«ticket» ở cuối cụm «this your ticket», sau «your».",
+            "Trong câu này dùng «this your ticket». Đại từ sở hữu đã bao gồm cả danh từ, nên sau nó không có danh từ nào nữa. Nhìn phía sau: có danh từ (kể cả khi có tính từ chen giữa) thì dùng tính từ sở hữu: my new bag; không có danh từ thì dùng đại từ sở hữu: The bag is mine. Sở hữu cách như Tom's cũng đứng một mình được: It's Tom's.",
+            "Đặt «this» trước «your» trong cụm «this your ticket»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ010VJAE07XA6P5ND2G1-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ01QDZPMYX27GCJSBCBH",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "isn't new my",
+            "my isn't new",
+            "new isn't my",
+            "isn't my new"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«new» đứng sau «my» theo trật tự «isn't my new».",
+            "Đặt «isn't» trước «my» trong cụm «isn't my new».",
+            "«new» ở cuối cụm «isn't my new», sau «my».",
+            "Trong câu này dùng «isn't my new». Đại từ sở hữu đã bao gồm cả danh từ, nên sau nó không có danh từ nào nữa. Nhìn phía sau: có danh từ (kể cả khi có tính từ chen giữa) thì dùng tính từ sở hữu: my new bag; không có danh từ thì dùng đại từ sở hữu: The bag is mine. Sở hữu cách như Tom's cũng đứng một mình được: It's Tom's."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ010VJAE07XA6P5ND2G1-2",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ0233K99SNEH8A4E1AW4",
+          "tokens": [
+            "That",
+            "her",
+            "is",
+            "new",
+            "office."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "new is her",
+            "is new her",
+            "is her new"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «her» trong cụm «is her new». Đại từ sở hữu đã bao gồm cả danh từ, nên sau nó không có danh từ nào nữa. Nhìn phía sau: có danh từ (kể cả khi có tính từ chen giữa) thì dùng tính từ sở hữu: my new bag; không có danh từ thì dùng đại từ sở hữu: The bag is mine. Sở hữu cách như Tom's cũng đứng một mình được: It's Tom's."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "my / your / her + N ↔ mine / yours / hers (không + N) · Tom's",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ012MXXF1CJRMM0NDM7S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đại từ sở hữu đã bao gồm cả danh từ, nên sau nó không có danh từ nào nữa. Nhìn phía sau: có danh từ (kể cả khi có tính từ chen giữa) thì dùng tính từ sở hữu: my new bag; không có danh từ thì dùng đại từ sở hữu: The bag is mine. Sở hữu cách như Tom's cũng đứng một mình được: It's Tom's.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc my / your / her + N ↔ mine / yours / hers (không + N) · Tom's."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ027ZS8EN02HBADP06A9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ027ZS8EN02HBADP06A9-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ02AFNR8S7P4A9NH15F4",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "works of ours",
+            "of ours works",
+            "ours of works",
+            "of works ours"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«works» ở cuối cụm «of ours works», sau «ours».",
+            "Trong câu này dùng «of ours works». A, an không đứng trước tính từ sở hữu, nên không nói a my friend. Để nói một người trong số các bạn của tôi, đặt a trước danh từ rồi thêm of + đại từ sở hữu: a friend of mine. Với tên riêng hay danh từ chỉ người thì dùng sở hữu cách: a friend of Tom's, a colleague of my sister's.",
+            "Đặt «of» trước «ours» trong cụm «of ours works».",
+            "«works» đứng sau «ours» theo trật tự «of ours works»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ027ZS8EN02HBADP06A9-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ02C52SDYZF0EQA6Z4G3",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "hers classmates of",
+            "classmates hers of",
+            "classmates of hers",
+            "of classmates hers"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«hers» ở cuối cụm «classmates of hers», sau «of».",
+            "«hers» đứng sau «of» theo trật tự «classmates of hers».",
+            "Trong câu này dùng «classmates of hers». A, an không đứng trước tính từ sở hữu, nên không nói a my friend. Để nói một người trong số các bạn của tôi, đặt a trước danh từ rồi thêm of + đại từ sở hữu: a friend of mine. Với tên riêng hay danh từ chỉ người thì dùng sở hữu cách: a friend of Tom's, a colleague of my sister's.",
+            "Đặt «classmates» trước «of» trong cụm «classmates of hers»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ027ZS8EN02HBADP06A9-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ02DWP0GYTJK9MQW9SE3",
+          "tokens": [
+            "An",
+            "old",
+            "of",
+            "friend",
+            "his",
+            "owns",
+            "a",
+            "restaurant",
+            "in",
+            "Hoi",
+            "An."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "friend his of",
+            "his friend of",
+            "friend of his"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «friend» trước «of» trong cụm «friend of his». A, an không đứng trước tính từ sở hữu, nên không nói a my friend. Để nói một người trong số các bạn của tôi, đặt a trước danh từ rồi thêm of + đại từ sở hữu: a friend of mine. Với tên riêng hay danh từ chỉ người thì dùng sở hữu cách: a friend of Tom's, a colleague of my sister's."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an + N + of + mine / yours / his / hers / ours / theirs / Tom's",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ028JNX1KKFE6ATTPXER",
+        "anchorSpans": [],
+        "bulletRules": [
+          "A, an không đứng trước tính từ sở hữu, nên không nói a my friend. Để nói một người trong số các bạn của tôi, đặt a trước danh từ rồi thêm of + đại từ sở hữu: a friend of mine. Với tên riêng hay danh từ chỉ người thì dùng sở hữu cách: a friend of Tom's, a colleague of my sister's.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an + N + of + mine / yours / his / hers / ours / theirs / Tom's."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ02AFNR8S7P4A9NH15F4": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ02C52SDYZF0EQA6Z4G3": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ02DWP0GYTJK9MQW9SE3": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYYZZ8RP8AY34PGKANJZHZ",
+        "sourceKey": "mixed-01M9EYYZZ8RP8AY34PGKANJZHZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYYZZ8RP8AY34PGKANJZHZ",
+        "sourceKey": "mixed-01M9EYYZZ8RP8AY34PGKANJZHZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ010VJAE07XA6P5ND2G1",
+        "sourceKey": "mixed-01M9EYZ010VJAE07XA6P5ND2G1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ010VJAE07XA6P5ND2G1",
+        "sourceKey": "mixed-01M9EYZ010VJAE07XA6P5ND2G1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ027ZS8EN02HBADP06A9",
+        "sourceKey": "mixed-01M9EYZ027ZS8EN02HBADP06A9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ027ZS8EN02HBADP06A9",
+        "sourceKey": "mixed-01M9EYZ027ZS8EN02HBADP06A9-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

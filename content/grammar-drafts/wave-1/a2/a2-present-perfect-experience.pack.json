@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-present-perfect-experience",
+  "lessonId": "01M9EYZ44QKZWDHABWPKN8GAHV",
+  "sourceSha256": "0af6845c34675746ad0731340ea713ac3a8f27ac49276689bc968dc1cc1dcd20",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ44QKZWDHABWPKN8GAHW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ44QKZWDHABWPKN8GAHW-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ44RC4HNDEJ2NK38BKX2",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "never has missed",
+            "has missed never",
+            "missed has never",
+            "has never missed"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «has» trước «never» trong cụm «has never missed».",
+            "«missed» đứng sau «never» theo trật tự «has never missed».",
+            "«missed» ở cuối cụm «has never missed», sau «never».",
+            "Trong câu này dùng «has never missed». Để nói chưa từng làm một việc, đặt never (chưa bao giờ) ngay sau have / has, trước quá khứ phân từ. Để nói đã từng làm, dùng câu khẳng định bình thường, không thêm ever. Before (trước đây) đứng cuối câu, chỉ một lúc nào đó trước bây giờ mà không nói rõ khi nào."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ44QKZWDHABWPKN8GAHW-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ44VW89JD4QPVVC268FM",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "has never driven",
+            "has driven never",
+            "driven has never",
+            "never has driven"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has never driven». Để nói chưa từng làm một việc, đặt never (chưa bao giờ) ngay sau have / has, trước quá khứ phân từ. Để nói đã từng làm, dùng câu khẳng định bình thường, không thêm ever. Before (trước đây) đứng cuối câu, chỉ một lúc nào đó trước bây giờ mà không nói rõ khi nào.",
+            "«driven» đứng sau «never» theo trật tự «has never driven».",
+            "«driven» ở cuối cụm «has never driven», sau «never».",
+            "Đặt «has» trước «never» trong cụm «has never driven»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ44QKZWDHABWPKN8GAHW-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ44X8FXCE7E3BFP217K1",
+          "tokens": [
+            "My",
+            "have",
+            "parents",
+            "never",
+            "travelled",
+            "abroad."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "parents have never",
+            "never parents have",
+            "parents never have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «parents» trước «have» trong cụm «parents have never». Để nói chưa từng làm một việc, đặt never (chưa bao giờ) ngay sau have / has, trước quá khứ phân từ. Để nói đã từng làm, dùng câu khẳng định bình thường, không thêm ever. Before (trước đây) đứng cuối câu, chỉ một lúc nào đó trước bây giờ mà không nói rõ khi nào."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + never + V3 · S + have / has + V3 + before",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ44RC4HNDEJ2NK38BKX1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói chưa từng làm một việc, đặt never (chưa bao giờ) ngay sau have / has, trước quá khứ phân từ. Để nói đã từng làm, dùng câu khẳng định bình thường, không thêm ever. Before (trước đây) đứng cuối câu, chỉ một lúc nào đó trước bây giờ mà không nói rõ khi nào.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + never + V3 · S + have / has + V3 + before."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ44RC4HNDEJ2NK38BKX2": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ44VW89JD4QPVVC268FM": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ45809P79RNK0W2H6D84",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ45809P79RNK0W2H6D84-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ45974VVZDKARW1PRH99",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "you worked ever",
+            "ever you worked",
+            "worked you ever",
+            "you ever worked"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«worked» đứng sau «ever» theo trật tự «you ever worked».",
+            "Đặt «you» trước «ever» trong cụm «you ever worked».",
+            "«worked» ở cuối cụm «you ever worked», sau «ever».",
+            "Trong câu này dùng «you ever worked». Để hỏi ai đó đã từng làm một việc trong đời hay chưa, dùng câu hỏi hiện tại hoàn thành và thêm ever (đã bao giờ) sau chủ ngữ, trước quá khứ phân từ. Câu không nêu thời điểm vì người hỏi chỉ muốn biết đã có trải nghiệm đó hay chưa, không hỏi về một lần cụ thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ45809P79RNK0W2H6D84-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ45AT4DPTD17SERMJWH8",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "she met ever",
+            "ever she met",
+            "she ever met",
+            "met she ever"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«met» đứng sau «ever» theo trật tự «she ever met».",
+            "Đặt «she» trước «ever» trong cụm «she ever met».",
+            "Trong câu này dùng «she ever met». Để hỏi ai đó đã từng làm một việc trong đời hay chưa, dùng câu hỏi hiện tại hoàn thành và thêm ever (đã bao giờ) sau chủ ngữ, trước quá khứ phân từ. Câu không nêu thời điểm vì người hỏi chỉ muốn biết đã có trải nghiệm đó hay chưa, không hỏi về một lần cụ thể.",
+            "«met» ở cuối cụm «she ever met», sau «ever»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ45809P79RNK0W2H6D84-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ45AT4DPTD17SERMJWH9",
+          "tokens": [
+            "Have",
+            "ever",
+            "you",
+            "tried",
+            "Korean",
+            "food?",
+            "-",
+            "Yes,",
+            "I",
+            "have."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "tried you ever",
+            "you ever tried",
+            "you tried ever"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «ever» trong cụm «you ever tried». Để hỏi ai đó đã từng làm một việc trong đời hay chưa, dùng câu hỏi hiện tại hoàn thành và thêm ever (đã bao giờ) sau chủ ngữ, trước quá khứ phân từ. Câu không nêu thời điểm vì người hỏi chỉ muốn biết đã có trải nghiệm đó hay chưa, không hỏi về một lần cụ thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Have / Has + S + ever + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ45974VVZDKARW1PRH99",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi ai đó đã từng làm một việc trong đời hay chưa, dùng câu hỏi hiện tại hoàn thành và thêm ever (đã bao giờ) sau chủ ngữ, trước quá khứ phân từ. Câu không nêu thời điểm vì người hỏi chỉ muốn biết đã có trải nghiệm đó hay chưa, không hỏi về một lần cụ thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Have / Has + S + ever + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ45974VVZDKARW1PRH99": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ45AT4DPTD17SERMJWH8": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ45AT4DPTD17SERMJWH9": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ45XSMV27R892A1X1YTW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ45XSMV27R892A1X1YTW-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ45ZHZSPWZNZNSJBAHEW",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "have gone to",
+            "gone have to",
+            "have to gone",
+            "to have gone"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «have gone to». Khi nói ai đó đã đi đến một nơi, thì hiện tại hoàn thành có hai cách với nghĩa khác nhau. Been to nghĩa là đã từng đến đó ít nhất một lần, dùng để kể trải nghiệm. Gone to nghĩa là đã đi đến đó và hiện vẫn ở đó hoặc đang trên đường, tức người đó không có mặt ở đây lúc này.",
+            "Đặt «have» trước «gone» trong cụm «have gone to».",
+            "«to» đứng sau «gone» theo trật tự «have gone to».",
+            "«to» ở cuối cụm «have gone to», sau «gone»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ45XSMV27R892A1X1YTW-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ466V6A8RKZ8JW2V4F1G",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "to has been",
+            "has to been",
+            "been has to",
+            "has been to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «has been to», sau «been».",
+            "«to» đứng sau «been» theo trật tự «has been to».",
+            "Đặt «has» trước «been» trong cụm «has been to».",
+            "Trong câu này dùng «has been to». Khi nói ai đó đã đi đến một nơi, thì hiện tại hoàn thành có hai cách với nghĩa khác nhau. Been to nghĩa là đã từng đến đó ít nhất một lần, dùng để kể trải nghiệm. Gone to nghĩa là đã đi đến đó và hiện vẫn ở đó hoặc đang trên đường, tức người đó không có mặt ở đây lúc này."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ45XSMV27R892A1X1YTW-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ466V6A8RKZ8JW2V4F1H",
+          "tokens": [
+            "The",
+            "kids",
+            "gone",
+            "have",
+            "to",
+            "school."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to have gone",
+            "have to gone",
+            "have gone to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «have» trước «gone» trong cụm «have gone to». Khi nói ai đó đã đi đến một nơi, thì hiện tại hoàn thành có hai cách với nghĩa khác nhau. Been to nghĩa là đã từng đến đó ít nhất một lần, dùng để kể trải nghiệm. Gone to nghĩa là đã đi đến đó và hiện vẫn ở đó hoặc đang trên đường, tức người đó không có mặt ở đây lúc này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have / has been to + nơi chốn ↔ have / has gone to + nơi chốn",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ45XSMV27R892A1X1YTX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói ai đó đã đi đến một nơi, thì hiện tại hoàn thành có hai cách với nghĩa khác nhau. Been to nghĩa là đã từng đến đó ít nhất một lần, dùng để kể trải nghiệm. Gone to nghĩa là đã đi đến đó và hiện vẫn ở đó hoặc đang trên đường, tức người đó không có mặt ở đây lúc này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have / has been to + nơi chốn ↔ have / has gone to + nơi chốn."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ45ZHZSPWZNZNSJBAHEW": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ46FJ4XZ8KBAV9ACYTVD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ46FJ4XZ8KBAV9ACYTVD-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ46GMZPMZ9055P0XYABJ",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "first the time",
+            "time the first",
+            "the time first",
+            "the first time"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «the» trước «first» trong cụm «the first time».",
+            "«time» ở cuối cụm «the first time», sau «first».",
+            "«time» đứng sau «first» theo trật tự «the first time».",
+            "Trong câu này dùng «the first time». Khi nói đây là lần thứ mấy một việc xảy ra (tính đến bây giờ, trong đời hoặc trong một khoảng thời gian), nói It's the first (second…) time rồi đến một mệnh đề ở thì hiện tại hoàn thành. Bạn đang đếm số lần việc đó đã xảy ra tính đến bây giờ, nên dùng hiện tại hoàn thành chứ không dùng hiện tại đơn hay tiếp diễn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ46FJ4XZ8KBAV9ACYTVD-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ46HT44YG2NX7BB7WSP6",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "the is first",
+            "is first the",
+            "is the first",
+            "first is the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «the» trong cụm «is the first».",
+            "«first» đứng sau «the» theo trật tự «is the first».",
+            "Trong câu này dùng «is the first». Khi nói đây là lần thứ mấy một việc xảy ra (tính đến bây giờ, trong đời hoặc trong một khoảng thời gian), nói It's the first (second…) time rồi đến một mệnh đề ở thì hiện tại hoàn thành. Bạn đang đếm số lần việc đó đã xảy ra tính đến bây giờ, nên dùng hiện tại hoàn thành chứ không dùng hiện tại đơn hay tiếp diễn.",
+            "«first» ở cuối cụm «is the first», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ46FJ4XZ8KBAV9ACYTVD-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ46HT44YG2NX7BB7WSP7",
+          "tokens": [
+            "It's",
+            "first",
+            "the",
+            "time",
+            "we've",
+            "worked",
+            "together."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the time first",
+            "the first time",
+            "time the first"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «first» trong cụm «the first time». Khi nói đây là lần thứ mấy một việc xảy ra (tính đến bây giờ, trong đời hoặc trong một khoảng thời gian), nói It's the first (second…) time rồi đến một mệnh đề ở thì hiện tại hoàn thành. Bạn đang đếm số lần việc đó đã xảy ra tính đến bây giờ, nên dùng hiện tại hoàn thành chứ không dùng hiện tại đơn hay tiếp diễn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's / This is the first (second…) time + S + have / has + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ46GMZPMZ9055P0XYABJ",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nói đây là lần thứ mấy một việc xảy ra (tính đến bây giờ, trong đời hoặc trong một khoảng thời gian), nói It's the first (second…) time rồi đến một mệnh đề ở thì hiện tại hoàn thành. Bạn đang đếm số lần việc đó đã xảy ra tính đến bây giờ, nên dùng hiện tại hoàn thành chứ không dùng hiện tại đơn hay tiếp diễn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's / This is the first (second…) time + S + have / has + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ46GMZPMZ9055P0XYABJ": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ46HT44YG2NX7BB7WSP6": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ46HT44YG2NX7BB7WSP7": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ46Z7EBSZDJGRZGC63MS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ46Z7EBSZDJGRZGC63MS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4701KKAF94JY7RMAE9G",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "best is the",
+            "is best the",
+            "is the best",
+            "the is best"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«best» ở cuối cụm «is the best», sau «the».",
+            "«best» đứng sau «the» theo trật tự «is the best».",
+            "Trong câu này dùng «is the best». So sánh nhất (the best, the worst, the biggest, the most interesting…) rất hay đi với ever và thì hiện tại hoàn thành. Sau so sánh nhất và danh từ, thêm một mệnh đề ngắn có ever: the best coffee I've ever had. Nhóm được so sánh là mọi thứ cùng loại bạn đã gặp trong đời tính đến bây giờ, nên dùng hiện tại hoàn thành.",
+            "Đặt «is» trước «the» trong cụm «is the best»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ46Z7EBSZDJGRZGC63MS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ471X0FMW70SKAFT83Q6",
+          "blankStart": 21,
+          "blankEnd": 38,
+          "options": [
+            "we've ever stayed",
+            "ever we've stayed",
+            "stayed we've ever",
+            "we've stayed ever"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «we've ever stayed». So sánh nhất (the best, the worst, the biggest, the most interesting…) rất hay đi với ever và thì hiện tại hoàn thành. Sau so sánh nhất và danh từ, thêm một mệnh đề ngắn có ever: the best coffee I've ever had. Nhóm được so sánh là mọi thứ cùng loại bạn đã gặp trong đời tính đến bây giờ, nên dùng hiện tại hoàn thành.",
+            "Đặt «we've» trước «ever» trong cụm «we've ever stayed».",
+            "«stayed» ở cuối cụm «we've ever stayed», sau «ever».",
+            "«stayed» đứng sau «ever» theo trật tự «we've ever stayed»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ46Z7EBSZDJGRZGC63MS-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ4744TA20XM2Q1F2WQ6F",
+          "tokens": [
+            "This",
+            "the",
+            "is",
+            "biggest",
+            "project",
+            "we've",
+            "ever",
+            "done."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "biggest is the",
+            "is biggest the",
+            "is the biggest"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «the» trong cụm «is the biggest». So sánh nhất (the best, the worst, the biggest, the most interesting…) rất hay đi với ever và thì hiện tại hoàn thành. Sau so sánh nhất và danh từ, thêm một mệnh đề ngắn có ever: the best coffee I've ever had. Nhóm được so sánh là mọi thứ cùng loại bạn đã gặp trong đời tính đến bây giờ, nên dùng hiện tại hoàn thành."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + so sánh nhất + N + S + have / has + ever + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4701KKAF94JY7RMAE9G",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "So sánh nhất (the best, the worst, the biggest, the most interesting…) rất hay đi với ever và thì hiện tại hoàn thành. Sau so sánh nhất và danh từ, thêm một mệnh đề ngắn có ever: the best coffee I've ever had. Nhóm được so sánh là mọi thứ cùng loại bạn đã gặp trong đời tính đến bây giờ, nên dùng hiện tại hoàn thành.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + so sánh nhất + N + S + have / has + ever + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4701KKAF94JY7RMAE9G": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ471X0FMW70SKAFT83Q6": [
+            {
+              "start": 21,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ44QKZWDHABWPKN8GAHW",
+        "sourceKey": "mixed-01M9EYZ44QKZWDHABWPKN8GAHW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ44QKZWDHABWPKN8GAHW",
+        "sourceKey": "mixed-01M9EYZ44QKZWDHABWPKN8GAHW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ45809P79RNK0W2H6D84",
+        "sourceKey": "mixed-01M9EYZ45809P79RNK0W2H6D84-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ45809P79RNK0W2H6D84",
+        "sourceKey": "mixed-01M9EYZ45809P79RNK0W2H6D84-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ45XSMV27R892A1X1YTW",
+        "sourceKey": "mixed-01M9EYZ45XSMV27R892A1X1YTW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ45XSMV27R892A1X1YTW",
+        "sourceKey": "mixed-01M9EYZ45XSMV27R892A1X1YTW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ46FJ4XZ8KBAV9ACYTVD",
+        "sourceKey": "mixed-01M9EYZ46FJ4XZ8KBAV9ACYTVD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ46FJ4XZ8KBAV9ACYTVD",
+        "sourceKey": "mixed-01M9EYZ46FJ4XZ8KBAV9ACYTVD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ46Z7EBSZDJGRZGC63MS",
+        "sourceKey": "mixed-01M9EYZ46Z7EBSZDJGRZGC63MS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ46Z7EBSZDJGRZGC63MS",
+        "sourceKey": "mixed-01M9EYZ46Z7EBSZDJGRZGC63MS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

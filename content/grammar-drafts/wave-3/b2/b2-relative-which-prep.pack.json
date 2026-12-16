@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-relative-which-prep",
+  "lessonId": "01M9N7YGYTZNPJPCZ1SG49K79M",
+  "sourceSha256": "13c80c3b76ec5ba00139e5ef622e5665739e1dc94db9bac5b332f770493f8c15",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGYTZNPJPCZ1SG49K79N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGYTZNPJPCZ1SG49K79N-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGYW7CR289VHE99F5V37",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "that job Lan",
+            "job that Lan",
+            "Lan job that",
+            "job Lan that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «job» trước «that» trong cụm «job that Lan».",
+            "Trong câu này dùng «job that Lan». Khi danh từ đứng sau một giới từ trong câu đơn (We stayed at the hotel), bạn có thể giữ giới từ ở đúng chỗ cũ, tức là cuối mệnh đề quan hệ, và không nhắc lại danh từ: That's the hotel we stayed at. Đây là cách tự nhiên nhất khi nói chuyện, nhắn tin hay viết email thông thường. Từ quan hệ có thể là which (vật), who (người), that, hoặc bỏ hẳn.",
+            "«Lan» ở cuối cụm «job that Lan», sau «that».",
+            "«Lan» đứng sau «that» theo trật tự «job that Lan»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGYTZNPJPCZ1SG49K79N-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGYXDDKB61G1SKAB9KJ2",
+          "blankStart": 16,
+          "blankEnd": 30,
+          "options": [
+            "person you who",
+            "you person who",
+            "person who you",
+            "who person you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«you» đứng sau «who» theo trật tự «person who you».",
+            "«you» ở cuối cụm «person who you», sau «who».",
+            "Trong câu này dùng «person who you». Khi danh từ đứng sau một giới từ trong câu đơn (We stayed at the hotel), bạn có thể giữ giới từ ở đúng chỗ cũ, tức là cuối mệnh đề quan hệ, và không nhắc lại danh từ: That's the hotel we stayed at. Đây là cách tự nhiên nhất khi nói chuyện, nhắn tin hay viết email thông thường. Từ quan hệ có thể là which (vật), who (người), that, hoặc bỏ hẳn.",
+            "Đặt «person» trước «who» trong cụm «person who you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGYTZNPJPCZ1SG49K79N-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGYYFXTVANE1ZP9V1CKX",
+          "tokens": [
+            "I",
+            "didn't",
+            "like",
+            "the",
+            "which",
+            "restaurant",
+            "we",
+            "went",
+            "to",
+            "last",
+            "night."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "restaurant which we",
+            "we restaurant which",
+            "restaurant we which"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «restaurant» trước «which» trong cụm «restaurant which we». Khi danh từ đứng sau một giới từ trong câu đơn (We stayed at the hotel), bạn có thể giữ giới từ ở đúng chỗ cũ, tức là cuối mệnh đề quan hệ, và không nhắc lại danh từ: That's the hotel we stayed at. Đây là cách tự nhiên nhất khi nói chuyện, nhắn tin hay viết email thông thường. Từ quan hệ có thể là which (vật), who (người), that, hoặc bỏ hẳn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + (which / who / that) + S + V + prep",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGYVAMABBYZV1KHX3HWP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi danh từ đứng sau một giới từ trong câu đơn (We stayed at the hotel), bạn có thể giữ giới từ ở đúng chỗ cũ, tức là cuối mệnh đề quan hệ, và không nhắc lại danh từ: That's the hotel we stayed at. Đây là cách tự nhiên nhất khi nói chuyện, nhắn tin hay viết email thông thường. Từ quan hệ có thể là which (vật), who (người), that, hoặc bỏ hẳn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + (which / who / that) + S + V + prep."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGYW7CR289VHE99F5V37": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGYXDDKB61G1SKAB9KJ2": [
+            {
+              "start": 16,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGYYFXTVANE1ZP9V1CKX": [
+            {
+              "start": 18,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGZ9J7MNJ2DWHD3CQXW9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGZ9J7MNJ2DWHD3CQXW9-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGZ9J7MNJ2DWHD3CQXWA",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "you for which",
+            "which for you",
+            "for you which",
+            "for which you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«you» ở cuối cụm «for which you», sau «which».",
+            "Đặt «for» trước «which» trong cụm «for which you».",
+            "«you» đứng sau «which» theo trật tự «for which you».",
+            "Trong câu này dùng «for which you». Trong văn viết trang trọng như thư công việc, báo cáo hay hợp đồng, người ta đưa giới từ lên đầu mệnh đề, đứng ngay trước which. Ví dụ: the hotel at which we stayed. Nghĩa không khác the hotel we stayed at, chỉ nghe lịch sự và chuẩn mực hơn. Cách lập: nói lại câu đơn (We stayed at the hotel), rồi đưa at lên đứng trước which."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGZ9J7MNJ2DWHD3CQXW9-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGZBJNQ3TWVXWAKXVF15",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "the into which",
+            "which into the",
+            "into which the",
+            "into the which"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «into which the», sau «which».",
+            "Đặt «into» trước «which» trong cụm «into which the».",
+            "Trong câu này dùng «into which the». Trong văn viết trang trọng như thư công việc, báo cáo hay hợp đồng, người ta đưa giới từ lên đầu mệnh đề, đứng ngay trước which. Ví dụ: the hotel at which we stayed. Nghĩa không khác the hotel we stayed at, chỉ nghe lịch sự và chuẩn mực hơn. Cách lập: nói lại câu đơn (We stayed at the hotel), rồi đưa at lên đứng trước which.",
+            "«the» đứng sau «which» theo trật tự «into which the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGZ9J7MNJ2DWHD3CQXW9-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGZBJNQ3TWVXWAKXVF16",
+          "tokens": [
+            "The",
+            "date",
+            "which",
+            "by",
+            "payment",
+            "must",
+            "be",
+            "made",
+            "is",
+            "shown",
+            "on",
+            "the",
+            "invoice."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "by which payment",
+            "by payment which",
+            "payment by which"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «by» trước «which» trong cụm «by which payment». Trong văn viết trang trọng như thư công việc, báo cáo hay hợp đồng, người ta đưa giới từ lên đầu mệnh đề, đứng ngay trước which. Ví dụ: the hotel at which we stayed. Nghĩa không khác the hotel we stayed at, chỉ nghe lịch sự và chuẩn mực hơn. Cách lập: nói lại câu đơn (We stayed at the hotel), rồi đưa at lên đứng trước which."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (vật) + prep + which + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGZ9J7MNJ2DWHD3CQXWA",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong văn viết trang trọng như thư công việc, báo cáo hay hợp đồng, người ta đưa giới từ lên đầu mệnh đề, đứng ngay trước which. Ví dụ: the hotel at which we stayed. Nghĩa không khác the hotel we stayed at, chỉ nghe lịch sự và chuẩn mực hơn. Cách lập: nói lại câu đơn (We stayed at the hotel), rồi đưa at lên đứng trước which.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (vật) + prep + which + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGZ9J7MNJ2DWHD3CQXWA": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGZBJNQ3TWVXWAKXVF15": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGZBJNQ3TWVXWAKXVF16": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGZR1YH6EEG0V0AE7KQW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGZR1YH6EEG0V0AE7KQW-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGZS95YDEE6SQ9GHQYVD",
+          "blankStart": 13,
+          "blankEnd": 22,
+          "options": [
+            "to whom I",
+            "whom to I",
+            "I to whom",
+            "to I whom"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «to whom I». Khi danh từ chỉ người và giới từ đứng đầu mệnh đề, từ đứng ngay sau giới từ phải là whom: the woman with whom I work. Whom là dạng tân ngữ của who, giống như bạn nói with him chứ không nói with he. Cách này trang trọng, hay gặp trong thư từ, báo cáo, thông báo.",
+            "Đặt «to» trước «whom» trong cụm «to whom I».",
+            "«I» ở cuối cụm «to whom I», sau «whom».",
+            "«I» đứng sau «whom» theo trật tự «to whom I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGZR1YH6EEG0V0AE7KQW-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGZS95YDEE6SQ9GHQYVE",
+          "blankStart": 24,
+          "blankEnd": 35,
+          "options": [
+            "I with whom",
+            "with whom I",
+            "with I whom",
+            "whom with I"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«I» ở cuối cụm «with whom I», sau «whom».",
+            "Trong câu này dùng «with whom I». Khi danh từ chỉ người và giới từ đứng đầu mệnh đề, từ đứng ngay sau giới từ phải là whom: the woman with whom I work. Whom là dạng tân ngữ của who, giống như bạn nói with him chứ không nói with he. Cách này trang trọng, hay gặp trong thư từ, báo cáo, thông báo.",
+            "«I» đứng sau «whom» theo trật tự «with whom I».",
+            "Đặt «with» trước «whom» trong cụm «with whom I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGZR1YH6EEG0V0AE7KQW-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YGZT3GVX8YADSD3R1H30",
+          "tokens": [
+            "The",
+            "candidates",
+            "whom",
+            "from",
+            "we",
+            "received",
+            "applications",
+            "will",
+            "be",
+            "contacted",
+            "next",
+            "week."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "from we whom",
+            "from whom we",
+            "we from whom"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «from» trước «whom» trong cụm «from whom we». Khi danh từ chỉ người và giới từ đứng đầu mệnh đề, từ đứng ngay sau giới từ phải là whom: the woman with whom I work. Whom là dạng tân ngữ của who, giống như bạn nói with him chứ không nói with he. Cách này trang trọng, hay gặp trong thư từ, báo cáo, thông báo."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (người) + prep + whom + S + V ↔ N + (who / that) + S + V + prep",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGZS95YDEE6SQ9GHQYVD",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi danh từ chỉ người và giới từ đứng đầu mệnh đề, từ đứng ngay sau giới từ phải là whom: the woman with whom I work. Whom là dạng tân ngữ của who, giống như bạn nói with him chứ không nói with he. Cách này trang trọng, hay gặp trong thư từ, báo cáo, thông báo.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (người) + prep + whom + S + V ↔ N + (who / that) + S + V + prep."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGZS95YDEE6SQ9GHQYVD": [
+            {
+              "start": 13,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGZS95YDEE6SQ9GHQYVE": [
+            {
+              "start": 24,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGZT3GVX8YADSD3R1H30": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH06QK03CWM34M5VYEPT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH06QK03CWM34M5VYEPT-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH08C3X2N3CEZ4A6TW0G",
+          "blankStart": 18,
+          "blankEnd": 30,
+          "options": [
+            "on the which",
+            "on which the",
+            "the on which",
+            "which on the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «which» theo trật tự «on which the».",
+            "Trong câu này dùng «on which the». Mệnh đề có dấu phẩy chỉ thêm thông tin cho một người hay vật đã rõ (đã học ở bài mệnh đề không xác định). Giới từ vẫn có hai chỗ: cuối mệnh đề với which hoặc who, hoặc đầu mệnh đề với which hoặc whom. Ví dụ: Our CEO, who I've worked with for years, is retiring. Kiểu trang trọng: Our CEO, with whom I have worked for years, is retiring.",
+            "«the» ở cuối cụm «on which the», sau «which».",
+            "Đặt «on» trước «which» trong cụm «on which the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH06QK03CWM34M5VYEPT-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH08C3X2N3CEZ4A6TW0H",
+          "blankStart": 17,
+          "blankEnd": 28,
+          "options": [
+            "whom to the",
+            "the to whom",
+            "to whom the",
+            "to the whom"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «to» trước «whom» trong cụm «to whom the».",
+            "«the» ở cuối cụm «to whom the», sau «whom».",
+            "Trong câu này dùng «to whom the». Mệnh đề có dấu phẩy chỉ thêm thông tin cho một người hay vật đã rõ (đã học ở bài mệnh đề không xác định). Giới từ vẫn có hai chỗ: cuối mệnh đề với which hoặc who, hoặc đầu mệnh đề với which hoặc whom. Ví dụ: Our CEO, who I've worked with for years, is retiring. Kiểu trang trọng: Our CEO, with whom I have worked for years, is retiring.",
+            "«the» đứng sau «whom» theo trật tự «to whom the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH06QK03CWM34M5VYEPT-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH0BX75RE3PQJG05NMGM",
+          "tokens": [
+            "Our",
+            "accountant,",
+            "whom",
+            "with",
+            "we",
+            "have",
+            "worked",
+            "since",
+            "2015,",
+            "has",
+            "opened",
+            "her",
+            "own",
+            "firm."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "with whom we",
+            "we with whom",
+            "with we whom"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «with» trước «whom» trong cụm «with whom we». Mệnh đề có dấu phẩy chỉ thêm thông tin cho một người hay vật đã rõ (đã học ở bài mệnh đề không xác định). Giới từ vẫn có hai chỗ: cuối mệnh đề với which hoặc who, hoặc đầu mệnh đề với which hoặc whom. Ví dụ: Our CEO, who I've worked with for years, is retiring. Kiểu trang trọng: Our CEO, with whom I have worked for years, is retiring."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N, which / who + S + V + prep, … · N, prep + which / whom + S + V, …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH07EHHBGYFN99MH17TS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mệnh đề có dấu phẩy chỉ thêm thông tin cho một người hay vật đã rõ (đã học ở bài mệnh đề không xác định). Giới từ vẫn có hai chỗ: cuối mệnh đề với which hoặc who, hoặc đầu mệnh đề với which hoặc whom. Ví dụ: Our CEO, who I've worked with for years, is retiring. Kiểu trang trọng: Our CEO, with whom I have worked for years, is retiring.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N, which / who + S + V + prep, … · N, prep + which / whom + S + V, …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH08C3X2N3CEZ4A6TW0G": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH08C3X2N3CEZ4A6TW0H": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH0M3YS1GGT89PP08YTR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH0M3YS1GGT89PP08YTR-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH0QC714JHMNQJNY9MDH",
+          "blankStart": 32,
+          "blankEnd": 46,
+          "options": [
+            "during I which",
+            "I during which",
+            "which during I",
+            "during which I"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«I» đứng sau «which» theo trật tự «during which I».",
+            "«I» ở cuối cụm «during which I», sau «which».",
+            "Đặt «during» trước «which» trong cụm «during which I».",
+            "Trong câu này dùng «during which I». Với nhiều cụm động từ như look after (chăm sóc), put up with (chịu đựng), look forward to (mong chờ), come up with (nghĩ ra), từ nhỏ gắn chặt với động từ thành một nghĩa riêng, nên bạn giữ nguyên cả cụm ở cuối mệnh đề: the noise I can't put up with. Ngược lại, during (trong suốt lúc) không bao giờ nằm cuối mà luôn đi trước which: the presentation, during which the projector broke down."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH0M3YS1GGT89PP08YTR-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH0QC714JHMNQJNY9MDJ",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "during I which",
+            "during which I",
+            "I during which",
+            "which during I"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«I» đứng sau «which» theo trật tự «during which I».",
+            "Trong câu này dùng «during which I». Với nhiều cụm động từ như look after (chăm sóc), put up with (chịu đựng), look forward to (mong chờ), come up with (nghĩ ra), từ nhỏ gắn chặt với động từ thành một nghĩa riêng, nên bạn giữ nguyên cả cụm ở cuối mệnh đề: the noise I can't put up with. Ngược lại, during (trong suốt lúc) không bao giờ nằm cuối mà luôn đi trước which: the presentation, during which the projector broke down.",
+            "«I» ở cuối cụm «during which I», sau «which».",
+            "Đặt «during» trước «which» trong cụm «during which I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH0M3YS1GGT89PP08YTR-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH0T98CDD808AN4CT9GY",
+          "tokens": [
+            "There",
+            "was",
+            "a",
+            "two-hour",
+            "meeting,",
+            "which",
+            "during",
+            "nobody",
+            "mentioned",
+            "the",
+            "budget."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "during nobody which",
+            "nobody during which",
+            "during which nobody"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «during» trước «which» trong cụm «during which nobody». Với nhiều cụm động từ như look after (chăm sóc), put up with (chịu đựng), look forward to (mong chờ), come up with (nghĩ ra), từ nhỏ gắn chặt với động từ thành một nghĩa riêng, nên bạn giữ nguyên cả cụm ở cuối mệnh đề: the noise I can't put up with. Ngược lại, during (trong suốt lúc) không bao giờ nằm cuối mà luôn đi trước which: the presentation, during which the projector broke down."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + (which / who / that) + S + phrasal verb · N, during which + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH0NRGXEA0H0RMQFX7Q3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với nhiều cụm động từ như look after (chăm sóc), put up with (chịu đựng), look forward to (mong chờ), come up with (nghĩ ra), từ nhỏ gắn chặt với động từ thành một nghĩa riêng, nên bạn giữ nguyên cả cụm ở cuối mệnh đề: the noise I can't put up with. Ngược lại, during (trong suốt lúc) không bao giờ nằm cuối mà luôn đi trước which: the presentation, during which the projector broke down.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + (which / who / that) + S + phrasal verb · N, during which + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH0QC714JHMNQJNY9MDH": [
+            {
+              "start": 32,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH0QC714JHMNQJNY9MDJ": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGYTZNPJPCZ1SG49K79N",
+        "sourceKey": "mixed-01M9N7YGYTZNPJPCZ1SG49K79N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGYTZNPJPCZ1SG49K79N",
+        "sourceKey": "mixed-01M9N7YGYTZNPJPCZ1SG49K79N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGZ9J7MNJ2DWHD3CQXW9",
+        "sourceKey": "mixed-01M9N7YGZ9J7MNJ2DWHD3CQXW9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGZ9J7MNJ2DWHD3CQXW9",
+        "sourceKey": "mixed-01M9N7YGZ9J7MNJ2DWHD3CQXW9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGZR1YH6EEG0V0AE7KQW",
+        "sourceKey": "mixed-01M9N7YGZR1YH6EEG0V0AE7KQW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGZR1YH6EEG0V0AE7KQW",
+        "sourceKey": "mixed-01M9N7YGZR1YH6EEG0V0AE7KQW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH06QK03CWM34M5VYEPT",
+        "sourceKey": "mixed-01M9N7YH06QK03CWM34M5VYEPT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH06QK03CWM34M5VYEPT",
+        "sourceKey": "mixed-01M9N7YH06QK03CWM34M5VYEPT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH0M3YS1GGT89PP08YTR",
+        "sourceKey": "mixed-01M9N7YH0M3YS1GGT89PP08YTR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH0M3YS1GGT89PP08YTR",
+        "sourceKey": "mixed-01M9N7YH0M3YS1GGT89PP08YTR-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

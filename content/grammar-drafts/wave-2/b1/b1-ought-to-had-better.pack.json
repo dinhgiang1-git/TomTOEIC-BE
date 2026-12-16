@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-ought-to-had-better",
+  "lessonId": "01M9M3J57MGM3N6CK4QA1V4H5J",
+  "sourceSha256": "f42a8d41dd9a474eacd4c6e803a7ca4c109688457d1fe065908b05cecef828e4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J57MGM3N6CK4QA1V4H5K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J57MGM3N6CK4QA1V4H5K-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J57MGM3N6CK4QA1V4H5M",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "to ought apologise",
+            "ought to apologise",
+            "apologise ought to",
+            "ought apologise to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «ought» trước «to» trong cụm «ought to apologise».",
+            "Trong câu này dùng «ought to apologise». Ought to dùng để khuyên ai đó nên làm gì, nghĩa gần như should mà bạn đã học. Người ta hay dùng nó khi nói về điều đúng, điều nên làm, như xin lỗi, cảm ơn hay hỏi thăm ai đó. Công thức là chủ ngữ + ought to + động từ nguyên thể, ví dụ You ought to call your grandmother.",
+            "«apologise» ở cuối cụm «ought to apologise», sau «to».",
+            "«apologise» đứng sau «to» theo trật tự «ought to apologise»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J57MGM3N6CK4QA1V4H5K-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J57MGM3N6CK4QA1V4H5N",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "to ought thank",
+            "ought to thank",
+            "ought thank to",
+            "thank ought to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «ought» trước «to» trong cụm «ought to thank».",
+            "Trong câu này dùng «ought to thank». Ought to dùng để khuyên ai đó nên làm gì, nghĩa gần như should mà bạn đã học. Người ta hay dùng nó khi nói về điều đúng, điều nên làm, như xin lỗi, cảm ơn hay hỏi thăm ai đó. Công thức là chủ ngữ + ought to + động từ nguyên thể, ví dụ You ought to call your grandmother.",
+            "«thank» đứng sau «to» theo trật tự «ought to thank».",
+            "«thank» ở cuối cụm «ought to thank», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J57MGM3N6CK4QA1V4H5K-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J57MGM3N6CK4QA1V4H5P",
+          "tokens": [
+            "My",
+            "ought",
+            "brother",
+            "to",
+            "spend",
+            "more",
+            "time",
+            "with",
+            "his",
+            "kids."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to brother ought",
+            "brother ought to",
+            "brother to ought"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «brother» trước «ought» trong cụm «brother ought to». Ought to dùng để khuyên ai đó nên làm gì, nghĩa gần như should mà bạn đã học. Người ta hay dùng nó khi nói về điều đúng, điều nên làm, như xin lỗi, cảm ơn hay hỏi thăm ai đó. Công thức là chủ ngữ + ought to + động từ nguyên thể, ví dụ You ought to call your grandmother."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + ought to + V (nguyên thể)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J57MGM3N6CK4QA1V4H5M",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ought to dùng để khuyên ai đó nên làm gì, nghĩa gần như should mà bạn đã học. Người ta hay dùng nó khi nói về điều đúng, điều nên làm, như xin lỗi, cảm ơn hay hỏi thăm ai đó. Công thức là chủ ngữ + ought to + động từ nguyên thể, ví dụ You ought to call your grandmother.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + ought to + V (nguyên thể)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J57MGM3N6CK4QA1V4H5M": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J57MGM3N6CK4QA1V4H5N": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J57MGM3N6CK4QA1V4H5P": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5896QRMJBFJW4425N4Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5896QRMJBFJW4425N4Z-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5896QRMJBFJW4425N50",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "not ought to",
+            "ought to not",
+            "ought not to",
+            "to ought not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «ought» trước «not» trong cụm «ought not to».",
+            "«to» đứng sau «not» theo trật tự «ought not to».",
+            "Trong câu này dùng «ought not to». Muốn khuyên ai đó không nên làm gì, bạn đặt not vào giữa ought và to: ought not to + động từ nguyên thể. Ví dụ: You ought not to drive when you are tired. Nghĩa giống shouldn't nhưng nghe trang trọng hơn, nên hay gặp trong thông báo, nội quy hay email công việc.",
+            "«to» ở cuối cụm «ought not to», sau «not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5896QRMJBFJW4425N4Z-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5896QRMJBFJW4425N51",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "to ought not",
+            "not ought to",
+            "ought to not",
+            "ought not to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «ought not to», sau «not».",
+            "Đặt «ought» trước «not» trong cụm «ought not to».",
+            "«to» đứng sau «not» theo trật tự «ought not to».",
+            "Trong câu này dùng «ought not to». Muốn khuyên ai đó không nên làm gì, bạn đặt not vào giữa ought và to: ought not to + động từ nguyên thể. Ví dụ: You ought not to drive when you are tired. Nghĩa giống shouldn't nhưng nghe trang trọng hơn, nên hay gặp trong thông báo, nội quy hay email công việc."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5896QRMJBFJW4425N4Z-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J58BTSKD31VW29KQ86DQ",
+          "tokens": [
+            "We",
+            "not",
+            "ought",
+            "to",
+            "promise",
+            "delivery",
+            "before",
+            "we",
+            "check",
+            "the",
+            "stock."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "ought not to",
+            "ought to not",
+            "to ought not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «ought» trước «not» trong cụm «ought not to». Muốn khuyên ai đó không nên làm gì, bạn đặt not vào giữa ought và to: ought not to + động từ nguyên thể. Ví dụ: You ought not to drive when you are tired. Nghĩa giống shouldn't nhưng nghe trang trọng hơn, nên hay gặp trong thông báo, nội quy hay email công việc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + ought not to + V (≈ shouldn't + V) · Should I + V…?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5896QRMJBFJW4425N50",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn khuyên ai đó không nên làm gì, bạn đặt not vào giữa ought và to: ought not to + động từ nguyên thể. Ví dụ: You ought not to drive when you are tired. Nghĩa giống shouldn't nhưng nghe trang trọng hơn, nên hay gặp trong thông báo, nội quy hay email công việc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + ought not to + V (≈ shouldn't + V) · Should I + V…?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5896QRMJBFJW4425N50": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5896QRMJBFJW4425N51": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J58BTSKD31VW29KQ86DQ": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J58KVV436DXZ0D5R0XHF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J58KVV436DXZ0D5R0XHF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J58KVV436DXZ0D5R0XHK",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "had call better",
+            "call had better",
+            "had better call",
+            "better had call"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«call» đứng sau «better» theo trật tự «had better call».",
+            "«call» ở cuối cụm «had better call», sau «better».",
+            "Trong câu này dùng «had better call». Had better là lời khuyên mạnh hơn should, dùng cho một tình huống cụ thể ngay bây giờ hoặc sắp tới. Người nói ngầm cảnh báo: nếu không làm thì sẽ có chuyện không hay. Sau had better là động từ nguyên thể không có to, và khi nói thường rút gọn thành 'd better: You'd better hurry, or you'll miss the train.",
+            "Đặt «had» trước «better» trong cụm «had better call»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J58KVV436DXZ0D5R0XHF-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J58KVV436DXZ0D5R0XHN",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "better kids had",
+            "kids had better",
+            "had kids better",
+            "kids better had"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«better» ở cuối cụm «kids had better», sau «had».",
+            "Trong câu này dùng «kids had better». Had better là lời khuyên mạnh hơn should, dùng cho một tình huống cụ thể ngay bây giờ hoặc sắp tới. Người nói ngầm cảnh báo: nếu không làm thì sẽ có chuyện không hay. Sau had better là động từ nguyên thể không có to, và khi nói thường rút gọn thành 'd better: You'd better hurry, or you'll miss the train.",
+            "Đặt «kids» trước «had» trong cụm «kids had better».",
+            "«better» đứng sau «had» theo trật tự «kids had better»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J58KVV436DXZ0D5R0XHF-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J58XH2YR2YD4KKYE5AG9",
+          "tokens": [
+            "He",
+            "better",
+            "had",
+            "apologise",
+            "to",
+            "the",
+            "client,",
+            "or",
+            "we'll",
+            "lose",
+            "the",
+            "contract."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "apologise had better",
+            "had apologise better",
+            "had better apologise"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «had» trước «better» trong cụm «had better apologise». Had better là lời khuyên mạnh hơn should, dùng cho một tình huống cụ thể ngay bây giờ hoặc sắp tới. Người nói ngầm cảnh báo: nếu không làm thì sẽ có chuyện không hay. Sau had better là động từ nguyên thể không có to, và khi nói thường rút gọn thành 'd better: You'd better hurry, or you'll miss the train."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had better ('d better) + V (, or …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J58KVV436DXZ0D5R0XHG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Had better là lời khuyên mạnh hơn should, dùng cho một tình huống cụ thể ngay bây giờ hoặc sắp tới. Người nói ngầm cảnh báo: nếu không làm thì sẽ có chuyện không hay. Sau had better là động từ nguyên thể không có to, và khi nói thường rút gọn thành 'd better: You'd better hurry, or you'll miss the train.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had better ('d better) + V (, or …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J58KVV436DXZ0D5R0XHK": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J58KVV436DXZ0D5R0XHN": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J592PF2QNW7VAR3CVT12",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J592PF2QNW7VAR3CVT12-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J597R4XY8G1M6G13Z6EY",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "better had not",
+            "had better not",
+            "had not better",
+            "not had better"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «had» trước «better» trong cụm «had better not».",
+            "Trong câu này dùng «had better not». Muốn khuyên ai đó đừng làm gì trong tình huống trước mắt, bạn dùng had better not + động từ nguyên thể. Not đứng ngay sau better, và câu không có don't vì had better tự mang not giống như should. Ví dụ: You'd better not be late for the meeting.",
+            "«not» đứng sau «better» theo trật tự «had better not».",
+            "«not» ở cuối cụm «had better not», sau «better»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J592PF2QNW7VAR3CVT12-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J597R4XY8G1M6G13Z6F6",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "better had not",
+            "had better not",
+            "not had better",
+            "had not better"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «had» trước «better» trong cụm «had better not».",
+            "Trong câu này dùng «had better not». Muốn khuyên ai đó đừng làm gì trong tình huống trước mắt, bạn dùng had better not + động từ nguyên thể. Not đứng ngay sau better, và câu không có don't vì had better tự mang not giống như should. Ví dụ: You'd better not be late for the meeting.",
+            "«not» ở cuối cụm «had better not», sau «better».",
+            "«not» đứng sau «better» theo trật tự «had better not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J592PF2QNW7VAR3CVT12-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J59JM8FF8MN3KN2FS3DM",
+          "tokens": [
+            "The",
+            "kids",
+            "better",
+            "had",
+            "not",
+            "play",
+            "near",
+            "the",
+            "road."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "not had better",
+            "had not better",
+            "had better not"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «had» trước «better» trong cụm «had better not». Muốn khuyên ai đó đừng làm gì trong tình huống trước mắt, bạn dùng had better not + động từ nguyên thể. Not đứng ngay sau better, và câu không có don't vì had better tự mang not giống như should. Ví dụ: You'd better not be late for the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had better not ('d better not) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J592PF2QNW7VAR3CVT13",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn khuyên ai đó đừng làm gì trong tình huống trước mắt, bạn dùng had better not + động từ nguyên thể. Not đứng ngay sau better, và câu không có don't vì had better tự mang not giống như should. Ví dụ: You'd better not be late for the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had better not ('d better not) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J597R4XY8G1M6G13Z6EY": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J59JM8FF8MN3KN2FS3DN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J59JM8FF8MN3KN2FS3DN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J59JM8FF8MN3KN2FS3DQ",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "ought to thank",
+            "thank ought to",
+            "to ought thank",
+            "ought thank to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «ought to thank». Bốn cách khuyên xếp từ nhẹ đến mạnh: should là ý kiến của tôi, ought to gần như should nhưng nhấn vào điều đúng nên làm, had better là làm ngay kẻo có chuyện, must là bắt buộc hoặc rất cần. Should và ought to thường đổi cho nhau được; từ had better trở lên lời nói nặng hơn hẳn. Ví dụ: You should try the new café nghe nhẹ nhàng, còn You'd better finish this today nghe như một lời nhắc nhở.",
+            "«thank» ở cuối cụm «ought to thank», sau «to».",
+            "Đặt «ought» trước «to» trong cụm «ought to thank».",
+            "«thank» đứng sau «to» theo trật tự «ought to thank»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J59JM8FF8MN3KN2FS3DN-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J59NKNK7T6YDXRYJQKC0",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "to ought help",
+            "ought to help",
+            "help ought to",
+            "ought help to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «ought» trước «to» trong cụm «ought to help».",
+            "Trong câu này dùng «ought to help». Bốn cách khuyên xếp từ nhẹ đến mạnh: should là ý kiến của tôi, ought to gần như should nhưng nhấn vào điều đúng nên làm, had better là làm ngay kẻo có chuyện, must là bắt buộc hoặc rất cần. Should và ought to thường đổi cho nhau được; từ had better trở lên lời nói nặng hơn hẳn. Ví dụ: You should try the new café nghe nhẹ nhàng, còn You'd better finish this today nghe như một lời nhắc nhở.",
+            "«help» ở cuối cụm «ought to help», sau «to».",
+            "«help» đứng sau «to» theo trật tự «ought to help»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J59JM8FF8MN3KN2FS3DN-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J59NKNK7T6YDXRYJQKC7",
+          "tokens": [
+            "Children",
+            "to",
+            "ought",
+            "respect",
+            "their",
+            "grandparents."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "respect ought to",
+            "ought to respect",
+            "ought respect to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «ought» trước «to» trong cụm «ought to respect». Bốn cách khuyên xếp từ nhẹ đến mạnh: should là ý kiến của tôi, ought to gần như should nhưng nhấn vào điều đúng nên làm, had better là làm ngay kẻo có chuyện, must là bắt buộc hoặc rất cần. Should và ought to thường đổi cho nhau được; từ had better trở lên lời nói nặng hơn hẳn. Ví dụ: You should try the new café nghe nhẹ nhàng, còn You'd better finish this today nghe như một lời nhắc nhở."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "should · ought to → had better → must (nhẹ → mạnh)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J59JM8FF8MN3KN2FS3DP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bốn cách khuyên xếp từ nhẹ đến mạnh: should là ý kiến của tôi, ought to gần như should nhưng nhấn vào điều đúng nên làm, had better là làm ngay kẻo có chuyện, must là bắt buộc hoặc rất cần. Should và ought to thường đổi cho nhau được; từ had better trở lên lời nói nặng hơn hẳn. Ví dụ: You should try the new café nghe nhẹ nhàng, còn You'd better finish this today nghe như một lời nhắc nhở.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc should · ought to → had better → must (nhẹ → mạnh)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J59JM8FF8MN3KN2FS3DQ": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J57MGM3N6CK4QA1V4H5K",
+        "sourceKey": "mixed-01M9M3J57MGM3N6CK4QA1V4H5K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J57MGM3N6CK4QA1V4H5K",
+        "sourceKey": "mixed-01M9M3J57MGM3N6CK4QA1V4H5K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5896QRMJBFJW4425N4Z",
+        "sourceKey": "mixed-01M9M3J5896QRMJBFJW4425N4Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5896QRMJBFJW4425N4Z",
+        "sourceKey": "mixed-01M9M3J5896QRMJBFJW4425N4Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J58KVV436DXZ0D5R0XHF",
+        "sourceKey": "mixed-01M9M3J58KVV436DXZ0D5R0XHF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J58KVV436DXZ0D5R0XHF",
+        "sourceKey": "mixed-01M9M3J58KVV436DXZ0D5R0XHF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J592PF2QNW7VAR3CVT12",
+        "sourceKey": "mixed-01M9M3J592PF2QNW7VAR3CVT12-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J592PF2QNW7VAR3CVT12",
+        "sourceKey": "mixed-01M9M3J592PF2QNW7VAR3CVT12-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J59JM8FF8MN3KN2FS3DN",
+        "sourceKey": "mixed-01M9M3J59JM8FF8MN3KN2FS3DN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J59JM8FF8MN3KN2FS3DN",
+        "sourceKey": "mixed-01M9M3J59JM8FF8MN3KN2FS3DN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

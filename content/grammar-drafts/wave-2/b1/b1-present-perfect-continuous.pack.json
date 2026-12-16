@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-present-perfect-continuous",
+  "lessonId": "01M9M3J4Q33PMM8R6YQ0T4KJDM",
+  "sourceSha256": "0bd066c0aa8bbc07e15fd7a84986726f98695d2eac8255788fcfd54f2a84f0c9",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4Q33PMM8R6YQ0T4KJDN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4Q33PMM8R6YQ0T4KJDN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4Q33PMM8R6YQ0T4KJDQ",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "has been answering",
+            "answering has been",
+            "has answering been",
+            "been has answering"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has been answering». Thì hiện tại hoàn thành tiếp diễn dùng cho một việc bắt đầu từ trước và kéo dài tới bây giờ. Động từ luôn có đủ ba phần: have hoặc has, rồi been, rồi động từ thêm -ing. Ví dụ: I have been waiting for an hour, nghĩa là tôi đã chờ một tiếng rồi và giờ vẫn đang chờ.",
+            "«answering» ở cuối cụm «has been answering», sau «been».",
+            "«answering» đứng sau «been» theo trật tự «has been answering».",
+            "Đặt «has» trước «been» trong cụm «has been answering»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4Q33PMM8R6YQ0T4KJDN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4Q33PMM8R6YQ0T4KJDS",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "brother has been",
+            "brother been has",
+            "been brother has",
+            "has brother been"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «brother has been». Thì hiện tại hoàn thành tiếp diễn dùng cho một việc bắt đầu từ trước và kéo dài tới bây giờ. Động từ luôn có đủ ba phần: have hoặc has, rồi been, rồi động từ thêm -ing. Ví dụ: I have been waiting for an hour, nghĩa là tôi đã chờ một tiếng rồi và giờ vẫn đang chờ.",
+            "«been» đứng sau «has» theo trật tự «brother has been».",
+            "«been» ở cuối cụm «brother has been», sau «has».",
+            "Đặt «brother» trước «has» trong cụm «brother has been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4Q33PMM8R6YQ0T4KJDN-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4Q33PMM8R6YQ0T4KJDT",
+          "tokens": [
+            "We",
+            "been",
+            "have",
+            "planning",
+            "the",
+            "conference",
+            "for",
+            "weeks."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "planning have been",
+            "have been planning",
+            "have planning been"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «have» trước «been» trong cụm «have been planning». Thì hiện tại hoàn thành tiếp diễn dùng cho một việc bắt đầu từ trước và kéo dài tới bây giờ. Động từ luôn có đủ ba phần: have hoặc has, rồi been, rồi động từ thêm -ing. Ví dụ: I have been waiting for an hour, nghĩa là tôi đã chờ một tiếng rồi và giờ vẫn đang chờ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has been + V-ing · I've / she's been + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4Q33PMM8R6YQ0T4KJDP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì hiện tại hoàn thành tiếp diễn dùng cho một việc bắt đầu từ trước và kéo dài tới bây giờ. Động từ luôn có đủ ba phần: have hoặc has, rồi been, rồi động từ thêm -ing. Ví dụ: I have been waiting for an hour, nghĩa là tôi đã chờ một tiếng rồi và giờ vẫn đang chờ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has been + V-ing · I've / she's been + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4Q33PMM8R6YQ0T4KJDQ": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4Q33PMM8R6YQ0T4KJDS": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4Q33PMM8R6YQ0T4KJDT": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4QK28SDSX5EVX74FH70",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4QK28SDSX5EVX74FH70-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4QK28SDSX5EVX74FH71",
+          "blankStart": 2,
+          "blankEnd": 23,
+          "options": [
+            "been haven't sleeping",
+            "sleeping haven't been",
+            "haven't sleeping been",
+            "haven't been sleeping"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «haven't» trước «been» trong cụm «haven't been sleeping».",
+            "«sleeping» ở cuối cụm «haven't been sleeping», sau «been».",
+            "«sleeping» đứng sau «been» theo trật tự «haven't been sleeping».",
+            "Trong câu này dùng «haven't been sleeping». Câu phủ định thêm not sau have hoặc has: haven't been, hasn't been, rồi động từ thêm -ing. Câu hỏi đưa have hoặc has lên trước chủ ngữ, been và V-ing vẫn đứng sau chủ ngữ: Have you been sleeping well? Trả lời ngắn chỉ dùng have hoặc has: Yes, I have hay No, she hasn't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4QK28SDSX5EVX74FH70-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4QMT1HEX7FSAEWGJJG3",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "working Peter been",
+            "Peter working been",
+            "Peter been working",
+            "been Peter working"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«working» ở cuối cụm «Peter been working», sau «been».",
+            "«working» đứng sau «been» theo trật tự «Peter been working».",
+            "Trong câu này dùng «Peter been working». Câu phủ định thêm not sau have hoặc has: haven't been, hasn't been, rồi động từ thêm -ing. Câu hỏi đưa have hoặc has lên trước chủ ngữ, been và V-ing vẫn đứng sau chủ ngữ: Have you been sleeping well? Trả lời ngắn chỉ dùng have hoặc has: Yes, I have hay No, she hasn't.",
+            "Đặt «Peter» trước «been» trong cụm «Peter been working»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4QK28SDSX5EVX74FH70-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4QNETTD3C5K9ZXTTCZ9",
+          "tokens": [
+            "The",
+            "lift",
+            "been",
+            "hasn't",
+            "working",
+            "since",
+            "Friday."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "hasn't working been",
+            "hasn't been working",
+            "working hasn't been"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «hasn't» trước «been» trong cụm «hasn't been working». Câu phủ định thêm not sau have hoặc has: haven't been, hasn't been, rồi động từ thêm -ing. Câu hỏi đưa have hoặc has lên trước chủ ngữ, been và V-ing vẫn đứng sau chủ ngữ: Have you been sleeping well? Trả lời ngắn chỉ dùng have hoặc has: Yes, I have hay No, she hasn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + haven't/hasn't been + V-ing · Have/Has + S + been + V-ing? - Yes, S have/has · No, S haven't/hasn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4QK28SDSX5EVX74FH71",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu phủ định thêm not sau have hoặc has: haven't been, hasn't been, rồi động từ thêm -ing. Câu hỏi đưa have hoặc has lên trước chủ ngữ, been và V-ing vẫn đứng sau chủ ngữ: Have you been sleeping well? Trả lời ngắn chỉ dùng have hoặc has: Yes, I have hay No, she hasn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + haven't/hasn't been + V-ing · Have/Has + S + been + V-ing? - Yes, S have/has · No, S haven't/hasn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4QK28SDSX5EVX74FH71": [
+            {
+              "start": 2,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4QMT1HEX7FSAEWGJJG3": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4QNETTD3C5K9ZXTTCZ9": [
+            {
+              "start": 9,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4R1BGXM87CRBJK621F0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4R1BGXM87CRBJK621F0-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4R2JA4793G33JK64P18",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "teaching has been",
+            "been has teaching",
+            "has been teaching",
+            "has teaching been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«teaching» ở cuối cụm «has been teaching», sau «been».",
+            "Đặt «has» trước «been» trong cụm «has been teaching».",
+            "Trong câu này dùng «has been teaching». Đây là cách dùng chính của thì này: nói một việc bắt đầu từ trước, kéo dài tới bây giờ và thường vẫn đang tiếp diễn. Thêm for và một khoảng thời gian để nói việc kéo dài bao lâu, since và một mốc để nói việc bắt đầu từ lúc nào, hoặc all day, all morning để nói suốt cả khoảng đó. Ví dụ: She has been working here since 2020, tức là cô ấy làm ở đây từ năm 2020 và giờ vẫn làm.",
+            "«teaching» đứng sau «been» theo trật tự «has been teaching»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4R1BGXM87CRBJK621F0-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4R2JA4793G33JK64P19",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "engineers been have",
+            "engineers have been",
+            "have engineers been",
+            "been engineers have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «engineers have been».",
+            "Trong câu này dùng «engineers have been». Đây là cách dùng chính của thì này: nói một việc bắt đầu từ trước, kéo dài tới bây giờ và thường vẫn đang tiếp diễn. Thêm for và một khoảng thời gian để nói việc kéo dài bao lâu, since và một mốc để nói việc bắt đầu từ lúc nào, hoặc all day, all morning để nói suốt cả khoảng đó. Ví dụ: She has been working here since 2020, tức là cô ấy làm ở đây từ năm 2020 và giờ vẫn làm.",
+            "Đặt «engineers» trước «have» trong cụm «engineers have been».",
+            "«been» ở cuối cụm «engineers have been», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4R1BGXM87CRBJK621F0-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4R3QZPMQERX0KAY9ESN",
+          "tokens": [
+            "Customers",
+            "been",
+            "have",
+            "complaining",
+            "about",
+            "the",
+            "delay",
+            "for",
+            "days."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "complaining have been",
+            "have been complaining",
+            "have complaining been"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «have» trước «been» trong cụm «have been complaining». Đây là cách dùng chính của thì này: nói một việc bắt đầu từ trước, kéo dài tới bây giờ và thường vẫn đang tiếp diễn. Thêm for và một khoảng thời gian để nói việc kéo dài bao lâu, since và một mốc để nói việc bắt đầu từ lúc nào, hoặc all day, all morning để nói suốt cả khoảng đó. Ví dụ: She has been working here since 2020, tức là cô ấy làm ở đây từ năm 2020 và giờ vẫn làm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has been + V-ing + for + khoảng thời gian · since + mốc · all day / all morning",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4R1BGXM87CRBJK621F1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đây là cách dùng chính của thì này: nói một việc bắt đầu từ trước, kéo dài tới bây giờ và thường vẫn đang tiếp diễn. Thêm for và một khoảng thời gian để nói việc kéo dài bao lâu, since và một mốc để nói việc bắt đầu từ lúc nào, hoặc all day, all morning để nói suốt cả khoảng đó. Ví dụ: She has been working here since 2020, tức là cô ấy làm ở đây từ năm 2020 và giờ vẫn làm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has been + V-ing + for + khoảng thời gian · since + mốc · all day / all morning."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4R2JA4793G33JK64P18": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4R2JA4793G33JK64P19": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4R3QZPMQERX0KAY9ESN": [
+            {
+              "start": 10,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4RE6CV3X687ET8FNN58",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4RE6CV3X687ET8FNN58-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4RE6CV3X687ET8FNN59",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "have long you",
+            "long have you",
+            "you long have",
+            "long you have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «long» trước «have» trong cụm «long have you».",
+            "Trong câu này dùng «long have you». Muốn hỏi một việc đã kéo dài bao lâu tính tới bây giờ, đặt How long ở đầu câu rồi xếp như câu hỏi yes/no: have hoặc has, chủ ngữ, been, động từ thêm -ing. Ví dụ: How long have you been waiting? nghĩa là bạn chờ bao lâu rồi. Câu trả lời thường bắt đầu bằng For hoặc Since.",
+            "«you» ở cuối cụm «long have you», sau «have».",
+            "«you» đứng sau «have» theo trật tự «long have you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4RE6CV3X687ET8FNN58-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4RFWZCE10FC1Y50A0J7",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "has long Anna",
+            "Anna long has",
+            "long Anna has",
+            "long has Anna"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «long» trước «has» trong cụm «long has Anna».",
+            "«Anna» ở cuối cụm «long has Anna», sau «has».",
+            "«Anna» đứng sau «has» theo trật tự «long has Anna».",
+            "Trong câu này dùng «long has Anna». Muốn hỏi một việc đã kéo dài bao lâu tính tới bây giờ, đặt How long ở đầu câu rồi xếp như câu hỏi yes/no: have hoặc has, chủ ngữ, been, động từ thêm -ing. Ví dụ: How long have you been waiting? nghĩa là bạn chờ bao lâu rồi. Câu trả lời thường bắt đầu bằng For hoặc Since."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4RE6CV3X687ET8FNN58-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4RFWZCE10FC1Y50A0J8",
+          "tokens": [
+            "How",
+            "have",
+            "long",
+            "they",
+            "been",
+            "staying",
+            "at",
+            "this",
+            "hotel?",
+            "-",
+            "For",
+            "three",
+            "nights."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "long they have",
+            "long have they",
+            "they long have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «long» trước «have» trong cụm «long have they». Muốn hỏi một việc đã kéo dài bao lâu tính tới bây giờ, đặt How long ở đầu câu rồi xếp như câu hỏi yes/no: have hoặc has, chủ ngữ, been, động từ thêm -ing. Ví dụ: How long have you been waiting? nghĩa là bạn chờ bao lâu rồi. Câu trả lời thường bắt đầu bằng For hoặc Since."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How long + have/has + S + been + V-ing? - For … · Since …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4RE6CV3X687ET8FNN59",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn hỏi một việc đã kéo dài bao lâu tính tới bây giờ, đặt How long ở đầu câu rồi xếp như câu hỏi yes/no: have hoặc has, chủ ngữ, been, động từ thêm -ing. Ví dụ: How long have you been waiting? nghĩa là bạn chờ bao lâu rồi. Câu trả lời thường bắt đầu bằng For hoặc Since.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How long + have/has + S + been + V-ing? - For … · Since …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4RE6CV3X687ET8FNN59": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4RFWZCE10FC1Y50A0J7": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4RFWZCE10FC1Y50A0J8": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4RTY35KE1BRVT996HJY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4RTY35KE1BRVT996HJY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4RVQKWBGBPW22RRC4HJ",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "Have you been",
+            "been Have you",
+            "you Have been",
+            "Have been you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Have you been». Khi nhìn thấy dấu vết của một việc, như đường ướt, mắt đỏ, tay bẩn, ta dùng thì này để nói hoặc đoán việc đã gây ra nó. Việc đó đã diễn ra một lúc và vừa mới dừng, hoặc chưa dừng hẳn. Ví dụ: The road is wet. It's been raining, nghĩa là đường ướt, trời vừa mưa.",
+            "«been» ở cuối cụm «Have you been», sau «you».",
+            "Đặt «Have» trước «you» trong cụm «Have you been».",
+            "«been» đứng sau «you» theo trật tự «Have you been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4RTY35KE1BRVT996HJY-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4RY41V6358C81KQPYTM",
+          "blankStart": 30,
+          "blankEnd": 43,
+          "options": [
+            "Have you been",
+            "you Have been",
+            "been Have you",
+            "Have been you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Have you been». Khi nhìn thấy dấu vết của một việc, như đường ướt, mắt đỏ, tay bẩn, ta dùng thì này để nói hoặc đoán việc đã gây ra nó. Việc đó đã diễn ra một lúc và vừa mới dừng, hoặc chưa dừng hẳn. Ví dụ: The road is wet. It's been raining, nghĩa là đường ướt, trời vừa mưa.",
+            "Đặt «Have» trước «you» trong cụm «Have you been».",
+            "«been» ở cuối cụm «Have you been», sau «you».",
+            "«been» đứng sau «you» theo trật tự «Have you been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4RTY35KE1BRVT996HJY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4S0HE6Q85N1QHQYQ72M",
+          "tokens": [
+            "You",
+            "look",
+            "exhausted.",
+            "you",
+            "Have",
+            "been",
+            "sleeping",
+            "badly?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "Have you been",
+            "been Have you",
+            "Have been you"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Have» trước «you» trong cụm «Have you been». Khi nhìn thấy dấu vết của một việc, như đường ướt, mắt đỏ, tay bẩn, ta dùng thì này để nói hoặc đoán việc đã gây ra nó. Việc đó đã diễn ra một lúc và vừa mới dừng, hoặc chưa dừng hẳn. Ví dụ: The road is wet. It's been raining, nghĩa là đường ướt, trời vừa mưa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "dấu vết + S + have/has been + V-ing · Have you been + V-ing? ↔ Are you + V-ing?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4RVQKWBGBPW22RRC4HJ",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nhìn thấy dấu vết của một việc, như đường ướt, mắt đỏ, tay bẩn, ta dùng thì này để nói hoặc đoán việc đã gây ra nó. Việc đó đã diễn ra một lúc và vừa mới dừng, hoặc chưa dừng hẳn. Ví dụ: The road is wet. It's been raining, nghĩa là đường ướt, trời vừa mưa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc dấu vết + S + have/has been + V-ing · Have you been + V-ing? ↔ Are you + V-ing?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4RVQKWBGBPW22RRC4HJ": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4RY41V6358C81KQPYTM": [
+            {
+              "start": 30,
+              "end": 43,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4Q33PMM8R6YQ0T4KJDN",
+        "sourceKey": "mixed-01M9M3J4Q33PMM8R6YQ0T4KJDN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4Q33PMM8R6YQ0T4KJDN",
+        "sourceKey": "mixed-01M9M3J4Q33PMM8R6YQ0T4KJDN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4QK28SDSX5EVX74FH70",
+        "sourceKey": "mixed-01M9M3J4QK28SDSX5EVX74FH70-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4QK28SDSX5EVX74FH70",
+        "sourceKey": "mixed-01M9M3J4QK28SDSX5EVX74FH70-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4R1BGXM87CRBJK621F0",
+        "sourceKey": "mixed-01M9M3J4R1BGXM87CRBJK621F0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4R1BGXM87CRBJK621F0",
+        "sourceKey": "mixed-01M9M3J4R1BGXM87CRBJK621F0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4RE6CV3X687ET8FNN58",
+        "sourceKey": "mixed-01M9M3J4RE6CV3X687ET8FNN58-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4RE6CV3X687ET8FNN58",
+        "sourceKey": "mixed-01M9M3J4RE6CV3X687ET8FNN58-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4RTY35KE1BRVT996HJY",
+        "sourceKey": "mixed-01M9M3J4RTY35KE1BRVT996HJY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4RTY35KE1BRVT996HJY",
+        "sourceKey": "mixed-01M9M3J4RTY35KE1BRVT996HJY-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

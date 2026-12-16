@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-zero-conditional",
+  "lessonId": "01M9EYZ3Y0BHGJZ7ET7KZ6S389",
+  "sourceSha256": "78ec1126e32dbaefb611d761d47f844fcbd981e0caf7a6fe8497c61aeb021f2f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3Y1G2M3ACC015YEVVXA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3Y1G2M3ACC015YEVVXA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3Y1G2M3ACC015YEVVXB",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "leave you milk",
+            "milk you leave",
+            "you leave milk",
+            "you milk leave"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «you» trước «leave» trong cụm «you leave milk».",
+            "«milk» ở cuối cụm «you leave milk», sau «leave».",
+            "Trong câu này dùng «you leave milk». Câu điều kiện loại 0 nói về điều lần nào cũng xảy ra khi có điều kiện: sự thật về tự nhiên, khoa học, hoặc quy luật trong đời sống, công việc, máy móc. Vì nói điều lúc nào cũng đúng và lặp đi lặp lại, cả vế if lẫn vế chính đều dùng thì hiện tại đơn.",
+            "«milk» đứng sau «leave» theo trật tự «you leave milk»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3Y1G2M3ACC015YEVVXA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3Y2JK3QD6YBN5NK1WVS",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "the falls temperature",
+            "the temperature falls",
+            "temperature the falls",
+            "falls the temperature"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«falls» đứng sau «temperature» theo trật tự «the temperature falls».",
+            "Trong câu này dùng «the temperature falls». Câu điều kiện loại 0 nói về điều lần nào cũng xảy ra khi có điều kiện: sự thật về tự nhiên, khoa học, hoặc quy luật trong đời sống, công việc, máy móc. Vì nói điều lúc nào cũng đúng và lặp đi lặp lại, cả vế if lẫn vế chính đều dùng thì hiện tại đơn.",
+            "Đặt «the» trước «temperature» trong cụm «the temperature falls».",
+            "«falls» ở cuối cụm «the temperature falls», sau «temperature»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3Y1G2M3ACC015YEVVXA-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3Y2JK3QD6YBN5NK1WVT",
+          "tokens": [
+            "If",
+            "drink",
+            "I",
+            "coffee",
+            "at",
+            "night,",
+            "I",
+            "don't",
+            "sleep",
+            "well."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "I coffee drink",
+            "coffee I drink",
+            "I drink coffee"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «I» trước «drink» trong cụm «I drink coffee». Câu điều kiện loại 0 nói về điều lần nào cũng xảy ra khi có điều kiện: sự thật về tự nhiên, khoa học, hoặc quy luật trong đời sống, công việc, máy móc. Vì nói điều lúc nào cũng đúng và lặp đi lặp lại, cả vế if lẫn vế chính đều dùng thì hiện tại đơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + hiện tại đơn, hiện tại đơn",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3Y1G2M3ACC015YEVVXB",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu điều kiện loại 0 nói về điều lần nào cũng xảy ra khi có điều kiện: sự thật về tự nhiên, khoa học, hoặc quy luật trong đời sống, công việc, máy móc. Vì nói điều lúc nào cũng đúng và lặp đi lặp lại, cả vế if lẫn vế chính đều dùng thì hiện tại đơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + hiện tại đơn, hiện tại đơn."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3Y1G2M3ACC015YEVVXB": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3Y2JK3QD6YBN5NK1WVS": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3Y2JK3QD6YBN5NK1WVT": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3YJZ7NNHK057S1DC3E1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3YJZ7NNHK057S1DC3E1-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3YJZ7NNHK057S1DC3E3",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "there stops if",
+            "stops there if",
+            "if stops there",
+            "stops if there"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«there» ở cuối cụm «stops if there», sau «if».",
+            "«there» đứng sau «if» theo trật tự «stops if there».",
+            "Đặt «stops» trước «if» trong cụm «stops if there».",
+            "Trong câu này dùng «stops if there». Câu loại 0 kể sự việc có hai vế đều ở hiện tại đơn và đổi chỗ cho nhau được. Mỗi vế cần chủ ngữ riêng và động từ chia theo chủ ngữ của vế đó: If you press this button, the machine starts. Nói về mọi người nói chung thì chủ ngữ thường là you. Vế nào mang ý \"không\" thì dùng don't / doesn't hoặc isn't / aren't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3YJZ7NNHK057S1DC3E1-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3YMD5B0FAX1ZGNQ0CAE",
+          "blankStart": 13,
+          "blankEnd": 30,
+          "options": [
+            "if short everyone",
+            "short everyone if",
+            "short if everyone",
+            "everyone short if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «short» trước «if» trong cụm «short if everyone».",
+            "«everyone» đứng sau «if» theo trật tự «short if everyone».",
+            "Trong câu này dùng «short if everyone». Câu loại 0 kể sự việc có hai vế đều ở hiện tại đơn và đổi chỗ cho nhau được. Mỗi vế cần chủ ngữ riêng và động từ chia theo chủ ngữ của vế đó: If you press this button, the machine starts. Nói về mọi người nói chung thì chủ ngữ thường là you. Vế nào mang ý \"không\" thì dùng don't / doesn't hoặc isn't / aren't.",
+            "«everyone» ở cuối cụm «short if everyone», sau «if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3YJZ7NNHK057S1DC3E1-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3YMD5B0FAX1ZGNQ0CAF",
+          "tokens": [
+            "The",
+            "coffee",
+            "machine",
+            "if",
+            "beeps",
+            "the",
+            "water",
+            "tank",
+            "is",
+            "empty."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "beeps if the",
+            "beeps the if",
+            "the beeps if"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «beeps» trước «if» trong cụm «beeps if the». Câu loại 0 kể sự việc có hai vế đều ở hiện tại đơn và đổi chỗ cho nhau được. Mỗi vế cần chủ ngữ riêng và động từ chia theo chủ ngữ của vế đó: If you press this button, the machine starts. Nói về mọi người nói chung thì chủ ngữ thường là you. Vế nào mang ý \"không\" thì dùng don't / doesn't hoặc isn't / aren't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V, S + V · S + V + if + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3YJZ7NNHK057S1DC3E2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu loại 0 kể sự việc có hai vế đều ở hiện tại đơn và đổi chỗ cho nhau được. Mỗi vế cần chủ ngữ riêng và động từ chia theo chủ ngữ của vế đó: If you press this button, the machine starts. Nói về mọi người nói chung thì chủ ngữ thường là you. Vế nào mang ý \"không\" thì dùng don't / doesn't hoặc isn't / aren't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V, S + V · S + V + if + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3YJZ7NNHK057S1DC3E3": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3YMD5B0FAX1ZGNQ0CAE": [
+            {
+              "start": 13,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3YMD5B0FAX1ZGNQ0CAF": [
+            {
+              "start": 19,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3Z13R9J1NRG3RFNXPG6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3Z13R9J1NRG3RFNXPG6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3Z4EPEYFP3JHNFRZ8KN",
+          "blankStart": 7,
+          "blankEnd": 26,
+          "options": [
+            "hides when visitors",
+            "hides visitors when",
+            "when hides visitors",
+            "visitors hides when"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «hides when visitors». Trong câu loại 0 có thể thay if bằng when mà nghĩa gần như không đổi, vì câu nói chuyện lần nào cũng vậy nên if cũng gần với \"mỗi khi\". Hai từ chỉ khác nhẹ về sắc thái: if nghe như việc đó có lúc xảy ra, có lúc không; when nghe như việc đó vẫn thường xảy ra.",
+            "«visitors» đứng sau «when» theo trật tự «hides when visitors».",
+            "Đặt «hides» trước «when» trong cụm «hides when visitors».",
+            "«visitors» ở cuối cụm «hides when visitors», sau «when»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3Z13R9J1NRG3RFNXPG6-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ3Z7FKJGF4CXMCMCG24A",
+          "blankStart": 16,
+          "blankEnd": 36,
+          "options": [
+            "electricity when the",
+            "the electricity when",
+            "electricity the when",
+            "when electricity the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «electricity when the». Trong câu loại 0 có thể thay if bằng when mà nghĩa gần như không đổi, vì câu nói chuyện lần nào cũng vậy nên if cũng gần với \"mỗi khi\". Hai từ chỉ khác nhẹ về sắc thái: if nghe như việc đó có lúc xảy ra, có lúc không; when nghe như việc đó vẫn thường xảy ra.",
+            "«the» ở cuối cụm «electricity when the», sau «when».",
+            "«the» đứng sau «when» theo trật tự «electricity when the».",
+            "Đặt «electricity» trước «when» trong cụm «electricity when the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3Z13R9J1NRG3RFNXPG6-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ3ZAYDPAADZ4YEQ0W5GP",
+          "tokens": [
+            "Water",
+            "when",
+            "boils",
+            "it",
+            "reaches",
+            "100",
+            "degrees."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it boils when",
+            "boils it when",
+            "boils when it"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «boils» trước «when» trong cụm «boils when it». Trong câu loại 0 có thể thay if bằng when mà nghĩa gần như không đổi, vì câu nói chuyện lần nào cũng vậy nên if cũng gần với \"mỗi khi\". Hai từ chỉ khác nhẹ về sắc thái: if nghe như việc đó có lúc xảy ra, có lúc không; when nghe như việc đó vẫn thường xảy ra."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When + S + V, S + V (= If + S + V, S + V)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3Z2BQ7FANFPNY5SM0MT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trong câu loại 0 có thể thay if bằng when mà nghĩa gần như không đổi, vì câu nói chuyện lần nào cũng vậy nên if cũng gần với \"mỗi khi\". Hai từ chỉ khác nhẹ về sắc thái: if nghe như việc đó có lúc xảy ra, có lúc không; when nghe như việc đó vẫn thường xảy ra.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When + S + V, S + V (= If + S + V, S + V)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3Z4EPEYFP3JHNFRZ8KN": [
+            {
+              "start": 7,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3ZKHBRZGHSCSFJPTSZJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3ZKHBRZGHSCSFJPTSZJ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ3ZNNNRWZ1X8KVGH3Y2N",
+          "blankStart": 12,
+          "blankEnd": 21,
+          "options": [
+            "me you if",
+            "if me you",
+            "you me if",
+            "me if you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«you» đứng sau «if» theo trật tự «me if you».",
+            "Đặt «me» trước «if» trong cụm «me if you».",
+            "«you» ở cuối cụm «me if you», sau «if».",
+            "Trong câu này dùng «me if you». Vế chính của câu loại 0 có thể là một câu mệnh lệnh: vế if nêu tình huống, vế chính bảo người nghe làm gì hay đừng làm gì khi gặp tình huống đó. Vế if vẫn ở hiện tại đơn; vế mệnh lệnh bắt đầu bằng động từ nguyên thể và không có chủ ngữ. Muốn bảo đừng làm thì đặt Don't trước động từ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3ZKHBRZGHSCSFJPTSZJ-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ3ZRWQKH56SV4SP749RC",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "if lift there",
+            "lift there if",
+            "lift if there",
+            "there lift if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «lift» trước «if» trong cụm «lift if there».",
+            "«there» đứng sau «if» theo trật tự «lift if there».",
+            "Trong câu này dùng «lift if there». Vế chính của câu loại 0 có thể là một câu mệnh lệnh: vế if nêu tình huống, vế chính bảo người nghe làm gì hay đừng làm gì khi gặp tình huống đó. Vế if vẫn ở hiện tại đơn; vế mệnh lệnh bắt đầu bằng động từ nguyên thể và không có chủ ngữ. Muốn bảo đừng làm thì đặt Don't trước động từ.",
+            "«there» ở cuối cụm «lift if there», sau «if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3ZKHBRZGHSCSFJPTSZJ-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ3ZWSY2ZWBNAY58GMJW7",
+          "tokens": [
+            "Don't",
+            "touch",
+            "the",
+            "if",
+            "machine",
+            "the",
+            "red",
+            "light",
+            "is",
+            "on."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "machine if the",
+            "the machine if",
+            "machine the if"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «machine» trước «if» trong cụm «machine if the». Vế chính của câu loại 0 có thể là một câu mệnh lệnh: vế if nêu tình huống, vế chính bảo người nghe làm gì hay đừng làm gì khi gặp tình huống đó. Vế if vẫn ở hiện tại đơn; vế mệnh lệnh bắt đầu bằng động từ nguyên thể và không có chủ ngữ. Muốn bảo đừng làm thì đặt Don't trước động từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V, V / don't + V · V … if + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3ZKHBRZGHSCSFJPTSZK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Vế chính của câu loại 0 có thể là một câu mệnh lệnh: vế if nêu tình huống, vế chính bảo người nghe làm gì hay đừng làm gì khi gặp tình huống đó. Vế if vẫn ở hiện tại đơn; vế mệnh lệnh bắt đầu bằng động từ nguyên thể và không có chủ ngữ. Muốn bảo đừng làm thì đặt Don't trước động từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V, V / don't + V · V … if + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3ZNNNRWZ1X8KVGH3Y2N": [
+            {
+              "start": 12,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3Y1G2M3ACC015YEVVXA",
+        "sourceKey": "mixed-01M9EYZ3Y1G2M3ACC015YEVVXA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3Y1G2M3ACC015YEVVXA",
+        "sourceKey": "mixed-01M9EYZ3Y1G2M3ACC015YEVVXA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3YJZ7NNHK057S1DC3E1",
+        "sourceKey": "mixed-01M9EYZ3YJZ7NNHK057S1DC3E1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3YJZ7NNHK057S1DC3E1",
+        "sourceKey": "mixed-01M9EYZ3YJZ7NNHK057S1DC3E1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3Z13R9J1NRG3RFNXPG6",
+        "sourceKey": "mixed-01M9EYZ3Z13R9J1NRG3RFNXPG6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3Z13R9J1NRG3RFNXPG6",
+        "sourceKey": "mixed-01M9EYZ3Z13R9J1NRG3RFNXPG6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3ZKHBRZGHSCSFJPTSZJ",
+        "sourceKey": "mixed-01M9EYZ3ZKHBRZGHSCSFJPTSZJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3ZKHBRZGHSCSFJPTSZJ",
+        "sourceKey": "mixed-01M9EYZ3ZKHBRZGHSCSFJPTSZJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

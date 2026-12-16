@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-causative-person",
+  "lessonId": "01M9N7YG7Z8Y79P3ME6TM7RWT0",
+  "sourceSha256": "c417d49f57293f0d24b63dd998a1840a07b7b92654be9c7c2e98882863f6b3f8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YG7Z8Y79P3ME6TM7RWT1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG7Z8Y79P3ME6TM7RWT1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG83T385BZ9XMD44QXS6",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "to going have",
+            "going to have",
+            "going have to",
+            "have going to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «going» trước «to» trong cụm «going to have».",
+            "Trong câu này dùng «going to have». Khi bạn giao việc cho người có nhiệm vụ làm theo lời bạn, như thợ mà bạn trả tiền, nhân viên, trợ lý hay học sinh, bạn dùng have + người đó + động từ nguyên thể không có to. Người làm đứng ngay sau have, còn động từ sau người làm luôn giữ dạng gốc. Ví dụ: I'll have my assistant send you the contract.",
+            "«have» đứng sau «to» theo trật tự «going to have».",
+            "«have» ở cuối cụm «going to have», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG7Z8Y79P3ME6TM7RWT1-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG87VDMGT2NHX0GNX1X0",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "have going to",
+            "going have to",
+            "to going have",
+            "going to have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» ở cuối cụm «going to have», sau «to».",
+            "«have» đứng sau «to» theo trật tự «going to have».",
+            "Đặt «going» trước «to» trong cụm «going to have».",
+            "Trong câu này dùng «going to have». Khi bạn giao việc cho người có nhiệm vụ làm theo lời bạn, như thợ mà bạn trả tiền, nhân viên, trợ lý hay học sinh, bạn dùng have + người đó + động từ nguyên thể không có to. Người làm đứng ngay sau have, còn động từ sau người làm luôn giữ dạng gốc. Ví dụ: I'll have my assistant send you the contract."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG7Z8Y79P3ME6TM7RWT1-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG8AXTGBE9WENYMY47J3",
+          "tokens": [
+            "She",
+            "is",
+            "to",
+            "going",
+            "have",
+            "a",
+            "painter",
+            "repaint",
+            "the",
+            "living",
+            "room."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "have going to",
+            "going have to",
+            "going to have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to have». Khi bạn giao việc cho người có nhiệm vụ làm theo lời bạn, như thợ mà bạn trả tiền, nhân viên, trợ lý hay học sinh, bạn dùng have + người đó + động từ nguyên thể không có to. Người làm đứng ngay sau have, còn động từ sau người làm luôn giữ dạng gốc. Ví dụ: I'll have my assistant send you the contract."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have + người làm + V (nguyên thể không to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG816YXXMP4SS3RJCCZX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi bạn giao việc cho người có nhiệm vụ làm theo lời bạn, như thợ mà bạn trả tiền, nhân viên, trợ lý hay học sinh, bạn dùng have + người đó + động từ nguyên thể không có to. Người làm đứng ngay sau have, còn động từ sau người làm luôn giữ dạng gốc. Ví dụ: I'll have my assistant send you the contract.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have + người làm + V (nguyên thể không to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG83T385BZ9XMD44QXS6": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG8DGMJEX2A01NZZKCBB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG8DGMJEX2A01NZZKCBB-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG8FR17F1GGMA9G2KB61",
+          "blankStart": 50,
+          "blankEnd": 60,
+          "options": [
+            "have do to",
+            "do have to",
+            "to have do",
+            "have to do"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«do» đứng sau «to» theo trật tự «have to do».",
+            "«do» ở cuối cụm «have to do», sau «to».",
+            "Đặt «have» trước «to» trong cụm «have to do».",
+            "Trong câu này dùng «have to do». Have trong câu giao việc là động từ thường, nên đổi theo thì như mọi động từ khác. Câu phủ định và câu hỏi ở hiện tại đơn, quá khứ đơn mượn do, does, did, và have trở về dạng gốc. Ví dụ: Did you have the cleaner empty the bins? Động từ sau người làm thì lúc nào cũng giữ dạng gốc."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG8DGMJEX2A01NZZKCBB-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG8JJZT7FHWAB3M57YGK",
+          "blankStart": 45,
+          "blankEnd": 59,
+          "options": [
+            "to didn't have",
+            "didn't have to",
+            "didn't to have",
+            "have didn't to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «didn't have to», sau «have».",
+            "Trong câu này dùng «didn't have to». Have trong câu giao việc là động từ thường, nên đổi theo thì như mọi động từ khác. Câu phủ định và câu hỏi ở hiện tại đơn, quá khứ đơn mượn do, does, did, và have trở về dạng gốc. Ví dụ: Did you have the cleaner empty the bins? Động từ sau người làm thì lúc nào cũng giữ dạng gốc.",
+            "«to» đứng sau «have» theo trật tự «didn't have to».",
+            "Đặt «didn't» trước «have» trong cụm «didn't have to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG8DGMJEX2A01NZZKCBB-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG8S386EVMTYVTSY9PS6",
+          "tokens": [
+            "I",
+            "have",
+            "didn't",
+            "to",
+            "queue",
+            "because",
+            "I",
+            "had",
+            "the",
+            "travel",
+            "agent",
+            "buy",
+            "the",
+            "tickets."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to didn't have",
+            "didn't have to",
+            "didn't to have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «didn't» trước «have» trong cụm «didn't have to». Have trong câu giao việc là động từ thường, nên đổi theo thì như mọi động từ khác. Câu phủ định và câu hỏi ở hiện tại đơn, quá khứ đơn mượn do, does, did, và have trở về dạng gốc. Ví dụ: Did you have the cleaner empty the bins? Động từ sau người làm thì lúc nào cũng giữ dạng gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't / didn't + have + người + V · Do / Does / Did + S + have + người + V? ↔ have to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG8DGMJEX2A01NZZKCBC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Have trong câu giao việc là động từ thường, nên đổi theo thì như mọi động từ khác. Câu phủ định và câu hỏi ở hiện tại đơn, quá khứ đơn mượn do, does, did, và have trở về dạng gốc. Ví dụ: Did you have the cleaner empty the bins? Động từ sau người làm thì lúc nào cũng giữ dạng gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't / didn't + have + người + V · Do / Does / Did + S + have + người + V? ↔ have to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG8FR17F1GGMA9G2KB61": [
+            {
+              "start": 50,
+              "end": 60,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG8TENPSJTAEKJ145KWM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG8TENPSJTAEKJ145KWM-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG8YRCEE35CPZDY83BJ9",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "to try get",
+            "get try to",
+            "try get to",
+            "try to get"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «try» trước «to» trong cụm «try to get».",
+            "«get» ở cuối cụm «try to get», sau «to».",
+            "«get» đứng sau «to» theo trật tự «try to get».",
+            "Trong câu này dùng «try to get». Khi người kia không có nhiệm vụ làm việc đó và bạn phải nói, nhờ hay thuyết phục mới được, bạn dùng get + người + to V. Get ở đây nghĩa là thuyết phục được, nhờ được ai làm việc gì. Ví dụ: I finally got my neighbour to turn down the music."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG8TENPSJTAEKJ145KWM-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YG90TPSMM2QMRYRP00KZ",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "managed get to",
+            "to managed get",
+            "managed to get",
+            "get managed to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«get» đứng sau «to» theo trật tự «managed to get».",
+            "Đặt «managed» trước «to» trong cụm «managed to get».",
+            "Trong câu này dùng «managed to get». Khi người kia không có nhiệm vụ làm việc đó và bạn phải nói, nhờ hay thuyết phục mới được, bạn dùng get + người + to V. Get ở đây nghĩa là thuyết phục được, nhờ được ai làm việc gì. Ví dụ: I finally got my neighbour to turn down the music.",
+            "«get» ở cuối cụm «managed to get», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG8TENPSJTAEKJ145KWM-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YG91JZH2KCKXVD9HAVDR",
+          "tokens": [
+            "Try",
+            "get",
+            "to",
+            "the",
+            "supplier",
+            "to",
+            "deliver",
+            "earlier."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to the get",
+            "to get the",
+            "the to get"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «to» trước «get» trong cụm «to get the». Khi người kia không có nhiệm vụ làm việc đó và bạn phải nói, nhờ hay thuyết phục mới được, bạn dùng get + người + to V. Get ở đây nghĩa là thuyết phục được, nhờ được ai làm việc gì. Ví dụ: I finally got my neighbour to turn down the music."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + get + người + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG8VX2E47AR8CP8ZA7BW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi người kia không có nhiệm vụ làm việc đó và bạn phải nói, nhờ hay thuyết phục mới được, bạn dùng get + người + to V. Get ở đây nghĩa là thuyết phục được, nhờ được ai làm việc gì. Ví dụ: I finally got my neighbour to turn down the music.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + get + người + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG8YRCEE35CPZDY83BJ9": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG98D0Q5Q97F7BB5PDWM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG98D0Q5Q97F7BB5PDWM-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG9D0RPRF7B9H3KWB9C9",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "the you have",
+            "you the have",
+            "have you the",
+            "you have the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «you have the», sau «have».",
+            "«the» đứng sau «have» theo trật tự «you have the».",
+            "Đặt «you» trước «have» trong cụm «you have the».",
+            "Trong câu này dùng «you have the». Have đi được với hai kiểu rất giống nhau, nên trước khi chọn dạng động từ, hãy nhìn thứ đứng ngay sau have. Nếu là người làm việc, dùng động từ nguyên thể: I had the mechanic wash my car. Nếu là vật được làm, dùng quá khứ phân từ (V3), như kiểu have something done đã học: I had my car washed."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG98D0Q5Q97F7BB5PDWM-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG9GC43WX1H8JF5DHQ9Z",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "to have my",
+            "my to have",
+            "have to my",
+            "to my have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «to have my». Have đi được với hai kiểu rất giống nhau, nên trước khi chọn dạng động từ, hãy nhìn thứ đứng ngay sau have. Nếu là người làm việc, dùng động từ nguyên thể: I had the mechanic wash my car. Nếu là vật được làm, dùng quá khứ phân từ (V3), như kiểu have something done đã học: I had my car washed.",
+            "«my» ở cuối cụm «to have my», sau «have».",
+            "Đặt «to» trước «have» trong cụm «to have my».",
+            "«my» đứng sau «have» theo trật tự «to have my»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG98D0Q5Q97F7BB5PDWM-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG9K2NP79DRXAG6PGKTD",
+          "tokens": [
+            "I'm",
+            "going",
+            "have",
+            "to",
+            "my",
+            "car",
+            "serviced",
+            "next",
+            "week."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "my to have",
+            "to my have",
+            "to have my"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «to» trước «have» trong cụm «to have my». Have đi được với hai kiểu rất giống nhau, nên trước khi chọn dạng động từ, hãy nhìn thứ đứng ngay sau have. Nếu là người làm việc, dùng động từ nguyên thể: I had the mechanic wash my car. Nếu là vật được làm, dùng quá khứ phân từ (V3), như kiểu have something done đã học: I had my car washed."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have + người làm + V ↔ have + vật + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG98D0Q5Q97F7BB5PDWN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Have đi được với hai kiểu rất giống nhau, nên trước khi chọn dạng động từ, hãy nhìn thứ đứng ngay sau have. Nếu là người làm việc, dùng động từ nguyên thể: I had the mechanic wash my car. Nếu là vật được làm, dùng quá khứ phân từ (V3), như kiểu have something done đã học: I had my car washed.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have + người làm + V ↔ have + vật + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9N7YG9NFZYV7H78D6T6TSPF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG9NFZYV7H78D6T6TSPF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG9P6XBTN3H7ZZVV5K96",
+          "blankStart": 19,
+          "blankEnd": 28,
+          "options": [
+            "to get my",
+            "my to get",
+            "to my get",
+            "get to my"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «to get my». Cả hai kiểu đều nói bạn khiến người khác làm một việc. Nếu đó là việc của người kia, như thợ hay nhân viên, bạn dùng được cả have lẫn get: I'll have the porter carry it hoặc I'll get the porter to carry it. Nếu bạn phải nhờ vả, thuyết phục mãi người kia mới chịu, chỉ get nói được ý đó.",
+            "«my» ở cuối cụm «to get my», sau «get».",
+            "«my» đứng sau «get» theo trật tự «to get my».",
+            "Đặt «to» trước «get» trong cụm «to get my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG9NFZYV7H78D6T6TSPF-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG9VP2GR0HWWJ65DEW1Q",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "ages get to",
+            "get ages to",
+            "ages to get",
+            "to ages get"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«get» đứng sau «to» theo trật tự «ages to get».",
+            "«get» ở cuối cụm «ages to get», sau «to».",
+            "Trong câu này dùng «ages to get». Cả hai kiểu đều nói bạn khiến người khác làm một việc. Nếu đó là việc của người kia, như thợ hay nhân viên, bạn dùng được cả have lẫn get: I'll have the porter carry it hoặc I'll get the porter to carry it. Nếu bạn phải nhờ vả, thuyết phục mãi người kia mới chịu, chỉ get nói được ý đó.",
+            "Đặt «ages» trước «to» trong cụm «ages to get»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG9NFZYV7H78D6T6TSPF-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG9YQZESEB0235EPM4TV",
+          "tokens": [
+            "It",
+            "took",
+            "me",
+            "two",
+            "to",
+            "hours",
+            "get",
+            "my",
+            "daughter",
+            "to",
+            "do",
+            "her",
+            "homework."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "get hours to",
+            "hours get to",
+            "hours to get"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hours» trước «to» trong cụm «hours to get». Cả hai kiểu đều nói bạn khiến người khác làm một việc. Nếu đó là việc của người kia, như thợ hay nhân viên, bạn dùng được cả have lẫn get: I'll have the porter carry it hoặc I'll get the porter to carry it. Nếu bạn phải nhờ vả, thuyết phục mãi người kia mới chịu, chỉ get nói được ý đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "giao việc: have + người + V · get + người + to V ↔ phải thuyết phục: get + người + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG9NFZYV7H78D6T6TSPG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cả hai kiểu đều nói bạn khiến người khác làm một việc. Nếu đó là việc của người kia, như thợ hay nhân viên, bạn dùng được cả have lẫn get: I'll have the porter carry it hoặc I'll get the porter to carry it. Nếu bạn phải nhờ vả, thuyết phục mãi người kia mới chịu, chỉ get nói được ý đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc giao việc: have + người + V · get + người + to V ↔ phải thuyết phục: get + người + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG9P6XBTN3H7ZZVV5K96": [
+            {
+              "start": 19,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YG7Z8Y79P3ME6TM7RWT1",
+        "sourceKey": "mixed-01M9N7YG7Z8Y79P3ME6TM7RWT1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG7Z8Y79P3ME6TM7RWT1",
+        "sourceKey": "mixed-01M9N7YG7Z8Y79P3ME6TM7RWT1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG8DGMJEX2A01NZZKCBB",
+        "sourceKey": "mixed-01M9N7YG8DGMJEX2A01NZZKCBB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG8DGMJEX2A01NZZKCBB",
+        "sourceKey": "mixed-01M9N7YG8DGMJEX2A01NZZKCBB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG8TENPSJTAEKJ145KWM",
+        "sourceKey": "mixed-01M9N7YG8TENPSJTAEKJ145KWM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG8TENPSJTAEKJ145KWM",
+        "sourceKey": "mixed-01M9N7YG8TENPSJTAEKJ145KWM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG98D0Q5Q97F7BB5PDWM",
+        "sourceKey": "mixed-01M9N7YG98D0Q5Q97F7BB5PDWM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG98D0Q5Q97F7BB5PDWM",
+        "sourceKey": "mixed-01M9N7YG98D0Q5Q97F7BB5PDWM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG9NFZYV7H78D6T6TSPF",
+        "sourceKey": "mixed-01M9N7YG9NFZYV7H78D6T6TSPF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG9NFZYV7H78D6T6TSPF",
+        "sourceKey": "mixed-01M9N7YG9NFZYV7H78D6T6TSPF-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

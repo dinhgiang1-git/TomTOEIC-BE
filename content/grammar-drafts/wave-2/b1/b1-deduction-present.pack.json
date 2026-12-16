@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-deduction-present",
+  "lessonId": "01M9M3J5DK3DXQKJPNNPGKF8K3",
+  "sourceSha256": "edd327a806122172b720efef3b6707be2727a1387886e06492b0850a1fd86871",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5DK3DXQKJPNNPGKF8K4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5DK3DXQKJPNNPGKF8K4-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5DK3DXQKJPNNPGKF8K5",
+          "blankStart": 43,
+          "blankEnd": 54,
+          "options": [
+            "must You be",
+            "You be must",
+            "be You must",
+            "You must be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «You» trước «must» trong cụm «You must be».",
+            "«be» đứng sau «must» theo trật tự «You must be».",
+            "«be» ở cuối cụm «You must be», sau «must».",
+            "Trong câu này dùng «You must be». Khi những gì bạn thấy hoặc biết chỉ có một cách giải thích hợp lý, bạn dùng must để nói điều mình gần như chắc là đúng lúc này. Nghĩa của nó là chắc là, chắc hẳn. Sau must luôn là động từ nguyên thể: trước tính từ, danh từ hay cụm chỉ nơi chốn thì dùng must be, còn động từ thường thì đứng ngay sau must. Ví dụ: You've worked all day. You must be tired."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5DK3DXQKJPNNPGKF8K4-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5DW8W1N30SY85JT22DZ",
+          "blankStart": 24,
+          "blankEnd": 38,
+          "options": [
+            "be folder must",
+            "folder must be",
+            "folder be must",
+            "must folder be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» ở cuối cụm «folder must be», sau «must».",
+            "Trong câu này dùng «folder must be». Khi những gì bạn thấy hoặc biết chỉ có một cách giải thích hợp lý, bạn dùng must để nói điều mình gần như chắc là đúng lúc này. Nghĩa của nó là chắc là, chắc hẳn. Sau must luôn là động từ nguyên thể: trước tính từ, danh từ hay cụm chỉ nơi chốn thì dùng must be, còn động từ thường thì đứng ngay sau must. Ví dụ: You've worked all day. You must be tired.",
+            "«be» đứng sau «must» theo trật tự «folder must be».",
+            "Đặt «folder» trước «must» trong cụm «folder must be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5DK3DXQKJPNNPGKF8K4-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5DW8W1N30SY85JT22E2",
+          "tokens": [
+            "This",
+            "restaurant",
+            "is",
+            "always",
+            "full.",
+            "The",
+            "must",
+            "food",
+            "be",
+            "good."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "food be must",
+            "food must be",
+            "be food must"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «food» trước «must» trong cụm «food must be». Khi những gì bạn thấy hoặc biết chỉ có một cách giải thích hợp lý, bạn dùng must để nói điều mình gần như chắc là đúng lúc này. Nghĩa của nó là chắc là, chắc hẳn. Sau must luôn là động từ nguyên thể: trước tính từ, danh từ hay cụm chỉ nơi chốn thì dùng must be, còn động từ thường thì đứng ngay sau must. Ví dụ: You've worked all day. You must be tired."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must be + Adj / N / nơi chốn · S + must + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5DK3DXQKJPNNPGKF8K5",
+        "anchorSpans": [
+          {
+            "start": 43,
+            "end": 54,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi những gì bạn thấy hoặc biết chỉ có một cách giải thích hợp lý, bạn dùng must để nói điều mình gần như chắc là đúng lúc này. Nghĩa của nó là chắc là, chắc hẳn. Sau must luôn là động từ nguyên thể: trước tính từ, danh từ hay cụm chỉ nơi chốn thì dùng must be, còn động từ thường thì đứng ngay sau must. Ví dụ: You've worked all day. You must be tired.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must be + Adj / N / nơi chốn · S + must + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5DK3DXQKJPNNPGKF8K5": [
+            {
+              "start": 43,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5DW8W1N30SY85JT22DZ": [
+            {
+              "start": 24,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5DW8W1N30SY85JT22E2": [
+            {
+              "start": 36,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5E79WD08Y451BEXG7YQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5E79WD08Y451BEXG7YQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5E79WD08Y451BEXG7YR",
+          "blankStart": 42,
+          "blankEnd": 54,
+          "options": [
+            "can't the be",
+            "the can't be",
+            "be can't the",
+            "can't be the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «be» theo trật tự «can't be the».",
+            "«the» ở cuối cụm «can't be the», sau «be».",
+            "Đặt «can't» trước «be» trong cụm «can't be the».",
+            "Trong câu này dùng «can't be the». Khi những gì bạn thấy hay biết làm bạn gần như chắc một điều là không đúng, bạn dùng can't cùng động từ nguyên thể. Nghĩa là không thể nào, chắc chắn không phải. Cách lập giống must: can't be trước tính từ, danh từ, nơi chốn; còn động từ thường đứng ngay sau can't. Ví dụ: Tom only started yesterday, so he can't know the system yet."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5E79WD08Y451BEXG7YQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5E79WD08Y451BEXG7YT",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "hungry can't be",
+            "be can't hungry",
+            "can't be hungry",
+            "can't hungry be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«hungry» ở cuối cụm «can't be hungry», sau «be».",
+            "Đặt «can't» trước «be» trong cụm «can't be hungry».",
+            "Trong câu này dùng «can't be hungry». Khi những gì bạn thấy hay biết làm bạn gần như chắc một điều là không đúng, bạn dùng can't cùng động từ nguyên thể. Nghĩa là không thể nào, chắc chắn không phải. Cách lập giống must: can't be trước tính từ, danh từ, nơi chốn; còn động từ thường đứng ngay sau can't. Ví dụ: Tom only started yesterday, so he can't know the system yet.",
+            "«hungry» đứng sau «be» theo trật tự «can't be hungry»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5E79WD08Y451BEXG7YQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5E79WD08Y451BEXG7YV",
+          "tokens": [
+            "The",
+            "keys",
+            "be",
+            "can't",
+            "in",
+            "my",
+            "bag.",
+            "I've",
+            "checked",
+            "it",
+            "twice."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "can't in be",
+            "can't be in",
+            "in can't be"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «can't» trước «be» trong cụm «can't be in». Khi những gì bạn thấy hay biết làm bạn gần như chắc một điều là không đúng, bạn dùng can't cùng động từ nguyên thể. Nghĩa là không thể nào, chắc chắn không phải. Cách lập giống must: can't be trước tính từ, danh từ, nơi chốn; còn động từ thường đứng ngay sau can't. Ví dụ: Tom only started yesterday, so he can't know the system yet."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can't be + Adj / N / nơi chốn · S + can't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5E79WD08Y451BEXG7YR",
+        "anchorSpans": [
+          {
+            "start": 42,
+            "end": 54,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi những gì bạn thấy hay biết làm bạn gần như chắc một điều là không đúng, bạn dùng can't cùng động từ nguyên thể. Nghĩa là không thể nào, chắc chắn không phải. Cách lập giống must: can't be trước tính từ, danh từ, nơi chốn; còn động từ thường đứng ngay sau can't. Ví dụ: Tom only started yesterday, so he can't know the system yet.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can't be + Adj / N / nơi chốn · S + can't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5E79WD08Y451BEXG7YR": [
+            {
+              "start": 42,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5E79WD08Y451BEXG7YT": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5E79WD08Y451BEXG7YV": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5EJJYWCXGXEKR8MXSGD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5EJJYWCXGXEKR8MXSGD-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5EJJYWCXGXEKR8MXSGE",
+          "blankStart": 31,
+          "blankEnd": 43,
+          "options": [
+            "She be might",
+            "be She might",
+            "She might be",
+            "might She be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» đứng sau «might» theo trật tự «She might be».",
+            "«be» ở cuối cụm «She might be», sau «might».",
+            "Trong câu này dùng «She might be». Khi bạn thấy một điều có thể đúng nhưng chưa chắc, bạn dùng could, may hoặc might cùng động từ nguyên thể. Ba từ này gần như cùng nghĩa: có thể là, có lẽ. Ở đây could nói về bây giờ, không phải về quá khứ. Ví dụ: Nobody is answering at reception. They could be at lunch.",
+            "Đặt «She» trước «might» trong cụm «She might be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5EJJYWCXGXEKR8MXSGD-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5EJJYWCXGXEKR8MXSGF",
+          "blankStart": 35,
+          "blankEnd": 46,
+          "options": [
+            "It could be",
+            "could It be",
+            "be It could",
+            "It be could"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «It could be». Khi bạn thấy một điều có thể đúng nhưng chưa chắc, bạn dùng could, may hoặc might cùng động từ nguyên thể. Ba từ này gần như cùng nghĩa: có thể là, có lẽ. Ở đây could nói về bây giờ, không phải về quá khứ. Ví dụ: Nobody is answering at reception. They could be at lunch.",
+            "Đặt «It» trước «could» trong cụm «It could be».",
+            "«be» ở cuối cụm «It could be», sau «could».",
+            "«be» đứng sau «could» theo trật tự «It could be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5EJJYWCXGXEKR8MXSGD-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5EJJYWCXGXEKR8MXSGH",
+          "tokens": [
+            "That",
+            "man",
+            "at",
+            "the",
+            "could",
+            "door",
+            "be",
+            "the",
+            "delivery",
+            "driver."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "be door could",
+            "door be could",
+            "door could be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «door» trước «could» trong cụm «door could be». Khi bạn thấy một điều có thể đúng nhưng chưa chắc, bạn dùng could, may hoặc might cùng động từ nguyên thể. Ba từ này gần như cùng nghĩa: có thể là, có lẽ. Ở đây could nói về bây giờ, không phải về quá khứ. Ví dụ: Nobody is answering at reception. They could be at lunch."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + could / may / might + be + Adj / N / nơi chốn · S + could / may / might + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5EJJYWCXGXEKR8MXSGE",
+        "anchorSpans": [
+          {
+            "start": 31,
+            "end": 43,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi bạn thấy một điều có thể đúng nhưng chưa chắc, bạn dùng could, may hoặc might cùng động từ nguyên thể. Ba từ này gần như cùng nghĩa: có thể là, có lẽ. Ở đây could nói về bây giờ, không phải về quá khứ. Ví dụ: Nobody is answering at reception. They could be at lunch.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + could / may / might + be + Adj / N / nơi chốn · S + could / may / might + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5EJJYWCXGXEKR8MXSGE": [
+            {
+              "start": 31,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5EJJYWCXGXEKR8MXSGF": [
+            {
+              "start": 35,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5EJJYWCXGXEKR8MXSGH": [
+            {
+              "start": 16,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5F27KNP2MQD7BFRVRC8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5F27KNP2MQD7BFRVRC8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5F27KNP2MQD7BFRVRC9",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "not might be",
+            "might not be",
+            "be might not",
+            "might be not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «might» trước «not» trong cụm «might not be».",
+            "Trong câu này dùng «might not be». Câu đoán phủ định có hai dạng nghĩa rất khác nhau. May not và might not chỉ nêu một khả năng: có thể không, chưa chắc (The shop might not be open on Sunday). Couldn't thì giống can't: bạn gần như chắc là không đúng (The shop couldn't be open. It's three in the morning).",
+            "«be» ở cuối cụm «might not be», sau «not».",
+            "«be» đứng sau «not» theo trật tự «might not be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5F27KNP2MQD7BFRVRC8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5F49MHJARTDATTGHKTV",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "not client may",
+            "client may not",
+            "client not may",
+            "may client not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«not» ở cuối cụm «client may not», sau «may».",
+            "Trong câu này dùng «client may not». Câu đoán phủ định có hai dạng nghĩa rất khác nhau. May not và might not chỉ nêu một khả năng: có thể không, chưa chắc (The shop might not be open on Sunday). Couldn't thì giống can't: bạn gần như chắc là không đúng (The shop couldn't be open. It's three in the morning).",
+            "«not» đứng sau «may» theo trật tự «client may not».",
+            "Đặt «client» trước «may» trong cụm «client may not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5F27KNP2MQD7BFRVRC8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5F49MHJARTDATTGHKTW",
+          "tokens": [
+            "The",
+            "may",
+            "hotel",
+            "not",
+            "have",
+            "any",
+            "rooms",
+            "left",
+            "at",
+            "the",
+            "weekend."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not hotel may",
+            "hotel not may",
+            "hotel may not"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hotel» trước «may» trong cụm «hotel may not». Câu đoán phủ định có hai dạng nghĩa rất khác nhau. May not và might not chỉ nêu một khả năng: có thể không, chưa chắc (The shop might not be open on Sunday). Couldn't thì giống can't: bạn gần như chắc là không đúng (The shop couldn't be open. It's three in the morning)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may not / might not + V ↔ S + couldn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5F27KNP2MQD7BFRVRC9",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu đoán phủ định có hai dạng nghĩa rất khác nhau. May not và might not chỉ nêu một khả năng: có thể không, chưa chắc (The shop might not be open on Sunday). Couldn't thì giống can't: bạn gần như chắc là không đúng (The shop couldn't be open. It's three in the morning).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may not / might not + V ↔ S + couldn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5F27KNP2MQD7BFRVRC9": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5F49MHJARTDATTGHKTV": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5F49MHJARTDATTGHKTW": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5FGQQBCD789Y3F7B4S5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5FGQQBCD789Y3F7B4S5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5FGQQBCD789Y3F7B4S6",
+          "blankStart": 21,
+          "blankEnd": 31,
+          "options": [
+            "He must be",
+            "must He be",
+            "He be must",
+            "be He must"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «He must be». Khi đoán, từ bạn chọn cho người nghe biết bạn chắc đến đâu. Có lý do rõ ràng thì dùng must (chắc là đúng) hoặc can't (chắc là không đúng); chỉ thấy đó là một trong vài khả năng thì dùng may, might, could. Ví dụ: Tuấn is always here at eight, so he must be in the building now.",
+            "Đặt «He» trước «must» trong cụm «He must be».",
+            "«be» đứng sau «must» theo trật tự «He must be».",
+            "«be» ở cuối cụm «He must be», sau «must»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5FGQQBCD789Y3F7B4S5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5FHH0H8J706WZTKJPCZ",
+          "blankStart": 28,
+          "blankEnd": 39,
+          "options": [
+            "It might be",
+            "might It be",
+            "It be might",
+            "be It might"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «It might be». Khi đoán, từ bạn chọn cho người nghe biết bạn chắc đến đâu. Có lý do rõ ràng thì dùng must (chắc là đúng) hoặc can't (chắc là không đúng); chỉ thấy đó là một trong vài khả năng thì dùng may, might, could. Ví dụ: Tuấn is always here at eight, so he must be in the building now.",
+            "Đặt «It» trước «might» trong cụm «It might be».",
+            "«be» đứng sau «might» theo trật tự «It might be».",
+            "«be» ở cuối cụm «It might be», sau «might»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5FGQQBCD789Y3F7B4S5-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5FK63M5Q54HHBEM6BQ4",
+          "tokens": [
+            "Linh",
+            "was",
+            "the",
+            "last",
+            "person",
+            "to",
+            "use",
+            "the",
+            "stapler,",
+            "so",
+            "must",
+            "it",
+            "be",
+            "on",
+            "her",
+            "desk."
+          ],
+          "errorTokenStart": 10,
+          "errorTokenEnd": 13,
+          "correctionOptions": [
+            "it must be",
+            "be it must",
+            "it be must"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «it» trước «must» trong cụm «it must be». Khi đoán, từ bạn chọn cho người nghe biết bạn chắc đến đâu. Có lý do rõ ràng thì dùng must (chắc là đúng) hoặc can't (chắc là không đúng); chỉ thấy đó là một trong vài khả năng thì dùng may, might, could. Ví dụ: Tuấn is always here at eight, so he must be in the building now."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "must (chắc là) · may / might / could (có thể) · can't / couldn't (không thể nào)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5FGQQBCD789Y3F7B4S6",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đoán, từ bạn chọn cho người nghe biết bạn chắc đến đâu. Có lý do rõ ràng thì dùng must (chắc là đúng) hoặc can't (chắc là không đúng); chỉ thấy đó là một trong vài khả năng thì dùng may, might, could. Ví dụ: Tuấn is always here at eight, so he must be in the building now.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc must (chắc là) · may / might / could (có thể) · can't / couldn't (không thể nào)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5FGQQBCD789Y3F7B4S6": [
+            {
+              "start": 21,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5FHH0H8J706WZTKJPCZ": [
+            {
+              "start": 28,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5FK63M5Q54HHBEM6BQ4": [
+            {
+              "start": 48,
+              "end": 58,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5DK3DXQKJPNNPGKF8K4",
+        "sourceKey": "mixed-01M9M3J5DK3DXQKJPNNPGKF8K4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5DK3DXQKJPNNPGKF8K4",
+        "sourceKey": "mixed-01M9M3J5DK3DXQKJPNNPGKF8K4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5E79WD08Y451BEXG7YQ",
+        "sourceKey": "mixed-01M9M3J5E79WD08Y451BEXG7YQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5E79WD08Y451BEXG7YQ",
+        "sourceKey": "mixed-01M9M3J5E79WD08Y451BEXG7YQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5EJJYWCXGXEKR8MXSGD",
+        "sourceKey": "mixed-01M9M3J5EJJYWCXGXEKR8MXSGD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5EJJYWCXGXEKR8MXSGD",
+        "sourceKey": "mixed-01M9M3J5EJJYWCXGXEKR8MXSGD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5F27KNP2MQD7BFRVRC8",
+        "sourceKey": "mixed-01M9M3J5F27KNP2MQD7BFRVRC8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5F27KNP2MQD7BFRVRC8",
+        "sourceKey": "mixed-01M9M3J5F27KNP2MQD7BFRVRC8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5FGQQBCD789Y3F7B4S5",
+        "sourceKey": "mixed-01M9M3J5FGQQBCD789Y3F7B4S5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5FGQQBCD789Y3F7B4S5",
+        "sourceKey": "mixed-01M9M3J5FGQQBCD789Y3F7B4S5-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

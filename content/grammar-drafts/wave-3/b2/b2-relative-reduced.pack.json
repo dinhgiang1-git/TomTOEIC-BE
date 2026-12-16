@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-relative-reduced",
+  "lessonId": "01M9N7YH3R2R1CEEDXQJPBX388",
+  "sourceSha256": "8006d75522b91c92c0f6d7c33d350f7a657d791cbc5122a0ae6b7fd7f5e241f7",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YH3S7KTZBN1AP0DRMAB8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH3S7KTZBN1AP0DRMAB8-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH3S7KTZBN1AP0DRMAB9",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "man sitting by",
+            "man by sitting",
+            "sitting man by",
+            "by man sitting"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «man sitting by». Khi who, which hay that làm chủ ngữ của mệnh đề quan hệ và động từ đang ở thì tiếp diễn, bạn bỏ who, which, that cùng với be, chỉ giữ lại V-ing. Danh từ đứng trước chính là người hay vật đang làm việc đó. Ví dụ: The woman who is talking to Mr Lee is our new client → The woman talking to Mr Lee is our new client.",
+            "«by» đứng sau «sitting» theo trật tự «man sitting by».",
+            "Đặt «man» trước «sitting» trong cụm «man sitting by».",
+            "«by» ở cuối cụm «man sitting by», sau «sitting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH3S7KTZBN1AP0DRMAB8-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH3TZZ0W0Z62CY0HWT82",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "the you know",
+            "you know the",
+            "know you the",
+            "you the know"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «you know the», sau «know».",
+            "Trong câu này dùng «you know the». Khi who, which hay that làm chủ ngữ của mệnh đề quan hệ và động từ đang ở thì tiếp diễn, bạn bỏ who, which, that cùng với be, chỉ giữ lại V-ing. Danh từ đứng trước chính là người hay vật đang làm việc đó. Ví dụ: The woman who is talking to Mr Lee is our new client → The woman talking to Mr Lee is our new client.",
+            "Đặt «you» trước «know» trong cụm «you know the».",
+            "«the» đứng sau «know» theo trật tự «you know the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH3S7KTZBN1AP0DRMAB8-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH3V9MEBP6XCFYR83YV6",
+          "tokens": [
+            "The",
+            "waiting",
+            "customers",
+            "at",
+            "the",
+            "counter",
+            "don't",
+            "look",
+            "very",
+            "happy."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "at customers waiting",
+            "customers waiting at",
+            "customers at waiting"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «customers» trước «waiting» trong cụm «customers waiting at». Khi who, which hay that làm chủ ngữ của mệnh đề quan hệ và động từ đang ở thì tiếp diễn, bạn bỏ who, which, that cùng với be, chỉ giữ lại V-ing. Danh từ đứng trước chính là người hay vật đang làm việc đó. Ví dụ: The woman who is talking to Mr Lee is our new client → The woman talking to Mr Lee is our new client."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + V-ing (+ O / nơi chốn) = N + who / which / that + be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH3S7KTZBN1AP0DRMAB9",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi who, which hay that làm chủ ngữ của mệnh đề quan hệ và động từ đang ở thì tiếp diễn, bạn bỏ who, which, that cùng với be, chỉ giữ lại V-ing. Danh từ đứng trước chính là người hay vật đang làm việc đó. Ví dụ: The woman who is talking to Mr Lee is our new client → The woman talking to Mr Lee is our new client.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + V-ing (+ O / nơi chốn) = N + who / which / that + be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH3S7KTZBN1AP0DRMAB9": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH3TZZ0W0Z62CY0HWT82": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH3V9MEBP6XCFYR83YV6": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH47VNZFQNQ8EF2S79TD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH47VNZFQNQ8EF2S79TD-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH47VNZFQNQ8EF2S79TE",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "the living near",
+            "living the near",
+            "living near the",
+            "near living the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «living near the», sau «near».",
+            "«the» đứng sau «near» theo trật tự «living near the».",
+            "Trong câu này dùng «living near the». V-ing còn rút gọn được mệnh đề ở thì đơn khi nói về tình trạng hay thói quen kéo dài, không chỉ việc đang diễn ra. Bạn bỏ who, which, that và đổi động từ sang V-ing. Ví dụ: people who live near the airport → people living near the airport. Cả những động từ ít dùng ở thì tiếp diễn như contain, belong, include, want cũng rút gọn được theo cách này.",
+            "Đặt «living» trước «near» trong cụm «living near the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH47VNZFQNQ8EF2S79TD-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH48VBAG1WA2P59N257T",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "sent the client",
+            "sent client the",
+            "the sent client",
+            "client sent the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sent the client». V-ing còn rút gọn được mệnh đề ở thì đơn khi nói về tình trạng hay thói quen kéo dài, không chỉ việc đang diễn ra. Bạn bỏ who, which, that và đổi động từ sang V-ing. Ví dụ: people who live near the airport → people living near the airport. Cả những động từ ít dùng ở thì tiếp diễn như contain, belong, include, want cũng rút gọn được theo cách này.",
+            "«client» đứng sau «the» theo trật tự «sent the client».",
+            "Đặt «sent» trước «the» trong cụm «sent the client».",
+            "«client» ở cuối cụm «sent the client», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH47VNZFQNQ8EF2S79TD-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH48VBAG1WA2P59N257V",
+          "tokens": [
+            "Customers",
+            "to",
+            "wishing",
+            "return",
+            "an",
+            "item",
+            "must",
+            "keep",
+            "the",
+            "receipt."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "wishing return to",
+            "return wishing to",
+            "wishing to return"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «wishing» trước «to» trong cụm «wishing to return». V-ing còn rút gọn được mệnh đề ở thì đơn khi nói về tình trạng hay thói quen kéo dài, không chỉ việc đang diễn ra. Bạn bỏ who, which, that và đổi động từ sang V-ing. Ví dụ: people who live near the airport → people living near the airport. Cả những động từ ít dùng ở thì tiếp diễn như contain, belong, include, want cũng rút gọn được theo cách này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + V-ing = N + who / which / that + V (tình trạng, thói quen)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH47VNZFQNQ8EF2S79TE",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "V-ing còn rút gọn được mệnh đề ở thì đơn khi nói về tình trạng hay thói quen kéo dài, không chỉ việc đang diễn ra. Bạn bỏ who, which, that và đổi động từ sang V-ing. Ví dụ: people who live near the airport → people living near the airport. Cả những động từ ít dùng ở thì tiếp diễn như contain, belong, include, want cũng rút gọn được theo cách này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + V-ing = N + who / which / that + V (tình trạng, thói quen)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH47VNZFQNQ8EF2S79TE": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH48VBAG1WA2P59N257T": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH48VBAG1WA2P59N257V": [
+            {
+              "start": 10,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH4NM472BRCZZFDSF6TH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH4NM472BRCZZFDSF6TH-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH4WH61JCD4JR8R993HW",
+          "blankStart": 27,
+          "blankEnd": 40,
+          "options": [
+            "by be removed",
+            "be removed by",
+            "be by removed",
+            "removed be by"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«by» ở cuối cụm «be removed by», sau «removed».",
+            "Trong câu này dùng «be removed by». Khi mệnh đề quan hệ ở dạng bị động (be + V3), bạn bỏ who, which, that và be, chỉ giữ V3 (quá khứ phân từ). Lúc này danh từ không tự làm việc mà chịu tác động của việc đó. Ví dụ: a phone which was made in Korea → a phone made in Korea. Cách này dùng được cả cho việc đã xảy ra một lần: the email sent yesterday.",
+            "«by» đứng sau «removed» theo trật tự «be removed by».",
+            "Đặt «be» trước «removed» trong cụm «be removed by»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH4NM472BRCZZFDSF6TH-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH4PN6K5CED29076FN11",
+          "blankStart": 20,
+          "blankEnd": 31,
+          "options": [
+            "by sent the",
+            "sent the by",
+            "sent by the",
+            "the sent by"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «sent» trước «by» trong cụm «sent by the».",
+            "«the» đứng sau «by» theo trật tự «sent by the».",
+            "Trong câu này dùng «sent by the». Khi mệnh đề quan hệ ở dạng bị động (be + V3), bạn bỏ who, which, that và be, chỉ giữ V3 (quá khứ phân từ). Lúc này danh từ không tự làm việc mà chịu tác động của việc đó. Ví dụ: a phone which was made in Korea → a phone made in Korea. Cách này dùng được cả cho việc đã xảy ra một lần: the email sent yesterday.",
+            "«the» ở cuối cụm «sent by the», sau «by»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH4NM472BRCZZFDSF6TH-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH4QXRVM7PQ12YXN2N9Y",
+          "tokens": [
+            "Is",
+            "this",
+            "the",
+            "report",
+            "by",
+            "written",
+            "Mr",
+            "Tanaka?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "written by Mr",
+            "written Mr by",
+            "Mr written by"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «written» trước «by» trong cụm «written by Mr». Khi mệnh đề quan hệ ở dạng bị động (be + V3), bạn bỏ who, which, that và be, chỉ giữ V3 (quá khứ phân từ). Lúc này danh từ không tự làm việc mà chịu tác động của việc đó. Ví dụ: a phone which was made in Korea → a phone made in Korea. Cách này dùng được cả cho việc đã xảy ra một lần: the email sent yesterday."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + V3 (+ by …) = N + who / which / that + be + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH4NM472BRCZZFDSF6TJ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi mệnh đề quan hệ ở dạng bị động (be + V3), bạn bỏ who, which, that và be, chỉ giữ V3 (quá khứ phân từ). Lúc này danh từ không tự làm việc mà chịu tác động của việc đó. Ví dụ: a phone which was made in Korea → a phone made in Korea. Cách này dùng được cả cho việc đã xảy ra một lần: the email sent yesterday.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + V3 (+ by …) = N + who / which / that + be + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH4PN6K5CED29076FN11": [
+            {
+              "start": 20,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH4QXRVM7PQ12YXN2N9Y": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH53F9TRSJEY966DB4Z5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH53F9TRSJEY966DB4Z5-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH54VRB7QNMACQFCSKMT",
+          "blankStart": 20,
+          "blankEnd": 31,
+          "options": [
+            "to the last",
+            "the last to",
+            "last the to",
+            "the to last"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «the last to», sau «last».",
+            "Trong câu này dùng «the last to». Sau the first, the last hay the only, mệnh đề quan hệ hay được rút gọn bằng to V. Ví dụ: the first person who replied → the first person to reply. To V không mang thì nên dùng được cho cả hiện tại lẫn quá khứ, thì do động từ chính quyết định: She was the first to reply, He's always the last to leave.",
+            "Đặt «the» trước «last» trong cụm «the last to».",
+            "«to» đứng sau «last» theo trật tự «the last to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH53F9TRSJEY966DB4Z5-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH55Q1FFY4BBZ8PHN31W",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "the first to",
+            "first the to",
+            "the to first",
+            "to the first"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the first to». Sau the first, the last hay the only, mệnh đề quan hệ hay được rút gọn bằng to V. Ví dụ: the first person who replied → the first person to reply. To V không mang thì nên dùng được cho cả hiện tại lẫn quá khứ, thì do động từ chính quyết định: She was the first to reply, He's always the last to leave.",
+            "Đặt «the» trước «first» trong cụm «the first to».",
+            "«to» đứng sau «first» theo trật tự «the first to».",
+            "«to» ở cuối cụm «the first to», sau «first»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH53F9TRSJEY966DB4Z5-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH562F00YRJRH4P4E7A9",
+          "tokens": [
+            "I",
+            "wasn't",
+            "only",
+            "the",
+            "one",
+            "to",
+            "complain",
+            "about",
+            "the",
+            "noise."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the only one",
+            "one the only",
+            "the one only"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «only» trong cụm «the only one». Sau the first, the last hay the only, mệnh đề quan hệ hay được rút gọn bằng to V. Ví dụ: the first person who replied → the first person to reply. To V không mang thì nên dùng được cho cả hiện tại lẫn quá khứ, thì do động từ chính quyết định: She was the first to reply, He's always the last to leave."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the first / the last / the only (+ N / one) + to V = … + who / that + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH54VRB7QNMACQFCSKMS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau the first, the last hay the only, mệnh đề quan hệ hay được rút gọn bằng to V. Ví dụ: the first person who replied → the first person to reply. To V không mang thì nên dùng được cho cả hiện tại lẫn quá khứ, thì do động từ chính quyết định: She was the first to reply, He's always the last to leave.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the first / the last / the only (+ N / one) + to V = … + who / that + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH54VRB7QNMACQFCSKMT": [
+            {
+              "start": 20,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH55Q1FFY4BBZ8PHN31W": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH562F00YRJRH4P4E7A9": [
+            {
+              "start": 9,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH5JJ2Y158NEZC0XPY7Q",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH5JJ2Y158NEZC0XPY7Q-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH5JJ2Y158NEZC0XPY7R",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "woman who called",
+            "who woman called",
+            "woman called who",
+            "called woman who"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «woman who called». V-ing không dùng cho một việc chủ động đã xảy ra một lần và đã xong. Muốn nói về việc đó, bạn giữ who, which, that và động từ ở quá khứ: the woman who called you this morning. Nếu viết the woman calling you, người nghe sẽ hiểu là cô ấy đang gọi ngay lúc này.",
+            "Đặt «woman» trước «who» trong cụm «woman who called».",
+            "«called» đứng sau «who» theo trật tự «woman who called».",
+            "«called» ở cuối cụm «woman who called», sau «who»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH5JJ2Y158NEZC0XPY7Q-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH5K5YD8F48SQHEGTHDN",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "took waiter who",
+            "waiter who took",
+            "who waiter took",
+            "waiter took who"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«took» ở cuối cụm «waiter who took», sau «who».",
+            "Trong câu này dùng «waiter who took». V-ing không dùng cho một việc chủ động đã xảy ra một lần và đã xong. Muốn nói về việc đó, bạn giữ who, which, that và động từ ở quá khứ: the woman who called you this morning. Nếu viết the woman calling you, người nghe sẽ hiểu là cô ấy đang gọi ngay lúc này.",
+            "Đặt «waiter» trước «who» trong cụm «waiter who took».",
+            "«took» đứng sau «who» theo trật tự «waiter who took»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH5JJ2Y158NEZC0XPY7Q-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH5K5YD8F48SQHEGTHDP",
+          "tokens": [
+            "The",
+            "that",
+            "accident",
+            "happened",
+            "on",
+            "the",
+            "motorway",
+            "caused",
+            "long",
+            "delays."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "happened accident that",
+            "accident happened that",
+            "accident that happened"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «accident» trước «that» trong cụm «accident that happened». V-ing không dùng cho một việc chủ động đã xảy ra một lần và đã xong. Muốn nói về việc đó, bạn giữ who, which, that và động từ ở quá khứ: the woman who called you this morning. Nếu viết the woman calling you, người nghe sẽ hiểu là cô ấy đang gọi ngay lúc này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + who / which / that + V2 (việc đã xong một lần) ↔ N + V-ing (đang diễn ra)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH5JJ2Y158NEZC0XPY7R",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "V-ing không dùng cho một việc chủ động đã xảy ra một lần và đã xong. Muốn nói về việc đó, bạn giữ who, which, that và động từ ở quá khứ: the woman who called you this morning. Nếu viết the woman calling you, người nghe sẽ hiểu là cô ấy đang gọi ngay lúc này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + who / which / that + V2 (việc đã xong một lần) ↔ N + V-ing (đang diễn ra)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH5JJ2Y158NEZC0XPY7R": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH5K5YD8F48SQHEGTHDN": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH5K5YD8F48SQHEGTHDP": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YH3S7KTZBN1AP0DRMAB8",
+        "sourceKey": "mixed-01M9N7YH3S7KTZBN1AP0DRMAB8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH3S7KTZBN1AP0DRMAB8",
+        "sourceKey": "mixed-01M9N7YH3S7KTZBN1AP0DRMAB8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH47VNZFQNQ8EF2S79TD",
+        "sourceKey": "mixed-01M9N7YH47VNZFQNQ8EF2S79TD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH47VNZFQNQ8EF2S79TD",
+        "sourceKey": "mixed-01M9N7YH47VNZFQNQ8EF2S79TD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH4NM472BRCZZFDSF6TH",
+        "sourceKey": "mixed-01M9N7YH4NM472BRCZZFDSF6TH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH4NM472BRCZZFDSF6TH",
+        "sourceKey": "mixed-01M9N7YH4NM472BRCZZFDSF6TH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH53F9TRSJEY966DB4Z5",
+        "sourceKey": "mixed-01M9N7YH53F9TRSJEY966DB4Z5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH53F9TRSJEY966DB4Z5",
+        "sourceKey": "mixed-01M9N7YH53F9TRSJEY966DB4Z5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH5JJ2Y158NEZC0XPY7Q",
+        "sourceKey": "mixed-01M9N7YH5JJ2Y158NEZC0XPY7Q-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH5JJ2Y158NEZC0XPY7Q",
+        "sourceKey": "mixed-01M9N7YH5JJ2Y158NEZC0XPY7Q-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

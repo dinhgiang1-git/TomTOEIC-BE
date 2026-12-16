@@ -14,7 +14,7 @@ public class ApiErrors {
         return ResponseEntity.status(ex.getStatusCode()).body(ProblemDetail.forStatusAndDetail(ex.getStatusCode(), ex.getReason() == null ? "Yêu cầu không hợp lệ." : ex.getReason()));
     }
     @ExceptionHandler({MethodArgumentNotValidException.class, HttpMessageNotReadableException.class})
-    ProblemDetail invalid(Exception ex) { return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, "Thông tin không hợp lệ. Kiểm tra email, tên và mật khẩu (8–72 byte)."); }
+    ProblemDetail invalid(Exception ex) { return ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, "Thông tin không hợp lệ. Kiểm tra email, tên và mật khẩu (tối thiểu 4 ký tự, tối đa 72 byte UTF-8)."); }
     @ExceptionHandler(DataIntegrityViolationException.class)
     ProblemDetail duplicate(DataIntegrityViolationException ex) { return ProblemDetail.forStatusAndDetail(HttpStatus.CONFLICT, "Không thể tạo tài khoản với thông tin này."); }
 }

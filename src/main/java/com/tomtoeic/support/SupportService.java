@@ -51,7 +51,33 @@ public class SupportService {
         String id=UlidCreator.getMonotonicUlid().toString();
         db.sql("INSERT INTO support.messages(id,user_id,sender,body,image,client_request_id,request_hash) VALUES(:id,:user,:sender,:body,:image,:request,:hash)")
             .param("id",id).param("user",user).param("sender",sender).param("body",body).param("image",image,java.sql.Types.VARCHAR)
-            .param("request",request,java.sql.Types.VARCHAR).param("hash",hash).update();return one(user,id);
+            .param("request",request,java.sql.Types.VARCHAR).param("hash",hash).update();
+        if(sender.equals("learner")) db.sql("INSERT INTO support.email_outbox(message_id) VALUES(:id)").param("id",id).update();
+        return one(user,id);
+    }
+    @Transactional(readOnly=true) public Inbox inbox(String search,boolean unread,int page) {
+        if(page<0 || page>10000 || search.length()>120) throw bad("Bộ lọc không hợp lệ.");
+        String filter=" WHERE u.deactivated_at IS NULL AND (LOWER(u.display_name) LIKE :search ESCAPE '!' OR LOWER(u.email) LIKE :search ESCAPE '!')";
+        if(unread) filter+=" AND EXISTS(SELECT 1 FROM support.messages n WHERE n.user_id=u.id AND n.sender='learner' AND n.admin_read_at IS NULL)";
+        var rows=new ArrayList<>(db.sql("""
+            SELECT u.id AS user_id,u.display_name,u.email,m.id AS last_message_id,
+              CASE WHEN m.body='' THEN '[Ảnh đính kèm]' ELSE m.body END AS preview,m.sender,m.created_at AS updated_at,
+              (SELECT COUNT(*) FROM support.messages n WHERE n.user_id=u.id AND n.sender='learner' AND n.admin_read_at IS NULL) AS unread_count
+            FROM auth.users u JOIN support.messages m ON m.user_id=u.id
+            """+filter+" AND NOT EXISTS(SELECT 1 FROM support.messages newer WHERE newer.user_id=u.id AND (newer.created_at>m.created_at OR (newer.created_at=m.created_at AND newer.id>m.id))) ORDER BY m.created_at DESC,m.id DESC LIMIT 31 OFFSET :offset")
+            .param("search","%"+search.toLowerCase(Locale.ROOT).replace("!","!!").replace("%","!%").replace("_","!_")+"%")
+            .param("offset",page*30).query(Conversation.class).list());
+        boolean more=rows.size()>30;if(more) rows.removeLast();return new Inbox(List.copyOf(rows),page,more);
+    }
+    public long unreadCount(boolean admin,String user) {
+        return db.sql("SELECT COUNT(*) FROM support.messages m JOIN auth.users u ON u.id=m.user_id WHERE u.deactivated_at IS NULL AND "+(admin?"m.sender='learner' AND m.admin_read_at IS NULL":"m.user_id=:user AND m.sender='support' AND m.learner_read_at IS NULL"))
+            .param("user",user).query(Long.class).single();
+    }
+    public long conversations() {return db.sql("SELECT COUNT(DISTINCT m.user_id) FROM support.messages m JOIN auth.users u ON u.id=m.user_id WHERE u.deactivated_at IS NULL").query(Long.class).single();}
+    @Transactional public void read(String user,boolean admin,String throughId) {
+        active(user,true);var through=one(user,throughId);
+        db.sql("UPDATE support.messages SET "+(admin?"admin_read_at":"learner_read_at")+"=CURRENT_TIMESTAMP WHERE user_id=:user AND sender=:sender AND (created_at<:time OR (created_at=:time AND id<=:id))")
+            .param("user",user).param("sender",admin?"learner":"support").param("time",through.createdAt()).param("id",throughId).update();
     }
     static String validateImage(String image) {
         if(image==null) return null;

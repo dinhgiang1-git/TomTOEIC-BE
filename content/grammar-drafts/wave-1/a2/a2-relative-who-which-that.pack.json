@@ -1,0 +1,719 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-relative-who-which-that",
+  "lessonId": "01M9EYZ4FPFF1TZ421RZQ77403",
+  "sourceSha256": "96f8acd1f4cbbc1ff1b1bc286ed5679ab105a7dc2b7ec746675157445f107908",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ4FPFF1TZ421RZQ77404",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4FPFF1TZ421RZQ77404-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4FRM32KV6P8FXRSKCX7",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "woman who works",
+            "woman works who",
+            "who woman works",
+            "works woman who"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «woman who works». Mệnh đề quan hệ là một câu nhỏ đứng ngay sau danh từ để cho biết ta đang nói về người nào, vật nào. Khi danh từ chỉ người, ta mở đầu mệnh đề bằng who. Who thay cho he, she, they và làm chủ ngữ của mệnh đề: I have a friend. She lives in Paris. → I have a friend who lives in Paris.",
+            "«works» đứng sau «who» theo trật tự «woman who works».",
+            "Đặt «woman» trước «who» trong cụm «woman who works».",
+            "«works» ở cuối cụm «woman who works», sau «who»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4FPFF1TZ421RZQ77404-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4FRM32KV6P8FXRSKCX8",
+          "blankStart": 16,
+          "blankEnd": 26,
+          "options": [
+            "man is who",
+            "is man who",
+            "who man is",
+            "man who is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» đứng sau «who» theo trật tự «man who is».",
+            "«is» ở cuối cụm «man who is», sau «who».",
+            "Đặt «man» trước «who» trong cụm «man who is».",
+            "Trong câu này dùng «man who is». Mệnh đề quan hệ là một câu nhỏ đứng ngay sau danh từ để cho biết ta đang nói về người nào, vật nào. Khi danh từ chỉ người, ta mở đầu mệnh đề bằng who. Who thay cho he, she, they và làm chủ ngữ của mệnh đề: I have a friend. She lives in Paris. → I have a friend who lives in Paris."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4FPFF1TZ421RZQ77404-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ4FXD4GCK7W4JJWHS853",
+          "tokens": [
+            "The",
+            "who",
+            "boy",
+            "sits",
+            "next",
+            "to",
+            "me",
+            "is",
+            "from",
+            "Korea."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "boy sits who",
+            "boy who sits",
+            "sits boy who"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «boy» trước «who» trong cụm «boy who sits». Mệnh đề quan hệ là một câu nhỏ đứng ngay sau danh từ để cho biết ta đang nói về người nào, vật nào. Khi danh từ chỉ người, ta mở đầu mệnh đề bằng who. Who thay cho he, she, they và làm chủ ngữ của mệnh đề: I have a friend. She lives in Paris. → I have a friend who lives in Paris."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (người) + who + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4FQAHZJY7G3XJJHHRRF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mệnh đề quan hệ là một câu nhỏ đứng ngay sau danh từ để cho biết ta đang nói về người nào, vật nào. Khi danh từ chỉ người, ta mở đầu mệnh đề bằng who. Who thay cho he, she, they và làm chủ ngữ của mệnh đề: I have a friend. She lives in Paris. → I have a friend who lives in Paris.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (người) + who + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4FRM32KV6P8FXRSKCX7": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4FRM32KV6P8FXRSKCX8": [
+            {
+              "start": 16,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4G8K58P5AT4JQZNKHA6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4G8K58P5AT4JQZNKHA6-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4G9W5PHTHBHN83P0STD",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "goes bus which",
+            "bus goes which",
+            "bus which goes",
+            "which bus goes"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«goes» ở cuối cụm «bus which goes», sau «which».",
+            "«goes» đứng sau «which» theo trật tự «bus which goes».",
+            "Trong câu này dùng «bus which goes». Khi danh từ đứng trước chỉ đồ vật, sự việc, nơi chốn hoặc con vật, ta mở đầu mệnh đề quan hệ bằng which. Which thay cho it, they và làm chủ ngữ của mệnh đề: This is the bus. It goes to the airport. → This is the bus which goes to the airport.",
+            "Đặt «bus» trước «which» trong cụm «bus which goes»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4G8K58P5AT4JQZNKHA6-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4GBGG23PET73V9KKW3P",
+          "blankStart": 13,
+          "blankEnd": 29,
+          "options": [
+            "cheese was which",
+            "which cheese was",
+            "was cheese which",
+            "cheese which was"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«was» đứng sau «which» theo trật tự «cheese which was».",
+            "Đặt «cheese» trước «which» trong cụm «cheese which was».",
+            "«was» ở cuối cụm «cheese which was», sau «which».",
+            "Trong câu này dùng «cheese which was». Khi danh từ đứng trước chỉ đồ vật, sự việc, nơi chốn hoặc con vật, ta mở đầu mệnh đề quan hệ bằng which. Which thay cho it, they và làm chủ ngữ của mệnh đề: This is the bus. It goes to the airport. → This is the bus which goes to the airport."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4G8K58P5AT4JQZNKHA6-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ4GEX8YE0NQ47S5X3T7M",
+          "tokens": [
+            "The",
+            "which",
+            "shop",
+            "sells",
+            "fresh",
+            "bread",
+            "is",
+            "closed",
+            "today."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "sells shop which",
+            "shop which sells",
+            "shop sells which"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «shop» trước «which» trong cụm «shop which sells». Khi danh từ đứng trước chỉ đồ vật, sự việc, nơi chốn hoặc con vật, ta mở đầu mệnh đề quan hệ bằng which. Which thay cho it, they và làm chủ ngữ của mệnh đề: This is the bus. It goes to the airport. → This is the bus which goes to the airport."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (vật, con vật) + which + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4G9W5PHTHBHN83P0STD",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi danh từ đứng trước chỉ đồ vật, sự việc, nơi chốn hoặc con vật, ta mở đầu mệnh đề quan hệ bằng which. Which thay cho it, they và làm chủ ngữ của mệnh đề: This is the bus. It goes to the airport. → This is the bus which goes to the airport.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (vật, con vật) + which + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4G9W5PHTHBHN83P0STD": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4GBGG23PET73V9KKW3P": [
+            {
+              "start": 13,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4GT949JDTCGWS6AKTN4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4GT949JDTCGWS6AKTN4-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4GV0XRY5W2SJZWX0KD7",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "lives man that",
+            "that man lives",
+            "man lives that",
+            "man that lives"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«lives» ở cuối cụm «man that lives», sau «that».",
+            "Đặt «man» trước «that» trong cụm «man that lives».",
+            "«lives» đứng sau «that» theo trật tự «man that lives».",
+            "Trong câu này dùng «man that lives». Trong loại mệnh đề quan hệ này, that có thể thay cho cả who lẫn which, nghĩa không đổi: the man that lives next door, the bus that goes to the airport. That rất phổ biến trong lời nói hằng ngày, nhất là khi nói về đồ vật. Khi nói về người, who vẫn được dùng nhiều hơn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4GT949JDTCGWS6AKTN4-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4GV0XRY5W2SJZWX0KD8",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "goes bus that",
+            "bus that goes",
+            "bus goes that",
+            "that bus goes"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«goes» ở cuối cụm «bus that goes», sau «that».",
+            "Trong câu này dùng «bus that goes». Trong loại mệnh đề quan hệ này, that có thể thay cho cả who lẫn which, nghĩa không đổi: the man that lives next door, the bus that goes to the airport. That rất phổ biến trong lời nói hằng ngày, nhất là khi nói về đồ vật. Khi nói về người, who vẫn được dùng nhiều hơn.",
+            "«goes» đứng sau «that» theo trật tự «bus that goes».",
+            "Đặt «bus» trước «that» trong cụm «bus that goes»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4GT949JDTCGWS6AKTN4-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ4GX6YPJZF3CQ57T2HPY",
+          "tokens": [
+            "It's",
+            "the",
+            "best",
+            "that",
+            "restaurant",
+            "is",
+            "open",
+            "on",
+            "Sundays."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "restaurant that is",
+            "restaurant is that",
+            "is restaurant that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «restaurant» trước «that» trong cụm «restaurant that is». Trong loại mệnh đề quan hệ này, that có thể thay cho cả who lẫn which, nghĩa không đổi: the man that lives next door, the bus that goes to the airport. That rất phổ biến trong lời nói hằng ngày, nhất là khi nói về đồ vật. Khi nói về người, who vẫn được dùng nhiều hơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (người / vật) + that + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4GV0XRY5W2SJZWX0KD7",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong loại mệnh đề quan hệ này, that có thể thay cho cả who lẫn which, nghĩa không đổi: the man that lives next door, the bus that goes to the airport. That rất phổ biến trong lời nói hằng ngày, nhất là khi nói về đồ vật. Khi nói về người, who vẫn được dùng nhiều hơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (người / vật) + that + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4GV0XRY5W2SJZWX0KD7": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4GV0XRY5W2SJZWX0KD8": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4GX6YPJZF3CQ57T2HPY": [
+            {
+              "start": 14,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4H9CWYJPP2GK7TXVAQ7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4H9CWYJPP2GK7TXVAQ7-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4HAZBZBBFEQR2YCW650",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "that book I",
+            "book that I",
+            "I book that",
+            "book I that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «book» trước «that» trong cụm «book that I».",
+            "Trong câu này dùng «book that I». Ở các mẫu trên, who, which, that là chủ ngữ của mệnh đề quan hệ. Chúng cũng có thể là tân ngữ, khi trong mệnh đề đã có một chủ ngữ khác: This is the book. I bought it yesterday. → This is the book (that) I bought yesterday. Trong trường hợp này, người ta thường bỏ hẳn who, which, that, nhất là trong lời nói.",
+            "«I» ở cuối cụm «book that I», sau «that».",
+            "«I» đứng sau «that» theo trật tự «book that I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4H9CWYJPP2GK7TXVAQ7-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4HBJS94SRD6QJ95424G",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "we man who",
+            "man who we",
+            "man we who",
+            "who man we"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«we» ở cuối cụm «man who we», sau «who».",
+            "Trong câu này dùng «man who we». Ở các mẫu trên, who, which, that là chủ ngữ của mệnh đề quan hệ. Chúng cũng có thể là tân ngữ, khi trong mệnh đề đã có một chủ ngữ khác: This is the book. I bought it yesterday. → This is the book (that) I bought yesterday. Trong trường hợp này, người ta thường bỏ hẳn who, which, that, nhất là trong lời nói.",
+            "«we» đứng sau «who» theo trật tự «man who we».",
+            "Đặt «man» trước «who» trong cụm «man who we»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4H9CWYJPP2GK7TXVAQ7-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ4HEK84H5AS022KEDE0G",
+          "tokens": [
+            "The",
+            "that",
+            "cake",
+            "you",
+            "made",
+            "was",
+            "delicious."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "cake that you",
+            "you cake that",
+            "cake you that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «cake» trước «that» trong cụm «cake that you». Ở các mẫu trên, who, which, that là chủ ngữ của mệnh đề quan hệ. Chúng cũng có thể là tân ngữ, khi trong mệnh đề đã có một chủ ngữ khác: This is the book. I bought it yesterday. → This is the book (that) I bought yesterday. Trong trường hợp này, người ta thường bỏ hẳn who, which, that, nhất là trong lời nói."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + (who / which / that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4HAZBZBBFEQR2YCW650",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở các mẫu trên, who, which, that là chủ ngữ của mệnh đề quan hệ. Chúng cũng có thể là tân ngữ, khi trong mệnh đề đã có một chủ ngữ khác: This is the book. I bought it yesterday. → This is the book (that) I bought yesterday. Trong trường hợp này, người ta thường bỏ hẳn who, which, that, nhất là trong lời nói.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + (who / which / that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4HAZBZBBFEQR2YCW650": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4HBJS94SRD6QJ95424G": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4HXK2GQK8FKTHWH4CQ9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4HXK2GQK8FKTHWH4CQ9-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4J1HA27NB2DB75W5NSW",
+          "blankStart": 9,
+          "blankEnd": 22,
+          "options": [
+            "won which the",
+            "which the won",
+            "which won the",
+            "the which won"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «which» trước «won» trong cụm «which won the».",
+            "«the» đứng sau «won» theo trật tự «which won the».",
+            "Trong câu này dùng «which won the». Mệnh đề quan hệ luôn đứng ngay sau danh từ mà nó nói rõ. Khi danh từ đó là chủ ngữ của cả câu, mệnh đề quan hệ sẽ nằm giữa chủ ngữ và động từ chính: The man who lives next door is a doctor. Động từ chính (is) chia theo danh từ đứng trước mệnh đề (the man), không theo danh từ đứng gần nó nhất.",
+            "«the» ở cuối cụm «which won the», sau «won»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4HXK2GQK8FKTHWH4CQ9-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ4JCH5R9F3F0Q6Z27R1C",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "broke who the",
+            "the who broke",
+            "who broke the",
+            "who the broke"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «who» trước «broke» trong cụm «who broke the».",
+            "«the» ở cuối cụm «who broke the», sau «broke».",
+            "Trong câu này dùng «who broke the». Mệnh đề quan hệ luôn đứng ngay sau danh từ mà nó nói rõ. Khi danh từ đó là chủ ngữ của cả câu, mệnh đề quan hệ sẽ nằm giữa chủ ngữ và động từ chính: The man who lives next door is a doctor. Động từ chính (is) chia theo danh từ đứng trước mệnh đề (the man), không theo danh từ đứng gần nó nhất.",
+            "«the» đứng sau «broke» theo trật tự «who broke the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4HXK2GQK8FKTHWH4CQ9-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4HZHZPR1BB95S3A7D84",
+          "tokens": [
+            "The",
+            "who",
+            "man",
+            "lives",
+            "next",
+            "door",
+            "is",
+            "a",
+            "doctor."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "man lives who",
+            "lives man who",
+            "man who lives"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «man» trước «who» trong cụm «man who lives». Mệnh đề quan hệ luôn đứng ngay sau danh từ mà nó nói rõ. Khi danh từ đó là chủ ngữ của cả câu, mệnh đề quan hệ sẽ nằm giữa chủ ngữ và động từ chính: The man who lives next door is a doctor. Động từ chính (is) chia theo danh từ đứng trước mệnh đề (the man), không theo danh từ đứng gần nó nhất."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "The + N + who / which / that … + V chính",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4HZHZPR1BB95S3A7D84",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mệnh đề quan hệ luôn đứng ngay sau danh từ mà nó nói rõ. Khi danh từ đó là chủ ngữ của cả câu, mệnh đề quan hệ sẽ nằm giữa chủ ngữ và động từ chính: The man who lives next door is a doctor. Động từ chính (is) chia theo danh từ đứng trước mệnh đề (the man), không theo danh từ đứng gần nó nhất.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc The + N + who / which / that … + V chính."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4J1HA27NB2DB75W5NSW": [
+            {
+              "start": 9,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4HZHZPR1BB95S3A7D84": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4JF38R5DCB44JKKNJGN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4JF38R5DCB44JKKNJGN-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ4JKHAQBDTAEVKS17H2R",
+          "blankStart": 11,
+          "blankEnd": 21,
+          "options": [
+            "bus that I",
+            "bus I that",
+            "I bus that",
+            "that bus I"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «bus that I». Nhiều động từ đi kèm giới từ: talk to, listen to, look for, work with, live in, wait for. Khi người hay vật đứng sau giới từ ấy được thay bằng who, which, that (hoặc được bỏ đi), giới từ vẫn ở nguyên chỗ sau động từ, tức là cuối mệnh đề quan hệ: I spoke to a man. → the man I spoke to.",
+            "«I» đứng sau «that» theo trật tự «bus that I».",
+            "«I» ở cuối cụm «bus that I», sau «that».",
+            "Đặt «bus» trước «that» trong cụm «bus that I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4JF38R5DCB44JKKNJGN-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ4JM9150DM5TD90KJJV8",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "girl that Tom",
+            "Tom girl that",
+            "that girl Tom",
+            "girl Tom that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «girl that Tom». Nhiều động từ đi kèm giới từ: talk to, listen to, look for, work with, live in, wait for. Khi người hay vật đứng sau giới từ ấy được thay bằng who, which, that (hoặc được bỏ đi), giới từ vẫn ở nguyên chỗ sau động từ, tức là cuối mệnh đề quan hệ: I spoke to a man. → the man I spoke to.",
+            "«Tom» ở cuối cụm «girl that Tom», sau «that».",
+            "Đặt «girl» trước «that» trong cụm «girl that Tom».",
+            "«Tom» đứng sau «that» theo trật tự «girl that Tom»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4JF38R5DCB44JKKNJGN-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ4JN3K49YBXRCVKK49FH",
+          "tokens": [
+            "This",
+            "is",
+            "the",
+            "which",
+            "company",
+            "I",
+            "work",
+            "for."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "company which I",
+            "company I which",
+            "I company which"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «company» trước «which» trong cụm «company which I». Nhiều động từ đi kèm giới từ: talk to, listen to, look for, work with, live in, wait for. Khi người hay vật đứng sau giới từ ấy được thay bằng who, which, that (hoặc được bỏ đi), giới từ vẫn ở nguyên chỗ sau động từ, tức là cuối mệnh đề quan hệ: I spoke to a man. → the man I spoke to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + (who / which / that) + S + V + giới từ",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4JF38R5DCB44JKKNJGP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Nhiều động từ đi kèm giới từ: talk to, listen to, look for, work with, live in, wait for. Khi người hay vật đứng sau giới từ ấy được thay bằng who, which, that (hoặc được bỏ đi), giới từ vẫn ở nguyên chỗ sau động từ, tức là cuối mệnh đề quan hệ: I spoke to a man. → the man I spoke to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + (who / which / that) + S + V + giới từ."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4JKHAQBDTAEVKS17H2R": [
+            {
+              "start": 11,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ4FPFF1TZ421RZQ77404",
+        "sourceKey": "mixed-01M9EYZ4FPFF1TZ421RZQ77404-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4FPFF1TZ421RZQ77404",
+        "sourceKey": "mixed-01M9EYZ4FPFF1TZ421RZQ77404-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4G8K58P5AT4JQZNKHA6",
+        "sourceKey": "mixed-01M9EYZ4G8K58P5AT4JQZNKHA6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4G8K58P5AT4JQZNKHA6",
+        "sourceKey": "mixed-01M9EYZ4G8K58P5AT4JQZNKHA6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4GT949JDTCGWS6AKTN4",
+        "sourceKey": "mixed-01M9EYZ4GT949JDTCGWS6AKTN4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4GT949JDTCGWS6AKTN4",
+        "sourceKey": "mixed-01M9EYZ4GT949JDTCGWS6AKTN4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4H9CWYJPP2GK7TXVAQ7",
+        "sourceKey": "mixed-01M9EYZ4H9CWYJPP2GK7TXVAQ7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4H9CWYJPP2GK7TXVAQ7",
+        "sourceKey": "mixed-01M9EYZ4H9CWYJPP2GK7TXVAQ7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4HXK2GQK8FKTHWH4CQ9",
+        "sourceKey": "mixed-01M9EYZ4HXK2GQK8FKTHWH4CQ9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4HXK2GQK8FKTHWH4CQ9",
+        "sourceKey": "mixed-01M9EYZ4HXK2GQK8FKTHWH4CQ9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4JF38R5DCB44JKKNJGN",
+        "sourceKey": "mixed-01M9EYZ4JF38R5DCB44JKKNJGN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4JF38R5DCB44JKKNJGN",
+        "sourceKey": "mixed-01M9EYZ4JF38R5DCB44JKKNJGN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-would-rather-prefer",
+  "lessonId": "01M9M3J5BQM3DAEF7K6S9N58CS",
+  "sourceSha256": "96f77c2f5d245fa8cd209856b1fe81309c056936acebb56a6ee1baf0388c5261",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5BQM3DAEF7K6S9N58CT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5BQM3DAEF7K6S9N58CT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5BQM3DAEF7K6S9N58CW",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "boss would rather",
+            "rather boss would",
+            "would boss rather",
+            "boss rather would"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «boss would rather». Dùng would rather khi bạn chọn làm một việc thay vì một việc khác. Nghĩa là … thì hơn, hoặc thà … còn hơn. Sau would rather là động từ nguyên thể không có to, và would giữ nguyên với mọi chủ ngữ: She'd rather take the train. Muốn nói rõ việc không chọn thì thêm than + động từ nguyên thể: We'd rather eat here than queue outside.",
+            "«rather» ở cuối cụm «boss would rather», sau «would».",
+            "Đặt «boss» trước «would» trong cụm «boss would rather».",
+            "«rather» đứng sau «would» theo trật tự «boss would rather»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5BQM3DAEF7K6S9N58CT-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5BSA0KNC8N0B0RJXTVJ",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "would rather pay",
+            "pay would rather",
+            "rather would pay",
+            "would pay rather"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would rather pay». Dùng would rather khi bạn chọn làm một việc thay vì một việc khác. Nghĩa là … thì hơn, hoặc thà … còn hơn. Sau would rather là động từ nguyên thể không có to, và would giữ nguyên với mọi chủ ngữ: She'd rather take the train. Muốn nói rõ việc không chọn thì thêm than + động từ nguyên thể: We'd rather eat here than queue outside.",
+            "«pay» ở cuối cụm «would rather pay», sau «rather».",
+            "Đặt «would» trước «rather» trong cụm «would rather pay».",
+            "«pay» đứng sau «rather» theo trật tự «would rather pay»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5BQM3DAEF7K6S9N58CT-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5BSA0KNC8N0B0RJXTVN",
+          "tokens": [
+            "Tom",
+            "rather",
+            "would",
+            "email",
+            "the",
+            "supplier",
+            "than",
+            "call",
+            "him."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "email would rather",
+            "would email rather",
+            "would rather email"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «would» trước «rather» trong cụm «would rather email». Dùng would rather khi bạn chọn làm một việc thay vì một việc khác. Nghĩa là … thì hơn, hoặc thà … còn hơn. Sau would rather là động từ nguyên thể không có to, và would giữ nguyên với mọi chủ ngữ: She'd rather take the train. Muốn nói rõ việc không chọn thì thêm than + động từ nguyên thể: We'd rather eat here than queue outside."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather ('d rather) + V (+ than + V) · Would + S + rather + V or V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5BQM3DAEF7K6S9N58CV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng would rather khi bạn chọn làm một việc thay vì một việc khác. Nghĩa là … thì hơn, hoặc thà … còn hơn. Sau would rather là động từ nguyên thể không có to, và would giữ nguyên với mọi chủ ngữ: She'd rather take the train. Muốn nói rõ việc không chọn thì thêm than + động từ nguyên thể: We'd rather eat here than queue outside.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather ('d rather) + V (+ than + V) · Would + S + rather + V or V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5BQM3DAEF7K6S9N58CW": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5BSA0KNC8N0B0RJXTVJ": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5C51N7J6TQ3FGRK1Y84",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5C51N7J6TQ3FGRK1Y84-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5C51N7J6TQ3FGRK1Y88",
+          "blankStart": 15,
+          "blankEnd": 31,
+          "options": [
+            "would not rather",
+            "would rather not",
+            "not would rather",
+            "rather would not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«not» đứng sau «rather» theo trật tự «would rather not».",
+            "Trong câu này dùng «would rather not». Muốn nói mình không muốn làm một việc, hoặc muốn từ chối cho lịch sự, bạn dùng would rather not + động từ nguyên thể. Câu này nghe nhẹ nhàng hơn I don't want to. Not đứng sau rather, ngay trước động từ: I'd rather not drive at night.",
+            "«not» ở cuối cụm «would rather not», sau «rather».",
+            "Đặt «would» trước «rather» trong cụm «would rather not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5C51N7J6TQ3FGRK1Y84-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5C81F037AS2T21Y1QWX",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "would rather not",
+            "not would rather",
+            "rather would not",
+            "would not rather"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would rather not». Muốn nói mình không muốn làm một việc, hoặc muốn từ chối cho lịch sự, bạn dùng would rather not + động từ nguyên thể. Câu này nghe nhẹ nhàng hơn I don't want to. Not đứng sau rather, ngay trước động từ: I'd rather not drive at night.",
+            "«not» ở cuối cụm «would rather not», sau «rather».",
+            "Đặt «would» trước «rather» trong cụm «would rather not».",
+            "«not» đứng sau «rather» theo trật tự «would rather not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5C51N7J6TQ3FGRK1Y84-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5C81F037AS2T21Y1QX1",
+          "tokens": [
+            "Hoa",
+            "rather",
+            "would",
+            "not",
+            "work",
+            "late",
+            "on",
+            "her",
+            "birthday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not would rather",
+            "would rather not",
+            "would not rather"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «would» trước «rather» trong cụm «would rather not». Muốn nói mình không muốn làm một việc, hoặc muốn từ chối cho lịch sự, bạn dùng would rather not + động từ nguyên thể. Câu này nghe nhẹ nhàng hơn I don't want to. Not đứng sau rather, ngay trước động từ: I'd rather not drive at night."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather not ('d rather not) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5C51N7J6TQ3FGRK1Y85",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói mình không muốn làm một việc, hoặc muốn từ chối cho lịch sự, bạn dùng would rather not + động từ nguyên thể. Câu này nghe nhẹ nhàng hơn I don't want to. Not đứng sau rather, ngay trước động từ: I'd rather not drive at night.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather not ('d rather not) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5C51N7J6TQ3FGRK1Y88": [
+            {
+              "start": 15,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5C81F037AS2T21Y1QWX": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5CH8SV3NAP4KBXTMGBH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5CH8SV3NAP4KBXTMGBH-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5CM3BFG8Q04HC4XQZPP",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "you prefer working",
+            "working you prefer",
+            "prefer you working",
+            "you working prefer"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you prefer working». Prefer nghĩa là thích hơn, thường dùng cho sở thích chung, tức là điều đúng với bạn trong nhiều lúc. Prefer là động từ thường nên chia theo chủ ngữ và thì: he prefers, I preferred, Do you prefer …? Sau prefer là danh từ hoặc V-ing; muốn nêu cái không chọn thì thêm to + danh từ hoặc V-ing: My son prefers juice to milk.",
+            "«working» ở cuối cụm «you prefer working», sau «prefer».",
+            "Đặt «you» trước «prefer» trong cụm «you prefer working».",
+            "«working» đứng sau «prefer» theo trật tự «you prefer working»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5CH8SV3NAP4KBXTMGBH-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5CS56SSWF1DYN83SJJX",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "you travelling prefer",
+            "travelling you prefer",
+            "prefer you travelling",
+            "you prefer travelling"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«travelling» đứng sau «prefer» theo trật tự «you prefer travelling».",
+            "«travelling» ở cuối cụm «you prefer travelling», sau «prefer».",
+            "Đặt «you» trước «prefer» trong cụm «you prefer travelling».",
+            "Trong câu này dùng «you prefer travelling». Prefer nghĩa là thích hơn, thường dùng cho sở thích chung, tức là điều đúng với bạn trong nhiều lúc. Prefer là động từ thường nên chia theo chủ ngữ và thì: he prefers, I preferred, Do you prefer …? Sau prefer là danh từ hoặc V-ing; muốn nêu cái không chọn thì thêm to + danh từ hoặc V-ing: My son prefers juice to milk."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5CH8SV3NAP4KBXTMGBH-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5CJA98M3CNRHE0NA805",
+          "tokens": [
+            "I",
+            "tea",
+            "prefer",
+            "to",
+            "coffee",
+            "in",
+            "the",
+            "afternoon."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "prefer tea to",
+            "prefer to tea",
+            "to prefer tea"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «prefer» trước «tea» trong cụm «prefer tea to». Prefer nghĩa là thích hơn, thường dùng cho sở thích chung, tức là điều đúng với bạn trong nhiều lúc. Prefer là động từ thường nên chia theo chủ ngữ và thì: he prefers, I preferred, Do you prefer …? Sau prefer là danh từ hoặc V-ing; muốn nêu cái không chọn thì thêm to + danh từ hoặc V-ing: My son prefers juice to milk."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + prefer(s) + N / V-ing (+ to + N / V-ing) · Do you prefer + N / V-ing or …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5CJA98M3CNRHE0NA805",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Prefer nghĩa là thích hơn, thường dùng cho sở thích chung, tức là điều đúng với bạn trong nhiều lúc. Prefer là động từ thường nên chia theo chủ ngữ và thì: he prefers, I preferred, Do you prefer …? Sau prefer là danh từ hoặc V-ing; muốn nêu cái không chọn thì thêm to + danh từ hoặc V-ing: My son prefers juice to milk.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + prefer(s) + N / V-ing (+ to + N / V-ing) · Do you prefer + N / V-ing or …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5CM3BFG8Q04HC4XQZPP": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5CJA98M3CNRHE0NA805": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5CZDGZ4AG2FGC983B9J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5CZDGZ4AG2FGC983B9J-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5D392755Y0HBM4E4EEJ",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "to you prefer",
+            "prefer you to",
+            "you to prefer",
+            "you prefer to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «you prefer to», sau «prefer».",
+            "Đặt «you» trước «prefer» trong cụm «you prefer to».",
+            "«to» đứng sau «prefer» theo trật tự «you prefer to».",
+            "Trong câu này dùng «you prefer to». Would prefer cũng nghĩa là thích hơn, nhưng nói về điều bạn muốn trong một lần cụ thể, như bây giờ, tối nay hay cuối tuần này. Nó nghe lịch sự, giống would like. Sau would prefer là danh từ hoặc to + động từ nguyên thể: I'd prefer a table outside, please. I'd prefer to finish this tomorrow."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5CZDGZ4AG2FGC983B9J-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5D392755Y0HBM4E4EEN",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "to would prefer",
+            "would to prefer",
+            "would prefer to",
+            "prefer would to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «would prefer to», sau «prefer».",
+            "«to» đứng sau «prefer» theo trật tự «would prefer to».",
+            "Trong câu này dùng «would prefer to». Would prefer cũng nghĩa là thích hơn, nhưng nói về điều bạn muốn trong một lần cụ thể, như bây giờ, tối nay hay cuối tuần này. Nó nghe lịch sự, giống would like. Sau would prefer là danh từ hoặc to + động từ nguyên thể: I'd prefer a table outside, please. I'd prefer to finish this tomorrow.",
+            "Đặt «would» trước «prefer» trong cụm «would prefer to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5CZDGZ4AG2FGC983B9J-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5D392755Y0HBM4E4EEW",
+          "tokens": [
+            "Would",
+            "prefer",
+            "you",
+            "to",
+            "sit",
+            "inside?",
+            "It's",
+            "getting",
+            "cold."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you to prefer",
+            "you prefer to",
+            "to you prefer"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «prefer» trong cụm «you prefer to». Would prefer cũng nghĩa là thích hơn, nhưng nói về điều bạn muốn trong một lần cụ thể, như bây giờ, tối nay hay cuối tuần này. Nó nghe lịch sự, giống would like. Sau would prefer là danh từ hoặc to + động từ nguyên thể: I'd prefer a table outside, please. I'd prefer to finish this tomorrow."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would prefer ('d prefer) + N / to V · Would you prefer + N / to V (or …)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5CZDGZ4AG2FGC983B9K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Would prefer cũng nghĩa là thích hơn, nhưng nói về điều bạn muốn trong một lần cụ thể, như bây giờ, tối nay hay cuối tuần này. Nó nghe lịch sự, giống would like. Sau would prefer là danh từ hoặc to + động từ nguyên thể: I'd prefer a table outside, please. I'd prefer to finish this tomorrow.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would prefer ('d prefer) + N / to V · Would you prefer + N / to V (or …)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5D392755Y0HBM4E4EEJ": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5DBY69C4RZHZ63FVT06",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5DBY69C4RZHZ63FVT06-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5DBY69C4RZHZ63FVT0A",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "to would prefer",
+            "would prefer to",
+            "prefer would to",
+            "would to prefer"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «would prefer to», sau «prefer».",
+            "Trong câu này dùng «would prefer to». Khi việc bạn chọn ở dạng to V, đứng sau prefer hoặc would prefer, thì việc bạn không chọn đứng sau rather than và thường là động từ nguyên thể không có to: I'd prefer to walk home rather than take a taxi. Prefer + to V cũng dùng một mình, không cần phần so sánh, nghĩa gần như prefer + V-ing: I prefer to work in silence.",
+            "Đặt «would» trước «prefer» trong cụm «would prefer to».",
+            "«to» đứng sau «prefer» theo trật tự «would prefer to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5DBY69C4RZHZ63FVT06-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5DBY69C4RZHZ63FVT07",
+          "blankStart": 29,
+          "blankEnd": 47,
+          "options": [
+            "than online rather",
+            "online than rather",
+            "online rather than",
+            "rather online than"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«than» ở cuối cụm «online rather than», sau «rather».",
+            "«than» đứng sau «rather» theo trật tự «online rather than».",
+            "Trong câu này dùng «online rather than». Khi việc bạn chọn ở dạng to V, đứng sau prefer hoặc would prefer, thì việc bạn không chọn đứng sau rather than và thường là động từ nguyên thể không có to: I'd prefer to walk home rather than take a taxi. Prefer + to V cũng dùng một mình, không cần phần so sánh, nghĩa gần như prefer + V-ing: I prefer to work in silence.",
+            "Đặt «online» trước «rather» trong cụm «online rather than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5DBY69C4RZHZ63FVT06-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5DBY69C4RZHZ63FVT08",
+          "tokens": [
+            "I'd",
+            "to",
+            "prefer",
+            "take",
+            "a",
+            "taxi",
+            "rather",
+            "than",
+            "wait",
+            "for",
+            "the",
+            "bus",
+            "in",
+            "the",
+            "rain."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "prefer to take",
+            "take prefer to",
+            "prefer take to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «prefer» trước «to» trong cụm «prefer to take». Khi việc bạn chọn ở dạng to V, đứng sau prefer hoặc would prefer, thì việc bạn không chọn đứng sau rather than và thường là động từ nguyên thể không có to: I'd prefer to walk home rather than take a taxi. Prefer + to V cũng dùng một mình, không cần phần so sánh, nghĩa gần như prefer + V-ing: I prefer to work in silence."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + prefer(s) + to V (+ rather than + V) · S + would prefer + to V + rather than + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5DBY69C4RZHZ63FVT07",
+        "anchorSpans": [
+          {
+            "start": 29,
+            "end": 47,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi việc bạn chọn ở dạng to V, đứng sau prefer hoặc would prefer, thì việc bạn không chọn đứng sau rather than và thường là động từ nguyên thể không có to: I'd prefer to walk home rather than take a taxi. Prefer + to V cũng dùng một mình, không cần phần so sánh, nghĩa gần như prefer + V-ing: I prefer to work in silence.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + prefer(s) + to V (+ rather than + V) · S + would prefer + to V + rather than + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5DBY69C4RZHZ63FVT0A": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5DBY69C4RZHZ63FVT07": [
+            {
+              "start": 29,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5DBY69C4RZHZ63FVT08": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5BQM3DAEF7K6S9N58CT",
+        "sourceKey": "mixed-01M9M3J5BQM3DAEF7K6S9N58CT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5BQM3DAEF7K6S9N58CT",
+        "sourceKey": "mixed-01M9M3J5BQM3DAEF7K6S9N58CT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5C51N7J6TQ3FGRK1Y84",
+        "sourceKey": "mixed-01M9M3J5C51N7J6TQ3FGRK1Y84-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5C51N7J6TQ3FGRK1Y84",
+        "sourceKey": "mixed-01M9M3J5C51N7J6TQ3FGRK1Y84-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5CH8SV3NAP4KBXTMGBH",
+        "sourceKey": "mixed-01M9M3J5CH8SV3NAP4KBXTMGBH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5CH8SV3NAP4KBXTMGBH",
+        "sourceKey": "mixed-01M9M3J5CH8SV3NAP4KBXTMGBH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5CZDGZ4AG2FGC983B9J",
+        "sourceKey": "mixed-01M9M3J5CZDGZ4AG2FGC983B9J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5CZDGZ4AG2FGC983B9J",
+        "sourceKey": "mixed-01M9M3J5CZDGZ4AG2FGC983B9J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5DBY69C4RZHZ63FVT06",
+        "sourceKey": "mixed-01M9M3J5DBY69C4RZHZ63FVT06-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5DBY69C4RZHZ63FVT06",
+        "sourceKey": "mixed-01M9M3J5DBY69C4RZHZ63FVT06-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-past-was-were",
+  "lessonId": "01M94NSMX361W8P1E782B6XHND",
+  "sourceSha256": "7c4c6c1bd8593314f71a83e6d5124baa9466d3205e168e576df1ebdf55952f1c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMX361W8P1E782B6XHNE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMX361W8P1E782B6XHNE-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMX44FNGFNMVQ3GVWJ7Z",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "was Tran very",
+            "very Tran was",
+            "Tran was very",
+            "Tran very was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Tran» trước «was» trong cụm «Tran was very».",
+            "«very» ở cuối cụm «Tran was very», sau «was».",
+            "Trong câu này dùng «Tran was very». Was và were là dạng quá khứ của be. Chúng nói về một lúc đã qua đúng những điều mà am, is, are nói về hiện tại: ai đó là ai, thế nào, ở đâu. Cách đổi rất đều: am và is thành was, are thành were. Vì vậy I, he, she, it, danh từ số ít và danh từ không đếm được đi với was; you, we, they và danh từ số nhiều đi với were.",
+            "«very» đứng sau «was» theo trật tự «Tran was very»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMX361W8P1E782B6XHNE-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMX5PVN7G30KZY5YQ8SN",
+          "blankStart": 9,
+          "blankEnd": 18,
+          "options": [
+            "I were on",
+            "were I on",
+            "I on were",
+            "on I were"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I were on». Was và were là dạng quá khứ của be. Chúng nói về một lúc đã qua đúng những điều mà am, is, are nói về hiện tại: ai đó là ai, thế nào, ở đâu. Cách đổi rất đều: am và is thành was, are thành were. Vì vậy I, he, she, it, danh từ số ít và danh từ không đếm được đi với was; you, we, they và danh từ số nhiều đi với were.",
+            "Đặt «I» trước «were» trong cụm «I were on».",
+            "«on» đứng sau «were» theo trật tự «I were on».",
+            "«on» ở cuối cụm «I were on», sau «were»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMX361W8P1E782B6XHNE-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMX7742STCA9VTVFXYZY",
+          "tokens": [
+            "The",
+            "were",
+            "children",
+            "very",
+            "hungry",
+            "after",
+            "school."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "very children were",
+            "children very were",
+            "children were very"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «children» trước «were» trong cụm «children were very». Was và were là dạng quá khứ của be. Chúng nói về một lúc đã qua đúng những điều mà am, is, are nói về hiện tại: ai đó là ai, thế nào, ở đâu. Cách đổi rất đều: am và is thành was, are thành were. Vì vậy I, he, she, it, danh từ số ít và danh từ không đếm được đi với was; you, we, they và danh từ số nhiều đi với were."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / he / she / it + was · you / we / they + were",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMX44FNGFNMVQ3GVWJ7Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Was và were là dạng quá khứ của be. Chúng nói về một lúc đã qua đúng những điều mà am, is, are nói về hiện tại: ai đó là ai, thế nào, ở đâu. Cách đổi rất đều: am và is thành was, are thành were. Vì vậy I, he, she, it, danh từ số ít và danh từ không đếm được đi với was; you, we, they và danh từ số nhiều đi với were.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / he / she / it + was · you / we / they + were."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMX44FNGFNMVQ3GVWJ7Z": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMX5PVN7G30KZY5YQ8SN": [
+            {
+              "start": 9,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMX7742STCA9VTVFXYZY": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMXFJX85SZE2XQZZ0NES",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMXFJX85SZE2XQZZ0NES-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMXFJX85SZE2XQZZ0NET",
+          "blankStart": 2,
+          "blankEnd": 11,
+          "options": [
+            "was Da in",
+            "Da was in",
+            "in was Da",
+            "was in Da"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«Da» đứng sau «in» theo trật tự «was in Da».",
+            "«Da» ở cuối cụm «was in Da», sau «in».",
+            "Đặt «was» trước «in» trong cụm «was in Da».",
+            "Trong câu này dùng «was in Da». Chọn am / is / are hay was / were là tuỳ câu nói về lúc nào: bây giờ thì dùng hiện tại, một lúc đã qua thì dùng was, were. Câu nói về quá khứ thường có một cụm chỉ thời gian đi kèm: yesterday (hôm qua), last + night / week / month / year / tên ngày (… trước), một khoảng thời gian + ago (cách đây…), hoặc in + một năm đã qua."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMXFJX85SZE2XQZZ0NES-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSMXPWB5NH3RW2BQ3SPEG",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "were Singapore in",
+            "in were Singapore",
+            "were in Singapore",
+            "Singapore were in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«Singapore» đứng sau «in» theo trật tự «were in Singapore».",
+            "Đặt «were» trước «in» trong cụm «were in Singapore».",
+            "Trong câu này dùng «were in Singapore». Chọn am / is / are hay was / were là tuỳ câu nói về lúc nào: bây giờ thì dùng hiện tại, một lúc đã qua thì dùng was, were. Câu nói về quá khứ thường có một cụm chỉ thời gian đi kèm: yesterday (hôm qua), last + night / week / month / year / tên ngày (… trước), một khoảng thời gian + ago (cách đây…), hoặc in + một năm đã qua.",
+            "«Singapore» ở cuối cụm «were in Singapore», sau «in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMXFJX85SZE2XQZZ0NES-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSMXPWB5NH3RW2BQ3SPEJ",
+          "tokens": [
+            "My",
+            "were",
+            "parents",
+            "in",
+            "Japan",
+            "in",
+            "2018."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "parents were in",
+            "in parents were",
+            "parents in were"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «parents» trước «were» trong cụm «parents were in». Chọn am / is / are hay was / were là tuỳ câu nói về lúc nào: bây giờ thì dùng hiện tại, một lúc đã qua thì dùng was, were. Câu nói về quá khứ thường có một cụm chỉ thời gian đi kèm: yesterday (hôm qua), last + night / week / month / year / tên ngày (… trước), một khoảng thời gian + ago (cách đây…), hoặc in + một năm đã qua."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "was / were + yesterday · last + N · khoảng thời gian + ago · in + năm",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMXFJX85SZE2XQZZ0NET",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 11,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Chọn am / is / are hay was / were là tuỳ câu nói về lúc nào: bây giờ thì dùng hiện tại, một lúc đã qua thì dùng was, were. Câu nói về quá khứ thường có một cụm chỉ thời gian đi kèm: yesterday (hôm qua), last + night / week / month / year / tên ngày (… trước), một khoảng thời gian + ago (cách đây…), hoặc in + một năm đã qua.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc was / were + yesterday · last + N · khoảng thời gian + ago · in + năm."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMXFJX85SZE2XQZZ0NET": [
+            {
+              "start": 2,
+              "end": 11,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMY1N87NFDCKS8DP56P1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMY1N87NFDCKS8DP56P1-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMY1N87NFDCKS8DP56P2",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "work wasn't at",
+            "at wasn't work",
+            "wasn't at work",
+            "wasn't work at"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«work» ở cuối cụm «wasn't at work», sau «at».",
+            "Đặt «wasn't» trước «at» trong cụm «wasn't at work».",
+            "Trong câu này dùng «wasn't at work». Câu phủ định thêm not sau was hoặc were; khi nói và viết thân mật thường viết gọn thành wasn't, weren't. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ, giống cách hỏi với am, is, are. Câu trả lời ngắn gồm Yes hoặc No, một đại từ và was / were (hoặc wasn't / weren't).",
+            "«work» đứng sau «at» theo trật tự «wasn't at work»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMY1N87NFDCKS8DP56P1-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMY1N87NFDCKS8DP56P4",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "hotel the near",
+            "the near hotel",
+            "near the hotel",
+            "the hotel near"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «the» trước «hotel» trong cụm «the hotel near».",
+            "«near» đứng sau «hotel» theo trật tự «the hotel near».",
+            "«near» ở cuối cụm «the hotel near», sau «hotel».",
+            "Trong câu này dùng «the hotel near». Câu phủ định thêm not sau was hoặc were; khi nói và viết thân mật thường viết gọn thành wasn't, weren't. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ, giống cách hỏi với am, is, are. Câu trả lời ngắn gồm Yes hoặc No, một đại từ và was / were (hoặc wasn't / weren't)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMY1N87NFDCKS8DP56P1-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMY1N87NFDCKS8DP56P5",
+          "tokens": [
+            "Were",
+            "at",
+            "you",
+            "the",
+            "meeting",
+            "yesterday?",
+            "-",
+            "No,",
+            "I",
+            "wasn't."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you the at",
+            "you at the",
+            "the you at"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «at» trong cụm «you at the». Câu phủ định thêm not sau was hoặc were; khi nói và viết thân mật thường viết gọn thành wasn't, weren't. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ, giống cách hỏi với am, is, are. Câu trả lời ngắn gồm Yes hoặc No, một đại từ và was / were (hoặc wasn't / weren't)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wasn't / weren't · Was / Were + S …? · Yes, S + was · No, S + wasn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMY1N87NFDCKS8DP56P2",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu phủ định thêm not sau was hoặc were; khi nói và viết thân mật thường viết gọn thành wasn't, weren't. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ, giống cách hỏi với am, is, are. Câu trả lời ngắn gồm Yes hoặc No, một đại từ và was / were (hoặc wasn't / weren't).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wasn't / weren't · Was / Were + S …? · Yes, S + was · No, S + wasn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMY1N87NFDCKS8DP56P2": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMY1N87NFDCKS8DP56P4": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMY1N87NFDCKS8DP56P5": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMYFYFAGCZW9SXF29GPG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMYFYFAGCZW9SXF29GPG-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMYGJ1PFH6Z7JHV5H56S",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "was long a",
+            "a was long",
+            "was a long",
+            "long was a"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«long» đứng sau «a» theo trật tự «was a long».",
+            "Đặt «was» trước «a» trong cụm «was a long».",
+            "Trong câu này dùng «was a long». There was và there were là dạng quá khứ của there is, there are: dùng để nói ở một nơi, vào một lúc đã qua, có người hay vật gì. Chọn was hay were theo danh từ đứng sau, không theo there. Phủ định: there wasn't, there weren't. Câu hỏi và trả lời ngắn: Was there…? - Yes, there was. / No, there wasn't. Were there…? - Yes, there were. / No, there weren't.",
+            "«long» ở cuối cụm «was a long», sau «a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMYFYFAGCZW9SXF29GPG-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMYGJ1PFH6Z7JHV5H56T",
+          "blankStart": 6,
+          "blankEnd": 15,
+          "options": [
+            "was a lot",
+            "lot was a",
+            "was lot a",
+            "a was lot"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was a lot». There was và there were là dạng quá khứ của there is, there are: dùng để nói ở một nơi, vào một lúc đã qua, có người hay vật gì. Chọn was hay were theo danh từ đứng sau, không theo there. Phủ định: there wasn't, there weren't. Câu hỏi và trả lời ngắn: Was there…? - Yes, there was. / No, there wasn't. Were there…? - Yes, there were. / No, there weren't.",
+            "«lot» ở cuối cụm «was a lot», sau «a».",
+            "«lot» đứng sau «a» theo trật tự «was a lot».",
+            "Đặt «was» trước «a» trong cụm «was a lot»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMYFYFAGCZW9SXF29GPG-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMYH3M6VNFG5X4XTAQN0",
+          "tokens": [
+            "There",
+            "three",
+            "were",
+            "emails",
+            "from",
+            "the",
+            "customer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "emails were three",
+            "were emails three",
+            "were three emails"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «were» trước «three» trong cụm «were three emails». There was và there were là dạng quá khứ của there is, there are: dùng để nói ở một nơi, vào một lúc đã qua, có người hay vật gì. Chọn was hay were theo danh từ đứng sau, không theo there. Phủ định: there wasn't, there weren't. Câu hỏi và trả lời ngắn: Was there…? - Yes, there was. / No, there wasn't. Were there…? - Yes, there were. / No, there weren't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there was + N số ít / không đếm được · there were + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMYGJ1PFH6Z7JHV5H56S",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "There was và there were là dạng quá khứ của there is, there are: dùng để nói ở một nơi, vào một lúc đã qua, có người hay vật gì. Chọn was hay were theo danh từ đứng sau, không theo there. Phủ định: there wasn't, there weren't. Câu hỏi và trả lời ngắn: Was there…? - Yes, there was. / No, there wasn't. Were there…? - Yes, there were. / No, there weren't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there was + N số ít / không đếm được · there were + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMYGJ1PFH6Z7JHV5H56S": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMYGJ1PFH6Z7JHV5H56T": [
+            {
+              "start": 6,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMYH3M6VNFG5X4XTAQN0": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMYWDBVX6PPDJKRWV1VJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMYWDBVX6PPDJKRWV1VJ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMYXG3E93JHDQCSKS90A",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "was born in",
+            "born was in",
+            "in was born",
+            "was in born"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was born in». Để nói ai đó sinh năm nào hay sinh ở đâu, tiếng Anh dùng was born hoặc were born (được sinh ra). Born không tự làm động từ của câu, nó cần be đứng trước. Việc một người sinh ra là chuyện đã qua nên ta dùng was, were chứ không dùng am, is, are. Câu hỏi: Where / When + was / were + chủ ngữ + born?",
+            "Đặt «was» trước «born» trong cụm «was born in».",
+            "«in» ở cuối cụm «was born in», sau «born».",
+            "«in» đứng sau «born» theo trật tự «was born in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMYWDBVX6PPDJKRWV1VJ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMYXG3E93JHDQCSKS90B",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "born was in",
+            "was born in",
+            "in was born",
+            "was in born"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «was» trước «born» trong cụm «was born in».",
+            "Trong câu này dùng «was born in». Để nói ai đó sinh năm nào hay sinh ở đâu, tiếng Anh dùng was born hoặc were born (được sinh ra). Born không tự làm động từ của câu, nó cần be đứng trước. Việc một người sinh ra là chuyện đã qua nên ta dùng was, were chứ không dùng am, is, are. Câu hỏi: Where / When + was / were + chủ ngữ + born?",
+            "«in» ở cuối cụm «was born in», sau «born».",
+            "«in» đứng sau «born» theo trật tự «was born in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMYWDBVX6PPDJKRWV1VJ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSMYZ55F9TFQ0DSDV9FV0",
+          "tokens": [
+            "The",
+            "twins",
+            "born",
+            "were",
+            "in",
+            "March."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "were in born",
+            "were born in",
+            "in were born"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «were» trước «born» trong cụm «were born in». Để nói ai đó sinh năm nào hay sinh ở đâu, tiếng Anh dùng was born hoặc were born (được sinh ra). Born không tự làm động từ của câu, nó cần be đứng trước. Việc một người sinh ra là chuyện đã qua nên ta dùng was, were chứ không dùng am, is, are. Câu hỏi: Where / When + was / were + chủ ngữ + born?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were born + in + năm / nơi · Where / When + was / were + S + born?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMYXG3E93JHDQCSKS90A",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói ai đó sinh năm nào hay sinh ở đâu, tiếng Anh dùng was born hoặc were born (được sinh ra). Born không tự làm động từ của câu, nó cần be đứng trước. Việc một người sinh ra là chuyện đã qua nên ta dùng was, were chứ không dùng am, is, are. Câu hỏi: Where / When + was / were + chủ ngữ + born?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were born + in + năm / nơi · Where / When + was / were + S + born?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMYXG3E93JHDQCSKS90A": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMYXG3E93JHDQCSKS90B": [
+            {
+              "start": 11,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMYZ55F9TFQ0DSDV9FV0": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMX361W8P1E782B6XHNE",
+        "sourceKey": "mixed-01M94NSMX361W8P1E782B6XHNE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMX361W8P1E782B6XHNE",
+        "sourceKey": "mixed-01M94NSMX361W8P1E782B6XHNE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMXFJX85SZE2XQZZ0NES",
+        "sourceKey": "mixed-01M94NSMXFJX85SZE2XQZZ0NES-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMXFJX85SZE2XQZZ0NES",
+        "sourceKey": "mixed-01M94NSMXFJX85SZE2XQZZ0NES-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMY1N87NFDCKS8DP56P1",
+        "sourceKey": "mixed-01M94NSMY1N87NFDCKS8DP56P1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMY1N87NFDCKS8DP56P1",
+        "sourceKey": "mixed-01M94NSMY1N87NFDCKS8DP56P1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMYFYFAGCZW9SXF29GPG",
+        "sourceKey": "mixed-01M94NSMYFYFAGCZW9SXF29GPG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMYFYFAGCZW9SXF29GPG",
+        "sourceKey": "mixed-01M94NSMYFYFAGCZW9SXF29GPG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMYWDBVX6PPDJKRWV1VJ",
+        "sourceKey": "mixed-01M94NSMYWDBVX6PPDJKRWV1VJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMYWDBVX6PPDJKRWV1VJ",
+        "sourceKey": "mixed-01M94NSMYWDBVX6PPDJKRWV1VJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1015 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-present-continuous",
+  "lessonId": "01M94NSMHVVQ8JKHSF55311AMX",
+  "sourceSha256": "56373cab137379f41d0b514b060a938f6767a0a0c4742ba05c7d3a2762606e7c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMHVVQ8JKHSF55311AMY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMHVVQ8JKHSF55311AMY-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMJ663MS415F03CT6A29",
+          "blankStart": 21,
+          "blankEnd": 36,
+          "options": [
+            "schedule at the",
+            "at schedule the",
+            "the schedule at",
+            "schedule the at"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «schedule at the». Thì hiện tại tiếp diễn dùng khi một việc đang diễn ra đúng lúc bạn nói: việc đó đã bắt đầu từ trước và đến giờ vẫn chưa xong. Tiếng Việt thường diễn đạt bằng chữ đang. Câu hay đi với now (bây giờ), right now (ngay bây giờ), at the moment (lúc này).",
+            "Đặt «schedule» trước «at» trong cụm «schedule at the».",
+            "«the» ở cuối cụm «schedule at the», sau «at».",
+            "«the» đứng sau «at» theo trật tự «schedule at the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMHVVQ8JKHSF55311AMY-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMJ7ET2SK57GG85HP1A7",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "standing the at",
+            "at standing the",
+            "standing at the",
+            "the standing at"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «at» theo trật tự «standing at the».",
+            "Đặt «standing» trước «at» trong cụm «standing at the».",
+            "Trong câu này dùng «standing at the». Thì hiện tại tiếp diễn dùng khi một việc đang diễn ra đúng lúc bạn nói: việc đó đã bắt đầu từ trước và đến giờ vẫn chưa xong. Tiếng Việt thường diễn đạt bằng chữ đang. Câu hay đi với now (bây giờ), right now (ngay bây giờ), at the moment (lúc này).",
+            "«the» ở cuối cụm «standing at the», sau «at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMHVVQ8JKHSF55311AMY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMJ86F16WM4V5D4MY6D2",
+          "tokens": [
+            "My",
+            "parents",
+            "are",
+            "watching",
+            "at",
+            "TV",
+            "the",
+            "moment."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "the TV at",
+            "TV the at",
+            "TV at the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «TV» trước «at» trong cụm «TV at the». Thì hiện tại tiếp diễn dùng khi một việc đang diễn ra đúng lúc bạn nói: việc đó đã bắt đầu từ trước và đến giờ vẫn chưa xong. Tiếng Việt thường diễn đạt bằng chữ đang. Câu hay đi với now (bây giờ), right now (ngay bây giờ), at the moment (lúc này)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + V-ing (+ now / right now / at the moment)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMJ2JCRZP2Y05TRJHZVV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì hiện tại tiếp diễn dùng khi một việc đang diễn ra đúng lúc bạn nói: việc đó đã bắt đầu từ trước và đến giờ vẫn chưa xong. Tiếng Việt thường diễn đạt bằng chữ đang. Câu hay đi với now (bây giờ), right now (ngay bây giờ), at the moment (lúc này).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + V-ing (+ now / right now / at the moment)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSMJDP5FAWVYKHNJZBB2M",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMJDP5FAWVYKHNJZBB2M-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMJFKZK8T1KBXKWTKWT2",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "colleagues eating are",
+            "eating colleagues are",
+            "colleagues are eating",
+            "are colleagues eating"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«eating» đứng sau «are» theo trật tự «colleagues are eating».",
+            "«eating» ở cuối cụm «colleagues are eating», sau «are».",
+            "Trong câu này dùng «colleagues are eating». Câu khẳng định tiếp diễn luôn có đủ hai phần: be (am, is, are) và động từ thêm -ing. I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are. Be đã đổi theo chủ ngữ nên động từ -ing giữ nguyên với mọi chủ ngữ.",
+            "Đặt «colleagues» trước «are» trong cụm «colleagues are eating»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMJDP5FAWVYKHNJZBB2M-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMJHA025RRQTZ82QTDC0",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "are guests checking",
+            "checking guests are",
+            "guests are checking",
+            "guests checking are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «guests» trước «are» trong cụm «guests are checking».",
+            "«checking» ở cuối cụm «guests are checking», sau «are».",
+            "Trong câu này dùng «guests are checking». Câu khẳng định tiếp diễn luôn có đủ hai phần: be (am, is, are) và động từ thêm -ing. I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are. Be đã đổi theo chủ ngữ nên động từ -ing giữ nguyên với mọi chủ ngữ.",
+            "«checking» đứng sau «are» theo trật tự «guests are checking»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMJDP5FAWVYKHNJZBB2M-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMJMX9X3KS39XWGBM4K6",
+          "tokens": [
+            "The",
+            "is",
+            "printer",
+            "working",
+            "again."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "printer is working",
+            "working printer is",
+            "printer working is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «printer» trước «is» trong cụm «printer is working». Câu khẳng định tiếp diễn luôn có đủ hai phần: be (am, is, are) và động từ thêm -ing. I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are. Be đã đổi theo chủ ngữ nên động từ -ing giữ nguyên với mọi chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I am + V-ing · he / she / it is + V-ing · you / we / they are + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMJECMFVC73AG39Y4YWX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu khẳng định tiếp diễn luôn có đủ hai phần: be (am, is, are) và động từ thêm -ing. I đi với am; he, she, it và danh từ số ít đi với is; you, we, they và danh từ số nhiều đi với are. Be đã đổi theo chủ ngữ nên động từ -ing giữ nguyên với mọi chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I am + V-ing · he / she / it is + V-ing · you / we / they are + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMJFKZK8T1KBXKWTKWT2": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMJTNS5HH9ZGEZV777BG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMJTNS5HH9ZGEZV777BG-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMJTNS5HH9ZGEZV777BJ",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "driving to the",
+            "to driving the",
+            "the driving to",
+            "driving the to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «driving to the». Phần lớn động từ chỉ cần thêm -ing vào dạng gốc. Động từ tận cùng bằng e câm (chữ e không được đọc) thì bỏ e rồi thêm -ing: make → making, write → writing. Động từ tận cùng bằng ie đổi ie thành y: lie → lying, tie → tying. Động từ tận cùng bằng y giữ nguyên y: play → playing, study → studying.",
+            "Đặt «driving» trước «to» trong cụm «driving to the».",
+            "«the» ở cuối cụm «driving to the», sau «to».",
+            "«the» đứng sau «to» theo trật tự «driving to the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMJTNS5HH9ZGEZV777BG-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMJTNS5HH9ZGEZV777BK",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "a making cup",
+            "making a cup",
+            "making cup a",
+            "cup making a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «making» trước «a» trong cụm «making a cup».",
+            "Trong câu này dùng «making a cup». Phần lớn động từ chỉ cần thêm -ing vào dạng gốc. Động từ tận cùng bằng e câm (chữ e không được đọc) thì bỏ e rồi thêm -ing: make → making, write → writing. Động từ tận cùng bằng ie đổi ie thành y: lie → lying, tie → tying. Động từ tận cùng bằng y giữ nguyên y: play → playing, study → studying.",
+            "«cup» đứng sau «a» theo trật tự «making a cup».",
+            "«cup» ở cuối cụm «making a cup», sau «a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMJTNS5HH9ZGEZV777BG-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMJTNS5HH9ZGEZV777BM",
+          "tokens": [
+            "The",
+            "is",
+            "cat",
+            "lying",
+            "on",
+            "the",
+            "sofa."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "cat lying is",
+            "cat is lying",
+            "lying cat is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «cat» trước «is» trong cụm «cat is lying». Phần lớn động từ chỉ cần thêm -ing vào dạng gốc. Động từ tận cùng bằng e câm (chữ e không được đọc) thì bỏ e rồi thêm -ing: make → making, write → writing. Động từ tận cùng bằng ie đổi ie thành y: lie → lying, tie → tying. Động từ tận cùng bằng y giữ nguyên y: play → playing, study → studying."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "-e → bỏ e + ing · -ie → y + ing · -y → giữ y + ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMJTNS5HH9ZGEZV777BH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Phần lớn động từ chỉ cần thêm -ing vào dạng gốc. Động từ tận cùng bằng e câm (chữ e không được đọc) thì bỏ e rồi thêm -ing: make → making, write → writing. Động từ tận cùng bằng ie đổi ie thành y: lie → lying, tie → tying. Động từ tận cùng bằng y giữ nguyên y: play → playing, study → studying.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc -e → bỏ e + ing · -ie → y + ing · -y → giữ y + ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMJTNS5HH9ZGEZV777BJ": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMJTNS5HH9ZGEZV777BK": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMJTNS5HH9ZGEZV777BM": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMK9X5644MK01117P5NE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMK9X5644MK01117P5NE-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMKA6VAGG01EZ5890W6G",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "in sitting the",
+            "sitting the in",
+            "sitting in the",
+            "the sitting in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «sitting» trước «in» trong cụm «sitting in the».",
+            "«the» đứng sau «in» theo trật tự «sitting in the».",
+            "Trong câu này dùng «sitting in the». Với động từ một âm tiết, nếu ba chữ cái cuối là phụ âm - nguyên âm - phụ âm thì gấp đôi phụ âm cuối rồi mới thêm -ing: sit → sitting, run → running, swim → swimming, stop → stopping. Chữ gấp đôi giữ cho nguyên âm vẫn đọc ngắn.",
+            "«the» ở cuối cụm «sitting in the», sau «in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMK9X5644MK01117P5NE-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMKB73YRHTGAX6XF8D8T",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "running to the",
+            "to running the",
+            "the running to",
+            "running the to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «running to the». Với động từ một âm tiết, nếu ba chữ cái cuối là phụ âm - nguyên âm - phụ âm thì gấp đôi phụ âm cuối rồi mới thêm -ing: sit → sitting, run → running, swim → swimming, stop → stopping. Chữ gấp đôi giữ cho nguyên âm vẫn đọc ngắn.",
+            "Đặt «running» trước «to» trong cụm «running to the».",
+            "«the» ở cuối cụm «running to the», sau «to».",
+            "«the» đứng sau «to» theo trật tự «running to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMK9X5644MK01117P5NE-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMKB73YRHTGAX6XF8D8V",
+          "tokens": [
+            "The",
+            "are",
+            "children",
+            "swimming",
+            "in",
+            "the",
+            "pool."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "children are swimming",
+            "children swimming are",
+            "swimming children are"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «children» trước «are» trong cụm «children are swimming». Với động từ một âm tiết, nếu ba chữ cái cuối là phụ âm - nguyên âm - phụ âm thì gấp đôi phụ âm cuối rồi mới thêm -ing: sit → sitting, run → running, swim → swimming, stop → stopping. Chữ gấp đôi giữ cho nguyên âm vẫn đọc ngắn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "phụ âm + nguyên âm + phụ âm → gấp đôi phụ âm cuối + ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMKA6VAGG01EZ5890W6G",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với động từ một âm tiết, nếu ba chữ cái cuối là phụ âm - nguyên âm - phụ âm thì gấp đôi phụ âm cuối rồi mới thêm -ing: sit → sitting, run → running, swim → swimming, stop → stopping. Chữ gấp đôi giữ cho nguyên âm vẫn đọc ngắn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc phụ âm + nguyên âm + phụ âm → gấp đôi phụ âm cuối + ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMKA6VAGG01EZ5890W6G": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMKB73YRHTGAX6XF8D8T": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMKB73YRHTGAX6XF8D8V": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMKP68XQGFHVBP0JXR83",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMKP68XQGFHVBP0JXR83-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMKXN1RNQH412DZ519WW",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "is to travelling",
+            "is travelling to",
+            "to is travelling",
+            "travelling is to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «travelling» theo trật tự «is travelling to».",
+            "Trong câu này dùng «is travelling to». Với động từ từ hai âm tiết trở lên, ba chữ cuối vẫn phải là phụ âm - nguyên âm - phụ âm, và chỉ gấp đôi khi trọng âm rơi vào âm tiết cuối: begin → beginning, forget → forgetting. Trọng âm ở âm tiết khác thì chỉ thêm -ing: visit → visiting, listen → listening, open → opening.",
+            "«to» ở cuối cụm «is travelling to», sau «travelling».",
+            "Đặt «is» trước «travelling» trong cụm «is travelling to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMKP68XQGFHVBP0JXR83-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMKZ83JG6293R94YH5B6",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "by is travelling",
+            "travelling is by",
+            "is by travelling",
+            "is travelling by"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«by» ở cuối cụm «is travelling by», sau «travelling».",
+            "Đặt «is» trước «travelling» trong cụm «is travelling by».",
+            "«by» đứng sau «travelling» theo trật tự «is travelling by».",
+            "Trong câu này dùng «is travelling by». Với động từ từ hai âm tiết trở lên, ba chữ cuối vẫn phải là phụ âm - nguyên âm - phụ âm, và chỉ gấp đôi khi trọng âm rơi vào âm tiết cuối: begin → beginning, forget → forgetting. Trọng âm ở âm tiết khác thì chỉ thêm -ing: visit → visiting, listen → listening, open → opening."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMKP68XQGFHVBP0JXR83-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMKZ83JG6293R94YH5B8",
+          "tokens": [
+            "Linh",
+            "and",
+            "her",
+            "friends",
+            "travelling",
+            "are",
+            "in",
+            "Japan."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "are in travelling",
+            "in are travelling",
+            "are travelling in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «travelling» trong cụm «are travelling in». Với động từ từ hai âm tiết trở lên, ba chữ cuối vẫn phải là phụ âm - nguyên âm - phụ âm, và chỉ gấp đôi khi trọng âm rơi vào âm tiết cuối: begin → beginning, forget → forgetting. Trọng âm ở âm tiết khác thì chỉ thêm -ing: visit → visiting, listen → listening, open → opening."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "trọng âm ở âm tiết cuối → gấp đôi: beginning · travel → travelling (Anh)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMKREN4C4AG3Y1FJRG8V",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với động từ từ hai âm tiết trở lên, ba chữ cuối vẫn phải là phụ âm - nguyên âm - phụ âm, và chỉ gấp đôi khi trọng âm rơi vào âm tiết cuối: begin → beginning, forget → forgetting. Trọng âm ở âm tiết khác thì chỉ thêm -ing: visit → visiting, listen → listening, open → opening.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc trọng âm ở âm tiết cuối → gấp đôi: beginning · travel → travelling (Anh)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSMKZ83JG6293R94YH5BF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMKZ83JG6293R94YH5BF-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMMASVH7EX33PXRXTSQ0",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "not at eating",
+            "eating not at",
+            "not eating at",
+            "at not eating"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«at» đứng sau «eating» theo trật tự «not eating at».",
+            "Đặt «not» trước «eating» trong cụm «not eating at».",
+            "Trong câu này dùng «not eating at». Để nói một việc không diễn ra lúc này, đặt not ngay sau am, is, are rồi mới đến động từ -ing. Dạng viết gọn: I'm not, isn't (he, she, it, danh từ số ít), aren't (you, we, they, danh từ số nhiều). Động từ -ing không thay đổi.",
+            "«at» ở cuối cụm «not eating at», sau «eating»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMKZ83JG6293R94YH5BF-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMMCJXPK3RCJFJKDZYJ8",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "driving not to",
+            "to not driving",
+            "not to driving",
+            "not driving to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «not» trước «driving» trong cụm «not driving to».",
+            "«to» ở cuối cụm «not driving to», sau «driving».",
+            "«to» đứng sau «driving» theo trật tự «not driving to».",
+            "Trong câu này dùng «not driving to». Để nói một việc không diễn ra lúc này, đặt not ngay sau am, is, are rồi mới đến động từ -ing. Dạng viết gọn: I'm not, isn't (he, she, it, danh từ số ít), aren't (you, we, they, danh từ số nhiều). Động từ -ing không thay đổi."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMKZ83JG6293R94YH5BF-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMMDPZK9EC0ZJ6RBFGNT",
+          "tokens": [
+            "She's",
+            "cooking",
+            "not",
+            "dinner",
+            "tonight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "dinner not cooking",
+            "not cooking dinner",
+            "not dinner cooking"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «not» trước «cooking» trong cụm «not cooking dinner». Để nói một việc không diễn ra lúc này, đặt not ngay sau am, is, are rồi mới đến động từ -ing. Dạng viết gọn: I'm not, isn't (he, she, it, danh từ số ít), aren't (you, we, they, danh từ số nhiều). Động từ -ing không thay đổi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am not / isn't / aren't + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMKZ83JG6293R94YH5BG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói một việc không diễn ra lúc này, đặt not ngay sau am, is, are rồi mới đến động từ -ing. Dạng viết gọn: I'm not, isn't (he, she, it, danh từ số ít), aren't (you, we, they, danh từ số nhiều). Động từ -ing không thay đổi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am not / isn't / aren't + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSMMJHP8EZTRT8E6JCNPD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMMJHP8EZTRT8E6JCNPD-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMMKG9NPEB7CG31AT37T",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "you for waiting",
+            "waiting you for",
+            "you waiting for",
+            "for you waiting"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«for» đứng sau «waiting» theo trật tự «you waiting for».",
+            "Đặt «you» trước «waiting» trong cụm «you waiting for».",
+            "Trong câu này dùng «you waiting for». Để hỏi một việc có đang diễn ra không, đưa am, is, are lên trước chủ ngữ, động từ -ing vẫn đứng sau chủ ngữ: He is working → Is he working? Chọn Am, Is, Are theo chủ ngữ như câu khẳng định. Nếu chủ ngữ là tên riêng hay cụm danh từ thì cả cụm đứng ngay sau be.",
+            "«for» ở cuối cụm «you waiting for», sau «waiting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMMJHP8EZTRT8E6JCNPD-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMMKG9NPEB7CG31AT37V",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "he using this",
+            "this he using",
+            "using he this",
+            "he this using"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «he using this». Để hỏi một việc có đang diễn ra không, đưa am, is, are lên trước chủ ngữ, động từ -ing vẫn đứng sau chủ ngữ: He is working → Is he working? Chọn Am, Is, Are theo chủ ngữ như câu khẳng định. Nếu chủ ngữ là tên riêng hay cụm danh từ thì cả cụm đứng ngay sau be.",
+            "«this» ở cuối cụm «he using this», sau «using».",
+            "Đặt «he» trước «using» trong cụm «he using this».",
+            "«this» đứng sau «using» theo trật tự «he using this»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMMJHP8EZTRT8E6JCNPD-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMMNPVAZ2PW3FA7GY9P1",
+          "tokens": [
+            "Am",
+            "speaking",
+            "I",
+            "too",
+            "fast?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "I too speaking",
+            "too I speaking",
+            "I speaking too"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «I» trước «speaking» trong cụm «I speaking too». Để hỏi một việc có đang diễn ra không, đưa am, is, are lên trước chủ ngữ, động từ -ing vẫn đứng sau chủ ngữ: He is working → Is he working? Chọn Am, Is, Are theo chủ ngữ như câu khẳng định. Nếu chủ ngữ là tên riêng hay cụm danh từ thì cả cụm đứng ngay sau be."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Am / Is / Are + S + V-ing?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMMKG9NPEB7CG31AT37T",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi một việc có đang diễn ra không, đưa am, is, are lên trước chủ ngữ, động từ -ing vẫn đứng sau chủ ngữ: He is working → Is he working? Chọn Am, Is, Are theo chủ ngữ như câu khẳng định. Nếu chủ ngữ là tên riêng hay cụm danh từ thì cả cụm đứng ngay sau be.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Am / Is / Are + S + V-ing?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMMKG9NPEB7CG31AT37T": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMMKG9NPEB7CG31AT37V": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMMNPVAZ2PW3FA7GY9P1": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMN1AV2VEA76DNZ73VSB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMN1AV2VEA76DNZ73VSB-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMN1AV2VEA76DNZ73VSC",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "using you this",
+            "you this using",
+            "you using this",
+            "this you using"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «you» trước «using» trong cụm «you using this».",
+            "«this» đứng sau «using» theo trật tự «you using this».",
+            "Trong câu này dùng «you using this». Trả lời câu hỏi Yes / No ở thì tiếp diễn không cần nhắc lại cả câu: nói Yes hoặc No, rồi đại từ và be; câu No thêm not. Động từ -ing không xuất hiện trong câu trả lời ngắn: Yes, I am. / No, I'm not.",
+            "«this» ở cuối cụm «you using this», sau «using»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMN1AV2VEA76DNZ73VSB-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMN3G5PNVFHQYBAP98TV",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "sitting I in",
+            "I sitting in",
+            "I in sitting",
+            "in I sitting"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «I» trước «sitting» trong cụm «I sitting in».",
+            "Trong câu này dùng «I sitting in». Trả lời câu hỏi Yes / No ở thì tiếp diễn không cần nhắc lại cả câu: nói Yes hoặc No, rồi đại từ và be; câu No thêm not. Động từ -ing không xuất hiện trong câu trả lời ngắn: Yes, I am. / No, I'm not.",
+            "«in» đứng sau «sitting» theo trật tự «I sitting in».",
+            "«in» ở cuối cụm «I sitting in», sau «sitting»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMN1AV2VEA76DNZ73VSB-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSMN4J85798QY5H0RKGPQ",
+          "tokens": [
+            "Is",
+            "Kim",
+            "Mr",
+            "staying",
+            "here?",
+            "-",
+            "Yes,",
+            "he",
+            "is."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "staying Mr Kim",
+            "Mr Kim staying",
+            "Mr staying Kim"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Mr» trước «Kim» trong cụm «Mr Kim staying». Trả lời câu hỏi Yes / No ở thì tiếp diễn không cần nhắc lại cả câu: nói Yes hoặc No, rồi đại từ và be; câu No thêm not. Động từ -ing không xuất hiện trong câu trả lời ngắn: Yes, I am. / No, I'm not."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, S + am / is / are · No, S + 'm not / isn't / aren't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMN1AV2VEA76DNZ73VSC",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trả lời câu hỏi Yes / No ở thì tiếp diễn không cần nhắc lại cả câu: nói Yes hoặc No, rồi đại từ và be; câu No thêm not. Động từ -ing không xuất hiện trong câu trả lời ngắn: Yes, I am. / No, I'm not.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, S + am / is / are · No, S + 'm not / isn't / aren't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMN1AV2VEA76DNZ73VSC": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMN3G5PNVFHQYBAP98TV": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMN4J85798QY5H0RKGPQ": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMNEB6ZMRQKJFQG1754V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMNEB6ZMRQKJFQG1754V-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMNFQ5J60QY4SF40YR00",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "he is looking",
+            "is he looking",
+            "is looking he",
+            "looking is he"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «is» trước «he» trong cụm «is he looking».",
+            "Trong câu này dùng «is he looking». Muốn hỏi thêm thông tin về việc đang diễn ra, đặt What (gì) hoặc Where (đâu) ở đầu một câu hỏi Yes / No rồi bỏ phần chưa biết: Are you reading a novel? → What are you reading? Sau từ để hỏi, be vẫn đứng trước chủ ngữ.",
+            "«looking» đứng sau «he» theo trật tự «is he looking».",
+            "«looking» ở cuối cụm «is he looking», sau «he»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMNEB6ZMRQKJFQG1754V-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMNG1NZQSMKAAS604GH4",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "building are they",
+            "they are building",
+            "are they building",
+            "are building they"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«building» ở cuối cụm «are they building», sau «they».",
+            "Đặt «are» trước «they» trong cụm «are they building».",
+            "Trong câu này dùng «are they building». Muốn hỏi thêm thông tin về việc đang diễn ra, đặt What (gì) hoặc Where (đâu) ở đầu một câu hỏi Yes / No rồi bỏ phần chưa biết: Are you reading a novel? → What are you reading? Sau từ để hỏi, be vẫn đứng trước chủ ngữ.",
+            "«building» đứng sau «they» theo trật tự «are they building»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMNEB6ZMRQKJFQG1754V-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMNG1NZQSMKAAS604GH5",
+          "tokens": [
+            "Where",
+            "your",
+            "are",
+            "parents",
+            "staying?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "are parents your",
+            "parents are your",
+            "are your parents"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «your» trong cụm «are your parents». Muốn hỏi thêm thông tin về việc đang diễn ra, đặt What (gì) hoặc Where (đâu) ở đầu một câu hỏi Yes / No rồi bỏ phần chưa biết: Are you reading a novel? → What are you reading? Sau từ để hỏi, be vẫn đứng trước chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What / Where + am / is / are + S + V-ing?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMNEB6ZMRQKJFQG1754W",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn hỏi thêm thông tin về việc đang diễn ra, đặt What (gì) hoặc Where (đâu) ở đầu một câu hỏi Yes / No rồi bỏ phần chưa biết: Are you reading a novel? → What are you reading? Sau từ để hỏi, be vẫn đứng trước chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What / Where + am / is / are + S + V-ing?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMNFQ5J60QY4SF40YR00": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMNG1NZQSMKAAS604GH4": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMNG1NZQSMKAAS604GH5": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMHVVQ8JKHSF55311AMY",
+        "sourceKey": "mixed-01M94NSMHVVQ8JKHSF55311AMY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMHVVQ8JKHSF55311AMY",
+        "sourceKey": "mixed-01M94NSMHVVQ8JKHSF55311AMY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMJDP5FAWVYKHNJZBB2M",
+        "sourceKey": "mixed-01M94NSMJDP5FAWVYKHNJZBB2M-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMJDP5FAWVYKHNJZBB2M",
+        "sourceKey": "mixed-01M94NSMJDP5FAWVYKHNJZBB2M-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMJTNS5HH9ZGEZV777BG",
+        "sourceKey": "mixed-01M94NSMJTNS5HH9ZGEZV777BG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMJTNS5HH9ZGEZV777BG",
+        "sourceKey": "mixed-01M94NSMJTNS5HH9ZGEZV777BG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMK9X5644MK01117P5NE",
+        "sourceKey": "mixed-01M94NSMK9X5644MK01117P5NE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMK9X5644MK01117P5NE",
+        "sourceKey": "mixed-01M94NSMK9X5644MK01117P5NE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMKP68XQGFHVBP0JXR83",
+        "sourceKey": "mixed-01M94NSMKP68XQGFHVBP0JXR83-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMKP68XQGFHVBP0JXR83",
+        "sourceKey": "mixed-01M94NSMKP68XQGFHVBP0JXR83-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMKZ83JG6293R94YH5BF",
+        "sourceKey": "mixed-01M94NSMKZ83JG6293R94YH5BF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMKZ83JG6293R94YH5BF",
+        "sourceKey": "mixed-01M94NSMKZ83JG6293R94YH5BF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMMJHP8EZTRT8E6JCNPD",
+        "sourceKey": "mixed-01M94NSMMJHP8EZTRT8E6JCNPD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMMJHP8EZTRT8E6JCNPD",
+        "sourceKey": "mixed-01M94NSMMJHP8EZTRT8E6JCNPD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMN1AV2VEA76DNZ73VSB",
+        "sourceKey": "mixed-01M94NSMN1AV2VEA76DNZ73VSB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMN1AV2VEA76DNZ73VSB",
+        "sourceKey": "mixed-01M94NSMN1AV2VEA76DNZ73VSB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMNEB6ZMRQKJFQG1754V",
+        "sourceKey": "mixed-01M94NSMNEB6ZMRQKJFQG1754V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMNEB6ZMRQKJFQG1754V",
+        "sourceKey": "mixed-01M94NSMNEB6ZMRQKJFQG1754V-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

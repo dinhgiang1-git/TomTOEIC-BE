@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-must-be-doing-must-have-been-doing",
+  "lessonId": "01M9N7YFEQNGRVQ352Y58X1GTQ",
+  "sourceSha256": "c22c4c601b0a280bae767764c55413f72c4376ebb1d65a2fc4e89afac92a45b3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFEQNGRVQ352Y58X1GTR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFEQNGRVQ352Y58X1GTR-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFERQW9Y3WBT7RVDE6SX",
+          "blankStart": 31,
+          "blankEnd": 41,
+          "options": [
+            "must He be",
+            "He be must",
+            "be He must",
+            "He must be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «He» trước «must» trong cụm «He must be».",
+            "«be» đứng sau «must» theo trật tự «He must be».",
+            "«be» ở cuối cụm «He must be», sau «must».",
+            "Trong câu này dùng «He must be». Khi dựa vào dấu hiệu để đoán một việc đang diễn ra ngay lúc nói, bạn dùng must be + V-ing nếu gần như chắc chắn. Nếu gần như chắc chắn là việc đó không diễn ra, bạn dùng can't be + V-ing. Cách lập rất dễ: lấy câu hiện tại tiếp diễn rồi thay am, is, are bằng must be, ví dụ Linh isn't answering her phone. She must be driving."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFEQNGRVQ352Y58X1GTR-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFERQW9Y3WBT7RVDE6SY",
+          "blankStart": 36,
+          "blankEnd": 48,
+          "options": [
+            "must they be",
+            "they be must",
+            "they must be",
+            "be they must"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «they» trước «must» trong cụm «they must be».",
+            "«be» đứng sau «must» theo trật tự «they must be».",
+            "Trong câu này dùng «they must be». Khi dựa vào dấu hiệu để đoán một việc đang diễn ra ngay lúc nói, bạn dùng must be + V-ing nếu gần như chắc chắn. Nếu gần như chắc chắn là việc đó không diễn ra, bạn dùng can't be + V-ing. Cách lập rất dễ: lấy câu hiện tại tiếp diễn rồi thay am, is, are bằng must be, ví dụ Linh isn't answering her phone. She must be driving.",
+            "«be» ở cuối cụm «they must be», sau «must»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFEQNGRVQ352Y58X1GTR-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFET9YK5DYVXAW2CG2WX",
+          "tokens": [
+            "I",
+            "can",
+            "smell",
+            "coffee.",
+            "must",
+            "Someone",
+            "be",
+            "making",
+            "a",
+            "fresh",
+            "pot",
+            "in",
+            "the",
+            "kitchen."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "be Someone must",
+            "Someone be must",
+            "Someone must be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Someone» trước «must» trong cụm «Someone must be». Khi dựa vào dấu hiệu để đoán một việc đang diễn ra ngay lúc nói, bạn dùng must be + V-ing nếu gần như chắc chắn. Nếu gần như chắc chắn là việc đó không diễn ra, bạn dùng can't be + V-ing. Cách lập rất dễ: lấy câu hiện tại tiếp diễn rồi thay am, is, are bằng must be, ví dụ Linh isn't answering her phone. She must be driving."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must be + V-ing · S + can't be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFERQW9Y3WBT7RVDE6SX",
+        "anchorSpans": [
+          {
+            "start": 31,
+            "end": 41,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi dựa vào dấu hiệu để đoán một việc đang diễn ra ngay lúc nói, bạn dùng must be + V-ing nếu gần như chắc chắn. Nếu gần như chắc chắn là việc đó không diễn ra, bạn dùng can't be + V-ing. Cách lập rất dễ: lấy câu hiện tại tiếp diễn rồi thay am, is, are bằng must be, ví dụ Linh isn't answering her phone. She must be driving.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must be + V-ing · S + can't be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFERQW9Y3WBT7RVDE6SX": [
+            {
+              "start": 31,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFERQW9Y3WBT7RVDE6SY": [
+            {
+              "start": 36,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFET9YK5DYVXAW2CG2WX": [
+            {
+              "start": 20,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFF95N11BC46256WV8Q0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFF95N11BC46256WV8Q0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFFBHD5NWAEGKSZC6B6M",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "be might not",
+            "not might be",
+            "might not be",
+            "might be not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» ở cuối cụm «might not be», sau «not».",
+            "Đặt «might» trước «not» trong cụm «might not be».",
+            "Trong câu này dùng «might not be». Khi không chắc lắm, chỉ nghĩ một việc có lẽ đang diễn ra, bạn dùng might be, may be hoặc could be + V-ing. Muốn nói có lẽ việc đó không diễn ra, bạn dùng might not be hoặc may not be + V-ing. Ví dụ: Ask Ben later. He might be working from home today.",
+            "«be» đứng sau «not» theo trật tự «might not be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFF95N11BC46256WV8Q0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFFCX2MXJEX9THCJPTRF",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "not may be",
+            "may not be",
+            "may be not",
+            "be may not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «may» trước «not» trong cụm «may not be».",
+            "Trong câu này dùng «may not be». Khi không chắc lắm, chỉ nghĩ một việc có lẽ đang diễn ra, bạn dùng might be, may be hoặc could be + V-ing. Muốn nói có lẽ việc đó không diễn ra, bạn dùng might not be hoặc may not be + V-ing. Ví dụ: Ask Ben later. He might be working from home today.",
+            "«be» đứng sau «not» theo trật tự «may not be».",
+            "«be» ở cuối cụm «may not be», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFF95N11BC46256WV8Q0-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFFEEDP11K0F6KY2YPHA",
+          "tokens": [
+            "My",
+            "brother",
+            "not",
+            "might",
+            "be",
+            "sleeping",
+            "yet.",
+            "Try",
+            "calling",
+            "him."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "might not be",
+            "might be not",
+            "be might not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «might» trước «not» trong cụm «might not be». Khi không chắc lắm, chỉ nghĩ một việc có lẽ đang diễn ra, bạn dùng might be, may be hoặc could be + V-ing. Muốn nói có lẽ việc đó không diễn ra, bạn dùng might not be hoặc may not be + V-ing. Ví dụ: Ask Ben later. He might be working from home today."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + might / may / could be + V-ing · S + might not / may not be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFF95N11BC46256WV8Q1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi không chắc lắm, chỉ nghĩ một việc có lẽ đang diễn ra, bạn dùng might be, may be hoặc could be + V-ing. Muốn nói có lẽ việc đó không diễn ra, bạn dùng might not be hoặc may not be + V-ing. Ví dụ: Ask Ben later. He might be working from home today.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + might / may / could be + V-ing · S + might not / may not be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFFBHD5NWAEGKSZC6B6M": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFFCX2MXJEX9THCJPTRF": [
+            {
+              "start": 14,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFFRX9716R9M4HT9HDGK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFFRX9716R9M4HT9HDGK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFFSEBP6YANRAZZYKQWC",
+          "blankStart": 25,
+          "blankEnd": 44,
+          "options": [
+            "interview be should",
+            "be interview should",
+            "interview should be",
+            "should interview be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» đứng sau «should» theo trật tự «interview should be».",
+            "«be» ở cuối cụm «interview should be», sau «should».",
+            "Trong câu này dùng «interview should be». Should be + V-ing nói một việc lẽ ra lúc này phải đang diễn ra, theo kế hoạch, lịch hoặc điều nên làm. Nếu bạn thấy việc đó không diễn ra, câu là lời nhắc hay phàn nàn: You should be working, not chatting. Nếu bạn chỉ biết kế hoạch, câu là lời đoán: It's ten o'clock, so the plane should be landing now.",
+            "Đặt «interview» trước «should» trong cụm «interview should be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFFRX9716R9M4HT9HDGK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFFTFDY8PB91KNSKVBXV",
+          "blankStart": 27,
+          "blankEnd": 40,
+          "options": [
+            "be You should",
+            "You should be",
+            "You be should",
+            "should You be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» ở cuối cụm «You should be», sau «should».",
+            "Trong câu này dùng «You should be». Should be + V-ing nói một việc lẽ ra lúc này phải đang diễn ra, theo kế hoạch, lịch hoặc điều nên làm. Nếu bạn thấy việc đó không diễn ra, câu là lời nhắc hay phàn nàn: You should be working, not chatting. Nếu bạn chỉ biết kế hoạch, câu là lời đoán: It's ten o'clock, so the plane should be landing now.",
+            "«be» đứng sau «should» theo trật tự «You should be».",
+            "Đặt «You» trước «should» trong cụm «You should be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFFRX9716R9M4HT9HDGK-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFFVVECTB7QS6MSDFGXG",
+          "tokens": [
+            "Don't",
+            "worry",
+            "about",
+            "Grandpa.",
+            "should",
+            "He",
+            "be",
+            "having",
+            "his",
+            "afternoon",
+            "nap",
+            "now."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "be He should",
+            "He should be",
+            "He be should"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «He» trước «should» trong cụm «He should be». Should be + V-ing nói một việc lẽ ra lúc này phải đang diễn ra, theo kế hoạch, lịch hoặc điều nên làm. Nếu bạn thấy việc đó không diễn ra, câu là lời nhắc hay phàn nàn: You should be working, not chatting. Nếu bạn chỉ biết kế hoạch, câu là lời đoán: It's ten o'clock, so the plane should be landing now."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + should be + V-ing ↔ S + shouldn't be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFFSEBP6YANRAZZYKQWC",
+        "anchorSpans": [
+          {
+            "start": 25,
+            "end": 44,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Should be + V-ing nói một việc lẽ ra lúc này phải đang diễn ra, theo kế hoạch, lịch hoặc điều nên làm. Nếu bạn thấy việc đó không diễn ra, câu là lời nhắc hay phàn nàn: You should be working, not chatting. Nếu bạn chỉ biết kế hoạch, câu là lời đoán: It's ten o'clock, so the plane should be landing now.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + should be + V-ing ↔ S + shouldn't be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFFSEBP6YANRAZZYKQWC": [
+            {
+              "start": 25,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFFTFDY8PB91KNSKVBXV": [
+            {
+              "start": 27,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFFVVECTB7QS6MSDFGXG": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFG8GMZQ6E65K3F3W3GY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFG8GMZQ6E65K3F3W3GY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFG93M6TEQDJZC8VXAKQ",
+          "blankStart": 36,
+          "blankEnd": 50,
+          "options": [
+            "been must have",
+            "must been have",
+            "must have been",
+            "have must been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» ở cuối cụm «must have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «must have been».",
+            "Trong câu này dùng «must have been». Dùng khi đoán một hành động đã diễn ra trong một khoảng thời gian, tới một lúc trong quá khứ hoặc tới tận bây giờ; việc đó có thể đã dừng hoặc vẫn đang tiếp diễn. Lập bằng động từ khuyết thiếu + have been + V-ing, trong đó have luôn giữ nguyên, không đổi thành has hay had. Ví dụ: Her eyes are red. She must have been crying.",
+            "Đặt «must» trước «have» trong cụm «must have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFG8GMZQ6E65K3F3W3GY-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFG93M6TEQDJZC8VXAKR",
+          "blankStart": 25,
+          "blankEnd": 39,
+          "options": [
+            "must been have",
+            "have must been",
+            "must have been",
+            "been must have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «must have been».",
+            "Đặt «must» trước «have» trong cụm «must have been».",
+            "Trong câu này dùng «must have been». Dùng khi đoán một hành động đã diễn ra trong một khoảng thời gian, tới một lúc trong quá khứ hoặc tới tận bây giờ; việc đó có thể đã dừng hoặc vẫn đang tiếp diễn. Lập bằng động từ khuyết thiếu + have been + V-ing, trong đó have luôn giữ nguyên, không đổi thành has hay had. Ví dụ: Her eyes are red. She must have been crying.",
+            "«been» ở cuối cụm «must have been», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFG8GMZQ6E65K3F3W3GY-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFGAVZM532S4VK28R0HW",
+          "tokens": [
+            "The",
+            "customers",
+            "have",
+            "might",
+            "been",
+            "waiting",
+            "for",
+            "ages.",
+            "Let's",
+            "apologise",
+            "first."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "been might have",
+            "might have been",
+            "might been have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «might» trước «have» trong cụm «might have been». Dùng khi đoán một hành động đã diễn ra trong một khoảng thời gian, tới một lúc trong quá khứ hoặc tới tận bây giờ; việc đó có thể đã dừng hoặc vẫn đang tiếp diễn. Lập bằng động từ khuyết thiếu + have been + V-ing, trong đó have luôn giữ nguyên, không đổi thành has hay had. Ví dụ: Her eyes are red. She must have been crying."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must / might / may / could have been + V-ing · S + can't / couldn't have been + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFG93M6TEQDJZC8VXAKQ",
+        "anchorSpans": [
+          {
+            "start": 36,
+            "end": 50,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi đoán một hành động đã diễn ra trong một khoảng thời gian, tới một lúc trong quá khứ hoặc tới tận bây giờ; việc đó có thể đã dừng hoặc vẫn đang tiếp diễn. Lập bằng động từ khuyết thiếu + have been + V-ing, trong đó have luôn giữ nguyên, không đổi thành has hay had. Ví dụ: Her eyes are red. She must have been crying.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must / might / may / could have been + V-ing · S + can't / couldn't have been + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFG93M6TEQDJZC8VXAKQ": [
+            {
+              "start": 36,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFG93M6TEQDJZC8VXAKR": [
+            {
+              "start": 25,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFGAVZM532S4VK28R0HW": [
+            {
+              "start": 14,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFGQR7GTM3G818PCA50C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFGQR7GTM3G818PCA50C-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFGR4YMADF1J7ZCJEFQV",
+          "blankStart": 33,
+          "blankEnd": 44,
+          "options": [
+            "She be must",
+            "must She be",
+            "be She must",
+            "She must be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» đứng sau «must» theo trật tự «She must be».",
+            "Đặt «She» trước «must» trong cụm «She must be».",
+            "«be» ở cuối cụm «She must be», sau «must».",
+            "Trong câu này dùng «She must be». Khi đoán về hiện tại, sau must, might, could, can't có hai lựa chọn. Dạng gốc như must work đoán về thói quen hoặc trạng thái, còn be + V-ing như must be working đoán về việc đang diễn ra ngay lúc này. So sánh: He must work long hours (chắc anh ấy hay làm nhiều giờ) và He must be working now (chắc giờ anh ấy đang làm việc)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFGQR7GTM3G818PCA50C-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFGSQTE6DR9P3M8FET93",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "must Mr know",
+            "know must Mr",
+            "Mr must know",
+            "must know Mr"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«Mr» đứng sau «know» theo trật tự «must know Mr».",
+            "Đặt «must» trước «know» trong cụm «must know Mr».",
+            "«Mr» ở cuối cụm «must know Mr», sau «know».",
+            "Trong câu này dùng «must know Mr». Khi đoán về hiện tại, sau must, might, could, can't có hai lựa chọn. Dạng gốc như must work đoán về thói quen hoặc trạng thái, còn be + V-ing như must be working đoán về việc đang diễn ra ngay lúc này. So sánh: He must work long hours (chắc anh ấy hay làm nhiều giờ) và He must be working now (chắc giờ anh ấy đang làm việc)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFGQR7GTM3G818PCA50C-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFGTS7M4G5ZKYRNTCH78",
+          "tokens": [
+            "They",
+            "be",
+            "must",
+            "having",
+            "dinner.",
+            "I",
+            "can",
+            "hear",
+            "plates",
+            "and",
+            "glasses."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "must having be",
+            "must be having",
+            "having must be"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «must» trước «be» trong cụm «must be having». Khi đoán về hiện tại, sau must, might, could, can't có hai lựa chọn. Dạng gốc như must work đoán về thói quen hoặc trạng thái, còn be + V-ing như must be working đoán về việc đang diễn ra ngay lúc này. So sánh: He must work long hours (chắc anh ấy hay làm nhiều giờ) và He must be working now (chắc giờ anh ấy đang làm việc)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "must + V (thói quen, trạng thái) ↔ must be + V-ing (đang làm) · must know · must be + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFGR4YMADF1J7ZCJEFQT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi đoán về hiện tại, sau must, might, could, can't có hai lựa chọn. Dạng gốc như must work đoán về thói quen hoặc trạng thái, còn be + V-ing như must be working đoán về việc đang diễn ra ngay lúc này. So sánh: He must work long hours (chắc anh ấy hay làm nhiều giờ) và He must be working now (chắc giờ anh ấy đang làm việc).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc must + V (thói quen, trạng thái) ↔ must be + V-ing (đang làm) · must know · must be + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFGR4YMADF1J7ZCJEFQV": [
+            {
+              "start": 33,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFGSQTE6DR9P3M8FET93": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFGTS7M4G5ZKYRNTCH78": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFEQNGRVQ352Y58X1GTR",
+        "sourceKey": "mixed-01M9N7YFEQNGRVQ352Y58X1GTR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFEQNGRVQ352Y58X1GTR",
+        "sourceKey": "mixed-01M9N7YFEQNGRVQ352Y58X1GTR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFF95N11BC46256WV8Q0",
+        "sourceKey": "mixed-01M9N7YFF95N11BC46256WV8Q0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFF95N11BC46256WV8Q0",
+        "sourceKey": "mixed-01M9N7YFF95N11BC46256WV8Q0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFFRX9716R9M4HT9HDGK",
+        "sourceKey": "mixed-01M9N7YFFRX9716R9M4HT9HDGK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFFRX9716R9M4HT9HDGK",
+        "sourceKey": "mixed-01M9N7YFFRX9716R9M4HT9HDGK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFG8GMZQ6E65K3F3W3GY",
+        "sourceKey": "mixed-01M9N7YFG8GMZQ6E65K3F3W3GY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFG8GMZQ6E65K3F3W3GY",
+        "sourceKey": "mixed-01M9N7YFG8GMZQ6E65K3F3W3GY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFGQR7GTM3G818PCA50C",
+        "sourceKey": "mixed-01M9N7YFGQR7GTM3G818PCA50C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFGQR7GTM3G818PCA50C",
+        "sourceKey": "mixed-01M9N7YFGQR7GTM3G818PCA50C-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

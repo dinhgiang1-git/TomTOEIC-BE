@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-subjunctive",
+  "lessonId": "01M9QYAMGTNPR7SZS5J1XSSV9W",
+  "sourceSha256": "15c4732bc6228e452cd40db2196b79c9968416aaab05436ad1b272b0ff5c8be6",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMGV6JRMQ8T3YA7C1C7Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMGV6JRMQ8T3YA7C1C7Z-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMGW5KXE2EGPNGSZHAHD",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "Minh suggest that",
+            "suggest that Minh",
+            "suggest Minh that",
+            "that suggest Minh"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Minh» ở cuối cụm «suggest that Minh», sau «that».",
+            "Trong câu này dùng «suggest that Minh». Khi muốn nói ai đó nên làm hoặc phải làm một việc, sau suggest (gợi ý), recommend (khuyên nên), insist (nhất quyết đòi) và demand (đòi) ta dùng mệnh đề that. Động từ trong mệnh đề này giữ dạng nguyên thể với mọi chủ ngữ: không thêm -s, be vẫn là be, và không lùi thì dù động từ chính ở quá khứ: The manager suggested that Lan join the meeting. Bạn cũng có thể đặt should trước động từ, nghĩa không đổi: She recommended that we should take the train.",
+            "«Minh» đứng sau «that» theo trật tự «suggest that Minh».",
+            "Đặt «suggest» trước «that» trong cụm «suggest that Minh»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMGV6JRMQ8T3YA7C1C7Z-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMH32DXTJENN9S39NMQ1",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "he suggest that",
+            "that suggest he",
+            "suggest he that",
+            "suggest that he"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«he» ở cuối cụm «suggest that he», sau «that».",
+            "Đặt «suggest» trước «that» trong cụm «suggest that he».",
+            "«he» đứng sau «that» theo trật tự «suggest that he».",
+            "Trong câu này dùng «suggest that he». Khi muốn nói ai đó nên làm hoặc phải làm một việc, sau suggest (gợi ý), recommend (khuyên nên), insist (nhất quyết đòi) và demand (đòi) ta dùng mệnh đề that. Động từ trong mệnh đề này giữ dạng nguyên thể với mọi chủ ngữ: không thêm -s, be vẫn là be, và không lùi thì dù động từ chính ở quá khứ: The manager suggested that Lan join the meeting. Bạn cũng có thể đặt should trước động từ, nghĩa không đổi: She recommended that we should take the train."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMGV6JRMQ8T3YA7C1C7Z-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMH70JWHCDQ9BCPVAQC7",
+          "tokens": [
+            "I",
+            "that",
+            "suggest",
+            "the",
+            "meeting",
+            "should",
+            "be",
+            "moved",
+            "to",
+            "Tuesday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the suggest that",
+            "suggest the that",
+            "suggest that the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «suggest» trước «that» trong cụm «suggest that the». Khi muốn nói ai đó nên làm hoặc phải làm một việc, sau suggest (gợi ý), recommend (khuyên nên), insist (nhất quyết đòi) và demand (đòi) ta dùng mệnh đề that. Động từ trong mệnh đề này giữ dạng nguyên thể với mọi chủ ngữ: không thêm -s, be vẫn là be, và không lùi thì dù động từ chính ở quá khứ: The manager suggested that Lan join the meeting. Bạn cũng có thể đặt should trước động từ, nghĩa không đổi: She recommended that we should take the train."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + suggest / recommend / insist / demand + (that) + S + (should) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMGV6JRMQ8T3YA7C1C80",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói ai đó nên làm hoặc phải làm một việc, sau suggest (gợi ý), recommend (khuyên nên), insist (nhất quyết đòi) và demand (đòi) ta dùng mệnh đề that. Động từ trong mệnh đề này giữ dạng nguyên thể với mọi chủ ngữ: không thêm -s, be vẫn là be, và không lùi thì dù động từ chính ở quá khứ: The manager suggested that Lan join the meeting. Bạn cũng có thể đặt should trước động từ, nghĩa không đổi: She recommended that we should take the train.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + suggest / recommend / insist / demand + (that) + S + (should) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMGW5KXE2EGPNGSZHAHD": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMH9Y91N8SZHW4SSZH5K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMH9Y91N8SZHW4SSZH5K-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMH9Y91N8SZHW4SSZH5M",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "essential is that",
+            "is that essential",
+            "is essential that",
+            "that is essential"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «essential» trong cụm «is essential that».",
+            "«that» đứng sau «essential» theo trật tự «is essential that».",
+            "Trong câu này dùng «is essential that». Sau các tính từ nói một việc rất cần làm như essential (thiết yếu, không thể thiếu), vital (cực kỳ quan trọng) và important (quan trọng), mệnh đề that cũng dùng động từ nguyên thể cho mọi chủ ngữ, hoặc should + nguyên thể. It is chia theo thì của câu, còn động từ sau that giữ nguyên: It is vital that the driver check the tyres before the trip.",
+            "«that» ở cuối cụm «is essential that», sau «essential»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMH9Y91N8SZHW4SSZH5K-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMHAR9ZXCF4B3QEXZ9ZB",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "is vital that",
+            "vital is that",
+            "is that vital",
+            "that is vital"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is vital that». Sau các tính từ nói một việc rất cần làm như essential (thiết yếu, không thể thiếu), vital (cực kỳ quan trọng) và important (quan trọng), mệnh đề that cũng dùng động từ nguyên thể cho mọi chủ ngữ, hoặc should + nguyên thể. It is chia theo thì của câu, còn động từ sau that giữ nguyên: It is vital that the driver check the tyres before the trip.",
+            "Đặt «is» trước «vital» trong cụm «is vital that».",
+            "«that» đứng sau «vital» theo trật tự «is vital that».",
+            "«that» ở cuối cụm «is vital that», sau «vital»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMH9Y91N8SZHW4SSZH5K-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMHBK5PYRZ11YSNM3NRK",
+          "tokens": [
+            "It",
+            "important",
+            "is",
+            "that",
+            "you",
+            "should",
+            "keep",
+            "your",
+            "receipt."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is important that",
+            "that is important",
+            "is that important"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «important» trong cụm «is important that». Sau các tính từ nói một việc rất cần làm như essential (thiết yếu, không thể thiếu), vital (cực kỳ quan trọng) và important (quan trọng), mệnh đề that cũng dùng động từ nguyên thể cho mọi chủ ngữ, hoặc should + nguyên thể. It is chia theo thì của câu, còn động từ sau that giữ nguyên: It is vital that the driver check the tyres before the trip."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It is + essential / vital / important + that + S + (should) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMH9Y91N8SZHW4SSZH5M",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau các tính từ nói một việc rất cần làm như essential (thiết yếu, không thể thiếu), vital (cực kỳ quan trọng) và important (quan trọng), mệnh đề that cũng dùng động từ nguyên thể cho mọi chủ ngữ, hoặc should + nguyên thể. It is chia theo thì của câu, còn động từ sau that giữ nguyên: It is vital that the driver check the tyres before the trip.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It is + essential / vital / important + that + S + (should) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMH9Y91N8SZHW4SSZH5M": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMHAR9ZXCF4B3QEXZ9ZB": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMHBK5PYRZ11YSNM3NRK": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMHRR8PAJ0ENGFCSEPWS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMHRR8PAJ0ENGFCSEPWS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMHWJ4AJY9FC2CCJHF4V",
+          "blankStart": 23,
+          "blankEnd": 37,
+          "options": [
+            "not son should",
+            "son not should",
+            "should son not",
+            "son should not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«not» ở cuối cụm «son should not», sau «should».",
+            "«not» đứng sau «should» theo trật tự «son should not».",
+            "Đặt «son» trước «should» trong cụm «son should not».",
+            "Trong câu này dùng «son should not». Muốn nói ai đó không nên hoặc không được làm gì, bạn đặt not ngay trước động từ nguyên thể, không dùng do, does hay did: The doctor recommended that my uncle not drink coffee. Nếu dùng should thì not đứng sau should: that he should not drink coffee. Hai cách cùng nghĩa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMHRR8PAJ0ENGFCSEPWS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMHXWH8TXJ5QM9GFZY4H",
+          "blankStart": 17,
+          "blankEnd": 31,
+          "options": [
+            "not you should",
+            "you should not",
+            "should you not",
+            "you not should"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«not» ở cuối cụm «you should not», sau «should».",
+            "Trong câu này dùng «you should not». Muốn nói ai đó không nên hoặc không được làm gì, bạn đặt not ngay trước động từ nguyên thể, không dùng do, does hay did: The doctor recommended that my uncle not drink coffee. Nếu dùng should thì not đứng sau should: that he should not drink coffee. Hai cách cùng nghĩa.",
+            "Đặt «you» trước «should» trong cụm «you should not».",
+            "«not» đứng sau «should» theo trật tự «you should not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMHRR8PAJ0ENGFCSEPWS-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMHZER8AJ9J0HAT7B3W7",
+          "tokens": [
+            "It",
+            "is",
+            "important",
+            "that",
+            "the",
+            "should",
+            "children",
+            "not",
+            "swim",
+            "without",
+            "an",
+            "adult."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "children not should",
+            "children should not",
+            "not children should"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «children» trước «should» trong cụm «children should not». Muốn nói ai đó không nên hoặc không được làm gì, bạn đặt not ngay trước động từ nguyên thể, không dùng do, does hay did: The doctor recommended that my uncle not drink coffee. Nếu dùng should thì not đứng sau should: that he should not drink coffee. Hai cách cùng nghĩa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "that + S + not + V · that + S + should not (shouldn't) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMHS88A00EA06RJF65B8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói ai đó không nên hoặc không được làm gì, bạn đặt not ngay trước động từ nguyên thể, không dùng do, does hay did: The doctor recommended that my uncle not drink coffee. Nếu dùng should thì not đứng sau should: that he should not drink coffee. Hai cách cùng nghĩa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc that + S + not + V · that + S + should not (shouldn't) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMHWJ4AJY9FC2CCJHF4V": [
+            {
+              "start": 23,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMHXWH8TXJ5QM9GFZY4H": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMJ8S3SV78X5MWT35AGA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMJ8S3SV78X5MWT35AGA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMJ9N64E3SQCRGGP13S4",
+          "blankStart": 17,
+          "blankEnd": 34,
+          "options": [
+            "that suggested we",
+            "suggested that we",
+            "suggested we that",
+            "we suggested that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «suggested» trước «that» trong cụm «suggested that we».",
+            "Trong câu này dùng «suggested that we». Suggest, insist và demand không đi theo kiểu người + to V như advise. Nếu gợi ý chung, không nêu ai làm, dùng suggest + V-ing: Kate suggested sharing a taxi. Nếu chính chủ ngữ làm, dùng demand + to V hoặc insist on + V-ing: He insisted on driving me home. Muốn nêu rõ người khác phải làm, dùng mệnh đề that: She insisted that I take the bigger room.",
+            "«we» đứng sau «that» theo trật tự «suggested that we».",
+            "«we» ở cuối cụm «suggested that we», sau «that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMJ8S3SV78X5MWT35AGA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMJAWX9C75NVWQWAJSW0",
+          "blankStart": 20,
+          "blankEnd": 36,
+          "options": [
+            "to demanded know",
+            "demanded know to",
+            "demanded to know",
+            "know demanded to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «demanded» trước «to» trong cụm «demanded to know».",
+            "«know» đứng sau «to» theo trật tự «demanded to know».",
+            "Trong câu này dùng «demanded to know». Suggest, insist và demand không đi theo kiểu người + to V như advise. Nếu gợi ý chung, không nêu ai làm, dùng suggest + V-ing: Kate suggested sharing a taxi. Nếu chính chủ ngữ làm, dùng demand + to V hoặc insist on + V-ing: He insisted on driving me home. Muốn nêu rõ người khác phải làm, dùng mệnh đề that: She insisted that I take the bigger room.",
+            "«know» ở cuối cụm «demanded to know», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMJ8S3SV78X5MWT35AGA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMJAWX9C75NVWQWAJSW1",
+          "tokens": [
+            "The",
+            "union",
+            "that",
+            "demanded",
+            "the",
+            "company",
+            "raise",
+            "wages",
+            "by",
+            "10%."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "demanded that the",
+            "the demanded that",
+            "demanded the that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «demanded» trước «that» trong cụm «demanded that the». Suggest, insist và demand không đi theo kiểu người + to V như advise. Nếu gợi ý chung, không nêu ai làm, dùng suggest + V-ing: Kate suggested sharing a taxi. Nếu chính chủ ngữ làm, dùng demand + to V hoặc insist on + V-ing: He insisted on driving me home. Muốn nêu rõ người khác phải làm, dùng mệnh đề that: She insisted that I take the bigger room."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "suggest + V-ing · demand + to V · insist on + V-ing ↔ suggest / demand / insist + that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMJ9N64E3SQCRGGP13S3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Suggest, insist và demand không đi theo kiểu người + to V như advise. Nếu gợi ý chung, không nêu ai làm, dùng suggest + V-ing: Kate suggested sharing a taxi. Nếu chính chủ ngữ làm, dùng demand + to V hoặc insist on + V-ing: He insisted on driving me home. Muốn nêu rõ người khác phải làm, dùng mệnh đề that: She insisted that I take the bigger room.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc suggest + V-ing · demand + to V · insist on + V-ing ↔ suggest / demand / insist + that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMJ9N64E3SQCRGGP13S4": [
+            {
+              "start": 17,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMJAWX9C75NVWQWAJSW0": [
+            {
+              "start": 20,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMJAWX9C75NVWQWAJSW1": [
+            {
+              "start": 10,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMJPCFESTB5ZQ2B2B8FT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMJPCFESTB5ZQ2B2B8FT-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMJQMB2F72R5QXH2X0AE",
+          "blankStart": 11,
+          "blankEnd": 31,
+          "options": [
+            "that figures suggest",
+            "figures suggest that",
+            "suggest figures that",
+            "figures that suggest"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«that» ở cuối cụm «figures suggest that», sau «suggest».",
+            "Trong câu này dùng «figures suggest that». Insist còn có nghĩa khăng khăng nói rằng, suggest còn có nghĩa cho thấy. Khi đó câu nói một điều là thật chứ không nói việc cần làm, nên động từ sau that chia theo chủ ngữ và thì như câu bình thường: The figures suggest that sales are falling. So sánh: He insisted that he had sent the invoice (anh ấy khăng khăng nói mình đã gửi) với He insisted that she send the invoice (anh ấy bắt cô ấy gửi).",
+            "Đặt «figures» trước «suggest» trong cụm «figures suggest that».",
+            "«that» đứng sau «suggest» theo trật tự «figures suggest that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMJPCFESTB5ZQ2B2B8FT-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMJTNXYJPDD05E77SMWW",
+          "blankStart": 9,
+          "blankEnd": 29,
+          "options": [
+            "results suggest that",
+            "that results suggest",
+            "suggest results that",
+            "results that suggest"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «results suggest that». Insist còn có nghĩa khăng khăng nói rằng, suggest còn có nghĩa cho thấy. Khi đó câu nói một điều là thật chứ không nói việc cần làm, nên động từ sau that chia theo chủ ngữ và thì như câu bình thường: The figures suggest that sales are falling. So sánh: He insisted that he had sent the invoice (anh ấy khăng khăng nói mình đã gửi) với He insisted that she send the invoice (anh ấy bắt cô ấy gửi).",
+            "«that» ở cuối cụm «results suggest that», sau «suggest».",
+            "Đặt «results» trước «suggest» trong cụm «results suggest that».",
+            "«that» đứng sau «suggest» theo trật tự «results suggest that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMJPCFESTB5ZQ2B2B8FT-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMJQMB2F72R5QXH2X0AF",
+          "tokens": [
+            "The",
+            "driver",
+            "that",
+            "insisted",
+            "he",
+            "had",
+            "delivered",
+            "the",
+            "parcel",
+            "on",
+            "time."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "insisted he that",
+            "he insisted that",
+            "insisted that he"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «insisted» trước «that» trong cụm «insisted that he». Insist còn có nghĩa khăng khăng nói rằng, suggest còn có nghĩa cho thấy. Khi đó câu nói một điều là thật chứ không nói việc cần làm, nên động từ sau that chia theo chủ ngữ và thì như câu bình thường: The figures suggest that sales are falling. So sánh: He insisted that he had sent the invoice (anh ấy khăng khăng nói mình đã gửi) với He insisted that she send the invoice (anh ấy bắt cô ấy gửi)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "insist / suggest + that + S + V chia thì (điều là thật) ↔ that + S + (should) + V (việc cần làm)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMJQMB2F72R5QXH2X0AE",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Insist còn có nghĩa khăng khăng nói rằng, suggest còn có nghĩa cho thấy. Khi đó câu nói một điều là thật chứ không nói việc cần làm, nên động từ sau that chia theo chủ ngữ và thì như câu bình thường: The figures suggest that sales are falling. So sánh: He insisted that he had sent the invoice (anh ấy khăng khăng nói mình đã gửi) với He insisted that she send the invoice (anh ấy bắt cô ấy gửi).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc insist / suggest + that + S + V chia thì (điều là thật) ↔ that + S + (should) + V (việc cần làm)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMJQMB2F72R5QXH2X0AE": [
+            {
+              "start": 11,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMJTNXYJPDD05E77SMWW": [
+            {
+              "start": 9,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMJQMB2F72R5QXH2X0AF": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMGV6JRMQ8T3YA7C1C7Z",
+        "sourceKey": "mixed-01M9QYAMGV6JRMQ8T3YA7C1C7Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMGV6JRMQ8T3YA7C1C7Z",
+        "sourceKey": "mixed-01M9QYAMGV6JRMQ8T3YA7C1C7Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMH9Y91N8SZHW4SSZH5K",
+        "sourceKey": "mixed-01M9QYAMH9Y91N8SZHW4SSZH5K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMH9Y91N8SZHW4SSZH5K",
+        "sourceKey": "mixed-01M9QYAMH9Y91N8SZHW4SSZH5K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMHRR8PAJ0ENGFCSEPWS",
+        "sourceKey": "mixed-01M9QYAMHRR8PAJ0ENGFCSEPWS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMHRR8PAJ0ENGFCSEPWS",
+        "sourceKey": "mixed-01M9QYAMHRR8PAJ0ENGFCSEPWS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMJ8S3SV78X5MWT35AGA",
+        "sourceKey": "mixed-01M9QYAMJ8S3SV78X5MWT35AGA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMJ8S3SV78X5MWT35AGA",
+        "sourceKey": "mixed-01M9QYAMJ8S3SV78X5MWT35AGA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMJPCFESTB5ZQ2B2B8FT",
+        "sourceKey": "mixed-01M9QYAMJPCFESTB5ZQ2B2B8FT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMJPCFESTB5ZQ2B2B8FT",
+        "sourceKey": "mixed-01M9QYAMJPCFESTB5ZQ2B2B8FT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

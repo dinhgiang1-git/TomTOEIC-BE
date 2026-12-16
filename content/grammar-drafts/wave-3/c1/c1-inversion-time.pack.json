@@ -1,0 +1,628 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-inversion-time",
+  "lessonId": "01M9QYAMY8VKYC2K00W9FV5AJ5",
+  "sourceSha256": "ce488ec2646c2a37a208ee2fa224d0eea0359b0fb6fd443d078f29280f402e23",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMY8VKYC2K00W9FV5AJ6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMY8VKYC2K00W9FV5AJ6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMY9W6PWZX7T6GSZ9HPV",
+          "blankStart": 28,
+          "blankEnd": 40,
+          "options": [
+            "desk when my",
+            "my desk when",
+            "desk my when",
+            "when desk my"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «desk when my». Dùng khi muốn kể rằng một việc vừa xảy ra thì ngay lập tức có việc khác đến, nghĩa là vừa mới… thì đã…. Đặt Hardly hoặc Scarcely ở đầu câu, đưa had lên trước chủ ngữ rồi đến V3 (quá khứ phân từ), sau đó là when cùng một mệnh đề ở quá khứ đơn: Hardly had I sat down when my boss called me. Việc đầu xảy ra trước nên dùng quá khứ hoàn thành, việc sau dùng quá khứ đơn.",
+            "«my» ở cuối cụm «desk when my», sau «when».",
+            "«my» đứng sau «when» theo trật tự «desk when my».",
+            "Đặt «desk» trước «when» trong cụm «desk when my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMY8VKYC2K00W9FV5AJ6-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMYAS41R18JTXFK05GHC",
+          "blankStart": 25,
+          "blankEnd": 41,
+          "options": [
+            "the started when",
+            "when started the",
+            "started the when",
+            "started when the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «started when the», sau «when».",
+            "Đặt «started» trước «when» trong cụm «started when the».",
+            "«the» đứng sau «when» theo trật tự «started when the».",
+            "Trong câu này dùng «started when the». Dùng khi muốn kể rằng một việc vừa xảy ra thì ngay lập tức có việc khác đến, nghĩa là vừa mới… thì đã…. Đặt Hardly hoặc Scarcely ở đầu câu, đưa had lên trước chủ ngữ rồi đến V3 (quá khứ phân từ), sau đó là when cùng một mệnh đề ở quá khứ đơn: Hardly had I sat down when my boss called me. Việc đầu xảy ra trước nên dùng quá khứ hoàn thành, việc sau dùng quá khứ đơn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMY8VKYC2K00W9FV5AJ6-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMYAS41R18JTXFK05GHD",
+          "tokens": [
+            "Hardly",
+            "had",
+            "we",
+            "checked",
+            "in",
+            "at",
+            "the",
+            "when",
+            "hotel",
+            "the",
+            "fire",
+            "alarm",
+            "went",
+            "off."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "the hotel when",
+            "hotel the when",
+            "hotel when the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hotel» trước «when» trong cụm «hotel when the». Dùng khi muốn kể rằng một việc vừa xảy ra thì ngay lập tức có việc khác đến, nghĩa là vừa mới… thì đã…. Đặt Hardly hoặc Scarcely ở đầu câu, đưa had lên trước chủ ngữ rồi đến V3 (quá khứ phân từ), sau đó là when cùng một mệnh đề ở quá khứ đơn: Hardly had I sat down when my boss called me. Việc đầu xảy ra trước nên dùng quá khứ hoàn thành, việc sau dùng quá khứ đơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "hardly / scarcely + had + S + V3 + when / before + S + V (quá khứ đơn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMY9W6PWZX7T6GSZ9HPV",
+        "anchorSpans": [
+          {
+            "start": 28,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi muốn kể rằng một việc vừa xảy ra thì ngay lập tức có việc khác đến, nghĩa là vừa mới… thì đã…. Đặt Hardly hoặc Scarcely ở đầu câu, đưa had lên trước chủ ngữ rồi đến V3 (quá khứ phân từ), sau đó là when cùng một mệnh đề ở quá khứ đơn: Hardly had I sat down when my boss called me. Việc đầu xảy ra trước nên dùng quá khứ hoàn thành, việc sau dùng quá khứ đơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc hardly / scarcely + had + S + V3 + when / before + S + V (quá khứ đơn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMY9W6PWZX7T6GSZ9HPV": [
+            {
+              "start": 28,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMYAS41R18JTXFK05GHC": [
+            {
+              "start": 25,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMYAS41R18JTXFK05GHD": [
+            {
+              "start": 32,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMYP05EQ8ESDG2E0DR76",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMYP05EQ8ESDG2E0DR76-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMYRQ59MVCFK0DXRKR6Q",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "no had sooner",
+            "had no sooner",
+            "sooner had no",
+            "had sooner no"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «had» trước «no» trong cụm «had no sooner».",
+            "Trong câu này dùng «had no sooner». No sooner cùng nghĩa với Hardly: vừa mới làm việc này thì việc kia đã xảy ra. Câu xếp giống hệt câu với Hardly, chỉ đổi when thành than: No sooner had we landed than it started to snow. Sooner là dạng so sánh hơn của soon (sớm), mà so sánh hơn luôn đi với than, nên cứ có sooner là có than.",
+            "«sooner» ở cuối cụm «had no sooner», sau «no».",
+            "«sooner» đứng sau «no» theo trật tự «had no sooner»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMYP05EQ8ESDG2E0DR76-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMYWEP5XD2NS5CEYKA2E",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "sooner had no",
+            "had no sooner",
+            "no had sooner",
+            "had sooner no"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«sooner» ở cuối cụm «had no sooner», sau «no».",
+            "Trong câu này dùng «had no sooner». No sooner cùng nghĩa với Hardly: vừa mới làm việc này thì việc kia đã xảy ra. Câu xếp giống hệt câu với Hardly, chỉ đổi when thành than: No sooner had we landed than it started to snow. Sooner là dạng so sánh hơn của soon (sớm), mà so sánh hơn luôn đi với than, nên cứ có sooner là có than.",
+            "Đặt «had» trước «no» trong cụm «had no sooner».",
+            "«sooner» đứng sau «no» theo trật tự «had no sooner»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMYP05EQ8ESDG2E0DR76-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMZ146SRBA93P0DDCTMA",
+          "tokens": [
+            "We",
+            "no",
+            "had",
+            "sooner",
+            "left",
+            "the",
+            "office",
+            "than",
+            "the",
+            "boss",
+            "called",
+            "us."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "sooner had no",
+            "had sooner no",
+            "had no sooner"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «had» trước «no» trong cụm «had no sooner». No sooner cùng nghĩa với Hardly: vừa mới làm việc này thì việc kia đã xảy ra. Câu xếp giống hệt câu với Hardly, chỉ đổi when thành than: No sooner had we landed than it started to snow. Sooner là dạng so sánh hơn của soon (sớm), mà so sánh hơn luôn đi với than, nên cứ có sooner là có than."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "no sooner + had + S + V3 + than + S + V (quá khứ đơn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMYP05EQ8ESDG2E0DR77",
+        "anchorSpans": [],
+        "bulletRules": [
+          "No sooner cùng nghĩa với Hardly: vừa mới làm việc này thì việc kia đã xảy ra. Câu xếp giống hệt câu với Hardly, chỉ đổi when thành than: No sooner had we landed than it started to snow. Sooner là dạng so sánh hơn của soon (sớm), mà so sánh hơn luôn đi với than, nên cứ có sooner là có than.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc no sooner + had + S + V3 + than + S + V (quá khứ đơn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMYRQ59MVCFK0DXRKR6Q": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMZ2QH6E7E9K2T8V8HE4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMZ2QH6E7E9K2T8V8HE4-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMZ2QH6E7E9K2T8V8HE5",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "until got I",
+            "got until I",
+            "until I got",
+            "I until got"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«got» đứng sau «I» theo trật tự «until I got».",
+            "«got» ở cuối cụm «until I got», sau «I».",
+            "Trong câu này dùng «until I got». Not until nghĩa là mãi đến… mới, dùng để nhấn mạnh một việc chỉ xảy ra khi tới một mốc thời gian hoặc sau một việc khác. Câu thường đặt not ở mệnh đề chính: I didn't see the error until I printed the report. Khi đưa Not until lên đầu, not đi theo lên đầu, nên mệnh đề chính bỏ not và đảo ngữ: Not until I printed the report did I see the error. Động từ thường mượn do, does, did rồi quay về nguyên mẫu; be, have (trợ động từ), can, will, could thì tự đảo lên trước chủ ngữ.",
+            "Đặt «until» trước «I» trong cụm «until I got»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMZ2QH6E7E9K2T8V8HE4-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMZ3YD321MD4W1CX21T2",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "end until the",
+            "until the end",
+            "the until end",
+            "until end the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«end» ở cuối cụm «until the end», sau «the».",
+            "Trong câu này dùng «until the end». Not until nghĩa là mãi đến… mới, dùng để nhấn mạnh một việc chỉ xảy ra khi tới một mốc thời gian hoặc sau một việc khác. Câu thường đặt not ở mệnh đề chính: I didn't see the error until I printed the report. Khi đưa Not until lên đầu, not đi theo lên đầu, nên mệnh đề chính bỏ not và đảo ngữ: Not until I printed the report did I see the error. Động từ thường mượn do, does, did rồi quay về nguyên mẫu; be, have (trợ động từ), can, will, could thì tự đảo lên trước chủ ngữ.",
+            "Đặt «until» trước «the» trong cụm «until the end».",
+            "«end» đứng sau «the» theo trật tự «until the end»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMZ2QH6E7E9K2T8V8HE4-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMZ3YD321MD4W1CX21T4",
+          "tokens": [
+            "Not",
+            "Lan",
+            "until",
+            "read",
+            "the",
+            "contract",
+            "carefully",
+            "did",
+            "she",
+            "notice",
+            "the",
+            "hidden",
+            "fees."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "until Lan read",
+            "until read Lan",
+            "read until Lan"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «until» trước «Lan» trong cụm «until Lan read». Not until nghĩa là mãi đến… mới, dùng để nhấn mạnh một việc chỉ xảy ra khi tới một mốc thời gian hoặc sau một việc khác. Câu thường đặt not ở mệnh đề chính: I didn't see the error until I printed the report. Khi đưa Not until lên đầu, not đi theo lên đầu, nên mệnh đề chính bỏ not và đảo ngữ: Not until I printed the report did I see the error. Động từ thường mượn do, does, did rồi quay về nguyên mẫu; be, have (trợ động từ), can, will, could thì tự đảo lên trước chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not until + mốc thời gian / mệnh đề + trợ động từ + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMZ2QH6E7E9K2T8V8HE5",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Not until nghĩa là mãi đến… mới, dùng để nhấn mạnh một việc chỉ xảy ra khi tới một mốc thời gian hoặc sau một việc khác. Câu thường đặt not ở mệnh đề chính: I didn't see the error until I printed the report. Khi đưa Not until lên đầu, not đi theo lên đầu, nên mệnh đề chính bỏ not và đảo ngữ: Not until I printed the report did I see the error. Động từ thường mượn do, does, did rồi quay về nguyên mẫu; be, have (trợ động từ), can, will, could thì tự đảo lên trước chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not until + mốc thời gian / mệnh đề + trợ động từ + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMZ2QH6E7E9K2T8V8HE5": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMZ3YD321MD4W1CX21T2": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMZ3YD321MD4W1CX21T4": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMZEET0WCAT2WANF3VZ0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMZEET0WCAT2WANF3VZ0-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMZEET0WCAT2WANF3VZ1",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "started when I",
+            "I when started",
+            "when I started",
+            "when started I"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«started» ở cuối cụm «when I started», sau «I».",
+            "Đặt «when» trước «I» trong cụm «when I started».",
+            "Trong câu này dùng «when I started». Only when (chỉ khi, chỉ đến khi), Only after (chỉ sau khi) và Only if (chỉ với điều kiện) mở đầu một mệnh đề nói về lúc hoặc điều kiện duy nhất để một việc xảy ra. Khi cả mệnh đề ấy đứng đầu câu, mệnh đề chính phía sau đảo ngữ, giống như sau Not until: Only when the payment arrives will we ship the goods. Only ở đây mang nghĩa gần như phủ định (ngoài lúc ấy ra thì không), nên mới kéo theo đảo ngữ.",
+            "«started» đứng sau «I» theo trật tự «when I started»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMZEET0WCAT2WANF3VZ0-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMZFGC8CRC7HFCFJK59Y",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "manager after the",
+            "after the manager",
+            "the after manager",
+            "after manager the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«manager» ở cuối cụm «after the manager», sau «the».",
+            "Trong câu này dùng «after the manager». Only when (chỉ khi, chỉ đến khi), Only after (chỉ sau khi) và Only if (chỉ với điều kiện) mở đầu một mệnh đề nói về lúc hoặc điều kiện duy nhất để một việc xảy ra. Khi cả mệnh đề ấy đứng đầu câu, mệnh đề chính phía sau đảo ngữ, giống như sau Not until: Only when the payment arrives will we ship the goods. Only ở đây mang nghĩa gần như phủ định (ngoài lúc ấy ra thì không), nên mới kéo theo đảo ngữ.",
+            "Đặt «after» trước «the» trong cụm «after the manager».",
+            "«manager» đứng sau «the» theo trật tự «after the manager»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMZEET0WCAT2WANF3VZ0-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMZFGC8CRC7HFCFJK59Z",
+          "tokens": [
+            "Only",
+            "the",
+            "if",
+            "goods",
+            "are",
+            "faulty",
+            "will",
+            "the",
+            "store",
+            "give",
+            "you",
+            "a",
+            "full",
+            "refund."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "if the goods",
+            "if goods the",
+            "goods if the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «if» trước «the» trong cụm «if the goods». Only when (chỉ khi, chỉ đến khi), Only after (chỉ sau khi) và Only if (chỉ với điều kiện) mở đầu một mệnh đề nói về lúc hoặc điều kiện duy nhất để một việc xảy ra. Khi cả mệnh đề ấy đứng đầu câu, mệnh đề chính phía sau đảo ngữ, giống như sau Not until: Only when the payment arrives will we ship the goods. Only ở đây mang nghĩa gần như phủ định (ngoài lúc ấy ra thì không), nên mới kéo theo đảo ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "only when / after / if + S + V (hoặc cụm ngắn) + trợ động từ + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMZEET0WCAT2WANF3VZ1",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Only when (chỉ khi, chỉ đến khi), Only after (chỉ sau khi) và Only if (chỉ với điều kiện) mở đầu một mệnh đề nói về lúc hoặc điều kiện duy nhất để một việc xảy ra. Khi cả mệnh đề ấy đứng đầu câu, mệnh đề chính phía sau đảo ngữ, giống như sau Not until: Only when the payment arrives will we ship the goods. Only ở đây mang nghĩa gần như phủ định (ngoài lúc ấy ra thì không), nên mới kéo theo đảo ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc only when / after / if + S + V (hoặc cụm ngắn) + trợ động từ + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMZEET0WCAT2WANF3VZ1": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMZFGC8CRC7HFCFJK59Y": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMZFGC8CRC7HFCFJK59Z": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMZWBAZ6J1BRNK083FSK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMZWBAZ6J1BRNK083FSK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMZZEWAVNF6NC4ANDZ8M",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "in this way",
+            "way in this",
+            "in way this",
+            "this in way"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «in this way». Only còn đi với các cụm ngắn: Only then (chỉ đến lúc đó mới), Only by + V-ing (chỉ bằng cách… mới), Only in this way (chỉ có cách này mới). Cụm đứng đầu câu thì phần còn lại đảo ngữ: Only by cutting costs can we survive this year. Only then thường nối với việc vừa kể ở câu trước: The manager finally explained the plan. Only then did we agree.",
+            "«way» ở cuối cụm «in this way», sau «this».",
+            "«way» đứng sau «this» theo trật tự «in this way».",
+            "Đặt «in» trước «this» trong cụm «in this way»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMZWBAZ6J1BRNK083FSK-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN026K2YJ43252HYDPMM",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "way in this",
+            "in this way",
+            "in way this",
+            "this in way"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«way» ở cuối cụm «in this way», sau «this».",
+            "Trong câu này dùng «in this way». Only còn đi với các cụm ngắn: Only then (chỉ đến lúc đó mới), Only by + V-ing (chỉ bằng cách… mới), Only in this way (chỉ có cách này mới). Cụm đứng đầu câu thì phần còn lại đảo ngữ: Only by cutting costs can we survive this year. Only then thường nối với việc vừa kể ở câu trước: The manager finally explained the plan. Only then did we agree.",
+            "«way» đứng sau «this» theo trật tự «in this way».",
+            "Đặt «in» trước «this» trong cụm «in this way»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMZWBAZ6J1BRNK083FSK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAN05W2MKM7YTDSCA5VDJ",
+          "tokens": [
+            "Only",
+            "this",
+            "in",
+            "way",
+            "is",
+            "it",
+            "possible",
+            "to",
+            "protect",
+            "customer",
+            "data."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "in way this",
+            "in this way",
+            "way in this"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «this» trong cụm «in this way». Only còn đi với các cụm ngắn: Only then (chỉ đến lúc đó mới), Only by + V-ing (chỉ bằng cách… mới), Only in this way (chỉ có cách này mới). Cụm đứng đầu câu thì phần còn lại đảo ngữ: Only by cutting costs can we survive this year. Only then thường nối với việc vừa kể ở câu trước: The manager finally explained the plan. Only then did we agree."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "only then / by + V-ing / in this way + trợ động từ + S + V ↔ only + S + V (không đảo)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMZYVGHCGW66TZM9V0AB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Only còn đi với các cụm ngắn: Only then (chỉ đến lúc đó mới), Only by + V-ing (chỉ bằng cách… mới), Only in this way (chỉ có cách này mới). Cụm đứng đầu câu thì phần còn lại đảo ngữ: Only by cutting costs can we survive this year. Only then thường nối với việc vừa kể ở câu trước: The manager finally explained the plan. Only then did we agree.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc only then / by + V-ing / in this way + trợ động từ + S + V ↔ only + S + V (không đảo)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMZZEWAVNF6NC4ANDZ8M": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMY8VKYC2K00W9FV5AJ6",
+        "sourceKey": "mixed-01M9QYAMY8VKYC2K00W9FV5AJ6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMY8VKYC2K00W9FV5AJ6",
+        "sourceKey": "mixed-01M9QYAMY8VKYC2K00W9FV5AJ6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMYP05EQ8ESDG2E0DR76",
+        "sourceKey": "mixed-01M9QYAMYP05EQ8ESDG2E0DR76-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMYP05EQ8ESDG2E0DR76",
+        "sourceKey": "mixed-01M9QYAMYP05EQ8ESDG2E0DR76-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMZ2QH6E7E9K2T8V8HE4",
+        "sourceKey": "mixed-01M9QYAMZ2QH6E7E9K2T8V8HE4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMZ2QH6E7E9K2T8V8HE4",
+        "sourceKey": "mixed-01M9QYAMZ2QH6E7E9K2T8V8HE4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMZEET0WCAT2WANF3VZ0",
+        "sourceKey": "mixed-01M9QYAMZEET0WCAT2WANF3VZ0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMZEET0WCAT2WANF3VZ0",
+        "sourceKey": "mixed-01M9QYAMZEET0WCAT2WANF3VZ0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMZWBAZ6J1BRNK083FSK",
+        "sourceKey": "mixed-01M9QYAMZWBAZ6J1BRNK083FSK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMZWBAZ6J1BRNK083FSK",
+        "sourceKey": "mixed-01M9QYAMZWBAZ6J1BRNK083FSK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

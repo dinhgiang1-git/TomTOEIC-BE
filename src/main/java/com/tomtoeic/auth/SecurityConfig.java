@@ -51,6 +51,14 @@ public class SecurityConfig {
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", c); return source;
     }
+    private boolean staffAccess(JdbcClient db, JwtAuthenticationToken jwt, String areaRole) {
+        return db.sql("""
+            SELECT COUNT(*) FROM auth.users WHERE id=:id AND deactivated_at IS NULL
+            AND role IN ('ADMIN', :areaRole)
+            """).param("id", jwt.getToken().getSubject()).param("areaRole", areaRole)
+            .query(Long.class).single() == 1;
+    }
+
     @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, JdbcClient db, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
         return http.cors(c -> c.configurationSource(corsSource)).csrf(c -> c.disable())
             .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
@@ -73,17 +81,21 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.GET,"/api/grammar/books","/api/grammar/books/**","/api/grammar/patterns/*/mcq").permitAll()
                 .requestMatchers(HttpMethod.POST,"/api/grammar/mcq/*/check").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/grammar/patterns/*/studio","/api/grammar/patterns/*/cloze","/api/grammar/patterns/*/error-spots","/api/grammar/lessons/*/boss-quiz").permitAll()
-                .requestMatchers(HttpMethod.POST,"/api/grammar/mcq/*/check-cloze","/api/grammar/error-spots/*/check","/api/grammar/lessons/*/boss-quiz/check").permitAll()
+                .requestMatchers(HttpMethod.POST,"/api/grammar/mcq/*/check-cloze","/api/grammar/error-spots/*/check","/api/grammar/lessons/*/boss-quiz/check","/api/grammar/lessons/*/weak-drill","/api/grammar/books/*/review-quiz","/api/grammar/books/*/review-quiz/check").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/vocabulary/collections","/api/vocabulary/books/**","/api/vocabulary/words/*").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/billing/plans").permitAll()
                 .requestMatchers(HttpMethod.POST,"/api/billing/webhooks/payos").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/speaking/prompts","/api/speaking/prompts/*").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/workplace/scenarios").permitAll()
                 .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
+                .requestMatchers("/api/admin/support/**").access((authentication, request) -> new AuthorizationDecision(
+                    authentication.get() instanceof JwtAuthenticationToken jwt && staffAccess(db, jwt, "SUPPORT")))
+                .requestMatchers("/api/admin/assessment/questions/**", "/api/admin/exams/**",
+                    "/api/admin/writing/prompts/**", "/api/admin/grammar/**")
+                    .access((authentication, request) -> new AuthorizationDecision(
+                        authentication.get() instanceof JwtAuthenticationToken jwt && staffAccess(db, jwt, "EDITOR")))
                 .requestMatchers("/api/admin", "/api/admin/**").access((authentication, request) -> new AuthorizationDecision(
-                    authentication.get() instanceof JwtAuthenticationToken jwt && db.sql("""
-                        SELECT COUNT(*) FROM auth.users WHERE id = :id AND role = 'ADMIN' AND deactivated_at IS NULL
-                        """).param("id", jwt.getToken().getSubject()).query(Long.class).single() == 1))
+                    authentication.get() instanceof JwtAuthenticationToken jwt && staffAccess(db, jwt, "ADMIN")))
                 .anyRequest().authenticated())
             .oauth2ResourceServer(o -> o.jwt(j -> {}))
             .build();

@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-that-of-one-many-much",
+  "lessonId": "01M9QYAM9A5YA347GGN160NH6X",
+  "sourceSha256": "46eaff98230ba118098081496ef592191abea4065a55e80a0a16437a610198ab",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAM9A5YA347GGN160NH6Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM9A5YA347GGN160NH6Y-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAM9C0Q89EH1XEV7CQY12",
+          "blankStart": 45,
+          "blankEnd": 57,
+          "options": [
+            "that than of",
+            "than of that",
+            "of than that",
+            "than that of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «than» trước «that» trong cụm «than that of».",
+            "«of» đứng sau «that» theo trật tự «than that of».",
+            "«of» ở cuối cụm «than that of», sau «that».",
+            "Trong câu này dùng «than that of». Khi so sánh hai thứ cùng loại, ví dụ chi phí của hai công ty, văn viết không nhắc lại danh từ lần thứ hai mà thay bằng that hoặc those. Danh từ bị thay là số ít hoặc không đếm được thì dùng that, là số nhiều thì dùng those. Phần đi sau, thường là of + N, cho biết đó là của ai, của cái gì: Our delivery costs are lower than those of our competitors."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM9A5YA347GGN160NH6Y-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAM9DCAT7AGFN6GAZRA7C",
+          "blankStart": 31,
+          "blankEnd": 44,
+          "options": [
+            "those than of",
+            "than those of",
+            "than of those",
+            "of than those"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «than» trước «those» trong cụm «than those of».",
+            "Trong câu này dùng «than those of». Khi so sánh hai thứ cùng loại, ví dụ chi phí của hai công ty, văn viết không nhắc lại danh từ lần thứ hai mà thay bằng that hoặc those. Danh từ bị thay là số ít hoặc không đếm được thì dùng that, là số nhiều thì dùng those. Phần đi sau, thường là of + N, cho biết đó là của ai, của cái gì: Our delivery costs are lower than those of our competitors.",
+            "«of» đứng sau «those» theo trật tự «than those of».",
+            "«of» ở cuối cụm «than those of», sau «those»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM9A5YA347GGN160NH6Y-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAM9FFJ47SQRAE34NPAPE",
+          "tokens": [
+            "Are",
+            "the",
+            "fees",
+            "at",
+            "this",
+            "bank",
+            "lower",
+            "those",
+            "than",
+            "of",
+            "other",
+            "banks?"
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "than those of",
+            "than of those",
+            "of than those"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «than» trước «those» trong cụm «than those of». Khi so sánh hai thứ cùng loại, ví dụ chi phí của hai công ty, văn viết không nhắc lại danh từ lần thứ hai mà thay bằng that hoặc those. Danh từ bị thay là số ít hoặc không đếm được thì dùng that, là số nhiều thì dùng those. Phần đi sau, thường là of + N, cho biết đó là của ai, của cái gì: Our delivery costs are lower than those of our competitors."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N số ít/không đếm được … than/like that of + N · N số nhiều … than/like those of + N · that/those + in/at/from + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM9C0Q89EH1XEV7CQY12",
+        "anchorSpans": [
+          {
+            "start": 45,
+            "end": 57,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi so sánh hai thứ cùng loại, ví dụ chi phí của hai công ty, văn viết không nhắc lại danh từ lần thứ hai mà thay bằng that hoặc those. Danh từ bị thay là số ít hoặc không đếm được thì dùng that, là số nhiều thì dùng those. Phần đi sau, thường là of + N, cho biết đó là của ai, của cái gì: Our delivery costs are lower than those of our competitors.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N số ít/không đếm được … than/like that of + N · N số nhiều … than/like those of + N · that/those + in/at/from + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM9C0Q89EH1XEV7CQY12": [
+            {
+              "start": 45,
+              "end": 57,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM9DCAT7AGFN6GAZRA7C": [
+            {
+              "start": 31,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM9FFJ47SQRAE34NPAPE": [
+            {
+              "start": 32,
+              "end": 45,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM9WYWHS3P4DVBDJ7P1J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM9WYWHS3P4DVBDJ7P1J-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMA0TSN7FRD1BST4EK2C",
+          "blankStart": 15,
+          "blankEnd": 31,
+          "options": [
+            "push too oneself",
+            "push oneself too",
+            "too push oneself",
+            "oneself push too"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«too» đứng sau «oneself» theo trật tự «push oneself too».",
+            "Trong câu này dùng «push oneself too». Khi muốn nói một điều đúng với bất kỳ ai, kể cả chính người nói, văn trang trọng dùng one với nghĩa người ta, ai cũng vậy. Tính từ sở hữu của one là one's (của mình), đại từ phản thân là oneself (bản thân mình). One là ngôi thứ ba số ít nên ở hiện tại đơn động từ thêm -s: One never knows what the market will do next.",
+            "«too» ở cuối cụm «push oneself too», sau «oneself».",
+            "Đặt «push» trước «oneself» trong cụm «push oneself too»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM9WYWHS3P4DVBDJ7P1J-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAMA5DEJ45G2ZYR814EQR",
+          "blankStart": 24,
+          "blankEnd": 38,
+          "options": [
+            "what one wants",
+            "one what wants",
+            "wants what one",
+            "what wants one"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «what one wants». Khi muốn nói một điều đúng với bất kỳ ai, kể cả chính người nói, văn trang trọng dùng one với nghĩa người ta, ai cũng vậy. Tính từ sở hữu của one là one's (của mình), đại từ phản thân là oneself (bản thân mình). One là ngôi thứ ba số ít nên ở hiện tại đơn động từ thêm -s: One never knows what the market will do next.",
+            "Đặt «what» trước «one» trong cụm «what one wants».",
+            "«wants» ở cuối cụm «what one wants», sau «one».",
+            "«wants» đứng sau «one» theo trật tự «what one wants»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM9WYWHS3P4DVBDJ7P1J-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAMA6GSW36429BRP17J6H",
+          "tokens": [
+            "One",
+            "must",
+            "take",
+            "care",
+            "oneself",
+            "of",
+            "when",
+            "the",
+            "weather",
+            "turns",
+            "cold."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "of oneself when",
+            "when of oneself",
+            "of when oneself"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «of» trước «oneself» trong cụm «of oneself when». Khi muốn nói một điều đúng với bất kỳ ai, kể cả chính người nói, văn trang trọng dùng one với nghĩa người ta, ai cũng vậy. Tính từ sở hữu của one là one's (của mình), đại từ phản thân là oneself (bản thân mình). One là ngôi thứ ba số ít nên ở hiện tại đơn động từ thêm -s: One never knows what the market will do next."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "one + V(s/es) · one's + N · oneself",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM9XNHT4NQ3DN2E4ZX97",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói một điều đúng với bất kỳ ai, kể cả chính người nói, văn trang trọng dùng one với nghĩa người ta, ai cũng vậy. Tính từ sở hữu của one là one's (của mình), đại từ phản thân là oneself (bản thân mình). One là ngôi thứ ba số ít nên ở hiện tại đơn động từ thêm -s: One never knows what the market will do next.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc one + V(s/es) · one's + N · oneself."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMA0TSN7FRD1BST4EK2C": [
+            {
+              "start": 15,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMAB3YD5ECBAT0XNFX5C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMAB3YD5ECBAT0XNFX5C-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMAFPZG36WYGER99NNW0",
+          "blankStart": 40,
+          "blankEnd": 57,
+          "options": [
+            "others while miss",
+            "miss while others",
+            "while miss others",
+            "while others miss"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «while» trước «others» trong cụm «while others miss».",
+            "«miss» ở cuối cụm «while others miss», sau «others».",
+            "«miss» đứng sau «others» theo trật tự «while others miss».",
+            "Trong câu này dùng «while others miss». Trong văn viết, many (nhiều người), few (rất ít người, gần như không ai), most (phần lớn mọi người) và others (những người khác) có thể đứng một mình, không cần people theo sau. Khi chỉ người, chúng là số nhiều nên động từ không thêm -s và dùng have, are, were: Many have applied for the job, but few have the right experience."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMAB3YD5ECBAT0XNFX5C-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAMAKCNVGQ98GXSQH9EC5",
+          "blankStart": 18,
+          "blankEnd": 34,
+          "options": [
+            "others of before",
+            "of others before",
+            "of before others",
+            "before of others"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «of» trước «others» trong cụm «of others before».",
+            "Trong câu này dùng «of others before». Trong văn viết, many (nhiều người), few (rất ít người, gần như không ai), most (phần lớn mọi người) và others (những người khác) có thể đứng một mình, không cần people theo sau. Khi chỉ người, chúng là số nhiều nên động từ không thêm -s và dùng have, are, were: Many have applied for the job, but few have the right experience.",
+            "«before» đứng sau «others» theo trật tự «of others before».",
+            "«before» ở cuối cụm «of others before», sau «others»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMAB3YD5ECBAT0XNFX5C-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAMAND6J64A68BTPSB2NM",
+          "tokens": [
+            "Some",
+            "guests",
+            "checked",
+            "out",
+            "early,",
+            "others",
+            "but",
+            "stayed",
+            "until",
+            "Sunday."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "but others stayed",
+            "stayed but others",
+            "but stayed others"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «but» trước «others» trong cụm «but others stayed». Trong văn viết, many (nhiều người), few (rất ít người, gần như không ai), most (phần lớn mọi người) và others (những người khác) có thể đứng một mình, không cần people theo sau. Khi chỉ người, chúng là số nhiều nên động từ không thêm -s và dùng have, are, were: Many have applied for the job, but few have the right experience."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "many / few / most / others + V (số nhiều) · some … others · few ↔ a few",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMACR2EQPFWGJWD2QNBP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trong văn viết, many (nhiều người), few (rất ít người, gần như không ai), most (phần lớn mọi người) và others (những người khác) có thể đứng một mình, không cần people theo sau. Khi chỉ người, chúng là số nhiều nên động từ không thêm -s và dùng have, are, were: Many have applied for the job, but few have the right experience.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc many / few / most / others + V (số nhiều) · some … others · few ↔ a few."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMAFPZG36WYGER99NNW0": [
+            {
+              "start": 40,
+              "end": 57,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMAWCXJFMFCMHTN234JW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMAWCXJFMFCMHTN234JW-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMB0V6G9FAPZVRCE4SVX",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "much been done",
+            "much done been",
+            "done much been",
+            "been much done"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «much been done». Much (nhiều điều) và little (rất ít, gần như không có gì) có thể đứng một mình làm chủ ngữ, nói về sự việc chứ không phải về người. Vì chỉ một lượng không đếm được, chúng là ngôi thứ ba số ít: động từ dùng is, was, has. Cách nói này hay đứng đầu câu trong văn viết, nhất là với câu bị động: Much has been done to improve customer service.",
+            "«done» đứng sau «been» theo trật tự «much been done».",
+            "«done» ở cuối cụm «much been done», sau «been».",
+            "Đặt «much» trước «been» trong cụm «much been done»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMAWCXJFMFCMHTN234JW-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMAXC4KXQHBZM06AD0FH",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "about is known",
+            "is about known",
+            "known is about",
+            "is known about"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«about» ở cuối cụm «is known about», sau «known».",
+            "«about» đứng sau «known» theo trật tự «is known about».",
+            "Đặt «is» trước «known» trong cụm «is known about».",
+            "Trong câu này dùng «is known about». Much (nhiều điều) và little (rất ít, gần như không có gì) có thể đứng một mình làm chủ ngữ, nói về sự việc chứ không phải về người. Vì chỉ một lượng không đếm được, chúng là ngôi thứ ba số ít: động từ dùng is, was, has. Cách nói này hay đứng đầu câu trong văn viết, nhất là với câu bị động: Much has been done to improve customer service."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMAWCXJFMFCMHTN234JW-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9QYAMB1198B51ZS67TSZP26",
+          "tokens": [
+            "Much",
+            "been",
+            "has",
+            "written",
+            "about",
+            "the",
+            "benefits",
+            "of",
+            "working",
+            "from",
+            "home."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "has been written",
+            "has written been",
+            "written has been"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «has» trước «been» trong cụm «has been written». Much (nhiều điều) và little (rất ít, gần như không có gì) có thể đứng một mình làm chủ ngữ, nói về sự việc chứ không phải về người. Vì chỉ một lượng không đếm được, chúng là ngôi thứ ba số ít: động từ dùng is, was, has. Cách nói này hay đứng đầu câu trong văn viết, nhất là với câu bị động: Much has been done to improve customer service."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "much / little + V (số ít) · much has been done · little is known",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMAWCXJFMFCMHTN234JX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Much (nhiều điều) và little (rất ít, gần như không có gì) có thể đứng một mình làm chủ ngữ, nói về sự việc chứ không phải về người. Vì chỉ một lượng không đếm được, chúng là ngôi thứ ba số ít: động từ dùng is, was, has. Cách nói này hay đứng đầu câu trong văn viết, nhất là với câu bị động: Much has been done to improve customer service.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc much / little + V (số ít) · much has been done · little is known."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMB0V6G9FAPZVRCE4SVX": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMAXC4KXQHBZM06AD0FH": [
+            {
+              "start": 7,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMBCY2YKTATGXY7D216H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMBCY2YKTATGXY7D216H-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMBDFKTPK98WJTQ9KTHK",
+          "blankStart": 42,
+          "blankEnd": 58,
+          "options": [
+            "blamed other the",
+            "other blamed the",
+            "the blamed other",
+            "blamed the other"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«other» đứng sau «the» theo trật tự «blamed the other».",
+            "«other» ở cuối cụm «blamed the other», sau «the».",
+            "Đặt «blamed» trước «the» trong cụm «blamed the other».",
+            "Trong câu này dùng «blamed the other». Each other nghĩa là lẫn nhau. Văn trang trọng có thể tách cụm này ra: each làm chủ ngữ, the other đứng ở phần sau của câu để nhấn vào từng người: The two firms accused each other → Each accused the other of breaking the contract. Hai người, hai bên thì dùng the other; từ ba trở lên thì dùng the others. Muốn nói vật của nhau thì dùng each other's + N."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMBCY2YKTATGXY7D216H-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMBE8KB2ZW68CX40G1JA",
+          "blankStart": 26,
+          "blankEnd": 45,
+          "options": [
+            "the supports others",
+            "supports the others",
+            "supports others the",
+            "others supports the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «supports» trước «the» trong cụm «supports the others».",
+            "Trong câu này dùng «supports the others». Each other nghĩa là lẫn nhau. Văn trang trọng có thể tách cụm này ra: each làm chủ ngữ, the other đứng ở phần sau của câu để nhấn vào từng người: The two firms accused each other → Each accused the other of breaking the contract. Hai người, hai bên thì dùng the other; từ ba trở lên thì dùng the others. Muốn nói vật của nhau thì dùng each other's + N.",
+            "«others» đứng sau «the» theo trật tự «supports the others».",
+            "«others» ở cuối cụm «supports the others», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMBCY2YKTATGXY7D216H-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMBF6C4HW8V268EG2CYP",
+          "tokens": [
+            "The",
+            "two",
+            "departments",
+            "compete",
+            "hard,",
+            "but",
+            "each",
+            "the",
+            "needs",
+            "other",
+            "to",
+            "succeed."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "needs other the",
+            "needs the other",
+            "other needs the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «needs» trước «the» trong cụm «needs the other». Each other nghĩa là lẫn nhau. Văn trang trọng có thể tách cụm này ra: each làm chủ ngữ, the other đứng ở phần sau của câu để nhấn vào từng người: The two firms accused each other → Each accused the other of breaking the contract. Hai người, hai bên thì dùng the other; từ ba trở lên thì dùng the others. Muốn nói vật của nhau thì dùng each other's + N."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "each + V(s) … the other (2 người) · each + V(s) … the others (từ 3 người) · each other's + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMBDFKTPK98WJTQ9KTHK",
+        "anchorSpans": [
+          {
+            "start": 42,
+            "end": 58,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Each other nghĩa là lẫn nhau. Văn trang trọng có thể tách cụm này ra: each làm chủ ngữ, the other đứng ở phần sau của câu để nhấn vào từng người: The two firms accused each other → Each accused the other of breaking the contract. Hai người, hai bên thì dùng the other; từ ba trở lên thì dùng the others. Muốn nói vật của nhau thì dùng each other's + N.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc each + V(s) … the other (2 người) · each + V(s) … the others (từ 3 người) · each other's + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMBDFKTPK98WJTQ9KTHK": [
+            {
+              "start": 42,
+              "end": 58,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMBE8KB2ZW68CX40G1JA": [
+            {
+              "start": 26,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMBF6C4HW8V268EG2CYP": [
+            {
+              "start": 43,
+              "end": 58,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAM9A5YA347GGN160NH6Y",
+        "sourceKey": "mixed-01M9QYAM9A5YA347GGN160NH6Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM9A5YA347GGN160NH6Y",
+        "sourceKey": "mixed-01M9QYAM9A5YA347GGN160NH6Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM9WYWHS3P4DVBDJ7P1J",
+        "sourceKey": "mixed-01M9QYAM9WYWHS3P4DVBDJ7P1J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM9WYWHS3P4DVBDJ7P1J",
+        "sourceKey": "mixed-01M9QYAM9WYWHS3P4DVBDJ7P1J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMAB3YD5ECBAT0XNFX5C",
+        "sourceKey": "mixed-01M9QYAMAB3YD5ECBAT0XNFX5C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMAB3YD5ECBAT0XNFX5C",
+        "sourceKey": "mixed-01M9QYAMAB3YD5ECBAT0XNFX5C-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMAWCXJFMFCMHTN234JW",
+        "sourceKey": "mixed-01M9QYAMAWCXJFMFCMHTN234JW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMAWCXJFMFCMHTN234JW",
+        "sourceKey": "mixed-01M9QYAMAWCXJFMFCMHTN234JW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMBCY2YKTATGXY7D216H",
+        "sourceKey": "mixed-01M9QYAMBCY2YKTATGXY7D216H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMBCY2YKTATGXY7D216H",
+        "sourceKey": "mixed-01M9QYAMBCY2YKTATGXY7D216H-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

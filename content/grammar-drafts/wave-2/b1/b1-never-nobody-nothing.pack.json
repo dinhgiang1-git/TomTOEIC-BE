@@ -1,0 +1,466 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-never-nobody-nothing",
+  "lessonId": "01M9M3J451JBJ10HYPZFBJWK4C",
+  "sourceSha256": "685c9f6681ed340976493227a1e66acc5beada2019ac769f2360f4ab16ec9e5c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J453MA0C8GA17RCNBXGV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J453MA0C8GA17RCNBXGV-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J453MA0C8GA17RCNBXGW",
+          "blankStart": 4,
+          "blankEnd": 25,
+          "options": [
+            "manager never answers",
+            "answers manager never",
+            "never manager answers",
+            "manager answers never"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «manager never answers». Never, no (trước danh từ), nobody, no one, nothing và nowhere tự mang nghĩa phủ định. Khi mệnh đề đã có một trong các từ này, động từ giữ dạng khẳng định, không thêm not, don't hay didn't, vì tiếng Anh chuẩn chỉ dùng một từ phủ định trong mỗi mệnh đề. Nobody và nothing làm chủ ngữ thì chia động từ như he, she, it: Nobody knows.",
+            "«answers» ở cuối cụm «manager never answers», sau «never».",
+            "Đặt «manager» trước «never» trong cụm «manager never answers».",
+            "«answers» đứng sau «never» theo trật tự «manager never answers»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J453MA0C8GA17RCNBXGV-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J453MA0C8GA17RCNBXGY",
+          "blankStart": 6,
+          "blankEnd": 29,
+          "options": [
+            "nothing was interesting",
+            "was interesting nothing",
+            "interesting was nothing",
+            "was nothing interesting"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «was» trước «nothing» trong cụm «was nothing interesting».",
+            "«interesting» đứng sau «nothing» theo trật tự «was nothing interesting».",
+            "«interesting» ở cuối cụm «was nothing interesting», sau «nothing».",
+            "Trong câu này dùng «was nothing interesting». Never, no (trước danh từ), nobody, no one, nothing và nowhere tự mang nghĩa phủ định. Khi mệnh đề đã có một trong các từ này, động từ giữ dạng khẳng định, không thêm not, don't hay didn't, vì tiếng Anh chuẩn chỉ dùng một từ phủ định trong mỗi mệnh đề. Nobody và nothing làm chủ ngữ thì chia động từ như he, she, it: Nobody knows."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J453MA0C8GA17RCNBXGV-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J455XMXTQX8ZXR3KTEBW",
+          "tokens": [
+            "We",
+            "no",
+            "had",
+            "time",
+            "to",
+            "check",
+            "the",
+            "figures."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had no time",
+            "had time no",
+            "time had no"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «had» trước «no» trong cụm «had no time». Never, no (trước danh từ), nobody, no one, nothing và nowhere tự mang nghĩa phủ định. Khi mệnh đề đã có một trong các từ này, động từ giữ dạng khẳng định, không thêm not, don't hay didn't, vì tiếng Anh chuẩn chỉ dùng một từ phủ định trong mỗi mệnh đề. Nobody và nothing làm chủ ngữ thì chia động từ như he, she, it: Nobody knows."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "never / no + N / nobody / nothing / nowhere + V khẳng định",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J453MA0C8GA17RCNBXGW",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Never, no (trước danh từ), nobody, no one, nothing và nowhere tự mang nghĩa phủ định. Khi mệnh đề đã có một trong các từ này, động từ giữ dạng khẳng định, không thêm not, don't hay didn't, vì tiếng Anh chuẩn chỉ dùng một từ phủ định trong mỗi mệnh đề. Nobody và nothing làm chủ ngữ thì chia động từ như he, she, it: Nobody knows.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc never / no + N / nobody / nothing / nowhere + V khẳng định."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J453MA0C8GA17RCNBXGW": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J453MA0C8GA17RCNBXGY": [
+            {
+              "start": 6,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J455XMXTQX8ZXR3KTEBW": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J45KP8GHBT7DNG8MFKA5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J45KP8GHBT7DNG8MFKA5-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J45KP8GHBT7DNG8MFKA6",
+          "blankStart": 9,
+          "blankEnd": 26,
+          "options": [
+            "meet anybody from",
+            "meet from anybody",
+            "from meet anybody",
+            "anybody meet from"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «meet anybody from». Có hai cách đúng và cùng nghĩa để nói \"không … ai / gì / đâu\". Cách một giữ not ở động từ rồi dùng từ any-: I didn't see anybody. Cách hai bỏ not, để động từ khẳng định và dùng từ no-: I saw nobody. Tương tự: not … anything = nothing, not … anywhere = nowhere, not … any (không có danh từ theo sau) = none.",
+            "«from» đứng sau «anybody» theo trật tự «meet anybody from».",
+            "«from» ở cuối cụm «meet anybody from», sau «anybody».",
+            "Đặt «meet» trước «anybody» trong cụm «meet anybody from»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J45KP8GHBT7DNG8MFKA5-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J45KP8GHBT7DNG8MFKA7",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "met from nobody",
+            "from met nobody",
+            "met nobody from",
+            "nobody met from"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«from» đứng sau «nobody» theo trật tự «met nobody from».",
+            "«from» ở cuối cụm «met nobody from», sau «nobody».",
+            "Trong câu này dùng «met nobody from». Có hai cách đúng và cùng nghĩa để nói \"không … ai / gì / đâu\". Cách một giữ not ở động từ rồi dùng từ any-: I didn't see anybody. Cách hai bỏ not, để động từ khẳng định và dùng từ no-: I saw nobody. Tương tự: not … anything = nothing, not … anywhere = nowhere, not … any (không có danh từ theo sau) = none.",
+            "Đặt «met» trước «nobody» trong cụm «met nobody from»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J45KP8GHBT7DNG8MFKA5-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J45S18G0Z97MC72D942B",
+          "tokens": [
+            "She",
+            "nothing",
+            "said",
+            "about",
+            "the",
+            "price."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "about said nothing",
+            "said about nothing",
+            "said nothing about"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «said» trước «nothing» trong cụm «said nothing about». Có hai cách đúng và cùng nghĩa để nói \"không … ai / gì / đâu\". Cách một giữ not ở động từ rồi dùng từ any-: I didn't see anybody. Cách hai bỏ not, để động từ khẳng định và dùng từ no-: I saw nobody. Tương tự: not … anything = nothing, not … anywhere = nowhere, not … any (không có danh từ theo sau) = none."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not … anybody / anything / anywhere / any = nobody / nothing / nowhere / none",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J45KP8GHBT7DNG8MFKA6",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có hai cách đúng và cùng nghĩa để nói \"không … ai / gì / đâu\". Cách một giữ not ở động từ rồi dùng từ any-: I didn't see anybody. Cách hai bỏ not, để động từ khẳng định và dùng từ no-: I saw nobody. Tương tự: not … anything = nothing, not … anywhere = nowhere, not … any (không có danh từ theo sau) = none.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not … anybody / anything / anywhere / any = nobody / nothing / nowhere / none."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J45KP8GHBT7DNG8MFKA6": [
+            {
+              "start": 9,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J45KP8GHBT7DNG8MFKA7": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J464TMTZVZY95ZYZZ0B2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J464TMTZVZY95ZYZZ0B2-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J469E8EZWCVPN1QYZ7SF",
+          "blankStart": 8,
+          "blankEnd": 30,
+          "options": [
+            "travels never anywhere",
+            "never travels anywhere",
+            "anywhere never travels",
+            "never anywhere travels"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «never» trước «travels» trong cụm «never travels anywhere».",
+            "Trong câu này dùng «never travels anywhere». Khi mệnh đề đã có một từ phủ định (not, never, hoặc một từ no- như nobody, nothing, no one, dù làm chủ ngữ hay đứng sau động từ) mà còn cần thêm các từ mang nghĩa \"ai\", \"gì\", \"đâu\", thì những từ đứng sau dùng dạng any-: anybody, anyone, anything, anywhere. Không dùng thêm một từ no- nữa, vì mỗi mệnh đề chỉ có một từ phủ định. Ví dụ: Nobody said anything; She said nothing to anyone.",
+            "«anywhere» ở cuối cụm «never travels anywhere», sau «travels».",
+            "«anywhere» đứng sau «travels» theo trật tự «never travels anywhere»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J464TMTZVZY95ZYZZ0B2-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J46FNBPEGRAKPKWQGDX1",
+          "blankStart": 2,
+          "blankEnd": 20,
+          "options": [
+            "eat never anything",
+            "anything never eat",
+            "never anything eat",
+            "never eat anything"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «never» trước «eat» trong cụm «never eat anything».",
+            "«anything» ở cuối cụm «never eat anything», sau «eat».",
+            "«anything» đứng sau «eat» theo trật tự «never eat anything».",
+            "Trong câu này dùng «never eat anything». Khi mệnh đề đã có một từ phủ định (not, never, hoặc một từ no- như nobody, nothing, no one, dù làm chủ ngữ hay đứng sau động từ) mà còn cần thêm các từ mang nghĩa \"ai\", \"gì\", \"đâu\", thì những từ đứng sau dùng dạng any-: anybody, anyone, anything, anywhere. Không dùng thêm một từ no- nữa, vì mỗi mệnh đề chỉ có một từ phủ định. Ví dụ: Nobody said anything; She said nothing to anyone."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J464TMTZVZY95ZYZZ0B2-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J46GWDEJVQFNBX62JAGG",
+          "tokens": [
+            "We",
+            "eat",
+            "never",
+            "anywhere",
+            "expensive."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "anywhere never eat",
+            "never eat anywhere",
+            "never anywhere eat"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «never» trước «eat» trong cụm «never eat anywhere». Khi mệnh đề đã có một từ phủ định (not, never, hoặc một từ no- như nobody, nothing, no one, dù làm chủ ngữ hay đứng sau động từ) mà còn cần thêm các từ mang nghĩa \"ai\", \"gì\", \"đâu\", thì những từ đứng sau dùng dạng any-: anybody, anyone, anything, anywhere. Không dùng thêm một từ no- nữa, vì mỗi mệnh đề chỉ có một từ phủ định. Ví dụ: Nobody said anything; She said nothing to anyone."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not / never / nobody … + anybody / anything / anywhere",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J464TMTZVZY95ZYZZ0B3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi mệnh đề đã có một từ phủ định (not, never, hoặc một từ no- như nobody, nothing, no one, dù làm chủ ngữ hay đứng sau động từ) mà còn cần thêm các từ mang nghĩa \"ai\", \"gì\", \"đâu\", thì những từ đứng sau dùng dạng any-: anybody, anyone, anything, anywhere. Không dùng thêm một từ no- nữa, vì mỗi mệnh đề chỉ có một từ phủ định. Ví dụ: Nobody said anything; She said nothing to anyone.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not / never / nobody … + anybody / anything / anywhere."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9M3J46MPRMRK86VB52ENSDK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J46MPRMRK86VB52ENSDK-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J46NT6JSCWWD7HJ38ZY0",
+          "blankStart": 10,
+          "blankEnd": 24,
+          "options": [
+            "all nothing at",
+            "nothing all at",
+            "nothing at all",
+            "at nothing all"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«all» ở cuối cụm «nothing at all», sau «at».",
+            "«all» đứng sau «at» theo trật tự «nothing at all».",
+            "Trong câu này dùng «nothing at all». At all được thêm vào câu phủ định để nhấn mạnh, giống \"không … chút nào\" hay \"hoàn toàn không\". Nó thường đứng gần cuối mệnh đề, sau động từ và tân ngữ: I don't like it at all. Nó cũng đứng được ngay sau nothing, nobody, anything: nothing at all. Bản thân at all không phải từ phủ định nên không làm câu thành hai lần phủ định.",
+            "Đặt «nothing» trước «at» trong cụm «nothing at all»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J46MPRMRK86VB52ENSDK-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J46VHZ28W4R4KA9N3Z0M",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "all nothing at",
+            "nothing all at",
+            "at nothing all",
+            "nothing at all"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«all» ở cuối cụm «nothing at all», sau «at».",
+            "«all» đứng sau «at» theo trật tự «nothing at all».",
+            "Đặt «nothing» trước «at» trong cụm «nothing at all».",
+            "Trong câu này dùng «nothing at all». At all được thêm vào câu phủ định để nhấn mạnh, giống \"không … chút nào\" hay \"hoàn toàn không\". Nó thường đứng gần cuối mệnh đề, sau động từ và tân ngữ: I don't like it at all. Nó cũng đứng được ngay sau nothing, nobody, anything: nothing at all. Bản thân at all không phải từ phủ định nên không làm câu thành hai lần phủ định."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J46MPRMRK86VB52ENSDK-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J46QP1F33PRDD6EEZ0JX",
+          "tokens": [
+            "Nobody",
+            "all",
+            "at",
+            "came",
+            "to",
+            "the",
+            "free",
+            "workshop."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "at came all",
+            "at all came",
+            "came at all"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «at» trước «all» trong cụm «at all came». At all được thêm vào câu phủ định để nhấn mạnh, giống \"không … chút nào\" hay \"hoàn toàn không\". Nó thường đứng gần cuối mệnh đề, sau động từ và tân ngữ: I don't like it at all. Nó cũng đứng được ngay sau nothing, nobody, anything: nothing at all. Bản thân at all không phải từ phủ định nên không làm câu thành hai lần phủ định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not … at all · nothing / nobody at all · Not at all",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J46MPRMRK86VB52ENSDM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "At all được thêm vào câu phủ định để nhấn mạnh, giống \"không … chút nào\" hay \"hoàn toàn không\". Nó thường đứng gần cuối mệnh đề, sau động từ và tân ngữ: I don't like it at all. Nó cũng đứng được ngay sau nothing, nobody, anything: nothing at all. Bản thân at all không phải từ phủ định nên không làm câu thành hai lần phủ định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not … at all · nothing / nobody at all · Not at all."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J46NT6JSCWWD7HJ38ZY0": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J46QP1F33PRDD6EEZ0JX": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J453MA0C8GA17RCNBXGV",
+        "sourceKey": "mixed-01M9M3J453MA0C8GA17RCNBXGV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J453MA0C8GA17RCNBXGV",
+        "sourceKey": "mixed-01M9M3J453MA0C8GA17RCNBXGV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J45KP8GHBT7DNG8MFKA5",
+        "sourceKey": "mixed-01M9M3J45KP8GHBT7DNG8MFKA5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J45KP8GHBT7DNG8MFKA5",
+        "sourceKey": "mixed-01M9M3J45KP8GHBT7DNG8MFKA5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J464TMTZVZY95ZYZZ0B2",
+        "sourceKey": "mixed-01M9M3J464TMTZVZY95ZYZZ0B2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J464TMTZVZY95ZYZZ0B2",
+        "sourceKey": "mixed-01M9M3J464TMTZVZY95ZYZZ0B2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J46MPRMRK86VB52ENSDK",
+        "sourceKey": "mixed-01M9M3J46MPRMRK86VB52ENSDK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J46MPRMRK86VB52ENSDK",
+        "sourceKey": "mixed-01M9M3J46MPRMRK86VB52ENSDK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

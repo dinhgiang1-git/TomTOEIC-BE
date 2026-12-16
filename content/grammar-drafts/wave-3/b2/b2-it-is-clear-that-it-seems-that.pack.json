@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-it-is-clear-that-it-seems-that",
+  "lessonId": "01M9N7YGTS73BZ6YY7DKH8J48Y",
+  "sourceSha256": "2537f5863e95453a85354be07e5ff656193f680c42147776b38078d4d768993a",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGTS73BZ6YY7DKH8J48Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGTS73BZ6YY7DKH8J48Z-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGTWAKTCP3XD2FD5MG78",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "it that true",
+            "it true that",
+            "that it true",
+            "true it that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«that» đứng sau «true» theo trật tự «it true that».",
+            "Trong câu này dùng «it true that». Khi muốn nhận xét cả một sự việc là rõ ràng, là đúng hay có khả năng xảy ra, bạn mở đầu câu bằng It + be + tính từ, rồi đặt sự việc đó sau that. It ở đây là chủ ngữ giả: nó giữ chỗ chủ ngữ chứ không chỉ người hay vật nào. Sự việc thật nằm sau that, có chủ ngữ và động từ chia riêng. Be chia theo thì như mọi câu khác: It was obvious that the client was unhappy.",
+            "«that» ở cuối cụm «it true that», sau «true».",
+            "Đặt «it» trước «true» trong cụm «it true that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGTS73BZ6YY7DKH8J48Z-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YGV0QX8MBES4ENTD31RC",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "true it that",
+            "it that true",
+            "that it true",
+            "it true that"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «it» trước «true» trong cụm «it true that».",
+            "«that» đứng sau «true» theo trật tự «it true that».",
+            "«that» ở cuối cụm «it true that», sau «true».",
+            "Trong câu này dùng «it true that». Khi muốn nhận xét cả một sự việc là rõ ràng, là đúng hay có khả năng xảy ra, bạn mở đầu câu bằng It + be + tính từ, rồi đặt sự việc đó sau that. It ở đây là chủ ngữ giả: nó giữ chỗ chủ ngữ chứ không chỉ người hay vật nào. Sự việc thật nằm sau that, có chủ ngữ và động từ chia riêng. Be chia theo thì như mọi câu khác: It was obvious that the client was unhappy."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGTS73BZ6YY7DKH8J48Z-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YGV43XHH1J8T2B675SXZ",
+          "tokens": [
+            "It's",
+            "that",
+            "likely",
+            "it",
+            "will",
+            "rain",
+            "at",
+            "the",
+            "weekend."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it likely that",
+            "likely that it",
+            "likely it that"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «likely» trước «that» trong cụm «likely that it». Khi muốn nhận xét cả một sự việc là rõ ràng, là đúng hay có khả năng xảy ra, bạn mở đầu câu bằng It + be + tính từ, rồi đặt sự việc đó sau that. It ở đây là chủ ngữ giả: nó giữ chỗ chủ ngữ chứ không chỉ người hay vật nào. Sự việc thật nằm sau that, có chủ ngữ và động từ chia riêng. Be chia theo thì như mọi câu khác: It was obvious that the client was unhappy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it + be + clear / obvious / true / likely + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGTTET0A0017NSABCEX3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nhận xét cả một sự việc là rõ ràng, là đúng hay có khả năng xảy ra, bạn mở đầu câu bằng It + be + tính từ, rồi đặt sự việc đó sau that. It ở đây là chủ ngữ giả: nó giữ chỗ chủ ngữ chứ không chỉ người hay vật nào. Sự việc thật nằm sau that, có chủ ngữ và động từ chia riêng. Be chia theo thì như mọi câu khác: It was obvious that the client was unhappy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it + be + clear / obvious / true / likely + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGTWAKTCP3XD2FD5MG78": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGV8Y00JM3DPM18JP17V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGV8Y00JM3DPM18JP17V-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGV8Y00JM3DPM18JP17W",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "that seems the",
+            "seems that the",
+            "seems the that",
+            "the seems that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «seems» trước «that» trong cụm «seems that the».",
+            "Trong câu này dùng «seems that the». Khi chưa chắc hẳn mà chỉ đoán từ những gì mình thấy hay nghe được, bạn dùng It seems that hoặc It appears that, nghĩa là có vẻ là, hình như. Seem và appear là động từ thường, đứng đúng chỗ của be, nên câu không có is. It là ngôi thứ ba số ít nên hiện tại dùng seems, appears; quá khứ dùng seemed, appeared: It seems that the lift is broken.",
+            "«the» đứng sau «that» theo trật tự «seems that the».",
+            "«the» ở cuối cụm «seems that the», sau «that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGV8Y00JM3DPM18JP17V-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGV8Y00JM3DPM18JP17X",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "appears that your",
+            "your appears that",
+            "appears your that",
+            "that appears your"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «appears that your». Khi chưa chắc hẳn mà chỉ đoán từ những gì mình thấy hay nghe được, bạn dùng It seems that hoặc It appears that, nghĩa là có vẻ là, hình như. Seem và appear là động từ thường, đứng đúng chỗ của be, nên câu không có is. It là ngôi thứ ba số ít nên hiện tại dùng seems, appears; quá khứ dùng seemed, appeared: It seems that the lift is broken.",
+            "«your» ở cuối cụm «appears that your», sau «that».",
+            "«your» đứng sau «that» theo trật tự «appears that your».",
+            "Đặt «appears» trước «that» trong cụm «appears that your»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGV8Y00JM3DPM18JP17V-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGV9DBWQAJ5996XCH4CB",
+          "tokens": [
+            "It",
+            "that",
+            "seemed",
+            "everyone",
+            "was",
+            "happy",
+            "with",
+            "the",
+            "new",
+            "schedule."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "seemed that everyone",
+            "everyone seemed that",
+            "seemed everyone that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «seemed» trước «that» trong cụm «seemed that everyone». Khi chưa chắc hẳn mà chỉ đoán từ những gì mình thấy hay nghe được, bạn dùng It seems that hoặc It appears that, nghĩa là có vẻ là, hình như. Seem và appear là động từ thường, đứng đúng chỗ của be, nên câu không có is. It là ngôi thứ ba số ít nên hiện tại dùng seems, appears; quá khứ dùng seemed, appeared: It seems that the lift is broken."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it + seems / appears + (that) + S + V · it + seemed / appeared + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGV8Y00JM3DPM18JP17W",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chưa chắc hẳn mà chỉ đoán từ những gì mình thấy hay nghe được, bạn dùng It seems that hoặc It appears that, nghĩa là có vẻ là, hình như. Seem và appear là động từ thường, đứng đúng chỗ của be, nên câu không có is. It là ngôi thứ ba số ít nên hiện tại dùng seems, appears; quá khứ dùng seemed, appeared: It seems that the lift is broken.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it + seems / appears + (that) + S + V · it + seemed / appeared + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGV8Y00JM3DPM18JP17W": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGV8Y00JM3DPM18JP17X": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGV9DBWQAJ5996XCH4CB": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGVPEEJ930Y6MXZ668F5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGVPEEJ930Y6MXZ668F5-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGVR1BGRXSTM0CMRVDK5",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "that no wonder",
+            "no wonder that",
+            "no that wonder",
+            "wonder no that"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«that» ở cuối cụm «no wonder that», sau «wonder».",
+            "Trong câu này dùng «no wonder that». Hai cách nói này cho biết cảm nghĩ của bạn về sự việc đứng sau. It's a pity that nghĩa là tiếc là, dùng khi bạn thấy tiếc về một việc: It's a pity that the museum is closed today. It's no wonder that nghĩa là thảo nào, chẳng trách, dùng khi việc đó chẳng có gì lạ vì lý do đã rõ. Ở đây pity và wonder là danh từ, không phải tính từ.",
+            "«that» đứng sau «wonder» theo trật tự «no wonder that».",
+            "Đặt «no» trước «wonder» trong cụm «no wonder that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGVPEEJ930Y6MXZ668F5-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YGVZHPME6F5DRQ64MNVG",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "no wonder that",
+            "no that wonder",
+            "that no wonder",
+            "wonder no that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «no wonder that». Hai cách nói này cho biết cảm nghĩ của bạn về sự việc đứng sau. It's a pity that nghĩa là tiếc là, dùng khi bạn thấy tiếc về một việc: It's a pity that the museum is closed today. It's no wonder that nghĩa là thảo nào, chẳng trách, dùng khi việc đó chẳng có gì lạ vì lý do đã rõ. Ở đây pity và wonder là danh từ, không phải tính từ.",
+            "«that» đứng sau «wonder» theo trật tự «no wonder that».",
+            "«that» ở cuối cụm «no wonder that», sau «wonder».",
+            "Đặt «no» trước «wonder» trong cụm «no wonder that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGVPEEJ930Y6MXZ668F5-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YGVPEEJ930Y6MXZ668F6",
+          "tokens": [
+            "It's",
+            "pity",
+            "a",
+            "that",
+            "the",
+            "conference",
+            "was",
+            "cancelled."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "that a pity",
+            "a that pity",
+            "a pity that"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «a» trước «pity» trong cụm «a pity that». Hai cách nói này cho biết cảm nghĩ của bạn về sự việc đứng sau. It's a pity that nghĩa là tiếc là, dùng khi bạn thấy tiếc về một việc: It's a pity that the museum is closed today. It's no wonder that nghĩa là thảo nào, chẳng trách, dùng khi việc đó chẳng có gì lạ vì lý do đã rõ. Ở đây pity và wonder là danh từ, không phải tính từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it's a pity + (that) + S + V · (it's) no wonder + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGVPEEJ930Y6MXZ668F6",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hai cách nói này cho biết cảm nghĩ của bạn về sự việc đứng sau. It's a pity that nghĩa là tiếc là, dùng khi bạn thấy tiếc về một việc: It's a pity that the museum is closed today. It's no wonder that nghĩa là thảo nào, chẳng trách, dùng khi việc đó chẳng có gì lạ vì lý do đã rõ. Ở đây pity và wonder là danh từ, không phải tính từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it's a pity + (that) + S + V · (it's) no wonder + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGVR1BGRXSTM0CMRVDK5": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGVPEEJ930Y6MXZ668F6": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGW4ZM7VJ79ZNTBXF82T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGW4ZM7VJ79ZNTBXF82T-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGW4ZM7VJ79ZNTBXF82V",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "to is likely",
+            "is to likely",
+            "is likely to",
+            "likely is to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «is likely to», sau «likely».",
+            "«to» đứng sau «likely» theo trật tự «is likely to».",
+            "Trong câu này dùng «is likely to». Với likely (có khả năng) và unlikely (khó có khả năng), bạn có thể đưa chủ ngữ của mệnh đề sau that lên đầu câu, rồi dùng be likely + to V. Khi viết lại, will biến mất vì to V tự nói được về tương lai; is, are trong mệnh đề thành to be; động từ hiện tại đơn thành to + động từ nguyên mẫu. Ví dụ: It is likely that hotel prices will rise → Hotel prices are likely to rise.",
+            "Đặt «is» trước «likely» trong cụm «is likely to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGW4ZM7VJ79ZNTBXF82T-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGW5CWGY8D563968P9S6",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "to likely be",
+            "be likely to",
+            "likely to be",
+            "likely be to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «likely» trước «to» trong cụm «likely to be».",
+            "«be» ở cuối cụm «likely to be», sau «to».",
+            "Trong câu này dùng «likely to be». Với likely (có khả năng) và unlikely (khó có khả năng), bạn có thể đưa chủ ngữ của mệnh đề sau that lên đầu câu, rồi dùng be likely + to V. Khi viết lại, will biến mất vì to V tự nói được về tương lai; is, are trong mệnh đề thành to be; động từ hiện tại đơn thành to + động từ nguyên mẫu. Ví dụ: It is likely that hotel prices will rise → Hotel prices are likely to rise.",
+            "«be» đứng sau «to» theo trật tự «likely to be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGW4ZM7VJ79ZNTBXF82T-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGW6MG25J8TJ8GKQ0J92",
+          "tokens": [
+            "Peter",
+            "likely",
+            "is",
+            "to",
+            "know",
+            "the",
+            "client's",
+            "phone",
+            "number."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is likely to",
+            "is to likely",
+            "to is likely"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «likely» trong cụm «is likely to». Với likely (có khả năng) và unlikely (khó có khả năng), bạn có thể đưa chủ ngữ của mệnh đề sau that lên đầu câu, rồi dùng be likely + to V. Khi viết lại, will biến mất vì to V tự nói được về tương lai; is, are trong mệnh đề thành to be; động từ hiện tại đơn thành to + động từ nguyên mẫu. Ví dụ: It is likely that hotel prices will rise → Hotel prices are likely to rise."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "it is (un)likely that + S + will V → S + be + (un)likely + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGW4ZM7VJ79ZNTBXF82V",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Với likely (có khả năng) và unlikely (khó có khả năng), bạn có thể đưa chủ ngữ của mệnh đề sau that lên đầu câu, rồi dùng be likely + to V. Khi viết lại, will biến mất vì to V tự nói được về tương lai; is, are trong mệnh đề thành to be; động từ hiện tại đơn thành to + động từ nguyên mẫu. Ví dụ: It is likely that hotel prices will rise → Hotel prices are likely to rise.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc it is (un)likely that + S + will V → S + be + (un)likely + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGW4ZM7VJ79ZNTBXF82V": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGW5CWGY8D563968P9S6": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGW6MG25J8TJ8GKQ0J92": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGTS73BZ6YY7DKH8J48Z",
+        "sourceKey": "mixed-01M9N7YGTS73BZ6YY7DKH8J48Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGTS73BZ6YY7DKH8J48Z",
+        "sourceKey": "mixed-01M9N7YGTS73BZ6YY7DKH8J48Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGV8Y00JM3DPM18JP17V",
+        "sourceKey": "mixed-01M9N7YGV8Y00JM3DPM18JP17V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGV8Y00JM3DPM18JP17V",
+        "sourceKey": "mixed-01M9N7YGV8Y00JM3DPM18JP17V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGVPEEJ930Y6MXZ668F5",
+        "sourceKey": "mixed-01M9N7YGVPEEJ930Y6MXZ668F5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGVPEEJ930Y6MXZ668F5",
+        "sourceKey": "mixed-01M9N7YGVPEEJ930Y6MXZ668F5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGW4ZM7VJ79ZNTBXF82T",
+        "sourceKey": "mixed-01M9N7YGW4ZM7VJ79ZNTBXF82T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGW4ZM7VJ79ZNTBXF82T",
+        "sourceKey": "mixed-01M9N7YGW4ZM7VJ79ZNTBXF82T-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

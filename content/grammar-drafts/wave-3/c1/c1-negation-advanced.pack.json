@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-negation-advanced",
+  "lessonId": "01M9QYAM3P5XGN35NQ4H7961Y0",
+  "sourceSha256": "771286717a22a6a5941565984a58114688a3963c7d926209484eff2c195700b2",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAM3QNHXAZ3SMR80X0FNK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM3QNHXAZ3SMR80X0FNK-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM3TMVRHN09AJ2T6KGDM",
+          "blankStart": 4,
+          "blankEnd": 13,
+          "options": [
+            "all my of",
+            "all of my",
+            "my all of",
+            "of all my"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«my» đứng sau «of» theo trật tự «all of my».",
+            "Trong câu này dùng «all of my». Khi một điều chỉ đúng với một phần trong nhóm, bạn mở đầu chủ ngữ bằng Not all. Not ở đây chỉ phủ định chữ all, nên câu nghĩa là có người thế này, có người không: Not all customers read the terms. Sau Not all là danh từ số nhiều (động từ chia số nhiều) hoặc danh từ không đếm được (động từ chia như he, she, it).",
+            "«my» ở cuối cụm «all of my», sau «of».",
+            "Đặt «all» trước «of» trong cụm «all of my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM3QNHXAZ3SMR80X0FNK-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM3TMVRHN09AJ2T6KGDN",
+          "blankStart": 4,
+          "blankEnd": 13,
+          "options": [
+            "of all us",
+            "us all of",
+            "all us of",
+            "all of us"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «all» trước «of» trong cụm «all of us».",
+            "«us» ở cuối cụm «all of us», sau «of».",
+            "«us» đứng sau «of» theo trật tự «all of us».",
+            "Trong câu này dùng «all of us». Khi một điều chỉ đúng với một phần trong nhóm, bạn mở đầu chủ ngữ bằng Not all. Not ở đây chỉ phủ định chữ all, nên câu nghĩa là có người thế này, có người không: Not all customers read the terms. Sau Not all là danh từ số nhiều (động từ chia số nhiều) hoặc danh từ không đếm được (động từ chia như he, she, it)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM3QNHXAZ3SMR80X0FNK-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAM3Y2ZAXAST9094BYW0A",
+          "tokens": [
+            "Not",
+            "of",
+            "all",
+            "the",
+            "candidates",
+            "have",
+            "experience",
+            "in",
+            "sales."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "all the of",
+            "all of the",
+            "the all of"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «all» trước «of» trong cụm «all of the». Khi một điều chỉ đúng với một phần trong nhóm, bạn mở đầu chủ ngữ bằng Not all. Not ở đây chỉ phủ định chữ all, nên câu nghĩa là có người thế này, có người không: Not all customers read the terms. Sau Not all là danh từ số nhiều (động từ chia số nhiều) hoặc danh từ không đếm được (động từ chia như he, she, it)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Not all + N số nhiều/không đếm được + V · Not all (of) the/my + N + V · Not all of us/them + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM3RWTVAPQPXXK21J8SH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi một điều chỉ đúng với một phần trong nhóm, bạn mở đầu chủ ngữ bằng Not all. Not ở đây chỉ phủ định chữ all, nên câu nghĩa là có người thế này, có người không: Not all customers read the terms. Sau Not all là danh từ số nhiều (động từ chia số nhiều) hoặc danh từ không đếm được (động từ chia như he, she, it).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Not all + N số nhiều/không đếm được + V · Not all (of) the/my + N + V · Not all of us/them + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM3TMVRHN09AJ2T6KGDM": [
+            {
+              "start": 4,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM3TMVRHN09AJ2T6KGDN": [
+            {
+              "start": 4,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM4765FVFTDW653MV3N8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM4765FVFTDW653MV3N8-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM49YB471SRQ939J220V",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "of every one",
+            "every one of",
+            "one every of",
+            "every of one"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«of» ở cuối cụm «every one of», sau «one».",
+            "Trong câu này dùng «every one of». Not every cũng nghĩa là không phải… nào cũng, nhưng đi với danh từ đếm được số ít và động từ chia như he, she, it: Not every customer is happy. Muốn dùng of thì phải nói every one of: Not every one of our suppliers delivers on time. Không có danh từ theo sau thì dùng Not everyone (không phải ai cũng) và Not everything (không phải cái gì cũng).",
+            "Đặt «every» trước «one» trong cụm «every one of».",
+            "«of» đứng sau «one» theo trật tự «every one of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM4765FVFTDW653MV3N8-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM4B0JK5XWMFHXZ25GBH",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "one every of",
+            "every of one",
+            "every one of",
+            "of every one"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «every» trước «one» trong cụm «every one of».",
+            "«of» đứng sau «one» theo trật tự «every one of».",
+            "Trong câu này dùng «every one of». Not every cũng nghĩa là không phải… nào cũng, nhưng đi với danh từ đếm được số ít và động từ chia như he, she, it: Not every customer is happy. Muốn dùng of thì phải nói every one of: Not every one of our suppliers delivers on time. Không có danh từ theo sau thì dùng Not everyone (không phải ai cũng) và Not everything (không phải cái gì cũng).",
+            "«of» ở cuối cụm «every one of», sau «one»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM4765FVFTDW653MV3N8-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAM4E7D3FTRBHTF7KRECP",
+          "tokens": [
+            "Not",
+            "one",
+            "every",
+            "of",
+            "these",
+            "laptops",
+            "comes",
+            "with",
+            "a",
+            "charger."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "every of one",
+            "every one of",
+            "of every one"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «every» trước «one» trong cụm «every one of». Not every cũng nghĩa là không phải… nào cũng, nhưng đi với danh từ đếm được số ít và động từ chia như he, she, it: Not every customer is happy. Muốn dùng of thì phải nói every one of: Not every one of our suppliers delivers on time. Không có danh từ theo sau thì dùng Not everyone (không phải ai cũng) và Not everything (không phải cái gì cũng)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Not every + N số ít + V-s · Not every one of + the/my + N số nhiều/us/them + V-s · Not everyone · Not everything",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM48BMYK2WPCMJ7FHC5W",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Not every cũng nghĩa là không phải… nào cũng, nhưng đi với danh từ đếm được số ít và động từ chia như he, she, it: Not every customer is happy. Muốn dùng of thì phải nói every one of: Not every one of our suppliers delivers on time. Không có danh từ theo sau thì dùng Not everyone (không phải ai cũng) và Not everything (không phải cái gì cũng).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Not every + N số ít + V-s · Not every one of + the/my + N số nhiều/us/them + V-s · Not everyone · Not everything."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM49YB471SRQ939J220V": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM4B0JK5XWMFHXZ25GBH": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM4QXV96XXAP2ZF1Y50M",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM4QXV96XXAP2ZF1Y50M-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAM4SWM022SMG9D9GRHN6",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "entirely not sure",
+            "not entirely sure",
+            "sure not entirely",
+            "not sure entirely"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «not» trước «entirely» trong cụm «not entirely sure».",
+            "Trong câu này dùng «not entirely sure». Khi không muốn nói một điều là sai hẳn, chỉ muốn nói nó chưa chắc đúng hoặc chỉ đúng một phần, bạn dùng not necessarily (không hẳn, chưa chắc) hoặc not entirely (không hoàn toàn). Câu nghe nhẹ và lịch sự hơn câu phủ định thường: A higher price doesn't necessarily mean better quality. Hai cụm này cũng đứng một mình để đáp lại người khác: Not necessarily. hay Not entirely.",
+            "«sure» ở cuối cụm «not entirely sure», sau «entirely».",
+            "«sure» đứng sau «entirely» theo trật tự «not entirely sure»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM4QXV96XXAP2ZF1Y50M-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAM4X3ZVPR4599J2V9RVG",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "happy not entirely",
+            "not entirely happy",
+            "not happy entirely",
+            "entirely not happy"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«happy» ở cuối cụm «not entirely happy», sau «entirely».",
+            "Trong câu này dùng «not entirely happy». Khi không muốn nói một điều là sai hẳn, chỉ muốn nói nó chưa chắc đúng hoặc chỉ đúng một phần, bạn dùng not necessarily (không hẳn, chưa chắc) hoặc not entirely (không hoàn toàn). Câu nghe nhẹ và lịch sự hơn câu phủ định thường: A higher price doesn't necessarily mean better quality. Hai cụm này cũng đứng một mình để đáp lại người khác: Not necessarily. hay Not entirely.",
+            "«happy» đứng sau «entirely» theo trật tự «not entirely happy».",
+            "Đặt «not» trước «entirely» trong cụm «not entirely happy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM4QXV96XXAP2ZF1Y50M-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAM53DNRGS22VW77RSEPX",
+          "tokens": [
+            "I'm",
+            "entirely",
+            "not",
+            "sure",
+            "about",
+            "the",
+            "price."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not sure entirely",
+            "not entirely sure",
+            "sure not entirely"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «not» trước «entirely» trong cụm «not entirely sure». Khi không muốn nói một điều là sai hẳn, chỉ muốn nói nó chưa chắc đúng hoặc chỉ đúng một phần, bạn dùng not necessarily (không hẳn, chưa chắc) hoặc not entirely (không hoàn toàn). Câu nghe nhẹ và lịch sự hơn câu phủ định thường: A higher price doesn't necessarily mean better quality. Hai cụm này cũng đứng một mình để đáp lại người khác: Not necessarily. hay Not entirely."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "isn't/doesn't/won't + necessarily + Adj/V · not entirely + Adj · don't + V + (O) + entirely · Not necessarily · Not entirely",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM4R95RSDRD10BFX9JBA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi không muốn nói một điều là sai hẳn, chỉ muốn nói nó chưa chắc đúng hoặc chỉ đúng một phần, bạn dùng not necessarily (không hẳn, chưa chắc) hoặc not entirely (không hoàn toàn). Câu nghe nhẹ và lịch sự hơn câu phủ định thường: A higher price doesn't necessarily mean better quality. Hai cụm này cũng đứng một mình để đáp lại người khác: Not necessarily. hay Not entirely.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc isn't/doesn't/won't + necessarily + Adj/V · not entirely + Adj · don't + V + (O) + entirely · Not necessarily · Not entirely."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM4SWM022SMG9D9GRHN6": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM58GXZXJ923H7A38E8B",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM58GXZXJ923H7A38E8B-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM5BA0EK5FTJTNN6SD6Q",
+          "blankStart": 12,
+          "blankEnd": 24,
+          "options": [
+            "least in the",
+            "in the least",
+            "in least the",
+            "the in least"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«least» ở cuối cụm «in the least», sau «the».",
+            "Trong câu này dùng «in the least». Muốn nhấn rằng một điều không đúng chút nào, bạn thêm whatsoever, at all hoặc in the least vào câu phủ định. Whatsoever đứng sau cả cụm no + danh từ hoặc sau nothing: There was no damage whatsoever. At all thường đứng cuối câu (I wasn't tired at all), còn in the least thường đứng ngay sau not, trước tính từ (She isn't in the least worried).",
+            "«least» đứng sau «the» theo trật tự «in the least».",
+            "Đặt «in» trước «the» trong cụm «in the least»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM58GXZXJ923H7A38E8B-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAM5DWGZS47S6WVFMDCSW",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "not at all",
+            "all not at",
+            "not all at",
+            "at not all"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «not at all». Muốn nhấn rằng một điều không đúng chút nào, bạn thêm whatsoever, at all hoặc in the least vào câu phủ định. Whatsoever đứng sau cả cụm no + danh từ hoặc sau nothing: There was no damage whatsoever. At all thường đứng cuối câu (I wasn't tired at all), còn in the least thường đứng ngay sau not, trước tính từ (She isn't in the least worried).",
+            "«all» ở cuối cụm «not at all», sau «at».",
+            "«all» đứng sau «at» theo trật tự «not at all».",
+            "Đặt «not» trước «at» trong cụm «not at all»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM58GXZXJ923H7A38E8B-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAM5EVCRZ07HH0BKN8NW1",
+          "tokens": [
+            "The",
+            "hotel",
+            "staff",
+            "were",
+            "in",
+            "not",
+            "the",
+            "least",
+            "helpful."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "not in the",
+            "not the in",
+            "the not in"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «not» trước «in» trong cụm «not in the». Muốn nhấn rằng một điều không đúng chút nào, bạn thêm whatsoever, at all hoặc in the least vào câu phủ định. Whatsoever đứng sau cả cụm no + danh từ hoặc sau nothing: There was no damage whatsoever. At all thường đứng cuối câu (I wasn't tired at all), còn in the least thường đứng ngay sau not, trước tính từ (She isn't in the least worried)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "no + N + whatsoever · nothing/none whatsoever · not … any + N + whatsoever · not + Adj + at all · not at all + Adj · not in the least + Adj · don't + V + (O) + in the least",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM59J0Z2CH4TDS5CDXE6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nhấn rằng một điều không đúng chút nào, bạn thêm whatsoever, at all hoặc in the least vào câu phủ định. Whatsoever đứng sau cả cụm no + danh từ hoặc sau nothing: There was no damage whatsoever. At all thường đứng cuối câu (I wasn't tired at all), còn in the least thường đứng ngay sau not, trước tính từ (She isn't in the least worried).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc no + N + whatsoever · nothing/none whatsoever · not … any + N + whatsoever · not + Adj + at all · not at all + Adj · not in the least + Adj · don't + V + (O) + in the least."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM5BA0EK5FTJTNN6SD6Q": [
+            {
+              "start": 12,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM5RB1CD188AZGVZ4H5R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM5RB1CD188AZGVZ4H5R-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM5SC6FTC79WTPPPWCCD",
+          "blankStart": 20,
+          "blankEnd": 31,
+          "options": [
+            "means by no",
+            "by no means",
+            "by means no",
+            "no by means"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«means» ở cuối cụm «by no means», sau «no».",
+            "Trong câu này dùng «by no means». By no means và far from đều nghĩa là hoàn toàn không, hay dùng khi nhận xét, đánh giá một việc. By no means đứng sau be hoặc động từ khuyết thiếu, hoặc đứng trước động từ thường: The negotiation was by no means simple. Far from đứng trước tính từ hay cụm danh từ, nghĩa là còn cách rất xa, tức là còn lâu mới: The renovation is far from finished.",
+            "«means» đứng sau «no» theo trật tự «by no means».",
+            "Đặt «by» trước «no» trong cụm «by no means»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM5RB1CD188AZGVZ4H5R-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM5SC6FTC79WTPPPWCCE",
+          "blankStart": 9,
+          "blankEnd": 20,
+          "options": [
+            "no by means",
+            "by no means",
+            "by means no",
+            "means by no"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «by» trước «no» trong cụm «by no means».",
+            "Trong câu này dùng «by no means». By no means và far from đều nghĩa là hoàn toàn không, hay dùng khi nhận xét, đánh giá một việc. By no means đứng sau be hoặc động từ khuyết thiếu, hoặc đứng trước động từ thường: The negotiation was by no means simple. Far from đứng trước tính từ hay cụm danh từ, nghĩa là còn cách rất xa, tức là còn lâu mới: The renovation is far from finished.",
+            "«means» đứng sau «no» theo trật tự «by no means».",
+            "«means» ở cuối cụm «by no means», sau «no»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM5RB1CD188AZGVZ4H5R-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM5TDANFVRCZ3BPW7H2P",
+          "tokens": [
+            "This",
+            "is",
+            "no",
+            "by",
+            "means",
+            "the",
+            "first",
+            "complaint",
+            "we've",
+            "received."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "by means no",
+            "by no means",
+            "means by no"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «by» trước «no» trong cụm «by no means». By no means và far from đều nghĩa là hoàn toàn không, hay dùng khi nhận xét, đánh giá một việc. By no means đứng sau be hoặc động từ khuyết thiếu, hoặc đứng trước động từ thường: The negotiation was by no means simple. Far from đứng trước tính từ hay cụm danh từ, nghĩa là còn cách rất xa, tức là còn lâu mới: The renovation is far from finished."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + by no means + Adj/N · by no means + V · can/will + by no means + V · not … by any means · far from + Adj/N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM5SC6FTC79WTPPPWCCD",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "By no means và far from đều nghĩa là hoàn toàn không, hay dùng khi nhận xét, đánh giá một việc. By no means đứng sau be hoặc động từ khuyết thiếu, hoặc đứng trước động từ thường: The negotiation was by no means simple. Far from đứng trước tính từ hay cụm danh từ, nghĩa là còn cách rất xa, tức là còn lâu mới: The renovation is far from finished.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + by no means + Adj/N · by no means + V · can/will + by no means + V · not … by any means · far from + Adj/N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM5SC6FTC79WTPPPWCCD": [
+            {
+              "start": 20,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM5SC6FTC79WTPPPWCCE": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM5TDANFVRCZ3BPW7H2P": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAM3QNHXAZ3SMR80X0FNK",
+        "sourceKey": "mixed-01M9QYAM3QNHXAZ3SMR80X0FNK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM3QNHXAZ3SMR80X0FNK",
+        "sourceKey": "mixed-01M9QYAM3QNHXAZ3SMR80X0FNK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM4765FVFTDW653MV3N8",
+        "sourceKey": "mixed-01M9QYAM4765FVFTDW653MV3N8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM4765FVFTDW653MV3N8",
+        "sourceKey": "mixed-01M9QYAM4765FVFTDW653MV3N8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM4QXV96XXAP2ZF1Y50M",
+        "sourceKey": "mixed-01M9QYAM4QXV96XXAP2ZF1Y50M-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM4QXV96XXAP2ZF1Y50M",
+        "sourceKey": "mixed-01M9QYAM4QXV96XXAP2ZF1Y50M-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM58GXZXJ923H7A38E8B",
+        "sourceKey": "mixed-01M9QYAM58GXZXJ923H7A38E8B-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM58GXZXJ923H7A38E8B",
+        "sourceKey": "mixed-01M9QYAM58GXZXJ923H7A38E8B-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM5RB1CD188AZGVZ4H5R",
+        "sourceKey": "mixed-01M9QYAM5RB1CD188AZGVZ4H5R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM5RB1CD188AZGVZ4H5R",
+        "sourceKey": "mixed-01M9QYAM5RB1CD188AZGVZ4H5R-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

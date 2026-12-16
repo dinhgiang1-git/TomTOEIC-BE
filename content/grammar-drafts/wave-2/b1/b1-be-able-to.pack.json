@@ -1,0 +1,636 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-be-able-to",
+  "lessonId": "01M9M3J55NQSSQR9XTEANGJFT2",
+  "sourceSha256": "b25c0199ca8a0cbf6ff6dbdc8e608d2f8584c1a0f9279df5b0f5944220b40c58",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J55NQSSQR9XTEANGJFT3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J55NQSSQR9XTEANGJFT3-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J55NQSSQR9XTEANGJFT4",
+          "blankStart": 17,
+          "blankEnd": 27,
+          "options": [
+            "is to able",
+            "able is to",
+            "is able to",
+            "to is able"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «able» theo trật tự «is able to».",
+            "Đặt «is» trước «able» trong cụm «is able to».",
+            "Trong câu này dùng «is able to». Be able to nghĩa là có thể, làm được, gần giống can. Ở hiện tại, bạn chia be theo chủ ngữ: She is able to speak Korean. Can không đứng được sau will, nên khi nói sau này sẽ làm được thì dùng will be able to: Next month I will be able to drive. Able to và động từ nguyên thể phía sau luôn giữ nguyên.",
+            "«to» ở cuối cụm «is able to», sau «able»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J55NQSSQR9XTEANGJFT3-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J55NQSSQR9XTEANGJFT5",
+          "blankStart": 15,
+          "blankEnd": 26,
+          "options": [
+            "not able to",
+            "able not to",
+            "not to able",
+            "to not able"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «not able to». Be able to nghĩa là có thể, làm được, gần giống can. Ở hiện tại, bạn chia be theo chủ ngữ: She is able to speak Korean. Can không đứng được sau will, nên khi nói sau này sẽ làm được thì dùng will be able to: Next month I will be able to drive. Able to và động từ nguyên thể phía sau luôn giữ nguyên.",
+            "Đặt «not» trước «able» trong cụm «not able to».",
+            "«to» đứng sau «able» theo trật tự «not able to».",
+            "«to» ở cuối cụm «not able to», sau «able»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J55NQSSQR9XTEANGJFT3-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J55SXWWMCXQD7ZGJHK2X",
+          "tokens": [
+            "After",
+            "this",
+            "course,",
+            "you",
+            "be",
+            "will",
+            "able",
+            "to",
+            "write",
+            "clear",
+            "business",
+            "emails."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "will able be",
+            "able will be",
+            "will be able"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «be» trong cụm «will be able». Be able to nghĩa là có thể, làm được, gần giống can. Ở hiện tại, bạn chia be theo chủ ngữ: She is able to speak Korean. Can không đứng được sau will, nên khi nói sau này sẽ làm được thì dùng will be able to: Next month I will be able to drive. Able to và động từ nguyên thể phía sau luôn giữ nguyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am/is/are (not) able to + V · S + will (not) be able to + V · Will + S + be able to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J55NQSSQR9XTEANGJFT4",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Be able to nghĩa là có thể, làm được, gần giống can. Ở hiện tại, bạn chia be theo chủ ngữ: She is able to speak Korean. Can không đứng được sau will, nên khi nói sau này sẽ làm được thì dùng will be able to: Next month I will be able to drive. Able to và động từ nguyên thể phía sau luôn giữ nguyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am/is/are (not) able to + V · S + will (not) be able to + V · Will + S + be able to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J55NQSSQR9XTEANGJFT4": [
+            {
+              "start": 17,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J55NQSSQR9XTEANGJFT5": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J55SXWWMCXQD7ZGJHK2X": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J564FKHRD90AJE60W4SN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J564FKHRD90AJE60W4SN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J564FKHRD90AJE60W4SP",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "been able to",
+            "able been to",
+            "to been able",
+            "been to able"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «been able to». Ở thì hiện tại hoàn thành, sau have hoặc has phải là quá khứ phân từ (V3). Can không có V3, nên ta dùng been able to: I have been able to save some money this year. Cách này nói về việc đã làm được hoặc chưa làm được trong khoảng thời gian kéo dài đến bây giờ.",
+            "Đặt «been» trước «able» trong cụm «been able to».",
+            "«to» ở cuối cụm «been able to», sau «able».",
+            "«to» đứng sau «able» theo trật tự «been able to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J564FKHRD90AJE60W4SN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J564FKHRD90AJE60W4SQ",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "able been to",
+            "been able to",
+            "to been able",
+            "been to able"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «been» trước «able» trong cụm «been able to».",
+            "Trong câu này dùng «been able to». Ở thì hiện tại hoàn thành, sau have hoặc has phải là quá khứ phân từ (V3). Can không có V3, nên ta dùng been able to: I have been able to save some money this year. Cách này nói về việc đã làm được hoặc chưa làm được trong khoảng thời gian kéo dài đến bây giờ.",
+            "«to» ở cuối cụm «been able to», sau «able».",
+            "«to» đứng sau «able» theo trật tự «been able to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J564FKHRD90AJE60W4SN-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J564FKHRD90AJE60W4SR",
+          "tokens": [
+            "Have",
+            "you",
+            "able",
+            "been",
+            "to",
+            "contact",
+            "the",
+            "supplier?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "been able to",
+            "to been able",
+            "been to able"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «been» trước «able» trong cụm «been able to». Ở thì hiện tại hoàn thành, sau have hoặc has phải là quá khứ phân từ (V3). Can không có V3, nên ta dùng been able to: I have been able to save some money this year. Cách này nói về việc đã làm được hoặc chưa làm được trong khoảng thời gian kéo dài đến bây giờ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has (not) been able to + V · Have/Has + S + been able to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J564FKHRD90AJE60W4SP",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở thì hiện tại hoàn thành, sau have hoặc has phải là quá khứ phân từ (V3). Can không có V3, nên ta dùng been able to: I have been able to save some money this year. Cách này nói về việc đã làm được hoặc chưa làm được trong khoảng thời gian kéo dài đến bây giờ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has (not) been able to + V · Have/Has + S + been able to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J564FKHRD90AJE60W4SP": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J564FKHRD90AJE60W4SQ": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J564FKHRD90AJE60W4SR": [
+            {
+              "start": 9,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J56FK5R4SZX38VZXQC2X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J56FK5R4SZX38VZXQC2X-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J56FK5R4SZX38VZXQC2Y",
+          "blankStart": 32,
+          "blankEnd": 43,
+          "options": [
+            "was to able",
+            "to was able",
+            "was able to",
+            "able was to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «able» theo trật tự «was able to».",
+            "«to» ở cuối cụm «was able to», sau «able».",
+            "Trong câu này dùng «was able to». Khi kể lại một lần cụ thể bạn đã làm được việc gì, nhất là việc hơi khó, hãy dùng was able to hoặc were able to. Chọn was hay were theo chủ ngữ, giống quá khứ của be: The traffic was bad, but I was able to catch the train. Phủ định thêm not sau was/were: wasn't able to, weren't able to.",
+            "Đặt «was» trước «able» trong cụm «was able to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J56FK5R4SZX38VZXQC2X-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J56MJE2M1BNTG0CYRHRJ",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "were able to",
+            "to were able",
+            "able were to",
+            "were to able"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «were able to». Khi kể lại một lần cụ thể bạn đã làm được việc gì, nhất là việc hơi khó, hãy dùng was able to hoặc were able to. Chọn was hay were theo chủ ngữ, giống quá khứ của be: The traffic was bad, but I was able to catch the train. Phủ định thêm not sau was/were: wasn't able to, weren't able to.",
+            "«to» ở cuối cụm «were able to», sau «able».",
+            "Đặt «were» trước «able» trong cụm «were able to».",
+            "«to» đứng sau «able» theo trật tự «were able to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J56FK5R4SZX38VZXQC2X-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J56MJE2M1BNTG0CYRHRN",
+          "tokens": [
+            "The",
+            "mechanic",
+            "able",
+            "was",
+            "to",
+            "repair",
+            "my",
+            "car",
+            "in",
+            "an",
+            "hour."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to was able",
+            "was to able",
+            "was able to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «was» trước «able» trong cụm «was able to». Khi kể lại một lần cụ thể bạn đã làm được việc gì, nhất là việc hơi khó, hãy dùng was able to hoặc were able to. Chọn was hay were theo chủ ngữ, giống quá khứ của be: The traffic was bad, but I was able to catch the train. Phủ định thêm not sau was/were: wasn't able to, weren't able to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were (not) able to + V · Was/Were + S + able to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J56FK5R4SZX38VZXQC2Y",
+        "anchorSpans": [
+          {
+            "start": 32,
+            "end": 43,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại một lần cụ thể bạn đã làm được việc gì, nhất là việc hơi khó, hãy dùng was able to hoặc were able to. Chọn was hay were theo chủ ngữ, giống quá khứ của be: The traffic was bad, but I was able to catch the train. Phủ định thêm not sau was/were: wasn't able to, weren't able to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were (not) able to + V · Was/Were + S + able to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J56FK5R4SZX38VZXQC2Y": [
+            {
+              "start": 32,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J56MJE2M1BNTG0CYRHRJ": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J56MJE2M1BNTG0CYRHRN": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J56Q1HCQBXRQF3D8NEEK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J56Q1HCQBXRQF3D8NEEK-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J570QPA4QM68S7AY9Y6G",
+          "blankStart": 22,
+          "blankEnd": 40,
+          "options": [
+            "finally to managed",
+            "to finally managed",
+            "finally managed to",
+            "managed finally to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «managed» theo trật tự «finally managed to».",
+            "«to» ở cuối cụm «finally managed to», sau «managed».",
+            "Trong câu này dùng «finally managed to». Manage nghĩa là xoay xở. Managed to + V dùng khi kể một lần đã làm được việc khó, phải cố gắng mới xong, giống tiếng Việt cuối cùng cũng làm được: After three hours, we managed to find a parking space. Manage là động từ thường nên phủ định và câu hỏi mượn did, như mọi câu quá khứ đơn khác.",
+            "Đặt «finally» trước «managed» trong cụm «finally managed to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J56Q1HCQBXRQF3D8NEEK-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J570QPA4QM68S7AY9Y6H",
+          "blankStart": 28,
+          "blankEnd": 43,
+          "options": [
+            "managed Linh to",
+            "to Linh managed",
+            "Linh managed to",
+            "Linh to managed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Linh» trước «managed» trong cụm «Linh managed to».",
+            "«to» ở cuối cụm «Linh managed to», sau «managed».",
+            "Trong câu này dùng «Linh managed to». Manage nghĩa là xoay xở. Managed to + V dùng khi kể một lần đã làm được việc khó, phải cố gắng mới xong, giống tiếng Việt cuối cùng cũng làm được: After three hours, we managed to find a parking space. Manage là động từ thường nên phủ định và câu hỏi mượn did, như mọi câu quá khứ đơn khác.",
+            "«to» đứng sau «managed» theo trật tự «Linh managed to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J56Q1HCQBXRQF3D8NEEK-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J570QPA4QM68S7AY9Y6J",
+          "tokens": [
+            "They",
+            "to",
+            "managed",
+            "sell",
+            "all",
+            "the",
+            "tickets",
+            "in",
+            "two",
+            "days."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "managed sell to",
+            "managed to sell",
+            "sell managed to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «managed» trước «to» trong cụm «managed to sell». Manage nghĩa là xoay xở. Managed to + V dùng khi kể một lần đã làm được việc khó, phải cố gắng mới xong, giống tiếng Việt cuối cùng cũng làm được: After three hours, we managed to find a parking space. Manage là động từ thường nên phủ định và câu hỏi mượn did, như mọi câu quá khứ đơn khác."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + managed to + V · S + didn't manage to + V · Did + S + manage to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J570QPA4QM68S7AY9Y6G",
+        "anchorSpans": [
+          {
+            "start": 22,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Manage nghĩa là xoay xở. Managed to + V dùng khi kể một lần đã làm được việc khó, phải cố gắng mới xong, giống tiếng Việt cuối cùng cũng làm được: After three hours, we managed to find a parking space. Manage là động từ thường nên phủ định và câu hỏi mượn did, như mọi câu quá khứ đơn khác.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + managed to + V · S + didn't manage to + V · Did + S + manage to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J570QPA4QM68S7AY9Y6G": [
+            {
+              "start": 22,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J570QPA4QM68S7AY9Y6H": [
+            {
+              "start": 28,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J570QPA4QM68S7AY9Y6J": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J57BWGT5DP4B0XNY8993",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J57BWGT5DP4B0XNY8993-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J57K314GKR84KQXNVNE6",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "to was able",
+            "able was to",
+            "was to able",
+            "was able to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «was able to», sau «able».",
+            "Đặt «was» trước «able» trong cụm «was able to».",
+            "«to» đứng sau «able» theo trật tự «was able to».",
+            "Trong câu này dùng «was able to». Could nói về khả năng chung ngày trước, như hồi nhỏ biết bơi: My grandmother could speak three languages. Nhưng could không cho biết một lần cụ thể việc có xảy ra thật không, nên khi kể một lần đã làm được thì dùng was able to hoặc managed to, không dùng could. Với câu phủ định thì dễ hơn: couldn't dùng được cho cả khả năng chung lẫn một lần không làm được."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J57BWGT5DP4B0XNY8993-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J57MGM3N6CK4QA1V4H59",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "to was able",
+            "able was to",
+            "was to able",
+            "was able to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «was able to», sau «able».",
+            "Đặt «was» trước «able» trong cụm «was able to».",
+            "«to» đứng sau «able» theo trật tự «was able to».",
+            "Trong câu này dùng «was able to». Could nói về khả năng chung ngày trước, như hồi nhỏ biết bơi: My grandmother could speak three languages. Nhưng could không cho biết một lần cụ thể việc có xảy ra thật không, nên khi kể một lần đã làm được thì dùng was able to hoặc managed to, không dùng could. Với câu phủ định thì dễ hơn: couldn't dùng được cho cả khả năng chung lẫn một lần không làm được."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J57BWGT5DP4B0XNY8993-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J57BWGT5DP4B0XNY8996",
+          "tokens": [
+            "The",
+            "lift",
+            "broke",
+            "down,",
+            "but",
+            "managed",
+            "we",
+            "to",
+            "get",
+            "everyone",
+            "out."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "we managed to",
+            "we to managed",
+            "to we managed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «we» trước «managed» trong cụm «we managed to». Could nói về khả năng chung ngày trước, như hồi nhỏ biết bơi: My grandmother could speak three languages. Nhưng could không cho biết một lần cụ thể việc có xảy ra thật không, nên khi kể một lần đã làm được thì dùng was able to hoặc managed to, không dùng could. Với câu phủ định thì dễ hơn: couldn't dùng được cho cả khả năng chung lẫn một lần không làm được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "could + V (khả năng chung) ↔ was able to / managed to + V (một lần) · couldn't + V (cả hai) · could see/hear/smell/understand/remember",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J57BWGT5DP4B0XNY8994",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Could nói về khả năng chung ngày trước, như hồi nhỏ biết bơi: My grandmother could speak three languages. Nhưng could không cho biết một lần cụ thể việc có xảy ra thật không, nên khi kể một lần đã làm được thì dùng was able to hoặc managed to, không dùng could. Với câu phủ định thì dễ hơn: couldn't dùng được cho cả khả năng chung lẫn một lần không làm được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc could + V (khả năng chung) ↔ was able to / managed to + V (một lần) · couldn't + V (cả hai) · could see/hear/smell/understand/remember."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J57BWGT5DP4B0XNY8996": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J55NQSSQR9XTEANGJFT3",
+        "sourceKey": "mixed-01M9M3J55NQSSQR9XTEANGJFT3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J55NQSSQR9XTEANGJFT3",
+        "sourceKey": "mixed-01M9M3J55NQSSQR9XTEANGJFT3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J564FKHRD90AJE60W4SN",
+        "sourceKey": "mixed-01M9M3J564FKHRD90AJE60W4SN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J564FKHRD90AJE60W4SN",
+        "sourceKey": "mixed-01M9M3J564FKHRD90AJE60W4SN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J56FK5R4SZX38VZXQC2X",
+        "sourceKey": "mixed-01M9M3J56FK5R4SZX38VZXQC2X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J56FK5R4SZX38VZXQC2X",
+        "sourceKey": "mixed-01M9M3J56FK5R4SZX38VZXQC2X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J56Q1HCQBXRQF3D8NEEK",
+        "sourceKey": "mixed-01M9M3J56Q1HCQBXRQF3D8NEEK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J56Q1HCQBXRQF3D8NEEK",
+        "sourceKey": "mixed-01M9M3J56Q1HCQBXRQF3D8NEEK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J57BWGT5DP4B0XNY8993",
+        "sourceKey": "mixed-01M9M3J57BWGT5DP4B0XNY8993-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J57BWGT5DP4B0XNY8993",
+        "sourceKey": "mixed-01M9M3J57BWGT5DP4B0XNY8993-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

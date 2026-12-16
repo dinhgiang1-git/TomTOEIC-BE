@@ -110,11 +110,62 @@ public class ExamService {
             var snap=json.parse(rs.getString("content_snapshot"));var n=json.object().put("id",rs.getString("id")).put("testSlug",snap.path("slug").asText()).put("testTitle",snap.path("title").asText()).put("status",rs.getString("status").equals("IN_PROGRESS") && !clock.instant().isBefore(rs.getObject("expires_at",OffsetDateTime.class).toInstant())?"EXPIRED":rs.getString("status")).put("startedAt",rs.getObject("started_at",OffsetDateTime.class).toString()).put("scoreKind","practice_estimate_v1");var end=rs.getObject("submitted_at",OffsetDateTime.class);n.put("submittedAt",end==null?null:end.toString());Integer total=rs.getObject("total_score",Integer.class);if(total==null) n.putNull("estimatedTotal");else n.put("estimatedTotal",total);return n;
         }).list().forEach(items::add);return out;
     }
+    public ObjectNode setup(String user, String slug) {
+        var test = store.published(slug);
+        var out = json.object().put("slug", slug).put("title", test.path("title").asText())
+            .put("durationMinutes", test.path("durationMinutes").asInt())
+            .put("locked", test.path("isPremium").asBoolean() && !entitlements.of(user).canAccessPremiumExams());
+        Map<Integer, Integer> counts = new TreeMap<>();
+        test.path("groups").forEach(g -> counts.merge(g.path("part").asInt(), g.path("questions").size(), Integer::sum));
+        var parts = out.putArray("parts");
+        counts.forEach((part, count) -> parts.addObject().put("part", part).put("questionCount", count));
+        out.put("questionCount", counts.values().stream().mapToInt(Integer::intValue).sum());
+        out.put("totalAttemptCount", db.sql("SELECT COUNT(*) FROM exam.attempts WHERE test_id=:test")
+            .param("test", test.path("id").asText()).query(Long.class).single());
+        var current = current(user, slug).path("attempt");
+        if (current.isObject()) {
+            int answered = 0, total = 0;
+            for (var answer : current.path("answers")) if (answer.hasNonNull("selectedKey")) answered++;
+            for (var group : current.path("groups")) total += group.path("questions").size();
+            out.putObject("currentAttempt").put("id", current.path("id").asText())
+                .put("answeredCount", answered).put("questionCount", total);
+        } else out.putNull("currentAttempt");
+        return out;
+    }
+
+    private ObjectNode configureAttempt(ObjectNode test, JsonNode input) {
+        var snapshot = test.deepCopy();
+        if (input.has("parts")) {
+            var selected = input.path("parts");
+            require(selected.isArray() && !selected.isEmpty() && selected.size() <= 7, "parts cần từ 1 đến 7 Part.");
+            Set<Integer> parts = new TreeSet<>();
+            Set<Integer> available = new HashSet<>();
+            snapshot.path("groups").forEach(g -> available.add(g.path("part").asInt()));
+            for (var part : selected) {
+                require(part.isIntegralNumber() && part.canConvertToInt() && available.contains(part.asInt())
+                    && parts.add(part.asInt()), "Part không hợp lệ hoặc bị trùng.");
+            }
+            var groups = snapshot.putArray("groups");
+            test.path("groups").forEach(g -> { if (parts.contains(g.path("part").asInt())) groups.add(g.deepCopy()); });
+        }
+        if (input.has("durationMinutes"))
+            snapshot.put("durationMinutes", integer(input, "durationMinutes", 5, 150));
+        return snapshot;
+    }
+
     public ObjectNode start(String user,String slug,JsonNode input) {
-        String request=requestId(input);users.lockUser(user);var old=db.sql("SELECT id FROM exam.attempts WHERE user_id=:user AND request_id=:request").param("user",user).param("request",request).query(String.class).optional();
-        if(old.isPresent()) {var a=owned(user,old.get());if(!json.parse(a.contentSnapshot()).path("slug").asText().equals(slug)) throw conflict("requestId đã dùng cho đề khác.");return get(user,old.get());}
+        String request=requestId(input);if(input.has("newAttempt")) bool(input,"newAttempt");users.lockUser(user);var old=db.sql("SELECT id FROM exam.attempts WHERE user_id=:user AND request_id=:request").param("user",user).param("request",request).query(String.class).optional();
+        if(old.isPresent()) {var a=owned(user,old.get());if(!json.parse(a.contentSnapshot()).path("slug").asText().equals(slug)) throw conflict("requestId đã dùng cho đề khác.");var saved=json.parse(a.contentSnapshot());var configured=configureAttempt((ObjectNode)saved,input);
+            if(input.has("parts")) {
+                Set<Integer> actual=new HashSet<>();
+                saved.path("groups").forEach(g -> actual.add(g.path("part").asInt()));
+                if(actual.size()!=input.path("parts").size()) throw conflict("requestId đã dùng với cấu hình thi khác.");
+            }
+            if(!configured.equals(saved)) throw conflict("requestId đã dùng với cấu hình thi khác.");
+            return get(user,old.get());}
         var test=store.published(slug);if(test.path("isPremium").asBoolean() && !entitlements.of(user).canAccessPremiumExams()) throw new ResponseStatusException(HttpStatus.FORBIDDEN,"Đề này dành cho gói Pro/Intensive. Hãy nâng cấp để mở khóa.");store.normalize(test);
-        if(current(user,slug).path("attempt").isObject()) throw conflict("Bạn đã có lượt đang làm cho đề này. Hãy tiếp tục lượt cũ.");
+        if(!input.path("newAttempt").asBoolean() && current(user,slug).path("attempt").isObject()) throw conflict("Bạn đã có lượt đang làm cho đề này. Hãy tiếp tục lượt cũ.");
+        test=configureAttempt(test,input);
         String id=id();Instant now=clock.instant();db.sql("INSERT INTO exam.attempts(id,user_id,test_id,status,content_snapshot,request_id,started_at,expires_at) VALUES(:id,:user,:test,'IN_PROGRESS',"+cast("snapshot")+",:request,:now,:expires)")
             .param("id",id).param("user",user).param("test",test.path("id").asText()).param("snapshot",test.toString()).param("request",request).param("now",now.atOffset(ZoneOffset.UTC)).param("expires",now.plusSeconds(60L*test.path("durationMinutes").asInt()).atOffset(ZoneOffset.UTC)).update();return view(owned(user,id));
     }

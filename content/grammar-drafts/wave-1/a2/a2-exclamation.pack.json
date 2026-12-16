@@ -1,0 +1,387 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-exclamation",
+  "lessonId": "01M9EYZ2DMX082SARJ887VAJ88",
+  "sourceSha256": "06ac37af3e1f3eeda715fd12b8a45daa1e439b7b2eb0137e592ca69616fb86d7",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2DNDRDRQ5DJMBBJA4ZG",
+      "mcq": [
+        {
+          "exampleId": "01M9EYZ2DP61QJ60PY6CS93FQH",
+          "sourceKey": "mixed-01M9EYZ2DNDRDRQ5DJMBBJA4ZG-0",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 6,
+          "options": [
+            "What",
+            "What an",
+            "How",
+            "What a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«What» không phù hợp với «lovely room!». Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+            "«What an» không phù hợp với «lovely room!». Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+            "«How» không phù hợp với «lovely room!». Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+            "Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than."
+          ]
+        },
+        {
+          "exampleId": "01M9EYZ2DQQSEH4RYGEWB8D8PQ",
+          "sourceKey": "mixed-01M9EYZ2DNDRDRQ5DJMBBJA4ZG-1",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 7,
+          "options": [
+            "What an",
+            "What a",
+            "What",
+            "How"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+            "«What a» không phù hợp với «interesting idea!». Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+            "«What» không phù hợp với «interesting idea!». Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+            "«How» không phù hợp với «interesting idea!». Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "exampleId": "01M9EYZ2DRC3SHQRNCHTYGDKVY",
+          "sourceKey": "mixed-01M9EYZ2DNDRDRQ5DJMBBJA4ZG-2",
+          "trap": "DETERMINER",
+          "tokens": [
+            "How",
+            "long",
+            "meeting!"
+          ],
+          "errorTokenStart": 0,
+          "errorTokenEnd": 1,
+          "correctionOptions": [
+            "What an",
+            "What",
+            "What a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What + a / an + (Adj) + N số ít!",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2DP61QJ60PY6CS93FQH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để khen hoặc than về một người, một vật, dùng What a hoặc What an, rồi đến tính từ và danh từ đếm được số ít. Cách nhớ: lấy cụm bình thường như a lovely room rồi đặt What lên trước, giữ nguyên phần còn lại. Câu kết thúc bằng dấu chấm than.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What + a / an + (Adj) + N số ít!."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ2E9HPVEQWTW12TGAQRB",
+      "mcq": [
+        {
+          "exampleId": "01M9EYZ2EA4TJV6C0CF1K07EJ4",
+          "sourceKey": "mixed-01M9EYZ2E9HPVEQWTW12TGAQRB-0",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 4,
+          "options": [
+            "What a",
+            "How",
+            "What an",
+            "What"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«What a» không phù hợp với «beautiful photos!». Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+            "«How» không phù hợp với «beautiful photos!». Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+            "«What an» không phù hợp với «beautiful photos!». Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+            "Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather."
+          ]
+        },
+        {
+          "exampleId": "01M9EYZ2EBTAK69T06TV47GZPJ",
+          "sourceKey": "mixed-01M9EYZ2E9HPVEQWTW12TGAQRB-1",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 4,
+          "options": [
+            "How",
+            "What an",
+            "What a",
+            "What"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«How» không phù hợp với «terrible weather!». Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+            "«What an» không phù hợp với «terrible weather!». Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+            "«What a» không phù hợp với «terrible weather!». Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+            "Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "exampleId": "01M9EYZ2ECAR8GWS32FNYNJYR2",
+          "sourceKey": "mixed-01M9EYZ2E9HPVEQWTW12TGAQRB-2",
+          "trap": "DETERMINER",
+          "tokens": [
+            "How",
+            "nice",
+            "colleagues!"
+          ],
+          "errorTokenStart": 0,
+          "errorTokenEnd": 1,
+          "correctionOptions": [
+            "What a",
+            "What an",
+            "What"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What + Adj + N số nhiều / N không đếm được!",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2EA4TJV6C0CF1K07EJ4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi danh từ ở số nhiều (photos, shoes, people) hoặc là danh từ không đếm được (weather, food, news, advice), sau What là tính từ rồi đến danh từ, không có a, an. Lý do đơn giản: a, an chỉ đi với một thứ đếm được, bình thường ta cũng không nói a photos hay a weather.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What + Adj + N số nhiều / N không đếm được!."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ2EYPE1QN80AA0Z07SW5",
+      "mcq": [
+        {
+          "exampleId": "01M9EYZ2EYPE1QN80AA0Z07SW6",
+          "sourceKey": "mixed-01M9EYZ2EYPE1QN80AA0Z07SW5-0",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 3,
+          "options": [
+            "What an",
+            "What a",
+            "What",
+            "How"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«What an» không phù hợp với «nice!». Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+            "«What a» không phù hợp với «nice!». Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+            "«What» không phù hợp với «nice!». Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+            "Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ."
+          ]
+        },
+        {
+          "exampleId": "01M9EYZ2EZDVXEJFP260JG0R8K",
+          "sourceKey": "mixed-01M9EYZ2EYPE1QN80AA0Z07SW5-1",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 3,
+          "options": [
+            "What an",
+            "How",
+            "What",
+            "What a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«What an» không phù hợp với «interesting!». Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+            "Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+            "«What» không phù hợp với «interesting!». Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+            "«What a» không phù hợp với «interesting!». Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "exampleId": "01M9EYZ2F0EHWN8HXV21JQ3CJT",
+          "sourceKey": "mixed-01M9EYZ2EYPE1QN80AA0Z07SW5-2",
+          "trap": "DETERMINER",
+          "tokens": [
+            "What",
+            "terrible!"
+          ],
+          "errorTokenStart": 0,
+          "errorTokenEnd": 1,
+          "correctionOptions": [
+            "What an",
+            "What a",
+            "How"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How + Adj! · What + (a / an) + (Adj) + N!",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2EYPE1QN80AA0Z07SW6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để chọn How hay What, hãy nhìn phần đứng liền sau từ mở đầu. Nếu là tính từ không có danh từ đi liền sau thì dùng How: How nice!, How nice it is! Nếu là danh từ, hoặc tính từ và danh từ đi liền nhau, thì dùng What: What a nice surprise! Trong How nice it is!, it đứng sau tính từ làm chủ ngữ, không đi liền với nice như một cụm danh từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How + Adj! · What + (a / an) + (Adj) + N!."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ2FF4XJBJ56ZAHNR0NZC",
+      "mcq": [
+        {
+          "exampleId": "01M9EYZ2FGJR6YA9X7KBG8BRE3",
+          "sourceKey": "mixed-01M9EYZ2FF4XJBJ56ZAHNR0NZC-0",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 3,
+          "options": [
+            "How",
+            "What",
+            "What a",
+            "What an"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+            "«What» không phù hợp với «hot it is in this room!». Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+            "«What a» không phù hợp với «hot it is in this room!». Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+            "«What an» không phù hợp với «hot it is in this room!». Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường."
+          ]
+        },
+        {
+          "exampleId": "01M9EYZ2FHTY0TNB7VEWWG3TTD",
+          "sourceKey": "mixed-01M9EYZ2FF4XJBJ56ZAHNR0NZC-1",
+          "trap": "DETERMINER",
+          "blankStart": 0,
+          "blankEnd": 3,
+          "options": [
+            "What",
+            "What an",
+            "What a",
+            "How"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«What» không phù hợp với «tall your son is!». Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+            "«What an» không phù hợp với «tall your son is!». Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+            "«What a» không phù hợp với «tall your son is!». Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+            "Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "exampleId": "01M9EYZ2FHTY0TNB7VEWWG3TTE",
+          "sourceKey": "mixed-01M9EYZ2FF4XJBJ56ZAHNR0NZC-2",
+          "trap": "DETERMINER",
+          "tokens": [
+            "What",
+            "quickly",
+            "she",
+            "types!"
+          ],
+          "errorTokenStart": 0,
+          "errorTokenEnd": 1,
+          "correctionOptions": [
+            "How",
+            "What a",
+            "What an"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How + Adj + S + be! · How + Adv + S + V!",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2FGJR6YA9X7KBG8BRE3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau How + tính từ có thể thêm chủ ngữ và be để nói rõ đang khen hay than về ai, cái gì: How hot it is! Với động từ thường, How đi với trạng từ (fast, well, hard, quickly) để cảm thán về cách một việc được làm: How well you cook! Trật tự là chủ ngữ rồi mới tới động từ, như câu kể bình thường.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How + Adj + S + be! · How + Adv + S + V!."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2DNDRDRQ5DJMBBJA4ZG",
+        "sourceKey": "mixed-01M9EYZ2DNDRDRQ5DJMBBJA4ZG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2DNDRDRQ5DJMBBJA4ZG",
+        "sourceKey": "mixed-01M9EYZ2DNDRDRQ5DJMBBJA4ZG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2E9HPVEQWTW12TGAQRB",
+        "sourceKey": "mixed-01M9EYZ2E9HPVEQWTW12TGAQRB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2E9HPVEQWTW12TGAQRB",
+        "sourceKey": "mixed-01M9EYZ2E9HPVEQWTW12TGAQRB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2EYPE1QN80AA0Z07SW5",
+        "sourceKey": "mixed-01M9EYZ2EYPE1QN80AA0Z07SW5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2EYPE1QN80AA0Z07SW5",
+        "sourceKey": "mixed-01M9EYZ2EYPE1QN80AA0Z07SW5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2FF4XJBJ56ZAHNR0NZC",
+        "sourceKey": "mixed-01M9EYZ2FF4XJBJ56ZAHNR0NZC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2FF4XJBJ56ZAHNR0NZC",
+        "sourceKey": "mixed-01M9EYZ2FF4XJBJ56ZAHNR0NZC-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

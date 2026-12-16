@@ -30,6 +30,26 @@ class AuthIntegrationTest {
     private String token(MvcResult result) throws Exception { return json.readTree(result.getResponse().getContentAsString()).get("accessToken").asText(); }
     private Cookie cookie(MvcResult result) { return result.getResponse().getCookie("tomtoeic_refresh"); }
 
+    @Test void fourCharacterMinimumForRegistrationAndPasswordChange() throws Exception {
+        String email = UUID.randomUUID() + "@example.com";
+        for (String password : new String[]{"123", "1211"}) {
+            var result = mvc.perform(post("/api/auth/register").header("Origin", ORIGIN)
+                .contentType(MediaType.APPLICATION_JSON)
+                .content(json.writeValueAsString(new AuthModels.Register(email, password, "Demo"))));
+            if (password.length() == 3) {
+                result.andExpect(status().isBadRequest());
+                continue;
+            }
+            String bearer = "Bearer " + token(result.andExpect(status().isCreated()).andReturn());
+            for (String next : new String[]{"456", "4567"}) {
+                mvc.perform(post("/api/auth/password").header("Origin", ORIGIN).header("Authorization", bearer)
+                    .contentType(MediaType.APPLICATION_JSON)
+                    .content(json.writeValueAsString(new AuthModels.Password(next, password))))
+                    .andExpect(next.length() == 3 ? status().isBadRequest() : status().isNoContent());
+            }
+        }
+    }
+
     @Test void adminOverviewRequiresCurrentDatabaseRole() throws Exception {
         String email = "tomtoeic.work@gmail.com";
         MvcResult account = register(email);

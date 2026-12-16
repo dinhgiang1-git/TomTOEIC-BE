@@ -17,9 +17,9 @@ Base `/api/leaderboard`. Hai loại duy nhất: `points` (Tổng điểm) và `s
 }
 ```
 
-Guest `me=null` (có thể bỏ field vì Jackson non_null). User chưa có kết quả hợp lệ: me có điểm/streak=0, rank=null. top tối đa 10; totalParticipants chỉ đếm user active có ít nhất một điểm. Không trả email, googleSubject hoặc thông tin phiên. Avatar có thể null/omitted. User deactivated bị loại khỏi top/rank. Ngày và asOfDate do server lấy theo Asia/Ho_Chi_Minh.
+Guest `me=null` (có thể bỏ field vì Jackson non_null). User chưa có kết quả hợp lệ: me có điểm/streak=0, rank=null. top tối đa 15; totalParticipants chỉ đếm user active có ít nhất một điểm. Không trả email, googleSubject hoặc thông tin phiên. Avatar có thể null/omitted. User deactivated bị loại khỏi top/rank. Ngày và asOfDate do server lấy theo Asia/Ho_Chi_Minh.
 
-Rank là vị trí thứ tự ổn định (1,2,3...), không đồng hạng: points sắp totalPoints DESC, currentStreak DESC, userId ASC; streak sắp currentStreak DESC, totalPoints DESC, userId ASC. Self rank dùng toàn bộ người tham gia, không chỉ top10. Sai type =>400. Response no-store. Không có endpoint ghi số điểm.
+Rank là vị trí thứ tự ổn định (1,2,3...), không đồng hạng: points sắp totalPoints DESC, currentStreak DESC, userId ASC; streak sắp currentStreak DESC, totalPoints DESC, userId ASC. Self rank dùng toàn bộ người tham gia, không chỉ Top 15. Sai type =>400. Response no-store. Không có endpoint ghi số điểm.
 
 ## Điểm và streak
 
@@ -62,7 +62,7 @@ Timestamp lấy từ clock server; ngày chuyển bằng ZoneId Asia/Ho_Chi_Minh
 
 Không đặt giới hạn điểm mỗi ngày hoặc thêm loại bảng nào khác. Điểm chỉ phát sinh từ các câu được server chấm đúng kể từ V10, không backfill dữ liệu cũ. Không có endpoint client báo score/correct/ngày học. Không có leaderboard thử thách/đấu trí, AI scoring không bảo đảm chống gian lận kỳ thi, không đo thời gian nghe hoặc shadow recording để cấp điểm.
 
-Test tích hợp kiểm tra mốc 16:59:59Z → 17:00:01Z (23:59:59 → 00:00:01 VN), ôn lại qua ngày, ngày hôm qua vẫn giữ streak, bỏ ngày làm streak về 0, top10/self ngoài top10, thứ tự hai bảng khác nhau, tie ổn định, user inactive, từ private không được dùng, mode sai và concurrent inserts. Test database H2 riêng; SQL tính streak và ghi nhận giao dịch cũng đã được kiểm tra qua PostgreSQL thật.
+Test tích hợp kiểm tra mốc 16:59:59Z → 17:00:01Z (23:59:59 → 00:00:01 VN), ôn lại qua ngày, ngày hôm qua vẫn giữ streak, bỏ ngày làm streak về 0, Top 15/self ngoài Top 15, thứ tự hai bảng khác nhau, tie ổn định, user inactive, từ private không được dùng, mode sai và concurrent inserts. Test database H2 riêng; SQL tính streak và ghi nhận giao dịch cũng đã được kiểm tra qua PostgreSQL thật.
 
 ## Kết quả browser QA và cleanup
 

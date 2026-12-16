@@ -1,0 +1,1203 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-passive-continuous-perfect",
+  "lessonId": "01M9M3J6RQ2BPBZNQE2J36MVC7",
+  "sourceSha256": "a00a8ad54df7a5ad3c0446f97bc87b608030464a6c301e2cbde95953388003d4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6RQ2BPBZNQE2J36MVC8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6RQ2BPBZNQE2J36MVC8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6RQ2BPBZNQE2J36MVC9",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "being room is",
+            "room being is",
+            "is room being",
+            "room is being"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«being» ở cuối cụm «room is being», sau «is».",
+            "«being» đứng sau «is» theo trật tự «room is being».",
+            "Đặt «room» trước «is» trong cụm «room is being».",
+            "Trong câu này dùng «room is being». Dùng mẫu này khi một việc đang được làm ngay lúc nói, và bạn quan tâm đến người hay vật chịu tác động chứ không phải người làm. Cách lập: am, is, are rồi being rồi quá khứ phân từ (V3). Being là dạng thêm -ing của be, giống working là dạng -ing của work. Ví dụ: The meeting room is being cleaned nghĩa là phòng họp đang được dọn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6RQ2BPBZNQE2J36MVC8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6RQ2BPBZNQE2J36MVCA",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "being order is",
+            "order being is",
+            "is order being",
+            "order is being"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«being» ở cuối cụm «order is being», sau «is».",
+            "«being» đứng sau «is» theo trật tự «order is being».",
+            "Đặt «order» trước «is» trong cụm «order is being».",
+            "Trong câu này dùng «order is being». Dùng mẫu này khi một việc đang được làm ngay lúc nói, và bạn quan tâm đến người hay vật chịu tác động chứ không phải người làm. Cách lập: am, is, are rồi being rồi quá khứ phân từ (V3). Being là dạng thêm -ing của be, giống working là dạng -ing của work. Ví dụ: The meeting room is being cleaned nghĩa là phòng họp đang được dọn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6RQ2BPBZNQE2J36MVC8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6RQ2BPBZNQE2J36MVCB",
+          "tokens": [
+            "New",
+            "are",
+            "computers",
+            "being",
+            "installed",
+            "on",
+            "the",
+            "third",
+            "floor."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "computers are being",
+            "being computers are",
+            "computers being are"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «computers» trước «are» trong cụm «computers are being». Dùng mẫu này khi một việc đang được làm ngay lúc nói, và bạn quan tâm đến người hay vật chịu tác động chứ không phải người làm. Cách lập: am, is, are rồi being rồi quá khứ phân từ (V3). Being là dạng thêm -ing của be, giống working là dạng -ing của work. Ví dụ: The meeting room is being cleaned nghĩa là phòng họp đang được dọn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + being + V3 (+ by …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6RQ2BPBZNQE2J36MVC9",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng mẫu này khi một việc đang được làm ngay lúc nói, và bạn quan tâm đến người hay vật chịu tác động chứ không phải người làm. Cách lập: am, is, are rồi being rồi quá khứ phân từ (V3). Being là dạng thêm -ing của be, giống working là dạng -ing của work. Ví dụ: The meeting room is being cleaned nghĩa là phòng họp đang được dọn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + being + V3 (+ by …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6RQ2BPBZNQE2J36MVC9": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6RQ2BPBZNQE2J36MVCA": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6RQ2BPBZNQE2J36MVCB": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6S4G26F338QAF4X3JY6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6S4G26F338QAF4X3JY6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6S5C8NWWRM1CND0HQ7X",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "not being paid",
+            "not paid being",
+            "paid not being",
+            "being not paid"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «not being paid». Muốn nói rằng lúc này một việc không diễn ra, bạn thêm not ngay sau am, is, are; being và V3 giữ nguyên. Cách làm giống câu phủ định ở thì hiện tại tiếp diễn đã học. Ví dụ: The small meeting room isn't being used, nghĩa là phòng họp nhỏ đang không có ai dùng.",
+            "«paid» đứng sau «being» theo trật tự «not being paid».",
+            "«paid» ở cuối cụm «not being paid», sau «being».",
+            "Đặt «not» trước «being» trong cụm «not being paid»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6S4G26F338QAF4X3JY6-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6S7Z7GRT3GYCV65KYTF",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "treated not being",
+            "not treated being",
+            "being not treated",
+            "not being treated"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«treated» ở cuối cụm «not being treated», sau «being».",
+            "«treated» đứng sau «being» theo trật tự «not being treated».",
+            "Đặt «not» trước «being» trong cụm «not being treated».",
+            "Trong câu này dùng «not being treated». Muốn nói rằng lúc này một việc không diễn ra, bạn thêm not ngay sau am, is, are; being và V3 giữ nguyên. Cách làm giống câu phủ định ở thì hiện tại tiếp diễn đã học. Ví dụ: The small meeting room isn't being used, nghĩa là phòng họp nhỏ đang không có ai dùng."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6S4G26F338QAF4X3JY6-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6SBRG42FP1MT139WDG7",
+          "tokens": [
+            "I'm",
+            "being",
+            "not",
+            "trained",
+            "properly."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not being trained",
+            "trained not being",
+            "not trained being"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «not» trước «being» trong cụm «not being trained». Muốn nói rằng lúc này một việc không diễn ra, bạn thêm not ngay sau am, is, are; being và V3 giữ nguyên. Cách làm giống câu phủ định ở thì hiện tại tiếp diễn đã học. Ví dụ: The small meeting room isn't being used, nghĩa là phòng họp nhỏ đang không có ai dùng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am not / isn't / aren't + being + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6S4G26F338QAF4X3JY7",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói rằng lúc này một việc không diễn ra, bạn thêm not ngay sau am, is, are; being và V3 giữ nguyên. Cách làm giống câu phủ định ở thì hiện tại tiếp diễn đã học. Ví dụ: The small meeting room isn't being used, nghĩa là phòng họp nhỏ đang không có ai dùng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am not / isn't / aren't + being + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6S5C8NWWRM1CND0HQ7X": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6SBRG42FP1MT139WDGF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6SBRG42FP1MT139WDGF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6SBRG42FP1MT139WDGH",
+          "blankStart": 8,
+          "blankEnd": 27,
+          "options": [
+            "rooms being cleaned",
+            "being rooms cleaned",
+            "rooms cleaned being",
+            "cleaned rooms being"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «rooms being cleaned». Để hỏi một việc có đang được làm không, bạn đưa Am, Is hoặc Are lên trước chủ ngữ; being và V3 ở lại sau chủ ngữ. Ví dụ: Is my order being prepared? - Yes, it is. Câu trả lời ngắn chỉ gồm Yes hoặc No, chủ ngữ (đổi thành đại từ) và am, is, are.",
+            "Đặt «rooms» trước «being» trong cụm «rooms being cleaned».",
+            "«cleaned» đứng sau «being» theo trật tự «rooms being cleaned».",
+            "«cleaned» ở cuối cụm «rooms being cleaned», sau «being»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6SBRG42FP1MT139WDGF-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6SBRG42FP1MT139WDGJ",
+          "blankStart": 18,
+          "blankEnd": 38,
+          "options": [
+            "building built being",
+            "being building built",
+            "built building being",
+            "building being built"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«built» đứng sau «being» theo trật tự «building being built».",
+            "Đặt «building» trước «being» trong cụm «building being built».",
+            "«built» ở cuối cụm «building being built», sau «being».",
+            "Trong câu này dùng «building being built». Để hỏi một việc có đang được làm không, bạn đưa Am, Is hoặc Are lên trước chủ ngữ; being và V3 ở lại sau chủ ngữ. Ví dụ: Is my order being prepared? - Yes, it is. Câu trả lời ngắn chỉ gồm Yes hoặc No, chủ ngữ (đổi thành đại từ) và am, is, are."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6SBRG42FP1MT139WDGF-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6SJGKD01V328FCTB8JW",
+          "tokens": [
+            "Are",
+            "the",
+            "new",
+            "being",
+            "laptops",
+            "delivered",
+            "today?",
+            "-",
+            "Yes,",
+            "they",
+            "are."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "laptops being delivered",
+            "laptops delivered being",
+            "delivered laptops being"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «laptops» trước «being» trong cụm «laptops being delivered». Để hỏi một việc có đang được làm không, bạn đưa Am, Is hoặc Are lên trước chủ ngữ; being và V3 ở lại sau chủ ngữ. Ví dụ: Is my order being prepared? - Yes, it is. Câu trả lời ngắn chỉ gồm Yes hoặc No, chủ ngữ (đổi thành đại từ) và am, is, are."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Am / Is / Are + S + being + V3? · Yes, S + am / is / are · No, S + 'm not / isn't / aren't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6SBRG42FP1MT139WDGG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để hỏi một việc có đang được làm không, bạn đưa Am, Is hoặc Are lên trước chủ ngữ; being và V3 ở lại sau chủ ngữ. Ví dụ: Is my order being prepared? - Yes, it is. Câu trả lời ngắn chỉ gồm Yes hoặc No, chủ ngữ (đổi thành đại từ) và am, is, are.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Am / Is / Are + S + being + V3? · Yes, S + am / is / are · No, S + 'm not / isn't / aren't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6SBRG42FP1MT139WDGH": [
+            {
+              "start": 8,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6SBRG42FP1MT139WDGJ": [
+            {
+              "start": 18,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6SJGKD01V328FCTB8JW": [
+            {
+              "start": 12,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6SNVEH9R6VBB7YN0C9A",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6SNVEH9R6VBB7YN0C9A-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J6SNVEH9R6VBB7YN0C9D",
+          "blankStart": 5,
+          "blankEnd": 23,
+          "options": [
+            "discussed is being",
+            "is discussed being",
+            "is being discussed",
+            "being is discussed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«discussed» ở cuối cụm «is being discussed», sau «being».",
+            "«discussed» đứng sau «being» theo trật tự «is being discussed».",
+            "Trong câu này dùng «is being discussed». Câu hỏi có từ để hỏi như Why, Where, How, When thì đặt từ để hỏi lên đầu, rồi làm giống câu hỏi Yes/No: Why is the road being closed? Riêng khi What, Who hoặc Which + danh từ chính là chủ ngữ, tức là bạn hỏi cái gì hay ai đang được làm, thì giữ trật tự câu khẳng định: What is being discussed in the meeting?",
+            "Đặt «is» trước «being» trong cụm «is being discussed»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6SNVEH9R6VBB7YN0C9A-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9M3J6SZPGDHTNZVYFE8NRB8",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "being is interviewed",
+            "is being interviewed",
+            "is interviewed being",
+            "interviewed is being"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «is» trước «being» trong cụm «is being interviewed».",
+            "Trong câu này dùng «is being interviewed». Câu hỏi có từ để hỏi như Why, Where, How, When thì đặt từ để hỏi lên đầu, rồi làm giống câu hỏi Yes/No: Why is the road being closed? Riêng khi What, Who hoặc Which + danh từ chính là chủ ngữ, tức là bạn hỏi cái gì hay ai đang được làm, thì giữ trật tự câu khẳng định: What is being discussed in the meeting?",
+            "«interviewed» đứng sau «being» theo trật tự «is being interviewed».",
+            "«interviewed» ở cuối cụm «is being interviewed», sau «being»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6SNVEH9R6VBB7YN0C9A-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9M3J6SZPGDHTNZVYFE8NRBD",
+          "tokens": [
+            "What",
+            "being",
+            "is",
+            "built",
+            "next",
+            "to",
+            "the",
+            "airport?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is being built",
+            "built is being",
+            "is built being"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «being» trong cụm «is being built». Câu hỏi có từ để hỏi như Why, Where, How, When thì đặt từ để hỏi lên đầu, rồi làm giống câu hỏi Yes/No: Why is the road being closed? Riêng khi What, Who hoặc Which + danh từ chính là chủ ngữ, tức là bạn hỏi cái gì hay ai đang được làm, thì giữ trật tự câu khẳng định: What is being discussed in the meeting?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Wh- + am / is / are + S + being + V3? · What / Who / Which + N + is + being + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6SNVEH9R6VBB7YN0C9B",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi có từ để hỏi như Why, Where, How, When thì đặt từ để hỏi lên đầu, rồi làm giống câu hỏi Yes/No: Why is the road being closed? Riêng khi What, Who hoặc Which + danh từ chính là chủ ngữ, tức là bạn hỏi cái gì hay ai đang được làm, thì giữ trật tự câu khẳng định: What is being discussed in the meeting?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Wh- + am / is / are + S + being + V3? · What / Who / Which + N + is + being + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6SNVEH9R6VBB7YN0C9D": [
+            {
+              "start": 5,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6SZPGDHTNZVYFE8NRB8": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6T536ZSB5DS1WSH1126",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6T536ZSB5DS1WSH1126-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6T9QGBW1BE2BQ0G7GP1",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "are carpets being",
+            "being carpets are",
+            "carpets are being",
+            "carpets being are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «carpets» trước «are» trong cụm «carpets are being».",
+            "«being» ở cuối cụm «carpets are being», sau «are».",
+            "Trong câu này dùng «carpets are being». Bị động hiện tại đơn (is cleaned) nói một việc lặp lại, một thói quen hay điều thường đúng. Bị động hiện tại tiếp diễn (is being cleaned) nói một việc đang diễn ra lúc nói, hoặc quanh lúc này như tuần này, năm nay, và chưa xong. So sánh: The bins are emptied twice a week (lặp lại) với My laptop is being repaired (đang sửa, chưa xong).",
+            "«being» đứng sau «are» theo trật tự «carpets are being»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6T536ZSB5DS1WSH1126-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6T9QGBW1BE2BQ0G7GP2",
+          "blankStart": 7,
+          "blankEnd": 27,
+          "options": [
+            "are answered usually",
+            "usually are answered",
+            "are usually answered",
+            "answered are usually"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«answered» đứng sau «usually» theo trật tự «are usually answered».",
+            "Đặt «are» trước «usually» trong cụm «are usually answered».",
+            "Trong câu này dùng «are usually answered». Bị động hiện tại đơn (is cleaned) nói một việc lặp lại, một thói quen hay điều thường đúng. Bị động hiện tại tiếp diễn (is being cleaned) nói một việc đang diễn ra lúc nói, hoặc quanh lúc này như tuần này, năm nay, và chưa xong. So sánh: The bins are emptied twice a week (lặp lại) với My laptop is being repaired (đang sửa, chưa xong).",
+            "«answered» ở cuối cụm «are usually answered», sau «usually»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6T536ZSB5DS1WSH1126-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6T9QGBW1BE2BQ0G7GP3",
+          "tokens": [
+            "This",
+            "week,",
+            "all",
+            "are",
+            "orders",
+            "being",
+            "checked",
+            "twice",
+            "because",
+            "of",
+            "a",
+            "mistake."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "being orders are",
+            "orders being are",
+            "orders are being"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «orders» trước «are» trong cụm «orders are being». Bị động hiện tại đơn (is cleaned) nói một việc lặp lại, một thói quen hay điều thường đúng. Bị động hiện tại tiếp diễn (is being cleaned) nói một việc đang diễn ra lúc nói, hoặc quanh lúc này như tuần này, năm nay, và chưa xong. So sánh: The bins are emptied twice a week (lặp lại) với My laptop is being repaired (đang sửa, chưa xong)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "is / are + being + V3 (now, at the moment, this week) ↔ is / are + V3 (every day, usually)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6T9QGBW1BE2BQ0G7GP0",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bị động hiện tại đơn (is cleaned) nói một việc lặp lại, một thói quen hay điều thường đúng. Bị động hiện tại tiếp diễn (is being cleaned) nói một việc đang diễn ra lúc nói, hoặc quanh lúc này như tuần này, năm nay, và chưa xong. So sánh: The bins are emptied twice a week (lặp lại) với My laptop is being repaired (đang sửa, chưa xong).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc is / are + being + V3 (now, at the moment, this week) ↔ is / are + V3 (every day, usually)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6T9QGBW1BE2BQ0G7GP1": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6T9QGBW1BE2BQ0G7GP2": [
+            {
+              "start": 7,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6T9QGBW1BE2BQ0G7GP3": [
+            {
+              "start": 15,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6TKK57M0RJCQRGRS5SM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6TKK57M0RJCQRGRS5SM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6TKK57M0RJCQRGRS5SN",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "been report has",
+            "has report been",
+            "report been has",
+            "report has been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» ở cuối cụm «report has been», sau «has».",
+            "Đặt «report» trước «has» trong cụm «report has been».",
+            "«been» đứng sau «has» theo trật tự «report has been».",
+            "Trong câu này dùng «report has been». Khi muốn báo một việc đã được làm xong, kết quả còn thấy đến bây giờ, mà không cần nói ai làm, bạn dùng has been hoặc have been rồi đến V3 (quá khứ phân từ). Câu này ghép hiện tại hoàn thành (has/have + V3) với bị động (be + V3), nên be đổi thành been. Ví dụ: Your order has been confirmed nghĩa là đơn hàng của bạn đã được xác nhận."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6TKK57M0RJCQRGRS5SM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6TKK57M0RJCQRGRS5SP",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "order has been",
+            "been order has",
+            "order been has",
+            "has order been"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «order has been». Khi muốn báo một việc đã được làm xong, kết quả còn thấy đến bây giờ, mà không cần nói ai làm, bạn dùng has been hoặc have been rồi đến V3 (quá khứ phân từ). Câu này ghép hiện tại hoàn thành (has/have + V3) với bị động (be + V3), nên be đổi thành been. Ví dụ: Your order has been confirmed nghĩa là đơn hàng của bạn đã được xác nhận.",
+            "«been» ở cuối cụm «order has been», sau «has».",
+            "«been» đứng sau «has» theo trật tự «order has been».",
+            "Đặt «order» trước «has» trong cụm «order has been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6TKK57M0RJCQRGRS5SM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6TKK57M0RJCQRGRS5SQ",
+          "tokens": [
+            "The",
+            "new",
+            "have",
+            "printers",
+            "been",
+            "installed",
+            "on",
+            "the",
+            "second",
+            "floor."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "printers have been",
+            "been printers have",
+            "printers been have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «printers» trước «have» trong cụm «printers have been». Khi muốn báo một việc đã được làm xong, kết quả còn thấy đến bây giờ, mà không cần nói ai làm, bạn dùng has been hoặc have been rồi đến V3 (quá khứ phân từ). Câu này ghép hiện tại hoàn thành (has/have + V3) với bị động (be + V3), nên be đổi thành been. Ví dụ: Your order has been confirmed nghĩa là đơn hàng của bạn đã được xác nhận."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + has / have + been + V3 · S's / S've + been + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6TKK57M0RJCQRGRS5SN",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn báo một việc đã được làm xong, kết quả còn thấy đến bây giờ, mà không cần nói ai làm, bạn dùng has been hoặc have been rồi đến V3 (quá khứ phân từ). Câu này ghép hiện tại hoàn thành (has/have + V3) với bị động (be + V3), nên be đổi thành been. Ví dụ: Your order has been confirmed nghĩa là đơn hàng của bạn đã được xác nhận.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + has / have + been + V3 · S's / S've + been + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6TKK57M0RJCQRGRS5SN": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6TKK57M0RJCQRGRS5SP": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6TKK57M0RJCQRGRS5SQ": [
+            {
+              "start": 8,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6TX7KK1SNHBQ840Y6GX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6TX7KK1SNHBQ840Y6GX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6V1NDYF3FNK6QZEKFXM",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "hasn't sent been",
+            "sent hasn't been",
+            "hasn't been sent",
+            "been hasn't sent"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«sent» đứng sau «been» theo trật tự «hasn't been sent».",
+            "«sent» ở cuối cụm «hasn't been sent», sau «been».",
+            "Trong câu này dùng «hasn't been sent». Muốn nói một việc chưa được làm, bạn thêm not ngay sau has hoặc have: hasn't been, haven't been rồi đến V3. Thêm yet ở cuối câu thì nghĩa là vẫn chưa được, ngụ ý mọi người đang chờ việc đó: The invoice hasn't been sent yet.",
+            "Đặt «hasn't» trước «been» trong cụm «hasn't been sent»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6TX7KK1SNHBQ840Y6GX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6V20NAJTZT67R0DBMZS",
+          "blankStart": 16,
+          "blankEnd": 36,
+          "options": [
+            "trained haven't been",
+            "haven't trained been",
+            "been haven't trained",
+            "haven't been trained"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«trained» ở cuối cụm «haven't been trained», sau «been».",
+            "«trained» đứng sau «been» theo trật tự «haven't been trained».",
+            "Đặt «haven't» trước «been» trong cụm «haven't been trained».",
+            "Trong câu này dùng «haven't been trained». Muốn nói một việc chưa được làm, bạn thêm not ngay sau has hoặc have: hasn't been, haven't been rồi đến V3. Thêm yet ở cuối câu thì nghĩa là vẫn chưa được, ngụ ý mọi người đang chờ việc đó: The invoice hasn't been sent yet."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6TX7KK1SNHBQ840Y6GX-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6V20NAJTZT67R0DBMZT",
+          "tokens": [
+            "I",
+            "been",
+            "haven't",
+            "paid",
+            "for",
+            "last",
+            "month."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "haven't been paid",
+            "haven't paid been",
+            "paid haven't been"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «haven't» trước «been» trong cụm «haven't been paid». Muốn nói một việc chưa được làm, bạn thêm not ngay sau has hoặc have: hasn't been, haven't been rồi đến V3. Thêm yet ở cuối câu thì nghĩa là vẫn chưa được, ngụ ý mọi người đang chờ việc đó: The invoice hasn't been sent yet."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + hasn't / haven't + been + V3 (+ yet)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6V1NDYF3FNK6QZEKFXM",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói một việc chưa được làm, bạn thêm not ngay sau has hoặc have: hasn't been, haven't been rồi đến V3. Thêm yet ở cuối câu thì nghĩa là vẫn chưa được, ngụ ý mọi người đang chờ việc đó: The invoice hasn't been sent yet.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + hasn't / haven't + been + V3 (+ yet)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6V1NDYF3FNK6QZEKFXM": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6V20NAJTZT67R0DBMZS": [
+            {
+              "start": 16,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6V20NAJTZT67R0DBMZT": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6VEQ52D5T6S70C76AZ8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6VEQ52D5T6S70C76AZ8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6VHAGBCWZYGX7FB35EP",
+          "blankStart": 9,
+          "blankEnd": 26,
+          "options": [
+            "tickets been have",
+            "have tickets been",
+            "been tickets have",
+            "tickets have been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «tickets have been».",
+            "Đặt «tickets» trước «have» trong cụm «tickets have been».",
+            "«been» ở cuối cụm «tickets have been», sau «have».",
+            "Trong câu này dùng «tickets have been». Để hỏi một việc đã được làm chưa, bạn đưa Has hoặc Have lên trước chủ ngữ, còn been và V3 ở lại sau chủ ngữ: Has your visa been approved? Trả lời ngắn chỉ cần Yes, it has hoặc No, it hasn't, không nhắc lại been và V3. Câu có từ để hỏi thì đặt từ để hỏi lên đầu: Where have the files been saved?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6VEQ52D5T6S70C76AZ8-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6VHAGBCWZYGX7FB35EV",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "chosen has been",
+            "has chosen been",
+            "been has chosen",
+            "has been chosen"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«chosen» ở cuối cụm «has been chosen», sau «been».",
+            "«chosen» đứng sau «been» theo trật tự «has been chosen».",
+            "Đặt «has» trước «been» trong cụm «has been chosen».",
+            "Trong câu này dùng «has been chosen». Để hỏi một việc đã được làm chưa, bạn đưa Has hoặc Have lên trước chủ ngữ, còn been và V3 ở lại sau chủ ngữ: Has your visa been approved? Trả lời ngắn chỉ cần Yes, it has hoặc No, it hasn't, không nhắc lại been và V3. Câu có từ để hỏi thì đặt từ để hỏi lên đầu: Where have the files been saved?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6VEQ52D5T6S70C76AZ8-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6VHAGBCWZYGX7FB35EX",
+          "tokens": [
+            "How",
+            "much",
+            "has",
+            "money",
+            "been",
+            "spent",
+            "on",
+            "the",
+            "event?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "money been has",
+            "money has been",
+            "been money has"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «money» trước «has» trong cụm «money has been». Để hỏi một việc đã được làm chưa, bạn đưa Has hoặc Have lên trước chủ ngữ, còn been và V3 ở lại sau chủ ngữ: Has your visa been approved? Trả lời ngắn chỉ cần Yes, it has hoặc No, it hasn't, không nhắc lại been và V3. Câu có từ để hỏi thì đặt từ để hỏi lên đầu: Where have the files been saved?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Has / Have + S + been + V3 (+ yet)? · Yes, S + has / have · No, S + hasn't / haven't · Wh- + has / have + S + been + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6VFPMP49RFCHBH1KPQD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để hỏi một việc đã được làm chưa, bạn đưa Has hoặc Have lên trước chủ ngữ, còn been và V3 ở lại sau chủ ngữ: Has your visa been approved? Trả lời ngắn chỉ cần Yes, it has hoặc No, it hasn't, không nhắc lại been và V3. Câu có từ để hỏi thì đặt từ để hỏi lên đầu: Where have the files been saved?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Has / Have + S + been + V3 (+ yet)? · Yes, S + has / have · No, S + hasn't / haven't · Wh- + has / have + S + been + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6VHAGBCWZYGX7FB35EP": [
+            {
+              "start": 9,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6VVAP2K5SHKKEZJRA4V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6VVAP2K5SHKKEZJRA4V-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6VVAP2K5SHKKEZJRA4W",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "been has just",
+            "has just been",
+            "just has been",
+            "has been just"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» ở cuối cụm «has just been», sau «just».",
+            "Trong câu này dùng «has just been». Has been + V3 rất hay dùng để báo tin, báo một kết quả mới có. Muốn nói việc vừa mới xong, đã xong rồi, mới đây hay chưa từng xảy ra, bạn đặt just, already, recently hoặc never ngay trước been: The meeting has just been moved. Nếu cần nói ai làm, thêm by + người làm ngay sau V3: The policy has been approved by the director.",
+            "Đặt «has» trước «just» trong cụm «has just been».",
+            "«been» đứng sau «just» theo trật tự «has just been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6VVAP2K5SHKKEZJRA4V-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6VVAP2K5SHKKEZJRA4X",
+          "blankStart": 14,
+          "blankEnd": 31,
+          "options": [
+            "have been already",
+            "already have been",
+            "been have already",
+            "have already been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» đứng sau «already» theo trật tự «have already been».",
+            "Đặt «have» trước «already» trong cụm «have already been».",
+            "«been» ở cuối cụm «have already been», sau «already».",
+            "Trong câu này dùng «have already been». Has been + V3 rất hay dùng để báo tin, báo một kết quả mới có. Muốn nói việc vừa mới xong, đã xong rồi, mới đây hay chưa từng xảy ra, bạn đặt just, already, recently hoặc never ngay trước been: The meeting has just been moved. Nếu cần nói ai làm, thêm by + người làm ngay sau V3: The policy has been approved by the director."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6VVAP2K5SHKKEZJRA4V-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6VVAP2K5SHKKEZJRA50",
+          "tokens": [
+            "The",
+            "air",
+            "conditioner",
+            "in",
+            "this",
+            "room",
+            "never",
+            "has",
+            "been",
+            "cleaned."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "has been never",
+            "has never been",
+            "been has never"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «has» trước «never» trong cụm «has never been». Has been + V3 rất hay dùng để báo tin, báo một kết quả mới có. Muốn nói việc vừa mới xong, đã xong rồi, mới đây hay chưa từng xảy ra, bạn đặt just, already, recently hoặc never ngay trước been: The meeting has just been moved. Nếu cần nói ai làm, thêm by + người làm ngay sau V3: The policy has been approved by the director."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + has / have + just / already / recently / never + been + V3 (+ by …) (+ for / since …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6VVAP2K5SHKKEZJRA4W",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Has been + V3 rất hay dùng để báo tin, báo một kết quả mới có. Muốn nói việc vừa mới xong, đã xong rồi, mới đây hay chưa từng xảy ra, bạn đặt just, already, recently hoặc never ngay trước been: The meeting has just been moved. Nếu cần nói ai làm, thêm by + người làm ngay sau V3: The policy has been approved by the director.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + has / have + just / already / recently / never + been + V3 (+ by …) (+ for / since …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6VVAP2K5SHKKEZJRA4W": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6VVAP2K5SHKKEZJRA4X": [
+            {
+              "start": 14,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6VVAP2K5SHKKEZJRA50": [
+            {
+              "start": 33,
+              "end": 47,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6W8DEK1RF974BKPTFVY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6W8DEK1RF974BKPTFVY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6W9QM6E0QXF26MSA13N",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "has wallet been",
+            "wallet has been",
+            "wallet been has",
+            "been wallet has"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «wallet» trước «has» trong cụm «wallet has been».",
+            "Trong câu này dùng «wallet has been». Has been + V3 nói một việc đã được làm mà không nói rõ lúc nào, chỉ quan tâm kết quả bây giờ: My wallet has been found. Nếu câu có mốc thời gian đã qua như yesterday, last week, two days ago, in 2015, bạn phải dùng bị động quá khứ đơn was/were + V3: My wallet was found two hours ago.",
+            "«been» đứng sau «has» theo trật tự «wallet has been».",
+            "«been» ở cuối cụm «wallet has been», sau «has»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6W8DEK1RF974BKPTFVY-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6W9QM6E0QXF26MSA13Q",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "been fees have",
+            "fees been have",
+            "fees have been",
+            "have fees been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» ở cuối cụm «fees have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «fees have been».",
+            "Trong câu này dùng «fees have been». Has been + V3 nói một việc đã được làm mà không nói rõ lúc nào, chỉ quan tâm kết quả bây giờ: My wallet has been found. Nếu câu có mốc thời gian đã qua như yesterday, last week, two days ago, in 2015, bạn phải dùng bị động quá khứ đơn was/were + V3: My wallet was found two hours ago.",
+            "Đặt «fees» trước «have» trong cụm «fees have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6W8DEK1RF974BKPTFVY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6WC7TGAYVQMWWFB3SH7",
+          "tokens": [
+            "Your",
+            "has",
+            "account",
+            "been",
+            "blocked."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "been account has",
+            "account been has",
+            "account has been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «account» trước «has» trong cụm «account has been». Has been + V3 nói một việc đã được làm mà không nói rõ lúc nào, chỉ quan tâm kết quả bây giờ: My wallet has been found. Nếu câu có mốc thời gian đã qua như yesterday, last week, two days ago, in 2015, bạn phải dùng bị động quá khứ đơn was/were + V3: My wallet was found two hours ago."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + has / have + been + V3 (không nói lúc nào) ↔ S + was / were + V3 + yesterday / last … / ago / in + năm",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6W9QM6E0QXF26MSA13N",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Has been + V3 nói một việc đã được làm mà không nói rõ lúc nào, chỉ quan tâm kết quả bây giờ: My wallet has been found. Nếu câu có mốc thời gian đã qua như yesterday, last week, two days ago, in 2015, bạn phải dùng bị động quá khứ đơn was/were + V3: My wallet was found two hours ago.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + has / have + been + V3 (không nói lúc nào) ↔ S + was / were + V3 + yesterday / last … / ago / in + năm."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6W9QM6E0QXF26MSA13N": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6W9QM6E0QXF26MSA13Q": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6RQ2BPBZNQE2J36MVC8",
+        "sourceKey": "mixed-01M9M3J6RQ2BPBZNQE2J36MVC8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6RQ2BPBZNQE2J36MVC8",
+        "sourceKey": "mixed-01M9M3J6RQ2BPBZNQE2J36MVC8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6S4G26F338QAF4X3JY6",
+        "sourceKey": "mixed-01M9M3J6S4G26F338QAF4X3JY6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6S4G26F338QAF4X3JY6",
+        "sourceKey": "mixed-01M9M3J6S4G26F338QAF4X3JY6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6SBRG42FP1MT139WDGF",
+        "sourceKey": "mixed-01M9M3J6SBRG42FP1MT139WDGF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6SBRG42FP1MT139WDGF",
+        "sourceKey": "mixed-01M9M3J6SBRG42FP1MT139WDGF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6SNVEH9R6VBB7YN0C9A",
+        "sourceKey": "mixed-01M9M3J6SNVEH9R6VBB7YN0C9A-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6SNVEH9R6VBB7YN0C9A",
+        "sourceKey": "mixed-01M9M3J6SNVEH9R6VBB7YN0C9A-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6T536ZSB5DS1WSH1126",
+        "sourceKey": "mixed-01M9M3J6T536ZSB5DS1WSH1126-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6T536ZSB5DS1WSH1126",
+        "sourceKey": "mixed-01M9M3J6T536ZSB5DS1WSH1126-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6TKK57M0RJCQRGRS5SM",
+        "sourceKey": "mixed-01M9M3J6TKK57M0RJCQRGRS5SM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6TKK57M0RJCQRGRS5SM",
+        "sourceKey": "mixed-01M9M3J6TKK57M0RJCQRGRS5SM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6TX7KK1SNHBQ840Y6GX",
+        "sourceKey": "mixed-01M9M3J6TX7KK1SNHBQ840Y6GX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6TX7KK1SNHBQ840Y6GX",
+        "sourceKey": "mixed-01M9M3J6TX7KK1SNHBQ840Y6GX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6VEQ52D5T6S70C76AZ8",
+        "sourceKey": "mixed-01M9M3J6VEQ52D5T6S70C76AZ8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6VEQ52D5T6S70C76AZ8",
+        "sourceKey": "mixed-01M9M3J6VEQ52D5T6S70C76AZ8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6VVAP2K5SHKKEZJRA4V",
+        "sourceKey": "mixed-01M9M3J6VVAP2K5SHKKEZJRA4V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6VVAP2K5SHKKEZJRA4V",
+        "sourceKey": "mixed-01M9M3J6VVAP2K5SHKKEZJRA4V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6W8DEK1RF974BKPTFVY",
+        "sourceKey": "mixed-01M9M3J6W8DEK1RF974BKPTFVY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6W8DEK1RF974BKPTFVY",
+        "sourceKey": "mixed-01M9M3J6W8DEK1RF974BKPTFVY-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

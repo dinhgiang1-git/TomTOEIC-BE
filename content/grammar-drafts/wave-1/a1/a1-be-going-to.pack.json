@@ -1,0 +1,1253 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-be-going-to",
+  "lessonId": "01M94NSN7406EDZ9X9XQ3Y2HKB",
+  "sourceSha256": "5dbb8cb7a295eb50399a16925d0a78047732a148d29bb58439715f21bdfbfee2",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSN7406EDZ9X9XQ3Y2HKC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN7406EDZ9X9XQ3Y2HKC-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSN7BSYVZSDKHH2758T44",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "going is to",
+            "is to going",
+            "to is going",
+            "is going to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «going» trong cụm «is going to».",
+            "«to» đứng sau «going» theo trật tự «is going to».",
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "Trong câu này dùng «is going to». Trong câu khẳng định, going to không đứng một mình sau chủ ngữ mà luôn có am, is hoặc are ở trước. Going là go thêm -ing nên cần be, giống thì hiện tại tiếp diễn. Be chọn theo chủ ngữ: I am, he / she / it is, you / we / they are. Hai chữ going to thì không đổi và luôn đi liền nhau."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN7406EDZ9X9XQ3Y2HKC-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSN7BSYVZSDKHH2758T46",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "are going to",
+            "to are going",
+            "going are to",
+            "are to going"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are going to». Trong câu khẳng định, going to không đứng một mình sau chủ ngữ mà luôn có am, is hoặc are ở trước. Going là go thêm -ing nên cần be, giống thì hiện tại tiếp diễn. Be chọn theo chủ ngữ: I am, he / she / it is, you / we / they are. Hai chữ going to thì không đổi và luôn đi liền nhau.",
+            "«to» ở cuối cụm «are going to», sau «going».",
+            "Đặt «are» trước «going» trong cụm «are going to».",
+            "«to» đứng sau «going» theo trật tự «are going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN7406EDZ9X9XQ3Y2HKC-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSN7BSYVZSDKHH2758T48",
+          "tokens": [
+            "The",
+            "hotel",
+            "going",
+            "is",
+            "to",
+            "close",
+            "for",
+            "two",
+            "weeks",
+            "in",
+            "August."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to is going",
+            "is to going",
+            "is going to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «going» trong cụm «is going to». Trong câu khẳng định, going to không đứng một mình sau chủ ngữ mà luôn có am, is hoặc are ở trước. Going là go thêm -ing nên cần be, giống thì hiện tại tiếp diễn. Be chọn theo chủ ngữ: I am, he / she / it is, you / we / they are. Hai chữ going to thì không đổi và luôn đi liền nhau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + going to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN7BSYVZSDKHH2758T43",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trong câu khẳng định, going to không đứng một mình sau chủ ngữ mà luôn có am, is hoặc are ở trước. Going là go thêm -ing nên cần be, giống thì hiện tại tiếp diễn. Be chọn theo chủ ngữ: I am, he / she / it is, you / we / they are. Hai chữ going to thì không đổi và luôn đi liền nhau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + going to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN7BSYVZSDKHH2758T44": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN7BSYVZSDKHH2758T46": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN7BSYVZSDKHH2758T48": [
+            {
+              "start": 10,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN7S7M8R85GFDTK67RR0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN7S7M8R85GFDTK67RR0-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN7WZ4RNS7CXGXXSN2P6",
+          "blankStart": 15,
+          "blankEnd": 26,
+          "options": [
+            "going to be",
+            "be going to",
+            "to going be",
+            "going be to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «going to be». Động từ đứng sau going to luôn ở dạng gốc, chưa thêm gì. Với he, she, it, chữ is đã cho biết chủ ngữ là số ít rồi nên động từ không thêm -s nữa: She is going to work, không phải going to works. Động từ cũng không thêm -ing, vì -ing chỉ có ở going.",
+            "«be» ở cuối cụm «going to be», sau «to».",
+            "Đặt «going» trước «to» trong cụm «going to be».",
+            "«be» đứng sau «to» theo trật tự «going to be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN7S7M8R85GFDTK67RR0-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSN7YH8B5B21MCZSN2GZV",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "going to be",
+            "going be to",
+            "be going to",
+            "to going be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «going to be». Động từ đứng sau going to luôn ở dạng gốc, chưa thêm gì. Với he, she, it, chữ is đã cho biết chủ ngữ là số ít rồi nên động từ không thêm -s nữa: She is going to work, không phải going to works. Động từ cũng không thêm -ing, vì -ing chỉ có ở going.",
+            "«be» đứng sau «to» theo trật tự «going to be».",
+            "«be» ở cuối cụm «going to be», sau «to».",
+            "Đặt «going» trước «to» trong cụm «going to be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN7S7M8R85GFDTK67RR0-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSN7ZD9J495JJWK8HQ5JR",
+          "tokens": [
+            "The",
+            "shop",
+            "is",
+            "to",
+            "going",
+            "be",
+            "closed",
+            "on",
+            "Monday."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "going be to",
+            "be going to",
+            "going to be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to be». Động từ đứng sau going to luôn ở dạng gốc, chưa thêm gì. Với he, she, it, chữ is đã cho biết chủ ngữ là số ít rồi nên động từ không thêm -s nữa: She is going to work, không phải going to works. Động từ cũng không thêm -ing, vì -ing chỉ có ở going."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be going to + V (nguyên thể: không -s, không -ing)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN7TMV1V6B2SEC0ZRMEG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ đứng sau going to luôn ở dạng gốc, chưa thêm gì. Với he, she, it, chữ is đã cho biết chủ ngữ là số ít rồi nên động từ không thêm -s nữa: She is going to work, không phải going to works. Động từ cũng không thêm -ing, vì -ing chỉ có ở going.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be going to + V (nguyên thể: không -s, không -ing)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN7WZ4RNS7CXGXXSN2P6": [
+            {
+              "start": 15,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN871PQRNFXN1M2MV7CW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN871PQRNFXN1M2MV7CW-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN88PD1GW47HDM4RA1VR",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "going change to",
+            "to going change",
+            "change going to",
+            "going to change"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«change» đứng sau «to» theo trật tự «going to change».",
+            "Đặt «going» trước «to» trong cụm «going to change».",
+            "«change» ở cuối cụm «going to change», sau «to».",
+            "Trong câu này dùng «going to change». Be going to dùng để nói một việc bạn đã quyết định làm từ trước lúc nói. Việc đó chưa xảy ra nhưng bạn đã có kế hoạch trong đầu, không phải ý vừa nghĩ ra. Câu trông giống thì hiện tại tiếp diễn vì có be và going, nhưng nó nói về tương lai."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN871PQRNFXN1M2MV7CW-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN89MTE517DTGQ8PKPM3",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "to is going",
+            "is to going",
+            "going is to",
+            "is going to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «is going to».",
+            "Đặt «is» trước «going» trong cụm «is going to».",
+            "Trong câu này dùng «is going to». Be going to dùng để nói một việc bạn đã quyết định làm từ trước lúc nói. Việc đó chưa xảy ra nhưng bạn đã có kế hoạch trong đầu, không phải ý vừa nghĩ ra. Câu trông giống thì hiện tại tiếp diễn vì có be và going, nhưng nó nói về tương lai."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN871PQRNFXN1M2MV7CW-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN89MTE517DTGQ8PKPM4",
+          "tokens": [
+            "My",
+            "parents",
+            "going",
+            "are",
+            "to",
+            "travel",
+            "to",
+            "Hue",
+            "in",
+            "June."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "are going to",
+            "are to going",
+            "to are going"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «are» trước «going» trong cụm «are going to». Be going to dùng để nói một việc bạn đã quyết định làm từ trước lúc nói. Việc đó chưa xảy ra nhưng bạn đã có kế hoạch trong đầu, không phải ý vừa nghĩ ra. Câu trông giống thì hiện tại tiếp diễn vì có be và going, nhưng nó nói về tương lai."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be going to + V (việc đã định sẵn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN88PD1GW47HDM4RA1VR",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Be going to dùng để nói một việc bạn đã quyết định làm từ trước lúc nói. Việc đó chưa xảy ra nhưng bạn đã có kế hoạch trong đầu, không phải ý vừa nghĩ ra. Câu trông giống thì hiện tại tiếp diễn vì có be và going, nhưng nó nói về tương lai.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be going to + V (việc đã định sẵn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN88PD1GW47HDM4RA1VR": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN89MTE517DTGQ8PKPM3": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN89MTE517DTGQ8PKPM4": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN8TK4YK7ERJ78H6GD9E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN8TK4YK7ERJ78H6GD9E-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN8TK4YK7ERJ78H6GD9F",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "to going fly",
+            "fly going to",
+            "going fly to",
+            "going to fly"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «going» trước «to» trong cụm «going to fly».",
+            "«fly» ở cuối cụm «going to fly», sau «to».",
+            "«fly» đứng sau «to» theo trật tự «going to fly».",
+            "Trong câu này dùng «going to fly». Điều làm nên một dự định là người nói đã quyết từ trước lúc nói. Đôi khi người nói đã chuẩn bị (mua vé, đặt phòng), nhưng không bắt buộc. Các từ như tomorrow, next week, on Sunday chỉ cho biết việc xảy ra lúc nào, không cho biết việc đó đã được quyết hay chưa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN8TK4YK7ERJ78H6GD9E-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN8V7GDTGJ8JCJ081BCW",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "is going to",
+            "going is to",
+            "is to going",
+            "to is going"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is going to». Điều làm nên một dự định là người nói đã quyết từ trước lúc nói. Đôi khi người nói đã chuẩn bị (mua vé, đặt phòng), nhưng không bắt buộc. Các từ như tomorrow, next week, on Sunday chỉ cho biết việc xảy ra lúc nào, không cho biết việc đó đã được quyết hay chưa.",
+            "Đặt «is» trước «going» trong cụm «is going to».",
+            "«to» đứng sau «going» theo trật tự «is going to».",
+            "«to» ở cuối cụm «is going to», sau «going»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN8TK4YK7ERJ78H6GD9E-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN8WGAEBPYS29FYAP4G4",
+          "tokens": [
+            "I'm",
+            "to",
+            "going",
+            "stay",
+            "in",
+            "Hoi",
+            "An",
+            "next",
+            "week.",
+            "I",
+            "have",
+            "a",
+            "room",
+            "at",
+            "a",
+            "small",
+            "hotel."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "going to stay",
+            "going stay to",
+            "stay going to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to stay». Điều làm nên một dự định là người nói đã quyết từ trước lúc nói. Đôi khi người nói đã chuẩn bị (mua vé, đặt phòng), nhưng không bắt buộc. Các từ như tomorrow, next week, on Sunday chỉ cho biết việc xảy ra lúc nào, không cho biết việc đó đã được quyết hay chưa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be going to + V (+ tomorrow / next week / on Sunday)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN8TK4YK7ERJ78H6GD9F",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Điều làm nên một dự định là người nói đã quyết từ trước lúc nói. Đôi khi người nói đã chuẩn bị (mua vé, đặt phòng), nhưng không bắt buộc. Các từ như tomorrow, next week, on Sunday chỉ cho biết việc xảy ra lúc nào, không cho biết việc đó đã được quyết hay chưa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be going to + V (+ tomorrow / next week / on Sunday)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN8TK4YK7ERJ78H6GD9F": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN8V7GDTGJ8JCJ081BCW": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN8WGAEBPYS29FYAP4G4": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN9BC2TZMTTS84E1RQW1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN9BC2TZMTTS84E1RQW1-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN9DVJW7H29D468D7EAH",
+          "blankStart": 35,
+          "blankEnd": 46,
+          "options": [
+            "going to be",
+            "to going be",
+            "going be to",
+            "be going to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «going to be». Ngoài dự định, be going to còn dùng để dự đoán một việc sắp xảy ra khi bạn có dấu hiệu ngay lúc nói: điều bạn đang thấy, đang nghe hay đang cảm thấy. Trời đầy mây đen thì nói It's going to rain. Vì dấu hiệu đã có sẵn nên người nói gần như chắc chắn về điều mình đoán.",
+            "Đặt «going» trước «to» trong cụm «going to be».",
+            "«be» đứng sau «to» theo trật tự «going to be».",
+            "«be» ở cuối cụm «going to be», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN9BC2TZMTTS84E1RQW1-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSN9GCFEVJWP8KXFSGE0T",
+          "blankStart": 37,
+          "blankEnd": 48,
+          "options": [
+            "going be to",
+            "be going to",
+            "going to be",
+            "to going be"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» đứng sau «to» theo trật tự «going to be».",
+            "«be» ở cuối cụm «going to be», sau «to».",
+            "Trong câu này dùng «going to be». Ngoài dự định, be going to còn dùng để dự đoán một việc sắp xảy ra khi bạn có dấu hiệu ngay lúc nói: điều bạn đang thấy, đang nghe hay đang cảm thấy. Trời đầy mây đen thì nói It's going to rain. Vì dấu hiệu đã có sẵn nên người nói gần như chắc chắn về điều mình đoán.",
+            "Đặt «going» trước «to» trong cụm «going to be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN9BC2TZMTTS84E1RQW1-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSN9JEZB61A5RSN21CQ6T",
+          "tokens": [
+            "It's",
+            "very",
+            "windy",
+            "and",
+            "the",
+            "sea",
+            "is",
+            "rough.",
+            "The",
+            "ferry",
+            "is",
+            "to",
+            "going",
+            "be",
+            "late."
+          ],
+          "errorTokenStart": 11,
+          "errorTokenEnd": 14,
+          "correctionOptions": [
+            "going be to",
+            "going to be",
+            "be going to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to be». Ngoài dự định, be going to còn dùng để dự đoán một việc sắp xảy ra khi bạn có dấu hiệu ngay lúc nói: điều bạn đang thấy, đang nghe hay đang cảm thấy. Trời đầy mây đen thì nói It's going to rain. Vì dấu hiệu đã có sẵn nên người nói gần như chắc chắn về điều mình đoán."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be going to + V (dự đoán có dấu hiệu)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN9BC2TZMTTS84E1RQW2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ngoài dự định, be going to còn dùng để dự đoán một việc sắp xảy ra khi bạn có dấu hiệu ngay lúc nói: điều bạn đang thấy, đang nghe hay đang cảm thấy. Trời đầy mây đen thì nói It's going to rain. Vì dấu hiệu đã có sẵn nên người nói gần như chắc chắn về điều mình đoán.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be going to + V (dự đoán có dấu hiệu)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN9DVJW7H29D468D7EAH": [
+            {
+              "start": 35,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN9WJ9B6TXJGR05ZBKNV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN9WJ9B6TXJGR05ZBKNV-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN9X0Z6ZXXHK2PW6Y4MK",
+          "blankStart": 12,
+          "blankEnd": 27,
+          "options": [
+            "You're going to",
+            "to You're going",
+            "You're to going",
+            "going You're to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «You're going to». Khi thấy một việc chỉ vài giây nữa là xảy ra, người ta cũng dùng be going to, thường để cảnh báo cho người nghe kịp tránh. Câu hay đi sau một lời nhắc ngắn như Be careful!, Watch out! hoặc Look out!. Đây vẫn là dự đoán từ dấu hiệu trước mắt, chỉ khác là việc đó đến rất gần.",
+            "«to» ở cuối cụm «You're going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «You're going to».",
+            "Đặt «You're» trước «going» trong cụm «You're going to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN9WJ9B6TXJGR05ZBKNV-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN9X0Z6ZXXHK2PW6Y4MM",
+          "blankStart": 20,
+          "blankEnd": 31,
+          "options": [
+            "is to going",
+            "is going to",
+            "to is going",
+            "going is to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «going» theo trật tự «is going to».",
+            "Trong câu này dùng «is going to». Khi thấy một việc chỉ vài giây nữa là xảy ra, người ta cũng dùng be going to, thường để cảnh báo cho người nghe kịp tránh. Câu hay đi sau một lời nhắc ngắn như Be careful!, Watch out! hoặc Look out!. Đây vẫn là dự đoán từ dấu hiệu trước mắt, chỉ khác là việc đó đến rất gần.",
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "Đặt «is» trước «going» trong cụm «is going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN9WJ9B6TXJGR05ZBKNV-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN9YA1R237A3Z81NJP0Q",
+          "tokens": [
+            "Look",
+            "out!",
+            "The",
+            "car",
+            "going",
+            "is",
+            "to",
+            "hit",
+            "the",
+            "gate."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "to is going",
+            "is going to",
+            "is to going"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «going» trong cụm «is going to». Khi thấy một việc chỉ vài giây nữa là xảy ra, người ta cũng dùng be going to, thường để cảnh báo cho người nghe kịp tránh. Câu hay đi sau một lời nhắc ngắn như Be careful!, Watch out! hoặc Look out!. Đây vẫn là dự đoán từ dấu hiệu trước mắt, chỉ khác là việc đó đến rất gần."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Be careful! / Watch out! + S + be going to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN9X0Z6ZXXHK2PW6Y4MK",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi thấy một việc chỉ vài giây nữa là xảy ra, người ta cũng dùng be going to, thường để cảnh báo cho người nghe kịp tránh. Câu hay đi sau một lời nhắc ngắn như Be careful!, Watch out! hoặc Look out!. Đây vẫn là dự đoán từ dấu hiệu trước mắt, chỉ khác là việc đó đến rất gần.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Be careful! / Watch out! + S + be going to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN9X0Z6ZXXHK2PW6Y4MK": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN9X0Z6ZXXHK2PW6Y4MM": [
+            {
+              "start": 20,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN9YA1R237A3Z81NJP0Q": [
+            {
+              "start": 18,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNACA6S15RHFVSC90X94",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNACA6S15RHFVSC90X94-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSNACA6S15RHFVSC90X95",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "to not going",
+            "not to going",
+            "not going to",
+            "going not to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «not going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «not going to».",
+            "Trong câu này dùng «not going to». Muốn nói ai đó không định làm một việc, thêm not ngay sau am, is hoặc are; going to và động từ dạng gốc giữ nguyên. Thường viết gọn: I'm not, he isn't, they aren't. Với is và are còn cách thứ hai là he's not, they're not, cũng đúng và hay dùng.",
+            "Đặt «not» trước «going» trong cụm «not going to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNACA6S15RHFVSC90X94-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSNAF2C5481N90G88YYGJ",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "going not to",
+            "not to going",
+            "not going to",
+            "to not going"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «not» trước «going» trong cụm «not going to».",
+            "«to» đứng sau «going» theo trật tự «not going to».",
+            "Trong câu này dùng «not going to». Muốn nói ai đó không định làm một việc, thêm not ngay sau am, is hoặc are; going to và động từ dạng gốc giữ nguyên. Thường viết gọn: I'm not, he isn't, they aren't. Với is và are còn cách thứ hai là he's not, they're not, cũng đúng và hay dùng.",
+            "«to» ở cuối cụm «not going to», sau «going»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNACA6S15RHFVSC90X94-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSNAGN3R1B9AWE7WFC9EQ",
+          "tokens": [
+            "He's",
+            "going",
+            "not",
+            "to",
+            "take",
+            "the",
+            "train",
+            "to",
+            "Hai",
+            "Phong."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to not going",
+            "not going to",
+            "not to going"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «not» trước «going» trong cụm «not going to». Muốn nói ai đó không định làm một việc, thêm not ngay sau am, is hoặc are; going to và động từ dạng gốc giữ nguyên. Thường viết gọn: I'm not, he isn't, they aren't. Với is và are còn cách thứ hai là he's not, they're not, cũng đúng và hay dùng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + 'm not / isn't / aren't + going to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNACA6S15RHFVSC90X95",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói ai đó không định làm một việc, thêm not ngay sau am, is hoặc are; going to và động từ dạng gốc giữ nguyên. Thường viết gọn: I'm not, he isn't, they aren't. Với is và are còn cách thứ hai là he's not, they're not, cũng đúng và hay dùng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + 'm not / isn't / aren't + going to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNACA6S15RHFVSC90X95": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNAF2C5481N90G88YYGJ": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNAGN3R1B9AWE7WFC9EQ": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNAW1E3X24V30JXH94CZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNAW1E3X24V30JXH94CZ-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSNAW1E3X24V30JXH94D0",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you to going",
+            "going you to",
+            "to you going",
+            "you going to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «going» theo trật tự «you going to».",
+            "Đặt «you» trước «going» trong cụm «you going to».",
+            "«to» ở cuối cụm «you going to», sau «going».",
+            "Trong câu này dùng «you going to». Để hỏi ai đó có định làm một việc không, đưa am, is hoặc are lên trước chủ ngữ; sau chủ ngữ vẫn là going to và động từ dạng gốc. You are going to cook → Are you going to cook? Đây là câu hỏi trả lời bằng Yes hoặc No."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNAW1E3X24V30JXH94CZ-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSNAY1T83DKAD669DV1TZ",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "to Park going",
+            "Park to going",
+            "Park going to",
+            "going Park to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «Park going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «Park going to».",
+            "Trong câu này dùng «Park going to». Để hỏi ai đó có định làm một việc không, đưa am, is hoặc are lên trước chủ ngữ; sau chủ ngữ vẫn là going to và động từ dạng gốc. You are going to cook → Are you going to cook? Đây là câu hỏi trả lời bằng Yes hoặc No.",
+            "Đặt «Park» trước «going» trong cụm «Park going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNAW1E3X24V30JXH94CZ-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSNAY1T83DKAD669DV1V0",
+          "tokens": [
+            "Are",
+            "your",
+            "going",
+            "friends",
+            "to",
+            "come",
+            "to",
+            "the",
+            "wedding?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "friends going to",
+            "friends to going",
+            "to friends going"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «friends» trước «going» trong cụm «friends going to». Để hỏi ai đó có định làm một việc không, đưa am, is hoặc are lên trước chủ ngữ; sau chủ ngữ vẫn là going to và động từ dạng gốc. You are going to cook → Are you going to cook? Đây là câu hỏi trả lời bằng Yes hoặc No."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Am / Is / Are + S + going to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNAW1E3X24V30JXH94D0",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi ai đó có định làm một việc không, đưa am, is hoặc are lên trước chủ ngữ; sau chủ ngữ vẫn là going to và động từ dạng gốc. You are going to cook → Are you going to cook? Đây là câu hỏi trả lời bằng Yes hoặc No.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Am / Is / Are + S + going to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNAW1E3X24V30JXH94D0": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNAY1T83DKAD669DV1TZ": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNAY1T83DKAD669DV1V0": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNBB5R47A5KWFDG1113F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNBB5R47A5KWFDG1113F-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSNBCX5T5B758T7BYAEQN",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you to going",
+            "to you going",
+            "you going to",
+            "going you to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «going» theo trật tự «you going to».",
+            "«to» ở cuối cụm «you going to», sau «going».",
+            "Trong câu này dùng «you going to». Khi trả lời câu hỏi Are you going to…?, không cần nhắc lại cả câu. Chỉ nói Yes hoặc No, rồi đại từ và be (thêm not nếu là No): Yes, I am. / No, she isn't. / No, they aren't. Không nhắc lại going to.",
+            "Đặt «you» trước «going» trong cụm «you going to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNBB5R47A5KWFDG1113F-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSNBCX5T5B758T7BYAEQP",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "to Tuan going",
+            "Tuan to going",
+            "going Tuan to",
+            "Tuan going to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «Tuan going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «Tuan going to».",
+            "Đặt «Tuan» trước «going» trong cụm «Tuan going to».",
+            "Trong câu này dùng «Tuan going to». Khi trả lời câu hỏi Are you going to…?, không cần nhắc lại cả câu. Chỉ nói Yes hoặc No, rồi đại từ và be (thêm not nếu là No): Yes, I am. / No, she isn't. / No, they aren't. Không nhắc lại going to."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNBB5R47A5KWFDG1113F-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSNBDRH2HEB5ZFWN20A3H",
+          "tokens": [
+            "Are",
+            "guests",
+            "the",
+            "going",
+            "to",
+            "arrive",
+            "early?",
+            "-",
+            "Yes,",
+            "they",
+            "are."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the guests going",
+            "going the guests",
+            "the going guests"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «guests» trong cụm «the guests going». Khi trả lời câu hỏi Are you going to…?, không cần nhắc lại cả câu. Chỉ nói Yes hoặc No, rồi đại từ và be (thêm not nếu là No): Yes, I am. / No, she isn't. / No, they aren't. Không nhắc lại going to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, S + am / is / are · No, S + 'm not / isn't / aren't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNBCX5T5B758T7BYAEQN",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi trả lời câu hỏi Are you going to…?, không cần nhắc lại cả câu. Chỉ nói Yes hoặc No, rồi đại từ và be (thêm not nếu là No): Yes, I am. / No, she isn't. / No, they aren't. Không nhắc lại going to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, S + am / is / are · No, S + 'm not / isn't / aren't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNBCX5T5B758T7BYAEQN": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNBCX5T5B758T7BYAEQP": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNBDRH2HEB5ZFWN20A3H": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNBX2D5J54EEK6CPKRGH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNBX2D5J54EEK6CPKRGH-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M94NSNBX2D5J54EEK6CPKRGJ",
+          "blankStart": 9,
+          "blankEnd": 21,
+          "options": [
+            "to you going",
+            "you going to",
+            "you to going",
+            "going you to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «you going to», sau «going».",
+            "Trong câu này dùng «you going to». Muốn hỏi ai đó định làm gì, đặt What lên đầu rồi xếp phần còn lại giống câu hỏi Yes / No: be, chủ ngữ, going to, động từ dạng gốc. Trong What are you going to do?, do nghĩa là làm. Câu trả lời là thông tin cụ thể, thường là một câu với I'm going to…",
+            "«to» đứng sau «going» theo trật tự «you going to».",
+            "Đặt «you» trước «going» trong cụm «you going to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNBX2D5J54EEK6CPKRGH-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M94NSNBYN4TAZDPAC6NR35Y3",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "going Hana to",
+            "to Hana going",
+            "Hana to going",
+            "Hana going to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «Hana» trước «going» trong cụm «Hana going to».",
+            "«to» ở cuối cụm «Hana going to», sau «going».",
+            "«to» đứng sau «going» theo trật tự «Hana going to».",
+            "Trong câu này dùng «Hana going to». Muốn hỏi ai đó định làm gì, đặt What lên đầu rồi xếp phần còn lại giống câu hỏi Yes / No: be, chủ ngữ, going to, động từ dạng gốc. Trong What are you going to do?, do nghĩa là làm. Câu trả lời là thông tin cụ thể, thường là một câu với I'm going to…"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNBX2D5J54EEK6CPKRGH-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M94NSNBYN4TAZDPAC6NR35Y4",
+          "tokens": [
+            "Where",
+            "are",
+            "going",
+            "they",
+            "to",
+            "have",
+            "the",
+            "party?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "they to going",
+            "they going to",
+            "to they going"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «they» trước «going» trong cụm «they going to». Muốn hỏi ai đó định làm gì, đặt What lên đầu rồi xếp phần còn lại giống câu hỏi Yes / No: be, chủ ngữ, going to, động từ dạng gốc. Trong What are you going to do?, do nghĩa là làm. Câu trả lời là thông tin cụ thể, thường là một câu với I'm going to…"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What / Where / When / How / Who + am / is / are + S + going to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNBX2D5J54EEK6CPKRGJ",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn hỏi ai đó định làm gì, đặt What lên đầu rồi xếp phần còn lại giống câu hỏi Yes / No: be, chủ ngữ, going to, động từ dạng gốc. Trong What are you going to do?, do nghĩa là làm. Câu trả lời là thông tin cụ thể, thường là một câu với I'm going to…",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What / Where / When / How / Who + am / is / are + S + going to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNBX2D5J54EEK6CPKRGJ": [
+            {
+              "start": 9,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNBYN4TAZDPAC6NR35Y3": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNBYN4TAZDPAC6NR35Y4": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSN7406EDZ9X9XQ3Y2HKC",
+        "sourceKey": "mixed-01M94NSN7406EDZ9X9XQ3Y2HKC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN7406EDZ9X9XQ3Y2HKC",
+        "sourceKey": "mixed-01M94NSN7406EDZ9X9XQ3Y2HKC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN7S7M8R85GFDTK67RR0",
+        "sourceKey": "mixed-01M94NSN7S7M8R85GFDTK67RR0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN7S7M8R85GFDTK67RR0",
+        "sourceKey": "mixed-01M94NSN7S7M8R85GFDTK67RR0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN871PQRNFXN1M2MV7CW",
+        "sourceKey": "mixed-01M94NSN871PQRNFXN1M2MV7CW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN871PQRNFXN1M2MV7CW",
+        "sourceKey": "mixed-01M94NSN871PQRNFXN1M2MV7CW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN8TK4YK7ERJ78H6GD9E",
+        "sourceKey": "mixed-01M94NSN8TK4YK7ERJ78H6GD9E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN8TK4YK7ERJ78H6GD9E",
+        "sourceKey": "mixed-01M94NSN8TK4YK7ERJ78H6GD9E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN9BC2TZMTTS84E1RQW1",
+        "sourceKey": "mixed-01M94NSN9BC2TZMTTS84E1RQW1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN9BC2TZMTTS84E1RQW1",
+        "sourceKey": "mixed-01M94NSN9BC2TZMTTS84E1RQW1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN9WJ9B6TXJGR05ZBKNV",
+        "sourceKey": "mixed-01M94NSN9WJ9B6TXJGR05ZBKNV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN9WJ9B6TXJGR05ZBKNV",
+        "sourceKey": "mixed-01M94NSN9WJ9B6TXJGR05ZBKNV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNACA6S15RHFVSC90X94",
+        "sourceKey": "mixed-01M94NSNACA6S15RHFVSC90X94-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNACA6S15RHFVSC90X94",
+        "sourceKey": "mixed-01M94NSNACA6S15RHFVSC90X94-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNAW1E3X24V30JXH94CZ",
+        "sourceKey": "mixed-01M94NSNAW1E3X24V30JXH94CZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNAW1E3X24V30JXH94CZ",
+        "sourceKey": "mixed-01M94NSNAW1E3X24V30JXH94CZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNBB5R47A5KWFDG1113F",
+        "sourceKey": "mixed-01M94NSNBB5R47A5KWFDG1113F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNBB5R47A5KWFDG1113F",
+        "sourceKey": "mixed-01M94NSNBB5R47A5KWFDG1113F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNBX2D5J54EEK6CPKRGH",
+        "sourceKey": "mixed-01M94NSNBX2D5J54EEK6CPKRGH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNBX2D5J54EEK6CPKRGH",
+        "sourceKey": "mixed-01M94NSNBX2D5J54EEK6CPKRGH-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

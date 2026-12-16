@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-deduction-certainty",
+  "lessonId": "01M9QYAM0RNDNGM1F6HAE38TEY",
+  "sourceSha256": "4b827b193d16f1951f6dad221748e22283cfebac30128e4b00c57457d3bc0c97",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAM0SJBWZKJX5EGCM5JNF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM0SJBWZKJX5EGCM5JNF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM0SJBWZKJX5EGCM5JNG",
+          "blankStart": 5,
+          "blankEnd": 14,
+          "options": [
+            "be has to",
+            "has to be",
+            "has be to",
+            "to has be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» ở cuối cụm «has to be», sau «to».",
+            "Trong câu này dùng «has to be». Khi đã nghĩ qua mọi khả năng và thấy chỉ còn một đáp án, bạn dùng has to be hoặc has got to be. Nghĩa gần như must be nhưng mạnh hơn, kiểu không thể là gì khác: There has to be a mistake in this invoice. Chủ ngữ ngôi thứ ba số ít đi với has, các chủ ngữ còn lại đi với have.",
+            "«be» đứng sau «to» theo trật tự «has to be».",
+            "Đặt «has» trước «to» trong cụm «has to be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM0SJBWZKJX5EGCM5JNF-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM0T253DQBWQ2Q613G26",
+          "blankStart": 6,
+          "blankEnd": 15,
+          "options": [
+            "to has be",
+            "be has to",
+            "has be to",
+            "has to be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «has» trước «to» trong cụm «has to be».",
+            "«be» ở cuối cụm «has to be», sau «to».",
+            "«be» đứng sau «to» theo trật tự «has to be».",
+            "Trong câu này dùng «has to be». Khi đã nghĩ qua mọi khả năng và thấy chỉ còn một đáp án, bạn dùng has to be hoặc has got to be. Nghĩa gần như must be nhưng mạnh hơn, kiểu không thể là gì khác: There has to be a mistake in this invoice. Chủ ngữ ngôi thứ ba số ít đi với has, các chủ ngữ còn lại đi với have."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM0SJBWZKJX5EGCM5JNF-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM0V4C78YSM5SVR3SMZ5",
+          "tokens": [
+            "You've",
+            "to",
+            "got",
+            "be",
+            "exhausted",
+            "after",
+            "a",
+            "fourteen-hour",
+            "flight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "be got to",
+            "got to be",
+            "got be to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «got» trước «to» trong cụm «got to be». Khi đã nghĩ qua mọi khả năng và thấy chỉ còn một đáp án, bạn dùng has to be hoặc has got to be. Nghĩa gần như must be nhưng mạnh hơn, kiểu không thể là gì khác: There has to be a mistake in this invoice. Chủ ngữ ngôi thứ ba số ít đi với has, các chủ ngữ còn lại đi với have."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + has/have (got) to be + … ('s got to · 've got to) ↔ S + can't be + …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM0SJBWZKJX5EGCM5JNG",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đã nghĩ qua mọi khả năng và thấy chỉ còn một đáp án, bạn dùng has to be hoặc has got to be. Nghĩa gần như must be nhưng mạnh hơn, kiểu không thể là gì khác: There has to be a mistake in this invoice. Chủ ngữ ngôi thứ ba số ít đi với has, các chủ ngữ còn lại đi với have.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + has/have (got) to be + … ('s got to · 've got to) ↔ S + can't be + …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM0SJBWZKJX5EGCM5JNG": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM0T253DQBWQ2Q613G26": [
+            {
+              "start": 6,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM0V4C78YSM5SVR3SMZ5": [
+            {
+              "start": 7,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM1CY29F7HQ5ZZZSQ2R7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM1CY29F7HQ5ZZZSQ2R7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM1G9F7NB4T9Z9QMMNRZ",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "have must surely",
+            "surely must have",
+            "must have surely",
+            "must surely have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» ở cuối cụm «must surely have», sau «surely».",
+            "Đặt «must» trước «surely» trong cụm «must surely have».",
+            "«have» đứng sau «surely» theo trật tự «must surely have».",
+            "Trong câu này dùng «must surely have». Can't be nói bạn chắc một điều sai, must be nói bạn chắc nó đúng. Muốn nhấn mạnh hơn, đặt possibly ngay sau can't (không thể nào) hoặc surely sau must (chắc hẳn): You can't possibly be serious. Sau possibly và surely vẫn là dạng gốc như be, have."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM1CY29F7HQ5ZZZSQ2R7-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAM1NCVR2CT8Z3NPYXP39",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "surely must be",
+            "be must surely",
+            "must be surely",
+            "must surely be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «must» trước «surely» trong cụm «must surely be».",
+            "«be» ở cuối cụm «must surely be», sau «surely».",
+            "«be» đứng sau «surely» theo trật tự «must surely be».",
+            "Trong câu này dùng «must surely be». Can't be nói bạn chắc một điều sai, must be nói bạn chắc nó đúng. Muốn nhấn mạnh hơn, đặt possibly ngay sau can't (không thể nào) hoặc surely sau must (chắc hẳn): You can't possibly be serious. Sau possibly và surely vẫn là dạng gốc như be, have."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM1CY29F7HQ5ZZZSQ2R7-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAM1PEYX6F9SKE7DF32Q1",
+          "tokens": [
+            "They",
+            "surely",
+            "must",
+            "be",
+            "tired",
+            "of",
+            "waiting",
+            "by",
+            "now."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "must surely be",
+            "be must surely",
+            "must be surely"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «must» trước «surely» trong cụm «must surely be». Can't be nói bạn chắc một điều sai, must be nói bạn chắc nó đúng. Muốn nhấn mạnh hơn, đặt possibly ngay sau can't (không thể nào) hoặc surely sau must (chắc hẳn): You can't possibly be serious. Sau possibly và surely vẫn là dạng gốc như be, have."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can't possibly + V (be · have V3) · S + must surely + V (be · have V3)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM1DGD8EANYCN90WM8XZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Can't be nói bạn chắc một điều sai, must be nói bạn chắc nó đúng. Muốn nhấn mạnh hơn, đặt possibly ngay sau can't (không thể nào) hoặc surely sau must (chắc hẳn): You can't possibly be serious. Sau possibly và surely vẫn là dạng gốc như be, have.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can't possibly + V (be · have V3) · S + must surely + V (be · have V3)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM1G9F7NB4T9Z9QMMNRZ": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM2007EFPJRF3V68PYVW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM2007EFPJRF3V68PYVW-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAM21D4FBMSCT8P6W2SRX",
+          "blankStart": 37,
+          "blankEnd": 48,
+          "options": [
+            "to is bound",
+            "is bound to",
+            "bound is to",
+            "is to bound"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is bound to», sau «bound».",
+            "Trong câu này dùng «is bound to». Khi dựa vào những gì mình biết và tin chắc một việc sẽ xảy ra, bạn dùng be bound to cộng động từ nguyên thể. Nghĩa là chắc chắn sẽ, thế nào cũng: Don't worry, you're bound to pass. Bound ở đây là tính từ nên luôn cần am, is, are đứng trước.",
+            "Đặt «is» trước «bound» trong cụm «is bound to».",
+            "«to» đứng sau «bound» theo trật tự «is bound to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM2007EFPJRF3V68PYVW-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAM22BC9S15R3ZXFNX8Y4",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "are to bound",
+            "bound are to",
+            "to are bound",
+            "are bound to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «bound» theo trật tự «are bound to».",
+            "Đặt «are» trước «bound» trong cụm «are bound to».",
+            "«to» ở cuối cụm «are bound to», sau «bound».",
+            "Trong câu này dùng «are bound to». Khi dựa vào những gì mình biết và tin chắc một việc sẽ xảy ra, bạn dùng be bound to cộng động từ nguyên thể. Nghĩa là chắc chắn sẽ, thế nào cũng: Don't worry, you're bound to pass. Bound ở đây là tính từ nên luôn cần am, is, are đứng trước."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM2007EFPJRF3V68PYVW-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAM23H1CNFSA5TRYDZH0J",
+          "tokens": [
+            "Kevin",
+            "bound",
+            "is",
+            "to",
+            "be",
+            "late;",
+            "he",
+            "always",
+            "is."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to is bound",
+            "is bound to",
+            "is to bound"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «bound» trong cụm «is bound to». Khi dựa vào những gì mình biết và tin chắc một việc sẽ xảy ra, bạn dùng be bound to cộng động từ nguyên thể. Nghĩa là chắc chắn sẽ, thế nào cũng: Don't worry, you're bound to pass. Bound ở đây là tính từ nên luôn cần am, is, are đứng trước."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am/is/are + bound to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM2007EFPJRF3V68PYVX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi dựa vào những gì mình biết và tin chắc một việc sẽ xảy ra, bạn dùng be bound to cộng động từ nguyên thể. Nghĩa là chắc chắn sẽ, thế nào cũng: Don't worry, you're bound to pass. Bound ở đây là tính từ nên luôn cần am, is, are đứng trước.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am/is/are + bound to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM21D4FBMSCT8P6W2SRX": [
+            {
+              "start": 37,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM22BC9S15R3ZXFNX8Y4": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM23H1CNFSA5TRYDZH0J": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM2KDRRVTB7F71CDCWZ3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM2KDRRVTB7F71CDCWZ3-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAM2M49P74T1WQSJZC39J",
+          "blankStart": 43,
+          "blankEnd": 56,
+          "options": [
+            "to were bound",
+            "were to bound",
+            "bound were to",
+            "were bound to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «were bound to», sau «bound».",
+            "«to» đứng sau «bound» theo trật tự «were bound to».",
+            "Đặt «were» trước «bound» trong cụm «were bound to».",
+            "Trong câu này dùng «were bound to». Khi nhìn lại một việc đã xảy ra và thấy nó không tránh được, bạn đổi be sang was hoặc were. Nghĩa là đằng nào cũng, tất yếu sẽ: With nobody checking, mistakes were bound to happen. Sau to vẫn là động từ nguyên thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM2KDRRVTB7F71CDCWZ3-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAM2NBVH77RBABM317ZTG",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "was bound to",
+            "was to bound",
+            "to was bound",
+            "bound was to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was bound to». Khi nhìn lại một việc đã xảy ra và thấy nó không tránh được, bạn đổi be sang was hoặc were. Nghĩa là đằng nào cũng, tất yếu sẽ: With nobody checking, mistakes were bound to happen. Sau to vẫn là động từ nguyên thể.",
+            "«to» đứng sau «bound» theo trật tự «was bound to».",
+            "«to» ở cuối cụm «was bound to», sau «bound».",
+            "Đặt «was» trước «bound» trong cụm «was bound to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM2KDRRVTB7F71CDCWZ3-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAM2P02VE21EH8JR3J1P2",
+          "tokens": [
+            "The",
+            "meeting",
+            "bound",
+            "was",
+            "to",
+            "run",
+            "late",
+            "with",
+            "twelve",
+            "items",
+            "on",
+            "the",
+            "agenda."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "was bound to",
+            "to was bound",
+            "was to bound"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «bound» trong cụm «was bound to». Khi nhìn lại một việc đã xảy ra và thấy nó không tránh được, bạn đổi be sang was hoặc were. Nghĩa là đằng nào cũng, tất yếu sẽ: With nobody checking, mistakes were bound to happen. Sau to vẫn là động từ nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were + bound to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM2M49P74T1WQSJZC39J",
+        "anchorSpans": [
+          {
+            "start": 43,
+            "end": 56,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nhìn lại một việc đã xảy ra và thấy nó không tránh được, bạn đổi be sang was hoặc were. Nghĩa là đằng nào cũng, tất yếu sẽ: With nobody checking, mistakes were bound to happen. Sau to vẫn là động từ nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were + bound to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM2M49P74T1WQSJZC39J": [
+            {
+              "start": 43,
+              "end": 56,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM2NBVH77RBABM317ZTG": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM2P02VE21EH8JR3J1P2": [
+            {
+              "start": 12,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM35BF9AZJA6PYFCMBWS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM35BF9AZJA6PYFCMBWS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM3744FPVGQK8A42PXYV",
+          "blankStart": 33,
+          "blankEnd": 45,
+          "options": [
+            "to she ought",
+            "she ought to",
+            "ought she to",
+            "she to ought"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «she ought to», sau «ought».",
+            "Trong câu này dùng «she ought to». Khi theo kế hoạch, giờ giấc hay lẽ thường thì một việc sẽ như vậy nhưng bạn chưa kiểm tra được, bạn dùng should hoặc ought to cộng động từ nguyên thể. Nghĩa là chắc là, nếu không có gì bất thường: The documents should arrive by Thursday. Phủ định thường dùng shouldn't.",
+            "Đặt «she» trước «ought» trong cụm «she ought to».",
+            "«to» đứng sau «ought» theo trật tự «she ought to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM35BF9AZJA6PYFCMBWS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM39P44M7HQT4B6DP8ZX",
+          "blankStart": 26,
+          "blankEnd": 40,
+          "options": [
+            "there to ought",
+            "there ought to",
+            "to there ought",
+            "ought there to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «ought» theo trật tự «there ought to».",
+            "Trong câu này dùng «there ought to». Khi theo kế hoạch, giờ giấc hay lẽ thường thì một việc sẽ như vậy nhưng bạn chưa kiểm tra được, bạn dùng should hoặc ought to cộng động từ nguyên thể. Nghĩa là chắc là, nếu không có gì bất thường: The documents should arrive by Thursday. Phủ định thường dùng shouldn't.",
+            "«to» ở cuối cụm «there ought to», sau «ought».",
+            "Đặt «there» trước «ought» trong cụm «there ought to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM35BF9AZJA6PYFCMBWS-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM3AMGBG3G13EMAP4YTS",
+          "tokens": [
+            "Ask",
+            "Minh;",
+            "ought",
+            "he",
+            "to",
+            "have",
+            "the",
+            "client's",
+            "number."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to he ought",
+            "he to ought",
+            "he ought to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «he» trước «ought» trong cụm «he ought to». Khi theo kế hoạch, giờ giấc hay lẽ thường thì một việc sẽ như vậy nhưng bạn chưa kiểm tra được, bạn dùng should hoặc ought to cộng động từ nguyên thể. Nghĩa là chắc là, nếu không có gì bất thường: The documents should arrive by Thursday. Phủ định thường dùng shouldn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + should + V · S + ought to + V ↔ S + shouldn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM36T3B3PY5TS6HK38XB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi theo kế hoạch, giờ giấc hay lẽ thường thì một việc sẽ như vậy nhưng bạn chưa kiểm tra được, bạn dùng should hoặc ought to cộng động từ nguyên thể. Nghĩa là chắc là, nếu không có gì bất thường: The documents should arrive by Thursday. Phủ định thường dùng shouldn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + should + V · S + ought to + V ↔ S + shouldn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM3744FPVGQK8A42PXYV": [
+            {
+              "start": 33,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM39P44M7HQT4B6DP8ZX": [
+            {
+              "start": 26,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM3AMGBG3G13EMAP4YTS": [
+            {
+              "start": 10,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAM0SJBWZKJX5EGCM5JNF",
+        "sourceKey": "mixed-01M9QYAM0SJBWZKJX5EGCM5JNF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM0SJBWZKJX5EGCM5JNF",
+        "sourceKey": "mixed-01M9QYAM0SJBWZKJX5EGCM5JNF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM1CY29F7HQ5ZZZSQ2R7",
+        "sourceKey": "mixed-01M9QYAM1CY29F7HQ5ZZZSQ2R7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM1CY29F7HQ5ZZZSQ2R7",
+        "sourceKey": "mixed-01M9QYAM1CY29F7HQ5ZZZSQ2R7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM2007EFPJRF3V68PYVW",
+        "sourceKey": "mixed-01M9QYAM2007EFPJRF3V68PYVW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM2007EFPJRF3V68PYVW",
+        "sourceKey": "mixed-01M9QYAM2007EFPJRF3V68PYVW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM2KDRRVTB7F71CDCWZ3",
+        "sourceKey": "mixed-01M9QYAM2KDRRVTB7F71CDCWZ3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM2KDRRVTB7F71CDCWZ3",
+        "sourceKey": "mixed-01M9QYAM2KDRRVTB7F71CDCWZ3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM35BF9AZJA6PYFCMBWS",
+        "sourceKey": "mixed-01M9QYAM35BF9AZJA6PYFCMBWS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM35BF9AZJA6PYFCMBWS",
+        "sourceKey": "mixed-01M9QYAM35BF9AZJA6PYFCMBWS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-adverbs-frequency",
+  "lessonId": "01M94NSKQPTEW6HW13FNCGZRVN",
+  "sourceSha256": "adf816e8d870d8a73ab6eb71689c158671d44d46d09a5278dfe15fd64fc5bdbf",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKQPTEW6HW13FNCGZRVP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKQPTEW6HW13FNCGZRVP-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKQS7JFXJYVFVXB3WJK3",
+          "blankStart": 3,
+          "blankEnd": 23,
+          "options": [
+            "boss sometimes works",
+            "sometimes boss works",
+            "works boss sometimes",
+            "boss works sometimes"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «boss sometimes works». Trạng từ tần suất cho biết một việc xảy ra thường xuyên đến đâu. Sáu từ hay gặp xếp từ nhiều đến ít: always (luôn luôn), usually (thường), often (hay), sometimes (thỉnh thoảng), rarely (hiếm khi), never (không bao giờ). Chọn từ theo mức độ lặp lại của việc đó.",
+            "Đặt «boss» trước «sometimes» trong cụm «boss sometimes works».",
+            "«works» ở cuối cụm «boss sometimes works», sau «sometimes».",
+            "«works» đứng sau «sometimes» theo trật tự «boss sometimes works»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKQPTEW6HW13FNCGZRVP-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKQXY2GVXG39EQ3XN9VF",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "call parents often",
+            "parents often call",
+            "parents call often",
+            "often parents call"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«call» ở cuối cụm «parents often call», sau «often».",
+            "Trong câu này dùng «parents often call». Trạng từ tần suất cho biết một việc xảy ra thường xuyên đến đâu. Sáu từ hay gặp xếp từ nhiều đến ít: always (luôn luôn), usually (thường), often (hay), sometimes (thỉnh thoảng), rarely (hiếm khi), never (không bao giờ). Chọn từ theo mức độ lặp lại của việc đó.",
+            "«call» đứng sau «often» theo trật tự «parents often call».",
+            "Đặt «parents» trước «often» trong cụm «parents often call»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKQPTEW6HW13FNCGZRVP-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKQXY2GVXG39EQ3XN9VG",
+          "tokens": [
+            "My",
+            "always",
+            "sister",
+            "helps",
+            "me",
+            "with",
+            "my",
+            "homework."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "sister always helps",
+            "helps sister always",
+            "sister helps always"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «sister» trước «always» trong cụm «sister always helps». Trạng từ tần suất cho biết một việc xảy ra thường xuyên đến đâu. Sáu từ hay gặp xếp từ nhiều đến ít: always (luôn luôn), usually (thường), often (hay), sometimes (thỉnh thoảng), rarely (hiếm khi), never (không bao giờ). Chọn từ theo mức độ lặp lại của việc đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "always > usually > often > sometimes > rarely > never",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKQREEB3YF15VPSW669H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trạng từ tần suất cho biết một việc xảy ra thường xuyên đến đâu. Sáu từ hay gặp xếp từ nhiều đến ít: always (luôn luôn), usually (thường), often (hay), sometimes (thỉnh thoảng), rarely (hiếm khi), never (không bao giờ). Chọn từ theo mức độ lặp lại của việc đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc always > usually > often > sometimes > rarely > never."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKQS7JFXJYVFVXB3WJK3": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKR575Q27GMRDAP20EBF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKR575Q27GMRDAP20EBF-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKR640ME2DWPA1H2SGVP",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "is office usually",
+            "office usually is",
+            "usually office is",
+            "office is usually"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «office» trước «is» trong cụm «office is usually».",
+            "«usually» đứng sau «is» theo trật tự «office is usually».",
+            "«usually» ở cuối cụm «office is usually», sau «is».",
+            "Trong câu này dùng «office is usually». Trạng từ tần suất đứng ở giữa câu, và vị trí phụ thuộc vào động từ. Nếu câu có am, is, are thì trạng từ đứng ngay sau be: He is always busy. Nếu câu có động từ thường thì trạng từ đứng ngay trước động từ: He always works late."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKR575Q27GMRDAP20EBF-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKR783Y1QYT0XZ02063N",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "Kim arrives always",
+            "always Kim arrives",
+            "arrives Kim always",
+            "Kim always arrives"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«arrives» đứng sau «always» theo trật tự «Kim always arrives».",
+            "Đặt «Kim» trước «always» trong cụm «Kim always arrives».",
+            "«arrives» ở cuối cụm «Kim always arrives», sau «always».",
+            "Trong câu này dùng «Kim always arrives». Trạng từ tần suất đứng ở giữa câu, và vị trí phụ thuộc vào động từ. Nếu câu có am, is, are thì trạng từ đứng ngay sau be: He is always busy. Nếu câu có động từ thường thì trạng từ đứng ngay trước động từ: He always works late."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKR575Q27GMRDAP20EBF-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKR783Y1QYT0XZ02063P",
+          "tokens": [
+            "I",
+            "never",
+            "am",
+            "late",
+            "for",
+            "meetings."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "late am never",
+            "am never late",
+            "am late never"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «am» trước «never» trong cụm «am never late». Trạng từ tần suất đứng ở giữa câu, và vị trí phụ thuộc vào động từ. Nếu câu có am, is, are thì trạng từ đứng ngay sau be: He is always busy. Nếu câu có động từ thường thì trạng từ đứng ngay trước động từ: He always works late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + Adv tần suất · S + Adv tần suất + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKR640ME2DWPA1H2SGVP",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trạng từ tần suất đứng ở giữa câu, và vị trí phụ thuộc vào động từ. Nếu câu có am, is, are thì trạng từ đứng ngay sau be: He is always busy. Nếu câu có động từ thường thì trạng từ đứng ngay trước động từ: He always works late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + Adv tần suất · S + Adv tần suất + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKR640ME2DWPA1H2SGVP": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKR783Y1QYT0XZ02063N": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKR783Y1QYT0XZ02063P": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKRJ1QM27K1A8YTSVQY4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKRJ1QM27K1A8YTSVQY4-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKRSMP487PKD5HJCWT7N",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "bored am never",
+            "am never bored",
+            "am bored never",
+            "never am bored"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«bored» ở cuối cụm «am never bored», sau «never».",
+            "Trong câu này dùng «am never bored». Never nghĩa là không bao giờ và tự nó đã mang nghĩa phủ định, nên câu có never không thêm not, don't hay doesn't. Never cũng không kéo động từ về dạng gốc như doesn't: với he, she, it động từ vẫn thêm -s. So sánh: Nam doesn't eat breakfast và Nam never eats breakfast.",
+            "«bored» đứng sau «never» theo trật tự «am never bored».",
+            "Đặt «am» trước «never» trong cụm «am never bored»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKRJ1QM27K1A8YTSVQY4-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKRSMP487PKD5HJCWT7Q",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "is on never",
+            "on is never",
+            "never is on",
+            "is never on"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«on» đứng sau «never» theo trật tự «is never on».",
+            "«on» ở cuối cụm «is never on», sau «never».",
+            "Đặt «is» trước «never» trong cụm «is never on».",
+            "Trong câu này dùng «is never on». Never nghĩa là không bao giờ và tự nó đã mang nghĩa phủ định, nên câu có never không thêm not, don't hay doesn't. Never cũng không kéo động từ về dạng gốc như doesn't: với he, she, it động từ vẫn thêm -s. So sánh: Nam doesn't eat breakfast và Nam never eats breakfast."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKRJ1QM27K1A8YTSVQY4-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKRSMP487PKD5HJCWT7R",
+          "tokens": [
+            "My",
+            "never",
+            "grandfather",
+            "goes",
+            "to",
+            "bed",
+            "late."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "grandfather goes never",
+            "goes grandfather never",
+            "grandfather never goes"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «grandfather» trước «never» trong cụm «grandfather never goes». Never nghĩa là không bao giờ và tự nó đã mang nghĩa phủ định, nên câu có never không thêm not, don't hay doesn't. Never cũng không kéo động từ về dạng gốc như doesn't: với he, she, it động từ vẫn thêm -s. So sánh: Nam doesn't eat breakfast và Nam never eats breakfast."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + never + V(s) · S + be + never",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKRJ1QM27K1A8YTSVQY5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Never nghĩa là không bao giờ và tự nó đã mang nghĩa phủ định, nên câu có never không thêm not, don't hay doesn't. Never cũng không kéo động từ về dạng gốc như doesn't: với he, she, it động từ vẫn thêm -s. So sánh: Nam doesn't eat breakfast và Nam never eats breakfast.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + never + V(s) · S + be + never."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSKS5YEQXC5VB4PXGJRDQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKS5YEQXC5VB4PXGJRDQ-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKS5YEQXC5VB4PXGJRDR",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "often do you",
+            "you often do",
+            "often you do",
+            "do often you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «often do you». Để hỏi một việc xảy ra thường xuyên đến đâu, dùng How often ở đầu câu. Với động từ thường, phần sau giống câu hỏi Yes / No: do hoặc does, rồi chủ ngữ, rồi động từ nguyên mẫu. Does đi với he, she, it và danh từ số ít; do đi với I, you, we, they.",
+            "«you» ở cuối cụm «often do you», sau «do».",
+            "«you» đứng sau «do» theo trật tự «often do you».",
+            "Đặt «often» trước «do» trong cụm «often do you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKS5YEQXC5VB4PXGJRDQ-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKS5YEQXC5VB4PXGJRDS",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "Lan often does",
+            "often does Lan",
+            "often Lan does",
+            "does often Lan"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Lan» ở cuối cụm «often does Lan», sau «does».",
+            "Trong câu này dùng «often does Lan». Để hỏi một việc xảy ra thường xuyên đến đâu, dùng How often ở đầu câu. Với động từ thường, phần sau giống câu hỏi Yes / No: do hoặc does, rồi chủ ngữ, rồi động từ nguyên mẫu. Does đi với he, she, it và danh từ số ít; do đi với I, you, we, they.",
+            "«Lan» đứng sau «does» theo trật tự «often does Lan».",
+            "Đặt «often» trước «does» trong cụm «often does Lan»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKS5YEQXC5VB4PXGJRDQ-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKS610EEPM6K059M3D5J",
+          "tokens": [
+            "How",
+            "do",
+            "often",
+            "they",
+            "have",
+            "meetings?",
+            "-",
+            "Twice",
+            "a",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "they often do",
+            "often they do",
+            "often do they"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «often» trước «do» trong cụm «often do they». Để hỏi một việc xảy ra thường xuyên đến đâu, dùng How often ở đầu câu. Với động từ thường, phần sau giống câu hỏi Yes / No: do hoặc does, rồi chủ ngữ, rồi động từ nguyên mẫu. Does đi với he, she, it và danh từ số ít; do đi với I, you, we, they."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How often + do / does + S + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKS5YEQXC5VB4PXGJRDR",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi một việc xảy ra thường xuyên đến đâu, dùng How often ở đầu câu. Với động từ thường, phần sau giống câu hỏi Yes / No: do hoặc does, rồi chủ ngữ, rồi động từ nguyên mẫu. Does đi với he, she, it và danh từ số ít; do đi với I, you, we, they.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How often + do / does + S + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKS5YEQXC5VB4PXGJRDR": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKS5YEQXC5VB4PXGJRDS": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKS610EEPM6K059M3D5J": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKQPTEW6HW13FNCGZRVP",
+        "sourceKey": "mixed-01M94NSKQPTEW6HW13FNCGZRVP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKQPTEW6HW13FNCGZRVP",
+        "sourceKey": "mixed-01M94NSKQPTEW6HW13FNCGZRVP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKR575Q27GMRDAP20EBF",
+        "sourceKey": "mixed-01M94NSKR575Q27GMRDAP20EBF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKR575Q27GMRDAP20EBF",
+        "sourceKey": "mixed-01M94NSKR575Q27GMRDAP20EBF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKRJ1QM27K1A8YTSVQY4",
+        "sourceKey": "mixed-01M94NSKRJ1QM27K1A8YTSVQY4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKRJ1QM27K1A8YTSVQY4",
+        "sourceKey": "mixed-01M94NSKRJ1QM27K1A8YTSVQY4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKS5YEQXC5VB4PXGJRDQ",
+        "sourceKey": "mixed-01M94NSKS5YEQXC5VB4PXGJRDQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKS5YEQXC5VB4PXGJRDQ",
+        "sourceKey": "mixed-01M94NSKS5YEQXC5VB4PXGJRDQ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

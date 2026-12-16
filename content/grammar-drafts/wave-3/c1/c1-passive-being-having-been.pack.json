@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-passive-being-having-been",
+  "lessonId": "01M9QYAMQCASA1ABWE5KSA822C",
+  "sourceSha256": "fd5db131d4e7bd22c2e6b49ba4280cab9df2311c87e2d54996f1fb43d9b31d4c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMQD3C88ER5W0ZWXF973",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMQD3C88ER5W0ZWXF973-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMQD3C88ER5W0ZWXF974",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "being hate told",
+            "told hate being",
+            "hate being told",
+            "hate told being"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «hate» trước «being» trong cụm «hate being told».",
+            "«told» ở cuối cụm «hate being told», sau «being».",
+            "Trong câu này dùng «hate being told». Một số động từ như enjoy, mind, avoid, hate, like, can't stand luôn đi với dạng -ing. Nếu chủ ngữ tự làm việc đó thì dùng V-ing thường. Nếu chủ ngữ được hoặc bị người khác làm gì thì dùng being + V3, tức là bị động của dạng -ing. Ví dụ: I hate being told what to do, nghĩa là tôi ghét bị người khác sai bảo.",
+            "«told» đứng sau «being» theo trật tự «hate being told»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMQD3C88ER5W0ZWXF973-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMQEE3C3YTB32YGMQ8AX",
+          "blankStart": 19,
+          "blankEnd": 35,
+          "options": [
+            "don't being mind",
+            "mind don't being",
+            "being don't mind",
+            "don't mind being"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«being» đứng sau «mind» theo trật tự «don't mind being».",
+            "Đặt «don't» trước «mind» trong cụm «don't mind being».",
+            "«being» ở cuối cụm «don't mind being», sau «mind».",
+            "Trong câu này dùng «don't mind being». Một số động từ như enjoy, mind, avoid, hate, like, can't stand luôn đi với dạng -ing. Nếu chủ ngữ tự làm việc đó thì dùng V-ing thường. Nếu chủ ngữ được hoặc bị người khác làm gì thì dùng being + V3, tức là bị động của dạng -ing. Ví dụ: I hate being told what to do, nghĩa là tôi ghét bị người khác sai bảo."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMQD3C88ER5W0ZWXF973-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMQG4XNTSTBHM01S1B41",
+          "tokens": [
+            "Our",
+            "clients",
+            "stand",
+            "can't",
+            "being",
+            "kept",
+            "on",
+            "hold",
+            "for",
+            "more",
+            "than",
+            "a",
+            "few",
+            "minutes."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "can't stand being",
+            "being can't stand",
+            "can't being stand"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «can't» trước «stand» trong cụm «can't stand being». Một số động từ như enjoy, mind, avoid, hate, like, can't stand luôn đi với dạng -ing. Nếu chủ ngữ tự làm việc đó thì dùng V-ing thường. Nếu chủ ngữ được hoặc bị người khác làm gì thì dùng being + V3, tức là bị động của dạng -ing. Ví dụ: I hate being told what to do, nghĩa là tôi ghét bị người khác sai bảo."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "enjoy / mind / avoid / hate / can't stand + being + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMQD3C88ER5W0ZWXF974",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số động từ như enjoy, mind, avoid, hate, like, can't stand luôn đi với dạng -ing. Nếu chủ ngữ tự làm việc đó thì dùng V-ing thường. Nếu chủ ngữ được hoặc bị người khác làm gì thì dùng being + V3, tức là bị động của dạng -ing. Ví dụ: I hate being told what to do, nghĩa là tôi ghét bị người khác sai bảo.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc enjoy / mind / avoid / hate / can't stand + being + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMQD3C88ER5W0ZWXF974": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMQEE3C3YTB32YGMQ8AX": [
+            {
+              "start": 19,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMQG4XNTSTBHM01S1B41": [
+            {
+              "start": 12,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMQTVV28EPRF6S5KMKS6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMQTVV28EPRF6S5KMKS6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMQVXFT7DRBDGVV8J8ZZ",
+          "blankStart": 12,
+          "blankEnd": 33,
+          "options": [
+            "meeting being without",
+            "meeting without being",
+            "without meeting being",
+            "being meeting without"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«being» đứng sau «without» theo trật tự «meeting without being».",
+            "Trong câu này dùng «meeting without being». Sau giới từ, động từ luôn ở dạng -ing. Khi chủ ngữ không tự làm mà được hoặc bị làm gì, bạn dùng giới từ + being + V3. Ví dụ: He left the meeting without being noticed, nghĩa là anh ấy rời cuộc họp mà không bị ai để ý. Người chịu tác động thường chính là chủ ngữ của câu.",
+            "Đặt «meeting» trước «without» trong cụm «meeting without being».",
+            "«being» ở cuối cụm «meeting without being», sau «without»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMQTVV28EPRF6S5KMKS6-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMQW7B8CY5BYBGP127RV",
+          "blankStart": 6,
+          "blankEnd": 25,
+          "options": [
+            "worried being about",
+            "worried about being",
+            "about worried being",
+            "being worried about"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«being» đứng sau «about» theo trật tự «worried about being».",
+            "Trong câu này dùng «worried about being». Sau giới từ, động từ luôn ở dạng -ing. Khi chủ ngữ không tự làm mà được hoặc bị làm gì, bạn dùng giới từ + being + V3. Ví dụ: He left the meeting without being noticed, nghĩa là anh ấy rời cuộc họp mà không bị ai để ý. Người chịu tác động thường chính là chủ ngữ của câu.",
+            "Đặt «worried» trước «about» trong cụm «worried about being».",
+            "«being» ở cuối cụm «worried about being», sau «about»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMQTVV28EPRF6S5KMKS6-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMQXB2HK8ERQM7EH4G58",
+          "tokens": [
+            "Instead",
+            "being",
+            "of",
+            "sent",
+            "by",
+            "post,",
+            "the",
+            "contracts",
+            "will",
+            "be",
+            "signed",
+            "online."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of sent being",
+            "sent of being",
+            "of being sent"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «of» trước «being» trong cụm «of being sent». Sau giới từ, động từ luôn ở dạng -ing. Khi chủ ngữ không tự làm mà được hoặc bị làm gì, bạn dùng giới từ + being + V3. Ví dụ: He left the meeting without being noticed, nghĩa là anh ấy rời cuộc họp mà không bị ai để ý. Người chịu tác động thường chính là chủ ngữ của câu."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "without / about / of / for / before / instead of + being + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMQVXFT7DRBDGVV8J8ZZ",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau giới từ, động từ luôn ở dạng -ing. Khi chủ ngữ không tự làm mà được hoặc bị làm gì, bạn dùng giới từ + being + V3. Ví dụ: He left the meeting without being noticed, nghĩa là anh ấy rời cuộc họp mà không bị ai để ý. Người chịu tác động thường chính là chủ ngữ của câu.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc without / about / of / for / before / instead of + being + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMQVXFT7DRBDGVV8J8ZZ": [
+            {
+              "start": 12,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMQW7B8CY5BYBGP127RV": [
+            {
+              "start": 6,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMQXB2HK8ERQM7EH4G58": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMR8BCMAK6WAXSHN4KE7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMR8BCMAK6WAXSHN4KE7-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMRHY6JN7PHZ9RY15MQS",
+          "blankStart": 31,
+          "blankEnd": 46,
+          "options": [
+            "than being lied",
+            "than lied being",
+            "lied than being",
+            "being than lied"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «than being lied». Dạng -ing có thể đứng đầu câu làm chủ ngữ, và dạng bị động của nó cũng vậy. Being + V3 ở đầu câu nghĩa là việc được hoặc bị làm gì đó. Ví dụ: Being stuck in traffic ruined my morning, nghĩa là bị kẹt xe làm hỏng buổi sáng của tôi.",
+            "«lied» đứng sau «being» theo trật tự «than being lied».",
+            "«lied» ở cuối cụm «than being lied», sau «being».",
+            "Đặt «than» trước «being» trong cụm «than being lied»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMR8BCMAK6WAXSHN4KE7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMRB0VT1MJMP4YFBG6VX",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "promoted being always",
+            "being always promoted",
+            "being promoted always",
+            "always being promoted"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «being» trước «promoted» trong cụm «being promoted always».",
+            "«always» đứng sau «promoted» theo trật tự «being promoted always».",
+            "Trong câu này dùng «being promoted always». Dạng -ing có thể đứng đầu câu làm chủ ngữ, và dạng bị động của nó cũng vậy. Being + V3 ở đầu câu nghĩa là việc được hoặc bị làm gì đó. Ví dụ: Being stuck in traffic ruined my morning, nghĩa là bị kẹt xe làm hỏng buổi sáng của tôi.",
+            "«always» ở cuối cụm «being promoted always», sau «promoted»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMR8BCMAK6WAXSHN4KE7-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMRM3DDDHSRT550XNY2N",
+          "tokens": [
+            "Did",
+            "nominated",
+            "being",
+            "for",
+            "the",
+            "award",
+            "surprise",
+            "you?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "being for nominated",
+            "for being nominated",
+            "being nominated for"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «being» trước «nominated» trong cụm «being nominated for». Dạng -ing có thể đứng đầu câu làm chủ ngữ, và dạng bị động của nó cũng vậy. Being + V3 ở đầu câu nghĩa là việc được hoặc bị làm gì đó. Ví dụ: Being stuck in traffic ruined my morning, nghĩa là bị kẹt xe làm hỏng buổi sáng của tôi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Being + V3 (+ O) + V …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMR9Z3Q07R5N8V20EPRK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dạng -ing có thể đứng đầu câu làm chủ ngữ, và dạng bị động của nó cũng vậy. Being + V3 ở đầu câu nghĩa là việc được hoặc bị làm gì đó. Ví dụ: Being stuck in traffic ruined my morning, nghĩa là bị kẹt xe làm hỏng buổi sáng của tôi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Being + V3 (+ O) + V …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMRB0VT1MJMP4YFBG6VX": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMRPBNH2T75C9C2WXKKN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMRPBNH2T75C9C2WXKKN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMRQXEFWN6B68EF7R7CZ",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "about been warned",
+            "warned been about",
+            "been warned about",
+            "been about warned"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«about» ở cuối cụm «been warned about», sau «warned».",
+            "Đặt «been» trước «warned» trong cụm «been warned about».",
+            "Trong câu này dùng «been warned about». Cụm Having been + V3 đứng đầu câu kể một việc đã xảy ra với chủ ngữ trước việc ở mệnh đề chính, và thường cũng là lý do. Having + V3 cho biết việc xảy ra trước, been + V3 cho biết chủ ngữ chịu tác động. Ví dụ: Having been warned about the traffic, we left early, nghĩa là vì đã được báo trước về giao thông nên chúng tôi đi sớm.",
+            "«about» đứng sau «warned» theo trật tự «been warned about»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMRPBNH2T75C9C2WXKKN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMRR8R40FBWSRGKC1MCE",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "by been checked",
+            "been by checked",
+            "been checked by",
+            "checked been by"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«by» ở cuối cụm «been checked by», sau «checked».",
+            "«by» đứng sau «checked» theo trật tự «been checked by».",
+            "Trong câu này dùng «been checked by». Cụm Having been + V3 đứng đầu câu kể một việc đã xảy ra với chủ ngữ trước việc ở mệnh đề chính, và thường cũng là lý do. Having + V3 cho biết việc xảy ra trước, been + V3 cho biết chủ ngữ chịu tác động. Ví dụ: Having been warned about the traffic, we left early, nghĩa là vì đã được báo trước về giao thông nên chúng tôi đi sớm.",
+            "Đặt «been» trước «checked» trong cụm «been checked by»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMRPBNH2T75C9C2WXKKN-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMRR8R40FBWSRGKC1MCF",
+          "tokens": [
+            "Having",
+            "promoted",
+            "been",
+            "twice",
+            "in",
+            "three",
+            "years,",
+            "Thu",
+            "is",
+            "now",
+            "the",
+            "youngest",
+            "manager",
+            "in",
+            "the",
+            "company."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "twice been promoted",
+            "been twice promoted",
+            "been promoted twice"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «been» trước «promoted» trong cụm «been promoted twice». Cụm Having been + V3 đứng đầu câu kể một việc đã xảy ra với chủ ngữ trước việc ở mệnh đề chính, và thường cũng là lý do. Having + V3 cho biết việc xảy ra trước, been + V3 cho biết chủ ngữ chịu tác động. Ví dụ: Having been warned about the traffic, we left early, nghĩa là vì đã được báo trước về giao thông nên chúng tôi đi sớm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Having been + V3 (…), S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMRQXEFWN6B68EF7R7CZ",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cụm Having been + V3 đứng đầu câu kể một việc đã xảy ra với chủ ngữ trước việc ở mệnh đề chính, và thường cũng là lý do. Having + V3 cho biết việc xảy ra trước, been + V3 cho biết chủ ngữ chịu tác động. Ví dụ: Having been warned about the traffic, we left early, nghĩa là vì đã được báo trước về giao thông nên chúng tôi đi sớm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Having been + V3 (…), S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMRQXEFWN6B68EF7R7CZ": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMRR8R40FBWSRGKC1MCE": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMRR8R40FBWSRGKC1MCF": [
+            {
+              "start": 7,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMS48B7449H6RM1E3KS7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMS48B7449H6RM1E3KS7-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMS5S7V8DZJPWVCMXCHX",
+          "blankStart": 29,
+          "blankEnd": 46,
+          "options": [
+            "been after having",
+            "having after been",
+            "after been having",
+            "after having been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» ở cuối cụm «after having been», sau «having».",
+            "Đặt «after» trước «having» trong cụm «after having been».",
+            "«been» đứng sau «having» theo trật tự «after having been».",
+            "Trong câu này dùng «after having been». After và despite là giới từ ở đây, nên động từ theo sau ở dạng -ing. Khi chủ ngữ đã được hoặc bị làm gì từ trước, dùng after hoặc despite + having been + V3. Muốn phủ định, đặt not ngay trước having. Ví dụ: Despite not having been invited, Mark turned up at the party, nghĩa là dù không được mời, Mark vẫn đến bữa tiệc."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMS48B7449H6RM1E3KS7-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMS5S7V8DZJPWVCMXCHY",
+          "blankStart": 8,
+          "blankEnd": 23,
+          "options": [
+            "not been having",
+            "been not having",
+            "not having been",
+            "having not been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» đứng sau «having» theo trật tự «not having been».",
+            "«been» ở cuối cụm «not having been», sau «having».",
+            "Trong câu này dùng «not having been». After và despite là giới từ ở đây, nên động từ theo sau ở dạng -ing. Khi chủ ngữ đã được hoặc bị làm gì từ trước, dùng after hoặc despite + having been + V3. Muốn phủ định, đặt not ngay trước having. Ví dụ: Despite not having been invited, Mark turned up at the party, nghĩa là dù không được mời, Mark vẫn đến bữa tiệc.",
+            "Đặt «not» trước «having» trong cụm «not having been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMS48B7449H6RM1E3KS7-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMS9AS0NBWB57ZS9CZFT",
+          "tokens": [
+            "The",
+            "project",
+            "was",
+            "approved",
+            "having",
+            "despite",
+            "been",
+            "rejected",
+            "the",
+            "first",
+            "time."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "despite been having",
+            "been despite having",
+            "despite having been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «despite» trước «having» trong cụm «despite having been». After và despite là giới từ ở đây, nên động từ theo sau ở dạng -ing. Khi chủ ngữ đã được hoặc bị làm gì từ trước, dùng after hoặc despite + having been + V3. Muốn phủ định, đặt not ngay trước having. Ví dụ: Despite not having been invited, Mark turned up at the party, nghĩa là dù không được mời, Mark vẫn đến bữa tiệc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "after / despite + (not) having been + V3 · Not having been + V3, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMS48B7449H6RM1E3KS8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "After và despite là giới từ ở đây, nên động từ theo sau ở dạng -ing. Khi chủ ngữ đã được hoặc bị làm gì từ trước, dùng after hoặc despite + having been + V3. Muốn phủ định, đặt not ngay trước having. Ví dụ: Despite not having been invited, Mark turned up at the party, nghĩa là dù không được mời, Mark vẫn đến bữa tiệc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc after / despite + (not) having been + V3 · Not having been + V3, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMS5S7V8DZJPWVCMXCHX": [
+            {
+              "start": 29,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMS5S7V8DZJPWVCMXCHY": [
+            {
+              "start": 8,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMQD3C88ER5W0ZWXF973",
+        "sourceKey": "mixed-01M9QYAMQD3C88ER5W0ZWXF973-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMQD3C88ER5W0ZWXF973",
+        "sourceKey": "mixed-01M9QYAMQD3C88ER5W0ZWXF973-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMQTVV28EPRF6S5KMKS6",
+        "sourceKey": "mixed-01M9QYAMQTVV28EPRF6S5KMKS6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMQTVV28EPRF6S5KMKS6",
+        "sourceKey": "mixed-01M9QYAMQTVV28EPRF6S5KMKS6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMR8BCMAK6WAXSHN4KE7",
+        "sourceKey": "mixed-01M9QYAMR8BCMAK6WAXSHN4KE7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMR8BCMAK6WAXSHN4KE7",
+        "sourceKey": "mixed-01M9QYAMR8BCMAK6WAXSHN4KE7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMRPBNH2T75C9C2WXKKN",
+        "sourceKey": "mixed-01M9QYAMRPBNH2T75C9C2WXKKN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMRPBNH2T75C9C2WXKKN",
+        "sourceKey": "mixed-01M9QYAMRPBNH2T75C9C2WXKKN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMS48B7449H6RM1E3KS7",
+        "sourceKey": "mixed-01M9QYAMS48B7449H6RM1E3KS7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMS48B7449H6RM1E3KS7",
+        "sourceKey": "mixed-01M9QYAMS48B7449H6RM1E3KS7-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-during-while-for",
+  "lessonId": "01M9M3J4G7AMGNDSTMK299PVTP",
+  "sourceSha256": "3c8b3eb4ef0c3fbfef03f3c6738a5cff3f8fa45822c1f8a21f03b19ca7d2998d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4G7AMGNDSTMK299PVTQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4G7AMGNDSTMK299PVTQ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4G7AMGNDSTMK299PVTR",
+          "blankStart": 23,
+          "blankEnd": 40,
+          "options": [
+            "the phones during",
+            "during phones the",
+            "phones the during",
+            "phones during the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «phones during the», sau «during».",
+            "Đặt «phones» trước «during» trong cụm «phones during the».",
+            "«the» đứng sau «during» theo trật tự «phones during the».",
+            "Trong câu này dùng «phones during the». During là giới từ, nên phía sau luôn là một cụm danh từ, tức là một danh từ có thể kèm the, my, a… phía trước. Cụm đó là một sự kiện (the meeting, the flight) hoặc một giai đoạn (the summer, the night). During cho biết việc xảy ra lúc nào. Việc đó có thể kéo dài suốt sự kiện hoặc chỉ xảy ra một lúc bên trong: Please don't use your phone during the meeting."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4G7AMGNDSTMK299PVTQ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4GH06MF68Z55R3WB6EX",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "off the during",
+            "off during the",
+            "during off the",
+            "the off during"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «during» theo trật tự «off during the».",
+            "Trong câu này dùng «off during the». During là giới từ, nên phía sau luôn là một cụm danh từ, tức là một danh từ có thể kèm the, my, a… phía trước. Cụm đó là một sự kiện (the meeting, the flight) hoặc một giai đoạn (the summer, the night). During cho biết việc xảy ra lúc nào. Việc đó có thể kéo dài suốt sự kiện hoặc chỉ xảy ra một lúc bên trong: Please don't use your phone during the meeting.",
+            "Đặt «off» trước «during» trong cụm «off during the».",
+            "«the» ở cuối cụm «off during the», sau «during»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4G7AMGNDSTMK299PVTQ-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4GH06MF68Z55R3WB6F0",
+          "tokens": [
+            "Hotel",
+            "prices",
+            "are",
+            "during",
+            "higher",
+            "the",
+            "summer."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "higher the during",
+            "the higher during",
+            "higher during the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «higher» trước «during» trong cụm «higher during the». During là giới từ, nên phía sau luôn là một cụm danh từ, tức là một danh từ có thể kèm the, my, a… phía trước. Cụm đó là một sự kiện (the meeting, the flight) hoặc một giai đoạn (the summer, the night). During cho biết việc xảy ra lúc nào. Việc đó có thể kéo dài suốt sự kiện hoặc chỉ xảy ra một lúc bên trong: Please don't use your phone during the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "during + N (the meeting, the flight, the summer)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4G7AMGNDSTMK299PVTR",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "During là giới từ, nên phía sau luôn là một cụm danh từ, tức là một danh từ có thể kèm the, my, a… phía trước. Cụm đó là một sự kiện (the meeting, the flight) hoặc một giai đoạn (the summer, the night). During cho biết việc xảy ra lúc nào. Việc đó có thể kéo dài suốt sự kiện hoặc chỉ xảy ra một lúc bên trong: Please don't use your phone during the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc during + N (the meeting, the flight, the summer)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4G7AMGNDSTMK299PVTR": [
+            {
+              "start": 23,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4GH06MF68Z55R3WB6EX": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4GH06MF68Z55R3WB6F0": [
+            {
+              "start": 17,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4GYPE7S447TR69T3PD5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4GYPE7S447TR69T3PD5-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4GYPE7S447TR69T3PD6",
+          "blankStart": 17,
+          "blankEnd": 28,
+          "options": [
+            "bag I while",
+            "bag while I",
+            "while bag I",
+            "I bag while"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«I» đứng sau «while» theo trật tự «bag while I».",
+            "Trong câu này dùng «bag while I». While là liên từ, tức là từ dùng để nối cả một mệnh đề vào câu; mệnh đề là phần có chủ ngữ và động từ chia. While cho biết một việc xảy ra trong lúc một việc khác đang diễn ra. Khi kể chuyện quá khứ, vế while thường ở quá khứ tiếp diễn vì nó nói việc đang dở dang lúc đó: My phone rang while I was driving.",
+            "Đặt «bag» trước «while» trong cụm «bag while I».",
+            "«I» ở cuối cụm «bag while I», sau «while»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4GYPE7S447TR69T3PD5-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4GYPE7S447TR69T3PD8",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "here I while",
+            "while here I",
+            "I here while",
+            "here while I"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«I» đứng sau «while» theo trật tự «here while I».",
+            "Đặt «here» trước «while» trong cụm «here while I».",
+            "«I» ở cuối cụm «here while I», sau «while».",
+            "Trong câu này dùng «here while I». While là liên từ, tức là từ dùng để nối cả một mệnh đề vào câu; mệnh đề là phần có chủ ngữ và động từ chia. While cho biết một việc xảy ra trong lúc một việc khác đang diễn ra. Khi kể chuyện quá khứ, vế while thường ở quá khứ tiếp diễn vì nó nói việc đang dở dang lúc đó: My phone rang while I was driving."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4GYPE7S447TR69T3PD5-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4GYPE7S447TR69T3PD9",
+          "tokens": [
+            "My",
+            "manager",
+            "while",
+            "called",
+            "I",
+            "was",
+            "in",
+            "the",
+            "shower."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "I called while",
+            "called I while",
+            "called while I"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «called» trước «while» trong cụm «called while I». While là liên từ, tức là từ dùng để nối cả một mệnh đề vào câu; mệnh đề là phần có chủ ngữ và động từ chia. While cho biết một việc xảy ra trong lúc một việc khác đang diễn ra. Khi kể chuyện quá khứ, vế while thường ở quá khứ tiếp diễn vì nó nói việc đang dở dang lúc đó: My phone rang while I was driving."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "while + S + V, S + V · S + V + while + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4GYPE7S447TR69T3PD6",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "While là liên từ, tức là từ dùng để nối cả một mệnh đề vào câu; mệnh đề là phần có chủ ngữ và động từ chia. While cho biết một việc xảy ra trong lúc một việc khác đang diễn ra. Khi kể chuyện quá khứ, vế while thường ở quá khứ tiếp diễn vì nó nói việc đang dở dang lúc đó: My phone rang while I was driving.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc while + S + V, S + V · S + V + while + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4GYPE7S447TR69T3PD6": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4GYPE7S447TR69T3PD8": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4GYPE7S447TR69T3PD9": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4HANM7C426M8NMX5FD1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4HANM7C426M8NMX5FD1-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4HC2TDKZG5BKY0MP9KF",
+          "blankStart": 24,
+          "blankEnd": 37,
+          "options": [
+            "were while we",
+            "we while were",
+            "while we were",
+            "while were we"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«were» ở cuối cụm «while we were», sau «we».",
+            "Đặt «while» trước «we» trong cụm «while we were».",
+            "Trong câu này dùng «while we were». While và as đều nghĩa là trong khi, mở đầu vế nói về một việc đang diễn ra trong quá khứ. Vế này dùng quá khứ tiếp diễn (was/were + V-ing) làm nền, còn vế chính dùng quá khứ đơn cho việc ngắn xảy ra giữa chừng: As I was leaving the office, my boss called me. Nếu hai việc cùng kéo dài song song, cả hai vế có thể dùng quá khứ tiếp diễn.",
+            "«were» đứng sau «we» theo trật tự «while we were»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4HANM7C426M8NMX5FD1-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4HFJRGYJ215P6ZZP2VA",
+          "blankStart": 17,
+          "blankEnd": 28,
+          "options": [
+            "while I was",
+            "I while was",
+            "while was I",
+            "was while I"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «while I was». While và as đều nghĩa là trong khi, mở đầu vế nói về một việc đang diễn ra trong quá khứ. Vế này dùng quá khứ tiếp diễn (was/were + V-ing) làm nền, còn vế chính dùng quá khứ đơn cho việc ngắn xảy ra giữa chừng: As I was leaving the office, my boss called me. Nếu hai việc cùng kéo dài song song, cả hai vế có thể dùng quá khứ tiếp diễn.",
+            "Đặt «while» trước «I» trong cụm «while I was».",
+            "«was» đứng sau «I» theo trật tự «while I was».",
+            "«was» ở cuối cụm «while I was», sau «I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4HANM7C426M8NMX5FD1-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4HHDQXQW3ZXFRC9SMYV",
+          "tokens": [
+            "Someone",
+            "stole",
+            "my",
+            "wallet",
+            "I",
+            "while",
+            "was",
+            "shopping",
+            "at",
+            "the",
+            "market."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "while I was",
+            "was while I",
+            "while was I"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «while» trước «I» trong cụm «while I was». While và as đều nghĩa là trong khi, mở đầu vế nói về một việc đang diễn ra trong quá khứ. Vế này dùng quá khứ tiếp diễn (was/were + V-ing) làm nền, còn vế chính dùng quá khứ đơn cho việc ngắn xảy ra giữa chừng: As I was leaving the office, my boss called me. Nếu hai việc cùng kéo dài song song, cả hai vế có thể dùng quá khứ tiếp diễn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "while / as + S + was / were + V-ing, S + V2 · S + V2 + while / as + S + was / were + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4HC2TDKZG5BKY0MP9KD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "While và as đều nghĩa là trong khi, mở đầu vế nói về một việc đang diễn ra trong quá khứ. Vế này dùng quá khứ tiếp diễn (was/were + V-ing) làm nền, còn vế chính dùng quá khứ đơn cho việc ngắn xảy ra giữa chừng: As I was leaving the office, my boss called me. Nếu hai việc cùng kéo dài song song, cả hai vế có thể dùng quá khứ tiếp diễn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc while / as + S + was / were + V-ing, S + V2 · S + V2 + while / as + S + was / were + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4HC2TDKZG5BKY0MP9KF": [
+            {
+              "start": 24,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4HFJRGYJ215P6ZZP2VA": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4HVW0XVNZJPBM47B6QK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4HVW0XVNZJPBM47B6QK-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4HVW0XVNZJPBM47B6QM",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "my ill during",
+            "during ill my",
+            "ill my during",
+            "ill during my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«my» ở cuối cụm «ill during my», sau «during».",
+            "Đặt «ill» trước «during» trong cụm «ill during my».",
+            "«my» đứng sau «during» theo trật tự «ill during my».",
+            "Trong câu này dùng «ill during my». During và while cùng nghĩa là trong lúc, nhưng khác loại từ. During là giới từ nên chỉ đứng trước cụm danh từ; while là liên từ nên đứng trước mệnh đề có chủ ngữ và động từ chia. Cùng một ý, bạn nói during the meeting hoặc while we were having the meeting."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4HVW0XVNZJPBM47B6QK-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4HVW0XVNZJPBM47B6QN",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "ill while I",
+            "while ill I",
+            "I ill while",
+            "ill I while"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «ill while I». During và while cùng nghĩa là trong lúc, nhưng khác loại từ. During là giới từ nên chỉ đứng trước cụm danh từ; while là liên từ nên đứng trước mệnh đề có chủ ngữ và động từ chia. Cùng một ý, bạn nói during the meeting hoặc while we were having the meeting.",
+            "Đặt «ill» trước «while» trong cụm «ill while I».",
+            "«I» ở cuối cụm «ill while I», sau «while».",
+            "«I» đứng sau «while» theo trật tự «ill while I»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4HVW0XVNZJPBM47B6QK-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4HX5FXQMVRJQBTYJ117",
+          "tokens": [
+            "Nobody",
+            "during",
+            "spoke",
+            "the",
+            "boss's",
+            "speech."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the spoke during",
+            "spoke during the",
+            "spoke the during"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «spoke» trước «during» trong cụm «spoke during the». During và while cùng nghĩa là trong lúc, nhưng khác loại từ. During là giới từ nên chỉ đứng trước cụm danh từ; while là liên từ nên đứng trước mệnh đề có chủ ngữ và động từ chia. Cùng một ý, bạn nói during the meeting hoặc while we were having the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "during + N ↔ while + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4HVW0XVNZJPBM47B6QM",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "During và while cùng nghĩa là trong lúc, nhưng khác loại từ. During là giới từ nên chỉ đứng trước cụm danh từ; while là liên từ nên đứng trước mệnh đề có chủ ngữ và động từ chia. Cùng một ý, bạn nói during the meeting hoặc while we were having the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc during + N ↔ while + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4HVW0XVNZJPBM47B6QM": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4HVW0XVNZJPBM47B6QN": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4HX5FXQMVRJQBTYJ117": [
+            {
+              "start": 7,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4J43FWNVGKS89HR664N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4J43FWNVGKS89HR664N-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4J43FWNVGKS89HR664P",
+          "blankStart": 17,
+          "blankEnd": 29,
+          "options": [
+            "on for three",
+            "on three for",
+            "three on for",
+            "for on three"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «on for three». During và for đều đứng trước cụm danh từ, nên phải xem câu trả lời câu hỏi nào. Trả lời How long? (bao lâu) thì dùng for, phía sau thường là con số + đơn vị thời gian: I stayed in Da Nang for five days. Trả lời When? (khi nào) thì dùng during + một sự kiện hay giai đoạn: We stayed in a beach hotel during our holiday.",
+            "«three» đứng sau «for» theo trật tự «on for three».",
+            "«three» ở cuối cụm «on for three», sau «for».",
+            "Đặt «on» trước «for» trong cụm «on for three»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4J43FWNVGKS89HR664N-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4J43FWNVGKS89HR664Q",
+          "blankStart": 23,
+          "blankEnd": 38,
+          "options": [
+            "during home the",
+            "home the during",
+            "the home during",
+            "home during the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «home» trước «during» trong cụm «home during the».",
+            "«the» đứng sau «during» theo trật tự «home during the».",
+            "«the» ở cuối cụm «home during the», sau «during».",
+            "Trong câu này dùng «home during the». During và for đều đứng trước cụm danh từ, nên phải xem câu trả lời câu hỏi nào. Trả lời How long? (bao lâu) thì dùng for, phía sau thường là con số + đơn vị thời gian: I stayed in Da Nang for five days. Trả lời When? (khi nào) thì dùng during + một sự kiện hay giai đoạn: We stayed in a beach hotel during our holiday."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4J43FWNVGKS89HR664N-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J4J43FWNVGKS89HR664R",
+          "tokens": [
+            "I've",
+            "been",
+            "on",
+            "for",
+            "hold",
+            "twenty",
+            "minutes."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "hold for twenty",
+            "twenty hold for",
+            "hold twenty for"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «hold» trước «for» trong cụm «hold for twenty». During và for đều đứng trước cụm danh từ, nên phải xem câu trả lời câu hỏi nào. Trả lời How long? (bao lâu) thì dùng for, phía sau thường là con số + đơn vị thời gian: I stayed in Da Nang for five days. Trả lời When? (khi nào) thì dùng during + một sự kiện hay giai đoạn: We stayed in a beach hotel during our holiday."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "for + khoảng thời gian (bao lâu) ↔ during + N (khi nào)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4J43FWNVGKS89HR664P",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "During và for đều đứng trước cụm danh từ, nên phải xem câu trả lời câu hỏi nào. Trả lời How long? (bao lâu) thì dùng for, phía sau thường là con số + đơn vị thời gian: I stayed in Da Nang for five days. Trả lời When? (khi nào) thì dùng during + một sự kiện hay giai đoạn: We stayed in a beach hotel during our holiday.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc for + khoảng thời gian (bao lâu) ↔ during + N (khi nào)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4J43FWNVGKS89HR664P": [
+            {
+              "start": 17,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4J43FWNVGKS89HR664Q": [
+            {
+              "start": 23,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4J43FWNVGKS89HR664R": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4JNY13QNF73SGCQPAZQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4JNY13QNF73SGCQPAZQ-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4JYWP62AAZW5RS5Y44B",
+          "blankStart": 18,
+          "blankEnd": 34,
+          "options": [
+            "hours for during",
+            "during for hours",
+            "for hours during",
+            "for during hours"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «for» trước «hours» trong cụm «for hours during».",
+            "«during» ở cuối cụm «for hours during», sau «hours».",
+            "Trong câu này dùng «for hours during». Một việc có thể vừa kéo dài một khoảng, vừa xảy ra vào một lúc, nên một câu có thể dùng hai từ cùng lúc. For + khoảng thời gian cho biết bao lâu, còn during + N hoặc while + S + V cho biết lúc nào: The internet went down for twenty minutes during the online meeting.",
+            "«during» đứng sau «hours» theo trật tự «for hours during»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4JNY13QNF73SGCQPAZQ-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4K1FBAJC7NJR3ZCHE86",
+          "blankStart": 12,
+          "blankEnd": 27,
+          "options": [
+            "for during long",
+            "for long during",
+            "long for during",
+            "during for long"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«during» đứng sau «long» theo trật tự «for long during».",
+            "Trong câu này dùng «for long during». Một việc có thể vừa kéo dài một khoảng, vừa xảy ra vào một lúc, nên một câu có thể dùng hai từ cùng lúc. For + khoảng thời gian cho biết bao lâu, còn during + N hoặc while + S + V cho biết lúc nào: The internet went down for twenty minutes during the online meeting.",
+            "Đặt «for» trước «long» trong cụm «for long during».",
+            "«during» ở cuối cụm «for long during», sau «long»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4JNY13QNF73SGCQPAZQ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4JPVZN6ZTBSQX8YJ49Q",
+          "tokens": [
+            "I",
+            "for",
+            "read",
+            "an",
+            "hour",
+            "during",
+            "the",
+            "train",
+            "journey."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "read for an",
+            "an read for",
+            "read an for"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «read» trước «for» trong cụm «read for an». Một việc có thể vừa kéo dài một khoảng, vừa xảy ra vào một lúc, nên một câu có thể dùng hai từ cùng lúc. For + khoảng thời gian cho biết bao lâu, còn during + N hoặc while + S + V cho biết lúc nào: The internet went down for twenty minutes during the online meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + for + khoảng thời gian + during + N · for + khoảng thời gian … while + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4JPVZN6ZTBSQX8YJ49Q",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một việc có thể vừa kéo dài một khoảng, vừa xảy ra vào một lúc, nên một câu có thể dùng hai từ cùng lúc. For + khoảng thời gian cho biết bao lâu, còn during + N hoặc while + S + V cho biết lúc nào: The internet went down for twenty minutes during the online meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + for + khoảng thời gian + during + N · for + khoảng thời gian … while + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4JPVZN6ZTBSQX8YJ49Q": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4G7AMGNDSTMK299PVTQ",
+        "sourceKey": "mixed-01M9M3J4G7AMGNDSTMK299PVTQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4G7AMGNDSTMK299PVTQ",
+        "sourceKey": "mixed-01M9M3J4G7AMGNDSTMK299PVTQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4GYPE7S447TR69T3PD5",
+        "sourceKey": "mixed-01M9M3J4GYPE7S447TR69T3PD5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4GYPE7S447TR69T3PD5",
+        "sourceKey": "mixed-01M9M3J4GYPE7S447TR69T3PD5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4HANM7C426M8NMX5FD1",
+        "sourceKey": "mixed-01M9M3J4HANM7C426M8NMX5FD1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4HANM7C426M8NMX5FD1",
+        "sourceKey": "mixed-01M9M3J4HANM7C426M8NMX5FD1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4HVW0XVNZJPBM47B6QK",
+        "sourceKey": "mixed-01M9M3J4HVW0XVNZJPBM47B6QK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4HVW0XVNZJPBM47B6QK",
+        "sourceKey": "mixed-01M9M3J4HVW0XVNZJPBM47B6QK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4J43FWNVGKS89HR664N",
+        "sourceKey": "mixed-01M9M3J4J43FWNVGKS89HR664N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4J43FWNVGKS89HR664N",
+        "sourceKey": "mixed-01M9M3J4J43FWNVGKS89HR664N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4JNY13QNF73SGCQPAZQ",
+        "sourceKey": "mixed-01M9M3J4JNY13QNF73SGCQPAZQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4JNY13QNF73SGCQPAZQ",
+        "sourceKey": "mixed-01M9M3J4JNY13QNF73SGCQPAZQ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

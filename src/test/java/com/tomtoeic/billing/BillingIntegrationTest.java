@@ -118,31 +118,32 @@ class BillingIntegrationTest {
     }
 
     @Test
-    void plansEndpointIsPublicAndReturnsSeededPlans() throws Exception {
+    @org.springframework.transaction.annotation.Transactional
+    @Sql("/db/migration/V38__premium_periods.sql")
+    void premiumCatalogMatchesCheckoutAndRetiresOldOffers() throws Exception {
         var result = readBody(call("GET", "/api/billing/plans", null, null)
             .andExpect(status().isOk())
             .andExpect(jsonPath("$.stubMode").value(true))
-            .andExpect(jsonPath("$.plans.length()").value(4))
-            .andReturn());
-
-        JsonNode plans = result.path("plans");
-        assertThat(plans.get(0).path("code").asText()).isEqualTo("PRO_MONTHLY");
-        assertThat(plans.get(0).path("priceVnd").asInt()).isEqualTo(149000);
-        assertThat(plans.get(0).path("durationDays").asInt()).isEqualTo(30);
-        assertThat(plans.get(0).path("aiDailyLimit").asInt()).isEqualTo(60);
-
-        assertThat(plans.get(1).path("code").asText()).isEqualTo("PRO_QUARTERLY");
-        assertThat(plans.get(1).path("priceVnd").asInt()).isEqualTo(349000);
-        assertThat(plans.get(1).path("durationDays").asInt()).isEqualTo(90);
-
-        assertThat(plans.get(2).path("code").asText()).isEqualTo("PRO_YEARLY");
-        assertThat(plans.get(2).path("priceVnd").asInt()).isEqualTo(990000);
-        assertThat(plans.get(2).path("durationDays").asInt()).isEqualTo(365);
-
-        assertThat(plans.get(3).path("code").asText()).isEqualTo("INTENSIVE_MONTHLY");
-        assertThat(plans.get(3).path("priceVnd").asInt()).isEqualTo(499000);
-        assertThat(plans.get(3).path("durationDays").asInt()).isEqualTo(30);
-        assertThat(plans.get(3).path("aiDailyLimit").asInt()).isEqualTo(200);
+            .andExpect(jsonPath("$.plans.length()").value(3)).andReturn());
+        var codes = List.of("PREMIUM_MONTHLY", "PREMIUM_QUARTERLY", "PREMIUM_YEARLY");
+        var prices = List.of(59000, 149000, 399000);
+        var days = List.of(30, 90, 365);
+        for (int i = 0; i < codes.size(); i++) {
+            var plan = result.path("plans").get(i);
+            assertThat(plan.path("code").asText()).isEqualTo(codes.get(i));
+            assertThat(plan.path("priceVnd").asInt()).isEqualTo(prices.get(i));
+            assertThat(plan.path("durationDays").asInt()).isEqualTo(days.get(i));
+            assertThat(plan.path("aiDailyLimit").asInt()).isEqualTo(60);
+            call("POST", "/api/billing/orders", user, json.createObjectNode().put("planCode", codes.get(i)))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.tier").value("INTENSIVE"))
+                .andExpect(jsonPath("$.amountVnd").value(prices.get(i)))
+                .andExpect(jsonPath("$.durationDays").value(days.get(i)));
+        }
+        for (String code : List.of("PRO_MONTHLY", "PRO_QUARTERLY", "PRO_YEARLY", "INTENSIVE_MONTHLY")) {
+            call("POST", "/api/billing/orders", user, json.createObjectNode().put("planCode", code))
+                .andExpect(status().isBadRequest());
+        }
     }
 
     @Test

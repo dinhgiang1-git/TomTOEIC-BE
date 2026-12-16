@@ -1,0 +1,618 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-would-rather-past",
+  "lessonId": "01M9N7YFZTTYZ4RT5TYPYF3RK8",
+  "sourceSha256": "25ccf7f48cb489f37b74b62c60c26006c0be14fc2d6080747a78141b21828ef7",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFZTTYZ4RT5TYPYF3RK9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFZTTYZ4RT5TYPYF3RK9-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG02AK51NKEBDTFRRVTD",
+          "blankStart": 11,
+          "blankEnd": 27,
+          "options": [
+            "would rather you",
+            "rather would you",
+            "would you rather",
+            "you would rather"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would rather you». Khi muốn người khác làm một việc ở bây giờ hay sắp tới, bạn đặt chủ ngữ mới (you, he, the team…) ngay sau would rather, rồi chia động từ ở quá khứ đơn. Dạng quá khứ ở đây không nói về quá khứ. Nó chỉ cho biết việc đó mới là điều mong muốn, chưa thành sự thật, giống had trong If I had more time. Ví dụ: I'd rather you sent the report today. Câu này nghe mềm hơn câu mệnh lệnh nên rất hợp khi nhờ đồng nghiệp, khách hàng.",
+            "Đặt «would» trước «rather» trong cụm «would rather you».",
+            "«you» đứng sau «rather» theo trật tự «would rather you».",
+            "«you» ở cuối cụm «would rather you», sau «rather»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFZTTYZ4RT5TYPYF3RK9-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFZVC3TSTAY166RPS8PY",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "rather sent you",
+            "sent rather you",
+            "rather you sent",
+            "you rather sent"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«sent» đứng sau «you» theo trật tự «rather you sent».",
+            "«sent» ở cuối cụm «rather you sent», sau «you».",
+            "Trong câu này dùng «rather you sent». Khi muốn người khác làm một việc ở bây giờ hay sắp tới, bạn đặt chủ ngữ mới (you, he, the team…) ngay sau would rather, rồi chia động từ ở quá khứ đơn. Dạng quá khứ ở đây không nói về quá khứ. Nó chỉ cho biết việc đó mới là điều mong muốn, chưa thành sự thật, giống had trong If I had more time. Ví dụ: I'd rather you sent the report today. Câu này nghe mềm hơn câu mệnh lệnh nên rất hợp khi nhờ đồng nghiệp, khách hàng.",
+            "Đặt «rather» trước «you» trong cụm «rather you sent»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFZTTYZ4RT5TYPYF3RK9-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFZW84E583A065PTD00Y",
+          "tokens": [
+            "My",
+            "would",
+            "manager",
+            "rather",
+            "we",
+            "finished",
+            "the",
+            "report",
+            "before",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "manager would rather",
+            "manager rather would",
+            "rather manager would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «manager» trước «would» trong cụm «manager would rather». Khi muốn người khác làm một việc ở bây giờ hay sắp tới, bạn đặt chủ ngữ mới (you, he, the team…) ngay sau would rather, rồi chia động từ ở quá khứ đơn. Dạng quá khứ ở đây không nói về quá khứ. Nó chỉ cho biết việc đó mới là điều mong muốn, chưa thành sự thật, giống had trong If I had more time. Ví dụ: I'd rather you sent the report today. Câu này nghe mềm hơn câu mệnh lệnh nên rất hợp khi nhờ đồng nghiệp, khách hàng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather + S2 + V2/V-ed · Would you rather + S2 + V2/V-ed?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFZVC3TSTAY166RPS8PY",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn người khác làm một việc ở bây giờ hay sắp tới, bạn đặt chủ ngữ mới (you, he, the team…) ngay sau would rather, rồi chia động từ ở quá khứ đơn. Dạng quá khứ ở đây không nói về quá khứ. Nó chỉ cho biết việc đó mới là điều mong muốn, chưa thành sự thật, giống had trong If I had more time. Ví dụ: I'd rather you sent the report today. Câu này nghe mềm hơn câu mệnh lệnh nên rất hợp khi nhờ đồng nghiệp, khách hàng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather + S2 + V2/V-ed · Would you rather + S2 + V2/V-ed?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFZVC3TSTAY166RPS8PY": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFZW84E583A065PTD00Y": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG08J053WVMHEDG00QPK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG08J053WVMHEDG00QPK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG09S418WHY33TM62HGB",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "didn't rather you",
+            "you rather didn't",
+            "rather didn't you",
+            "rather you didn't"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«didn't» ở cuối cụm «rather you didn't», sau «you».",
+            "Đặt «rather» trước «you» trong cụm «rather you didn't».",
+            "«didn't» đứng sau «you» theo trật tự «rather you didn't».",
+            "Trong câu này dùng «rather you didn't». Muốn người khác đừng làm một việc ở bây giờ hay sắp tới, bạn chia động từ sau chủ ngữ mới ở dạng phủ định quá khứ: didn't + động từ nguyên thể. Ví dụ: I'd rather you didn't call me after ten. Khi có người xin phép, chỉ cần đáp I'd rather you didn't, nghĩa là tôi nghĩ bạn đừng làm thì hơn, một cách từ chối rất nhẹ nhàng."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG08J053WVMHEDG00QPK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG0AGABMFG78M2K5YK30",
+          "blankStart": 25,
+          "blankEnd": 39,
+          "options": [
+            "I'd you rather",
+            "you I'd rather",
+            "I'd rather you",
+            "rather I'd you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«you» đứng sau «rather» theo trật tự «I'd rather you».",
+            "«you» ở cuối cụm «I'd rather you», sau «rather».",
+            "Trong câu này dùng «I'd rather you». Muốn người khác đừng làm một việc ở bây giờ hay sắp tới, bạn chia động từ sau chủ ngữ mới ở dạng phủ định quá khứ: didn't + động từ nguyên thể. Ví dụ: I'd rather you didn't call me after ten. Khi có người xin phép, chỉ cần đáp I'd rather you didn't, nghĩa là tôi nghĩ bạn đừng làm thì hơn, một cách từ chối rất nhẹ nhàng.",
+            "Đặt «I'd» trước «rather» trong cụm «I'd rather you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG08J053WVMHEDG00QPK-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG0AGABMFG78M2K5YK31",
+          "tokens": [
+            "My",
+            "would",
+            "manager",
+            "rather",
+            "we",
+            "didn't",
+            "discuss",
+            "salaries",
+            "with",
+            "clients."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "manager would rather",
+            "rather manager would",
+            "manager rather would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «manager» trước «would» trong cụm «manager would rather». Muốn người khác đừng làm một việc ở bây giờ hay sắp tới, bạn chia động từ sau chủ ngữ mới ở dạng phủ định quá khứ: didn't + động từ nguyên thể. Ví dụ: I'd rather you didn't call me after ten. Khi có người xin phép, chỉ cần đáp I'd rather you didn't, nghĩa là tôi nghĩ bạn đừng làm thì hơn, một cách từ chối rất nhẹ nhàng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather + S2 + didn't + V · I'd rather you didn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG09S418WHY33TM62HGB",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn người khác đừng làm một việc ở bây giờ hay sắp tới, bạn chia động từ sau chủ ngữ mới ở dạng phủ định quá khứ: didn't + động từ nguyên thể. Ví dụ: I'd rather you didn't call me after ten. Khi có người xin phép, chỉ cần đáp I'd rather you didn't, nghĩa là tôi nghĩ bạn đừng làm thì hơn, một cách từ chối rất nhẹ nhàng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather + S2 + didn't + V · I'd rather you didn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG09S418WHY33TM62HGB": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG0AGABMFG78M2K5YK30": [
+            {
+              "start": 25,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG0AGABMFG78M2K5YK31": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG0NBAQXA3XEVC96S1E1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG0NBAQXA3XEVC96S1E1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG0QNG3QSXJYDHJV7W25",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "rather you were",
+            "you rather were",
+            "were rather you",
+            "rather were you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «rather you were». Khi động từ sau chủ ngữ mới là be, bạn cũng lùi về quá khứ. Với you, we, they và danh từ số nhiều thì dùng were. Với I, he, she, it và danh từ số ít thì dùng được cả were lẫn was: were trang trọng hơn, was hay gặp khi nói chuyện. Ví dụ: I'd rather he were here for the meeting.",
+            "Đặt «rather» trước «you» trong cụm «rather you were».",
+            "«were» ở cuối cụm «rather you were», sau «you».",
+            "«were» đứng sau «you» theo trật tự «rather you were»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG0NBAQXA3XEVC96S1E1-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG0Z7B1TMMMWRVQH2D86",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "were rather you",
+            "rather you were",
+            "you rather were",
+            "rather were you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«were» ở cuối cụm «rather you were», sau «you».",
+            "Trong câu này dùng «rather you were». Khi động từ sau chủ ngữ mới là be, bạn cũng lùi về quá khứ. Với you, we, they và danh từ số nhiều thì dùng were. Với I, he, she, it và danh từ số ít thì dùng được cả were lẫn was: were trang trọng hơn, was hay gặp khi nói chuyện. Ví dụ: I'd rather he were here for the meeting.",
+            "Đặt «rather» trước «you» trong cụm «rather you were».",
+            "«were» đứng sau «you» theo trật tự «rather you were»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG0NBAQXA3XEVC96S1E1-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG0RN7FK3WPVTY4SF829",
+          "tokens": [
+            "My",
+            "would",
+            "mother",
+            "rather",
+            "I",
+            "weren't",
+            "so",
+            "busy",
+            "at",
+            "weekends."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "mother rather would",
+            "rather mother would",
+            "mother would rather"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «mother» trước «would» trong cụm «mother would rather». Khi động từ sau chủ ngữ mới là be, bạn cũng lùi về quá khứ. Với you, we, they và danh từ số nhiều thì dùng were. Với I, he, she, it và danh từ số ít thì dùng được cả were lẫn was: were trang trọng hơn, was hay gặp khi nói chuyện. Ví dụ: I'd rather he were here for the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather + you/we/they + were (not) · I/he/she/it + were/was (not)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG0QNG3QSXJYDHJV7W25",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi động từ sau chủ ngữ mới là be, bạn cũng lùi về quá khứ. Với you, we, they và danh từ số nhiều thì dùng were. Với I, he, she, it và danh từ số ít thì dùng được cả were lẫn was: were trang trọng hơn, was hay gặp khi nói chuyện. Ví dụ: I'd rather he were here for the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather + you/we/they + were (not) · I/he/she/it + were/was (not)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG0QNG3QSXJYDHJV7W25": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG0RN7FK3WPVTY4SF829": [
+            {
+              "start": 3,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG14GC89M8E3BKFZM0Y5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG14GC89M8E3BKFZM0Y5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG157VDYMWZWCFXVXFYS",
+          "blankStart": 3,
+          "blankEnd": 23,
+          "options": [
+            "rather manager would",
+            "would manager rather",
+            "manager rather would",
+            "manager would rather"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«rather» ở cuối cụm «manager would rather», sau «would».",
+            "Đặt «manager» trước «would» trong cụm «manager would rather».",
+            "«rather» đứng sau «would» theo trật tự «manager would rather».",
+            "Trong câu này dùng «manager would rather». Khi việc người khác làm hay không làm đã nằm trong quá khứ, sau chủ ngữ mới bạn dùng had + V3 (quá khứ phân từ), phủ định là hadn't + V3. Câu luôn nói điều ngược với sự thật. I'd rather you hadn't told him nghĩa là bạn đã kể rồi và tôi không vui. I'd rather you had asked me first nghĩa là bạn đã không hỏi tôi."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG14GC89M8E3BKFZM0Y5-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG195D6KV2EQ2ADJD2E5",
+          "blankStart": 3,
+          "blankEnd": 23,
+          "options": [
+            "parents would rather",
+            "parents rather would",
+            "rather parents would",
+            "would parents rather"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «parents would rather». Khi việc người khác làm hay không làm đã nằm trong quá khứ, sau chủ ngữ mới bạn dùng had + V3 (quá khứ phân từ), phủ định là hadn't + V3. Câu luôn nói điều ngược với sự thật. I'd rather you hadn't told him nghĩa là bạn đã kể rồi và tôi không vui. I'd rather you had asked me first nghĩa là bạn đã không hỏi tôi.",
+            "«rather» đứng sau «would» theo trật tự «parents would rather».",
+            "«rather» ở cuối cụm «parents would rather», sau «would».",
+            "Đặt «parents» trước «would» trong cụm «parents would rather»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG14GC89M8E3BKFZM0Y5-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG1A7057CH90ZF9BZFSY",
+          "tokens": [
+            "The",
+            "would",
+            "client",
+            "rather",
+            "we",
+            "had",
+            "sent",
+            "the",
+            "samples",
+            "by",
+            "air."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "rather client would",
+            "client would rather",
+            "client rather would"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «client» trước «would» trong cụm «client would rather». Khi việc người khác làm hay không làm đã nằm trong quá khứ, sau chủ ngữ mới bạn dùng had + V3 (quá khứ phân từ), phủ định là hadn't + V3. Câu luôn nói điều ngược với sự thật. I'd rather you hadn't told him nghĩa là bạn đã kể rồi và tôi không vui. I'd rather you had asked me first nghĩa là bạn đã không hỏi tôi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather + S2 + had + V3 · S + would rather + S2 + hadn't + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG14GC89M8E3BKFZM0Y6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi việc người khác làm hay không làm đã nằm trong quá khứ, sau chủ ngữ mới bạn dùng had + V3 (quá khứ phân từ), phủ định là hadn't + V3. Câu luôn nói điều ngược với sự thật. I'd rather you hadn't told him nghĩa là bạn đã kể rồi và tôi không vui. I'd rather you had asked me first nghĩa là bạn đã không hỏi tôi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather + S2 + had + V3 · S + would rather + S2 + hadn't + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG157VDYMWZWCFXVXFYS": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG1KKPC6R7029DMPC31S",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG1KKPC6R7029DMPC31S-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG1MQQS7MYK124VCC64V",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "not rather attend",
+            "rather attend not",
+            "attend rather not",
+            "rather not attend"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «rather» trước «not» trong cụm «rather not attend».",
+            "«attend» đứng sau «not» theo trật tự «rather not attend».",
+            "«attend» ở cuối cụm «rather not attend», sau «not».",
+            "Trong câu này dùng «rather not attend». Trước khi chia động từ, hãy xem ngay sau rather có chủ ngữ mới hay không. Nếu chính người nói làm việc đó thì động từ đi thẳng sau rather ở dạng nguyên thể: I'd rather stay, I'd rather not stay. Nếu người khác làm thì phải có chủ ngữ mới và động từ lùi về quá khứ: I'd rather you stayed, I'd rather you didn't stay."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG1KKPC6R7029DMPC31S-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG1MQQS7MYK124VCC64W",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "would her rather",
+            "would rather her",
+            "rather would her",
+            "her would rather"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«her» đứng sau «rather» theo trật tự «would rather her».",
+            "Trong câu này dùng «would rather her». Trước khi chia động từ, hãy xem ngay sau rather có chủ ngữ mới hay không. Nếu chính người nói làm việc đó thì động từ đi thẳng sau rather ở dạng nguyên thể: I'd rather stay, I'd rather not stay. Nếu người khác làm thì phải có chủ ngữ mới và động từ lùi về quá khứ: I'd rather you stayed, I'd rather you didn't stay.",
+            "Đặt «would» trước «rather» trong cụm «would rather her».",
+            "«her» ở cuối cụm «would rather her», sau «rather»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG1KKPC6R7029DMPC31S-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG1NACH5MT2YHY8YYW6X",
+          "tokens": [
+            "He'd",
+            "not",
+            "rather",
+            "lend",
+            "money",
+            "to",
+            "friends,",
+            "and",
+            "he'd",
+            "rather",
+            "they",
+            "didn't",
+            "ask."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "rather not lend",
+            "lend rather not",
+            "rather lend not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «rather» trước «not» trong cụm «rather not lend». Trước khi chia động từ, hãy xem ngay sau rather có chủ ngữ mới hay không. Nếu chính người nói làm việc đó thì động từ đi thẳng sau rather ở dạng nguyên thể: I'd rather stay, I'd rather not stay. Nếu người khác làm thì phải có chủ ngữ mới và động từ lùi về quá khứ: I'd rather you stayed, I'd rather you didn't stay."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would rather + (not) + V ↔ S + would rather + S2 + V2 / didn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG1KKPC6R7029DMPC31T",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trước khi chia động từ, hãy xem ngay sau rather có chủ ngữ mới hay không. Nếu chính người nói làm việc đó thì động từ đi thẳng sau rather ở dạng nguyên thể: I'd rather stay, I'd rather not stay. Nếu người khác làm thì phải có chủ ngữ mới và động từ lùi về quá khứ: I'd rather you stayed, I'd rather you didn't stay.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would rather + (not) + V ↔ S + would rather + S2 + V2 / didn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG1MQQS7MYK124VCC64V": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG1MQQS7MYK124VCC64W": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG1NACH5MT2YHY8YYW6X": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFZTTYZ4RT5TYPYF3RK9",
+        "sourceKey": "mixed-01M9N7YFZTTYZ4RT5TYPYF3RK9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFZTTYZ4RT5TYPYF3RK9",
+        "sourceKey": "mixed-01M9N7YFZTTYZ4RT5TYPYF3RK9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG08J053WVMHEDG00QPK",
+        "sourceKey": "mixed-01M9N7YG08J053WVMHEDG00QPK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG08J053WVMHEDG00QPK",
+        "sourceKey": "mixed-01M9N7YG08J053WVMHEDG00QPK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG0NBAQXA3XEVC96S1E1",
+        "sourceKey": "mixed-01M9N7YG0NBAQXA3XEVC96S1E1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG0NBAQXA3XEVC96S1E1",
+        "sourceKey": "mixed-01M9N7YG0NBAQXA3XEVC96S1E1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG14GC89M8E3BKFZM0Y5",
+        "sourceKey": "mixed-01M9N7YG14GC89M8E3BKFZM0Y5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG14GC89M8E3BKFZM0Y5",
+        "sourceKey": "mixed-01M9N7YG14GC89M8E3BKFZM0Y5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG1KKPC6R7029DMPC31S",
+        "sourceKey": "mixed-01M9N7YG1KKPC6R7029DMPC31S-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG1KKPC6R7029DMPC31S",
+        "sourceKey": "mixed-01M9N7YG1KKPC6R7029DMPC31S-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

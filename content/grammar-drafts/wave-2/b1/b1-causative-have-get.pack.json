@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-causative-have-get",
+  "lessonId": "01M9M3J6YN5X43RV58YGTVJM5P",
+  "sourceSha256": "d74d7857a28f2f842b66d37c2961627feb40a80510c5eee9f601704309865144",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6YN5X43RV58YGTVJM5Q",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6YN5X43RV58YGTVJM5Q-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6YR7KG519NRBA4FQDPY",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "usually have our",
+            "usually our have",
+            "have usually our",
+            "our usually have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «usually have our». Dùng khi một việc không do bạn tự làm mà do người khác làm cho bạn, thường là người bạn trả tiền như thợ cắt tóc, thợ sửa xe. Công thức: have + tân ngữ (thứ được làm) + V3, tức quá khứ phân từ. So sánh: I cut my hair là tôi tự cắt tóc, còn I had my hair cut là tôi ra tiệm để thợ cắt cho.",
+            "«our» đứng sau «have» theo trật tự «usually have our».",
+            "Đặt «usually» trước «have» trong cụm «usually have our».",
+            "«our» ở cuối cụm «usually have our», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6YN5X43RV58YGTVJM5Q-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6YR7KG519NRBA4FQDQ2",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "have parents their",
+            "parents have their",
+            "their parents have",
+            "parents their have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «parents» trước «have» trong cụm «parents have their».",
+            "Trong câu này dùng «parents have their». Dùng khi một việc không do bạn tự làm mà do người khác làm cho bạn, thường là người bạn trả tiền như thợ cắt tóc, thợ sửa xe. Công thức: have + tân ngữ (thứ được làm) + V3, tức quá khứ phân từ. So sánh: I cut my hair là tôi tự cắt tóc, còn I had my hair cut là tôi ra tiệm để thợ cắt cho.",
+            "«their» ở cuối cụm «parents have their», sau «have».",
+            "«their» đứng sau «have» theo trật tự «parents have their»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6YN5X43RV58YGTVJM5Q-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6YW8JTXHHVJ5T0J8NHF",
+          "tokens": [
+            "I",
+            "my",
+            "have",
+            "suits",
+            "dry-cleaned",
+            "before",
+            "every",
+            "business",
+            "trip."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have my suits",
+            "suits have my",
+            "have suits my"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «have» trước «my» trong cụm «have my suits». Dùng khi một việc không do bạn tự làm mà do người khác làm cho bạn, thường là người bạn trả tiền như thợ cắt tóc, thợ sửa xe. Công thức: have + tân ngữ (thứ được làm) + V3, tức quá khứ phân từ. So sánh: I cut my hair là tôi tự cắt tóc, còn I had my hair cut là tôi ra tiệm để thợ cắt cho."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have + O + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6YP9QK84HHA8YCBVH7X",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi một việc không do bạn tự làm mà do người khác làm cho bạn, thường là người bạn trả tiền như thợ cắt tóc, thợ sửa xe. Công thức: have + tân ngữ (thứ được làm) + V3, tức quá khứ phân từ. So sánh: I cut my hair là tôi tự cắt tóc, còn I had my hair cut là tôi ra tiệm để thợ cắt cho.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have + O + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6YR7KG519NRBA4FQDPY": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6YZQMR2N0Y12J83PG1V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6YZQMR2N0Y12J83PG1V-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6YZQMR2N0Y12J83PG27",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "get usually my",
+            "my usually get",
+            "usually get my",
+            "usually my get"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «usually» trước «get» trong cụm «usually get my».",
+            "«my» ở cuối cụm «usually get my», sau «get».",
+            "Trong câu này dùng «usually get my». Get dùng được y như have trong kiểu câu này, nghĩa không đổi: get + tân ngữ + V3. Get nghe thân mật hơn, hay dùng khi nói chuyện với bạn bè, đồng nghiệp; have hơi trang trọng hơn, hợp với email hay thư công việc. Ví dụ: We got the sofa cleaned last week.",
+            "«my» đứng sau «get» theo trật tự «usually get my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6YZQMR2N0Y12J83PG1V-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6ZA7BAW237XWWW6JJQR",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "get windows the",
+            "windows get the",
+            "the get windows",
+            "get the windows"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«windows» đứng sau «the» theo trật tự «get the windows».",
+            "«windows» ở cuối cụm «get the windows», sau «the».",
+            "Đặt «get» trước «the» trong cụm «get the windows».",
+            "Trong câu này dùng «get the windows». Get dùng được y như have trong kiểu câu này, nghĩa không đổi: get + tân ngữ + V3. Get nghe thân mật hơn, hay dùng khi nói chuyện với bạn bè, đồng nghiệp; have hơi trang trọng hơn, hợp với email hay thư công việc. Ví dụ: We got the sofa cleaned last week."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6YZQMR2N0Y12J83PG1V-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6YZQMR2N0Y12J83PG1W",
+          "tokens": [
+            "I",
+            "my",
+            "got",
+            "phone",
+            "screen",
+            "fixed",
+            "at",
+            "the",
+            "shopping",
+            "centre."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "phone got my",
+            "got phone my",
+            "got my phone"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «got» trước «my» trong cụm «got my phone». Get dùng được y như have trong kiểu câu này, nghĩa không đổi: get + tân ngữ + V3. Get nghe thân mật hơn, hay dùng khi nói chuyện với bạn bè, đồng nghiệp; have hơi trang trọng hơn, hợp với email hay thư công việc. Ví dụ: We got the sofa cleaned last week."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + get + O + V3 (= have + O + V3)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6YZQMR2N0Y12J83PG1W",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Get dùng được y như have trong kiểu câu này, nghĩa không đổi: get + tân ngữ + V3. Get nghe thân mật hơn, hay dùng khi nói chuyện với bạn bè, đồng nghiệp; have hơi trang trọng hơn, hợp với email hay thư công việc. Ví dụ: We got the sofa cleaned last week.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + get + O + V3 (= have + O + V3)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6YZQMR2N0Y12J83PG1W": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6ZE6AEZJ56HBRGW4EV5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6ZE6AEZJ56HBRGW4EV5-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6ZK3T3RKFTFN8NDRZ4H",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "have can your",
+            "can have your",
+            "can your have",
+            "your can have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «can» trước «have» trong cụm «can have your».",
+            "Trong câu này dùng «can have your». Kiểu câu này nói được về hiện tại, quá khứ hay tương lai, và chỉ have (hoặc get) đổi dạng, giống have trong have lunch. Hiện tại đơn dùng has với he, she, it; hiện tại tiếp diễn dùng am, is, are having; quá khứ đơn dùng had; sau will, be going to, can, need to thì dùng have nguyên dạng. Ví dụ: She is having her kitchen redesigned this month.",
+            "«your» đứng sau «have» theo trật tự «can have your».",
+            "«your» ở cuối cụm «can have your», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6ZE6AEZJ56HBRGW4EV5-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6ZK3T3RKFTFN8NDRZ4Y",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "hotel can have",
+            "hotel have can",
+            "can hotel have",
+            "have hotel can"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «hotel can have». Kiểu câu này nói được về hiện tại, quá khứ hay tương lai, và chỉ have (hoặc get) đổi dạng, giống have trong have lunch. Hiện tại đơn dùng has với he, she, it; hiện tại tiếp diễn dùng am, is, are having; quá khứ đơn dùng had; sau will, be going to, can, need to thì dùng have nguyên dạng. Ví dụ: She is having her kitchen redesigned this month.",
+            "«have» đứng sau «can» theo trật tự «hotel can have».",
+            "Đặt «hotel» trước «can» trong cụm «hotel can have».",
+            "«have» ở cuối cụm «hotel can have», sau «can»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6ZE6AEZJ56HBRGW4EV5-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6ZE6AEZJ56HBRGW4EV9",
+          "tokens": [
+            "You",
+            "need",
+            "have",
+            "to",
+            "your",
+            "passport",
+            "renewed",
+            "before",
+            "your",
+            "trip",
+            "to",
+            "Japan."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to have your",
+            "to your have",
+            "your to have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «to» trước «have» trong cụm «to have your». Kiểu câu này nói được về hiện tại, quá khứ hay tương lai, và chỉ have (hoặc get) đổi dạng, giống have trong have lunch. Hiện tại đơn dùng has với he, she, it; hiện tại tiếp diễn dùng am, is, are having; quá khứ đơn dùng had; sau will, be going to, can, need to thì dùng have nguyên dạng. Ví dụ: She is having her kitchen redesigned this month."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "has / am having / had / will have / can have + O + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6ZE6AEZJ56HBRGW4EV6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Kiểu câu này nói được về hiện tại, quá khứ hay tương lai, và chỉ have (hoặc get) đổi dạng, giống have trong have lunch. Hiện tại đơn dùng has với he, she, it; hiện tại tiếp diễn dùng am, is, are having; quá khứ đơn dùng had; sau will, be going to, can, need to thì dùng have nguyên dạng. Ví dụ: She is having her kitchen redesigned this month.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc has / am having / had / will have / can have + O + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6ZE6AEZJ56HBRGW4EV9": [
+            {
+              "start": 9,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6ZK3T3RKFTFN8NDRZ52",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6ZK3T3RKFTFN8NDRZ52-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6ZWM4NDFC02NBCBYVV3",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "do have you",
+            "do you have",
+            "you do have",
+            "have do you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «you» theo trật tự «do you have».",
+            "Trong câu này dùng «do you have». Have trong kiểu câu này là động từ thường, giống have trong have breakfast. Vì vậy ở hiện tại đơn và quá khứ đơn, câu phủ định và câu hỏi phải mượn do, does, did, rồi have trở về nguyên dạng, còn V3 giữ nguyên. Ví dụ: Did you have the heating repaired?",
+            "Đặt «do» trước «you» trong cụm «do you have».",
+            "«have» ở cuối cụm «do you have», sau «you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6ZK3T3RKFTFN8NDRZ52-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6ZYAKBY71PG44AY5CC8",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "do have you",
+            "do you have",
+            "have do you",
+            "you do have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «you» theo trật tự «do you have».",
+            "Trong câu này dùng «do you have». Have trong kiểu câu này là động từ thường, giống have trong have breakfast. Vì vậy ở hiện tại đơn và quá khứ đơn, câu phủ định và câu hỏi phải mượn do, does, did, rồi have trở về nguyên dạng, còn V3 giữ nguyên. Ví dụ: Did you have the heating repaired?",
+            "«have» ở cuối cụm «do you have», sau «you».",
+            "Đặt «do» trước «you» trong cụm «do you have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6ZK3T3RKFTFN8NDRZ52-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6ZK3T3RKFTFN8NDRZ53",
+          "tokens": [
+            "Did",
+            "have",
+            "you",
+            "the",
+            "brakes",
+            "checked",
+            "before",
+            "the",
+            "trip?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you the have",
+            "you have the",
+            "the you have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «have» trong cụm «you have the». Have trong kiểu câu này là động từ thường, giống have trong have breakfast. Vì vậy ở hiện tại đơn và quá khứ đơn, câu phủ định và câu hỏi phải mượn do, does, did, rồi have trở về nguyên dạng, còn V3 giữ nguyên. Ví dụ: Did you have the heating repaired?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't / didn't + have + O + V3 · Do / Does / Did + S + have + O + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6ZK3T3RKFTFN8NDRZ53",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Have trong kiểu câu này là động từ thường, giống have trong have breakfast. Vì vậy ở hiện tại đơn và quá khứ đơn, câu phủ định và câu hỏi phải mượn do, does, did, rồi have trở về nguyên dạng, còn V3 giữ nguyên. Ví dụ: Did you have the heating repaired?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't / didn't + have + O + V3 · Do / Does / Did + S + have + O + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6ZWM4NDFC02NBCBYVV3": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6ZK3T3RKFTFN8NDRZ53": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J707J5JWTD82BWBH5CEC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J707J5JWTD82BWBH5CEC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J707J5JWTD82BWBH5CEG",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "had neighbour his",
+            "neighbour his had",
+            "his neighbour had",
+            "neighbour had his"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «neighbour» trước «had» trong cụm «neighbour had his».",
+            "«his» đứng sau «had» theo trật tự «neighbour had his».",
+            "«his» ở cuối cụm «neighbour had his», sau «had».",
+            "Trong câu này dùng «neighbour had his». Kiểu câu have + tân ngữ + V3 còn dùng để kể chuyện không may: người khác gây ra việc đó, còn bạn là người chịu thiệt chứ không nhờ ai cả. Với nghĩa này người ta thường dùng have, hay gặp nhất ở quá khứ had. Ví dụ: Hùng had his motorbike stolen outside the cinema."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J707J5JWTD82BWBH5CEC-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J707J5JWTD82BWBH5CEM",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "its shop had",
+            "shop had its",
+            "had shop its",
+            "shop its had"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«its» ở cuối cụm «shop had its», sau «had».",
+            "Trong câu này dùng «shop had its». Kiểu câu have + tân ngữ + V3 còn dùng để kể chuyện không may: người khác gây ra việc đó, còn bạn là người chịu thiệt chứ không nhờ ai cả. Với nghĩa này người ta thường dùng have, hay gặp nhất ở quá khứ had. Ví dụ: Hùng had his motorbike stolen outside the cinema.",
+            "Đặt «shop» trước «had» trong cụm «shop had its».",
+            "«its» đứng sau «had» theo trật tự «shop had its»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J707J5JWTD82BWBH5CEC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J707J5JWTD82BWBH5CEQ",
+          "tokens": [
+            "The",
+            "had",
+            "company",
+            "its",
+            "website",
+            "attacked",
+            "yesterday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "its company had",
+            "company had its",
+            "company its had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «company» trước «had» trong cụm «company had its». Kiểu câu have + tân ngữ + V3 còn dùng để kể chuyện không may: người khác gây ra việc đó, còn bạn là người chịu thiệt chứ không nhờ ai cả. Với nghĩa này người ta thường dùng have, hay gặp nhất ở quá khứ had. Ví dụ: Hùng had his motorbike stolen outside the cinema."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had + O + V3 (bị ai làm gì)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J707J5JWTD82BWBH5CED",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Kiểu câu have + tân ngữ + V3 còn dùng để kể chuyện không may: người khác gây ra việc đó, còn bạn là người chịu thiệt chứ không nhờ ai cả. Với nghĩa này người ta thường dùng have, hay gặp nhất ở quá khứ had. Ví dụ: Hùng had his motorbike stolen outside the cinema.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had + O + V3 (bị ai làm gì)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J707J5JWTD82BWBH5CEG": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6YN5X43RV58YGTVJM5Q",
+        "sourceKey": "mixed-01M9M3J6YN5X43RV58YGTVJM5Q-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6YN5X43RV58YGTVJM5Q",
+        "sourceKey": "mixed-01M9M3J6YN5X43RV58YGTVJM5Q-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6YZQMR2N0Y12J83PG1V",
+        "sourceKey": "mixed-01M9M3J6YZQMR2N0Y12J83PG1V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6YZQMR2N0Y12J83PG1V",
+        "sourceKey": "mixed-01M9M3J6YZQMR2N0Y12J83PG1V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6ZE6AEZJ56HBRGW4EV5",
+        "sourceKey": "mixed-01M9M3J6ZE6AEZJ56HBRGW4EV5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6ZE6AEZJ56HBRGW4EV5",
+        "sourceKey": "mixed-01M9M3J6ZE6AEZJ56HBRGW4EV5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6ZK3T3RKFTFN8NDRZ52",
+        "sourceKey": "mixed-01M9M3J6ZK3T3RKFTFN8NDRZ52-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6ZK3T3RKFTFN8NDRZ52",
+        "sourceKey": "mixed-01M9M3J6ZK3T3RKFTFN8NDRZ52-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J707J5JWTD82BWBH5CEC",
+        "sourceKey": "mixed-01M9M3J707J5JWTD82BWBH5CEC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J707J5JWTD82BWBH5CEC",
+        "sourceKey": "mixed-01M9M3J707J5JWTD82BWBH5CEC-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

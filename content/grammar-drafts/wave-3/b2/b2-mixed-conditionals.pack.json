@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-mixed-conditionals",
+  "lessonId": "01M9N7YFVV8JXE3BC61YTY1BM8",
+  "sourceSha256": "fbcf41eac1eef8512aa9ca1585542fed48b9c878be4786c2cb105ddd19f287c0",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFVV8JXE3BC61YTY1BM9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFVV8JXE3BC61YTY1BM9-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFVW7RRYHHXRBRDV5Z11",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "I taken had",
+            "taken I had",
+            "had I taken",
+            "I had taken"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«taken» đứng sau «had» theo trật tự «I had taken».",
+            "«taken» ở cuối cụm «I had taken», sau «had».",
+            "Đặt «I» trước «had» trong cụm «I had taken».",
+            "Trong câu này dùng «I had taken». Dùng khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi, rồi nghĩ xem bây giờ mọi thứ sẽ ra sao. Vế if nói về quá khứ nên dùng had + V3 như câu loại 3. Vế kết quả nói về bây giờ nên dùng would + động từ nguyên thể như câu loại 2. Ví dụ: If I had gone to bed earlier, I wouldn't be so tired now (thực tế tối qua tôi thức khuya nên giờ mới mệt)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFVV8JXE3BC61YTY1BM9-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFVX6C2RZ9F8KB19EKHJ",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "we booked had",
+            "had we booked",
+            "booked we had",
+            "we had booked"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«booked» đứng sau «had» theo trật tự «we had booked».",
+            "Đặt «we» trước «had» trong cụm «we had booked».",
+            "«booked» ở cuối cụm «we had booked», sau «had».",
+            "Trong câu này dùng «we had booked». Dùng khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi, rồi nghĩ xem bây giờ mọi thứ sẽ ra sao. Vế if nói về quá khứ nên dùng had + V3 như câu loại 3. Vế kết quả nói về bây giờ nên dùng would + động từ nguyên thể như câu loại 2. Ví dụ: If I had gone to bed earlier, I wouldn't be so tired now (thực tế tối qua tôi thức khuya nên giờ mới mệt)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFVV8JXE3BC61YTY1BM9-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFVX6C2RZ9F8KB19EKHK",
+          "tokens": [
+            "If",
+            "had",
+            "he",
+            "studied",
+            "harder",
+            "at",
+            "university,",
+            "he",
+            "would",
+            "earn",
+            "more",
+            "today."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "he had studied",
+            "he studied had",
+            "studied he had"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «he» trước «had» trong cụm «he had studied». Dùng khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi, rồi nghĩ xem bây giờ mọi thứ sẽ ra sao. Vế if nói về quá khứ nên dùng had + V3 như câu loại 3. Vế kết quả nói về bây giờ nên dùng would + động từ nguyên thể như câu loại 2. Ví dụ: If I had gone to bed earlier, I wouldn't be so tired now (thực tế tối qua tôi thức khuya nên giờ mới mệt)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if + S + had (not) V3, S + would (not) V (now)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFVW7RRYHHXRBRDV5Z11",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi, rồi nghĩ xem bây giờ mọi thứ sẽ ra sao. Vế if nói về quá khứ nên dùng had + V3 như câu loại 3. Vế kết quả nói về bây giờ nên dùng would + động từ nguyên thể như câu loại 2. Ví dụ: If I had gone to bed earlier, I wouldn't be so tired now (thực tế tối qua tôi thức khuya nên giờ mới mệt).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if + S + had (not) V3, S + would (not) V (now)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFVW7RRYHHXRBRDV5Z11": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFVX6C2RZ9F8KB19EKHJ": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFVX6C2RZ9F8KB19EKHK": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFW95EZ28KHD2AJHHCBP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFW95EZ28KHD2AJHHCBP-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFWARDGHGKEFPGBK8HAJ",
+          "blankStart": 19,
+          "blankEnd": 31,
+          "options": [
+            "I would have",
+            "have I would",
+            "I have would",
+            "would I have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I would have». Dùng khi một điều đang đúng bây giờ, như tính cách, khả năng, nơi sống, đã ảnh hưởng tới một việc đã qua, và bạn tưởng tượng điều đó khác đi. Vế if nói trái với sự thật hiện tại nên dùng quá khứ đơn như câu loại 2. Vế kết quả nói về một việc đã qua nên dùng would have + V3 như câu loại 3. Ví dụ: If I weren't afraid of flying, I would have gone to Japan with you last month (thực tế tôi sợ đi máy bay nên đã không đi).",
+            "«have» ở cuối cụm «I would have», sau «would».",
+            "«have» đứng sau «would» theo trật tự «I would have».",
+            "Đặt «I» trước «would» trong cụm «I would have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFW95EZ28KHD2AJHHCBP-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFWARDGHGKEFPGBK8HAK",
+          "blankStart": 24,
+          "blankEnd": 37,
+          "options": [
+            "he have would",
+            "would he have",
+            "have he would",
+            "he would have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» đứng sau «would» theo trật tự «he would have».",
+            "Đặt «he» trước «would» trong cụm «he would have».",
+            "«have» ở cuối cụm «he would have», sau «would».",
+            "Trong câu này dùng «he would have». Dùng khi một điều đang đúng bây giờ, như tính cách, khả năng, nơi sống, đã ảnh hưởng tới một việc đã qua, và bạn tưởng tượng điều đó khác đi. Vế if nói trái với sự thật hiện tại nên dùng quá khứ đơn như câu loại 2. Vế kết quả nói về một việc đã qua nên dùng would have + V3 như câu loại 3. Ví dụ: If I weren't afraid of flying, I would have gone to Japan with you last month (thực tế tôi sợ đi máy bay nên đã không đi)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFW95EZ28KHD2AJHHCBP-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFWBEH6ZB8XD7G8MGMQ1",
+          "tokens": [
+            "If",
+            "she",
+            "didn't",
+            "live",
+            "so",
+            "far",
+            "away,",
+            "would",
+            "she",
+            "have",
+            "come",
+            "to",
+            "my",
+            "birthday",
+            "party."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "she have would",
+            "she would have",
+            "have she would"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she» trước «would» trong cụm «she would have». Dùng khi một điều đang đúng bây giờ, như tính cách, khả năng, nơi sống, đã ảnh hưởng tới một việc đã qua, và bạn tưởng tượng điều đó khác đi. Vế if nói trái với sự thật hiện tại nên dùng quá khứ đơn như câu loại 2. Vế kết quả nói về một việc đã qua nên dùng would have + V3 như câu loại 3. Ví dụ: If I weren't afraid of flying, I would have gone to Japan with you last month (thực tế tôi sợ đi máy bay nên đã không đi)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if + S + V2 / were (not), S + would (not) have V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFWARDGHGKEFPGBK8HAJ",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi một điều đang đúng bây giờ, như tính cách, khả năng, nơi sống, đã ảnh hưởng tới một việc đã qua, và bạn tưởng tượng điều đó khác đi. Vế if nói trái với sự thật hiện tại nên dùng quá khứ đơn như câu loại 2. Vế kết quả nói về một việc đã qua nên dùng would have + V3 như câu loại 3. Ví dụ: If I weren't afraid of flying, I would have gone to Japan with you last month (thực tế tôi sợ đi máy bay nên đã không đi).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if + S + V2 / were (not), S + would (not) have V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFWARDGHGKEFPGBK8HAJ": [
+            {
+              "start": 19,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFWARDGHGKEFPGBK8HAK": [
+            {
+              "start": 24,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFWBEH6ZB8XD7G8MGMQ1": [
+            {
+              "start": 32,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFWQTR2REY5719PAYNVR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFWQTR2REY5719PAYNVR-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFWQTR2REY5719PAYNVS",
+          "blankStart": 24,
+          "blankEnd": 34,
+          "options": [
+            "if now she",
+            "now if she",
+            "now she if",
+            "she now if"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «now» trước «if» trong cụm «now if she».",
+            "Trong câu này dùng «now if she». Trong câu điều kiện về điều không có thật, mỗi vế chọn dạng theo thời gian của chính nó, không theo vế kia. Bạn hỏi từng vế: nói về việc đã qua hay về bây giờ? Vế if đứng sau vế kết quả cũng vậy, và khi đó không cần dấu phẩy: Phuong would be a pilot now if she had passed the flight test.",
+            "«she» đứng sau «if» theo trật tự «now if she».",
+            "«she» ở cuối cụm «now if she», sau «if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFWQTR2REY5719PAYNVR-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFWRA4FVGMZYGXV47H1B",
+          "blankStart": 16,
+          "blankEnd": 32,
+          "options": [
+            "healthier now if",
+            "now healthier if",
+            "healthier if now",
+            "if healthier now"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «healthier now if». Trong câu điều kiện về điều không có thật, mỗi vế chọn dạng theo thời gian của chính nó, không theo vế kia. Bạn hỏi từng vế: nói về việc đã qua hay về bây giờ? Vế if đứng sau vế kết quả cũng vậy, và khi đó không cần dấu phẩy: Phuong would be a pilot now if she had passed the flight test.",
+            "Đặt «healthier» trước «now» trong cụm «healthier now if».",
+            "«if» đứng sau «now» theo trật tự «healthier now if».",
+            "«if» ở cuối cụm «healthier now if», sau «now»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFWQTR2REY5719PAYNVR-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFWSZNPR9ZENFAM4N899",
+          "tokens": [
+            "Tom",
+            "have",
+            "would",
+            "lent",
+            "you",
+            "his",
+            "car",
+            "yesterday",
+            "if",
+            "he",
+            "trusted",
+            "you",
+            "more."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "lent would have",
+            "would have lent",
+            "would lent have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «would» trước «have» trong cụm «would have lent». Trong câu điều kiện về điều không có thật, mỗi vế chọn dạng theo thời gian của chính nó, không theo vế kia. Bạn hỏi từng vế: nói về việc đã qua hay về bây giờ? Vế if đứng sau vế kết quả cũng vậy, và khi đó không cần dấu phẩy: Phuong would be a pilot now if she had passed the flight test."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would (not) V (now) + if + S + had V3 · S + would (not) have V3 + if + S + V2 / were",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFWQTR2REY5719PAYNVS",
+        "anchorSpans": [
+          {
+            "start": 24,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong câu điều kiện về điều không có thật, mỗi vế chọn dạng theo thời gian của chính nó, không theo vế kia. Bạn hỏi từng vế: nói về việc đã qua hay về bây giờ? Vế if đứng sau vế kết quả cũng vậy, và khi đó không cần dấu phẩy: Phuong would be a pilot now if she had passed the flight test.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would (not) V (now) + if + S + had V3 · S + would (not) have V3 + if + S + V2 / were."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFWQTR2REY5719PAYNVS": [
+            {
+              "start": 24,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFWRA4FVGMZYGXV47H1B": [
+            {
+              "start": 16,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFWSZNPR9ZENFAM4N899": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFX6D4T1WWX28RGYHVPA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFX6D4T1WWX28RGYHVPA-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFX7QG2TK7XASWE1X67X",
+          "blankStart": 27,
+          "blankEnd": 45,
+          "options": [
+            "listened he'd have",
+            "have he'd listened",
+            "he'd have listened",
+            "he'd listened have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«listened» ở cuối cụm «he'd have listened», sau «have».",
+            "Đặt «he'd» trước «have» trong cụm «he'd have listened».",
+            "Trong câu này dùng «he'd have listened». Khi nói và khi viết thân mật như tin nhắn, had và would đều hay được viết gọn thành 'd. Muốn biết 'd là gì, bạn nhìn từ đứng ngay sau nó: trong vế if, sau 'd là V3 nên 'd là had; trong vế kết quả, sau 'd là động từ nguyên thể hoặc have + V3 nên 'd là would. Ví dụ: If you'd told me earlier, I'd be there now nghĩa là If you had told me earlier, I would be there now.",
+            "«listened» đứng sau «have» theo trật tự «he'd have listened»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFX6D4T1WWX28RGYHVPA-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFX8MV7SKZQTPZ5D07HR",
+          "blankStart": 34,
+          "blankEnd": 47,
+          "options": [
+            "I'd gone have",
+            "have I'd gone",
+            "I'd have gone",
+            "gone I'd have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«gone» đứng sau «have» theo trật tự «I'd have gone».",
+            "Đặt «I'd» trước «have» trong cụm «I'd have gone».",
+            "Trong câu này dùng «I'd have gone». Khi nói và khi viết thân mật như tin nhắn, had và would đều hay được viết gọn thành 'd. Muốn biết 'd là gì, bạn nhìn từ đứng ngay sau nó: trong vế if, sau 'd là V3 nên 'd là had; trong vế kết quả, sau 'd là động từ nguyên thể hoặc have + V3 nên 'd là would. Ví dụ: If you'd told me earlier, I'd be there now nghĩa là If you had told me earlier, I would be there now.",
+            "«gone» ở cuối cụm «I'd have gone», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFX6D4T1WWX28RGYHVPA-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFXAAQ2KFJSRESEP5SNF",
+          "tokens": [
+            "If",
+            "Nga",
+            "weren't",
+            "so",
+            "busy,",
+            "have",
+            "she'd",
+            "joined",
+            "us",
+            "for",
+            "lunch."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "joined she'd have",
+            "she'd have joined",
+            "she'd joined have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she'd» trước «have» trong cụm «she'd have joined». Khi nói và khi viết thân mật như tin nhắn, had và would đều hay được viết gọn thành 'd. Muốn biết 'd là gì, bạn nhìn từ đứng ngay sau nó: trong vế if, sau 'd là V3 nên 'd là had; trong vế kết quả, sau 'd là động từ nguyên thể hoặc have + V3 nên 'd là would. Ví dụ: If you'd told me earlier, I'd be there now nghĩa là If you had told me earlier, I would be there now."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if + S + 'd V3 ('d = had) · S + 'd V ('d = would) · S + 'd have V3 ('d = would)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFX6D4T1WWX28RGYHVPB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói và khi viết thân mật như tin nhắn, had và would đều hay được viết gọn thành 'd. Muốn biết 'd là gì, bạn nhìn từ đứng ngay sau nó: trong vế if, sau 'd là V3 nên 'd là had; trong vế kết quả, sau 'd là động từ nguyên thể hoặc have + V3 nên 'd là would. Ví dụ: If you'd told me earlier, I'd be there now nghĩa là If you had told me earlier, I would be there now.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if + S + 'd V3 ('d = had) · S + 'd V ('d = would) · S + 'd have V3 ('d = would)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFX7QG2TK7XASWE1X67X": [
+            {
+              "start": 27,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFX8MV7SKZQTPZ5D07HR": [
+            {
+              "start": 34,
+              "end": 47,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFVV8JXE3BC61YTY1BM9",
+        "sourceKey": "mixed-01M9N7YFVV8JXE3BC61YTY1BM9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFVV8JXE3BC61YTY1BM9",
+        "sourceKey": "mixed-01M9N7YFVV8JXE3BC61YTY1BM9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFW95EZ28KHD2AJHHCBP",
+        "sourceKey": "mixed-01M9N7YFW95EZ28KHD2AJHHCBP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFW95EZ28KHD2AJHHCBP",
+        "sourceKey": "mixed-01M9N7YFW95EZ28KHD2AJHHCBP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFWQTR2REY5719PAYNVR",
+        "sourceKey": "mixed-01M9N7YFWQTR2REY5719PAYNVR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFWQTR2REY5719PAYNVR",
+        "sourceKey": "mixed-01M9N7YFWQTR2REY5719PAYNVR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFX6D4T1WWX28RGYHVPA",
+        "sourceKey": "mixed-01M9N7YFX6D4T1WWX28RGYHVPA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFX6D4T1WWX28RGYHVPA",
+        "sourceKey": "mixed-01M9N7YFX6D4T1WWX28RGYHVPA-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-it-weather-time",
+  "lessonId": "01M94NSKD6BW2W01PMAEZGNE6R",
+  "sourceSha256": "d06533973bce2fb265d6e502a959746561cca1d20d0c0b92f4e111254fb3aa39",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKD6BW2W01PMAEZGNE6S",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKD6BW2W01PMAEZGNE6S-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKDARKR3ABRT2W2TWXSG",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "windy cold and",
+            "and cold windy",
+            "cold and windy",
+            "cold windy and"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«windy» ở cuối cụm «cold and windy», sau «and».",
+            "Đặt «cold» trước «and» trong cụm «cold and windy».",
+            "Trong câu này dùng «cold and windy». Để nói thời tiết thế nào, dùng It's (It is) và một tính từ chỉ thời tiết. It ở đây không chỉ vật gì, nó chỉ đứng vào chỗ chủ ngữ vì câu tiếng Anh luôn cần chủ ngữ. Nhiều tính từ thời tiết được tạo từ danh từ thêm -y: rain → rainy, wind → windy, cloud → cloudy; với sun và fog thì gấp đôi phụ âm cuối: sun → sunny, fog → foggy.",
+            "«windy» đứng sau «and» theo trật tự «cold and windy»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKD6BW2W01PMAEZGNE6S-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKDE82TQS0J4VQJS1046",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "cloudy and cold",
+            "cold cloudy and",
+            "cloudy cold and",
+            "and cloudy cold"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «cloudy and cold». Để nói thời tiết thế nào, dùng It's (It is) và một tính từ chỉ thời tiết. It ở đây không chỉ vật gì, nó chỉ đứng vào chỗ chủ ngữ vì câu tiếng Anh luôn cần chủ ngữ. Nhiều tính từ thời tiết được tạo từ danh từ thêm -y: rain → rainy, wind → windy, cloud → cloudy; với sun và fog thì gấp đôi phụ âm cuối: sun → sunny, fog → foggy.",
+            "«cold» ở cuối cụm «cloudy and cold», sau «and».",
+            "«cold» đứng sau «and» theo trật tự «cloudy and cold».",
+            "Đặt «cloudy» trước «and» trong cụm «cloudy and cold»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKD6BW2W01PMAEZGNE6S-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKD9X3SNACZWVR1H12TR",
+          "tokens": [
+            "It's",
+            "warm",
+            "sunny",
+            "and",
+            "in",
+            "Da",
+            "Nang."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "in and sunny",
+            "and sunny in",
+            "and in sunny"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «and» trước «sunny» trong cụm «and sunny in». Để nói thời tiết thế nào, dùng It's (It is) và một tính từ chỉ thời tiết. It ở đây không chỉ vật gì, nó chỉ đứng vào chỗ chủ ngữ vì câu tiếng Anh luôn cần chủ ngữ. Nhiều tính từ thời tiết được tạo từ danh từ thêm -y: rain → rainy, wind → windy, cloud → cloudy; với sun và fog thì gấp đôi phụ âm cuối: sun → sunny, fog → foggy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's + Adj thời tiết (cold · hot · sunny · rainy · windy · cloudy)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKD791BYJ38TDTQQFTKC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói thời tiết thế nào, dùng It's (It is) và một tính từ chỉ thời tiết. It ở đây không chỉ vật gì, nó chỉ đứng vào chỗ chủ ngữ vì câu tiếng Anh luôn cần chủ ngữ. Nhiều tính từ thời tiết được tạo từ danh từ thêm -y: rain → rainy, wind → windy, cloud → cloudy; với sun và fog thì gấp đôi phụ âm cuối: sun → sunny, fog → foggy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's + Adj thời tiết (cold · hot · sunny · rainy · windy · cloudy)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKDARKR3ABRT2W2TWXSG": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKD9X3SNACZWVR1H12TR": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKDR76TBXJ1RHY796SPC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKDR76TBXJ1RHY796SPC-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKDW842HXWEJQS34ZS12",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "in zero degrees",
+            "zero degrees in",
+            "degrees zero in",
+            "zero in degrees"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» ở cuối cụm «zero degrees in», sau «degrees».",
+            "Trong câu này dùng «zero degrees in». Để nói nhiệt độ, dùng It's, một con số rồi degrees (độ): It's 30 degrees. Nhiệt độ dưới 0 thì thêm minus trước con số: It's minus ten. Khi ai cũng hiểu đang nói về nhiệt độ, có thể bỏ chữ degrees. Ở Anh và Việt Nam, nhiệt độ thường tính theo độ C.",
+            "Đặt «zero» trước «degrees» trong cụm «zero degrees in».",
+            "«in» đứng sau «degrees» theo trật tự «zero degrees in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKDR76TBXJ1RHY796SPC-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKE7V9ZG3CZXXXSDJGZV",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "ten degrees in",
+            "degrees ten in",
+            "in ten degrees",
+            "ten in degrees"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «ten degrees in». Để nói nhiệt độ, dùng It's, một con số rồi degrees (độ): It's 30 degrees. Nhiệt độ dưới 0 thì thêm minus trước con số: It's minus ten. Khi ai cũng hiểu đang nói về nhiệt độ, có thể bỏ chữ degrees. Ở Anh và Việt Nam, nhiệt độ thường tính theo độ C.",
+            "Đặt «ten» trước «degrees» trong cụm «ten degrees in».",
+            "«in» ở cuối cụm «ten degrees in», sau «degrees».",
+            "«in» đứng sau «degrees» theo trật tự «ten degrees in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKDR76TBXJ1RHY796SPC-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKE8GXJX8ZQZ1J6RN45W",
+          "tokens": [
+            "It's",
+            "degrees",
+            "eight",
+            "in",
+            "London."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "eight in degrees",
+            "in eight degrees",
+            "eight degrees in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «eight» trước «degrees» trong cụm «eight degrees in». Để nói nhiệt độ, dùng It's, một con số rồi degrees (độ): It's 30 degrees. Nhiệt độ dưới 0 thì thêm minus trước con số: It's minus ten. Khi ai cũng hiểu đang nói về nhiệt độ, có thể bỏ chữ degrees. Ở Anh và Việt Nam, nhiệt độ thường tính theo độ C."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's + số + degrees · It's minus + số",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKDR76TBXJ1RHY796SPD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói nhiệt độ, dùng It's, một con số rồi degrees (độ): It's 30 degrees. Nhiệt độ dưới 0 thì thêm minus trước con số: It's minus ten. Khi ai cũng hiểu đang nói về nhiệt độ, có thể bỏ chữ degrees. Ở Anh và Việt Nam, nhiệt độ thường tính theo độ C.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's + số + degrees · It's minus + số."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSKE8GXJX8ZQZ1J6RN45X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKE8GXJX8ZQZ1J6RN45X-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKEB1E5ARZ5JMGHHP1BG",
+          "blankStart": 10,
+          "blankEnd": 24,
+          "options": [
+            "half it's past",
+            "it's half past",
+            "it's past half",
+            "past it's half"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «it's» trước «half» trong cụm «it's half past».",
+            "Trong câu này dùng «it's half past». Để nói mấy giờ, cũng dùng It's rồi đến giờ. Giờ chẵn: số + o'clock (hoặc chỉ nói số). Giờ rưỡi: half past + số giờ. Cách đơn giản nhất cho mọi trường hợp là đọc giờ trước, phút sau: nine twenty, six forty-five. Phút nhỏ hơn 10 thì số 0 đọc là oh: four oh five.",
+            "«past» đứng sau «half» theo trật tự «it's half past».",
+            "«past» ở cuối cụm «it's half past», sau «half»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKE8GXJX8ZQZ1J6RN45X-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSKEG9A4XSEPSFNPNZE57",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "it's half past",
+            "half it's past",
+            "it's past half",
+            "past it's half"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «it's half past». Để nói mấy giờ, cũng dùng It's rồi đến giờ. Giờ chẵn: số + o'clock (hoặc chỉ nói số). Giờ rưỡi: half past + số giờ. Cách đơn giản nhất cho mọi trường hợp là đọc giờ trước, phút sau: nine twenty, six forty-five. Phút nhỏ hơn 10 thì số 0 đọc là oh: four oh five.",
+            "Đặt «it's» trước «half» trong cụm «it's half past».",
+            "«past» đứng sau «half» theo trật tự «it's half past».",
+            "«past» ở cuối cụm «it's half past», sau «half»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKE8GXJX8ZQZ1J6RN45X-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKEB1E5ARZ5JMGHHP1BH",
+          "tokens": [
+            "It's",
+            "fifteen",
+            "ten",
+            "in",
+            "the",
+            "morning."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "in ten fifteen",
+            "ten in fifteen",
+            "ten fifteen in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «ten» trước «fifteen» trong cụm «ten fifteen in». Để nói mấy giờ, cũng dùng It's rồi đến giờ. Giờ chẵn: số + o'clock (hoặc chỉ nói số). Giờ rưỡi: half past + số giờ. Cách đơn giản nhất cho mọi trường hợp là đọc giờ trước, phút sau: nine twenty, six forty-five. Phút nhỏ hơn 10 thì số 0 đọc là oh: four oh five."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's + giờ (eight o'clock · half past eight · eight thirty)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKE94AKC49T1THXAQGQS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói mấy giờ, cũng dùng It's rồi đến giờ. Giờ chẵn: số + o'clock (hoặc chỉ nói số). Giờ rưỡi: half past + số giờ. Cách đơn giản nhất cho mọi trường hợp là đọc giờ trước, phút sau: nine twenty, six forty-five. Phút nhỏ hơn 10 thì số 0 đọc là oh: four oh five.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's + giờ (eight o'clock · half past eight · eight thirty)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKEB1E5ARZ5JMGHHP1BG": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKEB1E5ARZ5JMGHHP1BH": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKEQBZNXM04DJKP9WQKV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKEQBZNXM04DJKP9WQKV-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSKES3T0DCZKKQ2KAFSE4",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "of the fifth",
+            "fifth the of",
+            "the of fifth",
+            "the fifth of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» ở cuối cụm «the fifth of», sau «fifth».",
+            "Đặt «the» trước «fifth» trong cụm «the fifth of».",
+            "«of» đứng sau «fifth» theo trật tự «the fifth of».",
+            "Trong câu này dùng «the fifth of». It's còn dùng để nói hôm nay thứ mấy, ngày bao nhiêu, đang là tháng nào. Tên thứ và tên tháng luôn viết hoa chữ đầu. Khi nói ngày trong tháng, dùng số thứ tự (first, second, third, fifth, tenth…) có the ở trước và of trước tên tháng: It's the fifth of March."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKEQBZNXM04DJKP9WQKV-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSKES3T0DCZKKQ2KAFSE6",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "first the of",
+            "the first of",
+            "of the first",
+            "the of first"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «the» trước «first» trong cụm «the first of».",
+            "Trong câu này dùng «the first of». It's còn dùng để nói hôm nay thứ mấy, ngày bao nhiêu, đang là tháng nào. Tên thứ và tên tháng luôn viết hoa chữ đầu. Khi nói ngày trong tháng, dùng số thứ tự (first, second, third, fifth, tenth…) có the ở trước và of trước tên tháng: It's the fifth of March.",
+            "«of» ở cuối cụm «the first of», sau «first».",
+            "«of» đứng sau «first» theo trật tự «the first of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKEQBZNXM04DJKP9WQKV-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSKES3T0DCZKKQ2KAFSE8",
+          "tokens": [
+            "It's",
+            "second",
+            "the",
+            "of",
+            "September."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the second of",
+            "of the second",
+            "the of second"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «second» trong cụm «the second of». It's còn dùng để nói hôm nay thứ mấy, ngày bao nhiêu, đang là tháng nào. Tên thứ và tên tháng luôn viết hoa chữ đầu. Khi nói ngày trong tháng, dùng số thứ tự (first, second, third, fifth, tenth…) có the ở trước và of trước tên tháng: It's the fifth of March."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's + thứ · It's + the + số thứ tự + of + tháng · It's + tháng",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKEQBZNXM04DJKP9WQKW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "It's còn dùng để nói hôm nay thứ mấy, ngày bao nhiêu, đang là tháng nào. Tên thứ và tên tháng luôn viết hoa chữ đầu. Khi nói ngày trong tháng, dùng số thứ tự (first, second, third, fifth, tenth…) có the ở trước và of trước tên tháng: It's the fifth of March.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's + thứ · It's + the + số thứ tự + of + tháng · It's + tháng."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKES3T0DCZKKQ2KAFSE4": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKES3T0DCZKKQ2KAFSE6": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKF4K0QCDHRK1D2FCDWQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKF4K0QCDHRK1D2FCDWQ-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKF63M0F66T8NQNBH2S0",
+          "blankStart": 25,
+          "blankEnd": 38,
+          "options": [
+            "from to Hanoi",
+            "from Hanoi to",
+            "to from Hanoi",
+            "Hanoi from to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «Hanoi» theo trật tự «from Hanoi to».",
+            "Trong câu này dùng «from Hanoi to». It's cũng dùng để nói quãng đường dài bao nhiêu. Sau It's là khoảng cách (three kilometres, 200 metres), rồi to và nơi đến. Muốn nêu cả điểm xuất phát thì thêm from + nơi đi trước to. Nếu không cần con số cụ thể, có thể nói It's a long way (xa lắm).",
+            "«to» ở cuối cụm «from Hanoi to», sau «Hanoi».",
+            "Đặt «from» trước «Hanoi» trong cụm «from Hanoi to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKF4K0QCDHRK1D2FCDWQ-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKF8GB1FZKN0PWGGVGMA",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "from here to",
+            "from to here",
+            "to from here",
+            "here from to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «from here to». It's cũng dùng để nói quãng đường dài bao nhiêu. Sau It's là khoảng cách (three kilometres, 200 metres), rồi to và nơi đến. Muốn nêu cả điểm xuất phát thì thêm from + nơi đi trước to. Nếu không cần con số cụ thể, có thể nói It's a long way (xa lắm).",
+            "«to» đứng sau «here» theo trật tự «from here to».",
+            "«to» ở cuối cụm «from here to», sau «here».",
+            "Đặt «from» trước «here» trong cụm «from here to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKF4K0QCDHRK1D2FCDWQ-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKFDN2TTJEPGTRM3BBT7",
+          "tokens": [
+            "It's",
+            "about",
+            "100",
+            "kilometres",
+            "Hanoi",
+            "from",
+            "to",
+            "Ninh",
+            "Binh."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "from to Hanoi",
+            "from Hanoi to",
+            "to from Hanoi"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «from» trước «Hanoi» trong cụm «from Hanoi to». It's cũng dùng để nói quãng đường dài bao nhiêu. Sau It's là khoảng cách (three kilometres, 200 metres), rồi to và nơi đến. Muốn nêu cả điểm xuất phát thì thêm from + nơi đi trước to. Nếu không cần con số cụ thể, có thể nói It's a long way (xa lắm)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's + khoảng cách + (from + nơi đi) + to + nơi đến",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKF63M0F66T8NQNBH2RY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "It's cũng dùng để nói quãng đường dài bao nhiêu. Sau It's là khoảng cách (three kilometres, 200 metres), rồi to và nơi đến. Muốn nêu cả điểm xuất phát thì thêm from + nơi đi trước to. Nếu không cần con số cụ thể, có thể nói It's a long way (xa lắm).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's + khoảng cách + (from + nơi đi) + to + nơi đến."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKF63M0F66T8NQNBH2S0": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKD6BW2W01PMAEZGNE6S",
+        "sourceKey": "mixed-01M94NSKD6BW2W01PMAEZGNE6S-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKD6BW2W01PMAEZGNE6S",
+        "sourceKey": "mixed-01M94NSKD6BW2W01PMAEZGNE6S-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKDR76TBXJ1RHY796SPC",
+        "sourceKey": "mixed-01M94NSKDR76TBXJ1RHY796SPC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKDR76TBXJ1RHY796SPC",
+        "sourceKey": "mixed-01M94NSKDR76TBXJ1RHY796SPC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKE8GXJX8ZQZ1J6RN45X",
+        "sourceKey": "mixed-01M94NSKE8GXJX8ZQZ1J6RN45X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKE8GXJX8ZQZ1J6RN45X",
+        "sourceKey": "mixed-01M94NSKE8GXJX8ZQZ1J6RN45X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKEQBZNXM04DJKP9WQKV",
+        "sourceKey": "mixed-01M94NSKEQBZNXM04DJKP9WQKV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKEQBZNXM04DJKP9WQKV",
+        "sourceKey": "mixed-01M94NSKEQBZNXM04DJKP9WQKV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKF4K0QCDHRK1D2FCDWQ",
+        "sourceKey": "mixed-01M94NSKF4K0QCDHRK1D2FCDWQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKF4K0QCDHRK1D2FCDWQ",
+        "sourceKey": "mixed-01M94NSKF4K0QCDHRK1D2FCDWQ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

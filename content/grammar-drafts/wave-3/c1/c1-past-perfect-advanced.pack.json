@@ -1,0 +1,666 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-past-perfect-advanced",
+  "lessonId": "01M9QYAKNQKAJH83Y4AFAK5X51",
+  "sourceSha256": "6e756830e8eed93243332ec6870fba7028dc99f4e76c6a66c7aeab1299815d77",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAKNTCEKDSAEQ36BNWPTD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKNTCEKDSAEQ36BNWPTD-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKPBYSFDJS2N1C1V7ACW",
+          "blankStart": 24,
+          "blankEnd": 35,
+          "options": [
+            "time by the",
+            "the by time",
+            "by the time",
+            "by time the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«time» ở cuối cụm «by the time», sau «the».",
+            "Đặt «by» trước «the» trong cụm «by the time».",
+            "Trong câu này dùng «by the time». Khi kể chuyện, người kể hay dừng ở một mốc rồi cho biết những gì đã xảy ra trước mốc đó. Mốc có thể là by then, by that time (tới lúc đó) hoặc một vế by the time, when ở quá khứ đơn. Việc xảy ra trước mốc dùng had + V3: By then, the shop had closed.",
+            "«time» đứng sau «the» theo trật tự «by the time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKNTCEKDSAEQ36BNWPTD-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAKPVGQ269P9KQNCN9SEQ",
+          "blankStart": 23,
+          "blankEnd": 34,
+          "options": [
+            "by the time",
+            "by time the",
+            "the by time",
+            "time by the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «by the time». Khi kể chuyện, người kể hay dừng ở một mốc rồi cho biết những gì đã xảy ra trước mốc đó. Mốc có thể là by then, by that time (tới lúc đó) hoặc một vế by the time, when ở quá khứ đơn. Việc xảy ra trước mốc dùng had + V3: By then, the shop had closed.",
+            "«time» đứng sau «the» theo trật tự «by the time».",
+            "Đặt «by» trước «the» trong cụm «by the time».",
+            "«time» ở cuối cụm «by the time», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKNTCEKDSAEQ36BNWPTD-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKP565TRC1BB5GZBKGJH",
+          "tokens": [
+            "By",
+            "the",
+            "the",
+            "time",
+            "taxi",
+            "arrived,",
+            "I",
+            "had",
+            "missed",
+            "the",
+            "check-in",
+            "deadline."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "time taxi the",
+            "time the taxi",
+            "taxi time the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «time» trước «the» trong cụm «time the taxi». Khi kể chuyện, người kể hay dừng ở một mốc rồi cho biết những gì đã xảy ra trước mốc đó. Mốc có thể là by then, by that time (tới lúc đó) hoặc một vế by the time, when ở quá khứ đơn. Việc xảy ra trước mốc dùng had + V3: By then, the shop had closed."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "by then · by that time · by the time S + V2, S + had + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKNXNXAHBDJGB8673S4N",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể chuyện, người kể hay dừng ở một mốc rồi cho biết những gì đã xảy ra trước mốc đó. Mốc có thể là by then, by that time (tới lúc đó) hoặc một vế by the time, when ở quá khứ đơn. Việc xảy ra trước mốc dùng had + V3: By then, the shop had closed.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc by then · by that time · by the time S + V2, S + had + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKPBYSFDJS2N1C1V7ACW": [
+            {
+              "start": 24,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKP565TRC1BB5GZBKGJH": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKQ777K639TC3FHDSZ9A",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKQ777K639TC3FHDSZ9A-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKQ90CNK4Q0Y3CP5HZM7",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "had always wanted",
+            "wanted had always",
+            "always had wanted",
+            "had wanted always"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «had always wanted». Khi kể chuyện, ta hay dừng lại để nói một mong muốn, thói quen, tính cách hay hoàn cảnh đã có từ lâu và kéo dài tới một lúc trong câu chuyện. Lúc đó dùng had always + V3, tiếng Việt hay nói là vốn luôn, xưa nay vẫn. Ví dụ: Mai had always wanted to work abroad, so she accepted the job at once.",
+            "«wanted» ở cuối cụm «had always wanted», sau «always».",
+            "Đặt «had» trước «always» trong cụm «had always wanted».",
+            "«wanted» đứng sau «always» theo trật tự «had always wanted»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKQ777K639TC3FHDSZ9A-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKQA3G0R9ZT9NZG77HPT",
+          "blankStart": 3,
+          "blankEnd": 25,
+          "options": [
+            "grandfather always had",
+            "always grandfather had",
+            "grandfather had always",
+            "had grandfather always"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«always» đứng sau «had» theo trật tự «grandfather had always».",
+            "«always» ở cuối cụm «grandfather had always», sau «had».",
+            "Trong câu này dùng «grandfather had always». Khi kể chuyện, ta hay dừng lại để nói một mong muốn, thói quen, tính cách hay hoàn cảnh đã có từ lâu và kéo dài tới một lúc trong câu chuyện. Lúc đó dùng had always + V3, tiếng Việt hay nói là vốn luôn, xưa nay vẫn. Ví dụ: Mai had always wanted to work abroad, so she accepted the job at once.",
+            "Đặt «grandfather» trước «had» trong cụm «grandfather had always»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKQ777K639TC3FHDSZ9A-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKQDF6XDC8Q5Q57M14H2",
+          "tokens": [
+            "The",
+            "had",
+            "hotel",
+            "always",
+            "been",
+            "fully",
+            "booked",
+            "in",
+            "summer,",
+            "but",
+            "that",
+            "year",
+            "it",
+            "was",
+            "half",
+            "empty."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "hotel had always",
+            "always hotel had",
+            "hotel always had"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «hotel» trước «had» trong cụm «hotel had always». Khi kể chuyện, ta hay dừng lại để nói một mong muốn, thói quen, tính cách hay hoàn cảnh đã có từ lâu và kéo dài tới một lúc trong câu chuyện. Lúc đó dùng had always + V3, tiếng Việt hay nói là vốn luôn, xưa nay vẫn. Ví dụ: Mai had always wanted to work abroad, so she accepted the job at once."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had always + V3 ↔ S + have/has always + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKQ90CNK4Q0Y3CP5HZM7",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện, ta hay dừng lại để nói một mong muốn, thói quen, tính cách hay hoàn cảnh đã có từ lâu và kéo dài tới một lúc trong câu chuyện. Lúc đó dùng had always + V3, tiếng Việt hay nói là vốn luôn, xưa nay vẫn. Ví dụ: Mai had always wanted to work abroad, so she accepted the job at once.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had always + V3 ↔ S + have/has always + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKQ90CNK4Q0Y3CP5HZM7": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKQA3G0R9ZT9NZG77HPT": [
+            {
+              "start": 3,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKQDF6XDC8Q5Q57M14H2": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKR5329H5HN3MWYDS9TZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKR5329H5HN3MWYDS9TZ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAKR6B2R84TD3F5Q5M0PS",
+          "blankStart": 31,
+          "blankEnd": 44,
+          "options": [
+            "she had never",
+            "never she had",
+            "had she never",
+            "she never had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «she had never». Muốn nói một việc trong câu chuyện là lần đầu tiên, ta nói tính tới lúc đó việc ấy chưa từng xảy ra, bằng had never + V3. Hay thêm before ở cuối để nhấn mạnh trước lúc đó. Ví dụ: When I arrived in Moscow, I had never seen snow before.",
+            "«never» ở cuối cụm «she had never», sau «had».",
+            "Đặt «she» trước «had» trong cụm «she had never».",
+            "«never» đứng sau «had» theo trật tự «she had never»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKR5329H5HN3MWYDS9TZ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAKR74WHVXBVHQ74VW2X3",
+          "blankStart": 39,
+          "blankEnd": 50,
+          "options": [
+            "had I never",
+            "I never had",
+            "I had never",
+            "never I had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «I» trước «had» trong cụm «I had never».",
+            "«never» đứng sau «had» theo trật tự «I had never».",
+            "Trong câu này dùng «I had never». Muốn nói một việc trong câu chuyện là lần đầu tiên, ta nói tính tới lúc đó việc ấy chưa từng xảy ra, bằng had never + V3. Hay thêm before ở cuối để nhấn mạnh trước lúc đó. Ví dụ: When I arrived in Moscow, I had never seen snow before.",
+            "«never» ở cuối cụm «I had never», sau «had»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKR5329H5HN3MWYDS9TZ-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAKR8F36NP17D9JY7KXSQ",
+          "tokens": [
+            "The",
+            "new",
+            "had",
+            "intern",
+            "never",
+            "answered",
+            "a",
+            "client's",
+            "complaint,",
+            "so",
+            "he",
+            "asked",
+            "me",
+            "for",
+            "help."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "never intern had",
+            "intern had never",
+            "intern never had"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «intern» trước «had» trong cụm «intern had never». Muốn nói một việc trong câu chuyện là lần đầu tiên, ta nói tính tới lúc đó việc ấy chưa từng xảy ra, bằng had never + V3. Hay thêm before ở cuối để nhấn mạnh trước lúc đó. Ví dụ: When I arrived in Moscow, I had never seen snow before."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had never + V3 (+ before) · Had + S + ever + V3 (+ before)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKR6B2R84TD3F5Q5M0PS",
+        "anchorSpans": [
+          {
+            "start": 31,
+            "end": 44,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói một việc trong câu chuyện là lần đầu tiên, ta nói tính tới lúc đó việc ấy chưa từng xảy ra, bằng had never + V3. Hay thêm before ở cuối để nhấn mạnh trước lúc đó. Ví dụ: When I arrived in Moscow, I had never seen snow before.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had never + V3 (+ before) · Had + S + ever + V3 (+ before)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKR6B2R84TD3F5Q5M0PS": [
+            {
+              "start": 31,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKR74WHVXBVHQ74VW2X3": [
+            {
+              "start": 39,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKR8F36NP17D9JY7KXSQ": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKRX2BQJZAQ4H5QRS632",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKRX2BQJZAQ4H5QRS632-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKRYCGEHKKSJKXS4Q68K",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "had hoped to",
+            "hoped had to",
+            "to had hoped",
+            "had to hoped"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «had hoped to». Khi kể lại, ta hay nói ai đó đã mong hay đã định làm gì nhưng rồi không làm được. Dùng had hoped to (đã mong), had meant to (đã định, hay cho việc nhỏ bị quên), had intended to (đã có ý định, trang trọng hơn). Ví dụ: Sarah had meant to call the client back, but she forgot.",
+            "Đặt «had» trước «hoped» trong cụm «had hoped to».",
+            "«to» ở cuối cụm «had hoped to», sau «hoped».",
+            "«to» đứng sau «hoped» theo trật tự «had hoped to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKRX2BQJZAQ4H5QRS632-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKS1NCHH3Z9Y3277M1TN",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "had meant to",
+            "had to meant",
+            "meant had to",
+            "to had meant"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «had meant to». Khi kể lại, ta hay nói ai đó đã mong hay đã định làm gì nhưng rồi không làm được. Dùng had hoped to (đã mong), had meant to (đã định, hay cho việc nhỏ bị quên), had intended to (đã có ý định, trang trọng hơn). Ví dụ: Sarah had meant to call the client back, but she forgot.",
+            "«to» đứng sau «meant» theo trật tự «had meant to».",
+            "Đặt «had» trước «meant» trong cụm «had meant to».",
+            "«to» ở cuối cụm «had meant to», sau «meant»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKRX2BQJZAQ4H5QRS632-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKS2T0MGVDAM9HB0XSAQ",
+          "tokens": [
+            "The",
+            "board",
+            "intended",
+            "had",
+            "to",
+            "open",
+            "a",
+            "new",
+            "branch",
+            "in",
+            "Can",
+            "Tho,",
+            "but",
+            "the",
+            "plan",
+            "was",
+            "cancelled."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "had intended to",
+            "had to intended",
+            "to had intended"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «had» trước «intended» trong cụm «had intended to». Khi kể lại, ta hay nói ai đó đã mong hay đã định làm gì nhưng rồi không làm được. Dùng had hoped to (đã mong), had meant to (đã định, hay cho việc nhỏ bị quên), had intended to (đã có ý định, trang trọng hơn). Ví dụ: Sarah had meant to call the client back, but she forgot."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had hoped / had meant / had intended + to V (, but …)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKRYCGEHKKSJKXS4Q68K",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại, ta hay nói ai đó đã mong hay đã định làm gì nhưng rồi không làm được. Dùng had hoped to (đã mong), had meant to (đã định, hay cho việc nhỏ bị quên), had intended to (đã có ý định, trang trọng hơn). Ví dụ: Sarah had meant to call the client back, but she forgot.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had hoped / had meant / had intended + to V (, but …)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKRYCGEHKKSJKXS4Q68K": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKS1NCHH3Z9Y3277M1TN": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKS2T0MGVDAM9HB0XSAQ": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAKST0PVRCT9Q2XYRNVDQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAKST0PVRCT9Q2XYRNVDQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKSVDF30Z2EEB5RRV1VR",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "had to meant",
+            "to had meant",
+            "meant had to",
+            "had meant to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «meant» theo trật tự «had meant to».",
+            "«to» ở cuối cụm «had meant to», sau «meant».",
+            "Đặt «had» trước «meant» trong cụm «had meant to».",
+            "Trong câu này dùng «had meant to». Sau dự định không thành thường là but và một vế kể điều thật sự đã xảy ra. Vế này chọn thì như mọi câu khác trong chuyện: việc chính xảy ra lúc đó dùng quá khứ đơn, cảnh đang diễn ra dùng was/were V-ing, việc xảy ra trước nữa dùng had V3. Ví dụ: Nam had intended to pick up the parcel, but the post office had already closed."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAKST0PVRCT9Q2XYRNVDQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKSWZV0FX4C2DR6296BV",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "hoped had to",
+            "to had hoped",
+            "had hoped to",
+            "had to hoped"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «had» trước «hoped» trong cụm «had hoped to».",
+            "«to» ở cuối cụm «had hoped to», sau «hoped».",
+            "Trong câu này dùng «had hoped to». Sau dự định không thành thường là but và một vế kể điều thật sự đã xảy ra. Vế này chọn thì như mọi câu khác trong chuyện: việc chính xảy ra lúc đó dùng quá khứ đơn, cảnh đang diễn ra dùng was/were V-ing, việc xảy ra trước nữa dùng had V3. Ví dụ: Nam had intended to pick up the parcel, but the post office had already closed.",
+            "«to» đứng sau «hoped» theo trật tự «had hoped to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAKST0PVRCT9Q2XYRNVDQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAKSYQ6JQ114YN1VCSDHW",
+          "tokens": [
+            "She",
+            "hoped",
+            "had",
+            "to",
+            "speak",
+            "to",
+            "the",
+            "manager,",
+            "but",
+            "he",
+            "was",
+            "talking",
+            "to",
+            "another",
+            "customer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to had hoped",
+            "had to hoped",
+            "had hoped to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «had» trước «hoped» trong cụm «had hoped to». Sau dự định không thành thường là but và một vế kể điều thật sự đã xảy ra. Vế này chọn thì như mọi câu khác trong chuyện: việc chính xảy ra lúc đó dùng quá khứ đơn, cảnh đang diễn ra dùng was/were V-ing, việc xảy ra trước nữa dùng had V3. Ví dụ: Nam had intended to pick up the parcel, but the post office had already closed."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "had hoped/meant to V, but + V2 · but + was/were V-ing · but + had V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAKSVDF30Z2EEB5RRV1VR",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau dự định không thành thường là but và một vế kể điều thật sự đã xảy ra. Vế này chọn thì như mọi câu khác trong chuyện: việc chính xảy ra lúc đó dùng quá khứ đơn, cảnh đang diễn ra dùng was/were V-ing, việc xảy ra trước nữa dùng had V3. Ví dụ: Nam had intended to pick up the parcel, but the post office had already closed.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc had hoped/meant to V, but + V2 · but + was/were V-ing · but + had V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAKSVDF30Z2EEB5RRV1VR": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKSWZV0FX4C2DR6296BV": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAKSYQ6JQ114YN1VCSDHW": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAKNTCEKDSAEQ36BNWPTD",
+        "sourceKey": "mixed-01M9QYAKNTCEKDSAEQ36BNWPTD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKNTCEKDSAEQ36BNWPTD",
+        "sourceKey": "mixed-01M9QYAKNTCEKDSAEQ36BNWPTD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKQ777K639TC3FHDSZ9A",
+        "sourceKey": "mixed-01M9QYAKQ777K639TC3FHDSZ9A-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKQ777K639TC3FHDSZ9A",
+        "sourceKey": "mixed-01M9QYAKQ777K639TC3FHDSZ9A-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKR5329H5HN3MWYDS9TZ",
+        "sourceKey": "mixed-01M9QYAKR5329H5HN3MWYDS9TZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKR5329H5HN3MWYDS9TZ",
+        "sourceKey": "mixed-01M9QYAKR5329H5HN3MWYDS9TZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKRX2BQJZAQ4H5QRS632",
+        "sourceKey": "mixed-01M9QYAKRX2BQJZAQ4H5QRS632-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKRX2BQJZAQ4H5QRS632",
+        "sourceKey": "mixed-01M9QYAKRX2BQJZAQ4H5QRS632-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAKST0PVRCT9Q2XYRNVDQ",
+        "sourceKey": "mixed-01M9QYAKST0PVRCT9Q2XYRNVDQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAKST0PVRCT9Q2XYRNVDQ",
+        "sourceKey": "mixed-01M9QYAKST0PVRCT9Q2XYRNVDQ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

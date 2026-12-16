@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-the-more-the-better",
+  "lessonId": "01M9N7YEHPXJY4GN800KGY6HS7",
+  "sourceSha256": "bcfd80fce3febefb8ca32b9292fbe81a09ba52fa0ad89becbfd0cbb3fab0cd7d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YEHQQW02DH7CGSH6J732",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEHQQW02DH7CGSH6J732-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEHRCJFAHWPB5RW61G7R",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "longer the meeting",
+            "the longer meeting",
+            "meeting longer the",
+            "longer meeting the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «longer the meeting». Dùng khi hai việc thay đổi cùng nhau: việc này tăng thì việc kia cũng tăng hoặc giảm theo. Mỗi vế bắt đầu bằng the và một so sánh hơn (older, faster, better, worse), sau đó mới đến chủ ngữ và động từ theo trật tự bình thường. Ví dụ: The earlier you leave, the faster you get to work. The ở đây không phải mạo từ mà đi kèm so sánh hơn.",
+            "Đặt «longer» trước «the» trong cụm «longer the meeting».",
+            "«meeting» ở cuối cụm «longer the meeting», sau «the».",
+            "«meeting» đứng sau «the» theo trật tự «longer the meeting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEHQQW02DH7CGSH6J732-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEHVV6G4X1NJ3GA68CG1",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "bigger the order",
+            "bigger order the",
+            "the bigger order",
+            "order bigger the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «bigger the order». Dùng khi hai việc thay đổi cùng nhau: việc này tăng thì việc kia cũng tăng hoặc giảm theo. Mỗi vế bắt đầu bằng the và một so sánh hơn (older, faster, better, worse), sau đó mới đến chủ ngữ và động từ theo trật tự bình thường. Ví dụ: The earlier you leave, the faster you get to work. The ở đây không phải mạo từ mà đi kèm so sánh hơn.",
+            "«order» đứng sau «the» theo trật tự «bigger the order».",
+            "Đặt «bigger» trước «the» trong cụm «bigger the order».",
+            "«order» ở cuối cụm «bigger the order», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEHQQW02DH7CGSH6J732-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEHWZKE464PWGQPDRYAK",
+          "tokens": [
+            "The",
+            "the",
+            "closer",
+            "deadline",
+            "gets,",
+            "the",
+            "busier",
+            "our",
+            "office",
+            "is."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "deadline closer the",
+            "closer the deadline",
+            "closer deadline the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «closer» trước «the» trong cụm «closer the deadline». Dùng khi hai việc thay đổi cùng nhau: việc này tăng thì việc kia cũng tăng hoặc giảm theo. Mỗi vế bắt đầu bằng the và một so sánh hơn (older, faster, better, worse), sau đó mới đến chủ ngữ và động từ theo trật tự bình thường. Ví dụ: The earlier you leave, the faster you get to work. The ở đây không phải mạo từ mà đi kèm so sánh hơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + Adj-er / Adv-er + S + V, the + Adj-er / Adv-er + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEHRCJFAHWPB5RW61G7Q",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi hai việc thay đổi cùng nhau: việc này tăng thì việc kia cũng tăng hoặc giảm theo. Mỗi vế bắt đầu bằng the và một so sánh hơn (older, faster, better, worse), sau đó mới đến chủ ngữ và động từ theo trật tự bình thường. Ví dụ: The earlier you leave, the faster you get to work. The ở đây không phải mạo từ mà đi kèm so sánh hơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + Adj-er / Adv-er + S + V, the + Adj-er / Adv-er + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEHRCJFAHWPB5RW61G7R": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEHVV6G4X1NJ3GA68CG1": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEJ673YHYJAGH9Y7TD5S",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEJ673YHYJAGH9Y7TD5S-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEJ7WBG3TQW9AAZX91GH",
+          "blankStart": 23,
+          "blankEnd": 41,
+          "options": [
+            "confident the more",
+            "more the confident",
+            "the confident more",
+            "the more confident"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«confident» ở cuối cụm «the more confident», sau «more».",
+            "Đặt «the» trước «more» trong cụm «the more confident».",
+            "«confident» đứng sau «more» theo trật tự «the more confident».",
+            "Trong câu này dùng «the more confident». Tính từ dài (careful, expensive, comfortable) có so sánh hơn là more + tính từ, nên cả cụm more careful cùng lên đầu vế, sau đó mới đến chủ ngữ và động từ: The more careful you are, the safer you are on the road. Khi muốn nói làm một việc nhiều hơn hay ít hơn, more hoặc less đứng một mình ngay sau the: The more you practise, the better you get."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEJ673YHYJAGH9Y7TD5S-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEJ9BPT0PDZGV276SEVV",
+          "blankStart": 33,
+          "blankEnd": 50,
+          "options": [
+            "less the friendly",
+            "friendly the less",
+            "the less friendly",
+            "the friendly less"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «less» trong cụm «the less friendly».",
+            "«friendly» ở cuối cụm «the less friendly», sau «less».",
+            "Trong câu này dùng «the less friendly». Tính từ dài (careful, expensive, comfortable) có so sánh hơn là more + tính từ, nên cả cụm more careful cùng lên đầu vế, sau đó mới đến chủ ngữ và động từ: The more careful you are, the safer you are on the road. Khi muốn nói làm một việc nhiều hơn hay ít hơn, more hoặc less đứng một mình ngay sau the: The more you practise, the better you get.",
+            "«friendly» đứng sau «less» theo trật tự «the less friendly»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEJ673YHYJAGH9Y7TD5S-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEJ9BPT0PDZGV276SEVW",
+          "tokens": [
+            "The",
+            "more",
+            "Linda",
+            "travels,",
+            "more",
+            "the",
+            "she",
+            "enjoys",
+            "her",
+            "job."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "she the more",
+            "the more she",
+            "the she more"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «more» trong cụm «the more she». Tính từ dài (careful, expensive, comfortable) có so sánh hơn là more + tính từ, nên cả cụm more careful cùng lên đầu vế, sau đó mới đến chủ ngữ và động từ: The more careful you are, the safer you are on the road. Khi muốn nói làm một việc nhiều hơn hay ít hơn, more hoặc less đứng một mình ngay sau the: The more you practise, the better you get."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the more / the less + Adj dài + S + be · the more / the less + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEJ7WBG3TQW9AAZX91GH",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 41,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tính từ dài (careful, expensive, comfortable) có so sánh hơn là more + tính từ, nên cả cụm more careful cùng lên đầu vế, sau đó mới đến chủ ngữ và động từ: The more careful you are, the safer you are on the road. Khi muốn nói làm một việc nhiều hơn hay ít hơn, more hoặc less đứng một mình ngay sau the: The more you practise, the better you get.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the more / the less + Adj dài + S + be · the more / the less + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEJ7WBG3TQW9AAZX91GH": [
+            {
+              "start": 23,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEJ9BPT0PDZGV276SEVV": [
+            {
+              "start": 33,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEJ9BPT0PDZGV276SEVW": [
+            {
+              "start": 24,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEJPDWMTG6X946SZ0PS9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEJPDWMTG6X946SZ0PS9-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEK1JH20S5BC7MKRB3VB",
+          "blankStart": 46,
+          "blankEnd": 59,
+          "options": [
+            "will the trip",
+            "trip the will",
+            "the trip will",
+            "the will trip"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«will» ở cuối cụm «the trip will», sau «trip».",
+            "Đặt «the» trước «trip» trong cụm «the trip will».",
+            "Trong câu này dùng «the trip will». Vế đầu nêu điều thay đổi trước, giống vế if, vế sau nêu kết quả. Khi nói về tương lai, vế đầu vẫn dùng hiện tại đơn, còn will chỉ nằm ở vế sau: The sooner we send the samples, the sooner the client will decide. Khi kể chuyện đã xảy ra, cả hai vế dùng quá khứ đơn: The longer we waited, the angrier we got.",
+            "«will» đứng sau «trip» theo trật tự «the trip will»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEJPDWMTG6X946SZ0PS9-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEJQX1FEQ1SXNTQMSWWC",
+          "blankStart": 46,
+          "blankEnd": 64,
+          "options": [
+            "tired children the",
+            "tired the children",
+            "the tired children",
+            "children tired the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«children» đứng sau «the» theo trật tự «tired the children».",
+            "Trong câu này dùng «tired the children». Vế đầu nêu điều thay đổi trước, giống vế if, vế sau nêu kết quả. Khi nói về tương lai, vế đầu vẫn dùng hiện tại đơn, còn will chỉ nằm ở vế sau: The sooner we send the samples, the sooner the client will decide. Khi kể chuyện đã xảy ra, cả hai vế dùng quá khứ đơn: The longer we waited, the angrier we got.",
+            "Đặt «tired» trước «the» trong cụm «tired the children».",
+            "«children» ở cuối cụm «tired the children», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEJPDWMTG6X946SZ0PS9-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEJSKPP9PNJ8TZVDJCM6",
+          "tokens": [
+            "The",
+            "the",
+            "closer",
+            "train",
+            "got",
+            "to",
+            "Hanoi,",
+            "the",
+            "more",
+            "excited",
+            "Anna",
+            "felt."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "train closer the",
+            "closer the train",
+            "closer train the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «closer» trước «the» trong cụm «closer the train». Vế đầu nêu điều thay đổi trước, giống vế if, vế sau nêu kết quả. Khi nói về tương lai, vế đầu vẫn dùng hiện tại đơn, còn will chỉ nằm ở vế sau: The sooner we send the samples, the sooner the client will decide. Khi kể chuyện đã xảy ra, cả hai vế dùng quá khứ đơn: The longer we waited, the angrier we got."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + so sánh hơn + S + V (hiện tại đơn), the + so sánh hơn + S + will V · cả hai vế V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEJPDWMTG6X946SZ0PSA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Vế đầu nêu điều thay đổi trước, giống vế if, vế sau nêu kết quả. Khi nói về tương lai, vế đầu vẫn dùng hiện tại đơn, còn will chỉ nằm ở vế sau: The sooner we send the samples, the sooner the client will decide. Khi kể chuyện đã xảy ra, cả hai vế dùng quá khứ đơn: The longer we waited, the angrier we got.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + so sánh hơn + S + V (hiện tại đơn), the + so sánh hơn + S + will V · cả hai vế V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEJQX1FEQ1SXNTQMSWWC": [
+            {
+              "start": 46,
+              "end": 64,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEJSKPP9PNJ8TZVDJCM6": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEK6CHB2RMSAN4PP24ZP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEK6CHB2RMSAN4PP24ZP-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEK8A5E1220R5ARHH4N9",
+          "blankStart": 28,
+          "blankEnd": 42,
+          "options": [
+            "more the staff",
+            "the more staff",
+            "the staff more",
+            "staff the more"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «the» trước «more» trong cụm «the more staff».",
+            "Trong câu này dùng «the more staff». Khi điều thay đổi là số lượng của một thứ, đặt danh từ ngay sau the more, và cả cụm cùng lên đầu vế: The more money Lisa saves, the sooner she can buy a flat. Nếu danh từ là tân ngữ thì không nhắc lại sau động từ nữa. Nếu danh từ là chủ ngữ thì động từ theo ngay sau, không thêm đại từ: The more people come, the more fun it is.",
+            "«staff» đứng sau «more» theo trật tự «the more staff».",
+            "«staff» ở cuối cụm «the more staff», sau «more»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEK6CHB2RMSAN4PP24ZP-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEK9XBHJMPBC7NRK6HWZ",
+          "blankStart": 42,
+          "blankEnd": 55,
+          "options": [
+            "the more work",
+            "work the more",
+            "the work more",
+            "more the work"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the more work». Khi điều thay đổi là số lượng của một thứ, đặt danh từ ngay sau the more, và cả cụm cùng lên đầu vế: The more money Lisa saves, the sooner she can buy a flat. Nếu danh từ là tân ngữ thì không nhắc lại sau động từ nữa. Nếu danh từ là chủ ngữ thì động từ theo ngay sau, không thêm đại từ: The more people come, the more fun it is.",
+            "«work» ở cuối cụm «the more work», sau «more».",
+            "«work» đứng sau «more» theo trật tự «the more work».",
+            "Đặt «the» trước «more» trong cụm «the more work»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEK6CHB2RMSAN4PP24ZP-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEKBHM2QR4AT8JQKY0W6",
+          "tokens": [
+            "The",
+            "more",
+            "emails",
+            "I",
+            "answer,",
+            "more",
+            "the",
+            "arrive",
+            "in",
+            "my",
+            "inbox."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "the more arrive",
+            "the arrive more",
+            "arrive the more"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «more» trong cụm «the more arrive». Khi điều thay đổi là số lượng của một thứ, đặt danh từ ngay sau the more, và cả cụm cùng lên đầu vế: The more money Lisa saves, the sooner she can buy a flat. Nếu danh từ là tân ngữ thì không nhắc lại sau động từ nữa. Nếu danh từ là chủ ngữ thì động từ theo ngay sau, không thêm đại từ: The more people come, the more fun it is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the more / the less + N không đếm được (+ S) + V · the more / the fewer + N số nhiều (+ S) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEK7N7YGH8PT6Y6Q7075",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi điều thay đổi là số lượng của một thứ, đặt danh từ ngay sau the more, và cả cụm cùng lên đầu vế: The more money Lisa saves, the sooner she can buy a flat. Nếu danh từ là tân ngữ thì không nhắc lại sau động từ nữa. Nếu danh từ là chủ ngữ thì động từ theo ngay sau, không thêm đại từ: The more people come, the more fun it is.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the more / the less + N không đếm được (+ S) + V · the more / the fewer + N số nhiều (+ S) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEK8A5E1220R5ARHH4N9": [
+            {
+              "start": 28,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEK9XBHJMPBC7NRK6HWZ": [
+            {
+              "start": 42,
+              "end": 55,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEKQGD6FP8M5AZ7ZN38Q",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEKQGD6FP8M5AZ7ZN38Q-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEKSSGXPN1RVCW82Y7YD",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "hotel quieter the",
+            "the quieter hotel",
+            "quieter the hotel",
+            "quieter hotel the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«hotel» ở cuối cụm «quieter the hotel», sau «the».",
+            "Đặt «quieter» trước «the» trong cụm «quieter the hotel».",
+            "Trong câu này dùng «quieter the hotel». Khi nghĩa đã rõ, có thể bỏ những chữ chung chung như it is, it will be và chỉ giữ the cùng so sánh hơn. Những câu quen thuộc: The sooner, the better (càng sớm càng tốt), The more, the merrier (càng đông càng vui), The bigger, the better (càng to càng tốt). Khi chủ ngữ là danh từ và be là động từ chính, có thể bỏ be: The bigger the company, the more complicated the paperwork.",
+            "«hotel» đứng sau «the» theo trật tự «quieter the hotel»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEKQGD6FP8M5AZ7ZN38Q-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEKYA8PPWE6N5NGRC7T0",
+          "blankStart": 9,
+          "blankEnd": 23,
+          "options": [
+            "new invite the",
+            "the invite new",
+            "invite the new",
+            "invite new the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«new» ở cuối cụm «invite the new», sau «the».",
+            "Đặt «invite» trước «the» trong cụm «invite the new».",
+            "Trong câu này dùng «invite the new». Khi nghĩa đã rõ, có thể bỏ những chữ chung chung như it is, it will be và chỉ giữ the cùng so sánh hơn. Những câu quen thuộc: The sooner, the better (càng sớm càng tốt), The more, the merrier (càng đông càng vui), The bigger, the better (càng to càng tốt). Khi chủ ngữ là danh từ và be là động từ chính, có thể bỏ be: The bigger the company, the more complicated the paperwork.",
+            "«new» đứng sau «the» theo trật tự «invite the new»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEKQGD6FP8M5AZ7ZN38Q-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEKZZWWKKAJCC1NSQHCT",
+          "tokens": [
+            "The",
+            "the",
+            "simpler",
+            "design",
+            "is,",
+            "the",
+            "better."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "simpler design the",
+            "simpler the design",
+            "design simpler the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «simpler» trước «the» trong cụm «simpler the design». Khi nghĩa đã rõ, có thể bỏ những chữ chung chung như it is, it will be và chỉ giữ the cùng so sánh hơn. Những câu quen thuộc: The sooner, the better (càng sớm càng tốt), The more, the merrier (càng đông càng vui), The bigger, the better (càng to càng tốt). Khi chủ ngữ là danh từ và be là động từ chính, có thể bỏ be: The bigger the company, the more complicated the paperwork."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + so sánh hơn, the + so sánh hơn · the + so sánh hơn + N, the + so sánh hơn + N (bỏ be)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEKRGC5H443SVZFTQCF5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nghĩa đã rõ, có thể bỏ những chữ chung chung như it is, it will be và chỉ giữ the cùng so sánh hơn. Những câu quen thuộc: The sooner, the better (càng sớm càng tốt), The more, the merrier (càng đông càng vui), The bigger, the better (càng to càng tốt). Khi chủ ngữ là danh từ và be là động từ chính, có thể bỏ be: The bigger the company, the more complicated the paperwork.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + so sánh hơn, the + so sánh hơn · the + so sánh hơn + N, the + so sánh hơn + N (bỏ be)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEKSSGXPN1RVCW82Y7YD": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YEHQQW02DH7CGSH6J732",
+        "sourceKey": "mixed-01M9N7YEHQQW02DH7CGSH6J732-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEHQQW02DH7CGSH6J732",
+        "sourceKey": "mixed-01M9N7YEHQQW02DH7CGSH6J732-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEJ673YHYJAGH9Y7TD5S",
+        "sourceKey": "mixed-01M9N7YEJ673YHYJAGH9Y7TD5S-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEJ673YHYJAGH9Y7TD5S",
+        "sourceKey": "mixed-01M9N7YEJ673YHYJAGH9Y7TD5S-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEJPDWMTG6X946SZ0PS9",
+        "sourceKey": "mixed-01M9N7YEJPDWMTG6X946SZ0PS9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEJPDWMTG6X946SZ0PS9",
+        "sourceKey": "mixed-01M9N7YEJPDWMTG6X946SZ0PS9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEK6CHB2RMSAN4PP24ZP",
+        "sourceKey": "mixed-01M9N7YEK6CHB2RMSAN4PP24ZP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEK6CHB2RMSAN4PP24ZP",
+        "sourceKey": "mixed-01M9N7YEK6CHB2RMSAN4PP24ZP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEKQGD6FP8M5AZ7ZN38Q",
+        "sourceKey": "mixed-01M9N7YEKQGD6FP8M5AZ7ZN38Q-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEKQGD6FP8M5AZ7ZN38Q",
+        "sourceKey": "mixed-01M9N7YEKQGD6FP8M5AZ7ZN38Q-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

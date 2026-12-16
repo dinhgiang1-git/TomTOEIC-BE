@@ -1,0 +1,1026 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-future-forms",
+  "lessonId": "01M9EYZ1PDV0Y119J9NTPMPDGH",
+  "sourceSha256": "521b294528fc1b8e93fd9230db4957255d7e0f8727fed810751e88f15d54943e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1PE5YMT0JF4R286KKE4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1PE5YMT0JF4R286KKE4-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1PK5C2QCAAVNFF2SRHB",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "Sato visiting is",
+            "Sato is visiting",
+            "is Sato visiting",
+            "visiting Sato is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«visiting» đứng sau «is» theo trật tự «Sato is visiting».",
+            "Trong câu này dùng «Sato is visiting». Thì hiện tại tiếp diễn còn dùng cho việc ở tương lai đã được quyết định và sắp xếp xong, thường là đã hẹn với người khác: hẹn gặp ai, đã đặt lịch, đã mua vé, tổ chức hay nhận lời dự tiệc. Việc diễn ra sau này nhưng sự sắp xếp đã có từ bây giờ (có giờ, có người, có vé) nên dùng một thì của hiện tại.",
+            "Đặt «Sato» trước «is» trong cụm «Sato is visiting».",
+            "«visiting» ở cuối cụm «Sato is visiting», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1PE5YMT0JF4R286KKE4-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1PP61RF1C63PVMTR0SP",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "are parents coming",
+            "coming parents are",
+            "parents coming are",
+            "parents are coming"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «parents» trước «are» trong cụm «parents are coming».",
+            "«coming» ở cuối cụm «parents are coming», sau «are».",
+            "«coming» đứng sau «are» theo trật tự «parents are coming».",
+            "Trong câu này dùng «parents are coming». Thì hiện tại tiếp diễn còn dùng cho việc ở tương lai đã được quyết định và sắp xếp xong, thường là đã hẹn với người khác: hẹn gặp ai, đã đặt lịch, đã mua vé, tổ chức hay nhận lời dự tiệc. Việc diễn ra sau này nhưng sự sắp xếp đã có từ bây giờ (có giờ, có người, có vé) nên dùng một thì của hiện tại."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1PE5YMT0JF4R286KKE4-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1PQX5C8WE26BGW9T1T8",
+          "tokens": [
+            "The",
+            "sales",
+            "is",
+            "team",
+            "having",
+            "a",
+            "meeting",
+            "with",
+            "the",
+            "bank",
+            "on",
+            "Wednesday."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "having team is",
+            "team is having",
+            "team having is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «team» trước «is» trong cụm «team is having». Thì hiện tại tiếp diễn còn dùng cho việc ở tương lai đã được quyết định và sắp xếp xong, thường là đã hẹn với người khác: hẹn gặp ai, đã đặt lịch, đã mua vé, tổ chức hay nhận lời dự tiệc. Việc diễn ra sau này nhưng sự sắp xếp đã có từ bây giờ (có giờ, có người, có vé) nên dùng một thì của hiện tại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + V-ing (việc đã hẹn, đã sắp xếp)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1PFB8PW2XN70MJGDKM0",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì hiện tại tiếp diễn còn dùng cho việc ở tương lai đã được quyết định và sắp xếp xong, thường là đã hẹn với người khác: hẹn gặp ai, đã đặt lịch, đã mua vé, tổ chức hay nhận lời dự tiệc. Việc diễn ra sau này nhưng sự sắp xếp đã có từ bây giờ (có giờ, có người, có vé) nên dùng một thì của hiện tại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + V-ing (việc đã hẹn, đã sắp xếp)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ1PYV6FY7A88MPR1ACE5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1PYV6FY7A88MPR1ACE5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1Q0TYFA0PFF7C39994N",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "going not out",
+            "not out going",
+            "not going out",
+            "out not going"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «not» trước «going» trong cụm «not going out».",
+            "«out» đứng sau «going» theo trật tự «not going out».",
+            "Trong câu này dùng «not going out». Dạng câu không đổi so với việc đang diễn ra: vẫn là am, is, are + V-ing. Vì vậy chính mốc thời gian cho biết câu nói về tương lai: I'm working (đang làm) khác với I'm working on Saturday (lịch thứ Bảy đã xếp). Phủ định thêm not sau be: I'm not working tomorrow.",
+            "«out» ở cuối cụm «not going out», sau «going»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1PYV6FY7A88MPR1ACE5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1Q113MAEFPH50VJC98D",
+          "blankStart": 19,
+          "blankEnd": 35,
+          "options": [
+            "the next meeting",
+            "next the meeting",
+            "meeting the next",
+            "the meeting next"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«next» đứng sau «meeting» theo trật tự «the meeting next».",
+            "«next» ở cuối cụm «the meeting next», sau «meeting».",
+            "Đặt «the» trước «meeting» trong cụm «the meeting next».",
+            "Trong câu này dùng «the meeting next». Dạng câu không đổi so với việc đang diễn ra: vẫn là am, is, are + V-ing. Vì vậy chính mốc thời gian cho biết câu nói về tương lai: I'm working (đang làm) khác với I'm working on Saturday (lịch thứ Bảy đã xếp). Phủ định thêm not sau be: I'm not working tomorrow."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1PYV6FY7A88MPR1ACE5-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1Q113MAEFPH50VJC98E",
+          "tokens": [
+            "I'm",
+            "staying",
+            "not",
+            "late",
+            "at",
+            "the",
+            "office",
+            "tonight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not late staying",
+            "late not staying",
+            "not staying late"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «not» trước «staying» trong cụm «not staying late». Dạng câu không đổi so với việc đang diễn ra: vẫn là am, is, are + V-ing. Vì vậy chính mốc thời gian cho biết câu nói về tương lai: I'm working (đang làm) khác với I'm working on Saturday (lịch thứ Bảy đã xếp). Phủ định thêm not sau be: I'm not working tomorrow."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be (not) + V-ing + tonight / tomorrow / on Saturday / next week",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1PZN5EKBB5GFHSZ421N",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dạng câu không đổi so với việc đang diễn ra: vẫn là am, is, are + V-ing. Vì vậy chính mốc thời gian cho biết câu nói về tương lai: I'm working (đang làm) khác với I'm working on Saturday (lịch thứ Bảy đã xếp). Phủ định thêm not sau be: I'm not working tomorrow.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be (not) + V-ing + tonight / tomorrow / on Saturday / next week."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1Q0TYFA0PFF7C39994N": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1Q113MAEFPH50VJC98D": [
+            {
+              "start": 19,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1Q113MAEFPH50VJC98E": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1QFYKBKZ3HQTM60SCQ0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1QFYKBKZ3HQTM60SCQ0-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ1QJMG20A23G5PD9M9NK",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "Mr time is",
+            "time is Mr",
+            "time Mr is",
+            "is time Mr"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Mr» ở cuối cụm «time is Mr», sau «is».",
+            "Trong câu này dùng «time is Mr». Để hỏi ai đó đã có kế hoạch gì, dùng câu hỏi tiếp diễn kèm mốc tương lai. Thường be đứng trước chủ ngữ (What are you doing…?). Riêng khi Who là chủ ngữ thì không đảo, dùng Who + is + V-ing: Who is giving the presentation tomorrow? Có thể hỏi bằng từ để hỏi (What, Where, What time…) hoặc hỏi Yes / No. Câu hỏi Yes / No được đáp bằng câu trả lời ngắn: Yes, I am. / No, I'm not.",
+            "«Mr» đứng sau «is» theo trật tự «time is Mr».",
+            "Đặt «time» trước «is» trong cụm «time is Mr»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1QFYKBKZ3HQTM60SCQ0-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ1QQMJK95MD3REY893MB",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "time is the",
+            "time the is",
+            "the time is",
+            "is time the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «time is the». Để hỏi ai đó đã có kế hoạch gì, dùng câu hỏi tiếp diễn kèm mốc tương lai. Thường be đứng trước chủ ngữ (What are you doing…?). Riêng khi Who là chủ ngữ thì không đảo, dùng Who + is + V-ing: Who is giving the presentation tomorrow? Có thể hỏi bằng từ để hỏi (What, Where, What time…) hoặc hỏi Yes / No. Câu hỏi Yes / No được đáp bằng câu trả lời ngắn: Yes, I am. / No, I'm not.",
+            "«the» đứng sau «is» theo trật tự «time is the».",
+            "«the» ở cuối cụm «time is the», sau «is».",
+            "Đặt «time» trước «is» trong cụm «time is the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1QFYKBKZ3HQTM60SCQ0-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ1QTRJYBKFSJXXD11DZD",
+          "tokens": [
+            "What",
+            "are",
+            "time",
+            "we",
+            "meeting",
+            "tomorrow?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "time we are",
+            "time are we",
+            "we time are"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «time» trước «are» trong cụm «time are we». Để hỏi ai đó đã có kế hoạch gì, dùng câu hỏi tiếp diễn kèm mốc tương lai. Thường be đứng trước chủ ngữ (What are you doing…?). Riêng khi Who là chủ ngữ thì không đảo, dùng Who + is + V-ing: Who is giving the presentation tomorrow? Có thể hỏi bằng từ để hỏi (What, Where, What time…) hoặc hỏi Yes / No. Câu hỏi Yes / No được đáp bằng câu trả lời ngắn: Yes, I am. / No, I'm not."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(What / Where / When / What time / Who…) + am / is / are + S + V-ing + (mốc thời gian)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1QGX3WFCN0W72C1S7ER",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để hỏi ai đó đã có kế hoạch gì, dùng câu hỏi tiếp diễn kèm mốc tương lai. Thường be đứng trước chủ ngữ (What are you doing…?). Riêng khi Who là chủ ngữ thì không đảo, dùng Who + is + V-ing: Who is giving the presentation tomorrow? Có thể hỏi bằng từ để hỏi (What, Where, What time…) hoặc hỏi Yes / No. Câu hỏi Yes / No được đáp bằng câu trả lời ngắn: Yes, I am. / No, I'm not.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (What / Where / When / What time / Who…) + am / is / are + S + V-ing + (mốc thời gian)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1QJMG20A23G5PD9M9NK": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1QZSG3E7BRP81ETM45J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1QZSG3E7BRP81ETM45J-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1R3DEV4KMGQXZFDAC0S",
+          "blankStart": 10,
+          "blankEnd": 26,
+          "options": [
+            "close early next",
+            "close next early",
+            "early close next",
+            "next close early"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «close early next». Giờ tàu xe, giờ bay, giờ mở cửa đã được ghi sẵn trên lịch, nên người ta dùng thì hiện tại đơn để nói về chúng, kể cả cho một chuyến sắp tới. Động từ vẫn chia theo chủ ngữ như bình thường: chủ ngữ ngôi thứ ba số ít thì thêm -s.",
+            "«next» đứng sau «early» theo trật tự «close early next».",
+            "Đặt «close» trước «early» trong cụm «close early next».",
+            "«next» ở cuối cụm «close early next», sau «early»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1QZSG3E7BRP81ETM45J-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ1R6B04HHNEQ9ZFG351N",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "leaves next bus",
+            "bus next leaves",
+            "next bus leaves",
+            "next leaves bus"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«leaves» ở cuối cụm «next bus leaves», sau «bus».",
+            "Đặt «next» trước «bus» trong cụm «next bus leaves».",
+            "Trong câu này dùng «next bus leaves». Giờ tàu xe, giờ bay, giờ mở cửa đã được ghi sẵn trên lịch, nên người ta dùng thì hiện tại đơn để nói về chúng, kể cả cho một chuyến sắp tới. Động từ vẫn chia theo chủ ngữ như bình thường: chủ ngữ ngôi thứ ba số ít thì thêm -s.",
+            "«leaves» đứng sau «bus» theo trật tự «next bus leaves»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1QZSG3E7BRP81ETM45J-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ1RAR0GJW3AEA5WBHPBD",
+          "tokens": [
+            "The",
+            "library",
+            "open",
+            "doesn't",
+            "next",
+            "Sunday."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "next doesn't open",
+            "doesn't next open",
+            "doesn't open next"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «doesn't» trước «open» trong cụm «doesn't open next». Giờ tàu xe, giờ bay, giờ mở cửa đã được ghi sẵn trên lịch, nên người ta dùng thì hiện tại đơn để nói về chúng, kể cả cho một chuyến sắp tới. Động từ vẫn chia theo chủ ngữ như bình thường: chủ ngữ ngôi thứ ba số ít thì thêm -s."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V / V-s + giờ / ngày (tomorrow, tonight, next week…)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1QZSG3E7BRP81ETM45K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Giờ tàu xe, giờ bay, giờ mở cửa đã được ghi sẵn trên lịch, nên người ta dùng thì hiện tại đơn để nói về chúng, kể cả cho một chuyến sắp tới. Động từ vẫn chia theo chủ ngữ như bình thường: chủ ngữ ngôi thứ ba số ít thì thêm -s.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V / V-s + giờ / ngày (tomorrow, tonight, next week…)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1R3DEV4KMGQXZFDAC0S": [
+            {
+              "start": 10,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1RJAYVB0WM8V6S4W3HX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1RJAYVB0WM8V6S4W3HX-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ1RMBVDM52KC7965VG5S",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "at meeting is",
+            "meeting is at",
+            "is meeting at",
+            "meeting at is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» ở cuối cụm «meeting is at», sau «is».",
+            "Trong câu này dùng «meeting is at». Khoá học, hội nghị, buổi hoà nhạc, trận đấu, kỳ nghỉ… có ngày giờ được công bố trước, nên cũng dùng thì hiện tại đơn dù chưa diễn ra. Có hai cách nói: dùng động từ thường start, begin, finish, end để nói lúc bắt đầu hay kết thúc, hoặc dùng be (is, are) để nói sự kiện diễn ra lúc nào.",
+            "Đặt «meeting» trước «is» trong cụm «meeting is at».",
+            "«at» đứng sau «is» theo trật tự «meeting is at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1RJAYVB0WM8V6S4W3HX-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ1RN8E8ZWCBHR2HRH28K",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "on interviews are",
+            "are interviews on",
+            "interviews are on",
+            "interviews on are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«on» ở cuối cụm «interviews are on», sau «are».",
+            "Đặt «interviews» trước «are» trong cụm «interviews are on».",
+            "Trong câu này dùng «interviews are on». Khoá học, hội nghị, buổi hoà nhạc, trận đấu, kỳ nghỉ… có ngày giờ được công bố trước, nên cũng dùng thì hiện tại đơn dù chưa diễn ra. Có hai cách nói: dùng động từ thường start, begin, finish, end để nói lúc bắt đầu hay kết thúc, hoặc dùng be (is, are) để nói sự kiện diễn ra lúc nào.",
+            "«on» đứng sau «are» theo trật tự «interviews are on»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1RJAYVB0WM8V6S4W3HX-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9EYZ1RSC1RRS12RHRTFHDZC",
+          "tokens": [
+            "The",
+            "is",
+            "workshop",
+            "in",
+            "room",
+            "5",
+            "tomorrow."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "workshop in is",
+            "workshop is in",
+            "in workshop is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «workshop» trước «is» trong cụm «workshop is in». Khoá học, hội nghị, buổi hoà nhạc, trận đấu, kỳ nghỉ… có ngày giờ được công bố trước, nên cũng dùng thì hiện tại đơn dù chưa diễn ra. Có hai cách nói: dùng động từ thường start, begin, finish, end để nói lúc bắt đầu hay kết thúc, hoặc dùng be (is, are) để nói sự kiện diễn ra lúc nào."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + start / begin / finish / end (+ -s) + thời gian · S + is / are + thời gian",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1RKAXN3AJG8JS73YEKY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khoá học, hội nghị, buổi hoà nhạc, trận đấu, kỳ nghỉ… có ngày giờ được công bố trước, nên cũng dùng thì hiện tại đơn dù chưa diễn ra. Có hai cách nói: dùng động từ thường start, begin, finish, end để nói lúc bắt đầu hay kết thúc, hoặc dùng be (is, are) để nói sự kiện diễn ra lúc nào.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + start / begin / finish / end (+ -s) + thời gian · S + is / are + thời gian."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1RMBVDM52KC7965VG5S": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1RN8E8ZWCBHR2HRH28K": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1S5HPJ1XW7106QETNBC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1S5HPJ1XW7106QETNBC-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1S638YE17FX91BPYX6P",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "time the does",
+            "does time the",
+            "time does the",
+            "the time does"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «does» theo trật tự «time does the».",
+            "Đặt «time» trước «does» trong cụm «time does the».",
+            "Trong câu này dùng «time does the». Để hỏi một chuyến xe hay sự kiện diễn ra lúc nào, dùng What time (mấy giờ) hoặc When (khi nào), rồi đến do / does, chủ ngữ và động từ dạng gốc. Nếu câu không có động từ thường thì hỏi bằng be. Câu hỏi Yes / No về lịch trình bỏ từ để hỏi: mở đầu bằng Do / Does nếu có động từ thường (Does the bus leave at six?), hoặc bằng Is / Are nếu không có (Is the meeting on Monday?).",
+            "«the» ở cuối cụm «time does the», sau «does»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1S5HPJ1XW7106QETNBC-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1S85VHFW4YRT2KM345E",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "the time do",
+            "time the do",
+            "do time the",
+            "time do the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «time do the», sau «do».",
+            "«the» đứng sau «do» theo trật tự «time do the».",
+            "Đặt «time» trước «do» trong cụm «time do the».",
+            "Trong câu này dùng «time do the». Để hỏi một chuyến xe hay sự kiện diễn ra lúc nào, dùng What time (mấy giờ) hoặc When (khi nào), rồi đến do / does, chủ ngữ và động từ dạng gốc. Nếu câu không có động từ thường thì hỏi bằng be. Câu hỏi Yes / No về lịch trình bỏ từ để hỏi: mở đầu bằng Do / Does nếu có động từ thường (Does the bus leave at six?), hoặc bằng Is / Are nếu không có (Is the meeting on Monday?)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1S5HPJ1XW7106QETNBC-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ1SB4702NJ2H3RBE9MVV",
+          "tokens": [
+            "What",
+            "does",
+            "time",
+            "your",
+            "flight",
+            "arrive?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "time your does",
+            "time does your",
+            "your time does"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «time» trước «does» trong cụm «time does your». Để hỏi một chuyến xe hay sự kiện diễn ra lúc nào, dùng What time (mấy giờ) hoặc When (khi nào), rồi đến do / does, chủ ngữ và động từ dạng gốc. Nếu câu không có động từ thường thì hỏi bằng be. Câu hỏi Yes / No về lịch trình bỏ từ để hỏi: mở đầu bằng Do / Does nếu có động từ thường (Does the bus leave at six?), hoặc bằng Is / Are nếu không có (Is the meeting on Monday?)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What time / When + do / does + S + V? · What time / When + is / are + S?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1S638YE17FX91BPYX6P",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi một chuyến xe hay sự kiện diễn ra lúc nào, dùng What time (mấy giờ) hoặc When (khi nào), rồi đến do / does, chủ ngữ và động từ dạng gốc. Nếu câu không có động từ thường thì hỏi bằng be. Câu hỏi Yes / No về lịch trình bỏ từ để hỏi: mở đầu bằng Do / Does nếu có động từ thường (Does the bus leave at six?), hoặc bằng Is / Are nếu không có (Is the meeting on Monday?).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What time / When + do / does + S + V? · What time / When + is / are + S?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1S638YE17FX91BPYX6P": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1S85VHFW4YRT2KM345E": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1SQD31YXC8CPHM6JATM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1SQD31YXC8CPHM6JATM-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1SRV5TSN9BC2RW1ZF8J",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "going answer to",
+            "to going answer",
+            "answer going to",
+            "going to answer"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«answer» đứng sau «to» theo trật tự «going to answer».",
+            "Đặt «going» trước «to» trong cụm «going to answer».",
+            "«answer» ở cuối cụm «going to answer», sau «to».",
+            "Trong câu này dùng «going to answer». Will và be going to đều nói việc mình sẽ làm, khác nhau ở thời điểm quyết định. Nếu bạn vừa nghĩ ra ngay lúc đang nói, thường là để đáp lại một tình huống trước mắt, hãy dùng will (hay viết gọn 'll). Nếu bạn đã quyết định từ trước khi nói, hãy dùng be going to."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1SQD31YXC8CPHM6JATM-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1SSDYPDG6BM9JN33T4A",
+          "blankStart": 24,
+          "blankEnd": 36,
+          "options": [
+            "I'm to going",
+            "to I'm going",
+            "I'm going to",
+            "going I'm to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «going» theo trật tự «I'm going to».",
+            "«to» ở cuối cụm «I'm going to», sau «going».",
+            "Trong câu này dùng «I'm going to». Will và be going to đều nói việc mình sẽ làm, khác nhau ở thời điểm quyết định. Nếu bạn vừa nghĩ ra ngay lúc đang nói, thường là để đáp lại một tình huống trước mắt, hãy dùng will (hay viết gọn 'll). Nếu bạn đã quyết định từ trước khi nói, hãy dùng be going to.",
+            "Đặt «I'm» trước «going» trong cụm «I'm going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1SQD31YXC8CPHM6JATM-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1SVJHB81F1MV4YME1P8",
+          "tokens": [
+            "Lan",
+            "going",
+            "is",
+            "to",
+            "study",
+            "in",
+            "Japan",
+            "next",
+            "year.",
+            "She",
+            "decided",
+            "last",
+            "month."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to is going",
+            "is going to",
+            "is to going"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «going» trong cụm «is going to». Will và be going to đều nói việc mình sẽ làm, khác nhau ở thời điểm quyết định. Nếu bạn vừa nghĩ ra ngay lúc đang nói, thường là để đáp lại một tình huống trước mắt, hãy dùng will (hay viết gọn 'll). Nếu bạn đã quyết định từ trước khi nói, hãy dùng be going to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I'll + V (vừa quyết định) ↔ I'm going to + V (đã định từ trước)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1SRV5TSN9BC2RW1ZF8H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Will và be going to đều nói việc mình sẽ làm, khác nhau ở thời điểm quyết định. Nếu bạn vừa nghĩ ra ngay lúc đang nói, thường là để đáp lại một tình huống trước mắt, hãy dùng will (hay viết gọn 'll). Nếu bạn đã quyết định từ trước khi nói, hãy dùng be going to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I'll + V (vừa quyết định) ↔ I'm going to + V (đã định từ trước)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1SRV5TSN9BC2RW1ZF8J": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1SSDYPDG6BM9JN33T4A": [
+            {
+              "start": 24,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1SVJHB81F1MV4YME1P8": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1TART1G6MDWYME0TFV8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1TART1G6MDWYME0TFV8-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1TK3DDGYHWBHF9XEPPM",
+          "blankStart": 29,
+          "blankEnd": 40,
+          "options": [
+            "be going to",
+            "going to be",
+            "to going be",
+            "going be to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» ở cuối cụm «going to be», sau «to».",
+            "Trong câu này dùng «going to be». Khi dự đoán, hãy xem mình dựa vào đâu. Nếu chỉ là ý kiến, niềm tin hay hiểu biết của mình, hãy dùng will, thường đi với I think, I'm sure, I hope, probably. Nếu ngay lúc này có dấu hiệu nhìn thấy, nghe thấy được cho biết việc sắp xảy ra, hãy dùng be going to.",
+            "Đặt «going» trước «to» trong cụm «going to be».",
+            "«be» đứng sau «to» theo trật tự «going to be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1TART1G6MDWYME0TFV8-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1TWTT13S9469KB1KWRM",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "going to be",
+            "to going be",
+            "going be to",
+            "be going to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «going to be». Khi dự đoán, hãy xem mình dựa vào đâu. Nếu chỉ là ý kiến, niềm tin hay hiểu biết của mình, hãy dùng will, thường đi với I think, I'm sure, I hope, probably. Nếu ngay lúc này có dấu hiệu nhìn thấy, nghe thấy được cho biết việc sắp xảy ra, hãy dùng be going to.",
+            "Đặt «going» trước «to» trong cụm «going to be».",
+            "«be» đứng sau «to» theo trật tự «going to be».",
+            "«be» ở cuối cụm «going to be», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1TART1G6MDWYME0TFV8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1TCW6FGXE71T3VBTDYM",
+          "tokens": [
+            "Look",
+            "at",
+            "those",
+            "black",
+            "clouds.",
+            "going",
+            "It's",
+            "to",
+            "rain."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "It's to going",
+            "It's going to",
+            "to It's going"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «It's» trước «going» trong cụm «It's going to». Khi dự đoán, hãy xem mình dựa vào đâu. Nếu chỉ là ý kiến, niềm tin hay hiểu biết của mình, hãy dùng will, thường đi với I think, I'm sure, I hope, probably. Nếu ngay lúc này có dấu hiệu nhìn thấy, nghe thấy được cho biết việc sắp xảy ra, hãy dùng be going to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I think / I'm sure + S + will + V ↔ Look! + S + be going to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1TB744TP7GVY01JEKJW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi dự đoán, hãy xem mình dựa vào đâu. Nếu chỉ là ý kiến, niềm tin hay hiểu biết của mình, hãy dùng will, thường đi với I think, I'm sure, I hope, probably. Nếu ngay lúc này có dấu hiệu nhìn thấy, nghe thấy được cho biết việc sắp xảy ra, hãy dùng be going to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I think / I'm sure + S + will + V ↔ Look! + S + be going to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1TCW6FGXE71T3VBTDYM": [
+            {
+              "start": 28,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1TWTT13S9469KB1KWRN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1TWTT13S9469KB1KWRN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1V0V9SXF9JHXSVFMKVP",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "to is going",
+            "is going to",
+            "is to going",
+            "going is to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "Trong câu này dùng «is going to». Hai dạng này đều nói kế hoạch nên nhiều khi dùng dạng nào cũng được. Điểm khác: be going to cho biết mình đã có ý định, có thể chưa sắp xếp gì. Hiện tại tiếp diễn cho biết việc đã được sắp xếp xong: đã hẹn giờ với ai đó, đã mua vé, đã đặt bàn, đặt phòng.",
+            "«to» đứng sau «going» theo trật tự «is going to».",
+            "Đặt «is» trước «going» trong cụm «is going to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1TWTT13S9469KB1KWRN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1TXHJEGY95T34H4X2C2",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "to going see",
+            "going to see",
+            "see going to",
+            "going see to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «going» trước «to» trong cụm «going to see».",
+            "Trong câu này dùng «going to see». Hai dạng này đều nói kế hoạch nên nhiều khi dùng dạng nào cũng được. Điểm khác: be going to cho biết mình đã có ý định, có thể chưa sắp xếp gì. Hiện tại tiếp diễn cho biết việc đã được sắp xếp xong: đã hẹn giờ với ai đó, đã mua vé, đã đặt bàn, đặt phòng.",
+            "«see» ở cuối cụm «going to see», sau «to».",
+            "«see» đứng sau «to» theo trật tự «going to see»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1TWTT13S9469KB1KWRN-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1TZZV6ERC61AS5WS9TK",
+          "tokens": [
+            "We're",
+            "to",
+            "going",
+            "visit",
+            "Hue",
+            "one",
+            "day."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "going visit to",
+            "visit going to",
+            "going to visit"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to visit». Hai dạng này đều nói kế hoạch nên nhiều khi dùng dạng nào cũng được. Điểm khác: be going to cho biết mình đã có ý định, có thể chưa sắp xếp gì. Hiện tại tiếp diễn cho biết việc đã được sắp xếp xong: đã hẹn giờ với ai đó, đã mua vé, đã đặt bàn, đặt phòng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be going to + V (dự định) ↔ am / is / are + V-ing + thời gian (đã hẹn, đã đặt)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1TXHJEGY95T34H4X2C2",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hai dạng này đều nói kế hoạch nên nhiều khi dùng dạng nào cũng được. Điểm khác: be going to cho biết mình đã có ý định, có thể chưa sắp xếp gì. Hiện tại tiếp diễn cho biết việc đã được sắp xếp xong: đã hẹn giờ với ai đó, đã mua vé, đã đặt bàn, đặt phòng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be going to + V (dự định) ↔ am / is / are + V-ing + thời gian (đã hẹn, đã đặt)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1V0V9SXF9JHXSVFMKVP": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1TXHJEGY95T34H4X2C2": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1TZZV6ERC61AS5WS9TK": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1PE5YMT0JF4R286KKE4",
+        "sourceKey": "mixed-01M9EYZ1PE5YMT0JF4R286KKE4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1PE5YMT0JF4R286KKE4",
+        "sourceKey": "mixed-01M9EYZ1PE5YMT0JF4R286KKE4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1PYV6FY7A88MPR1ACE5",
+        "sourceKey": "mixed-01M9EYZ1PYV6FY7A88MPR1ACE5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1PYV6FY7A88MPR1ACE5",
+        "sourceKey": "mixed-01M9EYZ1PYV6FY7A88MPR1ACE5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1QFYKBKZ3HQTM60SCQ0",
+        "sourceKey": "mixed-01M9EYZ1QFYKBKZ3HQTM60SCQ0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1QFYKBKZ3HQTM60SCQ0",
+        "sourceKey": "mixed-01M9EYZ1QFYKBKZ3HQTM60SCQ0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1QZSG3E7BRP81ETM45J",
+        "sourceKey": "mixed-01M9EYZ1QZSG3E7BRP81ETM45J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1QZSG3E7BRP81ETM45J",
+        "sourceKey": "mixed-01M9EYZ1QZSG3E7BRP81ETM45J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1RJAYVB0WM8V6S4W3HX",
+        "sourceKey": "mixed-01M9EYZ1RJAYVB0WM8V6S4W3HX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1RJAYVB0WM8V6S4W3HX",
+        "sourceKey": "mixed-01M9EYZ1RJAYVB0WM8V6S4W3HX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1S5HPJ1XW7106QETNBC",
+        "sourceKey": "mixed-01M9EYZ1S5HPJ1XW7106QETNBC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1S5HPJ1XW7106QETNBC",
+        "sourceKey": "mixed-01M9EYZ1S5HPJ1XW7106QETNBC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1SQD31YXC8CPHM6JATM",
+        "sourceKey": "mixed-01M9EYZ1SQD31YXC8CPHM6JATM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1SQD31YXC8CPHM6JATM",
+        "sourceKey": "mixed-01M9EYZ1SQD31YXC8CPHM6JATM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1TART1G6MDWYME0TFV8",
+        "sourceKey": "mixed-01M9EYZ1TART1G6MDWYME0TFV8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1TART1G6MDWYME0TFV8",
+        "sourceKey": "mixed-01M9EYZ1TART1G6MDWYME0TFV8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1TWTT13S9469KB1KWRN",
+        "sourceKey": "mixed-01M9EYZ1TWTT13S9469KB1KWRN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1TWTT13S9469KB1KWRN",
+        "sourceKey": "mixed-01M9EYZ1TWTT13S9469KB1KWRN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

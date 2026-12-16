@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-to-be-questions",
+  "lessonId": "01M94NSJVGTCWQ0WT2EQGNRDDT",
+  "sourceSha256": "6062639f0a1784ddc4d532e31f2962e3d4660b0548d301914ec3223b7fbf543e",
+  "published": true,
+  "verified": true,
+  "editorialReview": {
+    "kind": "agent_authored",
+    "notes": "Reviewed against 36 exact subject and be pairs, standard present tense. No human signoff claimed."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSJVH307FNANGVVMR1SR4",
+      "mcq": [
+        {
+          "sourceKey": "a1-to-be-questions-0-0",
+          "exampleId": "01M94NSJVJVRC5QDDERDYVG5MF",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 0,
+          "blankEnd": 2,
+          "options": [
+            "Be",
+            "Am",
+            "Are",
+            "Is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Be» không khớp với I. Be nguyên thể chưa chia theo chủ ngữ trong câu này.",
+            "Ở thì hiện tại, chủ ngữ I đi với am.",
+            "«Are» không khớp với I. Are dùng với you, we, they hoặc chủ ngữ số nhiều.",
+            "«Is» không khớp với I. Is dùng với ngôi thứ ba số ít."
+          ]
+        },
+        {
+          "sourceKey": "a1-to-be-questions-0-1",
+          "exampleId": "01M9B055000000000000000104",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 0,
+          "blankEnd": 3,
+          "options": [
+            "Am",
+            "Are",
+            "Is",
+            "Be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Am» không khớp với we. Am chỉ đi với I.",
+            "Ở thì hiện tại, chủ ngữ we đi với are.",
+            "«Is» không khớp với we. Is dùng với ngôi thứ ba số ít.",
+            "«Be» không khớp với we. Be nguyên thể chưa chia theo chủ ngữ trong câu này."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "a1-to-be-questions-0-2",
+          "exampleId": "01M9B055000000000000000105",
+          "trap": "SV_AGREEMENT",
+          "tokens": [
+            "Am",
+            "she",
+            "your",
+            "supervisor?"
+          ],
+          "correctionOptions": [
+            "Be",
+            "Are",
+            "Is"
+          ],
+          "correctIndex": 2,
+          "errorTokenStart": 0,
+          "errorTokenEnd": 1,
+          "explanationVi": "Thay Am bằng Is. Ở thì hiện tại, chủ ngữ she đi với is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Am / Is / Are + S + …?",
+            "role": "aux"
+          }
+        ],
+        "anchorExampleId": "01M94NSJVJVRC5QDDERDYVG5MF",
+        "anchorSpans": [
+          {
+            "start": 0,
+            "end": 2,
+            "role": "aux"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi câu trả lời Có / Không, đổi chỗ be và chủ ngữ: be lên đầu câu, chủ ngữ đứng ngay sau, phần còn lại giữ nguyên. You are ready → Are you ready?",
+          "Ở thì hiện tại, chủ ngữ she đi với is."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Am she your supervisor?",
+            "right": "Is she your supervisor?",
+            "reasonVi": "Ở thì hiện tại, chủ ngữ she đi với is."
+          }
+        ],
+        "exampleHighlights": {
+          "01M94NSJVJVRC5QDDERDYVG5MF": [
+            {
+              "start": 0,
+              "end": 2,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000104": [
+            {
+              "start": 0,
+              "end": 3,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000105": [
+            {
+              "start": 0,
+              "end": 2,
+              "role": "aux"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJVKXY2H2R9NCCDTHTVF",
+      "mcq": [
+        {
+          "sourceKey": "a1-to-be-questions-1-0",
+          "exampleId": "01M94NSJVMZEAEWREESCYP13N8",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 27,
+          "blankEnd": 29,
+          "options": [
+            "is",
+            "are",
+            "be",
+            "am"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» không khớp với I. Is dùng với ngôi thứ ba số ít.",
+            "«are» không khớp với I. Are dùng với you, we, they hoặc chủ ngữ số nhiều.",
+            "«be» không khớp với I. Be nguyên thể chưa chia theo chủ ngữ trong câu này.",
+            "Ở thì hiện tại, chủ ngữ I đi với am."
+          ]
+        },
+        {
+          "sourceKey": "a1-to-be-questions-1-1",
+          "exampleId": "01M9B055000000000000000106",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 28,
+          "blankEnd": 30,
+          "options": [
+            "is",
+            "are",
+            "am",
+            "be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Ở thì hiện tại, chủ ngữ it đi với is.",
+            "«are» không khớp với it. Are dùng với you, we, they hoặc chủ ngữ số nhiều.",
+            "«am» không khớp với it. Am chỉ đi với I.",
+            "«be» không khớp với it. Be nguyên thể chưa chia theo chủ ngữ trong câu này."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "a1-to-be-questions-1-2",
+          "exampleId": "01M9B055000000000000000107",
+          "trap": "SV_AGREEMENT",
+          "tokens": [
+            "Are",
+            "they",
+            "here?",
+            "-",
+            "Yes,",
+            "they",
+            "am."
+          ],
+          "correctionOptions": [
+            "are.",
+            "is.",
+            "be."
+          ],
+          "correctIndex": 0,
+          "errorTokenStart": 6,
+          "errorTokenEnd": 7,
+          "explanationVi": "Thay am bằng are. Ở thì hiện tại, chủ ngữ they đi với are."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, + đại từ + am / is / are",
+            "role": "aux"
+          }
+        ],
+        "anchorExampleId": "01M94NSJVMZEAEWREESCYP13N8",
+        "anchorSpans": [
+          {
+            "start": 27,
+            "end": 29,
+            "role": "aux"
+          }
+        ],
+        "bulletRules": [
+          "Không cần nhắc lại cả câu: nói Yes, rồi đại từ và be. Chủ ngữ có thể đổi theo người trả lời: hỏi you thì trả lời I (hoặc we nếu hỏi nhiều người), hỏi I thì trả lời you.",
+          "Ở thì hiện tại, chủ ngữ they đi với are."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Are they here? - Yes, they am.",
+            "right": "Are they here? - Yes, they are.",
+            "reasonVi": "Ở thì hiện tại, chủ ngữ they đi với are."
+          }
+        ],
+        "exampleHighlights": {
+          "01M94NSJVMZEAEWREESCYP13N8": [
+            {
+              "start": 27,
+              "end": 29,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000106": [
+            {
+              "start": 28,
+              "end": 30,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000107": [
+            {
+              "start": 27,
+              "end": 30,
+              "role": "aux"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJVNYHKQBGA6S310CXG3",
+      "mcq": [
+        {
+          "sourceKey": "a1-to-be-questions-2-0",
+          "exampleId": "01M94NSJVQ8K4AECECK86D6R3Z",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 20,
+          "blankEnd": 23,
+          "options": [
+            "I be",
+            "I's",
+            "I're",
+            "I'm"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«I be» không khớp với I. Be nguyên thể chưa chia theo chủ ngữ trong câu này.",
+            "«I's» không khớp với I. Dạng ’s của is dùng với ngôi thứ ba số ít.",
+            "«I're» không khớp với I. Dạng ’re của are dùng với you, we, they hoặc chủ ngữ số nhiều.",
+            "Viết gọn sau I bằng 'm để giữ đúng dạng của be."
+          ]
+        },
+        {
+          "sourceKey": "a1-to-be-questions-2-1",
+          "exampleId": "01M9B055000000000000000108",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 19,
+          "blankEnd": 24,
+          "options": [
+            "be not",
+            "aren't",
+            "isn't",
+            "amn't"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be not» không khớp với he. Be nguyên thể chưa chia theo chủ ngữ trong câu này.",
+            "«aren't» không khớp với he. Aren’t là dạng phủ định của are, không dùng với chủ ngữ này.",
+            "Với he, dùng isn't để phủ định ở hiện tại.",
+            "«amn't» không khớp với he. Trong tiếng Anh chuẩn, dùng am not với I."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "a1-to-be-questions-2-2",
+          "exampleId": "01M9B055000000000000000109",
+          "trap": "SV_AGREEMENT",
+          "tokens": [
+            "Are",
+            "the",
+            "rooms",
+            "ready?",
+            "-",
+            "No,",
+            "they",
+            "isn't."
+          ],
+          "correctionOptions": [
+            "aren't.",
+            "amn't.",
+            "be not."
+          ],
+          "correctIndex": 0,
+          "errorTokenStart": 7,
+          "errorTokenEnd": 8,
+          "explanationVi": "Thay isn't bằng aren't. Với they, dùng aren't để phủ định ở hiện tại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "No, + đại từ + 'm not / isn't / aren't (hoặc 's not / 're not)",
+            "role": "aux"
+          }
+        ],
+        "anchorExampleId": "01M94NSJVQ8K4AECECK86D6R3Z",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 23,
+            "role": "aux"
+          }
+        ],
+        "bulletRules": [
+          "Câu trả lời No cũng gồm đại từ và be, thêm not sau be. Vì từ cuối câu là not nên viết gọn được: No, I'm not. / No, he isn't. / No, they aren't.",
+          "Với they, dùng aren't để phủ định ở hiện tại."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Are the rooms ready? - No, they isn't.",
+            "right": "Are the rooms ready? - No, they aren't.",
+            "reasonVi": "Với they, dùng aren't để phủ định ở hiện tại."
+          }
+        ],
+        "exampleHighlights": {
+          "01M94NSJVQ8K4AECECK86D6R3Z": [
+            {
+              "start": 20,
+              "end": 23,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000108": [
+            {
+              "start": 19,
+              "end": 24,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000109": [
+            {
+              "start": 32,
+              "end": 38,
+              "role": "aux"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJVQ8K4AECECK86D6R40",
+      "mcq": [
+        {
+          "sourceKey": "a1-to-be-questions-3-0",
+          "exampleId": "01M94NSJVRXBV6KPNC3TCDJWQQ",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 0,
+          "blankEnd": 2,
+          "options": [
+            "Am",
+            "Is",
+            "Are",
+            "Be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Am» không khớp với Mr Tan. Am chỉ đi với I.",
+            "Ở thì hiện tại, chủ ngữ Mr Tan đi với is.",
+            "«Are» không khớp với Mr Tan. Are dùng với you, we, they hoặc chủ ngữ số nhiều.",
+            "«Be» không khớp với Mr Tan. Be nguyên thể chưa chia theo chủ ngữ trong câu này."
+          ]
+        },
+        {
+          "sourceKey": "a1-to-be-questions-3-1",
+          "exampleId": "01M9B055000000000000000110",
+          "trap": "SV_AGREEMENT",
+          "blankStart": 0,
+          "blankEnd": 3,
+          "options": [
+            "Be",
+            "Is",
+            "Am",
+            "Are"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«Be» không khớp với the doors. Be nguyên thể chưa chia theo chủ ngữ trong câu này.",
+            "«Is» không khớp với the doors. Is dùng với ngôi thứ ba số ít.",
+            "«Am» không khớp với the doors. Am chỉ đi với I.",
+            "Ở thì hiện tại, chủ ngữ the doors đi với are."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "a1-to-be-questions-3-2",
+          "exampleId": "01M9B055000000000000000111",
+          "trap": "SV_AGREEMENT",
+          "tokens": [
+            "Are",
+            "Anna",
+            "in",
+            "the",
+            "office?"
+          ],
+          "correctionOptions": [
+            "Is",
+            "Be",
+            "Am"
+          ],
+          "correctIndex": 0,
+          "errorTokenStart": 0,
+          "errorTokenEnd": 1,
+          "explanationVi": "Thay Are bằng Is. Ở thì hiện tại, chủ ngữ Anna đi với is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Is / Are + tên riêng / danh từ + …?",
+            "role": "aux"
+          }
+        ],
+        "anchorExampleId": "01M94NSJVRXBV6KPNC3TCDJWQQ",
+        "anchorSpans": [
+          {
+            "start": 0,
+            "end": 2,
+            "role": "aux"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ là tên người hay một cụm danh từ, cả cụm đó đứng ngay sau be rồi mới tới phần còn lại: Is the shop open? Chủ ngữ số ít dùng Is, số nhiều (hoặc hai tên nối bằng and) dùng Are.",
+          "Ở thì hiện tại, chủ ngữ Anna đi với is."
+        ],
+        "mistakes": [
+          {
+            "wrong": "Are Anna in the office?",
+            "right": "Is Anna in the office?",
+            "reasonVi": "Ở thì hiện tại, chủ ngữ Anna đi với is."
+          }
+        ],
+        "exampleHighlights": {
+          "01M94NSJVRXBV6KPNC3TCDJWQQ": [
+            {
+              "start": 0,
+              "end": 2,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000110": [
+            {
+              "start": 0,
+              "end": 3,
+              "role": "aux"
+            }
+          ],
+          "01M9B055000000000000000111": [
+            {
+              "start": 0,
+              "end": 2,
+              "role": "aux"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSJVH307FNANGVVMR1SR4",
+        "sourceKey": "a1-to-be-questions-0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJVH307FNANGVVMR1SR4",
+        "sourceKey": "a1-to-be-questions-0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJVKXY2H2R9NCCDTHTVF",
+        "sourceKey": "a1-to-be-questions-1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJVKXY2H2R9NCCDTHTVF",
+        "sourceKey": "a1-to-be-questions-1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJVNYHKQBGA6S310CXG3",
+        "sourceKey": "a1-to-be-questions-2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJVNYHKQBGA6S310CXG3",
+        "sourceKey": "a1-to-be-questions-2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJVQ8K4AECECK86D6R40",
+        "sourceKey": "a1-to-be-questions-3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJVQ8K4AECECK86D6R40",
+        "sourceKey": "a1-to-be-questions-3-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

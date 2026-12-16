@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-would-like",
+  "lessonId": "01M94NSMTWPPF6HNF8BSP4STWB",
+  "sourceSha256": "0c40b209bc1f74bea032100f4c190c41f665996f67c44592cc6a912f6b191f91",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMTWPPF6HNF8BSP4STWC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMTWPPF6HNF8BSP4STWC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMTWPPF6HNF8BSP4STWG",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "would like to",
+            "would to like",
+            "to would like",
+            "like would to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would like to». Would like nghĩa là muốn, lịch sự và nhẹ nhàng hơn want, nên hay dùng khi gọi món, mua vé, đặt phòng. Muốn một thứ thì sau would like là danh từ: I'd like a coffee. Muốn làm một việc thì sau would like là to và động từ dạng gốc: I'd like to pay.",
+            "«to» đứng sau «like» theo trật tự «would like to».",
+            "«to» ở cuối cụm «would like to», sau «like».",
+            "Đặt «would» trước «like» trong cụm «would like to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMTWPPF6HNF8BSP4STWC-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMV24BS0K2340MAGJ71A",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "to would like",
+            "like would to",
+            "would to like",
+            "would like to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «would like to», sau «like».",
+            "Đặt «would» trước «like» trong cụm «would like to».",
+            "«to» đứng sau «like» theo trật tự «would like to».",
+            "Trong câu này dùng «would like to». Would like nghĩa là muốn, lịch sự và nhẹ nhàng hơn want, nên hay dùng khi gọi món, mua vé, đặt phòng. Muốn một thứ thì sau would like là danh từ: I'd like a coffee. Muốn làm một việc thì sau would like là to và động từ dạng gốc: I'd like to pay."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMTWPPF6HNF8BSP4STWC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMV6AEAM2AFNGNMX1QY0",
+          "tokens": [
+            "Mai",
+            "like",
+            "would",
+            "to",
+            "open",
+            "a",
+            "bank",
+            "account."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "would like to",
+            "to would like",
+            "would to like"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «would» trước «like» trong cụm «would like to». Would like nghĩa là muốn, lịch sự và nhẹ nhàng hơn want, nên hay dùng khi gọi món, mua vé, đặt phòng. Muốn một thứ thì sau would like là danh từ: I'd like a coffee. Muốn làm một việc thì sau would like là to và động từ dạng gốc: I'd like to pay."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would like + N · S + would like + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMTWPPF6HNF8BSP4STWD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Would like nghĩa là muốn, lịch sự và nhẹ nhàng hơn want, nên hay dùng khi gọi món, mua vé, đặt phòng. Muốn một thứ thì sau would like là danh từ: I'd like a coffee. Muốn làm một việc thì sau would like là to và động từ dạng gốc: I'd like to pay.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would like + N · S + would like + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMTWPPF6HNF8BSP4STWG": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMV6AEAM2AFNGNMX1QYE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMV6AEAM2AFNGNMX1QYE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMVEBH4H872SVS3VFYWV",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "like Tan would",
+            "Tan would like",
+            "would Tan like",
+            "Tan like would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«like» ở cuối cụm «Tan would like», sau «would».",
+            "Trong câu này dùng «Tan would like». Would là động từ khuyết thiếu như can nên giữ nguyên với mọi chủ ngữ, và like sau nó ở dạng gốc. Với he, she, it hay tên riêng vẫn là would like: không thêm -s vào would, cũng không thêm -s vào like. Khi nói và viết thân mật, would được viết gọn thành 'd sau đại từ: I'd, you'd, he'd, she'd, we'd, they'd.",
+            "Đặt «Tan» trước «would» trong cụm «Tan would like».",
+            "«like» đứng sau «would» theo trật tự «Tan would like»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMV6AEAM2AFNGNMX1QYE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMVFF9MT6WRJGZVGGVX3",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "would like to",
+            "would to like",
+            "to would like",
+            "like would to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would like to». Would là động từ khuyết thiếu như can nên giữ nguyên với mọi chủ ngữ, và like sau nó ở dạng gốc. Với he, she, it hay tên riêng vẫn là would like: không thêm -s vào would, cũng không thêm -s vào like. Khi nói và viết thân mật, would được viết gọn thành 'd sau đại từ: I'd, you'd, he'd, she'd, we'd, they'd.",
+            "«to» đứng sau «like» theo trật tự «would like to».",
+            "«to» ở cuối cụm «would like to», sau «like».",
+            "Đặt «would» trước «like» trong cụm «would like to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMV6AEAM2AFNGNMX1QYE-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMVHC8W9ZFYKVFSQ2RJF",
+          "tokens": [
+            "My",
+            "would",
+            "sister",
+            "like",
+            "to",
+            "work",
+            "in",
+            "a",
+            "bank."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "sister would like",
+            "like sister would",
+            "sister like would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «sister» trước «would» trong cụm «sister would like». Would là động từ khuyết thiếu như can nên giữ nguyên với mọi chủ ngữ, và like sau nó ở dạng gốc. Với he, she, it hay tên riêng vẫn là would like: không thêm -s vào would, cũng không thêm -s vào like. Khi nói và viết thân mật, would được viết gọn thành 'd sau đại từ: I'd, you'd, he'd, she'd, we'd, they'd."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would like · I'd / he'd / she'd / we'd / they'd like",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMV6AEAM2AFNGNMX1QYF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Would là động từ khuyết thiếu như can nên giữ nguyên với mọi chủ ngữ, và like sau nó ở dạng gốc. Với he, she, it hay tên riêng vẫn là would like: không thêm -s vào would, cũng không thêm -s vào like. Khi nói và viết thân mật, would được viết gọn thành 'd sau đại từ: I'd, you'd, he'd, she'd, we'd, they'd.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would like · I'd / he'd / she'd / we'd / they'd like."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMVEBH4H872SVS3VFYWV": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMVFF9MT6WRJGZVGGVX3": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMVSGYRFCXRC72TDDW1H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMVSGYRFCXRC72TDDW1H-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMVTC2AV18861N3BH4Y5",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "like you to",
+            "you like to",
+            "you to like",
+            "to you like"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «like» trong cụm «you like to».",
+            "Trong câu này dùng «you like to». Để mời ai đó, đưa would lên đầu câu: Would you like…? Mời một thứ (đồ ăn, đồ uống) thì sau đó là danh từ; mời làm một việc thì sau đó là to và động từ dạng gốc. Khi mời đồ ăn uống thường dùng some trước tên món: some tea, some cake.",
+            "«to» đứng sau «like» theo trật tự «you like to».",
+            "«to» ở cuối cụm «you like to», sau «like»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMVSGYRFCXRC72TDDW1H-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMVTC2AV18861N3BH4Y6",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "to you like",
+            "like you to",
+            "you to like",
+            "you like to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «you like to», sau «like».",
+            "Đặt «you» trước «like» trong cụm «you like to».",
+            "«to» đứng sau «like» theo trật tự «you like to».",
+            "Trong câu này dùng «you like to». Để mời ai đó, đưa would lên đầu câu: Would you like…? Mời một thứ (đồ ăn, đồ uống) thì sau đó là danh từ; mời làm một việc thì sau đó là to và động từ dạng gốc. Khi mời đồ ăn uống thường dùng some trước tên món: some tea, some cake."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMVSGYRFCXRC72TDDW1H-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMVTC2AV18861N3BH4Y7",
+          "tokens": [
+            "Would",
+            "like",
+            "you",
+            "to",
+            "come",
+            "to",
+            "my",
+            "birthday",
+            "party?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to you like",
+            "you like to",
+            "you to like"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «like» trong cụm «you like to». Để mời ai đó, đưa would lên đầu câu: Would you like…? Mời một thứ (đồ ăn, đồ uống) thì sau đó là danh từ; mời làm một việc thì sau đó là to và động từ dạng gốc. Khi mời đồ ăn uống thường dùng some trước tên món: some tea, some cake."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Would you like + N? · Would you like to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMVTC2AV18861N3BH4Y2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để mời ai đó, đưa would lên đầu câu: Would you like…? Mời một thứ (đồ ăn, đồ uống) thì sau đó là danh từ; mời làm một việc thì sau đó là to và động từ dạng gốc. Khi mời đồ ăn uống thường dùng some trước tên món: some tea, some cake.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Would you like + N? · Would you like to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMVTC2AV18861N3BH4Y5": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMVTC2AV18861N3BH4Y6": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMVTC2AV18861N3BH4Y7": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMW7XZTRXAYSFT5QX7ZA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMW7XZTRXAYSFT5QX7ZA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMW8C7A9RVBN1PMXEG0H",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "you like to",
+            "to you like",
+            "you to like",
+            "like you to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you like to». Cách đáp lời mời tuỳ vào thứ được mời. Được mời một thứ: nhận bằng Yes, please, từ chối bằng No, thank you hoặc No, thanks. Được mời làm một việc: nhận bằng I'd love to (tôi rất muốn) hoặc Yes, please; từ chối bằng No, thank you hoặc Sorry, I can't, thường kèm một lý do ngắn.",
+            "«to» ở cuối cụm «you like to», sau «like».",
+            "«to» đứng sau «like» theo trật tự «you like to».",
+            "Đặt «you» trước «like» trong cụm «you like to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMW7XZTRXAYSFT5QX7ZA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMW9CE4AKXK15K4Y07ME",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "to you like",
+            "you to like",
+            "you like to",
+            "like you to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «you like to», sau «like».",
+            "«to» đứng sau «like» theo trật tự «you like to».",
+            "Trong câu này dùng «you like to». Cách đáp lời mời tuỳ vào thứ được mời. Được mời một thứ: nhận bằng Yes, please, từ chối bằng No, thank you hoặc No, thanks. Được mời làm một việc: nhận bằng I'd love to (tôi rất muốn) hoặc Yes, please; từ chối bằng No, thank you hoặc Sorry, I can't, thường kèm một lý do ngắn.",
+            "Đặt «you» trước «like» trong cụm «you like to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMW7XZTRXAYSFT5QX7ZA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMWAQQ1PMT40FX0686KW",
+          "tokens": [
+            "Would",
+            "like",
+            "you",
+            "to",
+            "come",
+            "to",
+            "our",
+            "wedding?",
+            "-",
+            "Yes,",
+            "I'd",
+            "love",
+            "to."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you to like",
+            "you like to",
+            "to you like"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «like» trong cụm «you like to». Cách đáp lời mời tuỳ vào thứ được mời. Được mời một thứ: nhận bằng Yes, please, từ chối bằng No, thank you hoặc No, thanks. Được mời làm một việc: nhận bằng I'd love to (tôi rất muốn) hoặc Yes, please; từ chối bằng No, thank you hoặc Sorry, I can't, thường kèm một lý do ngắn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, please · I'd love to · No, thank you · Sorry, I can't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMW7XZTRXAYSFT5QX7ZB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cách đáp lời mời tuỳ vào thứ được mời. Được mời một thứ: nhận bằng Yes, please, từ chối bằng No, thank you hoặc No, thanks. Được mời làm một việc: nhận bằng I'd love to (tôi rất muốn) hoặc Yes, please; từ chối bằng No, thank you hoặc Sorry, I can't, thường kèm một lý do ngắn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, please · I'd love to · No, thank you · Sorry, I can't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMW8C7A9RVBN1PMXEG0H": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMW9CE4AKXK15K4Y07ME": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMWAQQ1PMT40FX0686KW": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMWNA3VCMD1D79VHTAK0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMWNA3VCMD1D79VHTAK0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMWPBWYQW3MZKTY91DKT",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "like travel to",
+            "travel like to",
+            "like to travel",
+            "to like travel"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«travel» đứng sau «to» theo trật tự «like to travel».",
+            "«travel» ở cuối cụm «like to travel», sau «to».",
+            "Trong câu này dùng «like to travel». Like và would like nhìn giống nhau nhưng khác nghĩa. Like thường đi với V-ing hoặc danh từ để nói sở thích nói chung: I like cooking (I like to cook cũng đúng). Would like đi với to + động từ hoặc danh từ để nói điều mình muốn, thường là ngay lúc này: I'd like to cook tonight. Câu hỏi cũng vậy: Do you like…? hỏi sở thích, Would you like…? là lời mời.",
+            "Đặt «like» trước «to» trong cụm «like to travel»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMWNA3VCMD1D79VHTAK0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMWQXX1NFFAV97ZB0399",
+          "blankStart": 29,
+          "blankEnd": 42,
+          "options": [
+            "like she'd to",
+            "to she'd like",
+            "she'd like to",
+            "she'd to like"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «she'd» trước «like» trong cụm «she'd like to».",
+            "«to» ở cuối cụm «she'd like to», sau «like».",
+            "Trong câu này dùng «she'd like to». Like và would like nhìn giống nhau nhưng khác nghĩa. Like thường đi với V-ing hoặc danh từ để nói sở thích nói chung: I like cooking (I like to cook cũng đúng). Would like đi với to + động từ hoặc danh từ để nói điều mình muốn, thường là ngay lúc này: I'd like to cook tonight. Câu hỏi cũng vậy: Do you like…? hỏi sở thích, Would you like…? là lời mời.",
+            "«to» đứng sau «like» theo trật tự «she'd like to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMWNA3VCMD1D79VHTAK0-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMWS3WCE46W0FM95WZR3",
+          "tokens": [
+            "I'd",
+            "to",
+            "like",
+            "rest",
+            "for",
+            "a",
+            "minute."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "like to rest",
+            "rest like to",
+            "like rest to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «like» trước «to» trong cụm «like to rest». Like và would like nhìn giống nhau nhưng khác nghĩa. Like thường đi với V-ing hoặc danh từ để nói sở thích nói chung: I like cooking (I like to cook cũng đúng). Would like đi với to + động từ hoặc danh từ để nói điều mình muốn, thường là ngay lúc này: I'd like to cook tonight. Câu hỏi cũng vậy: Do you like…? hỏi sở thích, Would you like…? là lời mời."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "like + V-ing / N ↔ would like + to V / N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMWNA3VCMD1D79VHTAK1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Like và would like nhìn giống nhau nhưng khác nghĩa. Like thường đi với V-ing hoặc danh từ để nói sở thích nói chung: I like cooking (I like to cook cũng đúng). Would like đi với to + động từ hoặc danh từ để nói điều mình muốn, thường là ngay lúc này: I'd like to cook tonight. Câu hỏi cũng vậy: Do you like…? hỏi sở thích, Would you like…? là lời mời.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc like + V-ing / N ↔ would like + to V / N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMWPBWYQW3MZKTY91DKT": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMWQXX1NFFAV97ZB0399": [
+            {
+              "start": 29,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMTWPPF6HNF8BSP4STWC",
+        "sourceKey": "mixed-01M94NSMTWPPF6HNF8BSP4STWC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMTWPPF6HNF8BSP4STWC",
+        "sourceKey": "mixed-01M94NSMTWPPF6HNF8BSP4STWC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMV6AEAM2AFNGNMX1QYE",
+        "sourceKey": "mixed-01M94NSMV6AEAM2AFNGNMX1QYE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMV6AEAM2AFNGNMX1QYE",
+        "sourceKey": "mixed-01M94NSMV6AEAM2AFNGNMX1QYE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMVSGYRFCXRC72TDDW1H",
+        "sourceKey": "mixed-01M94NSMVSGYRFCXRC72TDDW1H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMVSGYRFCXRC72TDDW1H",
+        "sourceKey": "mixed-01M94NSMVSGYRFCXRC72TDDW1H-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMW7XZTRXAYSFT5QX7ZA",
+        "sourceKey": "mixed-01M94NSMW7XZTRXAYSFT5QX7ZA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMW7XZTRXAYSFT5QX7ZA",
+        "sourceKey": "mixed-01M94NSMW7XZTRXAYSFT5QX7ZA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMWNA3VCMD1D79VHTAK0",
+        "sourceKey": "mixed-01M94NSMWNA3VCMD1D79VHTAK0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMWNA3VCMD1D79VHTAK0",
+        "sourceKey": "mixed-01M94NSMWNA3VCMD1D79VHTAK0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

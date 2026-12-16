@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-some-any-no",
+  "lessonId": "01M94NSM664FGWNYRVY7RE5BAE",
+  "sourceSha256": "4bf010838fe3feb56387b277fbea8df3a0751d756925e3659b25d62292c64052",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSM664FGWNYRVY7RE5BAF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM664FGWNYRVY7RE5BAF-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM67WRAQDC6E2T04FWE2",
+          "blankStart": 6,
+          "blankEnd": 23,
+          "options": [
+            "are messages some",
+            "some are messages",
+            "are some messages",
+            "messages are some"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«messages» đứng sau «some» theo trật tự «are some messages».",
+            "Đặt «are» trước «some» trong cụm «are some messages».",
+            "Trong câu này dùng «are some messages». Trong câu khẳng định, dùng some khi muốn nói có một lượng nào đó mà không nêu chính xác bao nhiêu. Trước danh từ số nhiều, some là vài, mấy (some chairs); trước danh từ không đếm được, some là một ít (some water). Is hay are chọn theo danh từ đứng sau some: there is some coffee, there are some emails.",
+            "«messages» ở cuối cụm «are some messages», sau «some»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM664FGWNYRVY7RE5BAF-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM68NYGGZA4T7KS8DQE1",
+          "blankStart": 6,
+          "blankEnd": 24,
+          "options": [
+            "some are customers",
+            "are customers some",
+            "are some customers",
+            "customers are some"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «are» trước «some» trong cụm «are some customers».",
+            "«customers» đứng sau «some» theo trật tự «are some customers».",
+            "Trong câu này dùng «are some customers». Trong câu khẳng định, dùng some khi muốn nói có một lượng nào đó mà không nêu chính xác bao nhiêu. Trước danh từ số nhiều, some là vài, mấy (some chairs); trước danh từ không đếm được, some là một ít (some water). Is hay are chọn theo danh từ đứng sau some: there is some coffee, there are some emails.",
+            "«customers» ở cuối cụm «are some customers», sau «some»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM664FGWNYRVY7RE5BAF-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSM6AK66XH7F4SHDY8ZZV",
+          "tokens": [
+            "There",
+            "some",
+            "are",
+            "chairs",
+            "in",
+            "the",
+            "meeting",
+            "room."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "are chairs some",
+            "chairs are some",
+            "are some chairs"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «some» trong cụm «are some chairs». Trong câu khẳng định, dùng some khi muốn nói có một lượng nào đó mà không nêu chính xác bao nhiêu. Trước danh từ số nhiều, some là vài, mấy (some chairs); trước danh từ không đếm được, some là một ít (some water). Is hay are chọn theo danh từ đứng sau some: there is some coffee, there are some emails."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "There is some + N không đếm được · There are some + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM67WRAQDC6E2T04FWE2",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong câu khẳng định, dùng some khi muốn nói có một lượng nào đó mà không nêu chính xác bao nhiêu. Trước danh từ số nhiều, some là vài, mấy (some chairs); trước danh từ không đếm được, some là một ít (some water). Is hay are chọn theo danh từ đứng sau some: there is some coffee, there are some emails.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc There is some + N không đếm được · There are some + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM67WRAQDC6E2T04FWE2": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM68NYGGZA4T7KS8DQE1": [
+            {
+              "start": 6,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM6QX6EEZJSFAKQJS1EG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM6QX6EEZJSFAKQJS1EG-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSM6R9H9P9RRTWAXN0PE4",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "any aren't taxis",
+            "aren't any taxis",
+            "aren't taxis any",
+            "taxis aren't any"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «aren't» trước «any» trong cụm «aren't any taxis».",
+            "Trong câu này dùng «aren't any taxis». Trong câu phủ định với there isn't / there aren't, dùng any thay cho some để nói không có cái nào, không có chút nào. Khi đổi câu khẳng định sang phủ định, thêm not sau be và đổi some thành any: There are some seats → There aren't any seats. Isn't hay aren't vẫn chọn theo danh từ đứng sau.",
+            "«taxis» đứng sau «any» theo trật tự «aren't any taxis».",
+            "«taxis» ở cuối cụm «aren't any taxis», sau «any»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM6QX6EEZJSFAKQJS1EG-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSM6R9H9P9RRTWAXN0PE5",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "paper isn't any",
+            "isn't paper any",
+            "any isn't paper",
+            "isn't any paper"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«paper» ở cuối cụm «isn't any paper», sau «any».",
+            "«paper» đứng sau «any» theo trật tự «isn't any paper».",
+            "Đặt «isn't» trước «any» trong cụm «isn't any paper».",
+            "Trong câu này dùng «isn't any paper». Trong câu phủ định với there isn't / there aren't, dùng any thay cho some để nói không có cái nào, không có chút nào. Khi đổi câu khẳng định sang phủ định, thêm not sau be và đổi some thành any: There are some seats → There aren't any seats. Isn't hay aren't vẫn chọn theo danh từ đứng sau."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM6QX6EEZJSFAKQJS1EG-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSM6SM5G9K22957XQ65DW",
+          "tokens": [
+            "There",
+            "any",
+            "aren't",
+            "meetings",
+            "on",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "aren't any meetings",
+            "meetings aren't any",
+            "aren't meetings any"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «aren't» trước «any» trong cụm «aren't any meetings». Trong câu phủ định với there isn't / there aren't, dùng any thay cho some để nói không có cái nào, không có chút nào. Khi đổi câu khẳng định sang phủ định, thêm not sau be và đổi some thành any: There are some seats → There aren't any seats. Isn't hay aren't vẫn chọn theo danh từ đứng sau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "There isn't any + N không đếm được · There aren't any + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM6R9H9P9RRTWAXN0PE4",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong câu phủ định với there isn't / there aren't, dùng any thay cho some để nói không có cái nào, không có chút nào. Khi đổi câu khẳng định sang phủ định, thêm not sau be và đổi some thành any: There are some seats → There aren't any seats. Isn't hay aren't vẫn chọn theo danh từ đứng sau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc There isn't any + N không đếm được · There aren't any + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM6R9H9P9RRTWAXN0PE4": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM6R9H9P9RRTWAXN0PE5": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM6SM5G9K22957XQ65DW": [
+            {
+              "start": 6,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM7AFGPDY9DCX04CS1XB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM7AFGPDY9DCX04CS1XB-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM7B8FMF3TR7BATSZA5K",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "rooms there any",
+            "any there rooms",
+            "there rooms any",
+            "there any rooms"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«rooms» ở cuối cụm «there any rooms», sau «any».",
+            "Đặt «there» trước «any» trong cụm «there any rooms».",
+            "«rooms» đứng sau «any» theo trật tự «there any rooms».",
+            "Trong câu này dùng «there any rooms». Để hỏi ở đâu đó có thứ gì không, thường dùng any. Đưa is / are lên trước there và chọn is hay are theo danh từ sau any: Is there any sugar? Are there any questions? Câu trả lời ngắn chỉ gồm Yes / No, there và be: Yes, there is. / No, there aren't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM7AFGPDY9DCX04CS1XB-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM7C87W70M0CDFM4M0Q5",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "there news any",
+            "there any news",
+            "news there any",
+            "any there news"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«news» đứng sau «any» theo trật tự «there any news».",
+            "Trong câu này dùng «there any news». Để hỏi ở đâu đó có thứ gì không, thường dùng any. Đưa is / are lên trước there và chọn is hay are theo danh từ sau any: Is there any sugar? Are there any questions? Câu trả lời ngắn chỉ gồm Yes / No, there và be: Yes, there is. / No, there aren't.",
+            "«news» ở cuối cụm «there any news», sau «any».",
+            "Đặt «there» trước «any» trong cụm «there any news»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM7AFGPDY9DCX04CS1XB-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM7D5H99EPQH6EQSJX9T",
+          "tokens": [
+            "Are",
+            "any",
+            "there",
+            "good",
+            "hotels",
+            "near",
+            "the",
+            "beach?",
+            "-",
+            "Yes,",
+            "there",
+            "are."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "there good any",
+            "good there any",
+            "there any good"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «there» trước «any» trong cụm «there any good». Để hỏi ở đâu đó có thứ gì không, thường dùng any. Đưa is / are lên trước there và chọn is hay are theo danh từ sau any: Is there any sugar? Are there any questions? Câu trả lời ngắn chỉ gồm Yes / No, there và be: Yes, there is. / No, there aren't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Is there any + N không đếm được? · Are there any + N số nhiều?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM7AFGPDY9DCX04CS1XC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để hỏi ở đâu đó có thứ gì không, thường dùng any. Đưa is / are lên trước there và chọn is hay are theo danh từ sau any: Is there any sugar? Are there any questions? Câu trả lời ngắn chỉ gồm Yes / No, there và be: Yes, there is. / No, there aren't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Is there any + N không đếm được? · Are there any + N số nhiều?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM7B8FMF3TR7BATSZA5K": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM7C87W70M0CDFM4M0Q5": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM7D5H99EPQH6EQSJX9T": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM7TNFB2EBV7P5MPXMG1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM7TNFB2EBV7P5MPXMG1-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM7VG4D8ZT924W0F9CYP",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "are flights no",
+            "no are flights",
+            "flights are no",
+            "are no flights"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«flights» đứng sau «no» theo trật tự «are no flights».",
+            "Đặt «are» trước «no» trong cụm «are no flights».",
+            "«flights» ở cuối cụm «are no flights», sau «no».",
+            "Trong câu này dùng «are no flights». No đứng trước danh từ (có thể có tính từ xen giữa: no free tables) và nghĩa là không có. Trước danh từ số nhiều hoặc không đếm được, no bằng nghĩa not any: There's no time = There isn't any time; câu với no nghe dứt khoát hơn một chút. Vì no đã là phủ định, động từ be đứng trước nó ở dạng khẳng định: there is no, there are no."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM7TNFB2EBV7P5MPXMG1-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM7VG4D8ZT924W0F9CYS",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "no are messages",
+            "are messages no",
+            "are no messages",
+            "messages are no"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «are» trước «no» trong cụm «are no messages».",
+            "«messages» đứng sau «no» theo trật tự «are no messages».",
+            "Trong câu này dùng «are no messages». No đứng trước danh từ (có thể có tính từ xen giữa: no free tables) và nghĩa là không có. Trước danh từ số nhiều hoặc không đếm được, no bằng nghĩa not any: There's no time = There isn't any time; câu với no nghe dứt khoát hơn một chút. Vì no đã là phủ định, động từ be đứng trước nó ở dạng khẳng định: there is no, there are no.",
+            "«messages» ở cuối cụm «are no messages», sau «no»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM7TNFB2EBV7P5MPXMG1-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM7VG4D8ZT924W0F9CYT",
+          "tokens": [
+            "There",
+            "no",
+            "are",
+            "buses",
+            "after",
+            "midnight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "buses are no",
+            "are buses no",
+            "are no buses"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «are» trước «no» trong cụm «are no buses». No đứng trước danh từ (có thể có tính từ xen giữa: no free tables) và nghĩa là không có. Trước danh từ số nhiều hoặc không đếm được, no bằng nghĩa not any: There's no time = There isn't any time; câu với no nghe dứt khoát hơn một chút. Vì no đã là phủ định, động từ be đứng trước nó ở dạng khẳng định: there is no, there are no."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "There is / are + no + N (= isn't / aren't any + N; N số ít: = isn't a / an + N)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM7VG4D8ZT924W0F9CYN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "No đứng trước danh từ (có thể có tính từ xen giữa: no free tables) và nghĩa là không có. Trước danh từ số nhiều hoặc không đếm được, no bằng nghĩa not any: There's no time = There isn't any time; câu với no nghe dứt khoát hơn một chút. Vì no đã là phủ định, động từ be đứng trước nó ở dạng khẳng định: there is no, there are no.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc There is / are + no + N (= isn't / aren't any + N; N số ít: = isn't a / an + N)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM7VG4D8ZT924W0F9CYP": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM7VG4D8ZT924W0F9CYS": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM7VG4D8ZT924W0F9CYT": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSM664FGWNYRVY7RE5BAF",
+        "sourceKey": "mixed-01M94NSM664FGWNYRVY7RE5BAF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM664FGWNYRVY7RE5BAF",
+        "sourceKey": "mixed-01M94NSM664FGWNYRVY7RE5BAF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM6QX6EEZJSFAKQJS1EG",
+        "sourceKey": "mixed-01M94NSM6QX6EEZJSFAKQJS1EG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM6QX6EEZJSFAKQJS1EG",
+        "sourceKey": "mixed-01M94NSM6QX6EEZJSFAKQJS1EG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM7AFGPDY9DCX04CS1XB",
+        "sourceKey": "mixed-01M94NSM7AFGPDY9DCX04CS1XB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM7AFGPDY9DCX04CS1XB",
+        "sourceKey": "mixed-01M94NSM7AFGPDY9DCX04CS1XB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM7TNFB2EBV7P5MPXMG1",
+        "sourceKey": "mixed-01M94NSM7TNFB2EBV7P5MPXMG1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM7TNFB2EBV7P5MPXMG1",
+        "sourceKey": "mixed-01M94NSM7TNFB2EBV7P5MPXMG1-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

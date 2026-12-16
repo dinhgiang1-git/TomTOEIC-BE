@@ -1,0 +1,543 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-countable-uncountable",
+  "lessonId": "01M94NSM3K57RR7QJJ3NY0V25A",
+  "sourceSha256": "38d8d600719a476daaf72c8cd60c90e09ab3e0b79182e5b44e0f5d6c7edfc9f5",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSM3K57RR7QJJ3NY0V25B",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM3K57RR7QJJ3NY0V25B-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSM3P3XB44X8YH7NJCZRH",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "some milk for",
+            "milk some for",
+            "for some milk",
+            "some for milk"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «some milk for». Danh từ không đếm được chỉ những thứ không tách thành từng cái để đếm một, hai, ba. Các nhóm hay gặp: đồ uống (water, milk, tea), một số đồ ăn (bread, rice, cheese, meat), tiền (money) và những thứ trừu tượng (information, advice, homework, music, news). Nước hay gạo chia nhỏ ra vẫn là nước, là gạo; còn với tiền, thứ đếm được là đồng tiền (five dollars) chứ không phải từ money.",
+            "Đặt «some» trước «milk» trong cụm «some milk for».",
+            "«for» ở cuối cụm «some milk for», sau «milk».",
+            "«for» đứng sau «milk» theo trật tự «some milk for»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM3K57RR7QJJ3NY0V25B-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSM3R7F20VE7ZZ610HGCT",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "money have for",
+            "have money for",
+            "have for money",
+            "for have money"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «have» trước «money» trong cụm «have money for».",
+            "Trong câu này dùng «have money for». Danh từ không đếm được chỉ những thứ không tách thành từng cái để đếm một, hai, ba. Các nhóm hay gặp: đồ uống (water, milk, tea), một số đồ ăn (bread, rice, cheese, meat), tiền (money) và những thứ trừu tượng (information, advice, homework, music, news). Nước hay gạo chia nhỏ ra vẫn là nước, là gạo; còn với tiền, thứ đếm được là đồng tiền (five dollars) chứ không phải từ money.",
+            "«for» đứng sau «money» theo trật tự «have money for».",
+            "«for» ở cuối cụm «have money for», sau «money»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM3K57RR7QJJ3NY0V25B-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSM41GVB7Z9P5P2YC7T6N",
+          "tokens": [
+            "We",
+            "rice",
+            "eat",
+            "every",
+            "day."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "eat rice every",
+            "eat every rice",
+            "every eat rice"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «eat» trước «rice» trong cụm «eat rice every». Danh từ không đếm được chỉ những thứ không tách thành từng cái để đếm một, hai, ba. Các nhóm hay gặp: đồ uống (water, milk, tea), một số đồ ăn (bread, rice, cheese, meat), tiền (money) và những thứ trừu tượng (information, advice, homework, music, news). Nước hay gạo chia nhỏ ra vẫn là nước, là gạo; còn với tiền, thứ đếm được là đồng tiền (five dollars) chứ không phải từ money."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "water · milk · bread · rice · money · information · advice · music",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM3MF5CAR24X243X7D3Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Danh từ không đếm được chỉ những thứ không tách thành từng cái để đếm một, hai, ba. Các nhóm hay gặp: đồ uống (water, milk, tea), một số đồ ăn (bread, rice, cheese, meat), tiền (money) và những thứ trừu tượng (information, advice, homework, music, news). Nước hay gạo chia nhỏ ra vẫn là nước, là gạo; còn với tiền, thứ đếm được là đồng tiền (five dollars) chứ không phải từ money.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc water · milk · bread · rice · money · information · advice · music."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM3P3XB44X8YH7NJCZRH": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM442BE5CHGHBSFD58AT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM442BE5CHGHBSFD58AT-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM47PXDTCX3E8KY7XRYZ",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "bread is on",
+            "bread on is",
+            "on bread is",
+            "is bread on"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «bread is on». Vì không đếm từng cái được, danh từ không đếm được không có dạng số nhiều: dù nhiều đến đâu vẫn viết water, money, không thêm -s. Nó cũng không đi với a, an (vốn nghĩa là \"một cái\"). Danh từ có thể đứng một mình khi nói chung (Milk is good for you) hoặc đi với the khi người nghe biết đang nói tới phần nào. Khi làm chủ ngữ, nó được coi như it nên đi với is.",
+            "«on» đứng sau «is» theo trật tự «bread is on».",
+            "«on» ở cuối cụm «bread is on», sau «is».",
+            "Đặt «bread» trước «is» trong cụm «bread is on»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM442BE5CHGHBSFD58AT-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM47PXDTCX3E8KY7XRZ0",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "in money is",
+            "money is in",
+            "is money in",
+            "money in is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» ở cuối cụm «money is in», sau «is».",
+            "Trong câu này dùng «money is in». Vì không đếm từng cái được, danh từ không đếm được không có dạng số nhiều: dù nhiều đến đâu vẫn viết water, money, không thêm -s. Nó cũng không đi với a, an (vốn nghĩa là \"một cái\"). Danh từ có thể đứng một mình khi nói chung (Milk is good for you) hoặc đi với the khi người nghe biết đang nói tới phần nào. Khi làm chủ ngữ, nó được coi như it nên đi với is.",
+            "Đặt «money» trước «is» trong cụm «money is in».",
+            "«in» đứng sau «is» theo trật tự «money is in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM442BE5CHGHBSFD58AT-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSM4AHVX09X3399F6XJ5S",
+          "tokens": [
+            "This",
+            "is",
+            "water",
+            "very",
+            "cold."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "very water is",
+            "water is very",
+            "water very is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «water» trước «is» trong cụm «water is very». Vì không đếm từng cái được, danh từ không đếm được không có dạng số nhiều: dù nhiều đến đâu vẫn viết water, money, không thêm -s. Nó cũng không đi với a, an (vốn nghĩa là \"một cái\"). Danh từ có thể đứng một mình khi nói chung (Milk is good for you) hoặc đi với the khi người nghe biết đang nói tới phần nào. Khi làm chủ ngữ, nó được coi như it nên đi với is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N không đếm được (không a / an, không -s) + is",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM458C9JAJ0KP8FEGMHB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Vì không đếm từng cái được, danh từ không đếm được không có dạng số nhiều: dù nhiều đến đâu vẫn viết water, money, không thêm -s. Nó cũng không đi với a, an (vốn nghĩa là \"một cái\"). Danh từ có thể đứng một mình khi nói chung (Milk is good for you) hoặc đi với the khi người nghe biết đang nói tới phần nào. Khi làm chủ ngữ, nó được coi như it nên đi với is.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N không đếm được (không a / an, không -s) + is."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM47PXDTCX3E8KY7XRYZ": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM47PXDTCX3E8KY7XRZ0": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM4NXYH6DVFXRTEDA6E5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM4NXYH6DVFXRTEDA6E5-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSM4NXYH6DVFXRTEDA6E9",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "piece a of",
+            "of a piece",
+            "a of piece",
+            "a piece of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «a» trước «piece» trong cụm «a piece of».",
+            "«of» ở cuối cụm «a piece of», sau «piece».",
+            "«of» đứng sau «piece» theo trật tự «a piece of».",
+            "Trong câu này dùng «a piece of». Danh từ không đếm được không đi thẳng với a, an hay số đếm. Muốn nói một hay nhiều phần, đặt một từ chỉ đơn vị ở trước rồi thêm of: a glass of water, a cup of tea, a bottle of milk, a piece of bread. Từ chỉ đơn vị là danh từ đếm được, nên khi có từ hai trở lên thì thêm -s vào đơn vị, còn danh từ phía sau giữ nguyên: two cups of tea, three pieces of bread."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM4NXYH6DVFXRTEDA6E5-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSM4NXYH6DVFXRTEDA6EC",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "of a glass",
+            "a of glass",
+            "a glass of",
+            "glass a of"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«of» ở cuối cụm «a glass of», sau «glass».",
+            "«of» đứng sau «glass» theo trật tự «a glass of».",
+            "Trong câu này dùng «a glass of». Danh từ không đếm được không đi thẳng với a, an hay số đếm. Muốn nói một hay nhiều phần, đặt một từ chỉ đơn vị ở trước rồi thêm of: a glass of water, a cup of tea, a bottle of milk, a piece of bread. Từ chỉ đơn vị là danh từ đếm được, nên khi có từ hai trở lên thì thêm -s vào đơn vị, còn danh từ phía sau giữ nguyên: two cups of tea, three pieces of bread.",
+            "Đặt «a» trước «glass» trong cụm «a glass of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM4NXYH6DVFXRTEDA6E5-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSM4NXYH6DVFXRTEDA6EF",
+          "tokens": [
+            "Can",
+            "I",
+            "have",
+            "glass",
+            "a",
+            "of",
+            "water,",
+            "please?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "a glass of",
+            "a of glass",
+            "of a glass"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «a» trước «glass» trong cụm «a glass of». Danh từ không đếm được không đi thẳng với a, an hay số đếm. Muốn nói một hay nhiều phần, đặt một từ chỉ đơn vị ở trước rồi thêm of: a glass of water, a cup of tea, a bottle of milk, a piece of bread. Từ chỉ đơn vị là danh từ đếm được, nên khi có từ hai trở lên thì thêm -s vào đơn vị, còn danh từ phía sau giữ nguyên: two cups of tea, three pieces of bread."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a glass / cup / bottle / piece + of + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM4NXYH6DVFXRTEDA6E6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Danh từ không đếm được không đi thẳng với a, an hay số đếm. Muốn nói một hay nhiều phần, đặt một từ chỉ đơn vị ở trước rồi thêm of: a glass of water, a cup of tea, a bottle of milk, a piece of bread. Từ chỉ đơn vị là danh từ đếm được, nên khi có từ hai trở lên thì thêm -s vào đơn vị, còn danh từ phía sau giữ nguyên: two cups of tea, three pieces of bread.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a glass / cup / bottle / piece + of + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM4NXYH6DVFXRTEDA6E9": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM53X80JKBEVPS7QT83V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM53X80JKBEVPS7QT83V-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSM59J675RG2KY28A6Q1J",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "a piece of",
+            "piece a of",
+            "a of piece",
+            "of a piece"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a piece of». Information, advice và homework là ba danh từ không đếm được rất hay bị dùng sai. Dù có nhiều thông tin, nhiều lời khuyên hay nhiều bài tập, chúng vẫn không thêm -s và không đi với a, an. Khi làm chủ ngữ, chúng đi với is. Muốn nói rõ một lời khuyên hay một thông tin thì dùng a piece of: a piece of advice, two pieces of information.",
+            "Đặt «a» trước «piece» trong cụm «a piece of».",
+            "«of» đứng sau «piece» theo trật tự «a piece of».",
+            "«of» ở cuối cụm «a piece of», sau «piece»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM53X80JKBEVPS7QT83V-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSM5ENER0EE3D08G0EMN0",
+          "blankStart": 13,
+          "blankEnd": 34,
+          "options": [
+            "information pieces of",
+            "pieces of information",
+            "pieces information of",
+            "of pieces information"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«information» ở cuối cụm «pieces of information», sau «of».",
+            "Trong câu này dùng «pieces of information». Information, advice và homework là ba danh từ không đếm được rất hay bị dùng sai. Dù có nhiều thông tin, nhiều lời khuyên hay nhiều bài tập, chúng vẫn không thêm -s và không đi với a, an. Khi làm chủ ngữ, chúng đi với is. Muốn nói rõ một lời khuyên hay một thông tin thì dùng a piece of: a piece of advice, two pieces of information.",
+            "«information» đứng sau «of» theo trật tự «pieces of information».",
+            "Đặt «pieces» trước «of» trong cụm «pieces of information»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM53X80JKBEVPS7QT83V-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSM5HJ9YX2M21B2ZXJB95",
+          "tokens": [
+            "I",
+            "have",
+            "piece",
+            "a",
+            "of",
+            "advice",
+            "for",
+            "you."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "of a piece",
+            "a piece of",
+            "a of piece"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «piece» trong cụm «a piece of». Information, advice và homework là ba danh từ không đếm được rất hay bị dùng sai. Dù có nhiều thông tin, nhiều lời khuyên hay nhiều bài tập, chúng vẫn không thêm -s và không đi với a, an. Khi làm chủ ngữ, chúng đi với is. Muốn nói rõ một lời khuyên hay một thông tin thì dùng a piece of: a piece of advice, two pieces of information."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "information / advice / homework (không -s) · a piece of advice / information",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM53X80JKBEVPS7QT83W",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Information, advice và homework là ba danh từ không đếm được rất hay bị dùng sai. Dù có nhiều thông tin, nhiều lời khuyên hay nhiều bài tập, chúng vẫn không thêm -s và không đi với a, an. Khi làm chủ ngữ, chúng đi với is. Muốn nói rõ một lời khuyên hay một thông tin thì dùng a piece of: a piece of advice, two pieces of information.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc information / advice / homework (không -s) · a piece of advice / information."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM59J675RG2KY28A6Q1J": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM5P3BCB6THKDZGJ0BHY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM5P3BCB6THKDZGJ0BHY-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSM5S0BRQAMCC47GNM5NM",
+          "blankStart": 19,
+          "blankEnd": 29,
+          "options": [
+            "a piece of",
+            "a of piece",
+            "of a piece",
+            "piece a of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «a piece of». Một vài danh từ dùng được cả hai kiểu, và mỗi kiểu có nghĩa riêng. Coffee không đếm được là cà phê nói chung; a coffee, two coffees là một cốc, hai cốc cà phê (cách nói ngắn của a cup of coffee, hay dùng khi gọi đồ). Paper không đếm được là giấy; a paper đếm được thường là một tờ báo. Muốn nói một tờ giấy thì dùng a piece of paper.",
+            "«of» đứng sau «piece» theo trật tự «a piece of».",
+            "«of» ở cuối cụm «a piece of», sau «piece».",
+            "Đặt «a» trước «piece» trong cụm «a piece of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM5P3BCB6THKDZGJ0BHY-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSM5XSJJBCE0Y5EYT2TTT",
+          "blankStart": 15,
+          "blankEnd": 25,
+          "options": [
+            "of a piece",
+            "a of piece",
+            "piece a of",
+            "a piece of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» ở cuối cụm «a piece of», sau «piece».",
+            "«of» đứng sau «piece» theo trật tự «a piece of».",
+            "Đặt «a» trước «piece» trong cụm «a piece of».",
+            "Trong câu này dùng «a piece of». Một vài danh từ dùng được cả hai kiểu, và mỗi kiểu có nghĩa riêng. Coffee không đếm được là cà phê nói chung; a coffee, two coffees là một cốc, hai cốc cà phê (cách nói ngắn của a cup of coffee, hay dùng khi gọi đồ). Paper không đếm được là giấy; a paper đếm được thường là một tờ báo. Muốn nói một tờ giấy thì dùng a piece of paper."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM5P3BCB6THKDZGJ0BHY-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSM5XSJJBCE0Y5EYT2TTY",
+          "tokens": [
+            "I",
+            "need",
+            "piece",
+            "a",
+            "of",
+            "paper."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "a piece of",
+            "a of piece",
+            "of a piece"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «a» trước «piece» trong cụm «a piece of». Một vài danh từ dùng được cả hai kiểu, và mỗi kiểu có nghĩa riêng. Coffee không đếm được là cà phê nói chung; a coffee, two coffees là một cốc, hai cốc cà phê (cách nói ngắn của a cup of coffee, hay dùng khi gọi đồ). Paper không đếm được là giấy; a paper đếm được thường là một tờ báo. Muốn nói một tờ giấy thì dùng a piece of paper."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "coffee ↔ a coffee / two coffees · paper ↔ a paper · a piece of paper",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM5QCB5HVMM8QPWXCJE9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một vài danh từ dùng được cả hai kiểu, và mỗi kiểu có nghĩa riêng. Coffee không đếm được là cà phê nói chung; a coffee, two coffees là một cốc, hai cốc cà phê (cách nói ngắn của a cup of coffee, hay dùng khi gọi đồ). Paper không đếm được là giấy; a paper đếm được thường là một tờ báo. Muốn nói một tờ giấy thì dùng a piece of paper.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc coffee ↔ a coffee / two coffees · paper ↔ a paper · a piece of paper."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM5S0BRQAMCC47GNM5NM": [
+            {
+              "start": 19,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSM3K57RR7QJJ3NY0V25B",
+        "sourceKey": "mixed-01M94NSM3K57RR7QJJ3NY0V25B-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM3K57RR7QJJ3NY0V25B",
+        "sourceKey": "mixed-01M94NSM3K57RR7QJJ3NY0V25B-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM442BE5CHGHBSFD58AT",
+        "sourceKey": "mixed-01M94NSM442BE5CHGHBSFD58AT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM442BE5CHGHBSFD58AT",
+        "sourceKey": "mixed-01M94NSM442BE5CHGHBSFD58AT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM4NXYH6DVFXRTEDA6E5",
+        "sourceKey": "mixed-01M94NSM4NXYH6DVFXRTEDA6E5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM4NXYH6DVFXRTEDA6E5",
+        "sourceKey": "mixed-01M94NSM4NXYH6DVFXRTEDA6E5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM53X80JKBEVPS7QT83V",
+        "sourceKey": "mixed-01M94NSM53X80JKBEVPS7QT83V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM53X80JKBEVPS7QT83V",
+        "sourceKey": "mixed-01M94NSM53X80JKBEVPS7QT83V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM5P3BCB6THKDZGJ0BHY",
+        "sourceKey": "mixed-01M94NSM5P3BCB6THKDZGJ0BHY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM5P3BCB6THKDZGJ0BHY",
+        "sourceKey": "mixed-01M94NSM5P3BCB6THKDZGJ0BHY-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

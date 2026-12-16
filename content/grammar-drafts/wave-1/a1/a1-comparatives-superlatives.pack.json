@@ -1,0 +1,961 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-comparatives-superlatives",
+  "lessonId": "01M94NSNCBFDTAHW0VBTTQMM2P",
+  "sourceSha256": "7c50c1b4db3f581263705f7191150181df3b32616f04cf321055ae51e88040e3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSNCCXYSZFG24ZQF9HDKS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNCCXYSZFG24ZQF9HDKS-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSNCCXYSZFG24ZQF9HDKT",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "smaller than my",
+            "than smaller my",
+            "smaller my than",
+            "my smaller than"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «smaller than my». Khi so hai người hay hai vật, tính từ ngắn thêm -er để mang nghĩa \"hơn\", rồi đặt than trước người hay vật được đem ra so. Tính từ ngắn là tính từ một âm tiết (tall, old, cheap) hoặc hai âm tiết tận cùng bằng -y (happy, busy; đổi y thành i: happier, busier).",
+            "Đặt «smaller» trước «than» trong cụm «smaller than my».",
+            "«my» đứng sau «than» theo trật tự «smaller than my».",
+            "«my» ở cuối cụm «smaller than my», sau «than»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNCCXYSZFG24ZQF9HDKS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSNCD5PTJT8DXNEJCPAFE",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "slower the than",
+            "the slower than",
+            "slower than the",
+            "than slower the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «than» theo trật tự «slower than the».",
+            "«the» ở cuối cụm «slower than the», sau «than».",
+            "Trong câu này dùng «slower than the». Khi so hai người hay hai vật, tính từ ngắn thêm -er để mang nghĩa \"hơn\", rồi đặt than trước người hay vật được đem ra so. Tính từ ngắn là tính từ một âm tiết (tall, old, cheap) hoặc hai âm tiết tận cùng bằng -y (happy, busy; đổi y thành i: happier, busier).",
+            "Đặt «slower» trước «than» trong cụm «slower than the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNCCXYSZFG24ZQF9HDKS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSNCD5PTJT8DXNEJCPAFF",
+          "tokens": [
+            "Hoa",
+            "is",
+            "than",
+            "younger",
+            "her",
+            "manager."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "her younger than",
+            "younger her than",
+            "younger than her"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «younger» trước «than» trong cụm «younger than her». Khi so hai người hay hai vật, tính từ ngắn thêm -er để mang nghĩa \"hơn\", rồi đặt than trước người hay vật được đem ra so. Tính từ ngắn là tính từ một âm tiết (tall, old, cheap) hoặc hai âm tiết tận cùng bằng -y (happy, busy; đổi y thành i: happier, busier)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + Adj-er + than + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNCCXYSZFG24ZQF9HDKT",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi so hai người hay hai vật, tính từ ngắn thêm -er để mang nghĩa \"hơn\", rồi đặt than trước người hay vật được đem ra so. Tính từ ngắn là tính từ một âm tiết (tall, old, cheap) hoặc hai âm tiết tận cùng bằng -y (happy, busy; đổi y thành i: happier, busier).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + Adj-er + than + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNCCXYSZFG24ZQF9HDKT": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNCD5PTJT8DXNEJCPAFE": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNCD5PTJT8DXNEJCPAFF": [
+            {
+              "start": 7,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNCWW0GSEMNRZ1V8JFY8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNCWW0GSEMNRZ1V8JFY8-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNCXC3VT3C94MJ92J8YB",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "is than bigger",
+            "than is bigger",
+            "is bigger than",
+            "bigger is than"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«than» đứng sau «bigger» theo trật tự «is bigger than».",
+            "«than» ở cuối cụm «is bigger than», sau «bigger».",
+            "Trong câu này dùng «is bigger than». Phần lớn tính từ ngắn chỉ cần thêm -er (cheap → cheaper). Có ba trường hợp viết khác: tận cùng bằng e thì chỉ thêm -r (large → larger); tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -er (easy → easier); tận cùng bằng một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hotter).",
+            "Đặt «is» trước «bigger» trong cụm «is bigger than»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNCWW0GSEMNRZ1V8JFY8-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSND060TXMJCS0ZJFJD5D",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "than is bigger",
+            "is than bigger",
+            "bigger is than",
+            "is bigger than"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«than» ở cuối cụm «is bigger than», sau «bigger».",
+            "«than» đứng sau «bigger» theo trật tự «is bigger than».",
+            "Đặt «is» trước «bigger» trong cụm «is bigger than».",
+            "Trong câu này dùng «is bigger than». Phần lớn tính từ ngắn chỉ cần thêm -er (cheap → cheaper). Có ba trường hợp viết khác: tận cùng bằng e thì chỉ thêm -r (large → larger); tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -er (easy → easier); tận cùng bằng một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hotter)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNCWW0GSEMNRZ1V8JFY8-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNCXC3VT3C94MJ92J8Y9",
+          "tokens": [
+            "This",
+            "is",
+            "street",
+            "wider",
+            "than",
+            "our",
+            "street."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "street wider is",
+            "street is wider",
+            "wider street is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «street» trước «is» trong cụm «street is wider». Phần lớn tính từ ngắn chỉ cần thêm -er (cheap → cheaper). Có ba trường hợp viết khác: tận cùng bằng e thì chỉ thêm -r (large → larger); tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -er (easy → easier); tận cùng bằng một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hotter)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "nice → nicer · big → bigger · happy → happier",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNCXC3VT3C94MJ92J8Y9",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần lớn tính từ ngắn chỉ cần thêm -er (cheap → cheaper). Có ba trường hợp viết khác: tận cùng bằng e thì chỉ thêm -r (large → larger); tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -er (easy → easier); tận cùng bằng một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hotter).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc nice → nicer · big → bigger · happy → happier."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNCXC3VT3C94MJ92J8YB": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNCXC3VT3C94MJ92J8Y9": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNDAQVA8CC8VK2MN6V33",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNDAQVA8CC8VK2MN6V33-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNDAQVA8CC8VK2MN6V34",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "than is better",
+            "better is than",
+            "is better than",
+            "is than better"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«than» ở cuối cụm «is better than», sau «better».",
+            "Đặt «is» trước «better» trong cụm «is better than».",
+            "Trong câu này dùng «is better than». Good, bad và far không thêm -er mà có dạng so sánh hơn riêng, phải học thuộc: better (tốt hơn, giỏi hơn), worse (tệ hơn), further (xa hơn). Sau các dạng này vẫn dùng than như bình thường: better than, worse than.",
+            "«than» đứng sau «better» theo trật tự «is better than»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNDAQVA8CC8VK2MN6V33-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNDAQVA8CC8VK2MN6V35",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "worse is than",
+            "than is worse",
+            "is worse than",
+            "is than worse"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «worse» trong cụm «is worse than».",
+            "«than» ở cuối cụm «is worse than», sau «worse».",
+            "Trong câu này dùng «is worse than». Good, bad và far không thêm -er mà có dạng so sánh hơn riêng, phải học thuộc: better (tốt hơn, giỏi hơn), worse (tệ hơn), further (xa hơn). Sau các dạng này vẫn dùng than như bình thường: better than, worse than.",
+            "«than» đứng sau «worse» theo trật tự «is worse than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNDAQVA8CC8VK2MN6V33-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNDAQVA8CC8VK2MN6V36",
+          "tokens": [
+            "The",
+            "airport",
+            "further",
+            "is",
+            "away",
+            "than",
+            "the",
+            "station."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "away is further",
+            "is further away",
+            "is away further"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «further» trong cụm «is further away». Good, bad và far không thêm -er mà có dạng so sánh hơn riêng, phải học thuộc: better (tốt hơn, giỏi hơn), worse (tệ hơn), further (xa hơn). Sau các dạng này vẫn dùng than như bình thường: better than, worse than."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "good → better · bad → worse · far → further",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNDAQVA8CC8VK2MN6V34",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Good, bad và far không thêm -er mà có dạng so sánh hơn riêng, phải học thuộc: better (tốt hơn, giỏi hơn), worse (tệ hơn), further (xa hơn). Sau các dạng này vẫn dùng than như bình thường: better than, worse than.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc good → better · bad → worse · far → further."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNDAQVA8CC8VK2MN6V34": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNDAQVA8CC8VK2MN6V35": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNDAQVA8CC8VK2MN6V36": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNDPGT14J1F5M8GHMPSS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNDPGT14J1F5M8GHMPSS-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M94NSNE1ZGDATABMJ76R9T8V",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "than busier her",
+            "her busier than",
+            "busier than her",
+            "busier her than"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «busier» trước «than» trong cụm «busier than her».",
+            "«her» ở cuối cụm «busier than her», sau «than».",
+            "Trong câu này dùng «busier than her». Sau than có thể là tên riêng hoặc danh từ. Nếu là đại từ thì có ba cách, đều đúng: đại từ tân ngữ (than me, than him) hay dùng nhất khi nói; chủ ngữ + am / is / are (than I am, than she is) dùng được ở mọi lúc; chủ ngữ đứng một mình (than I) đúng nhưng rất trang trọng.",
+            "«her» đứng sau «than» theo trật tự «busier than her»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNDPGT14J1F5M8GHMPSS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSNDWWMPZJQEE152AW0KW",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "is taller than",
+            "taller is than",
+            "than is taller",
+            "is than taller"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is taller than». Sau than có thể là tên riêng hoặc danh từ. Nếu là đại từ thì có ba cách, đều đúng: đại từ tân ngữ (than me, than him) hay dùng nhất khi nói; chủ ngữ + am / is / are (than I am, than she is) dùng được ở mọi lúc; chủ ngữ đứng một mình (than I) đúng nhưng rất trang trọng.",
+            "Đặt «is» trước «taller» trong cụm «is taller than».",
+            "«than» ở cuối cụm «is taller than», sau «taller».",
+            "«than» đứng sau «taller» theo trật tự «is taller than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNDPGT14J1F5M8GHMPSS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSNDWWMPZJQEE152AW0KX",
+          "tokens": [
+            "My",
+            "brother",
+            "older",
+            "is",
+            "than",
+            "me."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is older than",
+            "is than older",
+            "than is older"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «older» trong cụm «is older than». Sau than có thể là tên riêng hoặc danh từ. Nếu là đại từ thì có ba cách, đều đúng: đại từ tân ngữ (than me, than him) hay dùng nhất khi nói; chủ ngữ + am / is / are (than I am, than she is) dùng được ở mọi lúc; chủ ngữ đứng một mình (than I) đúng nhưng rất trang trọng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "than + N · than me / him / her · than I am / she is",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNDWWMPZJQEE152AW0KW",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau than có thể là tên riêng hoặc danh từ. Nếu là đại từ thì có ba cách, đều đúng: đại từ tân ngữ (than me, than him) hay dùng nhất khi nói; chủ ngữ + am / is / are (than I am, than she is) dùng được ở mọi lúc; chủ ngữ đứng một mình (than I) đúng nhưng rất trang trọng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc than + N · than me / him / her · than I am / she is."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNDWWMPZJQEE152AW0KW": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNDWWMPZJQEE152AW0KX": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNEBAVM7BF4NPV3ADAWB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNEBAVM7BF4NPV3ADAWB-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSNECDP8YS0ENY86M02VC",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "is cheapest the",
+            "cheapest is the",
+            "the is cheapest",
+            "is the cheapest"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«cheapest» đứng sau «the» theo trật tự «is the cheapest».",
+            "«cheapest» ở cuối cụm «is the cheapest», sau «the».",
+            "Đặt «is» trước «the» trong cụm «is the cheapest».",
+            "Trong câu này dùng «is the cheapest». Khi một người hay vật đứng đầu cả nhóm, tính từ ngắn thêm -est và có the phía trước: tall → the tallest, old → the oldest. So sánh nhất có thể đứng sau be (Minh is the tallest) hoặc đứng trước danh từ theo thứ tự the + tính từ + danh từ (the tallest boy)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNEBAVM7BF4NPV3ADAWB-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSNECDP8YS0ENY86M02VD",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "is the oldest",
+            "oldest is the",
+            "the is oldest",
+            "is oldest the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is the oldest». Khi một người hay vật đứng đầu cả nhóm, tính từ ngắn thêm -est và có the phía trước: tall → the tallest, old → the oldest. So sánh nhất có thể đứng sau be (Minh is the tallest) hoặc đứng trước danh từ theo thứ tự the + tính từ + danh từ (the tallest boy).",
+            "«oldest» ở cuối cụm «is the oldest», sau «the».",
+            "Đặt «is» trước «the» trong cụm «is the oldest».",
+            "«oldest» đứng sau «the» theo trật tự «is the oldest»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNEBAVM7BF4NPV3ADAWB-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSNEDMWB39ZDC17J352RV",
+          "tokens": [
+            "February",
+            "the",
+            "is",
+            "shortest",
+            "month."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "shortest is the",
+            "is shortest the",
+            "is the shortest"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «the» trong cụm «is the shortest». Khi một người hay vật đứng đầu cả nhóm, tính từ ngắn thêm -est và có the phía trước: tall → the tallest, old → the oldest. So sánh nhất có thể đứng sau be (Minh is the tallest) hoặc đứng trước danh từ theo thứ tự the + tính từ + danh từ (the tallest boy)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + Adj-est (+ N)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNECDP8YS0ENY86M02VC",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi một người hay vật đứng đầu cả nhóm, tính từ ngắn thêm -est và có the phía trước: tall → the tallest, old → the oldest. So sánh nhất có thể đứng sau be (Minh is the tallest) hoặc đứng trước danh từ theo thứ tự the + tính từ + danh từ (the tallest boy).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + Adj-est (+ N)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNECDP8YS0ENY86M02VC": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNECDP8YS0ENY86M02VD": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNEDMWB39ZDC17J352RV": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNEKNJS71F48NVS2Y0YZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNEKNJS71F48NVS2Y0YZ-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNETWB99PQWEPPYR57G0",
+          "blankStart": 8,
+          "blankEnd": 24,
+          "options": [
+            "room the biggest",
+            "the room biggest",
+            "the biggest room",
+            "biggest the room"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«room» ở cuối cụm «the biggest room», sau «biggest».",
+            "«room» đứng sau «biggest» theo trật tự «the biggest room».",
+            "Trong câu này dùng «the biggest room». Phần lớn tính từ ngắn chỉ cần thêm -est (small → smallest). Ba trường hợp viết khác, giống hệt khi thêm -er: tận cùng bằng e thì chỉ thêm -st (large → largest); phụ âm + y thì đổi y thành i (easy → easiest); một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hottest).",
+            "Đặt «the» trước «biggest» trong cụm «the biggest room»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNEKNJS71F48NVS2Y0YZ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSNEV814G380MQ67B4EEY",
+          "blankStart": 6,
+          "blankEnd": 23,
+          "options": [
+            "person the nicest",
+            "nicest the person",
+            "the person nicest",
+            "the nicest person"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«person» ở cuối cụm «the nicest person», sau «nicest».",
+            "Đặt «the» trước «nicest» trong cụm «the nicest person».",
+            "«person» đứng sau «nicest» theo trật tự «the nicest person».",
+            "Trong câu này dùng «the nicest person». Phần lớn tính từ ngắn chỉ cần thêm -est (small → smallest). Ba trường hợp viết khác, giống hệt khi thêm -er: tận cùng bằng e thì chỉ thêm -st (large → largest); phụ âm + y thì đổi y thành i (easy → easiest); một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hottest)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNEKNJS71F48NVS2Y0YZ-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSNEY64DVFE1YRDHGWJXV",
+          "tokens": [
+            "She",
+            "is",
+            "happiest",
+            "the",
+            "child",
+            "in",
+            "the",
+            "class."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the happiest child",
+            "child the happiest",
+            "the child happiest"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «happiest» trong cụm «the happiest child». Phần lớn tính từ ngắn chỉ cần thêm -est (small → smallest). Ba trường hợp viết khác, giống hệt khi thêm -er: tận cùng bằng e thì chỉ thêm -st (large → largest); phụ âm + y thì đổi y thành i (easy → easiest); một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hottest)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "nice → nicest · big → biggest · happy → happiest",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNETWB99PQWEPPYR57G0",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần lớn tính từ ngắn chỉ cần thêm -est (small → smallest). Ba trường hợp viết khác, giống hệt khi thêm -er: tận cùng bằng e thì chỉ thêm -st (large → largest); phụ âm + y thì đổi y thành i (easy → easiest); một phụ âm + một nguyên âm + một phụ âm thì gấp đôi phụ âm cuối (hot → hottest).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc nice → nicest · big → biggest · happy → happiest."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNETWB99PQWEPPYR57G0": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNEV814G380MQ67B4EEY": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNF7195WXWDKJRF1TRP8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNF7195WXWDKJRF1TRP8-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSNF7195WXWDKJRF1TRP9",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "the is best",
+            "is best the",
+            "best is the",
+            "is the best"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «the» trong cụm «is the best».",
+            "«best» đứng sau «the» theo trật tự «is the best».",
+            "«best» ở cuối cụm «is the best», sau «the».",
+            "Trong câu này dùng «is the best». Good, bad và far không thêm -est mà có dạng so sánh nhất riêng: the best, the worst, the furthest. Chúng vẫn đi với the như mọi so sánh nhất khác, và vẫn đứng trước danh từ nếu có: the best hotel, the worst day."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNF7195WXWDKJRF1TRP8-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSNF86R0N1XJ36ACJQRNF",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "worst is the",
+            "is worst the",
+            "the is worst",
+            "is the worst"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«worst» ở cuối cụm «is the worst», sau «the».",
+            "«worst» đứng sau «the» theo trật tự «is the worst».",
+            "Đặt «is» trước «the» trong cụm «is the worst».",
+            "Trong câu này dùng «is the worst». Good, bad và far không thêm -est mà có dạng so sánh nhất riêng: the best, the worst, the furthest. Chúng vẫn đi với the như mọi so sánh nhất khác, và vẫn đứng trước danh từ nếu có: the best hotel, the worst day."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNF7195WXWDKJRF1TRP8-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSNF86R0N1XJ36ACJQRNG",
+          "tokens": [
+            "Gate",
+            "40",
+            "the",
+            "is",
+            "furthest",
+            "from",
+            "here."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is furthest the",
+            "is the furthest",
+            "furthest is the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «the» trong cụm «is the furthest». Good, bad và far không thêm -est mà có dạng so sánh nhất riêng: the best, the worst, the furthest. Chúng vẫn đi với the như mọi so sánh nhất khác, và vẫn đứng trước danh từ nếu có: the best hotel, the worst day."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "good → the best · bad → the worst · far → the furthest",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNF7195WXWDKJRF1TRP9",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Good, bad và far không thêm -est mà có dạng so sánh nhất riêng: the best, the worst, the furthest. Chúng vẫn đi với the như mọi so sánh nhất khác, và vẫn đứng trước danh từ nếu có: the best hotel, the worst day.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc good → the best · bad → the worst · far → the furthest."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSNF7195WXWDKJRF1TRP9": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNF86R0N1XJ36ACJQRNF": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSNF86R0N1XJ36ACJQRNG": [
+            {
+              "start": 8,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSNFNXCW3KV3SGVJEJH01",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSNFNXCW3KV3SGVJEJH01-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSNFTEW1YH7F5QVGDA7EP",
+          "blankStart": 19,
+          "blankEnd": 29,
+          "options": [
+            "all of the",
+            "of the all",
+            "of all the",
+            "the of all"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «of» trước «all» trong cụm «of all the».",
+            "«the» đứng sau «all» theo trật tự «of all the».",
+            "Trong câu này dùng «of all the». Sau so sánh nhất thường nói rõ nhóm được so. Dùng in với một nơi chốn (in the world, in the city) hoặc một nhóm gọi bằng một từ chung (in the class, in my family, in the team). Dùng of với all, một con số, danh từ số nhiều chỉ chính những người, vật được so (of all, of the three, of my cousins), hoặc với một khoảng thời gian (the coldest day of the year, the worst day of the week).",
+            "«the» ở cuối cụm «of all the», sau «all»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSNFNXCW3KV3SGVJEJH01-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSNFX03534E987M04TQ1N",
+          "blankStart": 20,
+          "blankEnd": 30,
+          "options": [
+            "of the all",
+            "all of the",
+            "the of all",
+            "of all the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «all» theo trật tự «of all the».",
+            "Đặt «of» trước «all» trong cụm «of all the».",
+            "«the» ở cuối cụm «of all the», sau «all».",
+            "Trong câu này dùng «of all the». Sau so sánh nhất thường nói rõ nhóm được so. Dùng in với một nơi chốn (in the world, in the city) hoặc một nhóm gọi bằng một từ chung (in the class, in my family, in the team). Dùng of với all, một con số, danh từ số nhiều chỉ chính những người, vật được so (of all, of the three, of my cousins), hoặc với một khoảng thời gian (the coldest day of the year, the worst day of the week)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSNFNXCW3KV3SGVJEJH01-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSNG2PAJAF7SJPBGR2ZR6",
+          "tokens": [
+            "This",
+            "is",
+            "the",
+            "lightest",
+            "all",
+            "of",
+            "the",
+            "phones."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "the of all",
+            "of the all",
+            "of all the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «of» trước «all» trong cụm «of all the». Sau so sánh nhất thường nói rõ nhóm được so. Dùng in với một nơi chốn (in the world, in the city) hoặc một nhóm gọi bằng một từ chung (in the class, in my family, in the team). Dùng of với all, một con số, danh từ số nhiều chỉ chính những người, vật được so (of all, of the three, of my cousins), hoặc với một khoảng thời gian (the coldest day of the year, the worst day of the week)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + Adj-est + in + nơi / nhóm · of + all / con số / N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSNFP5B2ZMQXVWSMHNGK7",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau so sánh nhất thường nói rõ nhóm được so. Dùng in với một nơi chốn (in the world, in the city) hoặc một nhóm gọi bằng một từ chung (in the class, in my family, in the team). Dùng of với all, một con số, danh từ số nhiều chỉ chính những người, vật được so (of all, of the three, of my cousins), hoặc với một khoảng thời gian (the coldest day of the year, the worst day of the week).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + Adj-est + in + nơi / nhóm · of + all / con số / N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSNCCXYSZFG24ZQF9HDKS",
+        "sourceKey": "mixed-01M94NSNCCXYSZFG24ZQF9HDKS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNCCXYSZFG24ZQF9HDKS",
+        "sourceKey": "mixed-01M94NSNCCXYSZFG24ZQF9HDKS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNCWW0GSEMNRZ1V8JFY8",
+        "sourceKey": "mixed-01M94NSNCWW0GSEMNRZ1V8JFY8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNCWW0GSEMNRZ1V8JFY8",
+        "sourceKey": "mixed-01M94NSNCWW0GSEMNRZ1V8JFY8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNDAQVA8CC8VK2MN6V33",
+        "sourceKey": "mixed-01M94NSNDAQVA8CC8VK2MN6V33-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNDAQVA8CC8VK2MN6V33",
+        "sourceKey": "mixed-01M94NSNDAQVA8CC8VK2MN6V33-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNDPGT14J1F5M8GHMPSS",
+        "sourceKey": "mixed-01M94NSNDPGT14J1F5M8GHMPSS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNDPGT14J1F5M8GHMPSS",
+        "sourceKey": "mixed-01M94NSNDPGT14J1F5M8GHMPSS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNEBAVM7BF4NPV3ADAWB",
+        "sourceKey": "mixed-01M94NSNEBAVM7BF4NPV3ADAWB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNEBAVM7BF4NPV3ADAWB",
+        "sourceKey": "mixed-01M94NSNEBAVM7BF4NPV3ADAWB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNEKNJS71F48NVS2Y0YZ",
+        "sourceKey": "mixed-01M94NSNEKNJS71F48NVS2Y0YZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNEKNJS71F48NVS2Y0YZ",
+        "sourceKey": "mixed-01M94NSNEKNJS71F48NVS2Y0YZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNF7195WXWDKJRF1TRP8",
+        "sourceKey": "mixed-01M94NSNF7195WXWDKJRF1TRP8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNF7195WXWDKJRF1TRP8",
+        "sourceKey": "mixed-01M94NSNF7195WXWDKJRF1TRP8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSNFNXCW3KV3SGVJEJH01",
+        "sourceKey": "mixed-01M94NSNFNXCW3KV3SGVJEJH01-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSNFNXCW3KV3SGVJEJH01",
+        "sourceKey": "mixed-01M94NSNFNXCW3KV3SGVJEJH01-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

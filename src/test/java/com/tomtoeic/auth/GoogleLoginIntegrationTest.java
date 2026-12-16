@@ -25,14 +25,38 @@ class GoogleLoginIntegrationTest {
     @MockitoBean GoogleIdentity google;
     private static final String ORIGIN="http://localhost:3000";
 
-    @Test void verifiedGoogleIdentityReceivesAdminRoleOnFirstSignIn() throws Exception {
+    @Test void verifiedGoogleIdentityReceivesOwnerRoleOnFirstSignIn() throws Exception {
         when(google.verify("verified-admin")).thenReturn(new GoogleIdentity.Identity(UUID.randomUUID().toString(),
             "tomtoeic.work@gmail.com", "TOEIC Tom"));
         var result = mvc.perform(post("/api/auth/google").header("Origin", ORIGIN).contentType(MediaType.APPLICATION_JSON)
                 .content("{\"idToken\":\"verified-admin\"}"))
-            .andExpect(status().isOk()).andExpect(jsonPath("$.user.role").value("ADMIN")).andReturn();
+            .andExpect(status().isOk()).andExpect(jsonPath("$.user.role").value("OWNER")).andReturn();
         String token = json.readTree(result.getResponse().getContentAsString()).get("accessToken").asText();
-        mvc.perform(get("/api/admin/overview").header("Authorization", "Bearer " + token)).andExpect(status().isOk());
+        String owner = "Bearer " + token;
+        mvc.perform(get("/api/admin/overview").header("Authorization", owner)).andExpect(status().isOk())
+            .andExpect(jsonPath("$.recent[0].role").value("OWNER"));
+        mvc.perform(get("/api/auth/me").header("Authorization", owner)).andExpect(jsonPath("$.role").value("OWNER"));
+        mvc.perform(get("/api/admin/overview?page=1").header("Authorization", owner))
+            .andExpect(status().isOk()).andExpect(jsonPath("$.recent").isEmpty());
+        String email = UUID.randomUUID()+"@example.com";
+        var learner = mvc.perform(post("/api/auth/register").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+            .content(json.writeValueAsString(new AuthModels.Register(email,"password-123","Staff")))).andReturn();
+        var body = json.readTree(learner.getResponse().getContentAsString());
+        String bearer = "Bearer " + body.get("accessToken").asText();
+        String url = "/api/admin/accounts/" + body.at("/user/id").asText() + "/role";
+        for (String[] step : new String[][]{{"USER","EDITOR"},{"EDITOR","SUPPORT"},{"SUPPORT","USER"}}) {
+            mvc.perform(put(url).header("Authorization", owner).header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+                .content(json.writeValueAsString(java.util.Map.of("previous",step[0],"role",step[1])))).andExpect(status().isNoContent());
+            mvc.perform(get("/api/auth/me").header("Authorization", bearer)).andExpect(jsonPath("$.role").value(step[1]));
+            mvc.perform(get("/api/admin/overview").header("Authorization", bearer)).andExpect(status().isForbidden());
+            mvc.perform(get("/api/admin/support/summary").header("Authorization", bearer))
+                .andExpect(status().is(step[1].equals("SUPPORT") ? 200 : 403));
+            mvc.perform(get("/api/admin/assessment/questions").header("Authorization", bearer))
+                .andExpect(status().is(step[1].equals("EDITOR") ? 200 : 403));
+        }
+        db.sql("UPDATE auth.users SET role='ADMIN' WHERE email=:email").param("email",email).update();
+        mvc.perform(put(url).header("Authorization",bearer).header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
+            .content(json.writeValueAsString(java.util.Map.of("previous","USER","role","EDITOR")))).andExpect(status().isForbidden());
     }
 
     @Test void googleCredentialCreatesAccountReturnsUsableJwtAndRestoresSession() throws Exception {

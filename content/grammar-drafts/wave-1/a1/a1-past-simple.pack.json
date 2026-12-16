@@ -1,0 +1,1128 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-past-simple",
+  "lessonId": "01M94NSMZAW744B9M04DB8JJS4",
+  "sourceSha256": "471913a24f6642beeb0f5a46a83a7317bd2c53bf382d0175e494bc05cba1bf3f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMZB2G7S28E6R6SHEMAM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMZB2G7S28E6R6SHEMAM-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMZJAZH82N8SN4E6WRSK",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "usually walk to",
+            "walk usually to",
+            "usually to walk",
+            "to usually walk"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «usually walk to». Khi kể một việc đã xảy ra và đã xong, động từ phải chuyển sang dạng quá khứ. Với động từ có quy tắc, dạng quá khứ là động từ gốc thêm -ed: work → worked. Tiếng Việt chỉ cần thêm \"hôm qua\" hay \"đã\", còn tiếng Anh thì chính động từ phải đổi: I work (việc đều đặn bây giờ) khác I worked (việc đã qua).",
+            "Đặt «usually» trước «walk» trong cụm «usually walk to».",
+            "«to» đứng sau «walk» theo trật tự «usually walk to».",
+            "«to» ở cuối cụm «usually walk to», sau «walk»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMZB2G7S28E6R6SHEMAM-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMZCVJK35ECHAVH5JPG5",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "the report last",
+            "last the report",
+            "report the last",
+            "the last report"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the report last». Khi kể một việc đã xảy ra và đã xong, động từ phải chuyển sang dạng quá khứ. Với động từ có quy tắc, dạng quá khứ là động từ gốc thêm -ed: work → worked. Tiếng Việt chỉ cần thêm \"hôm qua\" hay \"đã\", còn tiếng Anh thì chính động từ phải đổi: I work (việc đều đặn bây giờ) khác I worked (việc đã qua).",
+            "«last» ở cuối cụm «the report last», sau «report».",
+            "Đặt «the» trước «report» trong cụm «the report last».",
+            "«last» đứng sau «report» theo trật tự «the report last»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMZB2G7S28E6R6SHEMAM-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMZCVJK35ECHAVH5JPG6",
+          "tokens": [
+            "We",
+            "visited",
+            "a",
+            "customer",
+            "Hue",
+            "in",
+            "last",
+            "week."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "last in Hue",
+            "in Hue last",
+            "in last Hue"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «Hue» trong cụm «in Hue last». Khi kể một việc đã xảy ra và đã xong, động từ phải chuyển sang dạng quá khứ. Với động từ có quy tắc, dạng quá khứ là động từ gốc thêm -ed: work → worked. Tiếng Việt chỉ cần thêm \"hôm qua\" hay \"đã\", còn tiếng Anh thì chính động từ phải đổi: I work (việc đều đặn bây giờ) khác I worked (việc đã qua)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V-ed (walk → walked) + yesterday / last … / … ago",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMZCVJK35ECHAVH5JPG5",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể một việc đã xảy ra và đã xong, động từ phải chuyển sang dạng quá khứ. Với động từ có quy tắc, dạng quá khứ là động từ gốc thêm -ed: work → worked. Tiếng Việt chỉ cần thêm \"hôm qua\" hay \"đã\", còn tiếng Anh thì chính động từ phải đổi: I work (việc đều đặn bây giờ) khác I worked (việc đã qua).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V-ed (walk → walked) + yesterday / last … / … ago."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMZCVJK35ECHAVH5JPG5": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMZCVJK35ECHAVH5JPG6": [
+            {
+              "start": 22,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMZTHWV0MBP77MA3S8NF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMZTHWV0MBP77MA3S8NF-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSMZTHWV0MBP77MA3S8NG",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "the answered all",
+            "answered all the",
+            "all answered the",
+            "answered the all"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «answered all the», sau «all».",
+            "Trong câu này dùng «answered all the». Động từ có quy tắc tạo dạng quá khứ bằng cách thêm -ed vào động từ gốc: help → helped, finish → finished. Khác với hiện tại đơn (he works, they work), ở quá khứ đơn mọi chủ ngữ dùng chung một dạng, không thêm -s cho he, she, it. Dạng quá khứ tự đứng làm động từ của câu, ngay sau chủ ngữ.",
+            "Đặt «answered» trước «all» trong cụm «answered all the».",
+            "«the» đứng sau «all» theo trật tự «answered all the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMZTHWV0MBP77MA3S8NF-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSMZWKCVBS57JEWEXEAF5",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "arrived delivery at",
+            "at delivery arrived",
+            "delivery at arrived",
+            "delivery arrived at"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «delivery» trước «arrived» trong cụm «delivery arrived at».",
+            "«at» ở cuối cụm «delivery arrived at», sau «arrived».",
+            "«at» đứng sau «arrived» theo trật tự «delivery arrived at».",
+            "Trong câu này dùng «delivery arrived at». Động từ có quy tắc tạo dạng quá khứ bằng cách thêm -ed vào động từ gốc: help → helped, finish → finished. Khác với hiện tại đơn (he works, they work), ở quá khứ đơn mọi chủ ngữ dùng chung một dạng, không thêm -s cho he, she, it. Dạng quá khứ tự đứng làm động từ của câu, ngay sau chủ ngữ."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMZTHWV0MBP77MA3S8NF-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSMZWKCVBS57JEWEXEAF6",
+          "tokens": [
+            "My",
+            "ordered",
+            "colleagues",
+            "pizza",
+            "for",
+            "lunch."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "colleagues ordered pizza",
+            "pizza colleagues ordered",
+            "colleagues pizza ordered"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «colleagues» trước «ordered» trong cụm «colleagues ordered pizza». Động từ có quy tắc tạo dạng quá khứ bằng cách thêm -ed vào động từ gốc: help → helped, finish → finished. Khác với hiện tại đơn (he works, they work), ở quá khứ đơn mọi chủ ngữ dùng chung một dạng, không thêm -s cho he, she, it. Dạng quá khứ tự đứng làm động từ của câu, ngay sau chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / you / he / she / it / we / they + V-ed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMZTHWV0MBP77MA3S8NG",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Động từ có quy tắc tạo dạng quá khứ bằng cách thêm -ed vào động từ gốc: help → helped, finish → finished. Khác với hiện tại đơn (he works, they work), ở quá khứ đơn mọi chủ ngữ dùng chung một dạng, không thêm -s cho he, she, it. Dạng quá khứ tự đứng làm động từ của câu, ngay sau chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / you / he / she / it / we / they + V-ed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMZTHWV0MBP77MA3S8NG": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMZWKCVBS57JEWEXEAF5": [
+            {
+              "start": 4,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMZWKCVBS57JEWEXEAF6": [
+            {
+              "start": 3,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN093A0RXC9XGH02ZAVX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN093A0RXC9XGH02ZAVX-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN0FVSEK31MJTRSN0BX1",
+          "blankStart": 3,
+          "blankEnd": 25,
+          "options": [
+            "badminton played after",
+            "played badminton after",
+            "after played badminton",
+            "played after badminton"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «played» trước «badminton» trong cụm «played badminton after».",
+            "Trong câu này dùng «played badminton after». Đa số động từ chỉ cần thêm -ed, nhưng có hai trường hợp phải chú ý chính tả. Động từ đã tận cùng bằng e thì chỉ thêm -d: like → liked. Động từ tận cùng bằng y thì nhìn chữ đứng ngay trước y: nếu là phụ âm, đổi y thành i rồi thêm -ed (try → tried); nếu là nguyên âm a, e, o, u thì giữ y và thêm -ed (stay → stayed).",
+            "«after» ở cuối cụm «played badminton after», sau «badminton».",
+            "«after» đứng sau «badminton» theo trật tự «played badminton after»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN093A0RXC9XGH02ZAVX-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN0HG3ZY5NPEZR6S1BYM",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "studied in English",
+            "studied English in",
+            "English studied in",
+            "in studied English"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» đứng sau «English» theo trật tự «studied English in».",
+            "Trong câu này dùng «studied English in». Đa số động từ chỉ cần thêm -ed, nhưng có hai trường hợp phải chú ý chính tả. Động từ đã tận cùng bằng e thì chỉ thêm -d: like → liked. Động từ tận cùng bằng y thì nhìn chữ đứng ngay trước y: nếu là phụ âm, đổi y thành i rồi thêm -ed (try → tried); nếu là nguyên âm a, e, o, u thì giữ y và thêm -ed (stay → stayed).",
+            "Đặt «studied» trước «English» trong cụm «studied English in».",
+            "«in» ở cuối cụm «studied English in», sau «English»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN093A0RXC9XGH02ZAVX-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN0PKE2R7AS27N5W50X8",
+          "tokens": [
+            "They",
+            "tennis",
+            "played",
+            "this",
+            "morning."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "this played tennis",
+            "played tennis this",
+            "played this tennis"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «played» trước «tennis» trong cụm «played tennis this». Đa số động từ chỉ cần thêm -ed, nhưng có hai trường hợp phải chú ý chính tả. Động từ đã tận cùng bằng e thì chỉ thêm -d: like → liked. Động từ tận cùng bằng y thì nhìn chữ đứng ngay trước y: nếu là phụ âm, đổi y thành i rồi thêm -ed (try → tried); nếu là nguyên âm a, e, o, u thì giữ y và thêm -ed (stay → stayed)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "live → lived · study → studied · play → played",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN0ADMCJ9A1661P9DVWP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đa số động từ chỉ cần thêm -ed, nhưng có hai trường hợp phải chú ý chính tả. Động từ đã tận cùng bằng e thì chỉ thêm -d: like → liked. Động từ tận cùng bằng y thì nhìn chữ đứng ngay trước y: nếu là phụ âm, đổi y thành i rồi thêm -ed (try → tried); nếu là nguyên âm a, e, o, u thì giữ y và thêm -ed (stay → stayed).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc live → lived · study → studied · play → played."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSN0R3EMSKTKMDMNBSVS2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN0R3EMSKTKMDMNBSVS2-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN0SNM8JG1AG56P5M979",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "stopped taxi in",
+            "taxi in stopped",
+            "taxi stopped in",
+            "in taxi stopped"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «taxi» trước «stopped» trong cụm «taxi stopped in».",
+            "«in» đứng sau «stopped» theo trật tự «taxi stopped in».",
+            "Trong câu này dùng «taxi stopped in». Một số động từ phải viết hai lần phụ âm cuối rồi mới thêm -ed. Điều kiện: động từ kết thúc theo kiểu phụ âm + một nguyên âm + một phụ âm, và âm tiết cuối mang trọng âm. Động từ một âm tiết như stop, plan, drop, shop luôn thoả điều kiện trọng âm. Động từ hai âm tiết thì phải xét: prefer nhấn ở fer → preferred; visit nhấn ở vis → visited.",
+            "«in» ở cuối cụm «taxi stopped in», sau «stopped»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN0R3EMSKTKMDMNBSVS2-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN0SNM8JG1AG56P5M97E",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "the boss preferred",
+            "preferred boss the",
+            "boss preferred the",
+            "boss the preferred"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «boss preferred the», sau «preferred».",
+            "Đặt «boss» trước «preferred» trong cụm «boss preferred the».",
+            "Trong câu này dùng «boss preferred the». Một số động từ phải viết hai lần phụ âm cuối rồi mới thêm -ed. Điều kiện: động từ kết thúc theo kiểu phụ âm + một nguyên âm + một phụ âm, và âm tiết cuối mang trọng âm. Động từ một âm tiết như stop, plan, drop, shop luôn thoả điều kiện trọng âm. Động từ hai âm tiết thì phải xét: prefer nhấn ở fer → preferred; visit nhấn ở vis → visited.",
+            "«the» đứng sau «preferred» theo trật tự «boss preferred the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN0R3EMSKTKMDMNBSVS2-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN12MDTGNBW1KSVYK75D",
+          "tokens": [
+            "The",
+            "stopped",
+            "bus",
+            "near",
+            "the",
+            "bank."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "bus stopped near",
+            "near bus stopped",
+            "bus near stopped"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «bus» trước «stopped» trong cụm «bus stopped near». Một số động từ phải viết hai lần phụ âm cuối rồi mới thêm -ed. Điều kiện: động từ kết thúc theo kiểu phụ âm + một nguyên âm + một phụ âm, và âm tiết cuối mang trọng âm. Động từ một âm tiết như stop, plan, drop, shop luôn thoả điều kiện trọng âm. Động từ hai âm tiết thì phải xét: prefer nhấn ở fer → preferred; visit nhấn ở vis → visited."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "stop → stopped · plan → planned · prefer → preferred · travel → travelled",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN0SNM8JG1AG56P5M979",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số động từ phải viết hai lần phụ âm cuối rồi mới thêm -ed. Điều kiện: động từ kết thúc theo kiểu phụ âm + một nguyên âm + một phụ âm, và âm tiết cuối mang trọng âm. Động từ một âm tiết như stop, plan, drop, shop luôn thoả điều kiện trọng âm. Động từ hai âm tiết thì phải xét: prefer nhấn ở fer → preferred; visit nhấn ở vis → visited.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc stop → stopped · plan → planned · prefer → preferred · travel → travelled."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN0SNM8JG1AG56P5M979": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN0SNM8JG1AG56P5M97E": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN17R1GAKZQ18W782MGQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN17R1GAKZQ18W782MGQ-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN1C6BMWFW406HZ9E1WG",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "a wanted cup",
+            "cup wanted a",
+            "wanted cup a",
+            "wanted a cup"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «wanted» trước «a» trong cụm «wanted a cup».",
+            "«cup» ở cuối cụm «wanted a cup», sau «a».",
+            "«cup» đứng sau «a» theo trật tự «wanted a cup».",
+            "Trong câu này dùng «wanted a cup». Đuôi -ed có ba cách đọc, tuỳ vào ÂM cuối của động từ gốc (âm nghe được, không phải chữ cái). Sau âm /t/ hoặc /d/, -ed đọc là /ɪd/ và thành thêm một âm tiết: wanted, needed. Sau các âm vô thanh khác như /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed đọc là /t/: stopped, worked. Sau nguyên âm và các âm hữu thanh còn lại, -ed đọc là /d/: played, called."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN17R1GAKZQ18W782MGQ-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN17R1GAKZQ18W782MGS",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "at finished work",
+            "finished work at",
+            "work finished at",
+            "finished at work"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» ở cuối cụm «finished work at», sau «work».",
+            "Trong câu này dùng «finished work at». Đuôi -ed có ba cách đọc, tuỳ vào ÂM cuối của động từ gốc (âm nghe được, không phải chữ cái). Sau âm /t/ hoặc /d/, -ed đọc là /ɪd/ và thành thêm một âm tiết: wanted, needed. Sau các âm vô thanh khác như /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed đọc là /t/: stopped, worked. Sau nguyên âm và các âm hữu thanh còn lại, -ed đọc là /d/: played, called.",
+            "Đặt «finished» trước «work» trong cụm «finished work at».",
+            "«at» đứng sau «work» theo trật tự «finished work at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN17R1GAKZQ18W782MGQ-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN1DMGB6NYSQMGMQJ0H6",
+          "tokens": [
+            "She",
+            "the",
+            "helped",
+            "new",
+            "staff."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "helped new the",
+            "helped the new",
+            "new helped the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «helped» trước «the» trong cụm «helped the new». Đuôi -ed có ba cách đọc, tuỳ vào ÂM cuối của động từ gốc (âm nghe được, không phải chữ cái). Sau âm /t/ hoặc /d/, -ed đọc là /ɪd/ và thành thêm một âm tiết: wanted, needed. Sau các âm vô thanh khác như /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed đọc là /t/: stopped, worked. Sau nguyên âm và các âm hữu thanh còn lại, -ed đọc là /d/: played, called."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "-ed → /t/ worked · /d/ played · /ɪd/ wanted, needed",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN17R1GAKZQ18W782MGR",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đuôi -ed có ba cách đọc, tuỳ vào ÂM cuối của động từ gốc (âm nghe được, không phải chữ cái). Sau âm /t/ hoặc /d/, -ed đọc là /ɪd/ và thành thêm một âm tiết: wanted, needed. Sau các âm vô thanh khác như /p/, /k/, /f/, /s/, /ʃ/, /tʃ/, -ed đọc là /t/: stopped, worked. Sau nguyên âm và các âm hữu thanh còn lại, -ed đọc là /d/: played, called.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc -ed → /t/ worked · /d/ played · /ɪd/ wanted, needed."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN17R1GAKZQ18W782MGS": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN1N3X9XBHEXP7PFXGFC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN1N3X9XBHEXP7PFXGFC-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSN1XZDFQ9KQ6G6GBZAPZ",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "guests had breakfast",
+            "had guests breakfast",
+            "breakfast guests had",
+            "guests breakfast had"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «guests had breakfast». Động từ bất quy tắc không thêm -ed; mỗi từ có một dạng quá khứ riêng phải học thuộc. Rắc rối là những động từ dùng nhiều nhất lại thuộc nhóm này: go → went, have → had, see → saw, come → came, get → got, make → made, do → did, eat → ate, drink → drank, take → took, give → gave, buy → bought, say → said, meet → met, leave → left, find → found, write → wrote.",
+            "Đặt «guests» trước «had» trong cụm «guests had breakfast».",
+            "«breakfast» ở cuối cụm «guests had breakfast», sau «had».",
+            "«breakfast» đứng sau «had» theo trật tự «guests had breakfast»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN1N3X9XBHEXP7PFXGFC-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSN1PM8JPRDJD21AK0GFA",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "went the to",
+            "the went to",
+            "went to the",
+            "to went the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «to» theo trật tự «went to the».",
+            "«the» ở cuối cụm «went to the», sau «to».",
+            "Trong câu này dùng «went to the». Động từ bất quy tắc không thêm -ed; mỗi từ có một dạng quá khứ riêng phải học thuộc. Rắc rối là những động từ dùng nhiều nhất lại thuộc nhóm này: go → went, have → had, see → saw, come → came, get → got, make → made, do → did, eat → ate, drink → drank, take → took, give → gave, buy → bought, say → said, meet → met, leave → left, find → found, write → wrote.",
+            "Đặt «went» trước «to» trong cụm «went to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN1N3X9XBHEXP7PFXGFC-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSN1Q5ZT8D103668MVTSP",
+          "tokens": [
+            "We",
+            "lunch",
+            "had",
+            "with",
+            "a",
+            "customer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "had lunch with",
+            "with had lunch",
+            "had with lunch"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «had» trước «lunch» trong cụm «had lunch with». Động từ bất quy tắc không thêm -ed; mỗi từ có một dạng quá khứ riêng phải học thuộc. Rắc rối là những động từ dùng nhiều nhất lại thuộc nhóm này: go → went, have → had, see → saw, come → came, get → got, make → made, do → did, eat → ate, drink → drank, take → took, give → gave, buy → bought, say → said, meet → met, leave → left, find → found, write → wrote."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "go → went · have → had · see → saw · get → got · take → took · buy → bought",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN1PM8JPRDJD21AK0GFA",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Động từ bất quy tắc không thêm -ed; mỗi từ có một dạng quá khứ riêng phải học thuộc. Rắc rối là những động từ dùng nhiều nhất lại thuộc nhóm này: go → went, have → had, see → saw, come → came, get → got, make → made, do → did, eat → ate, drink → drank, take → took, give → gave, buy → bought, say → said, meet → met, leave → left, find → found, write → wrote.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc go → went · have → had · see → saw · get → got · take → took · buy → bought."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN1PM8JPRDJD21AK0GFA": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN1Q5ZT8D103668MVTSP": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN218PVZ6HV5G78DWKPW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN218PVZ6HV5G78DWKPW-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSN218PVZ6HV5G78DWKQ1",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "boss was in",
+            "was boss in",
+            "boss in was",
+            "in boss was"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «boss was in». Giống động từ có quy tắc, dạng quá khứ của động từ bất quy tắc dùng chung cho mọi chủ ngữ: I went, she went, they went. Không thêm -s cho he, she, it. Ở hiện tại phải chọn have / has và do / does, còn ở quá khứ cả hai gộp lại thành một dạng: had và did. Chỉ riêng be có hai dạng quá khứ là was và were.",
+            "Đặt «boss» trước «was» trong cụm «boss was in».",
+            "«in» đứng sau «was» theo trật tự «boss was in».",
+            "«in» ở cuối cụm «boss was in», sau «was»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN218PVZ6HV5G78DWKPW-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSN218PVZ6HV5G78DWKQ2",
+          "blankStart": 24,
+          "blankEnd": 31,
+          "options": [
+            "a I had",
+            "I had a",
+            "I a had",
+            "had I a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«a» ở cuối cụm «I had a», sau «had».",
+            "Trong câu này dùng «I had a». Giống động từ có quy tắc, dạng quá khứ của động từ bất quy tắc dùng chung cho mọi chủ ngữ: I went, she went, they went. Không thêm -s cho he, she, it. Ở hiện tại phải chọn have / has và do / does, còn ở quá khứ cả hai gộp lại thành một dạng: had và did. Chỉ riêng be có hai dạng quá khứ là was và were.",
+            "«a» đứng sau «had» theo trật tự «I had a».",
+            "Đặt «I» trước «had» trong cụm «I had a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN218PVZ6HV5G78DWKPW-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSN218PVZ6HV5G78DWKQ4",
+          "tokens": [
+            "The",
+            "did",
+            "team",
+            "a",
+            "great",
+            "job."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "team did a",
+            "a team did",
+            "team a did"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «team» trước «did» trong cụm «team did a». Giống động từ có quy tắc, dạng quá khứ của động từ bất quy tắc dùng chung cho mọi chủ ngữ: I went, she went, they went. Không thêm -s cho he, she, it. Ở hiện tại phải chọn have / has và do / does, còn ở quá khứ cả hai gộp lại thành một dạng: had và did. Chỉ riêng be có hai dạng quá khứ là was và were."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / she / they + went · had · did (riêng be: was / were)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN218PVZ6HV5G78DWKPX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Giống động từ có quy tắc, dạng quá khứ của động từ bất quy tắc dùng chung cho mọi chủ ngữ: I went, she went, they went. Không thêm -s cho he, she, it. Ở hiện tại phải chọn have / has và do / does, còn ở quá khứ cả hai gộp lại thành một dạng: had và did. Chỉ riêng be có hai dạng quá khứ là was và were.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / she / they + went · had · did (riêng be: was / were)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN218PVZ6HV5G78DWKQ1": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN218PVZ6HV5G78DWKQ2": [
+            {
+              "start": 24,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN2H7ABA7M5C9GEPMRMC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN2H7ABA7M5C9GEPMRMC-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN2JKSP38YXXWY34520S",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "cost ticket fifty",
+            "ticket fifty cost",
+            "ticket cost fifty",
+            "fifty ticket cost"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «ticket» trước «cost» trong cụm «ticket cost fifty».",
+            "«fifty» đứng sau «cost» theo trật tự «ticket cost fifty».",
+            "Trong câu này dùng «ticket cost fifty». Một nhóm nhỏ động từ bất quy tắc có dạng quá khứ viết giống hệt dạng gốc, không thêm -ed và không đổi chữ nào: put, cut, hit, shut, hurt, cost. Để biết câu nói về quá khứ, hãy nhìn cụm thời gian (yesterday, last week) hoặc nhìn chủ ngữ he, she, it: hiện tại có -s (it costs), quá khứ thì không (it cost).",
+            "«fifty» ở cuối cụm «ticket cost fifty», sau «cost»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN2H7ABA7M5C9GEPMRMC-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN2MW5XCS11EWAMGCCRN",
+          "blankStart": 10,
+          "blankEnd": 26,
+          "options": [
+            "cost room ninety",
+            "ninety room cost",
+            "room ninety cost",
+            "room cost ninety"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «room» trước «cost» trong cụm «room cost ninety».",
+            "«ninety» ở cuối cụm «room cost ninety», sau «cost».",
+            "«ninety» đứng sau «cost» theo trật tự «room cost ninety».",
+            "Trong câu này dùng «room cost ninety». Một nhóm nhỏ động từ bất quy tắc có dạng quá khứ viết giống hệt dạng gốc, không thêm -ed và không đổi chữ nào: put, cut, hit, shut, hurt, cost. Để biết câu nói về quá khứ, hãy nhìn cụm thời gian (yesterday, last week) hoặc nhìn chủ ngữ he, she, it: hiện tại có -s (it costs), quá khứ thì không (it cost)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN2H7ABA7M5C9GEPMRMC-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN2MW5XCS11EWAMGCCRP",
+          "tokens": [
+            "The",
+            "hit",
+            "taxi",
+            "a",
+            "tree."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a taxi hit",
+            "taxi a hit",
+            "taxi hit a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «taxi» trước «hit» trong cụm «taxi hit a». Một nhóm nhỏ động từ bất quy tắc có dạng quá khứ viết giống hệt dạng gốc, không thêm -ed và không đổi chữ nào: put, cut, hit, shut, hurt, cost. Để biết câu nói về quá khứ, hãy nhìn cụm thời gian (yesterday, last week) hoặc nhìn chủ ngữ he, she, it: hiện tại có -s (it costs), quá khứ thì không (it cost)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "put → put · cut → cut · hit → hit · shut → shut · hurt → hurt · cost → cost",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN2H7ABA7M5C9GEPMRMD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một nhóm nhỏ động từ bất quy tắc có dạng quá khứ viết giống hệt dạng gốc, không thêm -ed và không đổi chữ nào: put, cut, hit, shut, hurt, cost. Để biết câu nói về quá khứ, hãy nhìn cụm thời gian (yesterday, last week) hoặc nhìn chủ ngữ he, she, it: hiện tại có -s (it costs), quá khứ thì không (it cost).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc put → put · cut → cut · hit → hit · shut → shut · hurt → hurt · cost → cost."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN2JKSP38YXXWY34520S": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN2MW5XCS11EWAMGCCRN": [
+            {
+              "start": 10,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN2YZ7GPB1C1TM631RN3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN2YZ7GPB1C1TM631RN3-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN30NTTX3YA51K98EJPT",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "children a sang",
+            "children sang a",
+            "sang children a",
+            "a children sang"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«a» đứng sau «sang» theo trật tự «children sang a».",
+            "Trong câu này dùng «children sang a». Ở nhóm này, dạng quá khứ giữ nguyên các phụ âm và chỉ đổi nguyên âm. Hay gặp nhất là i → a: sing → sang, drink → drank, swim → swam, sit → sat, begin → began, give → gave. Các kiểu khác: i → o (write → wrote, ride → rode, win → won), o / u → a (come → came, run → ran), e → o (get → got, forget → forgot), và vài từ lẻ như meet → met, find → found, take → took.",
+            "Đặt «children» trước «sang» trong cụm «children sang a».",
+            "«a» ở cuối cụm «children sang a», sau «sang»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN2YZ7GPB1C1TM631RN3-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN30NTTX3YA51K98EJQ3",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "got sister a",
+            "a sister got",
+            "sister a got",
+            "sister got a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «sister» trước «got» trong cụm «sister got a».",
+            "«a» ở cuối cụm «sister got a», sau «got».",
+            "«a» đứng sau «got» theo trật tự «sister got a».",
+            "Trong câu này dùng «sister got a». Ở nhóm này, dạng quá khứ giữ nguyên các phụ âm và chỉ đổi nguyên âm. Hay gặp nhất là i → a: sing → sang, drink → drank, swim → swam, sit → sat, begin → began, give → gave. Các kiểu khác: i → o (write → wrote, ride → rode, win → won), o / u → a (come → came, run → ran), e → o (get → got, forget → forgot), và vài từ lẻ như meet → met, find → found, take → took."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN2YZ7GPB1C1TM631RN3-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN39FM22XS5YGRBXSQ58",
+          "tokens": [
+            "The",
+            "came",
+            "guests",
+            "to",
+            "the",
+            "hotel",
+            "at",
+            "midnight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to guests came",
+            "guests to came",
+            "guests came to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «guests» trước «came» trong cụm «guests came to». Ở nhóm này, dạng quá khứ giữ nguyên các phụ âm và chỉ đổi nguyên âm. Hay gặp nhất là i → a: sing → sang, drink → drank, swim → swam, sit → sat, begin → began, give → gave. Các kiểu khác: i → o (write → wrote, ride → rode, win → won), o / u → a (come → came, run → ran), e → o (get → got, forget → forgot), và vài từ lẻ như meet → met, find → found, take → took."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "sing → sang · drink → drank · write → wrote · come → came · get → got",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN2ZP2BJBWX2QT5ND141",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ở nhóm này, dạng quá khứ giữ nguyên các phụ âm và chỉ đổi nguyên âm. Hay gặp nhất là i → a: sing → sang, drink → drank, swim → swam, sit → sat, begin → began, give → gave. Các kiểu khác: i → o (write → wrote, ride → rode, win → won), o / u → a (come → came, run → ran), e → o (get → got, forget → forgot), và vài từ lẻ như meet → met, find → found, take → took.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc sing → sang · drink → drank · write → wrote · come → came · get → got."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN30NTTX3YA51K98EJPT": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN3B355BHAFK70TY3HXM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN3B355BHAFK70TY3HXM-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSN3JKCHBJB5SWXFGNZKY",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "me father taught",
+            "father taught me",
+            "father me taught",
+            "taught father me"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«me» ở cuối cụm «father taught me», sau «taught».",
+            "Trong câu này dùng «father taught me». Ở nhóm này dạng quá khứ đổi nhiều hơn, có khi khác hẳn dạng gốc. Nên học theo kiểu: đổi gần hết cả từ (go → went, be → was / were); tận cùng -ought / -aught (buy → bought, think → thought, bring → brought, teach → taught, catch → caught); tận cùng bằng d (make → made, have → had, say → said, hear → heard, tell → told); tận cùng bằng t (leave → left, feel → felt, sleep → slept, lose → lost).",
+            "«me» đứng sau «taught» theo trật tự «father taught me».",
+            "Đặt «father» trước «taught» trong cụm «father taught me»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN3B355BHAFK70TY3HXM-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN3CN2X17K1B8392W13M",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "to went Da",
+            "went to Da",
+            "Da went to",
+            "went Da to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «went» trước «to» trong cụm «went to Da».",
+            "Trong câu này dùng «went to Da». Ở nhóm này dạng quá khứ đổi nhiều hơn, có khi khác hẳn dạng gốc. Nên học theo kiểu: đổi gần hết cả từ (go → went, be → was / were); tận cùng -ought / -aught (buy → bought, think → thought, bring → brought, teach → taught, catch → caught); tận cùng bằng d (make → made, have → had, say → said, hear → heard, tell → told); tận cùng bằng t (leave → left, feel → felt, sleep → slept, lose → lost).",
+            "«Da» ở cuối cụm «went to Da», sau «to».",
+            "«Da» đứng sau «to» theo trật tự «went to Da»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN3B355BHAFK70TY3HXM-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN3CN2X17K1B8392W13N",
+          "tokens": [
+            "He",
+            "English",
+            "taught",
+            "for",
+            "two",
+            "years."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "taught for English",
+            "for taught English",
+            "taught English for"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «taught» trước «English» trong cụm «taught English for». Ở nhóm này dạng quá khứ đổi nhiều hơn, có khi khác hẳn dạng gốc. Nên học theo kiểu: đổi gần hết cả từ (go → went, be → was / were); tận cùng -ought / -aught (buy → bought, think → thought, bring → brought, teach → taught, catch → caught); tận cùng bằng d (make → made, have → had, say → said, hear → heard, tell → told); tận cùng bằng t (leave → left, feel → felt, sleep → slept, lose → lost)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "go → went · buy → bought · teach → taught · make → made · tell → told · leave → left",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN3CN2X17K1B8392W13M",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở nhóm này dạng quá khứ đổi nhiều hơn, có khi khác hẳn dạng gốc. Nên học theo kiểu: đổi gần hết cả từ (go → went, be → was / were); tận cùng -ought / -aught (buy → bought, think → thought, bring → brought, teach → taught, catch → caught); tận cùng bằng d (make → made, have → had, say → said, hear → heard, tell → told); tận cùng bằng t (leave → left, feel → felt, sleep → slept, lose → lost).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc go → went · buy → bought · teach → taught · make → made · tell → told · leave → left."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN3CN2X17K1B8392W13M": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN3CN2X17K1B8392W13N": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMZB2G7S28E6R6SHEMAM",
+        "sourceKey": "mixed-01M94NSMZB2G7S28E6R6SHEMAM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMZB2G7S28E6R6SHEMAM",
+        "sourceKey": "mixed-01M94NSMZB2G7S28E6R6SHEMAM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMZTHWV0MBP77MA3S8NF",
+        "sourceKey": "mixed-01M94NSMZTHWV0MBP77MA3S8NF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMZTHWV0MBP77MA3S8NF",
+        "sourceKey": "mixed-01M94NSMZTHWV0MBP77MA3S8NF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN093A0RXC9XGH02ZAVX",
+        "sourceKey": "mixed-01M94NSN093A0RXC9XGH02ZAVX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN093A0RXC9XGH02ZAVX",
+        "sourceKey": "mixed-01M94NSN093A0RXC9XGH02ZAVX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN0R3EMSKTKMDMNBSVS2",
+        "sourceKey": "mixed-01M94NSN0R3EMSKTKMDMNBSVS2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN0R3EMSKTKMDMNBSVS2",
+        "sourceKey": "mixed-01M94NSN0R3EMSKTKMDMNBSVS2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN17R1GAKZQ18W782MGQ",
+        "sourceKey": "mixed-01M94NSN17R1GAKZQ18W782MGQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN17R1GAKZQ18W782MGQ",
+        "sourceKey": "mixed-01M94NSN17R1GAKZQ18W782MGQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN1N3X9XBHEXP7PFXGFC",
+        "sourceKey": "mixed-01M94NSN1N3X9XBHEXP7PFXGFC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN1N3X9XBHEXP7PFXGFC",
+        "sourceKey": "mixed-01M94NSN1N3X9XBHEXP7PFXGFC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN218PVZ6HV5G78DWKPW",
+        "sourceKey": "mixed-01M94NSN218PVZ6HV5G78DWKPW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN218PVZ6HV5G78DWKPW",
+        "sourceKey": "mixed-01M94NSN218PVZ6HV5G78DWKPW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN2H7ABA7M5C9GEPMRMC",
+        "sourceKey": "mixed-01M94NSN2H7ABA7M5C9GEPMRMC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN2H7ABA7M5C9GEPMRMC",
+        "sourceKey": "mixed-01M94NSN2H7ABA7M5C9GEPMRMC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN2YZ7GPB1C1TM631RN3",
+        "sourceKey": "mixed-01M94NSN2YZ7GPB1C1TM631RN3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN2YZ7GPB1C1TM631RN3",
+        "sourceKey": "mixed-01M94NSN2YZ7GPB1C1TM631RN3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN3B355BHAFK70TY3HXM",
+        "sourceKey": "mixed-01M94NSN3B355BHAFK70TY3HXM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN3B355BHAFK70TY3HXM",
+        "sourceKey": "mixed-01M94NSN3B355BHAFK70TY3HXM-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

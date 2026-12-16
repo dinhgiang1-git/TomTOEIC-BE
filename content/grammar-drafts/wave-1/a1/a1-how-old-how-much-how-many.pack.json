@@ -1,0 +1,527 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-how-old-how-much-how-many",
+  "lessonId": "01M94NSM8725FM1E9ZX0KNYTHG",
+  "sourceSha256": "5868a1285a29547ddc4500a6434ea535ea13fe33b04299f705175df9c87815b2",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSM8725FM1E9ZX0KNYTHH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM8725FM1E9ZX0KNYTHH-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM8CQ9GWSPWV4JWZSP1D",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "your old is",
+            "old your is",
+            "old is your",
+            "is old your"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«your» ở cuối cụm «old is your», sau «is».",
+            "«your» đứng sau «is» theo trật tự «old is your».",
+            "Trong câu này dùng «old is your». How đi liền với một tính từ tạo thành cụm hỏi về mức độ: How old hỏi tuổi (của người hoặc đồ vật, toà nhà), How tall hỏi chiều cao, How far hỏi khoảng cách, How long hỏi độ dài của vật hoặc việc gì kéo dài bao lâu. Cả cụm đứng đầu câu như một từ để hỏi; sau đó be đứng trước chủ ngữ và chọn am, is, are theo chủ ngữ.",
+            "Đặt «old» trước «is» trong cụm «old is your»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM8725FM1E9ZX0KNYTHH-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM8CQ9GWSPWV4JWZSP1E",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "your tall is",
+            "tall is your",
+            "tall your is",
+            "is tall your"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«your» ở cuối cụm «tall is your», sau «is».",
+            "Trong câu này dùng «tall is your». How đi liền với một tính từ tạo thành cụm hỏi về mức độ: How old hỏi tuổi (của người hoặc đồ vật, toà nhà), How tall hỏi chiều cao, How far hỏi khoảng cách, How long hỏi độ dài của vật hoặc việc gì kéo dài bao lâu. Cả cụm đứng đầu câu như một từ để hỏi; sau đó be đứng trước chủ ngữ và chọn am, is, are theo chủ ngữ.",
+            "«your» đứng sau «is» theo trật tự «tall is your».",
+            "Đặt «tall» trước «is» trong cụm «tall is your»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM8725FM1E9ZX0KNYTHH-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM8DNT7W9M5RT8NGFJ9T",
+          "tokens": [
+            "How",
+            "is",
+            "far",
+            "the",
+            "airport",
+            "from",
+            "the",
+            "hotel?",
+            "-",
+            "About",
+            "ten",
+            "kilometres."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "far is the",
+            "the far is",
+            "far the is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «far» trước «is» trong cụm «far is the». How đi liền với một tính từ tạo thành cụm hỏi về mức độ: How old hỏi tuổi (của người hoặc đồ vật, toà nhà), How tall hỏi chiều cao, How far hỏi khoảng cách, How long hỏi độ dài của vật hoặc việc gì kéo dài bao lâu. Cả cụm đứng đầu câu như một từ để hỏi; sau đó be đứng trước chủ ngữ và chọn am, is, are theo chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How old / tall / far / long + am / is / are + S?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM8CQ9GWSPWV4JWZSP1D",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "How đi liền với một tính từ tạo thành cụm hỏi về mức độ: How old hỏi tuổi (của người hoặc đồ vật, toà nhà), How tall hỏi chiều cao, How far hỏi khoảng cách, How long hỏi độ dài của vật hoặc việc gì kéo dài bao lâu. Cả cụm đứng đầu câu như một từ để hỏi; sau đó be đứng trước chủ ngữ và chọn am, is, are theo chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How old / tall / far / long + am / is / are + S?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM8CQ9GWSPWV4JWZSP1D": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM8CQ9GWSPWV4JWZSP1E": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM8DNT7W9M5RT8NGFJ9T": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM8V1YZFGW1PC9W0VJF6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM8V1YZFGW1PC9W0VJF6-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSM8V1YZFGW1PC9W0VJF7",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "do many days",
+            "days many do",
+            "many do days",
+            "many days do"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«do» ở cuối cụm «many days do», sau «days».",
+            "Đặt «many» trước «days» trong cụm «many days do».",
+            "«do» đứng sau «days» theo trật tự «many days do».",
+            "Trong câu này dùng «many days do». How many và How much đều nghĩa là \"bao nhiêu\"; chọn từ nào là do danh từ đứng ngay sau. How many đi với danh từ đếm được, và danh từ đó luôn ở số nhiều: How many rooms. How much đi với danh từ không đếm được như water, money, time; danh từ giữ nguyên, không thêm -s. Sau cụm này thường là be hoặc do / does rồi đến chủ ngữ: How many rooms are there? / How many sisters do you have?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM8V1YZFGW1PC9W0VJF6-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSM8WJCGFPBQ0WZB0RVB0",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "do much time",
+            "time much do",
+            "much do time",
+            "much time do"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«do» ở cuối cụm «much time do», sau «time».",
+            "Đặt «much» trước «time» trong cụm «much time do».",
+            "«do» đứng sau «time» theo trật tự «much time do».",
+            "Trong câu này dùng «much time do». How many và How much đều nghĩa là \"bao nhiêu\"; chọn từ nào là do danh từ đứng ngay sau. How many đi với danh từ đếm được, và danh từ đó luôn ở số nhiều: How many rooms. How much đi với danh từ không đếm được như water, money, time; danh từ giữ nguyên, không thêm -s. Sau cụm này thường là be hoặc do / does rồi đến chủ ngữ: How many rooms are there? / How many sisters do you have?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM8V1YZFGW1PC9W0VJF6-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSM8WJCGFPBQ0WZB0RVB1",
+          "tokens": [
+            "How",
+            "cups",
+            "many",
+            "of",
+            "coffee",
+            "do",
+            "you",
+            "drink",
+            "a",
+            "day?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of many cups",
+            "many of cups",
+            "many cups of"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «many» trước «cups» trong cụm «many cups of». How many và How much đều nghĩa là \"bao nhiêu\"; chọn từ nào là do danh từ đứng ngay sau. How many đi với danh từ đếm được, và danh từ đó luôn ở số nhiều: How many rooms. How much đi với danh từ không đếm được như water, money, time; danh từ giữ nguyên, không thêm -s. Sau cụm này thường là be hoặc do / does rồi đến chủ ngữ: How many rooms are there? / How many sisters do you have?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How many + N số nhiều · How much + N không đếm được",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM8V1YZFGW1PC9W0VJF7",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "How many và How much đều nghĩa là \"bao nhiêu\"; chọn từ nào là do danh từ đứng ngay sau. How many đi với danh từ đếm được, và danh từ đó luôn ở số nhiều: How many rooms. How much đi với danh từ không đếm được như water, money, time; danh từ giữ nguyên, không thêm -s. Sau cụm này thường là be hoặc do / does rồi đến chủ ngữ: How many rooms are there? / How many sisters do you have?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How many + N số nhiều · How much + N không đếm được."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM8V1YZFGW1PC9W0VJF7": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM8WJCGFPBQ0WZB0RVB0": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM8WJCGFPBQ0WZB0RVB1": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM93YM6QXJ5PFW41A3ES",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM93YM6QXJ5PFW41A3ES-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM9AXGTGN10NW406BW9W",
+          "blankStart": 9,
+          "blankEnd": 25,
+          "options": [
+            "people there are",
+            "there people are",
+            "people are there",
+            "are people there"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«there» đứng sau «are» theo trật tự «people are there».",
+            "«there» ở cuối cụm «people are there», sau «are».",
+            "Trong câu này dùng «people are there». Để hỏi ở một nơi có bao nhiêu người hay vật, dùng there với be. Trong câu hỏi, be đứng trước there: are there, is there. How many + danh từ số nhiều đi với are there; How much + danh từ không đếm được đi với is there. Cuối câu thường có cụm chỉ nơi chốn như in your office, on the table.",
+            "Đặt «people» trước «are» trong cụm «people are there»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM93YM6QXJ5PFW41A3ES-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM9BVNHZBM576T14FR4F",
+          "blankStart": 9,
+          "blankEnd": 24,
+          "options": [
+            "there rooms are",
+            "rooms there are",
+            "are rooms there",
+            "rooms are there"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«there» ở cuối cụm «rooms are there», sau «are».",
+            "«there» đứng sau «are» theo trật tự «rooms are there».",
+            "Đặt «rooms» trước «are» trong cụm «rooms are there».",
+            "Trong câu này dùng «rooms are there». Để hỏi ở một nơi có bao nhiêu người hay vật, dùng there với be. Trong câu hỏi, be đứng trước there: are there, is there. How many + danh từ số nhiều đi với are there; How much + danh từ không đếm được đi với is there. Cuối câu thường có cụm chỉ nơi chốn như in your office, on the table."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM93YM6QXJ5PFW41A3ES-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM9BVNHZBM576T14FR4G",
+          "tokens": [
+            "How",
+            "many",
+            "are",
+            "chairs",
+            "there",
+            "in",
+            "the",
+            "meeting",
+            "room?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "there chairs are",
+            "chairs are there",
+            "chairs there are"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «chairs» trước «are» trong cụm «chairs are there». Để hỏi ở một nơi có bao nhiêu người hay vật, dùng there với be. Trong câu hỏi, be đứng trước there: are there, is there. How many + danh từ số nhiều đi với are there; How much + danh từ không đếm được đi với is there. Cuối câu thường có cụm chỉ nơi chốn như in your office, on the table."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How many + N số nhiều + are there …? · How much + N + is there …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM9AXGTGN10NW406BW9W",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi ở một nơi có bao nhiêu người hay vật, dùng there với be. Trong câu hỏi, be đứng trước there: are there, is there. How many + danh từ số nhiều đi với are there; How much + danh từ không đếm được đi với is there. Cuối câu thường có cụm chỉ nơi chốn như in your office, on the table.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How many + N số nhiều + are there …? · How much + N + is there …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM9AXGTGN10NW406BW9W": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM9BVNHZBM576T14FR4F": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM9BVNHZBM576T14FR4G": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM9QQTW20YGJXE9TY459",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM9QQTW20YGJXE9TY459-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM9RJ462A4MDWAR030BJ",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "much is this",
+            "is much this",
+            "this much is",
+            "much this is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «much is this». How much còn dùng để hỏi giá. Đặt be ngay sau How much rồi đến thứ muốn hỏi giá: How much is this shirt? Be chọn theo thứ được hỏi: một món (it, this, the ticket) hoặc danh từ không đếm được dùng is; nhiều món (they, these, the shoes) dùng are. Khi cả hai người đều biết đang nói về món nào, chỉ cần dùng it hoặc they.",
+            "Đặt «much» trước «is» trong cụm «much is this».",
+            "«this» ở cuối cụm «much is this», sau «is».",
+            "«this» đứng sau «is» theo trật tự «much is this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM9QQTW20YGJXE9TY459-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM9S7W7NM2TYG4YVXT43",
+          "blankStart": 4,
+          "blankEnd": 13,
+          "options": [
+            "is much a",
+            "a much is",
+            "much a is",
+            "much is a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «much» trước «is» trong cụm «much is a».",
+            "«a» ở cuối cụm «much is a», sau «is».",
+            "«a» đứng sau «is» theo trật tự «much is a».",
+            "Trong câu này dùng «much is a». How much còn dùng để hỏi giá. Đặt be ngay sau How much rồi đến thứ muốn hỏi giá: How much is this shirt? Be chọn theo thứ được hỏi: một món (it, this, the ticket) hoặc danh từ không đếm được dùng is; nhiều món (they, these, the shoes) dùng are. Khi cả hai người đều biết đang nói về món nào, chỉ cần dùng it hoặc they."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM9QQTW20YGJXE9TY459-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSM9S7W7NM2TYG4YVXT44",
+          "tokens": [
+            "How",
+            "are",
+            "much",
+            "these",
+            "shoes?",
+            "-",
+            "They're",
+            "thirty-five",
+            "pounds."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "much these are",
+            "these much are",
+            "much are these"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «much» trước «are» trong cụm «much are these». How much còn dùng để hỏi giá. Đặt be ngay sau How much rồi đến thứ muốn hỏi giá: How much is this shirt? Be chọn theo thứ được hỏi: một món (it, this, the ticket) hoặc danh từ không đếm được dùng is; nhiều món (they, these, the shoes) dùng are. Khi cả hai người đều biết đang nói về món nào, chỉ cần dùng it hoặc they."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How much + is / are + S?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM9RJ462A4MDWAR030BJ",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "How much còn dùng để hỏi giá. Đặt be ngay sau How much rồi đến thứ muốn hỏi giá: How much is this shirt? Be chọn theo thứ được hỏi: một món (it, this, the ticket) hoặc danh từ không đếm được dùng is; nhiều món (they, these, the shoes) dùng are. Khi cả hai người đều biết đang nói về món nào, chỉ cần dùng it hoặc they.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How much + is / are + S?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM9RJ462A4MDWAR030BJ": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM9S7W7NM2TYG4YVXT43": [
+            {
+              "start": 4,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM9S7W7NM2TYG4YVXT44": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSM8725FM1E9ZX0KNYTHH",
+        "sourceKey": "mixed-01M94NSM8725FM1E9ZX0KNYTHH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM8725FM1E9ZX0KNYTHH",
+        "sourceKey": "mixed-01M94NSM8725FM1E9ZX0KNYTHH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM8V1YZFGW1PC9W0VJF6",
+        "sourceKey": "mixed-01M94NSM8V1YZFGW1PC9W0VJF6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM8V1YZFGW1PC9W0VJF6",
+        "sourceKey": "mixed-01M94NSM8V1YZFGW1PC9W0VJF6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM93YM6QXJ5PFW41A3ES",
+        "sourceKey": "mixed-01M94NSM93YM6QXJ5PFW41A3ES-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM93YM6QXJ5PFW41A3ES",
+        "sourceKey": "mixed-01M94NSM93YM6QXJ5PFW41A3ES-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM9QQTW20YGJXE9TY459",
+        "sourceKey": "mixed-01M94NSM9QQTW20YGJXE9TY459-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM9QQTW20YGJXE9TY459",
+        "sourceKey": "mixed-01M94NSM9QQTW20YGJXE9TY459-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

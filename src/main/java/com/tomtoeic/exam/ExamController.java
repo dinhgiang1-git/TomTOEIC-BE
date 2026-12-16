@@ -11,6 +11,7 @@ public class ExamController {
     public ExamController(ExamService service) {this.service=service;}
     @ModelAttribute public void cache(HttpServletResponse response) {response.setHeader("Cache-Control","no-store");}
     @GetMapping public ObjectNode catalog(@AuthenticationPrincipal Jwt jwt) {return service.catalog(jwt.getSubject());}
+    @GetMapping("/{slug}/setup") public ObjectNode setup(@AuthenticationPrincipal Jwt jwt,@PathVariable String slug) {return service.setup(jwt.getSubject(),slug);}
     @GetMapping("/history") public ObjectNode history(@AuthenticationPrincipal Jwt jwt) {return service.history(jwt.getSubject());}
     @GetMapping("/current") public ObjectNode current(@AuthenticationPrincipal Jwt jwt,@RequestParam String slug) {return service.current(jwt.getSubject(),slug);}
     @PostMapping("/{slug}/attempts") public ObjectNode start(@AuthenticationPrincipal Jwt jwt,@PathVariable String slug,@RequestBody JsonNode input) {return service.start(jwt.getSubject(),slug,input);}

@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-cleft-it",
+  "lessonId": "01M9N7YH8C1RR44M97VZ78JZVJ",
+  "sourceSha256": "a60c2b4674c77c59422159d54d1455782c596bf6959c04d980d201aa8c412fe7",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YH8C1RR44M97VZ78JZVK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH8C1RR44M97VZ78JZVK-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH8E5RNJ300696CQ1Q9H",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "was me who",
+            "was who me",
+            "who was me",
+            "me was who"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was me who». Dùng khi muốn nhấn mạnh ai (hoặc cái gì) làm việc đó, thường để trả lời đúng câu hỏi Ai? hoặc sửa lại chỗ người khác hiểu sai. Lấy chủ ngữ của câu gốc đặt sau It is hoặc It was, nối bằng who (cho người) hoặc that (cho người hoặc vật), rồi giữ nguyên phần còn lại: Tom called → It was Tom who called. Tiếng Việt thường dịch là Chính … là người …",
+            "«who» đứng sau «me» theo trật tự «was me who».",
+            "«who» ở cuối cụm «was me who», sau «me».",
+            "Đặt «was» trước «me» trong cụm «was me who»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH8C1RR44M97VZ78JZVK-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH8H9NJEMKBSXT50K8JR",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "who was him",
+            "him was who",
+            "was him who",
+            "was who him"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«who» ở cuối cụm «was him who», sau «him».",
+            "Đặt «was» trước «him» trong cụm «was him who».",
+            "Trong câu này dùng «was him who». Dùng khi muốn nhấn mạnh ai (hoặc cái gì) làm việc đó, thường để trả lời đúng câu hỏi Ai? hoặc sửa lại chỗ người khác hiểu sai. Lấy chủ ngữ của câu gốc đặt sau It is hoặc It was, nối bằng who (cho người) hoặc that (cho người hoặc vật), rồi giữ nguyên phần còn lại: Tom called → It was Tom who called. Tiếng Việt thường dịch là Chính … là người …",
+            "«who» đứng sau «him» theo trật tự «was him who»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH8C1RR44M97VZ78JZVK-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH8MRP9TBTYQBQKNMT08",
+          "tokens": [
+            "It",
+            "us",
+            "was",
+            "who",
+            "recommended",
+            "this",
+            "restaurant",
+            "to",
+            "them."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "who was us",
+            "was us who",
+            "was who us"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «us» trong cụm «was us who». Dùng khi muốn nhấn mạnh ai (hoặc cái gì) làm việc đó, thường để trả lời đúng câu hỏi Ai? hoặc sửa lại chỗ người khác hiểu sai. Lấy chủ ngữ của câu gốc đặt sau It is hoặc It was, nối bằng who (cho người) hoặc that (cho người hoặc vật), rồi giữ nguyên phần còn lại: Tom called → It was Tom who called. Tiếng Việt thường dịch là Chính … là người …"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It is / It was + N (người) + who / that + V · It is / It was + N (vật) + that + V · It was + me / him / her / us / them + who + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH8DPS5QEDX9MNTMHKP5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi muốn nhấn mạnh ai (hoặc cái gì) làm việc đó, thường để trả lời đúng câu hỏi Ai? hoặc sửa lại chỗ người khác hiểu sai. Lấy chủ ngữ của câu gốc đặt sau It is hoặc It was, nối bằng who (cho người) hoặc that (cho người hoặc vật), rồi giữ nguyên phần còn lại: Tom called → It was Tom who called. Tiếng Việt thường dịch là Chính … là người …",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It is / It was + N (người) + who / that + V · It is / It was + N (vật) + that + V · It was + me / him / her / us / them + who + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH8E5RNJ300696CQ1Q9H": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH8VQY0AKG47PZHN89GX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH8VQY0AKG47PZHN89GX-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH95EQADYKTZZRSF7TFS",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "was who Sarah",
+            "was Sarah who",
+            "Sarah was who",
+            "who was Sarah"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«who» đứng sau «Sarah» theo trật tự «was Sarah who».",
+            "Trong câu này dùng «was Sarah who». Dùng khi muốn nhấn mạnh cái gì hoặc ai chịu tác động của hành động, tức là tân ngữ của câu gốc. Đưa tân ngữ lên sau It is hoặc It was, nối bằng that, rồi viết phần còn lại với chủ ngữ và động từ như thường: Anna ordered the fish → It was the fish that Anna ordered. Nếu tân ngữ là người, có thể nối bằng who hoặc that.",
+            "Đặt «was» trước «Sarah» trong cụm «was Sarah who».",
+            "«who» ở cuối cụm «was Sarah who», sau «Sarah»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH8VQY0AKG47PZHN89GX-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH99MRQ0DQ09X5ZQSXSA",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "who was Linh",
+            "was Linh who",
+            "Linh was who",
+            "was who Linh"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«who» ở cuối cụm «was Linh who», sau «Linh».",
+            "Trong câu này dùng «was Linh who». Dùng khi muốn nhấn mạnh cái gì hoặc ai chịu tác động của hành động, tức là tân ngữ của câu gốc. Đưa tân ngữ lên sau It is hoặc It was, nối bằng that, rồi viết phần còn lại với chủ ngữ và động từ như thường: Anna ordered the fish → It was the fish that Anna ordered. Nếu tân ngữ là người, có thể nối bằng who hoặc that.",
+            "Đặt «was» trước «Linh» trong cụm «was Linh who».",
+            "«who» đứng sau «Linh» theo trật tự «was Linh who»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH8VQY0AKG47PZHN89GX-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH8VQY0AKG47PZHN89GY",
+          "tokens": [
+            "It's",
+            "the",
+            "blue",
+            "that",
+            "folder",
+            "I",
+            "need",
+            "for",
+            "the",
+            "meeting."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "I folder that",
+            "folder I that",
+            "folder that I"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «folder» trước «that» trong cụm «folder that I». Dùng khi muốn nhấn mạnh cái gì hoặc ai chịu tác động của hành động, tức là tân ngữ của câu gốc. Đưa tân ngữ lên sau It is hoặc It was, nối bằng that, rồi viết phần còn lại với chủ ngữ và động từ như thường: Anna ordered the fish → It was the fish that Anna ordered. Nếu tân ngữ là người, có thể nối bằng who hoặc that."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It is / It was + O + that + S + V (bỏ trống chỗ O) · It is / It was + O (người) + who / that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH8VQY0AKG47PZHN89GY",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi muốn nhấn mạnh cái gì hoặc ai chịu tác động của hành động, tức là tân ngữ của câu gốc. Đưa tân ngữ lên sau It is hoặc It was, nối bằng that, rồi viết phần còn lại với chủ ngữ và động từ như thường: Anna ordered the fish → It was the fish that Anna ordered. Nếu tân ngữ là người, có thể nối bằng who hoặc that.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It is / It was + O + that + S + V (bỏ trống chỗ O) · It is / It was + O (người) + who / that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH8VQY0AKG47PZHN89GY": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH9APW2ZS0QM2B2EXTMY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH9APW2ZS0QM2B2EXTMY-0",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YH9KDP70GZ17TJ368PYN",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "online was that",
+            "was that online",
+            "that was online",
+            "was online that"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «was» trước «online» trong cụm «was online that».",
+            "«that» đứng sau «online» theo trật tự «was online that».",
+            "«that» ở cuối cụm «was online that», sau «online».",
+            "Trong câu này dùng «was online that». Dùng khi điều quan trọng là việc xảy ra khi nào, ở đâu, vì sao hay bằng cách nào. Phần này gọi là trạng ngữ, như in March, at the airport, because of the traffic. Đưa cả trạng ngữ (kèm giới từ) lên sau It is hoặc It was, rồi nối bằng that: It was because of the traffic that I missed the meeting."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH9APW2ZS0QM2B2EXTMY-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YH9BDHMMVSJK21J2AY87",
+          "blankStart": 29,
+          "blankEnd": 40,
+          "options": [
+            "Nang that I",
+            "Nang I that",
+            "that Nang I",
+            "I Nang that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Nang that I». Dùng khi điều quan trọng là việc xảy ra khi nào, ở đâu, vì sao hay bằng cách nào. Phần này gọi là trạng ngữ, như in March, at the airport, because of the traffic. Đưa cả trạng ngữ (kèm giới từ) lên sau It is hoặc It was, rồi nối bằng that: It was because of the traffic that I missed the meeting.",
+            "«I» đứng sau «that» theo trật tự «Nang that I».",
+            "Đặt «Nang» trước «that» trong cụm «Nang that I».",
+            "«I» ở cuối cụm «Nang that I», sau «that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH9APW2ZS0QM2B2EXTMY-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YH9C4S35Z22XPG46QF54",
+          "tokens": [
+            "It",
+            "was",
+            "on",
+            "that",
+            "Friday",
+            "the",
+            "parcel",
+            "arrived."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the Friday that",
+            "Friday the that",
+            "Friday that the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Friday» trước «that» trong cụm «Friday that the». Dùng khi điều quan trọng là việc xảy ra khi nào, ở đâu, vì sao hay bằng cách nào. Phần này gọi là trạng ngữ, như in March, at the airport, because of the traffic. Đưa cả trạng ngữ (kèm giới từ) lên sau It is hoặc It was, rồi nối bằng that: It was because of the traffic that I missed the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It is / It was + (giới từ) + thời gian / nơi chốn / lý do / cách thức + that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH9BDHMMVSJK21J2AY87",
+        "anchorSpans": [
+          {
+            "start": 29,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi điều quan trọng là việc xảy ra khi nào, ở đâu, vì sao hay bằng cách nào. Phần này gọi là trạng ngữ, như in March, at the airport, because of the traffic. Đưa cả trạng ngữ (kèm giới từ) lên sau It is hoặc It was, rồi nối bằng that: It was because of the traffic that I missed the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It is / It was + (giới từ) + thời gian / nơi chốn / lý do / cách thức + that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH9BDHMMVSJK21J2AY87": [
+            {
+              "start": 29,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH9C4S35Z22XPG46QF54": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH9S1HNX4YNT9Q43FKTZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH9S1HNX4YNT9Q43FKTZ-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH9VX44R973Y6J3M33CC",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "was in not",
+            "was not in",
+            "in was not",
+            "not was in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» đứng sau «not» theo trật tự «was not in».",
+            "Trong câu này dùng «was not in». Dùng khi người khác hiểu sai và bạn muốn sửa lại ngay trong một câu. Điều sai đặt sau not, điều đúng đặt sau but, rồi nối với phần còn lại bằng who hoặc that như câu chẻ thường: It wasn't the manager but his assistant who replied. Tiếng Việt dịch là Không phải … mà là …",
+            "«in» ở cuối cụm «was not in», sau «not».",
+            "Đặt «was» trước «not» trong cụm «was not in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH9S1HNX4YNT9Q43FKTZ-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH9XJR2G6V70X2CEWBRC",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "on was not",
+            "was not on",
+            "was on not",
+            "not was on"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«on» ở cuối cụm «was not on», sau «not».",
+            "Trong câu này dùng «was not on». Dùng khi người khác hiểu sai và bạn muốn sửa lại ngay trong một câu. Điều sai đặt sau not, điều đúng đặt sau but, rồi nối với phần còn lại bằng who hoặc that như câu chẻ thường: It wasn't the manager but his assistant who replied. Tiếng Việt dịch là Không phải … mà là …",
+            "«on» đứng sau «not» theo trật tự «was not on».",
+            "Đặt «was» trước «not» trong cụm «was not on»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH9S1HNX4YNT9Q43FKTZ-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YHA082A5FB560M8JEB4N",
+          "tokens": [
+            "It",
+            "not",
+            "is",
+            "the",
+            "director",
+            "but",
+            "the",
+            "HR",
+            "department",
+            "that",
+            "decides",
+            "holiday",
+            "dates."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is not the",
+            "is the not",
+            "the is not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «not» trong cụm «is not the». Dùng khi người khác hiểu sai và bạn muốn sửa lại ngay trong một câu. Điều sai đặt sau not, điều đúng đặt sau but, rồi nối với phần còn lại bằng who hoặc that như câu chẻ thường: It wasn't the manager but his assistant who replied. Tiếng Việt dịch là Không phải … mà là …"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It is not / It was not + X (sai) + but + Y (đúng) + who / that + V · It isn't / It wasn't + X + but + Y + that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH9TRKB60WRVQDDMZS9J",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi người khác hiểu sai và bạn muốn sửa lại ngay trong một câu. Điều sai đặt sau not, điều đúng đặt sau but, rồi nối với phần còn lại bằng who hoặc that như câu chẻ thường: It wasn't the manager but his assistant who replied. Tiếng Việt dịch là Không phải … mà là …",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It is not / It was not + X (sai) + but + Y (đúng) + who / that + V · It isn't / It wasn't + X + but + Y + that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH9VX44R973Y6J3M33CC": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH9XJR2G6V70X2CEWBRC": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YHA85KPD3Y4DP1TG1FS1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHA85KPD3Y4DP1TG1FS1-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YHA9P3X1GEGEQXNWCA8Q",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "not was until",
+            "was until not",
+            "was not until",
+            "until was not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «was» trước «not» trong cụm «was not until».",
+            "«until» đứng sau «not» theo trật tự «was not until».",
+            "Trong câu này dùng «was not until». Dùng khi một việc chỉ xảy ra sau một mốc nào đó, thường muộn hơn người ta nghĩ, nghĩa là mãi đến … mới … Mốc có thể là thời điểm (last Friday, 9 p.m.) hoặc một mệnh đề (I checked my email). Câu này đến từ câu phủ định có until: We didn't finish until 9 p.m. → It wasn't until 9 p.m. that we finished.",
+            "«until» ở cuối cụm «was not until», sau «not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHA85KPD3Y4DP1TG1FS1-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YHADMZF9F01EWFJ661PS",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "was until not",
+            "was not until",
+            "not was until",
+            "until was not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«until» đứng sau «not» theo trật tự «was not until».",
+            "Trong câu này dùng «was not until». Dùng khi một việc chỉ xảy ra sau một mốc nào đó, thường muộn hơn người ta nghĩ, nghĩa là mãi đến … mới … Mốc có thể là thời điểm (last Friday, 9 p.m.) hoặc một mệnh đề (I checked my email). Câu này đến từ câu phủ định có until: We didn't finish until 9 p.m. → It wasn't until 9 p.m. that we finished.",
+            "Đặt «was» trước «not» trong cụm «was not until».",
+            "«until» ở cuối cụm «was not until», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHA85KPD3Y4DP1TG1FS1-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YHAG7P94TFT5M36VAFRF",
+          "tokens": [
+            "It",
+            "not",
+            "was",
+            "until",
+            "the",
+            "doctor",
+            "explained",
+            "the",
+            "results",
+            "that",
+            "my",
+            "father",
+            "stopped",
+            "worrying."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was not until",
+            "was until not",
+            "until was not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «not» trong cụm «was not until». Dùng khi một việc chỉ xảy ra sau một mốc nào đó, thường muộn hơn người ta nghĩ, nghĩa là mãi đến … mới … Mốc có thể là thời điểm (last Friday, 9 p.m.) hoặc một mệnh đề (I checked my email). Câu này đến từ câu phủ định có until: We didn't finish until 9 p.m. → It wasn't until 9 p.m. that we finished."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It was not until / It wasn't until + thời điểm / mệnh đề + that + S + V (khẳng định) · It is not until / It's not until + ... + that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHA9P3X1GEGEQXNWCA8P",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng khi một việc chỉ xảy ra sau một mốc nào đó, thường muộn hơn người ta nghĩ, nghĩa là mãi đến … mới … Mốc có thể là thời điểm (last Friday, 9 p.m.) hoặc một mệnh đề (I checked my email). Câu này đến từ câu phủ định có until: We didn't finish until 9 p.m. → It wasn't until 9 p.m. that we finished.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It was not until / It wasn't until + thời điểm / mệnh đề + that + S + V (khẳng định) · It is not until / It's not until + ... + that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHA9P3X1GEGEQXNWCA8Q": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YH8C1RR44M97VZ78JZVK",
+        "sourceKey": "mixed-01M9N7YH8C1RR44M97VZ78JZVK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH8C1RR44M97VZ78JZVK",
+        "sourceKey": "mixed-01M9N7YH8C1RR44M97VZ78JZVK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH8VQY0AKG47PZHN89GX",
+        "sourceKey": "mixed-01M9N7YH8VQY0AKG47PZHN89GX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH8VQY0AKG47PZHN89GX",
+        "sourceKey": "mixed-01M9N7YH8VQY0AKG47PZHN89GX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH9APW2ZS0QM2B2EXTMY",
+        "sourceKey": "mixed-01M9N7YH9APW2ZS0QM2B2EXTMY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH9APW2ZS0QM2B2EXTMY",
+        "sourceKey": "mixed-01M9N7YH9APW2ZS0QM2B2EXTMY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH9S1HNX4YNT9Q43FKTZ",
+        "sourceKey": "mixed-01M9N7YH9S1HNX4YNT9Q43FKTZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH9S1HNX4YNT9Q43FKTZ",
+        "sourceKey": "mixed-01M9N7YH9S1HNX4YNT9Q43FKTZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YHA85KPD3Y4DP1TG1FS1",
+        "sourceKey": "mixed-01M9N7YHA85KPD3Y4DP1TG1FS1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHA85KPD3Y4DP1TG1FS1",
+        "sourceKey": "mixed-01M9N7YHA85KPD3Y4DP1TG1FS1-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

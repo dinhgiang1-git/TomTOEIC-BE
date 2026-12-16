@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-comparison-advanced",
+  "lessonId": "01M9QYAM69QRS43JXSSB29C54F",
+  "sourceSha256": "1facf24e1adc83429aabd34b23d92a9da8a7138b379122273cf048a23beb54b3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAM69QRS43JXSSB29C54G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM69QRS43JXSSB29C54G-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM6AFFP6C6G5C4JHQW42",
+          "blankStart": 32,
+          "blankEnd": 53,
+          "options": [
+            "shortest the possible",
+            "possible the shortest",
+            "the possible shortest",
+            "the shortest possible"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «the» trước «shortest» trong cụm «the shortest possible».",
+            "«possible» ở cuối cụm «the shortest possible», sau «shortest».",
+            "«possible» đứng sau «shortest» theo trật tự «the shortest possible».",
+            "Trong câu này dùng «the shortest possible». Muốn nói một thứ ở mức cao nhất, bạn thêm possible hoặc ever vào sau so sánh nhất. Possible là mức cao nhất mà hoàn cảnh cho phép: We booked the cheapest possible flight (chuyến rẻ nhất mà mình tìm được). Ever là mức cao nhất từ trước đến nay: It was the hottest summer ever (mùa hè nóng nhất từng có)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM69QRS43JXSSB29C54G-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM6DJCV79C9NR7K0FPHE",
+          "blankStart": 16,
+          "blankEnd": 37,
+          "options": [
+            "earliest the possible",
+            "possible the earliest",
+            "the earliest possible",
+            "the possible earliest"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «earliest» trong cụm «the earliest possible».",
+            "«possible» ở cuối cụm «the earliest possible», sau «earliest».",
+            "Trong câu này dùng «the earliest possible». Muốn nói một thứ ở mức cao nhất, bạn thêm possible hoặc ever vào sau so sánh nhất. Possible là mức cao nhất mà hoàn cảnh cho phép: We booked the cheapest possible flight (chuyến rẻ nhất mà mình tìm được). Ever là mức cao nhất từ trước đến nay: It was the hottest summer ever (mùa hè nóng nhất từng có).",
+            "«possible» đứng sau «earliest» theo trật tự «the earliest possible»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM69QRS43JXSSB29C54G-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAM6EWTETBZTH36CMNHKW",
+          "tokens": [
+            "The",
+            "airline",
+            "offered",
+            "us",
+            "earliest",
+            "the",
+            "possible",
+            "flight",
+            "to",
+            "Singapore."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "possible the earliest",
+            "the possible earliest",
+            "the earliest possible"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «earliest» trong cụm «the earliest possible». Muốn nói một thứ ở mức cao nhất, bạn thêm possible hoặc ever vào sau so sánh nhất. Possible là mức cao nhất mà hoàn cảnh cho phép: We booked the cheapest possible flight (chuyến rẻ nhất mà mình tìm được). Ever là mức cao nhất từ trước đến nay: It was the hottest summer ever (mùa hè nóng nhất từng có)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + so sánh nhất + possible + N · the + so sánh nhất + N + possible/ever · the/my + so sánh nhất + ever + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM6AFFP6C6G5C4JHQW42",
+        "anchorSpans": [
+          {
+            "start": 32,
+            "end": 53,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói một thứ ở mức cao nhất, bạn thêm possible hoặc ever vào sau so sánh nhất. Possible là mức cao nhất mà hoàn cảnh cho phép: We booked the cheapest possible flight (chuyến rẻ nhất mà mình tìm được). Ever là mức cao nhất từ trước đến nay: It was the hottest summer ever (mùa hè nóng nhất từng có).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + so sánh nhất + possible + N · the + so sánh nhất + N + possible/ever · the/my + so sánh nhất + ever + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM6AFFP6C6G5C4JHQW42": [
+            {
+              "start": 32,
+              "end": 53,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM6DJCV79C9NR7K0FPHE": [
+            {
+              "start": 16,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM6R97FWXR68BF5275QQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM6R97FWXR68BF5275QQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM6SP2RCCPS47V0GE97Y",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "do the best",
+            "best do the",
+            "the do best",
+            "do best the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «do the best». Dùng the best + chủ ngữ + can/could để nói ai đó làm hết khả năng của mình. Đây là cách nói gọn của the best that I could do. Nếu động từ đã có ở trước thì bỏ nó sau can/could: I did the best I could. Nếu câu chưa có động từ ấy, không có danh từ thì thêm do (That's the best I can do), có danh từ thì thêm động từ hợp nghĩa (the best flat we could find).",
+            "«best» ở cuối cụm «do the best», sau «the».",
+            "Đặt «do» trước «the» trong cụm «do the best».",
+            "«best» đứng sau «the» theo trật tự «do the best»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM6R97FWXR68BF5275QQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM6TJEJ0R5K06D5BWQAE",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "best did the",
+            "the did best",
+            "did best the",
+            "did the best"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«best» ở cuối cụm «did the best», sau «the».",
+            "Đặt «did» trước «the» trong cụm «did the best».",
+            "«best» đứng sau «the» theo trật tự «did the best».",
+            "Trong câu này dùng «did the best». Dùng the best + chủ ngữ + can/could để nói ai đó làm hết khả năng của mình. Đây là cách nói gọn của the best that I could do. Nếu động từ đã có ở trước thì bỏ nó sau can/could: I did the best I could. Nếu câu chưa có động từ ấy, không có danh từ thì thêm do (That's the best I can do), có danh từ thì thêm động từ hợp nghĩa (the best flat we could find)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM6R97FWXR68BF5275QQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAM6TJEJ0R5K06D5BWQAF",
+          "tokens": [
+            "I'm",
+            "afraid",
+            "ten",
+            "per",
+            "cent",
+            "off",
+            "the",
+            "is",
+            "best",
+            "I",
+            "can",
+            "do."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "is the best",
+            "is best the",
+            "best is the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «the» trong cụm «is the best». Dùng the best + chủ ngữ + can/could để nói ai đó làm hết khả năng của mình. Đây là cách nói gọn của the best that I could do. Nếu động từ đã có ở trước thì bỏ nó sau can/could: I did the best I could. Nếu câu chưa có động từ ấy, không có danh từ thì thêm do (That's the best I can do), có danh từ thì thêm động từ hợp nghĩa (the best flat we could find)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the best + (N) + S + can/could + (V) · V + the best + S + can/could",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM6SP2RCCPS47V0GE97Y",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng the best + chủ ngữ + can/could để nói ai đó làm hết khả năng của mình. Đây là cách nói gọn của the best that I could do. Nếu động từ đã có ở trước thì bỏ nó sau can/could: I did the best I could. Nếu câu chưa có động từ ấy, không có danh từ thì thêm do (That's the best I can do), có danh từ thì thêm động từ hợp nghĩa (the best flat we could find).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the best + (N) + S + can/could + (V) · V + the best + S + can/could."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM6SP2RCCPS47V0GE97Y": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM6TJEJ0R5K06D5BWQAE": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM6TJEJ0R5K06D5BWQAF": [
+            {
+              "start": 28,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM778N2FDVQ91F76G7GY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM778N2FDVQ91F76G7GY-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAM778N2FDVQ91F76G7GZ",
+          "blankStart": 20,
+          "blankEnd": 34,
+          "options": [
+            "than no faster",
+            "no than faster",
+            "no faster than",
+            "faster no than"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«than» ở cuối cụm «no faster than», sau «faster».",
+            "«than» đứng sau «faster» theo trật tự «no faster than».",
+            "Trong câu này dùng «no faster than». Đặt no hoặc any ngay trước so sánh hơn để nói một thứ không hơn chút nào so với thứ kia. Câu khẳng định dùng no: The new printer is no faster than the old one. Câu phủ định và câu hỏi dùng any: I don't feel any better. Câu thường hàm ý hai thứ như nhau và cả hai đều không tốt lắm.",
+            "Đặt «no» trước «faster» trong cụm «no faster than»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM778N2FDVQ91F76G7GY-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAM7DQDW01KKCGGW36MCB",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "no better than",
+            "better no than",
+            "than no better",
+            "no than better"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «no better than». Đặt no hoặc any ngay trước so sánh hơn để nói một thứ không hơn chút nào so với thứ kia. Câu khẳng định dùng no: The new printer is no faster than the old one. Câu phủ định và câu hỏi dùng any: I don't feel any better. Câu thường hàm ý hai thứ như nhau và cả hai đều không tốt lắm.",
+            "Đặt «no» trước «better» trong cụm «no better than».",
+            "«than» ở cuối cụm «no better than», sau «better».",
+            "«than» đứng sau «better» theo trật tự «no better than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM778N2FDVQ91F76G7GY-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAM7FPVR7J214KE4YH7YG",
+          "tokens": [
+            "The",
+            "second",
+            "hotel",
+            "wasn't",
+            "quieter",
+            "any",
+            "than",
+            "the",
+            "first."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "any than quieter",
+            "any quieter than",
+            "than any quieter"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «any» trước «quieter» trong cụm «any quieter than». Đặt no hoặc any ngay trước so sánh hơn để nói một thứ không hơn chút nào so với thứ kia. Câu khẳng định dùng no: The new printer is no faster than the old one. Câu phủ định và câu hỏi dùng any: I don't feel any better. Câu thường hàm ý hai thứ như nhau và cả hai đều không tốt lắm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be/V + no + so sánh hơn (+ than) ↔ S + isn't/don't + V + any + so sánh hơn · be/do + S + (V) + any + so sánh hơn?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM778N2FDVQ91F76G7GZ",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đặt no hoặc any ngay trước so sánh hơn để nói một thứ không hơn chút nào so với thứ kia. Câu khẳng định dùng no: The new printer is no faster than the old one. Câu phủ định và câu hỏi dùng any: I don't feel any better. Câu thường hàm ý hai thứ như nhau và cả hai đều không tốt lắm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be/V + no + so sánh hơn (+ than) ↔ S + isn't/don't + V + any + so sánh hơn · be/do + S + (V) + any + so sánh hơn?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM778N2FDVQ91F76G7GZ": [
+            {
+              "start": 20,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM7SAHGV2CM2X37AW8DD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM7SAHGV2CM2X37AW8DD-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAM7XGHRGBP1EDWK9GTCS",
+          "blankStart": 36,
+          "blankEnd": 49,
+          "options": [
+            "much Not that",
+            "that Not much",
+            "Not much that",
+            "Not that much"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«much» ở cuối cụm «Not that much», sau «that».",
+            "Đặt «Not» trước «that» trong cụm «Not that much».",
+            "«much» đứng sau «that» theo trật tự «Not that much».",
+            "Trong câu này dùng «Not that much». Khi hai thứ có khác nhau nhưng chênh lệch nhỏ hơn người nghe nghĩ, bạn đặt that much ngay trước so sánh hơn, còn not đi với động từ. Câu nghĩa là có hơn, nhưng không nhiều đến thế: The larger room isn't that much more expensive. Bỏ that vẫn đúng: not much cheaper."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM7SAHGV2CM2X37AW8DD-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAM81M7T2Q474C0T0X6CM",
+          "blankStart": 24,
+          "blankEnd": 37,
+          "options": [
+            "not that much",
+            "that not much",
+            "not much that",
+            "much not that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «not that much». Khi hai thứ có khác nhau nhưng chênh lệch nhỏ hơn người nghe nghĩ, bạn đặt that much ngay trước so sánh hơn, còn not đi với động từ. Câu nghĩa là có hơn, nhưng không nhiều đến thế: The larger room isn't that much more expensive. Bỏ that vẫn đúng: not much cheaper.",
+            "Đặt «not» trước «that» trong cụm «not that much».",
+            "«much» đứng sau «that» theo trật tự «not that much».",
+            "«much» ở cuối cụm «not that much», sau «that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM7SAHGV2CM2X37AW8DD-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAM7TWZEG6D80MCV3YY9Y",
+          "tokens": [
+            "Once",
+            "you",
+            "include",
+            "check-in,",
+            "flying",
+            "that",
+            "isn't",
+            "much",
+            "faster",
+            "than",
+            "the",
+            "train."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "much isn't that",
+            "isn't that much",
+            "isn't much that"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «isn't» trước «that» trong cụm «isn't that much». Khi hai thứ có khác nhau nhưng chênh lệch nhỏ hơn người nghe nghĩ, bạn đặt that much ngay trước so sánh hơn, còn not đi với động từ. Câu nghĩa là có hơn, nhưng không nhiều đến thế: The larger room isn't that much more expensive. Bỏ that vẫn đúng: not much cheaper."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + isn't/don't + V + that much + so sánh hơn (+ than) · not (that) much + so sánh hơn",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM7TWZEG6D80MCV3YY9Y",
+        "anchorSpans": [
+          {
+            "start": 34,
+            "end": 49,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi hai thứ có khác nhau nhưng chênh lệch nhỏ hơn người nghe nghĩ, bạn đặt that much ngay trước so sánh hơn, còn not đi với động từ. Câu nghĩa là có hơn, nhưng không nhiều đến thế: The larger room isn't that much more expensive. Bỏ that vẫn đúng: not much cheaper.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + isn't/don't + V + that much + so sánh hơn (+ than) · not (that) much + so sánh hơn."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM7XGHRGBP1EDWK9GTCS": [
+            {
+              "start": 36,
+              "end": 49,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM7TWZEG6D80MCV3YY9Y": [
+            {
+              "start": 34,
+              "end": 49,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM8B55YBWMAZX68QMQMR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM8B55YBWMAZX68QMQMR-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAM8C4013XS15Z2WDGKFN",
+          "blankStart": 12,
+          "blankEnd": 30,
+          "options": [
+            "less couldn't care",
+            "care couldn't less",
+            "couldn't care less",
+            "couldn't less care"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«less» ở cuối cụm «couldn't care less», sau «care».",
+            "Đặt «couldn't» trước «care» trong cụm «couldn't care less».",
+            "Trong câu này dùng «couldn't care less». Câu có couldn't + so sánh hơn nghĩa đen là không thể hơn được nữa, tức là đã ở mức hết cỡ. I couldn't agree more nghĩa là tôi hoàn toàn đồng ý, còn Things couldn't be better nghĩa là mọi việc tốt hết mức. Đây là lời nhấn mạnh, không phải lời phản đối.",
+            "«less» đứng sau «care» theo trật tự «couldn't care less»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM8B55YBWMAZX68QMQMR-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAM8FKZMC0Q9CC2Y1BMQM",
+          "blankStart": 29,
+          "blankEnd": 45,
+          "options": [
+            "be couldn't more",
+            "more couldn't be",
+            "couldn't more be",
+            "couldn't be more"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «couldn't» trước «be» trong cụm «couldn't be more».",
+            "«more» ở cuối cụm «couldn't be more», sau «be».",
+            "«more» đứng sau «be» theo trật tự «couldn't be more».",
+            "Trong câu này dùng «couldn't be more». Câu có couldn't + so sánh hơn nghĩa đen là không thể hơn được nữa, tức là đã ở mức hết cỡ. I couldn't agree more nghĩa là tôi hoàn toàn đồng ý, còn Things couldn't be better nghĩa là mọi việc tốt hết mức. Đây là lời nhấn mạnh, không phải lời phản đối."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM8B55YBWMAZX68QMQMR-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAM8HQQGWFXV1820JQQ4Z",
+          "tokens": [
+            "Peter",
+            "care",
+            "couldn't",
+            "less",
+            "what",
+            "people",
+            "think",
+            "of",
+            "his",
+            "clothes."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "couldn't care less",
+            "less couldn't care",
+            "couldn't less care"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «couldn't» trước «care» trong cụm «couldn't care less». Câu có couldn't + so sánh hơn nghĩa đen là không thể hơn được nữa, tức là đã ở mức hết cỡ. I couldn't agree more nghĩa là tôi hoàn toàn đồng ý, còn Things couldn't be better nghĩa là mọi việc tốt hết mức. Đây là lời nhấn mạnh, không phải lời phản đối."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + couldn't + agree more · S + couldn't + care less · S + couldn't + be + so sánh hơn",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM8B55YBWMAZX68QMQMS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu có couldn't + so sánh hơn nghĩa đen là không thể hơn được nữa, tức là đã ở mức hết cỡ. I couldn't agree more nghĩa là tôi hoàn toàn đồng ý, còn Things couldn't be better nghĩa là mọi việc tốt hết mức. Đây là lời nhấn mạnh, không phải lời phản đối.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + couldn't + agree more · S + couldn't + care less · S + couldn't + be + so sánh hơn."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM8C4013XS15Z2WDGKFN": [
+            {
+              "start": 12,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM8FKZMC0Q9CC2Y1BMQM": [
+            {
+              "start": 29,
+              "end": 45,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAM8WFMJMAVGAS1C37CYR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAM8WFMJMAVGAS1C37CYR-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAM9A5YA347GGN160NH6W",
+          "blankStart": 33,
+          "blankEnd": 54,
+          "options": [
+            "slightest without the",
+            "without slightest the",
+            "without the slightest",
+            "the without slightest"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«slightest» ở cuối cụm «without the slightest», sau «the».",
+            "«slightest» đứng sau «the» theo trật tự «without the slightest».",
+            "Trong câu này dùng «without the slightest». Slight nghĩa là nhỏ, nhẹ, và the slightest là so sánh nhất của nó. Trong câu phủ định, the slightest + danh từ nghĩa là không một chút nào, mạnh hơn hẳn no thường: I haven't got the slightest idea. Cụm này cũng dùng trong câu hỏi để hỏi có chút nào không.",
+            "Đặt «without» trước «the» trong cụm «without the slightest»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAM8WFMJMAVGAS1C37CYR-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM8WFMJMAVGAS1C37CYS",
+          "blankStart": 10,
+          "blankEnd": 27,
+          "options": [
+            "got slightest the",
+            "the got slightest",
+            "got the slightest",
+            "slightest got the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«slightest» đứng sau «the» theo trật tự «got the slightest».",
+            "Đặt «got» trước «the» trong cụm «got the slightest».",
+            "Trong câu này dùng «got the slightest». Slight nghĩa là nhỏ, nhẹ, và the slightest là so sánh nhất của nó. Trong câu phủ định, the slightest + danh từ nghĩa là không một chút nào, mạnh hơn hẳn no thường: I haven't got the slightest idea. Cụm này cũng dùng trong câu hỏi để hỏi có chút nào không.",
+            "«slightest» ở cuối cụm «got the slightest», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAM8WFMJMAVGAS1C37CYR-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAM8X1MN0KPKNK8CJTD4N",
+          "tokens": [
+            "The",
+            "manager",
+            "didn't",
+            "the",
+            "show",
+            "slightest",
+            "interest",
+            "in",
+            "our",
+            "proposal."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "show slightest the",
+            "slightest show the",
+            "show the slightest"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «show» trước «the» trong cụm «show the slightest». Slight nghĩa là nhỏ, nhẹ, và the slightest là so sánh nhất của nó. Trong câu phủ định, the slightest + danh từ nghĩa là không một chút nào, mạnh hơn hẳn no thường: I haven't got the slightest idea. Cụm này cũng dùng trong câu hỏi để hỏi có chút nào không."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not + V + the slightest + N · without + the slightest + N · V + S + the slightest + N?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAM8WFMJMAVGAS1C37CYS",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Slight nghĩa là nhỏ, nhẹ, và the slightest là so sánh nhất của nó. Trong câu phủ định, the slightest + danh từ nghĩa là không một chút nào, mạnh hơn hẳn no thường: I haven't got the slightest idea. Cụm này cũng dùng trong câu hỏi để hỏi có chút nào không.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not + V + the slightest + N · without + the slightest + N · V + S + the slightest + N?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAM8WFMJMAVGAS1C37CYS": [
+            {
+              "start": 10,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAM8X1MN0KPKNK8CJTD4N": [
+            {
+              "start": 19,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAM69QRS43JXSSB29C54G",
+        "sourceKey": "mixed-01M9QYAM69QRS43JXSSB29C54G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM69QRS43JXSSB29C54G",
+        "sourceKey": "mixed-01M9QYAM69QRS43JXSSB29C54G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM6R97FWXR68BF5275QQ",
+        "sourceKey": "mixed-01M9QYAM6R97FWXR68BF5275QQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM6R97FWXR68BF5275QQ",
+        "sourceKey": "mixed-01M9QYAM6R97FWXR68BF5275QQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM778N2FDVQ91F76G7GY",
+        "sourceKey": "mixed-01M9QYAM778N2FDVQ91F76G7GY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM778N2FDVQ91F76G7GY",
+        "sourceKey": "mixed-01M9QYAM778N2FDVQ91F76G7GY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM7SAHGV2CM2X37AW8DD",
+        "sourceKey": "mixed-01M9QYAM7SAHGV2CM2X37AW8DD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM7SAHGV2CM2X37AW8DD",
+        "sourceKey": "mixed-01M9QYAM7SAHGV2CM2X37AW8DD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM8B55YBWMAZX68QMQMR",
+        "sourceKey": "mixed-01M9QYAM8B55YBWMAZX68QMQMR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM8B55YBWMAZX68QMQMR",
+        "sourceKey": "mixed-01M9QYAM8B55YBWMAZX68QMQMR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAM8WFMJMAVGAS1C37CYR",
+        "sourceKey": "mixed-01M9QYAM8WFMJMAVGAS1C37CYR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAM8WFMJMAVGAS1C37CYR",
+        "sourceKey": "mixed-01M9QYAM8WFMJMAVGAS1C37CYR-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-cleft-what",
+  "lessonId": "01M9N7YHARBDT586MB6C2JZ9X7",
+  "sourceSha256": "e09a02bcb74911ff9d485a3e421fbe87540a8165f3660cc009884374de1e828f",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YHARBDT586MB6C2JZ9X8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHARBDT586MB6C2JZ9X8-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHAS4Q1CC9RHXHHAHB7H",
+          "blankStart": 7,
+          "blankEnd": 16,
+          "options": [
+            "need is a",
+            "need a is",
+            "is need a",
+            "a need is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «need is a». Muốn nhấn mạnh một danh từ, bạn tách câu làm hai phần. Mệnh đề What (điều mà...) đứng đầu, tiếp theo là is hoặc was, và điều quan trọng nhất nằm ở cuối câu. Từ câu I need a holiday, bạn viết What I need is a holiday. Mệnh đề What thiếu tân ngữ vì tân ngữ đã chuyển ra sau is.",
+            "«a» đứng sau «is» theo trật tự «need is a».",
+            "Đặt «need» trước «is» trong cụm «need is a».",
+            "«a» ở cuối cụm «need is a», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHARBDT586MB6C2JZ9X8-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHATSXW5QJBK9V4E5QEW",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "faster want is",
+            "is want faster",
+            "want faster is",
+            "want is faster"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«faster» ở cuối cụm «want is faster», sau «is».",
+            "Đặt «want» trước «is» trong cụm «want is faster».",
+            "«faster» đứng sau «is» theo trật tự «want is faster».",
+            "Trong câu này dùng «want is faster». Muốn nhấn mạnh một danh từ, bạn tách câu làm hai phần. Mệnh đề What (điều mà...) đứng đầu, tiếp theo là is hoặc was, và điều quan trọng nhất nằm ở cuối câu. Từ câu I need a holiday, bạn viết What I need is a holiday. Mệnh đề What thiếu tân ngữ vì tân ngữ đã chuyển ra sau is."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHARBDT586MB6C2JZ9X8-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHATSXW5QJBK9V4E5QEX",
+          "tokens": [
+            "What",
+            "I",
+            "liked",
+            "about",
+            "the",
+            "was",
+            "hotel",
+            "the",
+            "view",
+            "from",
+            "the",
+            "balcony."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "hotel was the",
+            "hotel the was",
+            "the hotel was"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «hotel» trước «was» trong cụm «hotel was the». Muốn nhấn mạnh một danh từ, bạn tách câu làm hai phần. Mệnh đề What (điều mà...) đứng đầu, tiếp theo là is hoặc was, và điều quan trọng nhất nằm ở cuối câu. Từ câu I need a holiday, bạn viết What I need is a holiday. Mệnh đề What thiếu tân ngữ vì tân ngữ đã chuyển ra sau is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "what + S + V + is/was + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHAS4Q1CC9RHXHHAHB7H",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nhấn mạnh một danh từ, bạn tách câu làm hai phần. Mệnh đề What (điều mà...) đứng đầu, tiếp theo là is hoặc was, và điều quan trọng nhất nằm ở cuối câu. Từ câu I need a holiday, bạn viết What I need is a holiday. Mệnh đề What thiếu tân ngữ vì tân ngữ đã chuyển ra sau is.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc what + S + V + is/was + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHAS4Q1CC9RHXHHAHB7H": [
+            {
+              "start": 7,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHATSXW5QJBK9V4E5QEW": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHATSXW5QJBK9V4E5QEX": [
+            {
+              "start": 23,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YHB7E8M5NTCNAYZG5NVB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHB7E8M5NTCNAYZG5NVB-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHB7E8M5NTCNAYZG5NVC",
+          "blankStart": 13,
+          "blankEnd": 22,
+          "options": [
+            "the me is",
+            "me is the",
+            "me the is",
+            "is me the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «me is the», sau «is».",
+            "Trong câu này dùng «me is the». Đôi khi chính What là chủ ngữ của mệnh đề, nên mệnh đề không có chủ ngữ nào khác và What đứng ngay trước động từ. Từ câu The traffic worries me, bạn viết What worries me is the traffic. Ở hiện tại, động từ sau What luôn chia theo ngôi thứ ba số ít (worries, matters, makes), dù phần được nhấn là số nhiều.",
+            "«the» đứng sau «is» theo trật tự «me is the».",
+            "Đặt «me» trước «is» trong cụm «me is the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHB7E8M5NTCNAYZG5NVB-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHB94NBEGKEAAXH1FH8H",
+          "blankStart": 15,
+          "blankEnd": 31,
+          "options": [
+            "everyone the was",
+            "everyone was the",
+            "the everyone was",
+            "was everyone the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «was» theo trật tự «everyone was the».",
+            "Trong câu này dùng «everyone was the». Đôi khi chính What là chủ ngữ của mệnh đề, nên mệnh đề không có chủ ngữ nào khác và What đứng ngay trước động từ. Từ câu The traffic worries me, bạn viết What worries me is the traffic. Ở hiện tại, động từ sau What luôn chia theo ngôi thứ ba số ít (worries, matters, makes), dù phần được nhấn là số nhiều.",
+            "«the» ở cuối cụm «everyone was the», sau «was».",
+            "Đặt «everyone» trước «was» trong cụm «everyone was the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHB7E8M5NTCNAYZG5NVB-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHBATV5RSJ51MZP20FAC",
+          "tokens": [
+            "What",
+            "matters",
+            "is",
+            "most",
+            "customer",
+            "satisfaction."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "most is customer",
+            "most customer is",
+            "customer most is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «most» trước «is» trong cụm «most is customer». Đôi khi chính What là chủ ngữ của mệnh đề, nên mệnh đề không có chủ ngữ nào khác và What đứng ngay trước động từ. Từ câu The traffic worries me, bạn viết What worries me is the traffic. Ở hiện tại, động từ sau What luôn chia theo ngôi thứ ba số ít (worries, matters, makes), dù phần được nhấn là số nhiều."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "what + V(s/ed) + (O) + is/was + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHB7E8M5NTCNAYZG5NVC",
+        "anchorSpans": [
+          {
+            "start": 13,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đôi khi chính What là chủ ngữ của mệnh đề, nên mệnh đề không có chủ ngữ nào khác và What đứng ngay trước động từ. Từ câu The traffic worries me, bạn viết What worries me is the traffic. Ở hiện tại, động từ sau What luôn chia theo ngôi thứ ba số ít (worries, matters, makes), dù phần được nhấn là số nhiều.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc what + V(s/ed) + (O) + is/was + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHB7E8M5NTCNAYZG5NVC": [
+            {
+              "start": 13,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHB94NBEGKEAAXH1FH8H": [
+            {
+              "start": 15,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHBATV5RSJ51MZP20FAC": [
+            {
+              "start": 13,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YHBQ51EB02NQY0EX9MR2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHBQ51EB02NQY0EX9MR2-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YHBQ51EB02NQY0EX9MR3",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "is want to",
+            "to want is",
+            "want is to",
+            "want to is"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «want» trước «is» trong cụm «want is to».",
+            "«to» ở cuối cụm «want is to», sau «is».",
+            "Trong câu này dùng «want is to». Phần đứng sau is, was không chỉ là danh từ. Nó có thể là to V, V-ing, một mệnh đề that, hoặc một mệnh đề mở đầu bằng why, how, where. Phần này giữ đúng dạng mà động từ trong mệnh đề What cần: want đi với to V, nên I want to find a new job thành What I want is to find a new job.",
+            "«to» đứng sau «is» theo trật tự «want is to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHBQ51EB02NQY0EX9MR2-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YHBR8JXB28R0GJRSDGS3",
+          "blankStart": 16,
+          "blankEnd": 29,
+          "options": [
+            "said was that",
+            "that said was",
+            "said that was",
+            "was said that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «said was that». Phần đứng sau is, was không chỉ là danh từ. Nó có thể là to V, V-ing, một mệnh đề that, hoặc một mệnh đề mở đầu bằng why, how, where. Phần này giữ đúng dạng mà động từ trong mệnh đề What cần: want đi với to V, nên I want to find a new job thành What I want is to find a new job.",
+            "«that» ở cuối cụm «said was that», sau «was».",
+            "«that» đứng sau «was» theo trật tự «said was that».",
+            "Đặt «said» trước «was» trong cụm «said was that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHBQ51EB02NQY0EX9MR2-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YHBSQH25PJMWND8BP8Y9",
+          "tokens": [
+            "What",
+            "I",
+            "don't",
+            "is",
+            "understand",
+            "why",
+            "the",
+            "shipment",
+            "hasn't",
+            "arrived."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "why understand is",
+            "understand why is",
+            "understand is why"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «understand» trước «is» trong cụm «understand is why». Phần đứng sau is, was không chỉ là danh từ. Nó có thể là to V, V-ing, một mệnh đề that, hoặc một mệnh đề mở đầu bằng why, how, where. Phần này giữ đúng dạng mà động từ trong mệnh đề What cần: want đi với to V, nên I want to find a new job thành What I want is to find a new job."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "what + S + V + is/was + to V · V-ing · (that) + S + V · why/how/where + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHBQ51EB02NQY0EX9MR3",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần đứng sau is, was không chỉ là danh từ. Nó có thể là to V, V-ing, một mệnh đề that, hoặc một mệnh đề mở đầu bằng why, how, where. Phần này giữ đúng dạng mà động từ trong mệnh đề What cần: want đi với to V, nên I want to find a new job thành What I want is to find a new job.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc what + S + V + is/was + to V · V-ing · (that) + S + V · why/how/where + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHBQ51EB02NQY0EX9MR3": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHBR8JXB28R0GJRSDGS3": [
+            {
+              "start": 16,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHBSQH25PJMWND8BP8Y9": [
+            {
+              "start": 13,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YHC58M7GY831ZEC3RVRG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHC58M7GY831ZEC3RVRG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YHC7EK86BD3NMG6ANKNS",
+          "blankStart": 9,
+          "blankEnd": 21,
+          "options": [
+            "is should do",
+            "should is do",
+            "do should is",
+            "should do is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» ở cuối cụm «should do is», sau «do».",
+            "«is» đứng sau «do» theo trật tự «should do is».",
+            "Đặt «should» trước «do» trong cụm «should do is».",
+            "Trong câu này dùng «should do is». Muốn nhấn cả một hành động, bạn dùng do, does hoặc did trong mệnh đề What. He called the police thành What he did was call the police. Vì thì đã nằm ở did và was, động từ được nhấn ở dạng gốc; thêm to cũng đúng nhưng không có to hay gặp hơn. Sau should, can, have to, want to thì dùng do: What you should do is talk to your manager."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHC58M7GY831ZEC3RVRG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YHC853AG9K4B1C2PMKPP",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "want do to",
+            "do want to",
+            "want to do",
+            "to want do"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«do» đứng sau «to» theo trật tự «want to do».",
+            "«do» ở cuối cụm «want to do», sau «to».",
+            "Trong câu này dùng «want to do». Muốn nhấn cả một hành động, bạn dùng do, does hoặc did trong mệnh đề What. He called the police thành What he did was call the police. Vì thì đã nằm ở did và was, động từ được nhấn ở dạng gốc; thêm to cũng đúng nhưng không có to hay gặp hơn. Sau should, can, have to, want to thì dùng do: What you should do is talk to your manager.",
+            "Đặt «want» trước «to» trong cụm «want to do»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHC58M7GY831ZEC3RVRG-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YHCBV2QFSTZXZ0NQ2F42",
+          "tokens": [
+            "What",
+            "you",
+            "need",
+            "do",
+            "to",
+            "is",
+            "fill",
+            "in",
+            "this",
+            "form."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "to is do",
+            "to do is",
+            "is to do"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «to» trước «do» trong cụm «to do is». Muốn nhấn cả một hành động, bạn dùng do, does hoặc did trong mệnh đề What. He called the police thành What he did was call the police. Vì thì đã nằm ở did và was, động từ được nhấn ở dạng gốc; thêm to cũng đúng nhưng không có to hay gặp hơn. Sau should, can, have to, want to thì dùng do: What you should do is talk to your manager."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "what + S + do/does/did + is/was + (to) V · what + S + should/want to + do + is + V · what + S + be doing + is/was + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHC58M7GY831ZEC3RVRH",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nhấn cả một hành động, bạn dùng do, does hoặc did trong mệnh đề What. He called the police thành What he did was call the police. Vì thì đã nằm ở did và was, động từ được nhấn ở dạng gốc; thêm to cũng đúng nhưng không có to hay gặp hơn. Sau should, can, have to, want to thì dùng do: What you should do is talk to your manager.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc what + S + do/does/did + is/was + (to) V · what + S + should/want to + do + is + V · what + S + be doing + is/was + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHC7EK86BD3NMG6ANKNS": [
+            {
+              "start": 9,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHC853AG9K4B1C2PMKPP": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YHCK402AA8S8RT8PMW52",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHCK402AA8S8RT8PMW52-0",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YHD1ATDWENP7CR3K28WG",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "that is the",
+            "is the that",
+            "is that the",
+            "the is that"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «that» trong cụm «is that the».",
+            "«the» đứng sau «that» theo trật tự «is that the».",
+            "Trong câu này dùng «is that the». Bạn có thể thay What bằng All hoặc The thing. All nghĩa là tất cả những gì, hay dịch là chỉ... thôi, nhấn rằng không cần gì hơn: All I need is a few more minutes. The thing nghĩa là điều mà, gần giống What: The thing I like most is the flexible hours. Khi mệnh đề sau All có do, câu thường nói việc đó nhỏ hoặc dễ: All you have to do is sign here.",
+            "«the» ở cuối cụm «is that the», sau «that»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHCK402AA8S8RT8PMW52-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHCMD5JYFGBB57GT946C",
+          "blankStart": 31,
+          "blankEnd": 41,
+          "options": [
+            "job the is",
+            "is job the",
+            "the job is",
+            "job is the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «is» theo trật tự «job is the».",
+            "Đặt «job» trước «is» trong cụm «job is the».",
+            "«the» ở cuối cụm «job is the», sau «is».",
+            "Trong câu này dùng «job is the». Bạn có thể thay What bằng All hoặc The thing. All nghĩa là tất cả những gì, hay dịch là chỉ... thôi, nhấn rằng không cần gì hơn: All I need is a few more minutes. The thing nghĩa là điều mà, gần giống What: The thing I like most is the flexible hours. Khi mệnh đề sau All có do, câu thường nói việc đó nhỏ hoặc dễ: All you have to do is sign here."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHCK402AA8S8RT8PMW52-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHCN3A97N2XFHAK9EC2H",
+          "tokens": [
+            "All",
+            "that",
+            "is",
+            "matters",
+            "that",
+            "everyone",
+            "arrived",
+            "safely."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "matters is that",
+            "matters that is",
+            "that matters is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «matters» trước «is» trong cụm «matters is that». Bạn có thể thay What bằng All hoặc The thing. All nghĩa là tất cả những gì, hay dịch là chỉ... thôi, nhấn rằng không cần gì hơn: All I need is a few more minutes. The thing nghĩa là điều mà, gần giống What: The thing I like most is the flexible hours. Khi mệnh đề sau All có do, câu thường nói việc đó nhỏ hoặc dễ: All you have to do is sign here."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "all (that) + S + V + is/was + ... · the thing (that) + S + V + is/was + ... · all that / the thing that + V + is",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHCK402AA8S8RT8PMW53",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bạn có thể thay What bằng All hoặc The thing. All nghĩa là tất cả những gì, hay dịch là chỉ... thôi, nhấn rằng không cần gì hơn: All I need is a few more minutes. The thing nghĩa là điều mà, gần giống What: The thing I like most is the flexible hours. Khi mệnh đề sau All có do, câu thường nói việc đó nhỏ hoặc dễ: All you have to do is sign here.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc all (that) + S + V + is/was + ... · the thing (that) + S + V + is/was + ... · all that / the thing that + V + is."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHCMD5JYFGBB57GT946C": [
+            {
+              "start": 31,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHCN3A97N2XFHAK9EC2H": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YHD2K3Q0SV4Z7Z0A7Y08",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YHD2K3Q0SV4Z7Z0A7Y08-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHD3B3B4YFRSFRXK7QN0",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "is problem that",
+            "problem that is",
+            "problem is that",
+            "that problem is"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «problem» trước «is» trong cụm «problem is that».",
+            "«that» đứng sau «is» theo trật tự «problem is that».",
+            "Trong câu này dùng «problem is that». The thing is và The problem is thường đứng đầu câu để báo trước một điều quan trọng, và ngay sau is là cả một mệnh đề có chủ ngữ và động từ. The thing is nghĩa là chuyện là, có điều là, hay dùng khi giải thích, từ chối hoặc xin lỗi cho khéo: I'd love to come. The thing is, I'm working that evening. The problem is nghĩa là vấn đề là, dùng để nêu rõ một vấn đề. Kể chuyện đã qua thì dùng was.",
+            "«that» ở cuối cụm «problem is that», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YHD2K3Q0SV4Z7Z0A7Y08-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YHD55AS5TXN8GYJMM1F5",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "that thing is",
+            "thing is that",
+            "is thing that",
+            "thing that is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«that» ở cuối cụm «thing is that», sau «is».",
+            "Trong câu này dùng «thing is that». The thing is và The problem is thường đứng đầu câu để báo trước một điều quan trọng, và ngay sau is là cả một mệnh đề có chủ ngữ và động từ. The thing is nghĩa là chuyện là, có điều là, hay dùng khi giải thích, từ chối hoặc xin lỗi cho khéo: I'd love to come. The thing is, I'm working that evening. The problem is nghĩa là vấn đề là, dùng để nêu rõ một vấn đề. Kể chuyện đã qua thì dùng was.",
+            "Đặt «thing» trước «is» trong cụm «thing is that».",
+            "«that» đứng sau «is» theo trật tự «thing is that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YHD2K3Q0SV4Z7Z0A7Y08-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YHD72SYHXH8WSZD3KYN4",
+          "tokens": [
+            "The",
+            "is",
+            "problem",
+            "that",
+            "the",
+            "printer",
+            "keeps",
+            "jamming."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "that problem is",
+            "problem is that",
+            "problem that is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «problem» trước «is» trong cụm «problem is that». The thing is và The problem is thường đứng đầu câu để báo trước một điều quan trọng, và ngay sau is là cả một mệnh đề có chủ ngữ và động từ. The thing is nghĩa là chuyện là, có điều là, hay dùng khi giải thích, từ chối hoặc xin lỗi cho khéo: I'd love to come. The thing is, I'm working that evening. The problem is nghĩa là vấn đề là, dùng để nêu rõ một vấn đề. Kể chuyện đã qua thì dùng was."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the thing is (that) + S + V · the problem is (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YHD2K3Q0SV4Z7Z0A7Y09",
+        "anchorSpans": [],
+        "bulletRules": [
+          "The thing is và The problem is thường đứng đầu câu để báo trước một điều quan trọng, và ngay sau is là cả một mệnh đề có chủ ngữ và động từ. The thing is nghĩa là chuyện là, có điều là, hay dùng khi giải thích, từ chối hoặc xin lỗi cho khéo: I'd love to come. The thing is, I'm working that evening. The problem is nghĩa là vấn đề là, dùng để nêu rõ một vấn đề. Kể chuyện đã qua thì dùng was.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the thing is (that) + S + V · the problem is (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YHD3B3B4YFRSFRXK7QN0": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YHD55AS5TXN8GYJMM1F5": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YHARBDT586MB6C2JZ9X8",
+        "sourceKey": "mixed-01M9N7YHARBDT586MB6C2JZ9X8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHARBDT586MB6C2JZ9X8",
+        "sourceKey": "mixed-01M9N7YHARBDT586MB6C2JZ9X8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YHB7E8M5NTCNAYZG5NVB",
+        "sourceKey": "mixed-01M9N7YHB7E8M5NTCNAYZG5NVB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHB7E8M5NTCNAYZG5NVB",
+        "sourceKey": "mixed-01M9N7YHB7E8M5NTCNAYZG5NVB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YHBQ51EB02NQY0EX9MR2",
+        "sourceKey": "mixed-01M9N7YHBQ51EB02NQY0EX9MR2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHBQ51EB02NQY0EX9MR2",
+        "sourceKey": "mixed-01M9N7YHBQ51EB02NQY0EX9MR2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YHC58M7GY831ZEC3RVRG",
+        "sourceKey": "mixed-01M9N7YHC58M7GY831ZEC3RVRG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHC58M7GY831ZEC3RVRG",
+        "sourceKey": "mixed-01M9N7YHC58M7GY831ZEC3RVRG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YHCK402AA8S8RT8PMW52",
+        "sourceKey": "mixed-01M9N7YHCK402AA8S8RT8PMW52-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHCK402AA8S8RT8PMW52",
+        "sourceKey": "mixed-01M9N7YHCK402AA8S8RT8PMW52-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YHD2K3Q0SV4Z7Z0A7Y08",
+        "sourceKey": "mixed-01M9N7YHD2K3Q0SV4Z7Z0A7Y08-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YHD2K3Q0SV4Z7Z0A7Y08",
+        "sourceKey": "mixed-01M9N7YHD2K3Q0SV4Z7Z0A7Y08-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

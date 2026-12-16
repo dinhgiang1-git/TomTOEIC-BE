@@ -1,0 +1,621 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-by-with-like-as",
+  "lessonId": "01M9M3J4K3HCSZDDXM4F9D15MP",
+  "sourceSha256": "796937aec9f9d4567fa30a79de75e9e6c7ebb983ca03d89b7f49ae9ea6d09bc3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4K40X5EZ939D4KRF9YE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4K40X5EZ939D4KRF9YE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4K40X5EZ939D4KRF9YF",
+          "blankStart": 17,
+          "blankEnd": 36,
+          "options": [
+            "English by watching",
+            "English watching by",
+            "watching English by",
+            "by English watching"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «English by watching». Khi muốn nói một người làm được việc gì bằng cách nào, bạn dùng by + động từ thêm -ing. By là giới từ, mà sau giới từ thì động từ phải ở dạng -ing, giống như sau before hay after. Ví dụ: I found this flat by asking my colleagues.",
+            "«watching» đứng sau «by» theo trật tự «English by watching».",
+            "«watching» ở cuối cụm «English by watching», sau «by».",
+            "Đặt «English» trước «by» trong cụm «English by watching»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4K40X5EZ939D4KRF9YE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4K40X5EZ939D4KRF9YG",
+          "blankStart": 7,
+          "blankEnd": 25,
+          "options": [
+            "costs switching by",
+            "switching costs by",
+            "by costs switching",
+            "costs by switching"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«switching» đứng sau «by» theo trật tự «costs by switching».",
+            "«switching» ở cuối cụm «costs by switching», sau «by».",
+            "Đặt «costs» trước «by» trong cụm «costs by switching».",
+            "Trong câu này dùng «costs by switching». Khi muốn nói một người làm được việc gì bằng cách nào, bạn dùng by + động từ thêm -ing. By là giới từ, mà sau giới từ thì động từ phải ở dạng -ing, giống như sau before hay after. Ví dụ: I found this flat by asking my colleagues."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4K40X5EZ939D4KRF9YE-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4K6QPPGAH43G9QRHAVZ",
+          "tokens": [
+            "Lan",
+            "keeps",
+            "by",
+            "fit",
+            "cycling",
+            "to",
+            "work",
+            "every",
+            "day."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "fit by cycling",
+            "cycling fit by",
+            "fit cycling by"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «fit» trước «by» trong cụm «fit by cycling». Khi muốn nói một người làm được việc gì bằng cách nào, bạn dùng by + động từ thêm -ing. By là giới từ, mà sau giới từ thì động từ phải ở dạng -ing, giống như sau before hay after. Ví dụ: I found this flat by asking my colleagues."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "by + V-ing · How …? – By + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4K40X5EZ939D4KRF9YF",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 36,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn nói một người làm được việc gì bằng cách nào, bạn dùng by + động từ thêm -ing. By là giới từ, mà sau giới từ thì động từ phải ở dạng -ing, giống như sau before hay after. Ví dụ: I found this flat by asking my colleagues.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc by + V-ing · How …? – By + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4K40X5EZ939D4KRF9YF": [
+            {
+              "start": 17,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4K40X5EZ939D4KRF9YG": [
+            {
+              "start": 7,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4K6QPPGAH43G9QRHAVZ": [
+            {
+              "start": 10,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4KBPQ9KRJ9GT3MKD7B9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4KBPQ9KRJ9GT3MKD7B9-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4KBPQ9KRJ9GT3MKD7BA",
+          "blankStart": 18,
+          "blankEnd": 35,
+          "options": [
+            "contract email by",
+            "contract by email",
+            "by contract email",
+            "email contract by"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«email» đứng sau «by» theo trật tự «contract by email».",
+            "Trong câu này dùng «contract by email». Muốn nói gửi tin, liên lạc hay trả tiền qua đường nào, bạn dùng by + danh từ chỉ cách đó: by email, by phone, by post, by card. Danh từ sau by đứng trơn, không có a, the hay my, vì nó gọi tên cả một cách làm chứ không phải một lá thư hay một chiếc thẻ cụ thể. Ví dụ: Can you send me the details by email?",
+            "Đặt «contract» trước «by» trong cụm «contract by email».",
+            "«email» ở cuối cụm «contract by email», sau «by»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4KBPQ9KRJ9GT3MKD7B9-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4KKX4QZH8BS4EBFB8JS",
+          "blankStart": 17,
+          "blankEnd": 28,
+          "options": [
+            "new card by",
+            "by new card",
+            "new by card",
+            "card new by"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «new card by». Muốn nói gửi tin, liên lạc hay trả tiền qua đường nào, bạn dùng by + danh từ chỉ cách đó: by email, by phone, by post, by card. Danh từ sau by đứng trơn, không có a, the hay my, vì nó gọi tên cả một cách làm chứ không phải một lá thư hay một chiếc thẻ cụ thể. Ví dụ: Can you send me the details by email?",
+            "«by» ở cuối cụm «new card by», sau «card».",
+            "«by» đứng sau «card» theo trật tự «new card by».",
+            "Đặt «new» trước «card» trong cụm «new card by»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4KBPQ9KRJ9GT3MKD7B9-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4KMJHND15V7B6W06367",
+          "tokens": [
+            "I",
+            "with",
+            "paid",
+            "my",
+            "card,",
+            "but",
+            "my",
+            "husband",
+            "paid",
+            "in",
+            "cash."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "my paid with",
+            "paid my with",
+            "paid with my"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «paid» trước «with» trong cụm «paid with my». Muốn nói gửi tin, liên lạc hay trả tiền qua đường nào, bạn dùng by + danh từ chỉ cách đó: by email, by phone, by post, by card. Danh từ sau by đứng trơn, không có a, the hay my, vì nó gọi tên cả một cách làm chứ không phải một lá thư hay một chiếc thẻ cụ thể. Ví dụ: Can you send me the details by email?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "by + N (không a/the/my): by email · by phone · by post · by card · in cash · with my card",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4KBPQ9KRJ9GT3MKD7BA",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói gửi tin, liên lạc hay trả tiền qua đường nào, bạn dùng by + danh từ chỉ cách đó: by email, by phone, by post, by card. Danh từ sau by đứng trơn, không có a, the hay my, vì nó gọi tên cả một cách làm chứ không phải một lá thư hay một chiếc thẻ cụ thể. Ví dụ: Can you send me the details by email?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc by + N (không a/the/my): by email · by phone · by post · by card · in cash · with my card."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4KBPQ9KRJ9GT3MKD7BA": [
+            {
+              "start": 18,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4KKX4QZH8BS4EBFB8JS": [
+            {
+              "start": 17,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4KMJHND15V7B6W06367": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4KZBXZXKRSMA6HZTM7H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4KZBXZXKRSMA6HZTM7H-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4M24CYYSZG2AC6S1DNN",
+          "blankStart": 13,
+          "blankEnd": 25,
+          "options": [
+            "door with my",
+            "door my with",
+            "with door my",
+            "my door with"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «door with my». Khi cầm một vật để làm việc gì, như cắt bằng dao hay viết bằng bút, bạn dùng with + vật đó. Bộ phận cơ thể cũng vậy: with my hands, with his left foot. Sau with, danh từ vẫn giữ a, the, my như bình thường: He opened the letter with a knife.",
+            "«my» đứng sau «with» theo trật tự «door with my».",
+            "Đặt «door» trước «with» trong cụm «door with my».",
+            "«my» ở cuối cụm «door with my», sau «with»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4KZBXZXKRSMA6HZTM7H-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J4MA3VV79F66MM7N0NPW",
+          "blankStart": 29,
+          "blankEnd": 42,
+          "options": [
+            "hand his with",
+            "his with hand",
+            "his hand with",
+            "with his hand"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «his» trước «hand» trong cụm «his hand with».",
+            "«with» đứng sau «hand» theo trật tự «his hand with».",
+            "Trong câu này dùng «his hand with». Khi cầm một vật để làm việc gì, như cắt bằng dao hay viết bằng bút, bạn dùng with + vật đó. Bộ phận cơ thể cũng vậy: with my hands, with his left foot. Sau with, danh từ vẫn giữ a, the, my như bình thường: He opened the letter with a knife.",
+            "«with» ở cuối cụm «his hand with», sau «hand»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4KZBXZXKRSMA6HZTM7H-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J4KZBXZXKRSMA6HZTM7K",
+          "tokens": [
+            "He",
+            "opened",
+            "box",
+            "the",
+            "with",
+            "a",
+            "pair",
+            "of",
+            "scissors."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the box with",
+            "with the box",
+            "the with box"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «box» trong cụm «the box with». Khi cầm một vật để làm việc gì, như cắt bằng dao hay viết bằng bút, bạn dùng with + vật đó. Bộ phận cơ thể cũng vậy: with my hands, with his left foot. Sau with, danh từ vẫn giữ a, the, my như bình thường: He opened the letter with a knife."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + (O) + with + a/the/my + N (dụng cụ, bộ phận cơ thể) · by hand (không dùng máy)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4KZBXZXKRSMA6HZTM7J",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi cầm một vật để làm việc gì, như cắt bằng dao hay viết bằng bút, bạn dùng with + vật đó. Bộ phận cơ thể cũng vậy: with my hands, with his left foot. Sau with, danh từ vẫn giữ a, the, my như bình thường: He opened the letter with a knife.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + (O) + with + a/the/my + N (dụng cụ, bộ phận cơ thể) · by hand (không dùng máy)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4KZBXZXKRSMA6HZTM7K": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4MA3VV79F66MM7N0NPY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4MA3VV79F66MM7N0NPY-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4MA3VV79F66MM7N0NQ3",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "spare use the",
+            "the use spare",
+            "use the spare",
+            "use spare the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«spare» ở cuối cụm «use the spare», sau «the».",
+            "Đặt «use» trước «the» trong cụm «use the spare».",
+            "Trong câu này dùng «use the spare». As + danh từ cho biết vai trò, nghề nghiệp hay vị trí mà một người thật sự đảm nhận, nghĩa là làm nghề hoặc với tư cách là. Hay gặp nhất là work as + nghề: Mr Hung works as a security guard. Đồ vật cũng dùng as được, nghĩa là dùng cái này làm cái kia.",
+            "«spare» đứng sau «the» theo trật tự «use the spare»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4MA3VV79F66MM7N0NPY-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4MA3VV79F66MM7N0NQ4",
+          "blankStart": 15,
+          "blankEnd": 25,
+          "options": [
+            "you as the",
+            "you the as",
+            "the you as",
+            "as you the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you as the». As + danh từ cho biết vai trò, nghề nghiệp hay vị trí mà một người thật sự đảm nhận, nghĩa là làm nghề hoặc với tư cách là. Hay gặp nhất là work as + nghề: Mr Hung works as a security guard. Đồ vật cũng dùng as được, nghĩa là dùng cái này làm cái kia.",
+            "«the» đứng sau «as» theo trật tự «you as the».",
+            "«the» ở cuối cụm «you as the», sau «as».",
+            "Đặt «you» trước «as» trong cụm «you as the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4MA3VV79F66MM7N0NPY-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4MA3VV79F66MM7N0NQ5",
+          "tokens": [
+            "She",
+            "as",
+            "works",
+            "an",
+            "accountant",
+            "for",
+            "a",
+            "bank."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "works an as",
+            "works as an",
+            "an works as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «works» trước «as» trong cụm «works as an». As + danh từ cho biết vai trò, nghề nghiệp hay vị trí mà một người thật sự đảm nhận, nghĩa là làm nghề hoặc với tư cách là. Hay gặp nhất là work as + nghề: Mr Hung works as a security guard. Đồ vật cũng dùng as được, nghĩa là dùng cái này làm cái kia."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + as + a/an/the + N (nghề, vai trò) · As + a/an + N, S + V · use + O + as + a/an + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4MA3VV79F66MM7N0NPZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "As + danh từ cho biết vai trò, nghề nghiệp hay vị trí mà một người thật sự đảm nhận, nghĩa là làm nghề hoặc với tư cách là. Hay gặp nhất là work as + nghề: Mr Hung works as a security guard. Đồ vật cũng dùng as được, nghĩa là dùng cái này làm cái kia.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + as + a/an/the + N (nghề, vai trò) · As + a/an + N, S + V · use + O + as + a/an + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4MA3VV79F66MM7N0NQ3": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4MA3VV79F66MM7N0NQ4": [
+            {
+              "start": 15,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4MN6CB8YCS1JGWE22K7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4MN6CB8YCS1JGWE22K7-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4MN6CB8YCS1JGWE22K8",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "works a like",
+            "a works like",
+            "like works a",
+            "works like a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«a» đứng sau «like» theo trật tự «works like a».",
+            "«a» ở cuối cụm «works like a», sau «like».",
+            "Đặt «works» trước «like» trong cụm «works like a».",
+            "Trong câu này dùng «works like a». Like + danh từ hoặc đại từ nghĩa là giống như, dùng khi so cách làm hay vẻ ngoài của người, vật với một thứ khác. Sau look, sound, feel, taste, muốn nói giống cái gì thì dùng like: Your car looks like a taxi. Người hay vật đó không thật sự là thứ đứng sau like."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4MN6CB8YCS1JGWE22K7-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4MN6CB8YCS1JGWE22K9",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "like looks a",
+            "looks a like",
+            "looks like a",
+            "a looks like"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «looks» trước «like» trong cụm «looks like a».",
+            "«a» đứng sau «like» theo trật tự «looks like a».",
+            "Trong câu này dùng «looks like a». Like + danh từ hoặc đại từ nghĩa là giống như, dùng khi so cách làm hay vẻ ngoài của người, vật với một thứ khác. Sau look, sound, feel, taste, muốn nói giống cái gì thì dùng like: Your car looks like a taxi. Người hay vật đó không thật sự là thứ đứng sau like.",
+            "«a» ở cuối cụm «looks like a», sau «like»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4MN6CB8YCS1JGWE22K7-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4MXDQVTQSWP2X9NJ37M",
+          "tokens": [
+            "He",
+            "as",
+            "works",
+            "a",
+            "chef,",
+            "but",
+            "at",
+            "home",
+            "he",
+            "cooks",
+            "like",
+            "a",
+            "beginner."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "works a as",
+            "a works as",
+            "works as a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «works» trước «as» trong cụm «works as a». Like + danh từ hoặc đại từ nghĩa là giống như, dùng khi so cách làm hay vẻ ngoài của người, vật với một thứ khác. Sau look, sound, feel, taste, muốn nói giống cái gì thì dùng like: Your car looks like a taxi. Người hay vật đó không thật sự là thứ đứng sau like."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + like + N/đại từ · look / sound / feel / taste + like + N ↔ as + N (vai trò thật)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4MN6CB8YCS1JGWE22K8",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Like + danh từ hoặc đại từ nghĩa là giống như, dùng khi so cách làm hay vẻ ngoài của người, vật với một thứ khác. Sau look, sound, feel, taste, muốn nói giống cái gì thì dùng like: Your car looks like a taxi. Người hay vật đó không thật sự là thứ đứng sau like.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + like + N/đại từ · look / sound / feel / taste + like + N ↔ as + N (vai trò thật)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4MN6CB8YCS1JGWE22K8": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4MN6CB8YCS1JGWE22K9": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4MXDQVTQSWP2X9NJ37M": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4K40X5EZ939D4KRF9YE",
+        "sourceKey": "mixed-01M9M3J4K40X5EZ939D4KRF9YE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4K40X5EZ939D4KRF9YE",
+        "sourceKey": "mixed-01M9M3J4K40X5EZ939D4KRF9YE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4KBPQ9KRJ9GT3MKD7B9",
+        "sourceKey": "mixed-01M9M3J4KBPQ9KRJ9GT3MKD7B9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4KBPQ9KRJ9GT3MKD7B9",
+        "sourceKey": "mixed-01M9M3J4KBPQ9KRJ9GT3MKD7B9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4KZBXZXKRSMA6HZTM7H",
+        "sourceKey": "mixed-01M9M3J4KZBXZXKRSMA6HZTM7H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4KZBXZXKRSMA6HZTM7H",
+        "sourceKey": "mixed-01M9M3J4KZBXZXKRSMA6HZTM7H-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4MA3VV79F66MM7N0NPY",
+        "sourceKey": "mixed-01M9M3J4MA3VV79F66MM7N0NPY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4MA3VV79F66MM7N0NPY",
+        "sourceKey": "mixed-01M9M3J4MA3VV79F66MM7N0NPY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4MN6CB8YCS1JGWE22K7",
+        "sourceKey": "mixed-01M9M3J4MN6CB8YCS1JGWE22K7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4MN6CB8YCS1JGWE22K7",
+        "sourceKey": "mixed-01M9M3J4MN6CB8YCS1JGWE22K7-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

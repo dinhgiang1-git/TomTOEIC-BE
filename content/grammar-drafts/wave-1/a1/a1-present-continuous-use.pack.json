@@ -1,0 +1,903 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-present-continuous-use",
+  "lessonId": "01M94NSMNTEDFD7CE7TCSK8QTQ",
+  "sourceSha256": "b28616f7e7705dbae7108ec9b445041ba6027ab624a45b3cf2947657058addd4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMNV4TPG19095Y9C71AS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMNV4TPG19095Y9C71AS-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMNYQCNE3VZN1MEF8R88",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "sister studying is",
+            "sister is studying",
+            "is sister studying",
+            "studying sister is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«studying» đứng sau «is» theo trật tự «sister is studying».",
+            "Trong câu này dùng «sister is studying». Ngoài việc đang diễn ra đúng lúc nói, thì hiện tại tiếp diễn còn dùng cho việc đang diễn ra quanh thời điểm này: việc đã bắt đầu, chưa xong, dù ngay giây phút nói bạn không làm việc đó. Ví dụ đang ăn trưa bạn vẫn nói I'm reading a great novel, nghĩa là dạo này bạn đang đọc dở cuốn đó.",
+            "Đặt «sister» trước «is» trong cụm «sister is studying».",
+            "«studying» ở cuối cụm «sister is studying», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMNV4TPG19095Y9C71AS-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMP1748H1K94X0KNZV78",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "playing children are",
+            "children playing are",
+            "are children playing",
+            "children are playing"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«playing» ở cuối cụm «children are playing», sau «are».",
+            "«playing» đứng sau «are» theo trật tự «children are playing».",
+            "Đặt «children» trước «are» trong cụm «children are playing».",
+            "Trong câu này dùng «children are playing». Ngoài việc đang diễn ra đúng lúc nói, thì hiện tại tiếp diễn còn dùng cho việc đang diễn ra quanh thời điểm này: việc đã bắt đầu, chưa xong, dù ngay giây phút nói bạn không làm việc đó. Ví dụ đang ăn trưa bạn vẫn nói I'm reading a great novel, nghĩa là dạo này bạn đang đọc dở cuốn đó."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMNV4TPG19095Y9C71AS-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMP1748H1K94X0KNZV7A",
+          "tokens": [
+            "Our",
+            "is",
+            "company",
+            "opening",
+            "a",
+            "new",
+            "shop",
+            "in",
+            "Da",
+            "Nang."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "company opening is",
+            "company is opening",
+            "opening company is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «company» trước «is» trong cụm «company is opening». Ngoài việc đang diễn ra đúng lúc nói, thì hiện tại tiếp diễn còn dùng cho việc đang diễn ra quanh thời điểm này: việc đã bắt đầu, chưa xong, dù ngay giây phút nói bạn không làm việc đó. Ví dụ đang ăn trưa bạn vẫn nói I'm reading a great novel, nghĩa là dạo này bạn đang đọc dở cuốn đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + V-ing (lúc này · dạo này)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMNWRHXY24SBKX4SPW3S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ngoài việc đang diễn ra đúng lúc nói, thì hiện tại tiếp diễn còn dùng cho việc đang diễn ra quanh thời điểm này: việc đã bắt đầu, chưa xong, dù ngay giây phút nói bạn không làm việc đó. Ví dụ đang ăn trưa bạn vẫn nói I'm reading a great novel, nghĩa là dạo này bạn đang đọc dở cuốn đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + V-ing (lúc này · dạo này)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSMP7DQ9EJQNEG58P059W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMP7DQ9EJQNEG58P059W-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMP9NC30YK2KRBAYD0PK",
+          "blankStart": 16,
+          "blankEnd": 28,
+          "options": [
+            "at lunch the",
+            "the lunch at",
+            "lunch the at",
+            "lunch at the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «lunch» trước «at» trong cụm «lunch at the».",
+            "«the» ở cuối cụm «lunch at the», sau «at».",
+            "«the» đứng sau «at» theo trật tự «lunch at the».",
+            "Trong câu này dùng «lunch at the». Một số từ thường xuất hiện cùng thì tiếp diễn vì chúng chỉ đúng thời điểm này: now, at the moment, today thường đứng cuối câu; Look! (Nhìn kìa!) và Listen! (Nghe này!) là câu riêng, đứng trước câu tả việc đang xảy ra trước mắt hay đang nghe thấy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMP7DQ9EJQNEG58P059W-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMPC9KW4BJY5ANW1BR9M",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "at driving the",
+            "driving at the",
+            "driving the at",
+            "the driving at"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «driving» trước «at» trong cụm «driving at the».",
+            "Trong câu này dùng «driving at the». Một số từ thường xuất hiện cùng thì tiếp diễn vì chúng chỉ đúng thời điểm này: now, at the moment, today thường đứng cuối câu; Look! (Nhìn kìa!) và Listen! (Nghe này!) là câu riêng, đứng trước câu tả việc đang xảy ra trước mắt hay đang nghe thấy.",
+            "«the» đứng sau «at» theo trật tự «driving at the».",
+            "«the» ở cuối cụm «driving at the», sau «at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMP7DQ9EJQNEG58P059W-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMPEYBMQ7EX4JMB1F06V",
+          "tokens": [
+            "The",
+            "printer",
+            "isn't",
+            "at",
+            "working",
+            "the",
+            "moment."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "working at the",
+            "working the at",
+            "the working at"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «working» trước «at» trong cụm «working at the». Một số từ thường xuất hiện cùng thì tiếp diễn vì chúng chỉ đúng thời điểm này: now, at the moment, today thường đứng cuối câu; Look! (Nhìn kìa!) và Listen! (Nghe này!) là câu riêng, đứng trước câu tả việc đang xảy ra trước mắt hay đang nghe thấy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "now · at the moment · today · Look! · Listen! + S + be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMP8TAB96C61YCC6GY6X",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số từ thường xuất hiện cùng thì tiếp diễn vì chúng chỉ đúng thời điểm này: now, at the moment, today thường đứng cuối câu; Look! (Nhìn kìa!) và Listen! (Nghe này!) là câu riêng, đứng trước câu tả việc đang xảy ra trước mắt hay đang nghe thấy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc now · at the moment · today · Look! · Listen! + S + be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMP9NC30YK2KRBAYD0PK": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMPH84EFZZ5EB4EY1WB0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMPH84EFZZ5EB4EY1WB0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMPH84EFZZ5EB4EY1WB1",
+          "blankStart": 15,
+          "blankEnd": 27,
+          "options": [
+            "this a hotel",
+            "a hotel this",
+            "a this hotel",
+            "hotel a this"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«this» ở cuối cụm «a hotel this», sau «hotel».",
+            "Trong câu này dùng «a hotel this». Thì hiện tại tiếp diễn dùng cho việc tạm thời, chỉ kéo dài một thời gian rồi dừng, thường kèm this week, this month, this summer. Nó cũng dùng cho tình huống đang dần thay đổi, hay gặp nhất là getting + tính từ, nghĩa là đang dần trở nên: It's getting cold (Trời đang lạnh dần).",
+            "«this» đứng sau «hotel» theo trật tự «a hotel this».",
+            "Đặt «a» trước «hotel» trong cụm «a hotel this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMPH84EFZZ5EB4EY1WB0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMPH84EFZZ5EB4EY1WB2",
+          "blankStart": 14,
+          "blankEnd": 28,
+          "options": [
+            "from home this",
+            "home from this",
+            "this from home",
+            "from this home"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «from home this». Thì hiện tại tiếp diễn dùng cho việc tạm thời, chỉ kéo dài một thời gian rồi dừng, thường kèm this week, this month, this summer. Nó cũng dùng cho tình huống đang dần thay đổi, hay gặp nhất là getting + tính từ, nghĩa là đang dần trở nên: It's getting cold (Trời đang lạnh dần).",
+            "Đặt «from» trước «home» trong cụm «from home this».",
+            "«this» ở cuối cụm «from home this», sau «home».",
+            "«this» đứng sau «home» theo trật tự «from home this»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMPH84EFZZ5EB4EY1WB0-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMPH84EFZZ5EB4EY1WB6",
+          "tokens": [
+            "My",
+            "brother",
+            "is",
+            "staying",
+            "us",
+            "with",
+            "this",
+            "summer."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "with us this",
+            "with this us",
+            "this with us"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «with» trước «us» trong cụm «with us this». Thì hiện tại tiếp diễn dùng cho việc tạm thời, chỉ kéo dài một thời gian rồi dừng, thường kèm this week, this month, this summer. Nó cũng dùng cho tình huống đang dần thay đổi, hay gặp nhất là getting + tính từ, nghĩa là đang dần trở nên: It's getting cold (Trời đang lạnh dần)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + V-ing + this week / this month… · S + be + getting + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMPH84EFZZ5EB4EY1WB1",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thì hiện tại tiếp diễn dùng cho việc tạm thời, chỉ kéo dài một thời gian rồi dừng, thường kèm this week, this month, this summer. Nó cũng dùng cho tình huống đang dần thay đổi, hay gặp nhất là getting + tính từ, nghĩa là đang dần trở nên: It's getting cold (Trời đang lạnh dần).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + V-ing + this week / this month… · S + be + getting + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMPH84EFZZ5EB4EY1WB1": [
+            {
+              "start": 15,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMPH84EFZZ5EB4EY1WB2": [
+            {
+              "start": 14,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMPH84EFZZ5EB4EY1WB6": [
+            {
+              "start": 22,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMQ1EN5JQSZ0V0XA193T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMQ1EN5JQSZ0V0XA193T-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMQ2B09GYCCHKPNBYE7C",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "drinks every tea",
+            "drinks tea every",
+            "every drinks tea",
+            "tea drinks every"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«every» đứng sau «tea» theo trật tự «drinks tea every».",
+            "Trong câu này dùng «drinks tea every». Trước khi chọn thì, hãy tự hỏi: việc này lặp lại thường xuyên hay đang diễn ra ngay lúc nói? Thói quen, việc lặp lại, điều luôn đúng dùng hiện tại đơn (He cooks). Việc đã bắt đầu, chưa xong và đang diễn ra khi bạn nói dùng hiện tại tiếp diễn (He is cooking). Cùng một việc có thể dùng cả hai thì với nghĩa khác nhau.",
+            "«every» ở cuối cụm «drinks tea every», sau «tea».",
+            "Đặt «drinks» trước «tea» trong cụm «drinks tea every»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMQ1EN5JQSZ0V0XA193T-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMQ3NX13KBGXRA9KXG8P",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "she now is",
+            "now she is",
+            "is now she",
+            "now is she"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «now» trước «she» trong cụm «now she is».",
+            "Trong câu này dùng «now she is». Trước khi chọn thì, hãy tự hỏi: việc này lặp lại thường xuyên hay đang diễn ra ngay lúc nói? Thói quen, việc lặp lại, điều luôn đúng dùng hiện tại đơn (He cooks). Việc đã bắt đầu, chưa xong và đang diễn ra khi bạn nói dùng hiện tại tiếp diễn (He is cooking). Cùng một việc có thể dùng cả hai thì với nghĩa khác nhau.",
+            "«is» ở cuối cụm «now she is», sau «she».",
+            "«is» đứng sau «she» theo trật tự «now she is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMQ1EN5JQSZ0V0XA193T-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMQ4N8FBNV43JRZCXMND",
+          "tokens": [
+            "He",
+            "teaching",
+            "is",
+            "a",
+            "class",
+            "at",
+            "the",
+            "moment."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is a teaching",
+            "a is teaching",
+            "is teaching a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «teaching» trong cụm «is teaching a». Trước khi chọn thì, hãy tự hỏi: việc này lặp lại thường xuyên hay đang diễn ra ngay lúc nói? Thói quen, việc lặp lại, điều luôn đúng dùng hiện tại đơn (He cooks). Việc đã bắt đầu, chưa xong và đang diễn ra khi bạn nói dùng hiện tại tiếp diễn (He is cooking). Cùng một việc có thể dùng cả hai thì với nghĩa khác nhau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V / V-s (thói quen) ↔ S + be + V-ing (đang diễn ra)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMQ2B09GYCCHKPNBYE7C",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trước khi chọn thì, hãy tự hỏi: việc này lặp lại thường xuyên hay đang diễn ra ngay lúc nói? Thói quen, việc lặp lại, điều luôn đúng dùng hiện tại đơn (He cooks). Việc đã bắt đầu, chưa xong và đang diễn ra khi bạn nói dùng hiện tại tiếp diễn (He is cooking). Cùng một việc có thể dùng cả hai thì với nghĩa khác nhau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V / V-s (thói quen) ↔ S + be + V-ing (đang diễn ra)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMQ2B09GYCCHKPNBYE7C": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMQ3NX13KBGXRA9KXG8P": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMQ4N8FBNV43JRZCXMND": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMQF6CRH9QX0802NDBK7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMQF6CRH9QX0802NDBK7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMQF6CRH9QX0802NDBKC",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "tennis at the",
+            "the tennis at",
+            "tennis the at",
+            "at tennis the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «tennis at the». Nhiều câu có sẵn từ gợi ý thì. Every day, every week, on Mondays, once a week, at the weekend, usually nói việc xảy ra nhiều lần nên hợp với hiện tại đơn. Now, right now, at the moment chỉ đúng lúc đang nói nên hợp với hiện tại tiếp diễn. Câu không có dấu hiệu thì dựa vào nghĩa: lặp lại hay đang diễn ra.",
+            "«the» ở cuối cụm «tennis at the», sau «at».",
+            "«the» đứng sau «at» theo trật tự «tennis at the».",
+            "Đặt «tennis» trước «at» trong cụm «tennis at the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMQF6CRH9QX0802NDBK7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMQF6CRH9QX0802NDBKD",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "the now manager",
+            "now the manager",
+            "now manager the",
+            "manager now the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «now» trước «the» trong cụm «now the manager».",
+            "Trong câu này dùng «now the manager». Nhiều câu có sẵn từ gợi ý thì. Every day, every week, on Mondays, once a week, at the weekend, usually nói việc xảy ra nhiều lần nên hợp với hiện tại đơn. Now, right now, at the moment chỉ đúng lúc đang nói nên hợp với hiện tại tiếp diễn. Câu không có dấu hiệu thì dựa vào nghĩa: lặp lại hay đang diễn ra.",
+            "«manager» đứng sau «the» theo trật tự «now the manager».",
+            "«manager» ở cuối cụm «now the manager», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMQF6CRH9QX0802NDBK7-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMQQ6QQT1PS1X15FKKRV",
+          "tokens": [
+            "I",
+            "don't",
+            "go",
+            "at",
+            "shopping",
+            "the",
+            "weekend."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "shopping at the",
+            "shopping the at",
+            "the shopping at"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «shopping» trước «at» trong cụm «shopping at the». Nhiều câu có sẵn từ gợi ý thì. Every day, every week, on Mondays, once a week, at the weekend, usually nói việc xảy ra nhiều lần nên hợp với hiện tại đơn. Now, right now, at the moment chỉ đúng lúc đang nói nên hợp với hiện tại tiếp diễn. Câu không có dấu hiệu thì dựa vào nghĩa: lặp lại hay đang diễn ra."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "every day / usually → V(-s) · now / at the moment → be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMQF6CRH9QX0802NDBK8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Nhiều câu có sẵn từ gợi ý thì. Every day, every week, on Mondays, once a week, at the weekend, usually nói việc xảy ra nhiều lần nên hợp với hiện tại đơn. Now, right now, at the moment chỉ đúng lúc đang nói nên hợp với hiện tại tiếp diễn. Câu không có dấu hiệu thì dựa vào nghĩa: lặp lại hay đang diễn ra.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc every day / usually → V(-s) · now / at the moment → be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMQF6CRH9QX0802NDBKC": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMQF6CRH9QX0802NDBKD": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMQTPDYNDMK3JWVPPR1X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMQTPDYNDMK3JWVPPR1X-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMQTPDYNDMK3JWVPPR21",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "week he's working",
+            "working week he's",
+            "he's week working",
+            "week working he's"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «week he's working». Hiện tại đơn dùng cho trạng thái lâu dài như sống ở đâu, làm ở đâu: I live in Hue. Hiện tại tiếp diễn dùng cho việc tạm thời, chỉ diễn ra trong khoảng thời gian này rồi kết thúc: I'm living in Hue this year. Cả hai câu đều đúng ngữ pháp; thì bạn chọn cho người nghe biết đó là chuyện lâu dài hay tạm thời.",
+            "«working» ở cuối cụm «week he's working», sau «he's».",
+            "Đặt «week» trước «he's» trong cụm «week he's working».",
+            "«working» đứng sau «he's» theo trật tự «week he's working»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMQTPDYNDMK3JWVPPR1X-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMR1KPPD8ME93S65JGTH",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "live parents in",
+            "in parents live",
+            "parents in live",
+            "parents live in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «parents» trước «live» trong cụm «parents live in».",
+            "«in» ở cuối cụm «parents live in», sau «live».",
+            "«in» đứng sau «live» theo trật tự «parents live in».",
+            "Trong câu này dùng «parents live in». Hiện tại đơn dùng cho trạng thái lâu dài như sống ở đâu, làm ở đâu: I live in Hue. Hiện tại tiếp diễn dùng cho việc tạm thời, chỉ diễn ra trong khoảng thời gian này rồi kết thúc: I'm living in Hue this year. Cả hai câu đều đúng ngữ pháp; thì bạn chọn cho người nghe biết đó là chuyện lâu dài hay tạm thời."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMQTPDYNDMK3JWVPPR1X-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMR1KPPD8ME93S65JGTJ",
+          "tokens": [
+            "My",
+            "brother",
+            "working",
+            "is",
+            "in",
+            "a",
+            "restaurant",
+            "this",
+            "summer."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "in is working",
+            "is in working",
+            "is working in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «working» trong cụm «is working in». Hiện tại đơn dùng cho trạng thái lâu dài như sống ở đâu, làm ở đâu: I live in Hue. Hiện tại tiếp diễn dùng cho việc tạm thời, chỉ diễn ra trong khoảng thời gian này rồi kết thúc: I'm living in Hue this year. Cả hai câu đều đúng ngữ pháp; thì bạn chọn cho người nghe biết đó là chuyện lâu dài hay tạm thời."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + live / work(s) (lâu dài) ↔ S + be + living / working + this week… (tạm thời)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMQTPDYNDMK3JWVPPR1Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hiện tại đơn dùng cho trạng thái lâu dài như sống ở đâu, làm ở đâu: I live in Hue. Hiện tại tiếp diễn dùng cho việc tạm thời, chỉ diễn ra trong khoảng thời gian này rồi kết thúc: I'm living in Hue this year. Cả hai câu đều đúng ngữ pháp; thì bạn chọn cho người nghe biết đó là chuyện lâu dài hay tạm thời.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + live / work(s) (lâu dài) ↔ S + be + living / working + this week… (tạm thời)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMQTPDYNDMK3JWVPPR21": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMRCNQ89SXC82F0QSX6Q",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMRCNQ89SXC82F0QSX6Q-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMRE46S0N0TW3P10GSKF",
+          "blankStart": 2,
+          "blankEnd": 23,
+          "options": [
+            "understand don't this",
+            "don't understand this",
+            "this don't understand",
+            "don't this understand"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «don't» trước «understand» trong cụm «don't understand this».",
+            "Trong câu này dùng «don't understand this». Phần lớn động từ chỉ hành động có bắt đầu, kéo dài và kết thúc (cook, read, play) nên dùng tiếp diễn được. Một số động từ chỉ trạng thái trong đầu hay cảm xúc: know (biết), understand (hiểu), like (thích), want (muốn). Trạng thái không diễn ra từng bước, nên các động từ này thường dùng hiện tại đơn dù nói về ngay lúc này.",
+            "«this» ở cuối cụm «don't understand this», sau «understand».",
+            "«this» đứng sau «understand» theo trật tự «don't understand this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMRCNQ89SXC82F0QSX6Q-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMRGPJ3C0B6TC26GSZ7G",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "you know that",
+            "know you that",
+            "you that know",
+            "that you know"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you know that». Phần lớn động từ chỉ hành động có bắt đầu, kéo dài và kết thúc (cook, read, play) nên dùng tiếp diễn được. Một số động từ chỉ trạng thái trong đầu hay cảm xúc: know (biết), understand (hiểu), like (thích), want (muốn). Trạng thái không diễn ra từng bước, nên các động từ này thường dùng hiện tại đơn dù nói về ngay lúc này.",
+            "Đặt «you» trước «know» trong cụm «you know that».",
+            "«that» đứng sau «know» theo trật tự «you know that».",
+            "«that» ở cuối cụm «you know that», sau «know»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMRCNQ89SXC82F0QSX6Q-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMRHQ8BHPWPK9MDMM9C5",
+          "tokens": [
+            "Does",
+            "know",
+            "she",
+            "the",
+            "answer?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the she know",
+            "she the know",
+            "she know the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «she» trước «know» trong cụm «she know the». Phần lớn động từ chỉ hành động có bắt đầu, kéo dài và kết thúc (cook, read, play) nên dùng tiếp diễn được. Một số động từ chỉ trạng thái trong đầu hay cảm xúc: know (biết), understand (hiểu), like (thích), want (muốn). Trạng thái không diễn ra từng bước, nên các động từ này thường dùng hiện tại đơn dù nói về ngay lúc này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + know / understand / like / want (+ -s) — không dùng be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMRCNQ89SXC82F0QSX6R",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Phần lớn động từ chỉ hành động có bắt đầu, kéo dài và kết thúc (cook, read, play) nên dùng tiếp diễn được. Một số động từ chỉ trạng thái trong đầu hay cảm xúc: know (biết), understand (hiểu), like (thích), want (muốn). Trạng thái không diễn ra từng bước, nên các động từ này thường dùng hiện tại đơn dù nói về ngay lúc này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + know / understand / like / want (+ -s) — không dùng be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMRE46S0N0TW3P10GSKF": [
+            {
+              "start": 2,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMRNWYQ2MYX35V141HZK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMRNWYQ2MYX35V141HZK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMRNWYQ2MYX35V141HZQ",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "thinking a about",
+            "about thinking a",
+            "a thinking about",
+            "thinking about a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«a» đứng sau «about» theo trật tự «thinking about a».",
+            "Đặt «thinking» trước «about» trong cụm «thinking about a».",
+            "«a» ở cuối cụm «thinking about a», sau «about».",
+            "Trong câu này dùng «thinking about a». Have và think có hai nghĩa. Have nghĩa là có thì chỉ trạng thái, dùng hiện tại đơn; have nghĩa là ăn, uống, trải qua (have lunch, have a shower, have a good time) là hành động, dùng tiếp diễn được. Think nghĩa là cho rằng (nêu ý kiến) dùng hiện tại đơn; think about nghĩa là đang cân nhắc, đang nghĩ về thì dùng tiếp diễn được."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMRNWYQ2MYX35V141HZK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMRNWYQ2MYX35V141HZS",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "thinking about a",
+            "thinking a about",
+            "about thinking a",
+            "a thinking about"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «thinking about a». Have và think có hai nghĩa. Have nghĩa là có thì chỉ trạng thái, dùng hiện tại đơn; have nghĩa là ăn, uống, trải qua (have lunch, have a shower, have a good time) là hành động, dùng tiếp diễn được. Think nghĩa là cho rằng (nêu ý kiến) dùng hiện tại đơn; think about nghĩa là đang cân nhắc, đang nghĩ về thì dùng tiếp diễn được.",
+            "«a» đứng sau «about» theo trật tự «thinking about a».",
+            "Đặt «thinking» trước «about» trong cụm «thinking about a».",
+            "«a» ở cuối cụm «thinking about a», sau «about»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMRNWYQ2MYX35V141HZK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMS0991Y5Y6CFHQ9Q8A1",
+          "tokens": [
+            "The",
+            "kids",
+            "are",
+            "lunch",
+            "having",
+            "in",
+            "the",
+            "canteen."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "having lunch in",
+            "in having lunch",
+            "having in lunch"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «having» trước «lunch» trong cụm «having lunch in». Have và think có hai nghĩa. Have nghĩa là có thì chỉ trạng thái, dùng hiện tại đơn; have nghĩa là ăn, uống, trải qua (have lunch, have a shower, have a good time) là hành động, dùng tiếp diễn được. Think nghĩa là cho rằng (nêu ý kiến) dùng hiện tại đơn; think about nghĩa là đang cân nhắc, đang nghĩ về thì dùng tiếp diễn được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have (có) / think (cho rằng) → V · have lunch / think about → be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMRNWYQ2MYX35V141HZM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Have và think có hai nghĩa. Have nghĩa là có thì chỉ trạng thái, dùng hiện tại đơn; have nghĩa là ăn, uống, trải qua (have lunch, have a shower, have a good time) là hành động, dùng tiếp diễn được. Think nghĩa là cho rằng (nêu ý kiến) dùng hiện tại đơn; think about nghĩa là đang cân nhắc, đang nghĩ về thì dùng tiếp diễn được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have (có) / think (cho rằng) → V · have lunch / think about → be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMRNWYQ2MYX35V141HZQ": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMRNWYQ2MYX35V141HZS": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMNV4TPG19095Y9C71AS",
+        "sourceKey": "mixed-01M94NSMNV4TPG19095Y9C71AS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMNV4TPG19095Y9C71AS",
+        "sourceKey": "mixed-01M94NSMNV4TPG19095Y9C71AS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMP7DQ9EJQNEG58P059W",
+        "sourceKey": "mixed-01M94NSMP7DQ9EJQNEG58P059W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMP7DQ9EJQNEG58P059W",
+        "sourceKey": "mixed-01M94NSMP7DQ9EJQNEG58P059W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMPH84EFZZ5EB4EY1WB0",
+        "sourceKey": "mixed-01M94NSMPH84EFZZ5EB4EY1WB0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMPH84EFZZ5EB4EY1WB0",
+        "sourceKey": "mixed-01M94NSMPH84EFZZ5EB4EY1WB0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMQ1EN5JQSZ0V0XA193T",
+        "sourceKey": "mixed-01M94NSMQ1EN5JQSZ0V0XA193T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMQ1EN5JQSZ0V0XA193T",
+        "sourceKey": "mixed-01M94NSMQ1EN5JQSZ0V0XA193T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMQF6CRH9QX0802NDBK7",
+        "sourceKey": "mixed-01M94NSMQF6CRH9QX0802NDBK7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMQF6CRH9QX0802NDBK7",
+        "sourceKey": "mixed-01M94NSMQF6CRH9QX0802NDBK7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMQTPDYNDMK3JWVPPR1X",
+        "sourceKey": "mixed-01M94NSMQTPDYNDMK3JWVPPR1X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMQTPDYNDMK3JWVPPR1X",
+        "sourceKey": "mixed-01M94NSMQTPDYNDMK3JWVPPR1X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMRCNQ89SXC82F0QSX6Q",
+        "sourceKey": "mixed-01M94NSMRCNQ89SXC82F0QSX6Q-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMRCNQ89SXC82F0QSX6Q",
+        "sourceKey": "mixed-01M94NSMRCNQ89SXC82F0QSX6Q-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMRNWYQ2MYX35V141HZK",
+        "sourceKey": "mixed-01M94NSMRNWYQ2MYX35V141HZK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMRNWYQ2MYX35V141HZK",
+        "sourceKey": "mixed-01M94NSMRNWYQ2MYX35V141HZK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

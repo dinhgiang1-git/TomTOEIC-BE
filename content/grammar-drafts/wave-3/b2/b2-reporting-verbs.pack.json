@@ -1,0 +1,594 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-reporting-verbs",
+  "lessonId": "01M9N7YG5T6559DX6FD5BMYN55",
+  "sourceSha256": "417db814f399285b2a38deb13982e76f40a125592671532121755eb8f4224fa5",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YG5V6Q9WD47E56HF9NHV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG5V6Q9WD47E56HF9NHV-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG5WWVMCSMB8VQ6F36VM",
+          "blankStart": 27,
+          "blankEnd": 39,
+          "options": [
+            "staff to not",
+            "not staff to",
+            "staff not to",
+            "to staff not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «not» theo trật tự «staff not to».",
+            "Đặt «staff» trước «not» trong cụm «staff not to».",
+            "Trong câu này dùng «staff not to». Khi kể lại một lời khuyên, lời cảnh báo, lời nhắc hay lời mời, bạn có thể dùng advise, warn, remind hoặc invite thay cho said hay told. Cách đặt câu giống told me to wait: ngay sau động từ là người nghe (tân ngữ như me, us, the staff), rồi mới đến to V. Ví dụ lời gốc You should rest được kể lại thành She advised me to rest.",
+            "«to» ở cuối cụm «staff not to», sau «not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG5V6Q9WD47E56HF9NHV-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG5XJQY7A8B8CEFAQ74Z",
+          "blankStart": 17,
+          "blankEnd": 33,
+          "options": [
+            "to customers not",
+            "customers to not",
+            "customers not to",
+            "not customers to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «customers not to», sau «not».",
+            "«to» đứng sau «not» theo trật tự «customers not to».",
+            "Trong câu này dùng «customers not to». Khi kể lại một lời khuyên, lời cảnh báo, lời nhắc hay lời mời, bạn có thể dùng advise, warn, remind hoặc invite thay cho said hay told. Cách đặt câu giống told me to wait: ngay sau động từ là người nghe (tân ngữ như me, us, the staff), rồi mới đến to V. Ví dụ lời gốc You should rest được kể lại thành She advised me to rest.",
+            "Đặt «customers» trước «not» trong cụm «customers not to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG5V6Q9WD47E56HF9NHV-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YG5ZCD6031JTNTT2VJ05",
+          "tokens": [
+            "The",
+            "IT",
+            "team",
+            "warned",
+            "not",
+            "everyone",
+            "to",
+            "open",
+            "the",
+            "attachment."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "to everyone not",
+            "everyone to not",
+            "everyone not to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «everyone» trước «not» trong cụm «everyone not to». Khi kể lại một lời khuyên, lời cảnh báo, lời nhắc hay lời mời, bạn có thể dùng advise, warn, remind hoặc invite thay cho said hay told. Cách đặt câu giống told me to wait: ngay sau động từ là người nghe (tân ngữ như me, us, the staff), rồi mới đến to V. Ví dụ lời gốc You should rest được kể lại thành She advised me to rest."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + advise / warn / remind / invite + O + (not) to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG5WWVMCSMB8VQ6F36VK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể lại một lời khuyên, lời cảnh báo, lời nhắc hay lời mời, bạn có thể dùng advise, warn, remind hoặc invite thay cho said hay told. Cách đặt câu giống told me to wait: ngay sau động từ là người nghe (tân ngữ như me, us, the staff), rồi mới đến to V. Ví dụ lời gốc You should rest được kể lại thành She advised me to rest.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + advise / warn / remind / invite + O + (not) to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG5WWVMCSMB8VQ6F36VM": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG5XJQY7A8B8CEFAQ74Z": [
+            {
+              "start": 17,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG69677AJW0RTJC72NN6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG69677AJW0RTJC72NN6-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG6BF21AP8DZN0DAJQ68",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "promised to not",
+            "not promised to",
+            "to promised not",
+            "promised not to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «not» theo trật tự «promised not to».",
+            "Đặt «promised» trước «not» trong cụm «promised not to».",
+            "«to» ở cuối cụm «promised not to», sau «not».",
+            "Trong câu này dùng «promised not to». Bốn động từ này kể lại việc chính người nói sẽ làm: hứa, đồng ý, ngỏ ý làm giúp hoặc từ chối. Vì người làm việc là chủ ngữ, to V đứng ngay sau động từ, không có ai chen vào giữa. Ví dụ lời gốc I'll call you back được kể lại thành He promised to call me back."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG69677AJW0RTJC72NN6-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9N7YG6CCZ2MRT12MABBEQGJ",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "hotel to agree",
+            "agree hotel to",
+            "hotel agree to",
+            "to hotel agree"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «agree» theo trật tự «hotel agree to».",
+            "Đặt «hotel» trước «agree» trong cụm «hotel agree to».",
+            "Trong câu này dùng «hotel agree to». Bốn động từ này kể lại việc chính người nói sẽ làm: hứa, đồng ý, ngỏ ý làm giúp hoặc từ chối. Vì người làm việc là chủ ngữ, to V đứng ngay sau động từ, không có ai chen vào giữa. Ví dụ lời gốc I'll call you back được kể lại thành He promised to call me back.",
+            "«to» ở cuối cụm «hotel agree to», sau «agree»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG69677AJW0RTJC72NN6-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9N7YG6F8P9HVES7H3EF8MVK",
+          "tokens": [
+            "He",
+            "not",
+            "promised",
+            "to",
+            "mention",
+            "the",
+            "price",
+            "to",
+            "other",
+            "clients."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "promised not to",
+            "to promised not",
+            "promised to not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «promised» trước «not» trong cụm «promised not to». Bốn động từ này kể lại việc chính người nói sẽ làm: hứa, đồng ý, ngỏ ý làm giúp hoặc từ chối. Vì người làm việc là chủ ngữ, to V đứng ngay sau động từ, không có ai chen vào giữa. Ví dụ lời gốc I'll call you back được kể lại thành He promised to call me back."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + promise / agree / offer / refuse + (not) to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG6A92RDQECRVGYY569W",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bốn động từ này kể lại việc chính người nói sẽ làm: hứa, đồng ý, ngỏ ý làm giúp hoặc từ chối. Vì người làm việc là chủ ngữ, to V đứng ngay sau động từ, không có ai chen vào giữa. Ví dụ lời gốc I'll call you back được kể lại thành He promised to call me back.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + promise / agree / offer / refuse + (not) to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG6BF21AP8DZN0DAJQ68": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG6CCZ2MRT12MABBEQGJ": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG6PJM226X6EN0W33Q1W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG6PJM226X6EN0W33Q1W-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG6X3T98WB1QM8HD8H0A",
+          "blankStart": 4,
+          "blankEnd": 27,
+          "options": [
+            "anyone suggest changing",
+            "changing anyone suggest",
+            "suggest anyone changing",
+            "anyone changing suggest"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «anyone suggest changing». Admit kể lại lời thừa nhận đã làm một việc, còn deny kể lại lời chối. Việc được nhận hay bị chối là V-ing hoặc một danh từ: He admitted making a mistake hay He admitted his mistake. Suggest kể lại lời rủ mọi người cùng làm gì (lời gốc Let's… hoặc Why don't we…?) và cũng đi với V-ing: She suggested ordering pizza.",
+            "«changing» ở cuối cụm «anyone suggest changing», sau «suggest».",
+            "Đặt «anyone» trước «suggest» trong cụm «anyone suggest changing».",
+            "«changing» đứng sau «suggest» theo trật tự «anyone suggest changing»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG6PJM226X6EN0W33Q1W-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG6QRRTPAT7RESTD8CPB",
+          "blankStart": 5,
+          "blankEnd": 27,
+          "options": [
+            "admitted to forgetting",
+            "admitted forgetting to",
+            "to admitted forgetting",
+            "forgetting admitted to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «forgetting» theo trật tự «admitted forgetting to».",
+            "Trong câu này dùng «admitted forgetting to». Admit kể lại lời thừa nhận đã làm một việc, còn deny kể lại lời chối. Việc được nhận hay bị chối là V-ing hoặc một danh từ: He admitted making a mistake hay He admitted his mistake. Suggest kể lại lời rủ mọi người cùng làm gì (lời gốc Let's… hoặc Why don't we…?) và cũng đi với V-ing: She suggested ordering pizza.",
+            "«to» ở cuối cụm «admitted forgetting to», sau «forgetting».",
+            "Đặt «admitted» trước «forgetting» trong cụm «admitted forgetting to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG6PJM226X6EN0W33Q1W-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG6QRRTPAT7RESTD8CPC",
+          "tokens": [
+            "The",
+            "denied",
+            "driver",
+            "hitting",
+            "the",
+            "parked",
+            "car."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "hitting driver denied",
+            "driver denied hitting",
+            "driver hitting denied"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «driver» trước «denied» trong cụm «driver denied hitting». Admit kể lại lời thừa nhận đã làm một việc, còn deny kể lại lời chối. Việc được nhận hay bị chối là V-ing hoặc một danh từ: He admitted making a mistake hay He admitted his mistake. Suggest kể lại lời rủ mọi người cùng làm gì (lời gốc Let's… hoặc Why don't we…?) và cũng đi với V-ing: She suggested ordering pizza."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + admit / deny + V-ing / N · S + suggest + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG6QRRTPAT7RESTD8CPB",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Admit kể lại lời thừa nhận đã làm một việc, còn deny kể lại lời chối. Việc được nhận hay bị chối là V-ing hoặc một danh từ: He admitted making a mistake hay He admitted his mistake. Suggest kể lại lời rủ mọi người cùng làm gì (lời gốc Let's… hoặc Why don't we…?) và cũng đi với V-ing: She suggested ordering pizza.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + admit / deny + V-ing / N · S + suggest + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG6QRRTPAT7RESTD8CPB": [
+            {
+              "start": 5,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG6QRRTPAT7RESTD8CPC": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG74713ZDHZSQ02NPGCS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG74713ZDHZSQ02NPGCS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG74713ZDHZSQ02NPGCT",
+          "blankStart": 23,
+          "blankEnd": 40,
+          "options": [
+            "passengers to for",
+            "to passengers for",
+            "for to passengers",
+            "to for passengers"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «to» trước «passengers» trong cụm «to passengers for».",
+            "Trong câu này dùng «to passengers for». Ba động từ này cần một giới từ đứng trước việc được nói tới: apologise for, thank ai for, accuse ai of. Sau giới từ, động từ luôn ở dạng V-ing, vì giới từ chỉ đi với danh từ hoặc V-ing. Ví dụ lời gốc Sorry I'm late được kể lại thành He apologised for being late.",
+            "«for» ở cuối cụm «to passengers for», sau «passengers».",
+            "«for» đứng sau «passengers» theo trật tự «to passengers for»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG74713ZDHZSQ02NPGCS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG77GCQ4KEM4HDD3Y7PK",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "accuse of you",
+            "you accuse of",
+            "of accuse you",
+            "accuse you of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» đứng sau «you» theo trật tự «accuse you of».",
+            "Đặt «accuse» trước «you» trong cụm «accuse you of».",
+            "«of» ở cuối cụm «accuse you of», sau «you».",
+            "Trong câu này dùng «accuse you of». Ba động từ này cần một giới từ đứng trước việc được nói tới: apologise for, thank ai for, accuse ai of. Sau giới từ, động từ luôn ở dạng V-ing, vì giới từ chỉ đi với danh từ hoặc V-ing. Ví dụ lời gốc Sorry I'm late được kể lại thành He apologised for being late."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG74713ZDHZSQ02NPGCS-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG79WCJTTF8YJ2GE4519",
+          "tokens": [
+            "The",
+            "courier",
+            "apologised",
+            "me",
+            "to",
+            "for",
+            "delivering",
+            "the",
+            "parcel",
+            "to",
+            "the",
+            "wrong",
+            "address."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "for to me",
+            "to me for",
+            "to for me"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «to» trước «me» trong cụm «to me for». Ba động từ này cần một giới từ đứng trước việc được nói tới: apologise for, thank ai for, accuse ai of. Sau giới từ, động từ luôn ở dạng V-ing, vì giới từ chỉ đi với danh từ hoặc V-ing. Ví dụ lời gốc Sorry I'm late được kể lại thành He apologised for being late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "apologise (to O) for V-ing · thank O for V-ing · accuse O of V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG74713ZDHZSQ02NPGCT",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ba động từ này cần một giới từ đứng trước việc được nói tới: apologise for, thank ai for, accuse ai of. Sau giới từ, động từ luôn ở dạng V-ing, vì giới từ chỉ đi với danh từ hoặc V-ing. Ví dụ lời gốc Sorry I'm late được kể lại thành He apologised for being late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc apologise (to O) for V-ing · thank O for V-ing · accuse O of V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG74713ZDHZSQ02NPGCT": [
+            {
+              "start": 23,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YG77GCQ4KEM4HDD3Y7PK": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YG7HHPPY3XEH010CZ4HD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YG7HHPPY3XEH010CZ4HD-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YG7MFZDKNCBV6W4M2RK1",
+          "blankStart": 14,
+          "blankEnd": 32,
+          "options": [
+            "to permit visitors",
+            "visitors permit to",
+            "permit visitors to",
+            "permit to visitors"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «permit visitors to», sau «visitors».",
+            "Đặt «permit» trước «visitors» trong cụm «permit visitors to».",
+            "Trong câu này dùng «permit visitors to». Khi nói về nội quy hay lời khuyên chung, không nhắm vào ai cụ thể, sau allow, permit, advise dùng V-ing: The gym doesn't allow wearing outdoor shoes. Khi nêu rõ người được phép hay được khuyên, đặt người đó trước rồi đến to V: The gym allows members to bring a guest. Permit nghĩa như allow nhưng trang trọng hơn, hay gặp trong nội quy và biển báo.",
+            "«to» đứng sau «visitors» theo trật tự «permit visitors to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YG7HHPPY3XEH010CZ4HD-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG7NDBZKXMEX97073WCQ",
+          "blankStart": 20,
+          "blankEnd": 37,
+          "options": [
+            "students allow to",
+            "allow to students",
+            "allow students to",
+            "to allow students"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «allow» trước «students» trong cụm «allow students to».",
+            "«to» đứng sau «students» theo trật tự «allow students to».",
+            "Trong câu này dùng «allow students to». Khi nói về nội quy hay lời khuyên chung, không nhắm vào ai cụ thể, sau allow, permit, advise dùng V-ing: The gym doesn't allow wearing outdoor shoes. Khi nêu rõ người được phép hay được khuyên, đặt người đó trước rồi đến to V: The gym allows members to bring a guest. Permit nghĩa như allow nhưng trang trọng hơn, hay gặp trong nội quy và biển báo.",
+            "«to» ở cuối cụm «allow students to», sau «students»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YG7HHPPY3XEH010CZ4HD-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YG7W2XP4Q6TNNKNGRS1Q",
+          "tokens": [
+            "The",
+            "school",
+            "doesn't",
+            "students",
+            "allow",
+            "to",
+            "use",
+            "phones",
+            "during",
+            "lessons."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "allow students to",
+            "allow to students",
+            "to allow students"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «allow» trước «students» trong cụm «allow students to». Khi nói về nội quy hay lời khuyên chung, không nhắm vào ai cụ thể, sau allow, permit, advise dùng V-ing: The gym doesn't allow wearing outdoor shoes. Khi nêu rõ người được phép hay được khuyên, đặt người đó trước rồi đến to V: The gym allows members to bring a guest. Permit nghĩa như allow nhưng trang trọng hơn, hay gặp trong nội quy và biển báo."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "allow / permit / advise + V-ing ↔ allow / permit / advise + O + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YG7JJ1BS36DJ1MYQCZBM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói về nội quy hay lời khuyên chung, không nhắm vào ai cụ thể, sau allow, permit, advise dùng V-ing: The gym doesn't allow wearing outdoor shoes. Khi nêu rõ người được phép hay được khuyên, đặt người đó trước rồi đến to V: The gym allows members to bring a guest. Permit nghĩa như allow nhưng trang trọng hơn, hay gặp trong nội quy và biển báo.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc allow / permit / advise + V-ing ↔ allow / permit / advise + O + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YG7MFZDKNCBV6W4M2RK1": [
+            {
+              "start": 14,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YG5V6Q9WD47E56HF9NHV",
+        "sourceKey": "mixed-01M9N7YG5V6Q9WD47E56HF9NHV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG5V6Q9WD47E56HF9NHV",
+        "sourceKey": "mixed-01M9N7YG5V6Q9WD47E56HF9NHV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG69677AJW0RTJC72NN6",
+        "sourceKey": "mixed-01M9N7YG69677AJW0RTJC72NN6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG69677AJW0RTJC72NN6",
+        "sourceKey": "mixed-01M9N7YG69677AJW0RTJC72NN6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG6PJM226X6EN0W33Q1W",
+        "sourceKey": "mixed-01M9N7YG6PJM226X6EN0W33Q1W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG6PJM226X6EN0W33Q1W",
+        "sourceKey": "mixed-01M9N7YG6PJM226X6EN0W33Q1W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG74713ZDHZSQ02NPGCS",
+        "sourceKey": "mixed-01M9N7YG74713ZDHZSQ02NPGCS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG74713ZDHZSQ02NPGCS",
+        "sourceKey": "mixed-01M9N7YG74713ZDHZSQ02NPGCS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YG7HHPPY3XEH010CZ4HD",
+        "sourceKey": "mixed-01M9N7YG7HHPPY3XEH010CZ4HD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YG7HHPPY3XEH010CZ4HD",
+        "sourceKey": "mixed-01M9N7YG7HHPPY3XEH010CZ4HD-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

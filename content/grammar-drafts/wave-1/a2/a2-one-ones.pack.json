@@ -1,0 +1,564 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-one-ones",
+  "lessonId": "01M9EYZ2K8YAKYQ0YX125AY5DX",
+  "sourceSha256": "261940812d399dc6bc4078a6b5914fcaa6d0fc6c119c8ef3424ace53d63a3a59",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2K8YAKYQ0YX125AY5DY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2K8YAKYQ0YX125AY5DY-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2KBRZDGAEX5CG23KAJA",
+          "blankStart": 34,
+          "blankEnd": 50,
+          "options": [
+            "there's one next",
+            "there's next one",
+            "next there's one",
+            "one there's next"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «there's one next». One thay cho a / an + danh từ đếm được số ít để tránh lặp lại: I need a pen → I need one. One đã mang nghĩa một cái nên khi đứng một mình không có a, an phía trước. Phân biệt với it: it chỉ đúng vật vừa nhắc tới, còn one chỉ một vật bất kỳ cùng loại.",
+            "«next» đứng sau «one» theo trật tự «there's one next».",
+            "«next» ở cuối cụm «there's one next», sau «one».",
+            "Đặt «there's» trước «one» trong cụm «there's one next»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2K8YAKYQ0YX125AY5DY-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2KD2YPQZ7QFXMRRZTYY",
+          "blankStart": 28,
+          "blankEnd": 39,
+          "options": [
+            "for get one",
+            "one get for",
+            "get one for",
+            "get for one"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«for» ở cuối cụm «get one for», sau «one».",
+            "Đặt «get» trước «one» trong cụm «get one for».",
+            "Trong câu này dùng «get one for». One thay cho a / an + danh từ đếm được số ít để tránh lặp lại: I need a pen → I need one. One đã mang nghĩa một cái nên khi đứng một mình không có a, an phía trước. Phân biệt với it: it chỉ đúng vật vừa nhắc tới, còn one chỉ một vật bất kỳ cùng loại.",
+            "«for» đứng sau «one» theo trật tự «get one for»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2K8YAKYQ0YX125AY5DY-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2KGMRW85D9PYXGSF127",
+          "tokens": [
+            "My",
+            "phone",
+            "is",
+            "broken,",
+            "so",
+            "I",
+            "one",
+            "need",
+            "for",
+            "tomorrow."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "need for one",
+            "for need one",
+            "need one for"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «need» trước «one» trong cụm «need one for». One thay cho a / an + danh từ đếm được số ít để tránh lặp lại: I need a pen → I need one. One đã mang nghĩa một cái nên khi đứng một mình không có a, an phía trước. Phân biệt với it: it chỉ đúng vật vừa nhắc tới, còn one chỉ một vật bất kỳ cùng loại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an + N → one · N đã xác định → it",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2K9DPM86JT02ZJ1Q8FG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "One thay cho a / an + danh từ đếm được số ít để tránh lặp lại: I need a pen → I need one. One đã mang nghĩa một cái nên khi đứng một mình không có a, an phía trước. Phân biệt với it: it chỉ đúng vật vừa nhắc tới, còn one chỉ một vật bất kỳ cùng loại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an + N → one · N đã xác định → it."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2KBRZDGAEX5CG23KAJA": [
+            {
+              "start": 34,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2KD2YPQZ7QFXMRRZTYY": [
+            {
+              "start": 28,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2KWP0TEYWY3M248AVGY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2KWP0TEYWY3M248AVGY-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2M2TT5GZH2400C941FC",
+          "blankStart": 32,
+          "blankEnd": 43,
+          "options": [
+            "new the one",
+            "one the new",
+            "the one new",
+            "the new one"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «the» trước «new» trong cụm «the new one».",
+            "«one» ở cuối cụm «the new one», sau «new».",
+            "«one» đứng sau «new» theo trật tự «the new one».",
+            "Trong câu này dùng «the new one». Để nói rõ vật đó thế nào, đặt tính từ ngay trước one, phía trước vẫn là a, an hoặc the như khi có danh từ: a big bag → a big one, the blue bag → the blue one. Lúc này dùng a là đúng vì giữa a và one có tính từ; chọn a hay an theo âm đầu của tính từ: an old one, a new one."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2KWP0TEYWY3M248AVGY-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2M4DWANQJRA4D0S0BSW",
+          "blankStart": 23,
+          "blankEnd": 36,
+          "options": [
+            "one The brown",
+            "The one brown",
+            "The brown one",
+            "brown The one"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«one» ở cuối cụm «The brown one», sau «brown».",
+            "«one» đứng sau «brown» theo trật tự «The brown one».",
+            "Trong câu này dùng «The brown one». Để nói rõ vật đó thế nào, đặt tính từ ngay trước one, phía trước vẫn là a, an hoặc the như khi có danh từ: a big bag → a big one, the blue bag → the blue one. Lúc này dùng a là đúng vì giữa a và one có tính từ; chọn a hay an theo âm đầu của tính từ: an old one, a new one.",
+            "Đặt «The» trước «brown» trong cụm «The brown one»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2KWP0TEYWY3M248AVGY-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2M4DWANQJRA4D0S0BSX",
+          "tokens": [
+            "My",
+            "umbrella",
+            "broke,",
+            "so",
+            "I",
+            "bought",
+            "a",
+            "cheap",
+            "at",
+            "one",
+            "the",
+            "station."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "the one at",
+            "one at the",
+            "one the at"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «one» trước «at» trong cụm «one at the». Để nói rõ vật đó thế nào, đặt tính từ ngay trước one, phía trước vẫn là a, an hoặc the như khi có danh từ: a big bag → a big one, the blue bag → the blue one. Lúc này dùng a là đúng vì giữa a và one có tính từ; chọn a hay an theo âm đầu của tính từ: an old one, a new one."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an + Adj + one · the + Adj + one",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2KXWFT58GAWGGB7HMKN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói rõ vật đó thế nào, đặt tính từ ngay trước one, phía trước vẫn là a, an hoặc the như khi có danh từ: a big bag → a big one, the blue bag → the blue one. Lúc này dùng a là đúng vì giữa a và one có tính từ; chọn a hay an theo âm đầu của tính từ: an old one, a new one.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an + Adj + one · the + Adj + one."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ2MG08ZS068VE33XEX4C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2MG08ZS068VE33XEX4C-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2MHPT6WPYNHCNF7SW4G",
+          "blankStart": 28,
+          "blankEnd": 42,
+          "options": [
+            "the brown ones",
+            "brown the ones",
+            "the ones brown",
+            "ones the brown"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the brown ones». Khi danh từ được thay ở số nhiều, dùng ones thay cho one. Ones thường đi sau tính từ (new ones, the red ones) hoặc sau these, those. Vì là số nhiều nên trước tính từ + ones không có a: I need new ones.",
+            "Đặt «the» trước «brown» trong cụm «the brown ones».",
+            "«ones» đứng sau «brown» theo trật tự «the brown ones».",
+            "«ones» ở cuối cụm «the brown ones», sau «brown»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2MG08ZS068VE33XEX4C-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2MJ9MN4W8JFV6HDMZ3T",
+          "blankStart": 27,
+          "blankEnd": 39,
+          "options": [
+            "big The ones",
+            "ones The big",
+            "The big ones",
+            "The ones big"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «The» trước «big» trong cụm «The big ones».",
+            "«ones» ở cuối cụm «The big ones», sau «big».",
+            "Trong câu này dùng «The big ones». Khi danh từ được thay ở số nhiều, dùng ones thay cho one. Ones thường đi sau tính từ (new ones, the red ones) hoặc sau these, those. Vì là số nhiều nên trước tính từ + ones không có a: I need new ones.",
+            "«ones» đứng sau «big» theo trật tự «The big ones»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2MG08ZS068VE33XEX4C-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2MPSY8Y75PC7PN2QKTE",
+          "tokens": [
+            "The",
+            "green",
+            "apples",
+            "are",
+            "sour,",
+            "but",
+            "red",
+            "the",
+            "ones",
+            "are",
+            "sweet."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "the ones red",
+            "ones the red",
+            "the red ones"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «red» trong cụm «the red ones». Khi danh từ được thay ở số nhiều, dùng ones thay cho one. Ones thường đi sau tính từ (new ones, the red ones) hoặc sau these, those. Vì là số nhiều nên trước tính từ + ones không có a: I need new ones."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj + ones · the + Adj + ones · these / those ones",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2MG08ZS068VE33XEX4D",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi danh từ được thay ở số nhiều, dùng ones thay cho one. Ones thường đi sau tính từ (new ones, the red ones) hoặc sau these, those. Vì là số nhiều nên trước tính từ + ones không có a: I need new ones.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj + ones · the + Adj + ones · these / those ones."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2MHPT6WPYNHCNF7SW4G": [
+            {
+              "start": 28,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2MJ9MN4W8JFV6HDMZ3T": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2N12QMHPQX0TM3JA8TK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2N12QMHPQX0TM3JA8TK-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ2N37KC0CD3XXR5R7TBQ",
+          "blankStart": 28,
+          "blankEnd": 42,
+          "options": [
+            "ones but those",
+            "but those ones",
+            "but ones those",
+            "those but ones"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«ones» ở cuối cụm «but those ones», sau «those».",
+            "Trong câu này dùng «but those ones». One và ones đứng được sau this, that, these, those: this one, that one (số ít), these ones, those ones (số nhiều). Có thể bỏ one, ones và chỉ nói this, these. Để hỏi người khác chọn cái nào, dùng Which one? cho một vật và Which ones? cho nhiều vật; câu trả lời thường cũng có one, ones: The big one.",
+            "«ones» đứng sau «those» theo trật tự «but those ones».",
+            "Đặt «but» trước «those» trong cụm «but those ones»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2N12QMHPQX0TM3JA8TK-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ2N54WRGYPY3FZZTB42S",
+          "blankStart": 27,
+          "blankEnd": 39,
+          "options": [
+            "Which one is",
+            "one Which is",
+            "Which is one",
+            "is Which one"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Which one is». One và ones đứng được sau this, that, these, those: this one, that one (số ít), these ones, those ones (số nhiều). Có thể bỏ one, ones và chỉ nói this, these. Để hỏi người khác chọn cái nào, dùng Which one? cho một vật và Which ones? cho nhiều vật; câu trả lời thường cũng có one, ones: The big one.",
+            "Đặt «Which» trước «one» trong cụm «Which one is».",
+            "«is» đứng sau «one» theo trật tự «Which one is».",
+            "«is» ở cuối cụm «Which one is», sau «one»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2N12QMHPQX0TM3JA8TK-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ2NAVGCY8V00MM187CK0",
+          "tokens": [
+            "My",
+            "desk",
+            "that",
+            "is",
+            "one",
+            "by",
+            "the",
+            "window."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is that one",
+            "one is that",
+            "is one that"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «that» trong cụm «is that one». One và ones đứng được sau this, that, these, those: this one, that one (số ít), these ones, those ones (số nhiều). Có thể bỏ one, ones và chỉ nói this, these. Để hỏi người khác chọn cái nào, dùng Which one? cho một vật và Which ones? cho nhiều vật; câu trả lời thường cũng có one, ones: The big one."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "this / that one · these / those (ones) · Which one / ones?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2N26C3XHRSWXXV67S9E",
+        "anchorSpans": [],
+        "bulletRules": [
+          "One và ones đứng được sau this, that, these, those: this one, that one (số ít), these ones, those ones (số nhiều). Có thể bỏ one, ones và chỉ nói this, these. Để hỏi người khác chọn cái nào, dùng Which one? cho một vật và Which ones? cho nhiều vật; câu trả lời thường cũng có one, ones: The big one.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc this / that one · these / those (ones) · Which one / ones?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2N37KC0CD3XXR5R7TBQ": [
+            {
+              "start": 28,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2N54WRGYPY3FZZTB42S": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2NNKC8F6V2J5KW4Z557",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2NNKC8F6V2J5KW4Z557-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2NT3RX7FB6DX80465EW",
+          "blankStart": 27,
+          "blankEnd": 38,
+          "options": [
+            "in put them",
+            "them put in",
+            "put in them",
+            "put them in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«in» ở cuối cụm «put them in», sau «them».",
+            "Đặt «put» trước «them» trong cụm «put them in».",
+            "«in» đứng sau «them» theo trật tự «put them in».",
+            "Trong câu này dùng «put them in». One đứng một mình được, nhưng ones thì không: ones cần từ đi kèm như tính từ (new ones), these / those / which (those ones, Which ones?) hoặc the + tính từ / cụm bổ nghĩa (the red ones, the ones on the table). Khi không có từ đi kèm, dùng từ khác: some cho vài cái bất kỳ cùng loại, any cho vài cái bất kỳ trong câu phủ định, và them cho chính những vật vừa nhắc tới."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2NNKC8F6V2J5KW4Z557-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2NX9N4SSMSJHBQE967B",
+          "blankStart": 25,
+          "blankEnd": 37,
+          "options": [
+            "on left them",
+            "left them on",
+            "them left on",
+            "left on them"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«on» ở cuối cụm «left them on», sau «them».",
+            "Trong câu này dùng «left them on». One đứng một mình được, nhưng ones thì không: ones cần từ đi kèm như tính từ (new ones), these / those / which (those ones, Which ones?) hoặc the + tính từ / cụm bổ nghĩa (the red ones, the ones on the table). Khi không có từ đi kèm, dùng từ khác: some cho vài cái bất kỳ cùng loại, any cho vài cái bất kỳ trong câu phủ định, và them cho chính những vật vừa nhắc tới.",
+            "Đặt «left» trước «them» trong cụm «left them on».",
+            "«on» đứng sau «them» theo trật tự «left them on»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2NNKC8F6V2J5KW4Z557-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2NX9N4SSMSJHBQE967C",
+          "tokens": [
+            "We",
+            "need",
+            "more",
+            "chairs",
+            "for",
+            "the",
+            "meeting.",
+            "I'll",
+            "some",
+            "get",
+            "from",
+            "the",
+            "next",
+            "room."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "get some from",
+            "from get some",
+            "get from some"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «get» trước «some» trong cụm «get some from». One đứng một mình được, nhưng ones thì không: ones cần từ đi kèm như tính từ (new ones), these / those / which (those ones, Which ones?) hoặc the + tính từ / cụm bổ nghĩa (the red ones, the ones on the table). Khi không có từ đi kèm, dùng từ khác: some cho vài cái bất kỳ cùng loại, any cho vài cái bất kỳ trong câu phủ định, và them cho chính những vật vừa nhắc tới."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "some (+) · any (−) · them (vật đã xác định), không dùng ones một mình",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2NNKC8F6V2J5KW4Z558",
+        "anchorSpans": [],
+        "bulletRules": [
+          "One đứng một mình được, nhưng ones thì không: ones cần từ đi kèm như tính từ (new ones), these / those / which (those ones, Which ones?) hoặc the + tính từ / cụm bổ nghĩa (the red ones, the ones on the table). Khi không có từ đi kèm, dùng từ khác: some cho vài cái bất kỳ cùng loại, any cho vài cái bất kỳ trong câu phủ định, và them cho chính những vật vừa nhắc tới.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc some (+) · any (−) · them (vật đã xác định), không dùng ones một mình."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2K8YAKYQ0YX125AY5DY",
+        "sourceKey": "mixed-01M9EYZ2K8YAKYQ0YX125AY5DY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2K8YAKYQ0YX125AY5DY",
+        "sourceKey": "mixed-01M9EYZ2K8YAKYQ0YX125AY5DY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2KWP0TEYWY3M248AVGY",
+        "sourceKey": "mixed-01M9EYZ2KWP0TEYWY3M248AVGY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2KWP0TEYWY3M248AVGY",
+        "sourceKey": "mixed-01M9EYZ2KWP0TEYWY3M248AVGY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2MG08ZS068VE33XEX4C",
+        "sourceKey": "mixed-01M9EYZ2MG08ZS068VE33XEX4C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2MG08ZS068VE33XEX4C",
+        "sourceKey": "mixed-01M9EYZ2MG08ZS068VE33XEX4C-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2N12QMHPQX0TM3JA8TK",
+        "sourceKey": "mixed-01M9EYZ2N12QMHPQX0TM3JA8TK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2N12QMHPQX0TM3JA8TK",
+        "sourceKey": "mixed-01M9EYZ2N12QMHPQX0TM3JA8TK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2NNKC8F6V2J5KW4Z557",
+        "sourceKey": "mixed-01M9EYZ2NNKC8F6V2J5KW4Z557-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2NNKC8F6V2J5KW4Z557",
+        "sourceKey": "mixed-01M9EYZ2NNKC8F6V2J5KW4Z557-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

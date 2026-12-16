@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-present-simple-use",
+  "lessonId": "01M94NSKNB5GHB7WJE5WFXM7B8",
+  "sourceSha256": "85e2717c8ffb553ee919ea0e8e00e15e14a6ad360acbd51dd413872a4dc4ccdb",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKNFXSW1JNJBAASBWFDC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKNFXSW1JNJBAASBWFDC-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSKNN37DMGMHAJMX2A80D",
+          "blankStart": 10,
+          "blankEnd": 26,
+          "options": [
+            "badminton the at",
+            "at badminton the",
+            "the badminton at",
+            "badminton at the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «at» theo trật tự «badminton at the».",
+            "Đặt «badminton» trước «at» trong cụm «badminton at the».",
+            "«the» ở cuối cụm «badminton at the», sau «at».",
+            "Trong câu này dùng «badminton at the». Thì hiện tại đơn dùng để nói về thói quen và những việc lặp lại nhiều lần: mấy giờ dậy, đi làm bằng gì, cuối tuần làm gì. Câu không kể việc đang diễn ra lúc nói mà kể việc xảy ra đều đặn, nên vẫn đúng dù lúc nói bạn không làm việc đó."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKNFXSW1JNJBAASBWFDC-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSKNN37DMGMHAJMX2A80E",
+          "blankStart": 22,
+          "blankEnd": 32,
+          "options": [
+            "car at the",
+            "car the at",
+            "the car at",
+            "at car the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «car at the». Thì hiện tại đơn dùng để nói về thói quen và những việc lặp lại nhiều lần: mấy giờ dậy, đi làm bằng gì, cuối tuần làm gì. Câu không kể việc đang diễn ra lúc nói mà kể việc xảy ra đều đặn, nên vẫn đúng dù lúc nói bạn không làm việc đó.",
+            "«the» đứng sau «at» theo trật tự «car at the».",
+            "«the» ở cuối cụm «car at the», sau «at».",
+            "Đặt «car» trước «at» trong cụm «car at the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKNFXSW1JNJBAASBWFDC-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSKNWXX07T85D9HGA632Y",
+          "tokens": [
+            "Mr",
+            "Brown",
+            "has",
+            "at",
+            "breakfast",
+            "the",
+            "hotel",
+            "every",
+            "day."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the breakfast at",
+            "breakfast at the",
+            "breakfast the at"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «breakfast» trước «at» trong cụm «breakfast at the». Thì hiện tại đơn dùng để nói về thói quen và những việc lặp lại nhiều lần: mấy giờ dậy, đi làm bằng gì, cuối tuần làm gì. Câu không kể việc đang diễn ra lúc nói mà kể việc xảy ra đều đặn, nên vẫn đúng dù lúc nói bạn không làm việc đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V / V-s (+ every day, at the weekend…)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKNFXSW1JNJBAASBWFDD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì hiện tại đơn dùng để nói về thói quen và những việc lặp lại nhiều lần: mấy giờ dậy, đi làm bằng gì, cuối tuần làm gì. Câu không kể việc đang diễn ra lúc nói mà kể việc xảy ra đều đặn, nên vẫn đúng dù lúc nói bạn không làm việc đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V / V-s (+ every day, at the weekend…)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSKNX715510VBCWCCPNHH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKNX715510VBCWCCPNHH-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKNYDDTJK425Y7JXN38P",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "sun in sets",
+            "sun sets in",
+            "sets sun in",
+            "in sun sets"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«in» đứng sau «sets» theo trật tự «sun sets in».",
+            "Trong câu này dùng «sun sets in». Thì hiện tại đơn dùng cho sự thật và những điều lúc nào cũng đúng: hôm qua, hôm nay hay ngày mai đều vậy. Chủ ngữ thường là cả một loại người hay vật (banks, water, the sun). Động từ vẫn chia theo chủ ngữ: danh từ số nhiều dùng dạng gốc, danh từ số ít và danh từ không đếm được thêm -s.",
+            "Đặt «sun» trước «sets» trong cụm «sun sets in».",
+            "«in» ở cuối cụm «sun sets in», sau «sets»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKNX715510VBCWCCPNHH-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKNYDDTJK425Y7JXN38R",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "zero freezes at",
+            "freezes at zero",
+            "freezes zero at",
+            "at freezes zero"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«zero» ở cuối cụm «freezes at zero», sau «at».",
+            "Trong câu này dùng «freezes at zero». Thì hiện tại đơn dùng cho sự thật và những điều lúc nào cũng đúng: hôm qua, hôm nay hay ngày mai đều vậy. Chủ ngữ thường là cả một loại người hay vật (banks, water, the sun). Động từ vẫn chia theo chủ ngữ: danh từ số nhiều dùng dạng gốc, danh từ số ít và danh từ không đếm được thêm -s.",
+            "«zero» đứng sau «at» theo trật tự «freezes at zero».",
+            "Đặt «freezes» trước «at» trong cụm «freezes at zero»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKNX715510VBCWCCPNHH-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKNZ738576Q1DY55Y8WD",
+          "tokens": [
+            "Planes",
+            "faster",
+            "fly",
+            "than",
+            "trains."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "than fly faster",
+            "fly than faster",
+            "fly faster than"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «fly» trước «faster» trong cụm «fly faster than». Thì hiện tại đơn dùng cho sự thật và những điều lúc nào cũng đúng: hôm qua, hôm nay hay ngày mai đều vậy. Chủ ngữ thường là cả một loại người hay vật (banks, water, the sun). Động từ vẫn chia theo chủ ngữ: danh từ số nhiều dùng dạng gốc, danh từ số ít và danh từ không đếm được thêm -s."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V / V-s (sự thật, điều luôn đúng)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKNYDDTJK425Y7JXN38P",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thì hiện tại đơn dùng cho sự thật và những điều lúc nào cũng đúng: hôm qua, hôm nay hay ngày mai đều vậy. Chủ ngữ thường là cả một loại người hay vật (banks, water, the sun). Động từ vẫn chia theo chủ ngữ: danh từ số nhiều dùng dạng gốc, danh từ số ít và danh từ không đếm được thêm -s.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V / V-s (sự thật, điều luôn đúng)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKNYDDTJK425Y7JXN38P": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKNYDDTJK425Y7JXN38R": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKNZ738576Q1DY55Y8WD": [
+            {
+              "start": 7,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKPB97NQXCKYKFXZ8QEC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKPB97NQXCKYKFXZ8QEC-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSKPJF2P8K0WG59BPM414",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "have parents a",
+            "parents a have",
+            "a parents have",
+            "parents have a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «parents» trước «have» trong cụm «parents have a».",
+            "«a» đứng sau «have» theo trật tự «parents have a».",
+            "«a» ở cuối cụm «parents have a», sau «have».",
+            "Trong câu này dùng «parents have a». Thì hiện tại đơn còn dùng cho trạng thái, tức điều đang đúng chứ không phải một hành động: sống ở đâu, làm ở đâu, thích gì, biết gì, có gì, cần gì, muốn gì. Nơi ở và nơi làm thường đúng lâu dài; còn know, have, need, want, like có thể chỉ đúng ngay lúc nói nhưng vẫn dùng hiện tại đơn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKPB97NQXCKYKFXZ8QEC-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSKPB97NQXCKYKFXZ8QED",
+          "blankStart": 2,
+          "blankEnd": 12,
+          "options": [
+            "live in Ho",
+            "in live Ho",
+            "Ho live in",
+            "live Ho in"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «live in Ho». Thì hiện tại đơn còn dùng cho trạng thái, tức điều đang đúng chứ không phải một hành động: sống ở đâu, làm ở đâu, thích gì, biết gì, có gì, cần gì, muốn gì. Nơi ở và nơi làm thường đúng lâu dài; còn know, have, need, want, like có thể chỉ đúng ngay lúc nói nhưng vẫn dùng hiện tại đơn.",
+            "Đặt «live» trước «in» trong cụm «live in Ho».",
+            "«Ho» ở cuối cụm «live in Ho», sau «in».",
+            "«Ho» đứng sau «in» theo trật tự «live in Ho»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKPB97NQXCKYKFXZ8QEC-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSKPB97NQXCKYKFXZ8QEF",
+          "tokens": [
+            "We",
+            "the",
+            "know",
+            "way",
+            "to",
+            "the",
+            "hotel."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "way know the",
+            "know the way",
+            "know way the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «know» trước «the» trong cụm «know the way». Thì hiện tại đơn còn dùng cho trạng thái, tức điều đang đúng chứ không phải một hành động: sống ở đâu, làm ở đâu, thích gì, biết gì, có gì, cần gì, muốn gì. Nơi ở và nơi làm thường đúng lâu dài; còn know, have, need, want, like có thể chỉ đúng ngay lúc nói nhưng vẫn dùng hiện tại đơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + live / work / like / know / have / need / want (+ -s)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKPB97NQXCKYKFXZ8QED",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 12,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thì hiện tại đơn còn dùng cho trạng thái, tức điều đang đúng chứ không phải một hành động: sống ở đâu, làm ở đâu, thích gì, biết gì, có gì, cần gì, muốn gì. Nơi ở và nơi làm thường đúng lâu dài; còn know, have, need, want, like có thể chỉ đúng ngay lúc nói nhưng vẫn dùng hiện tại đơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + live / work / like / know / have / need / want (+ -s)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKPB97NQXCKYKFXZ8QED": [
+            {
+              "start": 2,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKPB97NQXCKYKFXZ8QEF": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKPS5XEBFTDV8B4YERH5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKPS5XEBFTDV8B4YERH5-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKPY90YC1NXW3MWBPM3R",
+          "blankStart": 9,
+          "blankEnd": 27,
+          "options": [
+            "times abroad three",
+            "abroad times three",
+            "abroad three times",
+            "three abroad times"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«times» ở cuối cụm «abroad three times», sau «three».",
+            "«times» đứng sau «three» theo trật tự «abroad three times».",
+            "Trong câu này dùng «abroad three times». Câu nói thói quen hay có cụm cho biết mức độ lặp lại. Every đi ngay trước từ chỉ thời gian số ít: every day, every Monday. Khi nói việc lặp lại, on đi với tên thứ ở số nhiều: on Mondays; nếu có morning, afternoon, evening thì -s thêm vào từ cuối: on Friday evenings. (On Monday không -s vẫn đúng, nhưng thường chỉ một thứ Hai cụ thể.) Số lần dùng once, twice, three times… kèm a + khoảng thời gian: twice a week.",
+            "Đặt «abroad» trước «three» trong cụm «abroad three times»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKPS5XEBFTDV8B4YERH5-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSKQ7W4MMN4298G9FNSWC",
+          "blankStart": 23,
+          "blankEnd": 41,
+          "options": [
+            "three leaves times",
+            "leaves three times",
+            "leaves times three",
+            "times leaves three"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «leaves» trước «three» trong cụm «leaves three times».",
+            "Trong câu này dùng «leaves three times». Câu nói thói quen hay có cụm cho biết mức độ lặp lại. Every đi ngay trước từ chỉ thời gian số ít: every day, every Monday. Khi nói việc lặp lại, on đi với tên thứ ở số nhiều: on Mondays; nếu có morning, afternoon, evening thì -s thêm vào từ cuối: on Friday evenings. (On Monday không -s vẫn đúng, nhưng thường chỉ một thứ Hai cụ thể.) Số lần dùng once, twice, three times… kèm a + khoảng thời gian: twice a week.",
+            "«times» đứng sau «three» theo trật tự «leaves three times».",
+            "«times» ở cuối cụm «leaves three times», sau «three»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKPS5XEBFTDV8B4YERH5-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSKPVM2PFQ6KVE59DV30P",
+          "tokens": [
+            "She",
+            "goes",
+            "to",
+            "the",
+            "twice",
+            "gym",
+            "a",
+            "week."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "a gym twice",
+            "gym a twice",
+            "gym twice a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «gym» trước «twice» trong cụm «gym twice a». Câu nói thói quen hay có cụm cho biết mức độ lặp lại. Every đi ngay trước từ chỉ thời gian số ít: every day, every Monday. Khi nói việc lặp lại, on đi với tên thứ ở số nhiều: on Mondays; nếu có morning, afternoon, evening thì -s thêm vào từ cuối: on Friday evenings. (On Monday không -s vẫn đúng, nhưng thường chỉ một thứ Hai cụ thể.) Số lần dùng once, twice, three times… kèm a + khoảng thời gian: twice a week."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "every + N số ít · on + thứ-s · once / twice / three times a + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKPTHS1506BQMBMCTA34",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu nói thói quen hay có cụm cho biết mức độ lặp lại. Every đi ngay trước từ chỉ thời gian số ít: every day, every Monday. Khi nói việc lặp lại, on đi với tên thứ ở số nhiều: on Mondays; nếu có morning, afternoon, evening thì -s thêm vào từ cuối: on Friday evenings. (On Monday không -s vẫn đúng, nhưng thường chỉ một thứ Hai cụ thể.) Số lần dùng once, twice, three times… kèm a + khoảng thời gian: twice a week.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc every + N số ít · on + thứ-s · once / twice / three times a + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKPVM2PFQ6KVE59DV30P": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKQ8H2W71419YE3H1F18",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKQ8H2W71419YE3H1F18-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKQ8H2W71419YE3H1F19",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "email check my",
+            "check email my",
+            "my check email",
+            "check my email"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«email» ở cuối cụm «check my email», sau «my».",
+            "«email» đứng sau «my» theo trật tự «check my email».",
+            "Đặt «check» trước «my» trong cụm «check my email».",
+            "Trong câu này dùng «check my email». Các cụm như every day, on Mondays, once a week thường đứng cuối câu, sau cả phần nói về việc làm. Khi muốn nhấn vào thời gian, có thể đưa cụm lên đầu câu. Hai vị trí này đều đúng và cùng nghĩa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKQ8H2W71419YE3H1F18-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKQ94EH7WKHV09YNZBJR",
+          "blankStart": 15,
+          "blankEnd": 25,
+          "options": [
+            "I check my",
+            "I my check",
+            "check I my",
+            "my I check"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I check my». Các cụm như every day, on Mondays, once a week thường đứng cuối câu, sau cả phần nói về việc làm. Khi muốn nhấn vào thời gian, có thể đưa cụm lên đầu câu. Hai vị trí này đều đúng và cùng nghĩa.",
+            "«my» đứng sau «check» theo trật tự «I check my».",
+            "Đặt «I» trước «check» trong cụm «I check my».",
+            "«my» ở cuối cụm «I check my», sau «check»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKQ8H2W71419YE3H1F18-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKQA83N03VH2XTR0S2DE",
+          "tokens": [
+            "We",
+            "our",
+            "visit",
+            "clients",
+            "on",
+            "Thursdays."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "visit clients our",
+            "visit our clients",
+            "clients visit our"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «visit» trước «our» trong cụm «visit our clients». Các cụm như every day, on Mondays, once a week thường đứng cuối câu, sau cả phần nói về việc làm. Khi muốn nhấn vào thời gian, có thể đưa cụm lên đầu câu. Hai vị trí này đều đúng và cùng nghĩa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + … + cụm thời gian · cụm thời gian + S + V …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKQ8H2W71419YE3H1F19",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Các cụm như every day, on Mondays, once a week thường đứng cuối câu, sau cả phần nói về việc làm. Khi muốn nhấn vào thời gian, có thể đưa cụm lên đầu câu. Hai vị trí này đều đúng và cùng nghĩa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + … + cụm thời gian · cụm thời gian + S + V …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKQ8H2W71419YE3H1F19": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKQ94EH7WKHV09YNZBJR": [
+            {
+              "start": 15,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKQA83N03VH2XTR0S2DE": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKNFXSW1JNJBAASBWFDC",
+        "sourceKey": "mixed-01M94NSKNFXSW1JNJBAASBWFDC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKNFXSW1JNJBAASBWFDC",
+        "sourceKey": "mixed-01M94NSKNFXSW1JNJBAASBWFDC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKNX715510VBCWCCPNHH",
+        "sourceKey": "mixed-01M94NSKNX715510VBCWCCPNHH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKNX715510VBCWCCPNHH",
+        "sourceKey": "mixed-01M94NSKNX715510VBCWCCPNHH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKPB97NQXCKYKFXZ8QEC",
+        "sourceKey": "mixed-01M94NSKPB97NQXCKYKFXZ8QEC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKPB97NQXCKYKFXZ8QEC",
+        "sourceKey": "mixed-01M94NSKPB97NQXCKYKFXZ8QEC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKPS5XEBFTDV8B4YERH5",
+        "sourceKey": "mixed-01M94NSKPS5XEBFTDV8B4YERH5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKPS5XEBFTDV8B4YERH5",
+        "sourceKey": "mixed-01M94NSKPS5XEBFTDV8B4YERH5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKQ8H2W71419YE3H1F18",
+        "sourceKey": "mixed-01M94NSKQ8H2W71419YE3H1F18-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKQ8H2W71419YE3H1F18",
+        "sourceKey": "mixed-01M94NSKQ8H2W71419YE3H1F18-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

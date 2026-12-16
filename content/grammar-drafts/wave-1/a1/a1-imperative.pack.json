@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-imperative",
+  "lessonId": "01M94NSMCFDMY6426AYKFG1G1N",
+  "sourceSha256": "4ad143ef66fbca8b90074a0c55b3c5c53e25e2bf168ccd8b60d77cdea9c38b70",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMCHMC7ZV5KHGPQFKMQ3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMCHMC7ZV5KHGPQFKMQ3-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMCJAWVFDRW66DPDR16K",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "your name on",
+            "your on name",
+            "name your on",
+            "on your name"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «your name on». Câu mệnh lệnh dùng để bảo, nhờ, dặn hoặc chỉ dẫn người nghe làm một việc. Câu thường mở đầu bằng động từ ở dạng gốc (dạng chưa thêm -s, -ed, -ing), không cần chủ ngữ vì ai cũng hiểu người làm là người đang nghe. Phía trước động từ có thể có tên người nghe hoặc please. Với be cũng dùng đúng dạng gốc be, sau đó thường là một tính từ: Be careful.",
+            "«on» đứng sau «name» theo trật tự «your name on».",
+            "Đặt «your» trước «name» trong cụm «your name on».",
+            "«on» ở cuối cụm «your name on», sau «name»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMCHMC7ZV5KHGPQFKMQ3-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMCJAWVFDRW66DPDR16M",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "polite to the",
+            "to polite the",
+            "the polite to",
+            "polite the to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «polite to the». Câu mệnh lệnh dùng để bảo, nhờ, dặn hoặc chỉ dẫn người nghe làm một việc. Câu thường mở đầu bằng động từ ở dạng gốc (dạng chưa thêm -s, -ed, -ing), không cần chủ ngữ vì ai cũng hiểu người làm là người đang nghe. Phía trước động từ có thể có tên người nghe hoặc please. Với be cũng dùng đúng dạng gốc be, sau đó thường là một tính từ: Be careful.",
+            "Đặt «polite» trước «to» trong cụm «polite to the».",
+            "«the» ở cuối cụm «polite to the», sau «to».",
+            "«the» đứng sau «to» theo trật tự «polite to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMCHMC7ZV5KHGPQFKMQ3-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMCJAWVFDRW66DPDR16N",
+          "tokens": [
+            "Linh,",
+            "me",
+            "send",
+            "the",
+            "file."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the send me",
+            "send the me",
+            "send me the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «send» trước «me» trong cụm «send me the». Câu mệnh lệnh dùng để bảo, nhờ, dặn hoặc chỉ dẫn người nghe làm một việc. Câu thường mở đầu bằng động từ ở dạng gốc (dạng chưa thêm -s, -ed, -ing), không cần chủ ngữ vì ai cũng hiểu người làm là người đang nghe. Phía trước động từ có thể có tên người nghe hoặc please. Với be cũng dùng đúng dạng gốc be, sau đó thường là một tính từ: Be careful."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + … · Be + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMCHMC7ZV5KHGPQFKMQ4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu mệnh lệnh dùng để bảo, nhờ, dặn hoặc chỉ dẫn người nghe làm một việc. Câu thường mở đầu bằng động từ ở dạng gốc (dạng chưa thêm -s, -ed, -ing), không cần chủ ngữ vì ai cũng hiểu người làm là người đang nghe. Phía trước động từ có thể có tên người nghe hoặc please. Với be cũng dùng đúng dạng gốc be, sau đó thường là một tính từ: Be careful.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + … · Be + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMCJAWVFDRW66DPDR16K": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMCJAWVFDRW66DPDR16M": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMCJAWVFDRW66DPDR16N": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMCTPJMG0PQR0WNE7EZN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMCTPJMG0PQR0WNE7EZN-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMD99RBGX4R94S97AXA7",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "not this enter",
+            "this not enter",
+            "enter not this",
+            "not enter this"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«this» đứng sau «enter» theo trật tự «not enter this».",
+            "«this» ở cuối cụm «not enter this», sau «enter».",
+            "Đặt «not» trước «enter» trong cụm «not enter this».",
+            "Trong câu này dùng «not enter this». Muốn bảo người nghe đừng làm một việc, đặt Don't ngay trước động từ dạng gốc: Don't worry. Don't là dạng viết gọn của do not và dùng cho mọi người nghe, dù một hay nhiều người. Nếu phía sau là tính từ thì vẫn phải có be: Don't be shy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMCTPJMG0PQR0WNE7EZN-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMDCC6B3VEKMK3V412XF",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "not photos take",
+            "photos not take",
+            "not take photos",
+            "take not photos"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«photos» đứng sau «take» theo trật tự «not take photos».",
+            "«photos» ở cuối cụm «not take photos», sau «take».",
+            "Trong câu này dùng «not take photos». Muốn bảo người nghe đừng làm một việc, đặt Don't ngay trước động từ dạng gốc: Don't worry. Don't là dạng viết gọn của do not và dùng cho mọi người nghe, dù một hay nhiều người. Nếu phía sau là tính từ thì vẫn phải có be: Don't be shy.",
+            "Đặt «not» trước «take» trong cụm «not take photos»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMCTPJMG0PQR0WNE7EZN-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMDEMBSP34J66BS5WXG9",
+          "tokens": [
+            "Do",
+            "leave",
+            "not",
+            "your",
+            "bags",
+            "here."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not leave your",
+            "not your leave",
+            "your not leave"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «not» trước «leave» trong cụm «not leave your». Muốn bảo người nghe đừng làm một việc, đặt Don't ngay trước động từ dạng gốc: Don't worry. Don't là dạng viết gọn của do not và dùng cho mọi người nghe, dù một hay nhiều người. Nếu phía sau là tính từ thì vẫn phải có be: Don't be shy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Don't + V · Do not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMCTPJMG0PQR0WNE7EZP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn bảo người nghe đừng làm một việc, đặt Don't ngay trước động từ dạng gốc: Don't worry. Don't là dạng viết gọn của do not và dùng cho mọi người nghe, dù một hay nhiều người. Nếu phía sau là tính từ thì vẫn phải có be: Don't be shy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Don't + V · Do not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSMDKE1R4YGBYX81B3BJB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMDKE1R4YGBYX81B3BJB-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMDQR3BR2GPCSANF2T8W",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "this fill in",
+            "fill in this",
+            "in fill this",
+            "fill this in"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«this» ở cuối cụm «fill in this», sau «in».",
+            "Trong câu này dùng «fill in this». Câu mệnh lệnh nghe khá thẳng, nên khi nhờ hoặc mời ai đó người ta thêm please cho lịch sự. Please có thể đứng đầu câu, ngay trước động từ, hoặc đứng cuối câu sau một dấu phẩy. Hai vị trí cùng nghĩa. Động từ vẫn ở dạng gốc như mọi câu mệnh lệnh.",
+            "Đặt «fill» trước «in» trong cụm «fill in this».",
+            "«this» đứng sau «in» theo trật tự «fill in this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMDKE1R4YGBYX81B3BJB-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSMDR3QXMBT9TRAD2TNN5",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "turn your off",
+            "your turn off",
+            "turn off your",
+            "off turn your"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«your» đứng sau «off» theo trật tự «turn off your».",
+            "«your» ở cuối cụm «turn off your», sau «off».",
+            "Trong câu này dùng «turn off your». Câu mệnh lệnh nghe khá thẳng, nên khi nhờ hoặc mời ai đó người ta thêm please cho lịch sự. Please có thể đứng đầu câu, ngay trước động từ, hoặc đứng cuối câu sau một dấu phẩy. Hai vị trí cùng nghĩa. Động từ vẫn ở dạng gốc như mọi câu mệnh lệnh.",
+            "Đặt «turn» trước «off» trong cụm «turn off your»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMDKE1R4YGBYX81B3BJB-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSMDT4KF9PG7RHB1WHW6B",
+          "tokens": [
+            "Please",
+            "close",
+            "don't",
+            "the",
+            "door."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't the close",
+            "don't close the",
+            "the don't close"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «don't» trước «close» trong cụm «don't close the». Câu mệnh lệnh nghe khá thẳng, nên khi nhờ hoặc mời ai đó người ta thêm please cho lịch sự. Please có thể đứng đầu câu, ngay trước động từ, hoặc đứng cuối câu sau một dấu phẩy. Hai vị trí cùng nghĩa. Động từ vẫn ở dạng gốc như mọi câu mệnh lệnh."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Please + V … · V …, please",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMDMBWEHVPMZG95TMF6D",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu mệnh lệnh nghe khá thẳng, nên khi nhờ hoặc mời ai đó người ta thêm please cho lịch sự. Please có thể đứng đầu câu, ngay trước động từ, hoặc đứng cuối câu sau một dấu phẩy. Hai vị trí cùng nghĩa. Động từ vẫn ở dạng gốc như mọi câu mệnh lệnh.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Please + V … · V …, please."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMDQR3BR2GPCSANF2T8W": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMDR3QXMBT9TRAD2TNN5": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSME1HT64520809E6N7VT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSME1HT64520809E6N7VT-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSME1HT64520809E6N7VX",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "Let's walk not",
+            "not Let's walk",
+            "walk Let's not",
+            "Let's not walk"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«walk» đứng sau «not» theo trật tự «Let's not walk».",
+            "Đặt «Let's» trước «not» trong cụm «Let's not walk».",
+            "«walk» ở cuối cụm «Let's not walk», sau «not».",
+            "Trong câu này dùng «Let's not walk». Let's dùng để rủ người nghe cùng làm một việc với mình, sau đó là động từ dạng gốc: Let's go. Let's là dạng viết gọn của let us. Muốn rủ nhau đừng làm thì đặt not ngay sau Let's: Let's not wait. Khác với câu mệnh lệnh thường (chỉ người nghe làm), ở đây cả người nói và người nghe cùng làm."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSME1HT64520809E6N7VT-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSME1HT64520809E6N7VZ",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "not talk about",
+            "talk not about",
+            "not about talk",
+            "about not talk"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «not talk about». Let's dùng để rủ người nghe cùng làm một việc với mình, sau đó là động từ dạng gốc: Let's go. Let's là dạng viết gọn của let us. Muốn rủ nhau đừng làm thì đặt not ngay sau Let's: Let's not wait. Khác với câu mệnh lệnh thường (chỉ người nghe làm), ở đây cả người nói và người nghe cùng làm.",
+            "Đặt «not» trước «talk» trong cụm «not talk about».",
+            "«about» đứng sau «talk» theo trật tự «not talk about».",
+            "«about» ở cuối cụm «not talk about», sau «talk»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSME1HT64520809E6N7VT-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSME1HT64520809E6N7W2",
+          "tokens": [
+            "Let's",
+            "buy",
+            "not",
+            "it",
+            "now."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "it not buy",
+            "not it buy",
+            "not buy it"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «not» trước «buy» trong cụm «not buy it». Let's dùng để rủ người nghe cùng làm một việc với mình, sau đó là động từ dạng gốc: Let's go. Let's là dạng viết gọn của let us. Muốn rủ nhau đừng làm thì đặt not ngay sau Let's: Let's not wait. Khác với câu mệnh lệnh thường (chỉ người nghe làm), ở đây cả người nói và người nghe cùng làm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Let's + V · Let's not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSME1HT64520809E6N7VV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Let's dùng để rủ người nghe cùng làm một việc với mình, sau đó là động từ dạng gốc: Let's go. Let's là dạng viết gọn của let us. Muốn rủ nhau đừng làm thì đặt not ngay sau Let's: Let's not wait. Khác với câu mệnh lệnh thường (chỉ người nghe làm), ở đây cả người nói và người nghe cùng làm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Let's + V · Let's not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSME1HT64520809E6N7VX": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSME1HT64520809E6N7VZ": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMCHMC7ZV5KHGPQFKMQ3",
+        "sourceKey": "mixed-01M94NSMCHMC7ZV5KHGPQFKMQ3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMCHMC7ZV5KHGPQFKMQ3",
+        "sourceKey": "mixed-01M94NSMCHMC7ZV5KHGPQFKMQ3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMCTPJMG0PQR0WNE7EZN",
+        "sourceKey": "mixed-01M94NSMCTPJMG0PQR0WNE7EZN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMCTPJMG0PQR0WNE7EZN",
+        "sourceKey": "mixed-01M94NSMCTPJMG0PQR0WNE7EZN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMDKE1R4YGBYX81B3BJB",
+        "sourceKey": "mixed-01M94NSMDKE1R4YGBYX81B3BJB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMDKE1R4YGBYX81B3BJB",
+        "sourceKey": "mixed-01M94NSMDKE1R4YGBYX81B3BJB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSME1HT64520809E6N7VT",
+        "sourceKey": "mixed-01M94NSME1HT64520809E6N7VT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSME1HT64520809E6N7VT",
+        "sourceKey": "mixed-01M94NSME1HT64520809E6N7VT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

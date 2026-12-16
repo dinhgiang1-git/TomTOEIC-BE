@@ -1,0 +1,478 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-like-love-enjoy-ving",
+  "lessonId": "01M94NSMS80FH7QNZSS1HVYKZ3",
+  "sourceSha256": "5f0c09295f3e0798a8933fe520266c433fe71dce37044d810d081ba8a5f299c3",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSMS80FH7QNZSS1HVYKZ4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMS80FH7QNZSS1HVYKZ4-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMSBBNBE64RRFYZNFGBX",
+          "blankStart": 3,
+          "blankEnd": 23,
+          "options": [
+            "love friends singing",
+            "singing friends love",
+            "friends love singing",
+            "friends singing love"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «friends» trước «love» trong cụm «friends love singing».",
+            "«singing» ở cuối cụm «friends love singing», sau «love».",
+            "Trong câu này dùng «friends love singing». Để nói mình thích hay ghét làm một việc, đặt động từ chỉ việc đó ở dạng -ing ngay sau like, love, enjoy hoặc hate. Dạng -ing lúc này gọi tên một hoạt động (cooking = việc nấu ăn) và đứng ở chỗ của một danh từ, giống coffee trong I like coffee.",
+            "«singing» đứng sau «love» theo trật tự «friends love singing»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMS80FH7QNZSS1HVYKZ4-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMSBBNBE64RRFYZNFGBY",
+          "blankStart": 3,
+          "blankEnd": 26,
+          "options": [
+            "having colleagues enjoy",
+            "enjoy colleagues having",
+            "colleagues enjoy having",
+            "colleagues having enjoy"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«having» ở cuối cụm «colleagues enjoy having», sau «enjoy».",
+            "Đặt «colleagues» trước «enjoy» trong cụm «colleagues enjoy having».",
+            "Trong câu này dùng «colleagues enjoy having». Để nói mình thích hay ghét làm một việc, đặt động từ chỉ việc đó ở dạng -ing ngay sau like, love, enjoy hoặc hate. Dạng -ing lúc này gọi tên một hoạt động (cooking = việc nấu ăn) và đứng ở chỗ của một danh từ, giống coffee trong I like coffee.",
+            "«having» đứng sau «enjoy» theo trật tự «colleagues enjoy having»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMS80FH7QNZSS1HVYKZ4-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMSEVJYM1JZ38MKFNRTE",
+          "tokens": [
+            "My",
+            "enjoy",
+            "children",
+            "playing",
+            "games."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "children playing enjoy",
+            "children enjoy playing",
+            "playing children enjoy"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «children» trước «enjoy» trong cụm «children enjoy playing». Để nói mình thích hay ghét làm một việc, đặt động từ chỉ việc đó ở dạng -ing ngay sau like, love, enjoy hoặc hate. Dạng -ing lúc này gọi tên một hoạt động (cooking = việc nấu ăn) và đứng ở chỗ của một danh từ, giống coffee trong I like coffee."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "like / love / enjoy / hate + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMS80FH7QNZSS1HVYKZ5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói mình thích hay ghét làm một việc, đặt động từ chỉ việc đó ở dạng -ing ngay sau like, love, enjoy hoặc hate. Dạng -ing lúc này gọi tên một hoạt động (cooking = việc nấu ăn) và đứng ở chỗ của một danh từ, giống coffee trong I like coffee.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc like / love / enjoy / hate + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMSBBNBE64RRFYZNFGBX": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMSBBNBE64RRFYZNFGBY": [
+            {
+              "start": 3,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMSN0JJ0QBDFSY0DN2GC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMSN0JJ0QBDFSY0DN2GC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMSN0JJ0QBDFSY0DN2GD",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "playing manager loves",
+            "loves manager playing",
+            "manager playing loves",
+            "manager loves playing"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«playing» ở cuối cụm «manager loves playing», sau «loves».",
+            "Đặt «manager» trước «loves» trong cụm «manager loves playing».",
+            "«playing» đứng sau «loves» theo trật tự «manager loves playing».",
+            "Trong câu này dùng «manager loves playing». Câu nói về sở thích dùng thì hiện tại đơn, nên like, love, enjoy, hate thêm -s khi chủ ngữ là he, she, it, một tên riêng hay một danh từ số ít: likes, loves, enjoys, hates. Động từ dạng -ing đứng sau thì không đổi, dù chủ ngữ là gì."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMSN0JJ0QBDFSY0DN2GC-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMSN0JJ0QBDFSY0DN2GH",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "loves cat sleeping",
+            "cat loves sleeping",
+            "sleeping cat loves",
+            "cat sleeping loves"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «cat» trước «loves» trong cụm «cat loves sleeping».",
+            "Trong câu này dùng «cat loves sleeping». Câu nói về sở thích dùng thì hiện tại đơn, nên like, love, enjoy, hate thêm -s khi chủ ngữ là he, she, it, một tên riêng hay một danh từ số ít: likes, loves, enjoys, hates. Động từ dạng -ing đứng sau thì không đổi, dù chủ ngữ là gì.",
+            "«sleeping» ở cuối cụm «cat loves sleeping», sau «loves».",
+            "«sleeping» đứng sau «loves» theo trật tự «cat loves sleeping»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMSN0JJ0QBDFSY0DN2GC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMSN0JJ0QBDFSY0DN2GM",
+          "tokens": [
+            "Mr",
+            "enjoys",
+            "Park",
+            "visiting",
+            "Vietnam."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "visiting Park enjoys",
+            "Park enjoys visiting",
+            "Park visiting enjoys"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Park» trước «enjoys» trong cụm «Park enjoys visiting». Câu nói về sở thích dùng thì hiện tại đơn, nên like, love, enjoy, hate thêm -s khi chủ ngữ là he, she, it, một tên riêng hay một danh từ số ít: likes, loves, enjoys, hates. Động từ dạng -ing đứng sau thì không đổi, dù chủ ngữ là gì."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "he / she / it + likes / loves / enjoys / hates + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMSN0JJ0QBDFSY0DN2GD",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu nói về sở thích dùng thì hiện tại đơn, nên like, love, enjoy, hate thêm -s khi chủ ngữ là he, she, it, một tên riêng hay một danh từ số ít: likes, loves, enjoys, hates. Động từ dạng -ing đứng sau thì không đổi, dù chủ ngữ là gì.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc he / she / it + likes / loves / enjoys / hates + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMSN0JJ0QBDFSY0DN2GD": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMSN0JJ0QBDFSY0DN2GH": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMT14FV4SKZYEEZ2GQZX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMT14FV4SKZYEEZ2GQZX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMT14FV4SKZYEEZ2GQZY",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "like don't shopping",
+            "don't shopping like",
+            "shopping don't like",
+            "don't like shopping"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «don't» trước «like» trong cụm «don't like shopping».",
+            "«shopping» đứng sau «like» theo trật tự «don't like shopping».",
+            "«shopping» ở cuối cụm «don't like shopping», sau «like».",
+            "Trong câu này dùng «don't like shopping». Để nói không thích làm gì, đặt don't hoặc doesn't trước like, love, enjoy. He, she, it và danh từ số ít dùng doesn't; các chủ ngữ còn lại dùng don't. Sau doesn't, like trở về dạng gốc (không có -s), còn động từ chỉ việc mình không thích vẫn giữ -ing."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMT14FV4SKZYEEZ2GQZX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMT27NDTD4J5XBY6EHAY",
+          "blankStart": 5,
+          "blankEnd": 26,
+          "options": [
+            "doesn't speaking like",
+            "like doesn't speaking",
+            "speaking doesn't like",
+            "doesn't like speaking"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«speaking» đứng sau «like» theo trật tự «doesn't like speaking».",
+            "Đặt «doesn't» trước «like» trong cụm «doesn't like speaking».",
+            "«speaking» ở cuối cụm «doesn't like speaking», sau «like».",
+            "Trong câu này dùng «doesn't like speaking». Để nói không thích làm gì, đặt don't hoặc doesn't trước like, love, enjoy. He, she, it và danh từ số ít dùng doesn't; các chủ ngữ còn lại dùng don't. Sau doesn't, like trở về dạng gốc (không có -s), còn động từ chỉ việc mình không thích vẫn giữ -ing."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMT14FV4SKZYEEZ2GQZX-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMT27NDTD4J5XBY6EHAZ",
+          "tokens": [
+            "We",
+            "enjoy",
+            "don't",
+            "travelling",
+            "by",
+            "bus."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't travelling enjoy",
+            "don't enjoy travelling",
+            "travelling don't enjoy"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «don't» trước «enjoy» trong cụm «don't enjoy travelling». Để nói không thích làm gì, đặt don't hoặc doesn't trước like, love, enjoy. He, she, it và danh từ số ít dùng doesn't; các chủ ngữ còn lại dùng don't. Sau doesn't, like trở về dạng gốc (không có -s), còn động từ chỉ việc mình không thích vẫn giữ -ing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't + like / love / enjoy + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMT14FV4SKZYEEZ2GQZY",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói không thích làm gì, đặt don't hoặc doesn't trước like, love, enjoy. He, she, it và danh từ số ít dùng doesn't; các chủ ngữ còn lại dùng don't. Sau doesn't, like trở về dạng gốc (không có -s), còn động từ chỉ việc mình không thích vẫn giữ -ing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't + like / love / enjoy + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMT14FV4SKZYEEZ2GQZY": [
+            {
+              "start": 2,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMT27NDTD4J5XBY6EHAY": [
+            {
+              "start": 5,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSMT27NDTD4J5XBY6EHAZ": [
+            {
+              "start": 3,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSMT8EKJ18R7492TF6A15",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSMT8EKJ18R7492TF6A15-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSMTGQBE4JY2DMTMRXQCS",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "like you working",
+            "you like working",
+            "you working like",
+            "working you like"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «like» trong cụm «you like working».",
+            "Trong câu này dùng «you like working». Để hỏi về sở thích, đưa Do hoặc Does lên đầu câu, sau đó là chủ ngữ, like ở dạng gốc và động từ thêm -ing. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại. Trả lời ngắn chỉ cần Yes / No, đại từ và do / does hoặc don't / doesn't.",
+            "«working» đứng sau «like» theo trật tự «you like working».",
+            "«working» ở cuối cụm «you like working», sau «like»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSMT8EKJ18R7492TF6A15-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMTKZZTCJ320PH3VA9D1",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "Ken like playing",
+            "playing Ken like",
+            "like Ken playing",
+            "Ken playing like"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Ken like playing». Để hỏi về sở thích, đưa Do hoặc Does lên đầu câu, sau đó là chủ ngữ, like ở dạng gốc và động từ thêm -ing. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại. Trả lời ngắn chỉ cần Yes / No, đại từ và do / does hoặc don't / doesn't.",
+            "«playing» ở cuối cụm «Ken like playing», sau «like».",
+            "Đặt «Ken» trước «like» trong cụm «Ken like playing».",
+            "«playing» đứng sau «like» theo trật tự «Ken like playing»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSMT8EKJ18R7492TF6A15-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSMTKZZTCJ320PH3VA9D2",
+          "tokens": [
+            "Do",
+            "like",
+            "they",
+            "eating",
+            "out?",
+            "-",
+            "Yes,",
+            "they",
+            "do."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "eating they like",
+            "they eating like",
+            "they like eating"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «they» trước «like» trong cụm «they like eating». Để hỏi về sở thích, đưa Do hoặc Does lên đầu câu, sau đó là chủ ngữ, like ở dạng gốc và động từ thêm -ing. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại. Trả lời ngắn chỉ cần Yes / No, đại từ và do / does hoặc don't / doesn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Do / Does + S + like + V-ing? · Yes, I do. / No, she doesn't.",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSMTGQBE4JY2DMTMRXQCS",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi về sở thích, đưa Do hoặc Does lên đầu câu, sau đó là chủ ngữ, like ở dạng gốc và động từ thêm -ing. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại. Trả lời ngắn chỉ cần Yes / No, đại từ và do / does hoặc don't / doesn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Do / Does + S + like + V-ing? · Yes, I do. / No, she doesn't.."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSMTGQBE4JY2DMTMRXQCS": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSMS80FH7QNZSS1HVYKZ4",
+        "sourceKey": "mixed-01M94NSMS80FH7QNZSS1HVYKZ4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMS80FH7QNZSS1HVYKZ4",
+        "sourceKey": "mixed-01M94NSMS80FH7QNZSS1HVYKZ4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMSN0JJ0QBDFSY0DN2GC",
+        "sourceKey": "mixed-01M94NSMSN0JJ0QBDFSY0DN2GC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMSN0JJ0QBDFSY0DN2GC",
+        "sourceKey": "mixed-01M94NSMSN0JJ0QBDFSY0DN2GC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMT14FV4SKZYEEZ2GQZX",
+        "sourceKey": "mixed-01M94NSMT14FV4SKZYEEZ2GQZX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMT14FV4SKZYEEZ2GQZX",
+        "sourceKey": "mixed-01M94NSMT14FV4SKZYEEZ2GQZX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSMT8EKJ18R7492TF6A15",
+        "sourceKey": "mixed-01M94NSMT8EKJ18R7492TF6A15-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSMT8EKJ18R7492TF6A15",
+        "sourceKey": "mixed-01M94NSMT8EKJ18R7492TF6A15-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

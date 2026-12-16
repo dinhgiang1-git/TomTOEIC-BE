@@ -1,0 +1,632 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-fronting",
+  "lessonId": "01M9QYAN765MRHEANFT08S0RHJ",
+  "sourceSha256": "d4e2a446a644d5918c19ed791f84ab3d835f7c9b9c92dc74eed7e35d91b4556e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAN779MKCB88439CVHF10",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN779MKCB88439CVHF10-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN779MKCB88439CVHF11",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "we first proposal",
+            "first proposal we",
+            "proposal first we",
+            "first we proposal"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«we» ở cuối cụm «first proposal we», sau «proposal».",
+            "Trong câu này dùng «first proposal we». Bình thường tân ngữ đứng sau động từ: I can't accept that. Khi muốn đối lập hai thứ, hoặc muốn nối ngay với điều vừa nói, bạn đưa tân ngữ hay bổ ngữ (phần đứng sau be, seem, become để mô tả chủ ngữ) lên đầu câu: That I can't accept. Phần còn lại vẫn là chủ ngữ rồi động từ như câu thường. Khi nói, phần đưa lên được nhấn giọng.",
+            "Đặt «first» trước «proposal» trong cụm «first proposal we».",
+            "«we» đứng sau «proposal» theo trật tự «first proposal we»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN779MKCB88439CVHF10-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN78KBD6GSN8PB2Q4G0Y",
+          "blankStart": 5,
+          "blankEnd": 27,
+          "options": [
+            "clients deliveries our",
+            "our deliveries clients",
+            "deliveries our clients",
+            "deliveries clients our"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«clients» ở cuối cụm «deliveries our clients», sau «our».",
+            "Đặt «deliveries» trước «our» trong cụm «deliveries our clients».",
+            "Trong câu này dùng «deliveries our clients». Bình thường tân ngữ đứng sau động từ: I can't accept that. Khi muốn đối lập hai thứ, hoặc muốn nối ngay với điều vừa nói, bạn đưa tân ngữ hay bổ ngữ (phần đứng sau be, seem, become để mô tả chủ ngữ) lên đầu câu: That I can't accept. Phần còn lại vẫn là chủ ngữ rồi động từ như câu thường. Khi nói, phần đưa lên được nhấn giọng.",
+            "«clients» đứng sau «our» theo trật tự «deliveries our clients»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN779MKCB88439CVHF10-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN78KBD6GSN8PB2Q4G0Z",
+          "tokens": [
+            "The",
+            "emails",
+            "I've",
+            "answered;",
+            "phone",
+            "the",
+            "calls",
+            "I'll",
+            "return",
+            "after",
+            "lunch."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "calls the phone",
+            "the calls phone",
+            "the phone calls"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «phone» trong cụm «the phone calls». Bình thường tân ngữ đứng sau động từ: I can't accept that. Khi muốn đối lập hai thứ, hoặc muốn nối ngay với điều vừa nói, bạn đưa tân ngữ hay bổ ngữ (phần đứng sau be, seem, become để mô tả chủ ngữ) lên đầu câu: That I can't accept. Phần còn lại vẫn là chủ ngữ rồi động từ như câu thường. Khi nói, phần đưa lên được nhấn giọng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "O + S + V · C + S + be/seem (S và V giữ nguyên trật tự)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN779MKCB88439CVHF11",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Bình thường tân ngữ đứng sau động từ: I can't accept that. Khi muốn đối lập hai thứ, hoặc muốn nối ngay với điều vừa nói, bạn đưa tân ngữ hay bổ ngữ (phần đứng sau be, seem, become để mô tả chủ ngữ) lên đầu câu: That I can't accept. Phần còn lại vẫn là chủ ngữ rồi động từ như câu thường. Khi nói, phần đưa lên được nhấn giọng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc O + S + V · C + S + be/seem (S và V giữ nguyên trật tự)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN779MKCB88439CVHF11": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN78KBD6GSN8PB2Q4G0Y": [
+            {
+              "start": 5,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN78KBD6GSN8PB2Q4G0Z": [
+            {
+              "start": 26,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN7KWNE8Y449307KQEG1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN7KWNE8Y449307KQEG1-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN7M9SVGNZHXT79F9G41",
+          "blankStart": 26,
+          "blankEnd": 47,
+          "options": [
+            "Equally important are",
+            "Equally are important",
+            "are Equally important",
+            "important Equally are"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Equally important are». Khi bổ ngữ là tính từ so sánh (more important, worse, most surprising) hay một cụm như equally important, also worth noting, bạn có thể đưa nó lên đầu để nối với ý vừa nói, rồi đặt be ngay trước chủ ngữ. Cách này dùng khi chủ ngữ là một cụm dài, mang thông tin mới, cần đẩy xuống cuối câu: Equally important is the cost of the trip. Be chia theo chủ ngữ đứng sau nó.",
+            "«are» đứng sau «important» theo trật tự «Equally important are».",
+            "«are» ở cuối cụm «Equally important are», sau «important».",
+            "Đặt «Equally» trước «important» trong cụm «Equally important are»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN7KWNE8Y449307KQEG1-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN7M9SVGNZHXT79F9G40",
+          "blankStart": 20,
+          "blankEnd": 34,
+          "options": [
+            "Even better is",
+            "Even is better",
+            "is Even better",
+            "better Even is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Even better is». Khi bổ ngữ là tính từ so sánh (more important, worse, most surprising) hay một cụm như equally important, also worth noting, bạn có thể đưa nó lên đầu để nối với ý vừa nói, rồi đặt be ngay trước chủ ngữ. Cách này dùng khi chủ ngữ là một cụm dài, mang thông tin mới, cần đẩy xuống cuối câu: Equally important is the cost of the trip. Be chia theo chủ ngữ đứng sau nó.",
+            "«is» đứng sau «better» theo trật tự «Even better is».",
+            "«is» ở cuối cụm «Even better is», sau «better».",
+            "Đặt «Even» trước «better» trong cụm «Even better is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN7KWNE8Y449307KQEG1-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN7M9SVGNZHXT79F9G42",
+          "tokens": [
+            "Sales",
+            "by",
+            "fell",
+            "ten",
+            "per",
+            "cent.",
+            "More",
+            "worrying",
+            "was",
+            "the",
+            "number",
+            "of",
+            "customers",
+            "who",
+            "cancelled",
+            "their",
+            "orders."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "ten fell by",
+            "fell by ten",
+            "fell ten by"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «fell» trước «by» trong cụm «fell by ten». Khi bổ ngữ là tính từ so sánh (more important, worse, most surprising) hay một cụm như equally important, also worth noting, bạn có thể đưa nó lên đầu để nối với ý vừa nói, rồi đặt be ngay trước chủ ngữ. Cách này dùng khi chủ ngữ là một cụm dài, mang thông tin mới, cần đẩy xuống cuối câu: Equally important is the cost of the trip. Be chia theo chủ ngữ đứng sau nó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "comparative / equally + Adj (cụm bổ ngữ) + be + S dài",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN7M9SVGNZHXT79F9G40",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi bổ ngữ là tính từ so sánh (more important, worse, most surprising) hay một cụm như equally important, also worth noting, bạn có thể đưa nó lên đầu để nối với ý vừa nói, rồi đặt be ngay trước chủ ngữ. Cách này dùng khi chủ ngữ là một cụm dài, mang thông tin mới, cần đẩy xuống cuối câu: Equally important is the cost of the trip. Be chia theo chủ ngữ đứng sau nó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc comparative / equally + Adj (cụm bổ ngữ) + be + S dài."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN7M9SVGNZHXT79F9G41": [
+            {
+              "start": 26,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN7M9SVGNZHXT79F9G40": [
+            {
+              "start": 20,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN7M9SVGNZHXT79F9G42": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN7Z1MWHRPJKCP76NHKW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN7Z1MWHRPJKCP76NHKW-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN81BW8HSPHDV65EP9FD",
+          "blankStart": 21,
+          "blankEnd": 37,
+          "options": [
+            "desk photos hang",
+            "desk hang photos",
+            "photos desk hang",
+            "hang desk photos"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«photos» đứng sau «hang» theo trật tự «desk hang photos».",
+            "Trong câu này dùng «desk hang photos». Khi kể chuyện hay tả cảnh, người viết hay mở câu bằng một cụm chỉ nơi chốn hoặc hướng đi (into the room, on the hill, at the end of the corridor), rồi đặt động từ trước chủ ngữ: Into the room walked a tall man. Động từ ở đây không có tân ngữ, thường chỉ vị trí hay chuyển động như be, stand, lie, sit, hang, come, walk, run. Chủ ngữ bị đẩy xuống cuối câu cho nổi bật, thường là người hay vật mới xuất hiện.",
+            "«photos» ở cuối cụm «desk hang photos», sau «hang».",
+            "Đặt «desk» trước «hang» trong cụm «desk hang photos»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN7Z1MWHRPJKCP76NHKW-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAN88TQCTSTHYAEG1KR1P",
+          "blankStart": 10,
+          "blankEnd": 27,
+          "options": [
+            "hang entrance two",
+            "entrance two hang",
+            "entrance hang two",
+            "two entrance hang"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «entrance» trước «hang» trong cụm «entrance hang two».",
+            "«two» đứng sau «hang» theo trật tự «entrance hang two».",
+            "Trong câu này dùng «entrance hang two». Khi kể chuyện hay tả cảnh, người viết hay mở câu bằng một cụm chỉ nơi chốn hoặc hướng đi (into the room, on the hill, at the end of the corridor), rồi đặt động từ trước chủ ngữ: Into the room walked a tall man. Động từ ở đây không có tân ngữ, thường chỉ vị trí hay chuyển động như be, stand, lie, sit, hang, come, walk, run. Chủ ngữ bị đẩy xuống cuối câu cho nổi bật, thường là người hay vật mới xuất hiện.",
+            "«two» ở cuối cụm «entrance hang two», sau «hang»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN7Z1MWHRPJKCP76NHKW-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN7Z1MWHRPJKCP76NHKX",
+          "tokens": [
+            "At",
+            "end",
+            "the",
+            "of",
+            "the",
+            "corridor",
+            "is",
+            "the",
+            "manager's",
+            "office."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the of end",
+            "the end of",
+            "of the end"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «end» trong cụm «the end of». Khi kể chuyện hay tả cảnh, người viết hay mở câu bằng một cụm chỉ nơi chốn hoặc hướng đi (into the room, on the hill, at the end of the corridor), rồi đặt động từ trước chủ ngữ: Into the room walked a tall man. Động từ ở đây không có tân ngữ, thường chỉ vị trí hay chuyển động như be, stand, lie, sit, hang, come, walk, run. Chủ ngữ bị đẩy xuống cuối câu cho nổi bật, thường là người hay vật mới xuất hiện."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "cụm nơi chốn + V (be, stand, lie, hang, come, walk, run) + S là cụm danh từ",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN7Z1MWHRPJKCP76NHKX",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện hay tả cảnh, người viết hay mở câu bằng một cụm chỉ nơi chốn hoặc hướng đi (into the room, on the hill, at the end of the corridor), rồi đặt động từ trước chủ ngữ: Into the room walked a tall man. Động từ ở đây không có tân ngữ, thường chỉ vị trí hay chuyển động như be, stand, lie, sit, hang, come, walk, run. Chủ ngữ bị đẩy xuống cuối câu cho nổi bật, thường là người hay vật mới xuất hiện.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc cụm nơi chốn + V (be, stand, lie, hang, come, walk, run) + S là cụm danh từ."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN81BW8HSPHDV65EP9FD": [
+            {
+              "start": 21,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN7Z1MWHRPJKCP76NHKX": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN8A262SFTAC197N6JD3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN8A262SFTAC197N6JD3-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAN8CMD1RYN0SXSCNVZJH",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "Here he comes",
+            "he Here comes",
+            "Here comes he",
+            "comes Here he"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Here he comes». Khi muốn chỉ cho người nghe thấy một thứ ngay lúc nói, người ta mở câu bằng Here (đang tới, ở ngay đây) hoặc There (đang đi khỏi, ở đằng kia), đi với come, go hoặc be. Chủ ngữ là cụm danh từ thì đứng sau động từ: Here comes the bus. Chủ ngữ là đại từ thì đứng trước động từ: Here it comes. Câu dùng hiện tại đơn dù việc đang diễn ra.",
+            "Đặt «Here» trước «he» trong cụm «Here he comes».",
+            "«comes» đứng sau «he» theo trật tự «Here he comes».",
+            "«comes» ở cuối cụm «Here he comes», sau «he»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN8A262SFTAC197N6JD3-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAN8G9A22BM4C8HZ9DG9X",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "delivery here van",
+            "here delivery van",
+            "van delivery here",
+            "delivery van here"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«here» đứng sau «van» theo trật tự «delivery van here».",
+            "«here» ở cuối cụm «delivery van here», sau «van».",
+            "Đặt «delivery» trước «van» trong cụm «delivery van here».",
+            "Trong câu này dùng «delivery van here». Khi muốn chỉ cho người nghe thấy một thứ ngay lúc nói, người ta mở câu bằng Here (đang tới, ở ngay đây) hoặc There (đang đi khỏi, ở đằng kia), đi với come, go hoặc be. Chủ ngữ là cụm danh từ thì đứng sau động từ: Here comes the bus. Chủ ngữ là đại từ thì đứng trước động từ: Here it comes. Câu dùng hiện tại đơn dù việc đang diễn ra."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN8A262SFTAC197N6JD3-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAN8HDEK5X8JYJNZMR5N3",
+          "tokens": [
+            "The",
+            "company",
+            "has",
+            "cancelled",
+            "all",
+            "bonuses.",
+            "goes",
+            "There",
+            "my",
+            "holiday",
+            "in",
+            "Japan."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "my There goes",
+            "There my goes",
+            "There goes my"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «There» trước «goes» trong cụm «There goes my». Khi muốn chỉ cho người nghe thấy một thứ ngay lúc nói, người ta mở câu bằng Here (đang tới, ở ngay đây) hoặc There (đang đi khỏi, ở đằng kia), đi với come, go hoặc be. Chủ ngữ là cụm danh từ thì đứng sau động từ: Here comes the bus. Chủ ngữ là đại từ thì đứng trước động từ: Here it comes. Câu dùng hiện tại đơn dù việc đang diễn ra."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "here/there + come/go/be + N ↔ here/there + đại từ + come/go/be",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN8BS2JXP7XXQG57ZMJN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn chỉ cho người nghe thấy một thứ ngay lúc nói, người ta mở câu bằng Here (đang tới, ở ngay đây) hoặc There (đang đi khỏi, ở đằng kia), đi với come, go hoặc be. Chủ ngữ là cụm danh từ thì đứng sau động từ: Here comes the bus. Chủ ngữ là đại từ thì đứng trước động từ: Here it comes. Câu dùng hiện tại đơn dù việc đang diễn ra.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc here/there + come/go/be + N ↔ here/there + đại từ + come/go/be."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN8CMD1RYN0SXSCNVZJH": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAN8QKMEASA04D9N0VFBN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAN8QKMEASA04D9N0VFBN-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAN8W9EBAKRDCZTZAMG76",
+          "blankStart": 8,
+          "blankEnd": 17,
+          "options": [
+            "it be may",
+            "be it may",
+            "may it be",
+            "it may be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» đứng sau «may» theo trật tự «it may be».",
+            "«be» ở cuối cụm «it may be», sau «may».",
+            "Đặt «it» trước «may» trong cụm «it may be».",
+            "Trong câu này dùng «it may be». Muốn nói mặc dù một cách gọn và có nhấn mạnh, bạn đưa tính từ lên đầu, đặt as hoặc though ngay sau nó, rồi đến chủ ngữ và động từ như be, seem, sound, look, có thể kèm may, might. Strange as it may seem, I enjoy exams có nghĩa như Although it may seem strange, I enjoy exams. Tính từ là điều bạn thừa nhận là đúng, còn mệnh đề chính nói điều trái với mong đợi."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAN8QKMEASA04D9N0VFBN-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAN8QKMEASA04D9N0VFBP",
+          "blankStart": 8,
+          "blankEnd": 17,
+          "options": [
+            "may as it",
+            "it as may",
+            "as may it",
+            "as it may"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«may» ở cuối cụm «as it may», sau «it».",
+            "Đặt «as» trước «it» trong cụm «as it may».",
+            "«may» đứng sau «it» theo trật tự «as it may».",
+            "Trong câu này dùng «as it may». Muốn nói mặc dù một cách gọn và có nhấn mạnh, bạn đưa tính từ lên đầu, đặt as hoặc though ngay sau nó, rồi đến chủ ngữ và động từ như be, seem, sound, look, có thể kèm may, might. Strange as it may seem, I enjoy exams có nghĩa như Although it may seem strange, I enjoy exams. Tính từ là điều bạn thừa nhận là đúng, còn mệnh đề chính nói điều trái với mong đợi."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAN8QKMEASA04D9N0VFBN-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAN8TZ882CECQAGFB1PJQ",
+          "tokens": [
+            "Unlikely",
+            "it",
+            "though",
+            "might",
+            "seem,",
+            "the",
+            "smallest",
+            "supplier",
+            "offered",
+            "the",
+            "best",
+            "price."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "though it might",
+            "though might it",
+            "might though it"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «though» trước «it» trong cụm «though it might». Muốn nói mặc dù một cách gọn và có nhấn mạnh, bạn đưa tính từ lên đầu, đặt as hoặc though ngay sau nó, rồi đến chủ ngữ và động từ như be, seem, sound, look, có thể kèm may, might. Strange as it may seem, I enjoy exams có nghĩa như Although it may seem strange, I enjoy exams. Tính từ là điều bạn thừa nhận là đúng, còn mệnh đề chính nói điều trái với mong đợi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj + as/though + S + (may/might) + be/seem/sound/look, mệnh đề chính",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAN8QKMEASA04D9N0VFBP",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói mặc dù một cách gọn và có nhấn mạnh, bạn đưa tính từ lên đầu, đặt as hoặc though ngay sau nó, rồi đến chủ ngữ và động từ như be, seem, sound, look, có thể kèm may, might. Strange as it may seem, I enjoy exams có nghĩa như Although it may seem strange, I enjoy exams. Tính từ là điều bạn thừa nhận là đúng, còn mệnh đề chính nói điều trái với mong đợi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj + as/though + S + (may/might) + be/seem/sound/look, mệnh đề chính."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAN8QKMEASA04D9N0VFBP": [
+            {
+              "start": 8,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAN8TZ882CECQAGFB1PJQ": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAN779MKCB88439CVHF10",
+        "sourceKey": "mixed-01M9QYAN779MKCB88439CVHF10-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN779MKCB88439CVHF10",
+        "sourceKey": "mixed-01M9QYAN779MKCB88439CVHF10-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN7KWNE8Y449307KQEG1",
+        "sourceKey": "mixed-01M9QYAN7KWNE8Y449307KQEG1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN7KWNE8Y449307KQEG1",
+        "sourceKey": "mixed-01M9QYAN7KWNE8Y449307KQEG1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN7Z1MWHRPJKCP76NHKW",
+        "sourceKey": "mixed-01M9QYAN7Z1MWHRPJKCP76NHKW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN7Z1MWHRPJKCP76NHKW",
+        "sourceKey": "mixed-01M9QYAN7Z1MWHRPJKCP76NHKW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN8A262SFTAC197N6JD3",
+        "sourceKey": "mixed-01M9QYAN8A262SFTAC197N6JD3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN8A262SFTAC197N6JD3",
+        "sourceKey": "mixed-01M9QYAN8A262SFTAC197N6JD3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAN8QKMEASA04D9N0VFBN",
+        "sourceKey": "mixed-01M9QYAN8QKMEASA04D9N0VFBN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAN8QKMEASA04D9N0VFBN",
+        "sourceKey": "mixed-01M9QYAN8QKMEASA04D9N0VFBN-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

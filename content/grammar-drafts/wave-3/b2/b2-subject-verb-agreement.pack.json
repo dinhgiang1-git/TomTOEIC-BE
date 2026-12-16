@@ -1,0 +1,1182 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-subject-verb-agreement",
+  "lessonId": "01M9N7YECADXDM01EXKZ732TKB",
+  "sourceSha256": "05f4c53e02e075af7c318fb2f553a6557101cb15b0b3169ffd4fa0cf91b09368",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YECBSBY9KA3KSXM9K3VZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YECBSBY9KA3KSXM9K3VZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YECBSBY9KA3KSXM9K3W0",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "the quality of",
+            "quality of the",
+            "of quality the",
+            "quality the of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «quality of the», sau «of».",
+            "Trong câu này dùng «quality of the». Khi chủ ngữ dài, trước hết hãy tìm danh từ chính, tức là danh từ chỉ đúng người hay vật mà câu đang nói tới. Phần đứng sau nó, như một cụm giới từ (of the chairs), một cụm V-ing (sitting by the window) hay một mệnh đề quan hệ (that I ordered), chỉ là phần bổ nghĩa, nói rõ thêm là cái nào. Động từ luôn chia theo danh từ chính: The price of these laptops is too high.",
+            "Đặt «quality» trước «of» trong cụm «quality of the».",
+            "«the» đứng sau «of» theo trật tự «quality of the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YECBSBY9KA3KSXM9K3VZ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YECCYB5GK14BGXYC61BK",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "the keys to",
+            "keys the to",
+            "keys to the",
+            "to keys the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «keys to the», sau «to».",
+            "«the» đứng sau «to» theo trật tự «keys to the».",
+            "Trong câu này dùng «keys to the». Khi chủ ngữ dài, trước hết hãy tìm danh từ chính, tức là danh từ chỉ đúng người hay vật mà câu đang nói tới. Phần đứng sau nó, như một cụm giới từ (of the chairs), một cụm V-ing (sitting by the window) hay một mệnh đề quan hệ (that I ordered), chỉ là phần bổ nghĩa, nói rõ thêm là cái nào. Động từ luôn chia theo danh từ chính: The price of these laptops is too high.",
+            "Đặt «keys» trước «to» trong cụm «keys to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YECBSBY9KA3KSXM9K3VZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YECD8ZAPVK621QR9B2ZS",
+          "tokens": [
+            "The",
+            "sitting",
+            "woman",
+            "next",
+            "to",
+            "Mr",
+            "Hoang",
+            "is",
+            "our",
+            "new",
+            "accountant."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "woman next sitting",
+            "next woman sitting",
+            "woman sitting next"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «woman» trước «sitting» trong cụm «woman sitting next». Khi chủ ngữ dài, trước hết hãy tìm danh từ chính, tức là danh từ chỉ đúng người hay vật mà câu đang nói tới. Phần đứng sau nó, như một cụm giới từ (of the chairs), một cụm V-ing (sitting by the window) hay một mệnh đề quan hệ (that I ordered), chỉ là phần bổ nghĩa, nói rõ thêm là cái nào. Động từ luôn chia theo danh từ chính: The price of these laptops is too high."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N chính + (giới từ + N / V-ing / mệnh đề quan hệ) + V chia theo N chính",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YECBSBY9KA3KSXM9K3W0",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ dài, trước hết hãy tìm danh từ chính, tức là danh từ chỉ đúng người hay vật mà câu đang nói tới. Phần đứng sau nó, như một cụm giới từ (of the chairs), một cụm V-ing (sitting by the window) hay một mệnh đề quan hệ (that I ordered), chỉ là phần bổ nghĩa, nói rõ thêm là cái nào. Động từ luôn chia theo danh từ chính: The price of these laptops is too high.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N chính + (giới từ + N / V-ing / mệnh đề quan hệ) + V chia theo N chính."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YECBSBY9KA3KSXM9K3W0": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YECCYB5GK14BGXYC61BK": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YECD8ZAPVK621QR9B2ZS": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YECXPD0QX1BGQXA9XEZB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YECXPD0QX1BGQXA9XEZB-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YED608MEXP954G2CWJB2",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "one of the",
+            "one the of",
+            "of one the",
+            "the one of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «one of the». One of nghĩa là một trong số, each of nghĩa là mỗi người hay mỗi cái trong số. Danh từ sau of luôn ở số nhiều vì đó là cả nhóm, và trước nó phải có the, my, our, these... Nhưng câu chỉ nói về một người, hoặc về từng người một, nên cả cụm là ngôi thứ ba số ít: One of our suppliers has raised its prices.",
+            "«the» đứng sau «of» theo trật tự «one of the».",
+            "Đặt «one» trước «of» trong cụm «one of the».",
+            "«the» ở cuối cụm «one of the», sau «of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YECXPD0QX1BGQXA9XEZB-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YECXPD0QX1BGQXA9XEZC",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "of my colleagues",
+            "my of colleagues",
+            "colleagues of my",
+            "of colleagues my"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «of my colleagues». One of nghĩa là một trong số, each of nghĩa là mỗi người hay mỗi cái trong số. Danh từ sau of luôn ở số nhiều vì đó là cả nhóm, và trước nó phải có the, my, our, these... Nhưng câu chỉ nói về một người, hoặc về từng người một, nên cả cụm là ngôi thứ ba số ít: One of our suppliers has raised its prices.",
+            "Đặt «of» trước «my» trong cụm «of my colleagues».",
+            "«colleagues» ở cuối cụm «of my colleagues», sau «my».",
+            "«colleagues» đứng sau «my» theo trật tự «of my colleagues»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YECXPD0QX1BGQXA9XEZB-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YECYACSN4MEKQV896CQ0",
+          "tokens": [
+            "Each",
+            "the",
+            "of",
+            "apartments",
+            "has",
+            "its",
+            "own",
+            "balcony."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of apartments the",
+            "apartments of the",
+            "of the apartments"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «of» trước «the» trong cụm «of the apartments». One of nghĩa là một trong số, each of nghĩa là mỗi người hay mỗi cái trong số. Danh từ sau of luôn ở số nhiều vì đó là cả nhóm, và trước nó phải có the, my, our, these... Nhưng câu chỉ nói về một người, hoặc về từng người một, nên cả cụm là ngôi thứ ba số ít: One of our suppliers has raised its prices."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "one of / each of + the / my / these + N số nhiều + V số ít",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YECXPD0QX1BGQXA9XEZC",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "One of nghĩa là một trong số, each of nghĩa là mỗi người hay mỗi cái trong số. Danh từ sau of luôn ở số nhiều vì đó là cả nhóm, và trước nó phải có the, my, our, these... Nhưng câu chỉ nói về một người, hoặc về từng người một, nên cả cụm là ngôi thứ ba số ít: One of our suppliers has raised its prices.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc one of / each of + the / my / these + N số nhiều + V số ít."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YECXPD0QX1BGQXA9XEZC": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YECYACSN4MEKQV896CQ0": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEDFPFM0HRENT93430PS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEDFPFM0HRENT93430PS-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEDGGGG31GS6JDR92ND1",
+          "blankStart": 14,
+          "blankEnd": 25,
+          "options": [
+            "his well as",
+            "well his as",
+            "as well his",
+            "well as his"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«his» ở cuối cụm «well as his», sau «as».",
+            "«his» đứng sau «as» theo trật tự «well as his».",
+            "Đặt «well» trước «as» trong cụm «well as his».",
+            "Trong câu này dùng «well as his». As well as, along with và together with đều nghĩa là cùng với, dùng để nhắc thêm một người hay vật bên cạnh chủ ngữ. Phần đứng sau chúng chỉ là thông tin thêm, không cộng vào chủ ngữ, nên động từ vẫn chia theo danh từ chính đứng trước: The manager, as well as two assistants, is flying to Singapore. And thì khác: nó nối hai người hay vật thành một chủ ngữ số nhiều: The manager and her assistant are flying to Singapore."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEDFPFM0HRENT93430PS-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEDH73ZDS6Q0KW2FY64T",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "along the with",
+            "along with the",
+            "the along with",
+            "with along the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «with» theo trật tự «along with the».",
+            "Trong câu này dùng «along with the». As well as, along with và together with đều nghĩa là cùng với, dùng để nhắc thêm một người hay vật bên cạnh chủ ngữ. Phần đứng sau chúng chỉ là thông tin thêm, không cộng vào chủ ngữ, nên động từ vẫn chia theo danh từ chính đứng trước: The manager, as well as two assistants, is flying to Singapore. And thì khác: nó nối hai người hay vật thành một chủ ngữ số nhiều: The manager and her assistant are flying to Singapore.",
+            "«the» ở cuối cụm «along with the», sau «with».",
+            "Đặt «along» trước «with» trong cụm «along with the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEDFPFM0HRENT93430PS-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YEDJ84DQT2JY81KXZ919",
+          "tokens": [
+            "The",
+            "invoice,",
+            "as",
+            "as",
+            "well",
+            "the",
+            "delivery",
+            "note,",
+            "was",
+            "missing",
+            "from",
+            "the",
+            "box."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "well the as",
+            "well as the",
+            "the well as"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «well» trước «as» trong cụm «well as the». As well as, along with và together with đều nghĩa là cùng với, dùng để nhắc thêm một người hay vật bên cạnh chủ ngữ. Phần đứng sau chúng chỉ là thông tin thêm, không cộng vào chủ ngữ, nên động từ vẫn chia theo danh từ chính đứng trước: The manager, as well as two assistants, is flying to Singapore. And thì khác: nó nối hai người hay vật thành một chủ ngữ số nhiều: The manager and her assistant are flying to Singapore."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N1, as well as / along with / together with + N2, + V theo N1 ↔ N1 and N2 + V số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEDGGGG31GS6JDR92ND1",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "As well as, along with và together with đều nghĩa là cùng với, dùng để nhắc thêm một người hay vật bên cạnh chủ ngữ. Phần đứng sau chúng chỉ là thông tin thêm, không cộng vào chủ ngữ, nên động từ vẫn chia theo danh từ chính đứng trước: The manager, as well as two assistants, is flying to Singapore. And thì khác: nó nối hai người hay vật thành một chủ ngữ số nhiều: The manager and her assistant are flying to Singapore.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N1, as well as / along with / together with + N2, + V theo N1 ↔ N1 and N2 + V số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEDGGGG31GS6JDR92ND1": [
+            {
+              "start": 14,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEDH73ZDS6Q0KW2FY64T": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEDJ84DQT2JY81KXZ919": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEDZMJD4JCGM42F7N3CY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEDZMJD4JCGM42F7N3CY-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEE3XRNHTFD5B9D7M1KS",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "rest of the",
+            "rest the of",
+            "of rest the",
+            "the rest of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «rest of the». Các cụm a lot of, some of, most of, all of, half of, the rest of chỉ cho biết nhiều hay ít, một phần hay toàn bộ. Thứ mà câu thật sự nói tới là danh từ sau of, nên động từ chia theo danh từ đó: danh từ số nhiều thì động từ số nhiều, danh từ không đếm được thì động từ số ít. Ví dụ: Most of the guests are here, but half of the food is still in the kitchen.",
+            "«the» đứng sau «of» theo trật tự «rest of the».",
+            "Đặt «rest» trước «of» trong cụm «rest of the».",
+            "«the» ở cuối cụm «rest of the», sau «of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEDZMJD4JCGM42F7N3CY-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEE749KQA5690TP7PKDH",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "the rest of",
+            "of rest the",
+            "rest the of",
+            "rest of the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «rest of the», sau «of».",
+            "Đặt «rest» trước «of» trong cụm «rest of the».",
+            "«the» đứng sau «of» theo trật tự «rest of the».",
+            "Trong câu này dùng «rest of the». Các cụm a lot of, some of, most of, all of, half of, the rest of chỉ cho biết nhiều hay ít, một phần hay toàn bộ. Thứ mà câu thật sự nói tới là danh từ sau of, nên động từ chia theo danh từ đó: danh từ số nhiều thì động từ số nhiều, danh từ không đếm được thì động từ số ít. Ví dụ: Most of the guests are here, but half of the food is still in the kitchen."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEDZMJD4JCGM42F7N3CY-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEE9QQNS78NADV34P43C",
+          "tokens": [
+            "Does",
+            "of",
+            "all",
+            "the",
+            "luggage",
+            "fit",
+            "in",
+            "the",
+            "boot?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the all of",
+            "all of the",
+            "all the of"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «all» trước «of» trong cụm «all of the». Các cụm a lot of, some of, most of, all of, half of, the rest of chỉ cho biết nhiều hay ít, một phần hay toàn bộ. Thứ mà câu thật sự nói tới là danh từ sau of, nên động từ chia theo danh từ đó: danh từ số nhiều thì động từ số nhiều, danh từ không đếm được thì động từ số ít. Ví dụ: Most of the guests are here, but half of the food is still in the kitchen."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a lot of / some of / most of / all of / half of / the rest of + N + V (chia theo N)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEE0ZSW4ARQAWK1CS9SY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Các cụm a lot of, some of, most of, all of, half of, the rest of chỉ cho biết nhiều hay ít, một phần hay toàn bộ. Thứ mà câu thật sự nói tới là danh từ sau of, nên động từ chia theo danh từ đó: danh từ số nhiều thì động từ số nhiều, danh từ không đếm được thì động từ số ít. Ví dụ: Most of the guests are here, but half of the food is still in the kitchen.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a lot of / some of / most of / all of / half of / the rest of + N + V (chia theo N)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEE3XRNHTFD5B9D7M1KS": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEEGX5BAJD2PQW0QMWXH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEEGX5BAJD2PQW0QMWXH-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEEVSP311DK7MW8YKWVY",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "number the of",
+            "of the number",
+            "the of number",
+            "the number of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «the» trước «number» trong cụm «the number of».",
+            "«of» ở cuối cụm «the number of», sau «number».",
+            "«of» đứng sau «number» theo trật tự «the number of».",
+            "Trong câu này dùng «the number of». Hai cụm chỉ khác nhau ở a và the nhưng nghĩa khác hẳn. A number of nghĩa là một số, nhiều, dùng giống many hay several, nên động từ chia theo danh từ số nhiều đứng sau: A number of guests have complained about the noise. The number of nghĩa là số lượng, tức là một con số; number là danh từ chính nên động từ số ít: The number of complaints has doubled this year."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEEGX5BAJD2PQW0QMWXH-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEF23HJHYY9NJRRZR8A9",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "of the number",
+            "the number of",
+            "number the of",
+            "the of number"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«of» ở cuối cụm «the number of», sau «number».",
+            "Trong câu này dùng «the number of». Hai cụm chỉ khác nhau ở a và the nhưng nghĩa khác hẳn. A number of nghĩa là một số, nhiều, dùng giống many hay several, nên động từ chia theo danh từ số nhiều đứng sau: A number of guests have complained about the noise. The number of nghĩa là số lượng, tức là một con số; number là danh từ chính nên động từ số ít: The number of complaints has doubled this year.",
+            "Đặt «the» trước «number» trong cụm «the number of».",
+            "«of» đứng sau «number» theo trật tự «the number of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEEGX5BAJD2PQW0QMWXH-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEEJ2S2BRV072897C86B",
+          "tokens": [
+            "The",
+            "of",
+            "number",
+            "visitors",
+            "to",
+            "the",
+            "museum",
+            "has",
+            "doubled",
+            "since",
+            "May."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "number visitors of",
+            "visitors number of",
+            "number of visitors"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «number» trước «of» trong cụm «number of visitors». Hai cụm chỉ khác nhau ở a và the nhưng nghĩa khác hẳn. A number of nghĩa là một số, nhiều, dùng giống many hay several, nên động từ chia theo danh từ số nhiều đứng sau: A number of guests have complained about the noise. The number of nghĩa là số lượng, tức là một con số; number là danh từ chính nên động từ số ít: The number of complaints has doubled this year."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a number of + N số nhiều + V số nhiều ↔ the number of + N số nhiều + V số ít",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEEGX5BAJD2PQW0QMWXJ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hai cụm chỉ khác nhau ở a và the nhưng nghĩa khác hẳn. A number of nghĩa là một số, nhiều, dùng giống many hay several, nên động từ chia theo danh từ số nhiều đứng sau: A number of guests have complained about the noise. The number of nghĩa là số lượng, tức là một con số; number là danh từ chính nên động từ số ít: The number of complaints has doubled this year.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a number of + N số nhiều + V số nhiều ↔ the number of + N số nhiều + V số ít."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEEJ2S2BRV072897C86B": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEF42XDMP1V7YRP6YBZ0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEF42XDMP1V7YRP6YBZ0-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YEF8C2GPMBPH73GCSFHJ",
+          "blankStart": 9,
+          "blankEnd": 19,
+          "options": [
+            "of a piece",
+            "a piece of",
+            "piece a of",
+            "a of piece"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«of» ở cuối cụm «a piece of», sau «piece».",
+            "Trong câu này dùng «a piece of». Một số danh từ tận cùng bằng -s nhưng không phải số nhiều: news (tin tức) và tên môn học như maths, physics, economics, statistics. Chữ s ở đây là một phần của từ, không phải đuôi số nhiều, nên động từ chia số ít: is, was, has, V-s. Ví dụ: The news from head office is encouraging.",
+            "Đặt «a» trước «piece» trong cụm «a piece of».",
+            "«of» đứng sau «piece» theo trật tự «a piece of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEF42XDMP1V7YRP6YBZ0-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YEFA8DGWQ05QARED7PHE",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "latest news has",
+            "latest has news",
+            "has latest news",
+            "news latest has"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «latest news has». Một số danh từ tận cùng bằng -s nhưng không phải số nhiều: news (tin tức) và tên môn học như maths, physics, economics, statistics. Chữ s ở đây là một phần của từ, không phải đuôi số nhiều, nên động từ chia số ít: is, was, has, V-s. Ví dụ: The news from head office is encouraging.",
+            "«has» đứng sau «news» theo trật tự «latest news has».",
+            "«has» ở cuối cụm «latest news has», sau «news».",
+            "Đặt «latest» trước «news» trong cụm «latest news has»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEF42XDMP1V7YRP6YBZ0-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9N7YEFDP6CK31BT2XXD3GPK",
+          "tokens": [
+            "Linh",
+            "gave",
+            "me",
+            "piece",
+            "a",
+            "of",
+            "news",
+            "that",
+            "changed",
+            "my",
+            "plans."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "a of piece",
+            "of a piece",
+            "a piece of"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «a» trước «piece» trong cụm «a piece of». Một số danh từ tận cùng bằng -s nhưng không phải số nhiều: news (tin tức) và tên môn học như maths, physics, economics, statistics. Chữ s ở đây là một phần của từ, không phải đuôi số nhiều, nên động từ chia số ít: is, was, has, V-s. Ví dụ: The news from head office is encouraging."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "news / maths / physics / economics + V số ít (is, was, has) · a piece of news · nhắc lại → it",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEF5DFJY18KM91C281RT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số danh từ tận cùng bằng -s nhưng không phải số nhiều: news (tin tức) và tên môn học như maths, physics, economics, statistics. Chữ s ở đây là một phần của từ, không phải đuôi số nhiều, nên động từ chia số ít: is, was, has, V-s. Ví dụ: The news from head office is encouraging.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc news / maths / physics / economics + V số ít (is, was, has) · a piece of news · nhắc lại → it."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEF8C2GPMBPH73GCSFHJ": [
+            {
+              "start": 9,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEFMCT8APMH1EG0J7CMZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEFMCT8APMH1EG0J7CMZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEFN7R00QXYDJCD71W90",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "team sales is",
+            "sales is team",
+            "is sales team",
+            "sales team is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «sales» trước «team» trong cụm «sales team is».",
+            "«is» đứng sau «team» theo trật tự «sales team is».",
+            "«is» ở cuối cụm «sales team is», sau «team».",
+            "Trong câu này dùng «sales team is». Team, family, class, staff, government, company, committee, audience là danh từ tập thể, tức là từ gọi tên cả một nhóm người. Trong tiếng Anh Anh, nếu coi nhóm là một khối, như quy mô hay một tổ chức, thì dùng động từ số ít: Our team is quite small. Nếu nghĩ tới những người trong nhóm, mỗi người làm gì, thì hay dùng số nhiều: The players are arguing, nên The team are arguing."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEFMCT8APMH1EG0J7CMZ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEFPHN9WDE108Z3VGHKR",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "team are celebrating",
+            "are team celebrating",
+            "celebrating team are",
+            "team celebrating are"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «team are celebrating». Team, family, class, staff, government, company, committee, audience là danh từ tập thể, tức là từ gọi tên cả một nhóm người. Trong tiếng Anh Anh, nếu coi nhóm là một khối, như quy mô hay một tổ chức, thì dùng động từ số ít: Our team is quite small. Nếu nghĩ tới những người trong nhóm, mỗi người làm gì, thì hay dùng số nhiều: The players are arguing, nên The team are arguing.",
+            "Đặt «team» trước «are» trong cụm «team are celebrating».",
+            "«celebrating» ở cuối cụm «team are celebrating», sau «are».",
+            "«celebrating» đứng sau «are» theo trật tự «team are celebrating»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEFMCT8APMH1EG0J7CMZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEFPHN9WDE108Z3VGHKS",
+          "tokens": [
+            "The",
+            "has",
+            "government",
+            "announced",
+            "a",
+            "new",
+            "tax",
+            "on",
+            "plastic",
+            "bags."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "government announced has",
+            "government has announced",
+            "announced government has"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «government» trước «has» trong cụm «government has announced». Team, family, class, staff, government, company, committee, audience là danh từ tập thể, tức là từ gọi tên cả một nhóm người. Trong tiếng Anh Anh, nếu coi nhóm là một khối, như quy mô hay một tổ chức, thì dùng động từ số ít: Our team is quite small. Nếu nghĩ tới những người trong nhóm, mỗi người làm gì, thì hay dùng số nhiều: The players are arguing, nên The team are arguing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "team / family / staff / government + is, has, its (một khối) ↔ + are, have, their (từng người)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEFN7R00QXYDJCD71W90",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Team, family, class, staff, government, company, committee, audience là danh từ tập thể, tức là từ gọi tên cả một nhóm người. Trong tiếng Anh Anh, nếu coi nhóm là một khối, như quy mô hay một tổ chức, thì dùng động từ số ít: Our team is quite small. Nếu nghĩ tới những người trong nhóm, mỗi người làm gì, thì hay dùng số nhiều: The players are arguing, nên The team are arguing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc team / family / staff / government + is, has, its (một khối) ↔ + are, have, their (từng người)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEFN7R00QXYDJCD71W90": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEFPHN9WDE108Z3VGHKR": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEFPHN9WDE108Z3VGHKS": [
+            {
+              "start": 4,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEG6FCN0AWTM2B99A3K2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEG6FCN0AWTM2B99A3K2-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEG7TEXQ6PRM88DXZGGZ",
+          "blankStart": 4,
+          "blankEnd": 28,
+          "options": [
+            "police investigating are",
+            "are police investigating",
+            "investigating police are",
+            "police are investigating"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«investigating» đứng sau «are» theo trật tự «police are investigating».",
+            "Đặt «police» trước «are» trong cụm «police are investigating».",
+            "«investigating» ở cuối cụm «police are investigating», sau «are».",
+            "Trong câu này dùng «police are investigating». Police (cảnh sát) và cattle (gia súc, đàn bò) là danh từ số nhiều dù không có -s, giống như people. Khác với team, chúng không bao giờ dùng số ít, nên động từ luôn chia số nhiều: The police are checking the camera footage. Điều này đúng cả trong tiếng Anh Anh lẫn tiếng Anh Mỹ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEG6FCN0AWTM2B99A3K2-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEG8XQ1AMT989T7ZD7Z5",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "police have closed",
+            "have police closed",
+            "closed police have",
+            "police closed have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «police have closed». Police (cảnh sát) và cattle (gia súc, đàn bò) là danh từ số nhiều dù không có -s, giống như people. Khác với team, chúng không bao giờ dùng số ít, nên động từ luôn chia số nhiều: The police are checking the camera footage. Điều này đúng cả trong tiếng Anh Anh lẫn tiếng Anh Mỹ.",
+            "Đặt «police» trước «have» trong cụm «police have closed».",
+            "«closed» ở cuối cụm «police have closed», sau «have».",
+            "«closed» đứng sau «have» theo trật tự «police have closed»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEG6FCN0AWTM2B99A3K2-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEG959V29ZK5TWDMJQM7",
+          "tokens": [
+            "Were",
+            "police",
+            "the",
+            "helpful",
+            "when",
+            "your",
+            "bag",
+            "was",
+            "stolen?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "helpful the police",
+            "the helpful police",
+            "the police helpful"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «police» trong cụm «the police helpful». Police (cảnh sát) và cattle (gia súc, đàn bò) là danh từ số nhiều dù không có -s, giống như people. Khác với team, chúng không bao giờ dùng số ít, nên động từ luôn chia số nhiều: The police are checking the camera footage. Điều này đúng cả trong tiếng Anh Anh lẫn tiếng Anh Mỹ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the police / cattle + V số nhiều (are, have, were) ↔ a police officer · a cow",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEG7TEXQ6PRM88DXZGGZ",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Police (cảnh sát) và cattle (gia súc, đàn bò) là danh từ số nhiều dù không có -s, giống như people. Khác với team, chúng không bao giờ dùng số ít, nên động từ luôn chia số nhiều: The police are checking the camera footage. Điều này đúng cả trong tiếng Anh Anh lẫn tiếng Anh Mỹ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the police / cattle + V số nhiều (are, have, were) ↔ a police officer · a cow."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEG7TEXQ6PRM88DXZGGZ": [
+            {
+              "start": 4,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEG8XQ1AMT989T7ZD7Z5": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YEG959V29ZK5TWDMJQM7": [
+            {
+              "start": 5,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEGQ0EBWKTX9YSRMR1MR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEGQ0EBWKTX9YSRMR1MR-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YEGT87XZVAMDKHPCSW7B",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "the rich pay",
+            "rich the pay",
+            "the pay rich",
+            "pay the rich"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the rich pay». Đặt the trước một số tính từ như rich, poor, young, elderly, homeless, unemployed, ta được một cụm chỉ cả nhóm người nói chung, nghĩa giống rich people, young people. Vì đây là nhiều người nên động từ để số nhiều dù cụm không có -s: The elderly need more support in winter.",
+            "Đặt «the» trước «rich» trong cụm «the rich pay».",
+            "«pay» đứng sau «rich» theo trật tự «the rich pay».",
+            "«pay» ở cuối cụm «the rich pay», sau «rich»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEGQ0EBWKTX9YSRMR1MR-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEGZT9W6YNWYW3MWDVMV",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "the entitled elderly",
+            "the elderly entitled",
+            "elderly the entitled",
+            "entitled the elderly"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«entitled» đứng sau «elderly» theo trật tự «the elderly entitled».",
+            "Trong câu này dùng «the elderly entitled». Đặt the trước một số tính từ như rich, poor, young, elderly, homeless, unemployed, ta được một cụm chỉ cả nhóm người nói chung, nghĩa giống rich people, young people. Vì đây là nhiều người nên động từ để số nhiều dù cụm không có -s: The elderly need more support in winter.",
+            "Đặt «the» trước «elderly» trong cụm «the elderly entitled».",
+            "«entitled» ở cuối cụm «the elderly entitled», sau «elderly»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEGQ0EBWKTX9YSRMR1MR-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YEH5DP1EZNT20MRTMEA2",
+          "tokens": [
+            "Do",
+            "elderly",
+            "the",
+            "in",
+            "this",
+            "area",
+            "often",
+            "take",
+            "the",
+            "bus?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the elderly in",
+            "in the elderly",
+            "the in elderly"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «elderly» trong cụm «the elderly in». Đặt the trước một số tính từ như rich, poor, young, elderly, homeless, unemployed, ta được một cụm chỉ cả nhóm người nói chung, nghĩa giống rich people, young people. Vì đây là nhiều người nên động từ để số nhiều dù cụm không có -s: The elderly need more support in winter."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + Adj (the rich, the elderly, the homeless) + V số nhiều ↔ a/an + Adj + person/man/woman",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEGR1W07PF97F4AXCBRK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đặt the trước một số tính từ như rich, poor, young, elderly, homeless, unemployed, ta được một cụm chỉ cả nhóm người nói chung, nghĩa giống rich people, young people. Vì đây là nhiều người nên động từ để số nhiều dù cụm không có -s: The elderly need more support in winter.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + Adj (the rich, the elderly, the homeless) + V số nhiều ↔ a/an + Adj + person/man/woman."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEGT87XZVAMDKHPCSW7B": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YEH794AXGRCC2ZXRZ99E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YEH794AXGRCC2ZXRZ99E-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YEH8FYZZ9T4GEDMQ5EXB",
+          "blankStart": 7,
+          "blankEnd": 23,
+          "options": [
+            "is pounds enough",
+            "enough pounds is",
+            "pounds is enough",
+            "pounds enough is"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «pounds» trước «is» trong cụm «pounds is enough».",
+            "«enough» ở cuối cụm «pounds is enough», sau «is».",
+            "Trong câu này dùng «pounds is enough». Khi nói về cả một lượng thời gian, tiền hay khoảng cách, tức là bao lâu, bao nhiêu tiền, bao xa, ta coi lượng đó là một khối nên dùng động từ số ít, dù danh từ có -s. Ta không nghĩ tới từng giờ hay từng đồng, mà nghĩ tới cả khoảng thời gian, cả số tiền. Ví dụ: Two hours is too long for a meeting.",
+            "«enough» đứng sau «is» theo trật tự «pounds is enough»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YEH794AXGRCC2ZXRZ99E-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEHHTCV79FBW1PA7MS48",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "long is too",
+            "is too long",
+            "is long too",
+            "too is long"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«long» ở cuối cụm «is too long», sau «too».",
+            "Trong câu này dùng «is too long». Khi nói về cả một lượng thời gian, tiền hay khoảng cách, tức là bao lâu, bao nhiêu tiền, bao xa, ta coi lượng đó là một khối nên dùng động từ số ít, dù danh từ có -s. Ta không nghĩ tới từng giờ hay từng đồng, mà nghĩ tới cả khoảng thời gian, cả số tiền. Ví dụ: Two hours is too long for a meeting.",
+            "«long» đứng sau «too» theo trật tự «is too long».",
+            "Đặt «is» trước «too» trong cụm «is too long»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YEH794AXGRCC2ZXRZ99E-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YEHJWS5CCA4EWEDBMS0C",
+          "tokens": [
+            "Fifty",
+            "is",
+            "pounds",
+            "too",
+            "much",
+            "for",
+            "an",
+            "umbrella."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "pounds too is",
+            "too pounds is",
+            "pounds is too"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «pounds» trước «is» trong cụm «pounds is too». Khi nói về cả một lượng thời gian, tiền hay khoảng cách, tức là bao lâu, bao nhiêu tiền, bao xa, ta coi lượng đó là một khối nên dùng động từ số ít, dù danh từ có -s. Ta không nghĩ tới từng giờ hay từng đồng, mà nghĩ tới cả khoảng thời gian, cả số tiền. Ví dụ: Two hours is too long for a meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "ten years / fifty pounds / five kilometres + is (too long, enough) ↔ the last two weeks + have been",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YEH794AXGRCC2ZXRZ99F",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói về cả một lượng thời gian, tiền hay khoảng cách, tức là bao lâu, bao nhiêu tiền, bao xa, ta coi lượng đó là một khối nên dùng động từ số ít, dù danh từ có -s. Ta không nghĩ tới từng giờ hay từng đồng, mà nghĩ tới cả khoảng thời gian, cả số tiền. Ví dụ: Two hours is too long for a meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc ten years / fifty pounds / five kilometres + is (too long, enough) ↔ the last two weeks + have been."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YEH8FYZZ9T4GEDMQ5EXB": [
+            {
+              "start": 7,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YECBSBY9KA3KSXM9K3VZ",
+        "sourceKey": "mixed-01M9N7YECBSBY9KA3KSXM9K3VZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YECBSBY9KA3KSXM9K3VZ",
+        "sourceKey": "mixed-01M9N7YECBSBY9KA3KSXM9K3VZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YECXPD0QX1BGQXA9XEZB",
+        "sourceKey": "mixed-01M9N7YECXPD0QX1BGQXA9XEZB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YECXPD0QX1BGQXA9XEZB",
+        "sourceKey": "mixed-01M9N7YECXPD0QX1BGQXA9XEZB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEDFPFM0HRENT93430PS",
+        "sourceKey": "mixed-01M9N7YEDFPFM0HRENT93430PS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEDFPFM0HRENT93430PS",
+        "sourceKey": "mixed-01M9N7YEDFPFM0HRENT93430PS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEDZMJD4JCGM42F7N3CY",
+        "sourceKey": "mixed-01M9N7YEDZMJD4JCGM42F7N3CY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEDZMJD4JCGM42F7N3CY",
+        "sourceKey": "mixed-01M9N7YEDZMJD4JCGM42F7N3CY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEEGX5BAJD2PQW0QMWXH",
+        "sourceKey": "mixed-01M9N7YEEGX5BAJD2PQW0QMWXH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEEGX5BAJD2PQW0QMWXH",
+        "sourceKey": "mixed-01M9N7YEEGX5BAJD2PQW0QMWXH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEF42XDMP1V7YRP6YBZ0",
+        "sourceKey": "mixed-01M9N7YEF42XDMP1V7YRP6YBZ0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEF42XDMP1V7YRP6YBZ0",
+        "sourceKey": "mixed-01M9N7YEF42XDMP1V7YRP6YBZ0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEFMCT8APMH1EG0J7CMZ",
+        "sourceKey": "mixed-01M9N7YEFMCT8APMH1EG0J7CMZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEFMCT8APMH1EG0J7CMZ",
+        "sourceKey": "mixed-01M9N7YEFMCT8APMH1EG0J7CMZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEG6FCN0AWTM2B99A3K2",
+        "sourceKey": "mixed-01M9N7YEG6FCN0AWTM2B99A3K2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEG6FCN0AWTM2B99A3K2",
+        "sourceKey": "mixed-01M9N7YEG6FCN0AWTM2B99A3K2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEGQ0EBWKTX9YSRMR1MR",
+        "sourceKey": "mixed-01M9N7YEGQ0EBWKTX9YSRMR1MR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEGQ0EBWKTX9YSRMR1MR",
+        "sourceKey": "mixed-01M9N7YEGQ0EBWKTX9YSRMR1MR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YEH794AXGRCC2ZXRZ99E",
+        "sourceKey": "mixed-01M9N7YEH794AXGRCC2ZXRZ99E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YEH794AXGRCC2ZXRZ99E",
+        "sourceKey": "mixed-01M9N7YEH794AXGRCC2ZXRZ99E-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

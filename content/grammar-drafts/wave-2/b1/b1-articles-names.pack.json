@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-articles-names",
+  "lessonId": "01M9M3J3VWXZTGH2J3NXYYAZRF",
+  "sourceSha256": "3a438e155a020b66d9224061dac45ef8291399e2d3edf3136ae388ce76ee0d3a",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J3VZ0B0X9SHP6BJKJXT2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J3VZ0B0X9SHP6BJKJXT2-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J3W8GHFJECWE3P5W8RJ3",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "in Nguyen works",
+            "works Nguyen in",
+            "Nguyen works in",
+            "Nguyen in works"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«in» ở cuối cụm «Nguyen works in», sau «works».",
+            "Đặt «Nguyen» trước «works» trong cụm «Nguyen works in».",
+            "Trong câu này dùng «Nguyen works in». Tên riêng đã chỉ đúng một người hay một nơi nên không cần the để xác định. Không dùng mạo từ trước tên người (kể cả khi có Mr, Mrs, Ms, Dr đứng trước), tên thành phố, phần lớn tên nước và tên đường phố: Ms Lan, Tokyo, Vietnam, Baker Street.",
+            "«in» đứng sau «works» theo trật tự «Nguyen works in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J3VZ0B0X9SHP6BJKJXT2-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J3WRGQWWD3X88CVJPCAY",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "head office is",
+            "office head is",
+            "is head office",
+            "head is office"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «head office is». Tên riêng đã chỉ đúng một người hay một nơi nên không cần the để xác định. Không dùng mạo từ trước tên người (kể cả khi có Mr, Mrs, Ms, Dr đứng trước), tên thành phố, phần lớn tên nước và tên đường phố: Ms Lan, Tokyo, Vietnam, Baker Street.",
+            "Đặt «head» trước «office» trong cụm «head office is».",
+            "«is» ở cuối cụm «head office is», sau «office».",
+            "«is» đứng sau «office» theo trật tự «head office is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J3VZ0B0X9SHP6BJKJXT2-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J3WS3BYKJDYMD0MJA927",
+          "tokens": [
+            "I'm",
+            "to",
+            "flying",
+            "Tokyo",
+            "on",
+            "Monday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "flying Tokyo to",
+            "flying to Tokyo",
+            "Tokyo flying to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «flying» trước «to» trong cụm «flying to Tokyo». Tên riêng đã chỉ đúng một người hay một nơi nên không cần the để xác định. Không dùng mạo từ trước tên người (kể cả khi có Mr, Mrs, Ms, Dr đứng trước), tên thành phố, phần lớn tên nước và tên đường phố: Ms Lan, Tokyo, Vietnam, Baker Street."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Ø + tên người / thành phố / đa số tên nước / tên đường",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J3W8GHFJECWE3P5W8RJ3",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tên riêng đã chỉ đúng một người hay một nơi nên không cần the để xác định. Không dùng mạo từ trước tên người (kể cả khi có Mr, Mrs, Ms, Dr đứng trước), tên thành phố, phần lớn tên nước và tên đường phố: Ms Lan, Tokyo, Vietnam, Baker Street.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Ø + tên người / thành phố / đa số tên nước / tên đường."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J3W8GHFJECWE3P5W8RJ3": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J3WRGQWWD3X88CVJPCAY": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J3WS3BYKJDYMD0MJA927": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J3XQNGDR3FDCTNAEM51W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J3XQNGDR3FDCTNAEM51W-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J3XRR56M1S7D8D8G8WBP",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "the in United",
+            "United in the",
+            "in United the",
+            "in the United"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «in» trước «the» trong cụm «in the United».",
+            "«United» ở cuối cụm «in the United», sau «the».",
+            "«United» đứng sau «the» theo trật tự «in the United».",
+            "Trong câu này dùng «in the United». Một số ít tên nước có the, nhận ra qua hai dấu hiệu. Một là trong tên có từ chỉ thể chế như Kingdom, States, Republic, Emirates: the United Kingdom, the United States, the Czech Republic. Hai là tên ở dạng số nhiều, gồm nhiều đảo hay nhiều vùng gộp lại: the Netherlands, the Philippines, the Maldives."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J3XQNGDR3FDCTNAEM51W-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J3Y0DBP41RZMBDEGM5Y1",
+          "blankStart": 26,
+          "blankEnd": 39,
+          "options": [
+            "in United the",
+            "the in United",
+            "in the United",
+            "United in the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«United» đứng sau «the» theo trật tự «in the United».",
+            "Đặt «in» trước «the» trong cụm «in the United».",
+            "Trong câu này dùng «in the United». Một số ít tên nước có the, nhận ra qua hai dấu hiệu. Một là trong tên có từ chỉ thể chế như Kingdom, States, Republic, Emirates: the United Kingdom, the United States, the Czech Republic. Hai là tên ở dạng số nhiều, gồm nhiều đảo hay nhiều vùng gộp lại: the Netherlands, the Philippines, the Maldives.",
+            "«United» ở cuối cụm «in the United», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J3XQNGDR3FDCTNAEM51W-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J3Y2SD9FSM83F2AC5K8B",
+          "tokens": [
+            "Have",
+            "you",
+            "ever",
+            "worked",
+            "the",
+            "in",
+            "United",
+            "Kingdom?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "in the United",
+            "in United the",
+            "United in the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «in» trước «the» trong cụm «in the United». Một số ít tên nước có the, nhận ra qua hai dấu hiệu. Một là trong tên có từ chỉ thể chế như Kingdom, States, Republic, Emirates: the United Kingdom, the United States, the Czech Republic. Hai là tên ở dạng số nhiều, gồm nhiều đảo hay nhiều vùng gộp lại: the Netherlands, the Philippines, the Maldives."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + United Kingdom / United States / … Republic · the + tên nước số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J3XRR56M1S7D8D8G8WBP",
+        "anchorSpans": [
+          {
+            "start": 22,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Một số ít tên nước có the, nhận ra qua hai dấu hiệu. Một là trong tên có từ chỉ thể chế như Kingdom, States, Republic, Emirates: the United Kingdom, the United States, the Czech Republic. Hai là tên ở dạng số nhiều, gồm nhiều đảo hay nhiều vùng gộp lại: the Netherlands, the Philippines, the Maldives.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + United Kingdom / United States / … Republic · the + tên nước số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J3XRR56M1S7D8D8G8WBP": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J3YECWVEMQKH665RHYN6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J3YECWVEMQKH665RHYN6-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J3YTVNJWPY2RFAM4C7A5",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "Fansipan Mount the",
+            "Mount Fansipan the",
+            "Mount the Fansipan",
+            "the Mount Fansipan"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «Mount» trước «Fansipan» trong cụm «Mount Fansipan the».",
+            "Trong câu này dùng «Mount Fansipan the». Tên sông, biển, đại dương và dãy núi có the: the Mekong, the Red River, the Pacific, the Black Sea, the Andes. Tên hồ và tên một ngọn núi riêng lẻ thì không có mạo từ: Lake Como, Mount Fuji. Đây là quy ước theo loại địa danh nên cần nhớ theo từng nhóm.",
+            "«the» đứng sau «Fansipan» theo trật tự «Mount Fansipan the».",
+            "«the» ở cuối cụm «Mount Fansipan the», sau «Fansipan»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J3YECWVEMQKH665RHYN6-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J3YHNA6QCW8B14HFQWVC",
+          "blankStart": 9,
+          "blankEnd": 28,
+          "options": [
+            "crossed Pacific the",
+            "Pacific crossed the",
+            "crossed the Pacific",
+            "the crossed Pacific"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«Pacific» đứng sau «the» theo trật tự «crossed the Pacific».",
+            "«Pacific» ở cuối cụm «crossed the Pacific», sau «the».",
+            "Trong câu này dùng «crossed the Pacific». Tên sông, biển, đại dương và dãy núi có the: the Mekong, the Red River, the Pacific, the Black Sea, the Andes. Tên hồ và tên một ngọn núi riêng lẻ thì không có mạo từ: Lake Como, Mount Fuji. Đây là quy ước theo loại địa danh nên cần nhớ theo từng nhóm.",
+            "Đặt «crossed» trước «the» trong cụm «crossed the Pacific»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J3YECWVEMQKH665RHYN6-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J3YJPNVY0V3V05X424SH",
+          "tokens": [
+            "They",
+            "went",
+            "hiking",
+            "the",
+            "in",
+            "Rockies",
+            "last",
+            "summer."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "in Rockies the",
+            "Rockies in the",
+            "in the Rockies"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «in» trước «the» trong cụm «in the Rockies». Tên sông, biển, đại dương và dãy núi có the: the Mekong, the Red River, the Pacific, the Black Sea, the Andes. Tên hồ và tên một ngọn núi riêng lẻ thì không có mạo từ: Lake Como, Mount Fuji. Đây là quy ước theo loại địa danh nên cần nhớ theo từng nhóm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + sông / biển / đại dương / dãy núi · Ø + Lake … / Mount …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J3YHNA6QCW8B14HFQWVB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Tên sông, biển, đại dương và dãy núi có the: the Mekong, the Red River, the Pacific, the Black Sea, the Andes. Tên hồ và tên một ngọn núi riêng lẻ thì không có mạo từ: Lake Como, Mount Fuji. Đây là quy ước theo loại địa danh nên cần nhớ theo từng nhóm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + sông / biển / đại dương / dãy núi · Ø + Lake … / Mount …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J3YHNA6QCW8B14HFQWVC": [
+            {
+              "start": 9,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J3YJPNVY0V3V05X424SH": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J3Z3A5Y2W4X1H45NPKZZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J3Z3A5Y2W4X1H45NPKZZ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J3Z674VDA036DSVRB2KF",
+          "blankStart": 31,
+          "blankEnd": 43,
+          "options": [
+            "the at Royal",
+            "at the Royal",
+            "at Royal the",
+            "Royal at the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «at» trước «the» trong cụm «at the Royal».",
+            "Trong câu này dùng «at the Royal». Tên khách sạn, rạp chiếu phim, nhà hát và bảo tàng thường có the, dù trong tên có chữ Hotel, Theatre, Museum hay không: the Sheraton, the Royal Hotel, the Louvre, the National Gallery. Tên ngắn như the Sheraton là cách nói gọn của the Sheraton Hotel; bỏ chữ Hotel đi nhưng the vẫn ở lại.",
+            "«Royal» đứng sau «the» theo trật tự «at the Royal».",
+            "«Royal» ở cuối cụm «at the Royal», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J3Z3A5Y2W4X1H45NPKZZ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J3Z72BTFNJF8F91FAJGW",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "whole spent the",
+            "spent whole the",
+            "the spent whole",
+            "spent the whole"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«whole» ở cuối cụm «spent the whole», sau «the».",
+            "«whole» đứng sau «the» theo trật tự «spent the whole».",
+            "Đặt «spent» trước «the» trong cụm «spent the whole».",
+            "Trong câu này dùng «spent the whole». Tên khách sạn, rạp chiếu phim, nhà hát và bảo tàng thường có the, dù trong tên có chữ Hotel, Theatre, Museum hay không: the Sheraton, the Royal Hotel, the Louvre, the National Gallery. Tên ngắn như the Sheraton là cách nói gọn của the Sheraton Hotel; bỏ chữ Hotel đi nhưng the vẫn ở lại."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J3Z3A5Y2W4X1H45NPKZZ-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J3Z72BTFNJF8F91FAJGX",
+          "tokens": [
+            "I",
+            "booked",
+            "two",
+            "tickets",
+            "the",
+            "for",
+            "Globe",
+            "Theatre."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "for Globe the",
+            "Globe for the",
+            "for the Globe"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «for» trước «the» trong cụm «for the Globe». Tên khách sạn, rạp chiếu phim, nhà hát và bảo tàng thường có the, dù trong tên có chữ Hotel, Theatre, Museum hay không: the Sheraton, the Royal Hotel, the Louvre, the National Gallery. Tên ngắn như the Sheraton là cách nói gọn của the Sheraton Hotel; bỏ chữ Hotel đi nhưng the vẫn ở lại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + tên khách sạn / rạp / nhà hát / bảo tàng · Ø + tên có 's",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J3Z674VDA036DSVRB2KE",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Tên khách sạn, rạp chiếu phim, nhà hát và bảo tàng thường có the, dù trong tên có chữ Hotel, Theatre, Museum hay không: the Sheraton, the Royal Hotel, the Louvre, the National Gallery. Tên ngắn như the Sheraton là cách nói gọn của the Sheraton Hotel; bỏ chữ Hotel đi nhưng the vẫn ở lại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + tên khách sạn / rạp / nhà hát / bảo tàng · Ø + tên có 's."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J3Z674VDA036DSVRB2KF": [
+            {
+              "start": 31,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J3Z72BTFNJF8F91FAJGW": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J3Z72BTFNJF8F91FAJGX": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J3VZ0B0X9SHP6BJKJXT2",
+        "sourceKey": "mixed-01M9M3J3VZ0B0X9SHP6BJKJXT2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J3VZ0B0X9SHP6BJKJXT2",
+        "sourceKey": "mixed-01M9M3J3VZ0B0X9SHP6BJKJXT2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J3XQNGDR3FDCTNAEM51W",
+        "sourceKey": "mixed-01M9M3J3XQNGDR3FDCTNAEM51W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J3XQNGDR3FDCTNAEM51W",
+        "sourceKey": "mixed-01M9M3J3XQNGDR3FDCTNAEM51W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J3YECWVEMQKH665RHYN6",
+        "sourceKey": "mixed-01M9M3J3YECWVEMQKH665RHYN6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J3YECWVEMQKH665RHYN6",
+        "sourceKey": "mixed-01M9M3J3YECWVEMQKH665RHYN6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J3Z3A5Y2W4X1H45NPKZZ",
+        "sourceKey": "mixed-01M9M3J3Z3A5Y2W4X1H45NPKZZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J3Z3A5Y2W4X1H45NPKZZ",
+        "sourceKey": "mixed-01M9M3J3Z3A5Y2W4X1H45NPKZZ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

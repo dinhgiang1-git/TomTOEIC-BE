@@ -1,0 +1,454 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-to-infinitive-purpose",
+  "lessonId": "01M9EYZ3CDPYRH19SG5EF3T3QT",
+  "sourceSha256": "4e3b1676c70ec41b11cadc81e9dca16f9122d043d67aced03dd037cd17b9ad36",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3CEPJ9BATVVFXFK9DTS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3CEPJ9BATVVFXFK9DTS-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3CEPJ9BATVVFXFK9DTT",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "went to the",
+            "went the to",
+            "to went the",
+            "the went to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «went to the». Để nói ai đó làm một việc nhằm mục đích gì, ta đặt to + động từ nguyên thể sau phần chính của câu: I went to the bank to get some money. Phần to V trả lời cho câu hỏi \"làm việc đó để làm gì?\". Người làm hai việc là một nên không nhắc lại chủ ngữ trước to.",
+            "«the» đứng sau «to» theo trật tự «went to the».",
+            "Đặt «went» trước «to» trong cụm «went to the».",
+            "«the» ở cuối cụm «went to the», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3CEPJ9BATVVFXFK9DTS-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3CF6ZBDDJ19K6674W6F",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "money to buy",
+            "buy money to",
+            "money buy to",
+            "to money buy"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «money to buy». Để nói ai đó làm một việc nhằm mục đích gì, ta đặt to + động từ nguyên thể sau phần chính của câu: I went to the bank to get some money. Phần to V trả lời cho câu hỏi \"làm việc đó để làm gì?\". Người làm hai việc là một nên không nhắc lại chủ ngữ trước to.",
+            "«buy» ở cuối cụm «money to buy», sau «to».",
+            "«buy» đứng sau «to» theo trật tự «money to buy».",
+            "Đặt «money» trước «to» trong cụm «money to buy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3CEPJ9BATVVFXFK9DTS-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3CGZJ4JFWDMXQPBA23H",
+          "tokens": [
+            "We",
+            "to",
+            "stopped",
+            "buy",
+            "some",
+            "water."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "stopped to buy",
+            "stopped buy to",
+            "buy stopped to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «stopped» trước «to» trong cụm «stopped to buy». Để nói ai đó làm một việc nhằm mục đích gì, ta đặt to + động từ nguyên thể sau phần chính của câu: I went to the bank to get some money. Phần to V trả lời cho câu hỏi \"làm việc đó để làm gì?\". Người làm hai việc là một nên không nhắc lại chủ ngữ trước to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + (O) + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3CEPJ9BATVVFXFK9DTT",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để nói ai đó làm một việc nhằm mục đích gì, ta đặt to + động từ nguyên thể sau phần chính của câu: I went to the bank to get some money. Phần to V trả lời cho câu hỏi \"làm việc đó để làm gì?\". Người làm hai việc là một nên không nhắc lại chủ ngữ trước to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + (O) + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3CEPJ9BATVVFXFK9DTT": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3CF6ZBDDJ19K6674W6F": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3CGZJ4JFWDMXQPBA23H": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3D01R2538NCRN6EX2KA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3D01R2538NCRN6EX2KA-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3D6RR3RXYM24AQB39NE",
+          "blankStart": 12,
+          "blankEnd": 21,
+          "options": [
+            "go to the",
+            "go the to",
+            "to go the",
+            "the go to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «go to the». Khi được hỏi Why và muốn trả lời bằng mục đích, ta có thể đáp gọn bằng To + động từ nguyên thể, không cần nhắc lại cả câu: Why are you going out? - To buy some milk. Câu đáp đầy đủ vẫn đúng nhưng dài hơn: I'm going out to buy some milk.",
+            "«the» đứng sau «to» theo trật tự «go to the».",
+            "Đặt «go» trước «to» trong cụm «go to the».",
+            "«the» ở cuối cụm «go to the», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3D01R2538NCRN6EX2KA-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3D7N7CC4VBQ52S8GSJ4",
+          "blankStart": 13,
+          "blankEnd": 22,
+          "options": [
+            "to go the",
+            "go the to",
+            "go to the",
+            "the go to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «go» trước «to» trong cụm «go to the».",
+            "«the» đứng sau «to» theo trật tự «go to the».",
+            "Trong câu này dùng «go to the». Khi được hỏi Why và muốn trả lời bằng mục đích, ta có thể đáp gọn bằng To + động từ nguyên thể, không cần nhắc lại cả câu: Why are you going out? - To buy some milk. Câu đáp đầy đủ vẫn đúng nhưng dài hơn: I'm going out to buy some milk.",
+            "«the» ở cuối cụm «go to the», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3D01R2538NCRN6EX2KA-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3D9H59GWRFDQG3A0MHX",
+          "tokens": [
+            "Why",
+            "is",
+            "she",
+            "to",
+            "going",
+            "the",
+            "airport?",
+            "-",
+            "To",
+            "meet",
+            "a",
+            "customer."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the going to",
+            "going the to",
+            "going to the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to the». Khi được hỏi Why và muốn trả lời bằng mục đích, ta có thể đáp gọn bằng To + động từ nguyên thể, không cần nhắc lại cả câu: Why are you going out? - To buy some milk. Câu đáp đầy đủ vẫn đúng nhưng dài hơn: I'm going out to buy some milk."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Why + trợ động từ + S + V? – To V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3D2GBJNFXYTWP33AEK3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi được hỏi Why và muốn trả lời bằng mục đích, ta có thể đáp gọn bằng To + động từ nguyên thể, không cần nhắc lại cả câu: Why are you going out? - To buy some milk. Câu đáp đầy đủ vẫn đúng nhưng dài hơn: I'm going out to buy some milk.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Why + trợ động từ + S + V? – To V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ3DJP7XTW2HVCH8Q6DRH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3DJP7XTW2HVCH8Q6DRH-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3E37BW1HK9QBV5A9V5K",
+          "blankStart": 16,
+          "blankEnd": 29,
+          "options": [
+            "to table have",
+            "have table to",
+            "table to have",
+            "table have to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «table» trước «to» trong cụm «table to have».",
+            "«have» ở cuối cụm «table to have», sau «to».",
+            "Trong câu này dùng «table to have». To V cũng cho biết một đồ vật, một khoản tiền hay một khoảng thời gian dùng vào việc gì. Mẫu hay gặp nhất là use + đồ vật + to V (dùng cái gì để làm gì) và need / have + danh từ + to V (cần, có cái gì để làm việc gì đó).",
+            "«have» đứng sau «to» theo trật tự «table to have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3DJP7XTW2HVCH8Q6DRH-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3DZ0EGBTCN5C850P2JV",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "to use email",
+            "email use to",
+            "use to email",
+            "use email to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «use email to», sau «email».",
+            "Đặt «use» trước «email» trong cụm «use email to».",
+            "«to» đứng sau «email» theo trật tự «use email to».",
+            "Trong câu này dùng «use email to». To V cũng cho biết một đồ vật, một khoản tiền hay một khoảng thời gian dùng vào việc gì. Mẫu hay gặp nhất là use + đồ vật + to V (dùng cái gì để làm gì) và need / have + danh từ + to V (cần, có cái gì để làm việc gì đó)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3DJP7XTW2HVCH8Q6DRH-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3E37BW1HK9QBV5A9V5J",
+          "tokens": [
+            "He",
+            "doesn't",
+            "time",
+            "have",
+            "to",
+            "cook."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to have time",
+            "have time to",
+            "have to time"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «have» trước «time» trong cụm «have time to». To V cũng cho biết một đồ vật, một khoản tiền hay một khoảng thời gian dùng vào việc gì. Mẫu hay gặp nhất là use + đồ vật + to V (dùng cái gì để làm gì) và need / have + danh từ + to V (cần, có cái gì để làm việc gì đó)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "use + N + to V · need / have + N + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3DKBWPDK8467961C8J8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "To V cũng cho biết một đồ vật, một khoản tiền hay một khoảng thời gian dùng vào việc gì. Mẫu hay gặp nhất là use + đồ vật + to V (dùng cái gì để làm gì) và need / have + danh từ + to V (cần, có cái gì để làm việc gì đó).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc use + N + to V · need / have + N + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ3E66R1TAX6XMN74NRWA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3E66R1TAX6XMN74NRWA-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3EEE9MMDJZKXZ2W9AVP",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "for to Singapore",
+            "to for Singapore",
+            "Singapore to for",
+            "to Singapore for"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«for» ở cuối cụm «to Singapore for», sau «Singapore».",
+            "«for» đứng sau «Singapore» theo trật tự «to Singapore for».",
+            "Đặt «to» trước «Singapore» trong cụm «to Singapore for».",
+            "Trong câu này dùng «to Singapore for». Có hai cách nói mục đích. Nếu sau đó là một hành động, dùng to + động từ nguyên thể: I went out to buy a newspaper. Nếu sau đó chỉ là một danh từ (thứ mình muốn có, hoặc sự kiện mình đến dự), dùng for + danh từ: I went out for a newspaper."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3E66R1TAX6XMN74NRWA-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3E66R1TAX6XMN74NRWB",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "stopped for a",
+            "stopped a for",
+            "for stopped a",
+            "a stopped for"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «stopped for a». Có hai cách nói mục đích. Nếu sau đó là một hành động, dùng to + động từ nguyên thể: I went out to buy a newspaper. Nếu sau đó chỉ là một danh từ (thứ mình muốn có, hoặc sự kiện mình đến dự), dùng for + danh từ: I went out for a newspaper.",
+            "«a» đứng sau «for» theo trật tự «stopped for a».",
+            "Đặt «stopped» trước «for» trong cụm «stopped for a».",
+            "«a» ở cuối cụm «stopped for a», sau «for»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3E66R1TAX6XMN74NRWA-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3E70AYWS9GC82RPV755",
+          "tokens": [
+            "We",
+            "to",
+            "stopped",
+            "have",
+            "a",
+            "coffee."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "stopped to have",
+            "stopped have to",
+            "have stopped to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «stopped» trước «to» trong cụm «stopped to have». Có hai cách nói mục đích. Nếu sau đó là một hành động, dùng to + động từ nguyên thể: I went out to buy a newspaper. Nếu sau đó chỉ là một danh từ (thứ mình muốn có, hoặc sự kiện mình đến dự), dùng for + danh từ: I went out for a newspaper."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + to V ↔ V + for + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3E66R1TAX6XMN74NRWB",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có hai cách nói mục đích. Nếu sau đó là một hành động, dùng to + động từ nguyên thể: I went out to buy a newspaper. Nếu sau đó chỉ là một danh từ (thứ mình muốn có, hoặc sự kiện mình đến dự), dùng for + danh từ: I went out for a newspaper.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + to V ↔ V + for + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3E66R1TAX6XMN74NRWB": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3E70AYWS9GC82RPV755": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3CEPJ9BATVVFXFK9DTS",
+        "sourceKey": "mixed-01M9EYZ3CEPJ9BATVVFXFK9DTS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3CEPJ9BATVVFXFK9DTS",
+        "sourceKey": "mixed-01M9EYZ3CEPJ9BATVVFXFK9DTS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3D01R2538NCRN6EX2KA",
+        "sourceKey": "mixed-01M9EYZ3D01R2538NCRN6EX2KA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3D01R2538NCRN6EX2KA",
+        "sourceKey": "mixed-01M9EYZ3D01R2538NCRN6EX2KA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3DJP7XTW2HVCH8Q6DRH",
+        "sourceKey": "mixed-01M9EYZ3DJP7XTW2HVCH8Q6DRH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3DJP7XTW2HVCH8Q6DRH",
+        "sourceKey": "mixed-01M9EYZ3DJP7XTW2HVCH8Q6DRH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3E66R1TAX6XMN74NRWA",
+        "sourceKey": "mixed-01M9EYZ3E66R1TAX6XMN74NRWA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3E66R1TAX6XMN74NRWA",
+        "sourceKey": "mixed-01M9EYZ3E66R1TAX6XMN74NRWA-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-there-will-be-there-must-be",
+  "lessonId": "01M9M3J5FVNCEXGSA56DVNSH25",
+  "sourceSha256": "ebeb11128b8f4786c5af2c084231710e232e29fbc8932bcc1cef40689fc7220d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5FVNCEXGSA56DVNSH26",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5FVNCEXGSA56DVNSH26-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5G7JG0E2HVTDGCH6KB7",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "be there will",
+            "there be will",
+            "will there be",
+            "there will be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» ở cuối cụm «there will be», sau «will».",
+            "«be» đứng sau «will» theo trật tự «there will be».",
+            "Đặt «there» trước «will» trong cụm «there will be».",
+            "Trong câu này dùng «there will be». Muốn nói trong tương lai sẽ có thứ gì, bạn đặt will ngay sau there rồi đến be: There will be a meeting at 9 tomorrow. Be luôn giữ nguyên, dù danh từ phía sau là số ít hay số nhiều. Khi nói và khi viết tin nhắn, there will thường viết gọn thành there'll."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5FVNCEXGSA56DVNSH26-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5G9GGKCK0XDX76TREVF",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "be there will",
+            "there be will",
+            "will there be",
+            "there will be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» ở cuối cụm «there will be», sau «will».",
+            "«be» đứng sau «will» theo trật tự «there will be».",
+            "Đặt «there» trước «will» trong cụm «there will be».",
+            "Trong câu này dùng «there will be». Muốn nói trong tương lai sẽ có thứ gì, bạn đặt will ngay sau there rồi đến be: There will be a meeting at 9 tomorrow. Be luôn giữ nguyên, dù danh từ phía sau là số ít hay số nhiều. Khi nói và khi viết tin nhắn, there will thường viết gọn thành there'll."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5FVNCEXGSA56DVNSH26-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5G09VB4KMA88JQ3DNQ0",
+          "tokens": [
+            "There",
+            "be",
+            "will",
+            "a",
+            "short",
+            "meeting",
+            "at",
+            "9",
+            "tomorrow",
+            "morning."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "will a be",
+            "a will be",
+            "will be a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «be» trong cụm «will be a». Muốn nói trong tương lai sẽ có thứ gì, bạn đặt will ngay sau there rồi đến be: There will be a meeting at 9 tomorrow. Be luôn giữ nguyên, dù danh từ phía sau là số ít hay số nhiều. Khi nói và khi viết tin nhắn, there will thường viết gọn thành there'll."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there will be + N · there won't be + N · Will there be + N?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5G09VB4KMA88JQ3DNQ0",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói trong tương lai sẽ có thứ gì, bạn đặt will ngay sau there rồi đến be: There will be a meeting at 9 tomorrow. Be luôn giữ nguyên, dù danh từ phía sau là số ít hay số nhiều. Khi nói và khi viết tin nhắn, there will thường viết gọn thành there'll.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there will be + N · there won't be + N · Will there be + N?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5G09VB4KMA88JQ3DNQ0": [
+            {
+              "start": 6,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5GEQT7SPZ5FCGDAHZZ5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5GEQT7SPZ5FCGDAHZZ5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5GF77ZMS422FHC7P0VF",
+          "blankStart": 27,
+          "blankEnd": 42,
+          "options": [
+            "might There not",
+            "There not might",
+            "not There might",
+            "There might not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «There» trước «might» trong cụm «There might not».",
+            "«not» đứng sau «might» theo trật tự «There might not».",
+            "«not» ở cuối cụm «There might not», sau «might».",
+            "Trong câu này dùng «There might not». Khi chưa chắc là có hay không, bạn dùng there may be hoặc there might be, nghĩa là có thể có: There might be a problem with the printer. Phủ định là there may not be hoặc there might not be, nghĩa là có thể không có. There can be thì khác: nó nói chung chung rằng chuyện đó có lúc vẫn xảy ra, như There can be long queues at the bank on Mondays."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5GEQT7SPZ5FCGDAHZZ5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5GHSQ1MTBDDNAAPZTR9",
+          "blankStart": 10,
+          "blankEnd": 22,
+          "options": [
+            "be there can",
+            "can there be",
+            "there be can",
+            "there can be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» ở cuối cụm «there can be», sau «can».",
+            "Đặt «there» trước «can» trong cụm «there can be».",
+            "«be» đứng sau «can» theo trật tự «there can be».",
+            "Trong câu này dùng «there can be». Khi chưa chắc là có hay không, bạn dùng there may be hoặc there might be, nghĩa là có thể có: There might be a problem with the printer. Phủ định là there may not be hoặc there might not be, nghĩa là có thể không có. There can be thì khác: nó nói chung chung rằng chuyện đó có lúc vẫn xảy ra, như There can be long queues at the bank on Mondays."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5GEQT7SPZ5FCGDAHZZ5-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5GKM8YKTFGWCPQ3BTTG",
+          "tokens": [
+            "There",
+            "not",
+            "may",
+            "be",
+            "enough",
+            "time",
+            "for",
+            "questions."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "be may not",
+            "may be not",
+            "may not be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «may» trước «not» trong cụm «may not be». Khi chưa chắc là có hay không, bạn dùng there may be hoặc there might be, nghĩa là có thể có: There might be a problem with the printer. Phủ định là there may not be hoặc there might not be, nghĩa là có thể không có. There can be thì khác: nó nói chung chung rằng chuyện đó có lúc vẫn xảy ra, như There can be long queues at the bank on Mondays."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there may / might be + N · there may not / might not be + N · there can be + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5GF77ZMS422FHC7P0VD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi chưa chắc là có hay không, bạn dùng there may be hoặc there might be, nghĩa là có thể có: There might be a problem with the printer. Phủ định là there may not be hoặc there might not be, nghĩa là có thể không có. There can be thì khác: nó nói chung chung rằng chuyện đó có lúc vẫn xảy ra, như There can be long queues at the bank on Mondays.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there may / might be + N · there may not / might not be + N · there can be + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5GF77ZMS422FHC7P0VF": [
+            {
+              "start": 27,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5GHSQ1MTBDDNAAPZTR9": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5GW6CQ2HNA778P2EJSG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5GW6CQ2HNA778P2EJSG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5GW6CQ2HNA778P2EJSH",
+          "blankStart": 23,
+          "blankEnd": 36,
+          "options": [
+            "There must be",
+            "must There be",
+            "There be must",
+            "be There must"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «There must be». Khi đoán một điều gần như chắc là đúng, bạn nói there must be, nghĩa là chắc hẳn có: The lights are on, so there must be someone in the office. Khi gần như chắc là không có, bạn nói there can't be. Câu thường kèm lý do khiến bạn đoán như vậy.",
+            "Đặt «There» trước «must» trong cụm «There must be».",
+            "«be» đứng sau «must» theo trật tự «There must be».",
+            "«be» ở cuối cụm «There must be», sau «must»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5GW6CQ2HNA778P2EJSG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5GXBFKG9V59SM408439",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "There must be",
+            "be There must",
+            "must There be",
+            "There be must"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «There must be». Khi đoán một điều gần như chắc là đúng, bạn nói there must be, nghĩa là chắc hẳn có: The lights are on, so there must be someone in the office. Khi gần như chắc là không có, bạn nói there can't be. Câu thường kèm lý do khiến bạn đoán như vậy.",
+            "«be» ở cuối cụm «There must be», sau «must».",
+            "Đặt «There» trước «must» trong cụm «There must be».",
+            "«be» đứng sau «must» theo trật tự «There must be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5GW6CQ2HNA778P2EJSG-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5GYSP3HQKQQTG6GGDB5",
+          "tokens": [
+            "The",
+            "phone",
+            "keeps",
+            "ringing.",
+            "must",
+            "There",
+            "be",
+            "a",
+            "problem",
+            "with",
+            "the",
+            "orders."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "be There must",
+            "There be must",
+            "There must be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «There» trước «must» trong cụm «There must be». Khi đoán một điều gần như chắc là đúng, bạn nói there must be, nghĩa là chắc hẳn có: The lights are on, so there must be someone in the office. Khi gần như chắc là không có, bạn nói there can't be. Câu thường kèm lý do khiến bạn đoán như vậy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there must be + N ↔ there can't be + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5GW6CQ2HNA778P2EJSH",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 36,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đoán một điều gần như chắc là đúng, bạn nói there must be, nghĩa là chắc hẳn có: The lights are on, so there must be someone in the office. Khi gần như chắc là không có, bạn nói there can't be. Câu thường kèm lý do khiến bạn đoán như vậy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there must be + N ↔ there can't be + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5GW6CQ2HNA778P2EJSH": [
+            {
+              "start": 23,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5GXBFKG9V59SM408439": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5GYSP3HQKQQTG6GGDB5": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5H9G2WQAAZ64RGK56S0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5H9G2WQAAZ64RGK56S0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5HA9H9X2D72MS5H3P03",
+          "blankStart": 8,
+          "blankEnd": 23,
+          "options": [
+            "there be should",
+            "should there be",
+            "be there should",
+            "there should be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» đứng sau «should» theo trật tự «there should be».",
+            "Đặt «there» trước «should» trong cụm «there should be».",
+            "«be» ở cuối cụm «there should be», sau «should».",
+            "Trong câu này dùng «there should be». Khi nêu ý kiến hay lời khuyên về điều nên có, bạn dùng there should be: There should be more seats in the waiting room. Phủ định là there shouldn't be, nghĩa là không nên có. Be vẫn giữ nguyên với danh từ số ít hay số nhiều."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5H9G2WQAAZ64RGK56S0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5HCTTM28K1FRTCN87VB",
+          "blankStart": 13,
+          "blankEnd": 28,
+          "options": [
+            "there should be",
+            "should there be",
+            "be there should",
+            "there be should"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «there should be». Khi nêu ý kiến hay lời khuyên về điều nên có, bạn dùng there should be: There should be more seats in the waiting room. Phủ định là there shouldn't be, nghĩa là không nên có. Be vẫn giữ nguyên với danh từ số ít hay số nhiều.",
+            "Đặt «there» trước «should» trong cụm «there should be».",
+            "«be» ở cuối cụm «there should be», sau «should».",
+            "«be» đứng sau «should» theo trật tự «there should be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5H9G2WQAAZ64RGK56S0-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5HEPE04NVF7WGHPDCZZ",
+          "tokens": [
+            "I",
+            "think",
+            "should",
+            "there",
+            "be",
+            "a",
+            "vegetarian",
+            "option",
+            "on",
+            "the",
+            "menu."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "there be should",
+            "there should be",
+            "be there should"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «there» trước «should» trong cụm «there should be». Khi nêu ý kiến hay lời khuyên về điều nên có, bạn dùng there should be: There should be more seats in the waiting room. Phủ định là there shouldn't be, nghĩa là không nên có. Be vẫn giữ nguyên với danh từ số ít hay số nhiều."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there should be + N · there shouldn't be + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5HA9H9X2D72MS5H3P02",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nêu ý kiến hay lời khuyên về điều nên có, bạn dùng there should be: There should be more seats in the waiting room. Phủ định là there shouldn't be, nghĩa là không nên có. Be vẫn giữ nguyên với danh từ số ít hay số nhiều.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there should be + N · there shouldn't be + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5HA9H9X2D72MS5H3P03": [
+            {
+              "start": 8,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5HCTTM28K1FRTCN87VB": [
+            {
+              "start": 13,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5HP8PWYETYEJGNVCW52",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5HP8PWYETYEJGNVCW52-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5HR95XH4GHM198HY234",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "used to be",
+            "to used be",
+            "used be to",
+            "be used to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «used to be». Muốn nói ngày xưa ở một nơi có thứ gì mà bây giờ không còn, bạn dùng there used to be: There used to be a bookshop on this corner. Phủ định là there didn't use to be, nghĩa là ngày xưa không có (còn bây giờ thì có). Câu hỏi là Did there use to be…?, trả lời ngắn Yes, there did hoặc No, there didn't.",
+            "Đặt «used» trước «to» trong cụm «used to be».",
+            "«be» đứng sau «to» theo trật tự «used to be».",
+            "«be» ở cuối cụm «used to be», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5HP8PWYETYEJGNVCW52-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5HR95XH4GHM198HY235",
+          "blankStart": 13,
+          "blankEnd": 22,
+          "options": [
+            "use be to",
+            "use to be",
+            "be use to",
+            "to use be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» đứng sau «to» theo trật tự «use to be».",
+            "Trong câu này dùng «use to be». Muốn nói ngày xưa ở một nơi có thứ gì mà bây giờ không còn, bạn dùng there used to be: There used to be a bookshop on this corner. Phủ định là there didn't use to be, nghĩa là ngày xưa không có (còn bây giờ thì có). Câu hỏi là Did there use to be…?, trả lời ngắn Yes, there did hoặc No, there didn't.",
+            "«be» ở cuối cụm «use to be», sau «to».",
+            "Đặt «use» trước «to» trong cụm «use to be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5HP8PWYETYEJGNVCW52-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5HR95XH4GHM198HY236",
+          "tokens": [
+            "Did",
+            "use",
+            "there",
+            "to",
+            "be",
+            "a",
+            "cinema",
+            "on",
+            "this",
+            "street?",
+            "-",
+            "Yes,",
+            "there",
+            "did."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "there use to",
+            "there to use",
+            "to there use"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «there» trước «use» trong cụm «there use to». Muốn nói ngày xưa ở một nơi có thứ gì mà bây giờ không còn, bạn dùng there used to be: There used to be a bookshop on this corner. Phủ định là there didn't use to be, nghĩa là ngày xưa không có (còn bây giờ thì có). Câu hỏi là Did there use to be…?, trả lời ngắn Yes, there did hoặc No, there didn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there used to be + N · there didn't use to be + N · Did there use to be + N?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5HQ3PVGC52QZ8ZE00KF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói ngày xưa ở một nơi có thứ gì mà bây giờ không còn, bạn dùng there used to be: There used to be a bookshop on this corner. Phủ định là there didn't use to be, nghĩa là ngày xưa không có (còn bây giờ thì có). Câu hỏi là Did there use to be…?, trả lời ngắn Yes, there did hoặc No, there didn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there used to be + N · there didn't use to be + N · Did there use to be + N?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5HR95XH4GHM198HY234": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5HR95XH4GHM198HY235": [
+            {
+              "start": 13,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5HR95XH4GHM198HY236": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5J3FX06G1EFBAZ8TQTJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5J3FX06G1EFBAZ8TQTJ-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5JD7EX0G5Q147VAAKZD",
+          "blankStart": 7,
+          "blankEnd": 22,
+          "options": [
+            "there been have",
+            "there have been",
+            "been there have",
+            "have there been"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «there have been».",
+            "Trong câu này dùng «there have been». Bạn dùng thì hiện tại hoàn thành với there để báo tin một việc vừa xảy ra, hoặc nói tính đến bây giờ đã có những gì: There has been an accident on the motorway. Chọn has hay have theo danh từ sau been: danh từ số ít hoặc không đếm được thì dùng has, danh từ số nhiều thì dùng have. Been là quá khứ phân từ của be.",
+            "«been» ở cuối cụm «there have been», sau «have».",
+            "Đặt «there» trước «have» trong cụm «there have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5J3FX06G1EFBAZ8TQTJ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5J4M1NNBK08WJ36V8AC",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "has an been",
+            "has been an",
+            "an has been",
+            "been has an"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«an» đứng sau «been» theo trật tự «has been an».",
+            "Trong câu này dùng «has been an». Bạn dùng thì hiện tại hoàn thành với there để báo tin một việc vừa xảy ra, hoặc nói tính đến bây giờ đã có những gì: There has been an accident on the motorway. Chọn has hay have theo danh từ sau been: danh từ số ít hoặc không đếm được thì dùng has, danh từ số nhiều thì dùng have. Been là quá khứ phân từ của be.",
+            "«an» ở cuối cụm «has been an», sau «been».",
+            "Đặt «has» trước «been» trong cụm «has been an»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5J3FX06G1EFBAZ8TQTJ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5J4M1NNBK08WJ36V8AD",
+          "tokens": [
+            "There",
+            "been",
+            "have",
+            "five",
+            "complaints",
+            "about",
+            "the",
+            "new",
+            "software",
+            "this",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "five have been",
+            "have five been",
+            "have been five"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «have» trước «been» trong cụm «have been five». Bạn dùng thì hiện tại hoàn thành với there để báo tin một việc vừa xảy ra, hoặc nói tính đến bây giờ đã có những gì: There has been an accident on the motorway. Chọn has hay have theo danh từ sau been: danh từ số ít hoặc không đếm được thì dùng has, danh từ số nhiều thì dùng have. Been là quá khứ phân từ của be."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "there has been + N (số ít / không đếm được) · there have been + N (số nhiều)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5J4M1NNBK08WJ36V8AC",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Bạn dùng thì hiện tại hoàn thành với there để báo tin một việc vừa xảy ra, hoặc nói tính đến bây giờ đã có những gì: There has been an accident on the motorway. Chọn has hay have theo danh từ sau been: danh từ số ít hoặc không đếm được thì dùng has, danh từ số nhiều thì dùng have. Been là quá khứ phân từ của be.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc there has been + N (số ít / không đếm được) · there have been + N (số nhiều)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5J4M1NNBK08WJ36V8AC": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5J4M1NNBK08WJ36V8AD": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5FVNCEXGSA56DVNSH26",
+        "sourceKey": "mixed-01M9M3J5FVNCEXGSA56DVNSH26-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5FVNCEXGSA56DVNSH26",
+        "sourceKey": "mixed-01M9M3J5FVNCEXGSA56DVNSH26-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5GEQT7SPZ5FCGDAHZZ5",
+        "sourceKey": "mixed-01M9M3J5GEQT7SPZ5FCGDAHZZ5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5GEQT7SPZ5FCGDAHZZ5",
+        "sourceKey": "mixed-01M9M3J5GEQT7SPZ5FCGDAHZZ5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5GW6CQ2HNA778P2EJSG",
+        "sourceKey": "mixed-01M9M3J5GW6CQ2HNA778P2EJSG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5GW6CQ2HNA778P2EJSG",
+        "sourceKey": "mixed-01M9M3J5GW6CQ2HNA778P2EJSG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5H9G2WQAAZ64RGK56S0",
+        "sourceKey": "mixed-01M9M3J5H9G2WQAAZ64RGK56S0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5H9G2WQAAZ64RGK56S0",
+        "sourceKey": "mixed-01M9M3J5H9G2WQAAZ64RGK56S0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5HP8PWYETYEJGNVCW52",
+        "sourceKey": "mixed-01M9M3J5HP8PWYETYEJGNVCW52-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5HP8PWYETYEJGNVCW52",
+        "sourceKey": "mixed-01M9M3J5HP8PWYETYEJGNVCW52-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5J3FX06G1EFBAZ8TQTJ",
+        "sourceKey": "mixed-01M9M3J5J3FX06G1EFBAZ8TQTJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5J3FX06G1EFBAZ8TQTJ",
+        "sourceKey": "mixed-01M9M3J5J3FX06G1EFBAZ8TQTJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-adjective-position",
+  "lessonId": "01M9N7YE6WYQE1E2KEFBE08QD3",
+  "sourceSha256": "7148424c522e16fb637667f2051f04974dd6f2db0d2b1fd3880725c3beeb1cf8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YE6X52A7TVQ6ZWMEE3C8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE6X52A7TVQ6ZWMEE3C8-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE6Z34JHBZX7RNHA434G",
+          "blankStart": 29,
+          "blankEnd": 42,
+          "options": [
+            "to stay awake",
+            "to awake stay",
+            "stay to awake",
+            "awake to stay"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «to stay awake». Asleep (đang ngủ), awake (đang thức), alone (một mình), afraid (sợ) là những tính từ không đứng trước danh từ. Chúng đứng sau be hoặc sau các động từ chỉ trạng thái như feel, look, seem, stay, và fall trong fall asleep (ngủ thiếp đi): The children are asleep. Alive (còn sống) và ashamed (xấu hổ) cũng thuộc nhóm này.",
+            "«awake» đứng sau «stay» theo trật tự «to stay awake».",
+            "Đặt «to» trước «stay» trong cụm «to stay awake».",
+            "«awake» ở cuối cụm «to stay awake», sau «stay»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE6X52A7TVQ6ZWMEE3C8-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE75JPDHXCQ949S3RKQJ",
+          "blankStart": 9,
+          "blankEnd": 29,
+          "options": [
+            "employees feel alone",
+            "employees alone feel",
+            "alone employees feel",
+            "feel employees alone"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «employees feel alone». Asleep (đang ngủ), awake (đang thức), alone (một mình), afraid (sợ) là những tính từ không đứng trước danh từ. Chúng đứng sau be hoặc sau các động từ chỉ trạng thái như feel, look, seem, stay, và fall trong fall asleep (ngủ thiếp đi): The children are asleep. Alive (còn sống) và ashamed (xấu hổ) cũng thuộc nhóm này.",
+            "«alone» đứng sau «feel» theo trật tự «employees feel alone».",
+            "«alone» ở cuối cụm «employees feel alone», sau «feel».",
+            "Đặt «employees» trước «feel» trong cụm «employees feel alone»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE6X52A7TVQ6ZWMEE3C8-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE7AMSJNGYD1Q8ZEAQJF",
+          "tokens": [
+            "Don't",
+            "afraid",
+            "be",
+            "to",
+            "ask",
+            "questions",
+            "at",
+            "the",
+            "interview."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "be to afraid",
+            "be afraid to",
+            "to be afraid"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «be» trước «afraid» trong cụm «be afraid to». Asleep (đang ngủ), awake (đang thức), alone (một mình), afraid (sợ) là những tính từ không đứng trước danh từ. Chúng đứng sau be hoặc sau các động từ chỉ trạng thái như feel, look, seem, stay, và fall trong fall asleep (ngủ thiếp đi): The children are asleep. Alive (còn sống) và ashamed (xấu hổ) cũng thuộc nhóm này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be / feel / seem / stay / fall + asleep · awake · alone · afraid (· alive · ashamed)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE6Y12HQ3F19QXPBWRBN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Asleep (đang ngủ), awake (đang thức), alone (một mình), afraid (sợ) là những tính từ không đứng trước danh từ. Chúng đứng sau be hoặc sau các động từ chỉ trạng thái như feel, look, seem, stay, và fall trong fall asleep (ngủ thiếp đi): The children are asleep. Alive (còn sống) và ashamed (xấu hổ) cũng thuộc nhóm này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be / feel / seem / stay / fall + asleep · awake · alone · afraid (· alive · ashamed)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE6Z34JHBZX7RNHA434G": [
+            {
+              "start": 29,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE7GQH8C3W9PA7JAAX6T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE7GQH8C3W9PA7JAAX6T-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE7HPZWQNZPMEBFFR4YW",
+          "blankStart": 19,
+          "blankEnd": 34,
+          "options": [
+            "the only person",
+            "the person only",
+            "person the only",
+            "only the person"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the only person». Muốn dùng asleep, awake, alone, afraid, alive để nói thêm về một danh từ, bạn đặt chúng ngay sau danh từ chứ không đặt trước. Cách này hay gặp khi phía sau còn một cụm nói thêm, như people afraid of flying (những người sợ đi máy bay), hoặc sau the only person, everyone, anyone, someone: I was the only person awake.",
+            "«person» đứng sau «only» theo trật tự «the only person».",
+            "«person» ở cuối cụm «the only person», sau «only».",
+            "Đặt «the» trước «only» trong cụm «the only person»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE7GQH8C3W9PA7JAAX6T-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE7S4S59YNDBV0TCTB2S",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "of afraid the",
+            "the afraid of",
+            "afraid of the",
+            "afraid the of"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «afraid» trước «of» trong cụm «afraid of the».",
+            "«the» ở cuối cụm «afraid of the», sau «of».",
+            "Trong câu này dùng «afraid of the». Muốn dùng asleep, awake, alone, afraid, alive để nói thêm về một danh từ, bạn đặt chúng ngay sau danh từ chứ không đặt trước. Cách này hay gặp khi phía sau còn một cụm nói thêm, như people afraid of flying (những người sợ đi máy bay), hoặc sau the only person, everyone, anyone, someone: I was the only person awake.",
+            "«the» đứng sau «of» theo trật tự «afraid of the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE7GQH8C3W9PA7JAAX6T-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE7V4ZV37RFSE38PGN1F",
+          "tokens": [
+            "My",
+            "aunt",
+            "is",
+            "only",
+            "the",
+            "person",
+            "alive",
+            "who",
+            "remembers",
+            "the",
+            "old",
+            "house."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "person the only",
+            "the person only",
+            "the only person"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «only» trong cụm «the only person». Muốn dùng asleep, awake, alone, afraid, alive để nói thêm về một danh từ, bạn đặt chúng ngay sau danh từ chứ không đặt trước. Cách này hay gặp khi phía sau còn một cụm nói thêm, như people afraid of flying (những người sợ đi máy bay), hoặc sau the only person, everyone, anyone, someone: I was the only person awake."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + afraid of… · the only person + awake / alive · everyone / anyone / someone + awake · alive",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE7HPZWQNZPMEBFFR4YW",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn dùng asleep, awake, alone, afraid, alive để nói thêm về một danh từ, bạn đặt chúng ngay sau danh từ chứ không đặt trước. Cách này hay gặp khi phía sau còn một cụm nói thêm, như people afraid of flying (những người sợ đi máy bay), hoặc sau the only person, everyone, anyone, someone: I was the only person awake.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + afraid of… · the only person + awake / alive · everyone / anyone / someone + awake · alive."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE7HPZWQNZPMEBFFR4YW": [
+            {
+              "start": 19,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE85TMCNHF0G6T589YJP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE85TMCNHF0G6T589YJP-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9N7YE8CBSNH93RYCGVTYHGZ",
+          "blankStart": 22,
+          "blankEnd": 33,
+          "options": [
+            "be a lonely",
+            "lonely be a",
+            "a be lonely",
+            "be lonely a"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «be a lonely». Khi muốn đặt ý đang ngủ hay sợ ngay trước danh từ, bạn dùng từ khác cùng nghĩa: asleep đổi thành sleeping, afraid đổi thành frightened hoặc scared, như a sleeping baby, a frightened customer. Frightened và scared là tính từ bình thường nên cũng đứng được sau be: She was scared. Lonely (cô đơn, buồn vì không có ai) đứng được trước danh từ, nhưng nghĩa khác alone.",
+            "«lonely» ở cuối cụm «be a lonely», sau «a».",
+            "Đặt «be» trước «a» trong cụm «be a lonely».",
+            "«lonely» đứng sau «a» theo trật tự «be a lonely»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE85TMCNHF0G6T589YJP-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE879QMA6BDMS5S9E6MQ",
+          "blankStart": 17,
+          "blankEnd": 33,
+          "options": [
+            "scared the child",
+            "child the scared",
+            "the scared child",
+            "the child scared"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «scared» trong cụm «the scared child».",
+            "«child» ở cuối cụm «the scared child», sau «scared».",
+            "Trong câu này dùng «the scared child». Khi muốn đặt ý đang ngủ hay sợ ngay trước danh từ, bạn dùng từ khác cùng nghĩa: asleep đổi thành sleeping, afraid đổi thành frightened hoặc scared, như a sleeping baby, a frightened customer. Frightened và scared là tính từ bình thường nên cũng đứng được sau be: She was scared. Lonely (cô đơn, buồn vì không có ai) đứng được trước danh từ, nhưng nghĩa khác alone.",
+            "«child» đứng sau «scared» theo trật tự «the scared child»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE85TMCNHF0G6T589YJP-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9N7YE879QMA6BDMS5S9E6MR",
+          "tokens": [
+            "My",
+            "neighbour",
+            "is",
+            "lonely",
+            "a",
+            "old",
+            "man,",
+            "so",
+            "I",
+            "sometimes",
+            "visit",
+            "him."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "a lonely old",
+            "old a lonely",
+            "a old lonely"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «a» trước «lonely» trong cụm «a lonely old». Khi muốn đặt ý đang ngủ hay sợ ngay trước danh từ, bạn dùng từ khác cùng nghĩa: asleep đổi thành sleeping, afraid đổi thành frightened hoặc scared, như a sleeping baby, a frightened customer. Frightened và scared là tính từ bình thường nên cũng đứng được sau be: She was scared. Lonely (cô đơn, buồn vì không có ai) đứng được trước danh từ, nhưng nghĩa khác alone."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a sleeping + N ↔ N + be asleep · a frightened / scared + N ↔ N + be afraid · be alone ↔ a lonely + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE85TMCNHF0G6T589YJQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn đặt ý đang ngủ hay sợ ngay trước danh từ, bạn dùng từ khác cùng nghĩa: asleep đổi thành sleeping, afraid đổi thành frightened hoặc scared, như a sleeping baby, a frightened customer. Frightened và scared là tính từ bình thường nên cũng đứng được sau be: She was scared. Lonely (cô đơn, buồn vì không có ai) đứng được trước danh từ, nhưng nghĩa khác alone.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a sleeping + N ↔ N + be asleep · a frightened / scared + N ↔ N + be afraid · be alone ↔ a lonely + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE879QMA6BDMS5S9E6MQ": [
+            {
+              "start": 17,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE879QMA6BDMS5S9E6MR": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE8RGF6RM8ZDD5J6MKP7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE8RGF6RM8ZDD5J6MKP7-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE8TP10SRW3P4HBRM3VD",
+          "blankStart": 41,
+          "blankEnd": 60,
+          "options": [
+            "the responsible for",
+            "for responsible the",
+            "responsible the for",
+            "responsible for the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «responsible for the», sau «for».",
+            "Đặt «responsible» trước «for» trong cụm «responsible for the».",
+            "«the» đứng sau «for» theo trật tự «responsible for the».",
+            "Trong câu này dùng «responsible for the». Khi nói về một việc cụ thể như tai nạn, cuộc họp hay dự án, bạn đặt involved, concerned, responsible, present ngay sau danh từ để chỉ đúng những người dính tới việc đó. The people involved là những người có liên quan, the staff concerned là những nhân viên có liên quan, the person responsible là người gây ra hoặc phải chịu trách nhiệm, the people present là những người có mặt: Thank you to everyone involved in the project."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE8RGF6RM8ZDD5J6MKP7-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE8ZJXAVP4ZNGDMNPWTP",
+          "blankStart": 9,
+          "blankEnd": 28,
+          "options": [
+            "for responsible the",
+            "responsible for the",
+            "the responsible for",
+            "responsible the for"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «responsible» trước «for» trong cụm «responsible for the».",
+            "Trong câu này dùng «responsible for the». Khi nói về một việc cụ thể như tai nạn, cuộc họp hay dự án, bạn đặt involved, concerned, responsible, present ngay sau danh từ để chỉ đúng những người dính tới việc đó. The people involved là những người có liên quan, the staff concerned là những nhân viên có liên quan, the person responsible là người gây ra hoặc phải chịu trách nhiệm, the people present là những người có mặt: Thank you to everyone involved in the project.",
+            "«the» ở cuối cụm «responsible for the», sau «for».",
+            "«the» đứng sau «for» theo trật tự «responsible for the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE8RGF6RM8ZDD5J6MKP7-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE91G197VJX201AH8D60",
+          "tokens": [
+            "We",
+            "apologise",
+            "to",
+            "the",
+            "passengers",
+            "for",
+            "concerned",
+            "the",
+            "delay."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "the concerned for",
+            "concerned for the",
+            "concerned the for"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «concerned» trước «for» trong cụm «concerned for the». Khi nói về một việc cụ thể như tai nạn, cuộc họp hay dự án, bạn đặt involved, concerned, responsible, present ngay sau danh từ để chỉ đúng những người dính tới việc đó. The people involved là những người có liên quan, the staff concerned là những nhân viên có liên quan, the person responsible là người gây ra hoặc phải chịu trách nhiệm, the people present là những người có mặt: Thank you to everyone involved in the project."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + N + involved · concerned · present · responsible (for N) · everyone / anyone + involved · present",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE8RGF6RM8ZDD5J6MKP8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói về một việc cụ thể như tai nạn, cuộc họp hay dự án, bạn đặt involved, concerned, responsible, present ngay sau danh từ để chỉ đúng những người dính tới việc đó. The people involved là những người có liên quan, the staff concerned là những nhân viên có liên quan, the person responsible là người gây ra hoặc phải chịu trách nhiệm, the people present là những người có mặt: Thank you to everyone involved in the project.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + N + involved · concerned · present · responsible (for N) · everyone / anyone + involved · present."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE8TP10SRW3P4HBRM3VD": [
+            {
+              "start": 41,
+              "end": 60,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE9A0ERHXGAMAXV9H91Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE9A0ERHXGAMAXV9H91Z-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE9B33FT9D1GEQ0JJRNP",
+          "blankStart": 13,
+          "blankEnd": 32,
+          "options": [
+            "the responsible for",
+            "responsible the for",
+            "for responsible the",
+            "responsible for the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «responsible for the», sau «for».",
+            "«the» đứng sau «for» theo trật tự «responsible for the».",
+            "Đặt «responsible» trước «for» trong cụm «responsible for the».",
+            "Trong câu này dùng «responsible for the». Responsible, concerned và present đứng được trước danh từ, nhưng khi đó nghĩa khác hẳn. Đứng trước danh từ, chúng tả chính người, vật đó: a responsible manager là quản lý có trách nhiệm, đáng tin; concerned parents là phụ huynh đang lo lắng; the present situation là tình hình hiện nay. Đứng sau danh từ, chúng chỉ người dính tới một việc cụ thể, như ở mẫu trước."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE9A0ERHXGAMAXV9H91Z-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE9D2BKX2D7E7C28HMCJ",
+          "blankStart": 27,
+          "blankEnd": 48,
+          "options": [
+            "parents the concerned",
+            "concerned the parents",
+            "the parents concerned",
+            "the concerned parents"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «the» trước «parents» trong cụm «the parents concerned».",
+            "«concerned» ở cuối cụm «the parents concerned», sau «parents».",
+            "Trong câu này dùng «the parents concerned». Responsible, concerned và present đứng được trước danh từ, nhưng khi đó nghĩa khác hẳn. Đứng trước danh từ, chúng tả chính người, vật đó: a responsible manager là quản lý có trách nhiệm, đáng tin; concerned parents là phụ huynh đang lo lắng; the present situation là tình hình hiện nay. Đứng sau danh từ, chúng chỉ người dính tới một việc cụ thể, như ở mẫu trước.",
+            "«concerned» đứng sau «parents» theo trật tự «the parents concerned»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE9A0ERHXGAMAXV9H91Z-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE9HSD1FBR0VD8G0C047",
+          "tokens": [
+            "Investors",
+            "about",
+            "concerned",
+            "the",
+            "losses",
+            "sold",
+            "their",
+            "shares."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "concerned about the",
+            "concerned the about",
+            "the concerned about"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «concerned» trước «about» trong cụm «concerned about the». Responsible, concerned và present đứng được trước danh từ, nhưng khi đó nghĩa khác hẳn. Đứng trước danh từ, chúng tả chính người, vật đó: a responsible manager là quản lý có trách nhiệm, đáng tin; concerned parents là phụ huynh đang lo lắng; the present situation là tình hình hiện nay. Đứng sau danh từ, chúng chỉ người dính tới một việc cụ thể, như ở mẫu trước."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a responsible + N ↔ the + N + responsible · concerned + N ↔ the + N + concerned · the present + N ↔ the + N + present",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE9A0ERHXGAMAXV9H920",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Responsible, concerned và present đứng được trước danh từ, nhưng khi đó nghĩa khác hẳn. Đứng trước danh từ, chúng tả chính người, vật đó: a responsible manager là quản lý có trách nhiệm, đáng tin; concerned parents là phụ huynh đang lo lắng; the present situation là tình hình hiện nay. Đứng sau danh từ, chúng chỉ người dính tới một việc cụ thể, như ở mẫu trước.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a responsible + N ↔ the + N + responsible · concerned + N ↔ the + N + concerned · the present + N ↔ the + N + present."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE9B33FT9D1GEQ0JJRNP": [
+            {
+              "start": 13,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE9D2BKX2D7E7C28HMCJ": [
+            {
+              "start": 27,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YE6X52A7TVQ6ZWMEE3C8",
+        "sourceKey": "mixed-01M9N7YE6X52A7TVQ6ZWMEE3C8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE6X52A7TVQ6ZWMEE3C8",
+        "sourceKey": "mixed-01M9N7YE6X52A7TVQ6ZWMEE3C8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE7GQH8C3W9PA7JAAX6T",
+        "sourceKey": "mixed-01M9N7YE7GQH8C3W9PA7JAAX6T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE7GQH8C3W9PA7JAAX6T",
+        "sourceKey": "mixed-01M9N7YE7GQH8C3W9PA7JAAX6T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE85TMCNHF0G6T589YJP",
+        "sourceKey": "mixed-01M9N7YE85TMCNHF0G6T589YJP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE85TMCNHF0G6T589YJP",
+        "sourceKey": "mixed-01M9N7YE85TMCNHF0G6T589YJP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE8RGF6RM8ZDD5J6MKP7",
+        "sourceKey": "mixed-01M9N7YE8RGF6RM8ZDD5J6MKP7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE8RGF6RM8ZDD5J6MKP7",
+        "sourceKey": "mixed-01M9N7YE8RGF6RM8ZDD5J6MKP7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE9A0ERHXGAMAXV9H91Z",
+        "sourceKey": "mixed-01M9N7YE9A0ERHXGAMAXV9H91Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE9A0ERHXGAMAXV9H91Z",
+        "sourceKey": "mixed-01M9N7YE9A0ERHXGAMAXV9H91Z-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

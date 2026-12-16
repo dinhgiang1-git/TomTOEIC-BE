@@ -1,0 +1,640 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-unless-as-long-as",
+  "lessonId": "01M9M3J78F75TW7A2AZ9DH39XB",
+  "sourceSha256": "0706358640d4cf145bae643d639bd2847a09c5c148c6247f8f3a6af2e2d64fbc",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J78F75TW7A2AZ9DH39XC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J78F75TW7A2AZ9DH39XC-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J78KP0AFAVBCG109HRHJ",
+          "blankStart": 27,
+          "blankEnd": 42,
+          "options": [
+            "unless nine the",
+            "the nine unless",
+            "nine unless the",
+            "nine the unless"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «nine» trước «unless» trong cụm «nine unless the».",
+            "«the» ở cuối cụm «nine unless the», sau «unless».",
+            "Trong câu này dùng «nine unless the». Unless nghĩa là trừ khi, tức là đã mang sẵn nghĩa của if … not. Câu với unless nói rằng kết quả ở vế chính sẽ xảy ra, chỉ trừ trường hợp điều ở vế unless xảy ra. Khi đổi câu if … not sang unless, bạn bỏ not đi: If you don't sign the form, we can't help you thành Unless you sign the form, we can't help you.",
+            "«the» đứng sau «unless» theo trật tự «nine unless the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J78F75TW7A2AZ9DH39XC-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J78KP0AFAVBCG109HRHK",
+          "blankStart": 14,
+          "blankEnd": 31,
+          "options": [
+            "I'm coffee unless",
+            "unless coffee I'm",
+            "coffee I'm unless",
+            "coffee unless I'm"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«I'm» ở cuối cụm «coffee unless I'm», sau «unless».",
+            "Đặt «coffee» trước «unless» trong cụm «coffee unless I'm».",
+            "«I'm» đứng sau «unless» theo trật tự «coffee unless I'm».",
+            "Trong câu này dùng «coffee unless I'm». Unless nghĩa là trừ khi, tức là đã mang sẵn nghĩa của if … not. Câu với unless nói rằng kết quả ở vế chính sẽ xảy ra, chỉ trừ trường hợp điều ở vế unless xảy ra. Khi đổi câu if … not sang unless, bạn bỏ not đi: If you don't sign the form, we can't help you thành Unless you sign the form, we can't help you."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J78F75TW7A2AZ9DH39XC-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J78NHC7SRH1Z32X2420K",
+          "tokens": [
+            "The",
+            "shop",
+            "won't",
+            "deliver",
+            "the",
+            "unless",
+            "order",
+            "you",
+            "pay",
+            "in",
+            "advance."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "order unless you",
+            "order you unless",
+            "you order unless"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «order» trước «unless» trong cụm «order unless you». Unless nghĩa là trừ khi, tức là đã mang sẵn nghĩa của if … not. Câu với unless nói rằng kết quả ở vế chính sẽ xảy ra, chỉ trừ trường hợp điều ở vế unless xảy ra. Khi đổi câu if … not sang unless, bạn bỏ not đi: If you don't sign the form, we can't help you thành Unless you sign the form, we can't help you."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Unless + S + V (hiện tại đơn), S + will/can + V (= If + S + don't/doesn't + V)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J78F75TW7A2AZ9DH39XD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Unless nghĩa là trừ khi, tức là đã mang sẵn nghĩa của if … not. Câu với unless nói rằng kết quả ở vế chính sẽ xảy ra, chỉ trừ trường hợp điều ở vế unless xảy ra. Khi đổi câu if … not sang unless, bạn bỏ not đi: If you don't sign the form, we can't help you thành Unless you sign the form, we can't help you.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Unless + S + V (hiện tại đơn), S + will/can + V (= If + S + don't/doesn't + V)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J78KP0AFAVBCG109HRHJ": [
+            {
+              "start": 27,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J78KP0AFAVBCG109HRHK": [
+            {
+              "start": 14,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J78NHC7SRH1Z32X2420K": [
+            {
+              "start": 27,
+              "end": 43,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J78ZS6BXCM42NM919AWG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J78ZS6BXCM42NM919AWG-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J78ZS6BXCM42NM919AWH",
+          "blankStart": 23,
+          "blankEnd": 41,
+          "options": [
+            "midnight unless it",
+            "unless midnight it",
+            "midnight it unless",
+            "it midnight unless"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «midnight unless it». Unless dùng được cả trong câu điều kiện loại 2, khi bạn tưởng tượng một tình huống và câu vẫn mang nghĩa trừ khi. Lúc đó vế chính dùng would, còn vế unless dùng dạng quá khứ, giống vế if của câu loại 2. Ví dụ: I wouldn't call him at midnight unless it was an emergency.",
+            "Đặt «midnight» trước «unless» trong cụm «midnight unless it».",
+            "«it» đứng sau «unless» theo trật tự «midnight unless it».",
+            "«it» ở cuối cụm «midnight unless it», sau «unless»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J78ZS6BXCM42NM919AWG-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J78ZS6BXCM42NM919AWJ",
+          "blankStart": 20,
+          "blankEnd": 39,
+          "options": [
+            "unless jobs someone",
+            "jobs unless someone",
+            "jobs someone unless",
+            "someone jobs unless"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «jobs» trước «unless» trong cụm «jobs unless someone».",
+            "Trong câu này dùng «jobs unless someone». Unless dùng được cả trong câu điều kiện loại 2, khi bạn tưởng tượng một tình huống và câu vẫn mang nghĩa trừ khi. Lúc đó vế chính dùng would, còn vế unless dùng dạng quá khứ, giống vế if của câu loại 2. Ví dụ: I wouldn't call him at midnight unless it was an emergency.",
+            "«someone» đứng sau «unless» theo trật tự «jobs unless someone».",
+            "«someone» ở cuối cụm «jobs unless someone», sau «unless»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J78ZS6BXCM42NM919AWG-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J78ZS6BXCM42NM919AWK",
+          "tokens": [
+            "We",
+            "wouldn't",
+            "cancel",
+            "the",
+            "unless",
+            "trip",
+            "the",
+            "weather",
+            "was",
+            "really",
+            "terrible."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "the trip unless",
+            "trip the unless",
+            "trip unless the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «trip» trước «unless» trong cụm «trip unless the». Unless dùng được cả trong câu điều kiện loại 2, khi bạn tưởng tượng một tình huống và câu vẫn mang nghĩa trừ khi. Lúc đó vế chính dùng would, còn vế unless dùng dạng quá khứ, giống vế if của câu loại 2. Ví dụ: I wouldn't call him at midnight unless it was an emergency."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would/wouldn't + V + unless + S + V2 · Unless + S + V2, S + would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J78ZS6BXCM42NM919AWH",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 41,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Unless dùng được cả trong câu điều kiện loại 2, khi bạn tưởng tượng một tình huống và câu vẫn mang nghĩa trừ khi. Lúc đó vế chính dùng would, còn vế unless dùng dạng quá khứ, giống vế if của câu loại 2. Ví dụ: I wouldn't call him at midnight unless it was an emergency.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would/wouldn't + V + unless + S + V2 · Unless + S + V2, S + would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J78ZS6BXCM42NM919AWH": [
+            {
+              "start": 23,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J78ZS6BXCM42NM919AWJ": [
+            {
+              "start": 20,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J78ZS6BXCM42NM919AWK": [
+            {
+              "start": 23,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J79ATT9YWW4R0121J3NN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J79ATT9YWW4R0121J3NN-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J79ATT9YWW4R0121J3NP",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "laptop long as",
+            "laptop as long",
+            "long laptop as",
+            "as laptop long"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«long» đứng sau «as» theo trật tự «laptop as long».",
+            "Trong câu này dùng «laptop as long». As long as nghĩa là miễn là: kết quả chỉ xảy ra khi có điều kiện ấy, thiếu nó thì không. Vì vậy nó hay dùng khi cho phép hoặc hứa hẹn kèm một điều kiện. Ví dụ: You can use my laptop as long as you're careful with it.",
+            "«long» ở cuối cụm «laptop as long», sau «as».",
+            "Đặt «laptop» trước «as» trong cụm «laptop as long»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J79ATT9YWW4R0121J3NN-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J79ATT9YWW4R0121J3NQ",
+          "blankStart": 25,
+          "blankEnd": 41,
+          "options": [
+            "long tomorrow as",
+            "as tomorrow long",
+            "tomorrow as long",
+            "tomorrow long as"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«long» ở cuối cụm «tomorrow as long», sau «as».",
+            "Đặt «tomorrow» trước «as» trong cụm «tomorrow as long».",
+            "Trong câu này dùng «tomorrow as long». As long as nghĩa là miễn là: kết quả chỉ xảy ra khi có điều kiện ấy, thiếu nó thì không. Vì vậy nó hay dùng khi cho phép hoặc hứa hẹn kèm một điều kiện. Ví dụ: You can use my laptop as long as you're careful with it.",
+            "«long» đứng sau «as» theo trật tự «tomorrow as long»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J79ATT9YWW4R0121J3NN-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J79ATT9YWW4R0121J3NR",
+          "tokens": [
+            "As",
+            "as",
+            "long",
+            "the",
+            "weather",
+            "stays",
+            "fine,",
+            "the",
+            "barbecue",
+            "will",
+            "go",
+            "ahead."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the long as",
+            "long the as",
+            "long as the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «long» trước «as» trong cụm «long as the». As long as nghĩa là miễn là: kết quả chỉ xảy ra khi có điều kiện ấy, thiếu nó thì không. Vì vậy nó hay dùng khi cho phép hoặc hứa hẹn kèm một điều kiện. Ví dụ: You can use my laptop as long as you're careful with it."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will/can + V + as long as / so long as / provided (that) + S + V (hiện tại đơn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J79ATT9YWW4R0121J3NP",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "As long as nghĩa là miễn là: kết quả chỉ xảy ra khi có điều kiện ấy, thiếu nó thì không. Vì vậy nó hay dùng khi cho phép hoặc hứa hẹn kèm một điều kiện. Ví dụ: You can use my laptop as long as you're careful with it.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will/can + V + as long as / so long as / provided (that) + S + V (hiện tại đơn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J79ATT9YWW4R0121J3NP": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J79ATT9YWW4R0121J3NQ": [
+            {
+              "start": 25,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J79ATT9YWW4R0121J3NR": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J79KXA78XV72H22P98Y2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J79KXA78XV72H22P98Y2-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J79KXA78XV72H22P98Y4",
+          "blankStart": 23,
+          "blankEnd": 38,
+          "options": [
+            "tonight even if",
+            "tonight if even",
+            "if tonight even",
+            "even tonight if"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «tonight even if». Even if nghĩa là kể cả khi: kết quả vẫn như vậy dù điều kiện có xảy ra hay không. Với if, kết quả tuỳ vào điều kiện; với even if, kết quả không đổi. Ví dụ: Even if the taxi comes now, we'll be late for the meeting.",
+            "«if» đứng sau «even» theo trật tự «tonight even if».",
+            "«if» ở cuối cụm «tonight even if», sau «even».",
+            "Đặt «tonight» trước «even» trong cụm «tonight even if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J79KXA78XV72H22P98Y2-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J79ST5PAJTJX981S9PJB",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "even house if",
+            "if house even",
+            "house if even",
+            "house even if"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «house» trước «even» trong cụm «house even if».",
+            "«if» ở cuối cụm «house even if», sau «even».",
+            "«if» đứng sau «even» theo trật tự «house even if».",
+            "Trong câu này dùng «house even if». Even if nghĩa là kể cả khi: kết quả vẫn như vậy dù điều kiện có xảy ra hay không. Với if, kết quả tuỳ vào điều kiện; với even if, kết quả không đổi. Ví dụ: Even if the taxi comes now, we'll be late for the meeting."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J79KXA78XV72H22P98Y2-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J79ST5PAJTJX981S9PJE",
+          "tokens": [
+            "I'll",
+            "go",
+            "to",
+            "work",
+            "even",
+            "tomorrow",
+            "if",
+            "I",
+            "still",
+            "have",
+            "a",
+            "cold."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "tomorrow even if",
+            "if tomorrow even",
+            "tomorrow if even"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «tomorrow» trước «even» trong cụm «tomorrow even if». Even if nghĩa là kể cả khi: kết quả vẫn như vậy dù điều kiện có xảy ra hay không. Với if, kết quả tuỳ vào điều kiện; với even if, kết quả không đổi. Ví dụ: Even if the taxi comes now, we'll be late for the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Even if + S + V (hiện tại), S + will + V · Even if + S + V2, S + would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J79KXA78XV72H22P98Y3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Even if nghĩa là kể cả khi: kết quả vẫn như vậy dù điều kiện có xảy ra hay không. Với if, kết quả tuỳ vào điều kiện; với even if, kết quả không đổi. Ví dụ: Even if the taxi comes now, we'll be late for the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Even if + S + V (hiện tại), S + will + V · Even if + S + V2, S + would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J79KXA78XV72H22P98Y4": [
+            {
+              "start": 23,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J79ST5PAJTJX981S9PJB": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J79XCWZZ635FRK5FSCRH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J79XCWZZ635FRK5FSCRH-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J79XCWZZ635FRK5FSCRJ",
+          "blankStart": 18,
+          "blankEnd": 34,
+          "options": [
+            "you'll early and",
+            "early and you'll",
+            "early you'll and",
+            "and early you'll"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«you'll» ở cuối cụm «early and you'll», sau «and».",
+            "Trong câu này dùng «early and you'll». Câu mệnh lệnh là câu bảo, nhắc hay khuyên ai làm gì, như Leave now. Nối nó với and thì nghĩa là nếu bạn làm việc đó: Book early and you'll get a better price = If you book early, you'll get a better price. Nối với or thì nghĩa là nếu bạn không làm việc đó: Leave now, or you'll get stuck in traffic.",
+            "«you'll» đứng sau «and» theo trật tự «early and you'll».",
+            "Đặt «early» trước «and» trong cụm «early and you'll»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J79XCWZZ635FRK5FSCRH-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J79XCWZZ635FRK5FSCRN",
+          "blankStart": 18,
+          "blankEnd": 37,
+          "options": [
+            "and advance they'll",
+            "they'll advance and",
+            "advance they'll and",
+            "advance and they'll"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «advance» trước «and» trong cụm «advance and they'll».",
+            "«they'll» ở cuối cụm «advance and they'll», sau «and».",
+            "«they'll» đứng sau «and» theo trật tự «advance and they'll».",
+            "Trong câu này dùng «advance and they'll». Câu mệnh lệnh là câu bảo, nhắc hay khuyên ai làm gì, như Leave now. Nối nó với and thì nghĩa là nếu bạn làm việc đó: Book early and you'll get a better price = If you book early, you'll get a better price. Nối với or thì nghĩa là nếu bạn không làm việc đó: Leave now, or you'll get stuck in traffic."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J79XCWZZ635FRK5FSCRH-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J79XCWZZ635FRK5FSCRP",
+          "tokens": [
+            "Drink",
+            "too",
+            "much",
+            "and",
+            "coffee",
+            "you",
+            "won't",
+            "sleep",
+            "tonight."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "you coffee and",
+            "coffee and you",
+            "coffee you and"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «coffee» trước «and» trong cụm «coffee and you». Câu mệnh lệnh là câu bảo, nhắc hay khuyên ai làm gì, như Leave now. Nối nó với and thì nghĩa là nếu bạn làm việc đó: Book early and you'll get a better price = If you book early, you'll get a better price. Nối với or thì nghĩa là nếu bạn không làm việc đó: Leave now, or you'll get stuck in traffic."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V (O) and S + will + V ↔ V (O), or S + will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J79XCWZZ635FRK5FSCRJ",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu mệnh lệnh là câu bảo, nhắc hay khuyên ai làm gì, như Leave now. Nối nó với and thì nghĩa là nếu bạn làm việc đó: Book early and you'll get a better price = If you book early, you'll get a better price. Nối với or thì nghĩa là nếu bạn không làm việc đó: Leave now, or you'll get stuck in traffic.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V (O) and S + will + V ↔ V (O), or S + will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J79XCWZZ635FRK5FSCRJ": [
+            {
+              "start": 18,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J79XCWZZ635FRK5FSCRN": [
+            {
+              "start": 18,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J79XCWZZ635FRK5FSCRP": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J78F75TW7A2AZ9DH39XC",
+        "sourceKey": "mixed-01M9M3J78F75TW7A2AZ9DH39XC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J78F75TW7A2AZ9DH39XC",
+        "sourceKey": "mixed-01M9M3J78F75TW7A2AZ9DH39XC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J78ZS6BXCM42NM919AWG",
+        "sourceKey": "mixed-01M9M3J78ZS6BXCM42NM919AWG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J78ZS6BXCM42NM919AWG",
+        "sourceKey": "mixed-01M9M3J78ZS6BXCM42NM919AWG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J79ATT9YWW4R0121J3NN",
+        "sourceKey": "mixed-01M9M3J79ATT9YWW4R0121J3NN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J79ATT9YWW4R0121J3NN",
+        "sourceKey": "mixed-01M9M3J79ATT9YWW4R0121J3NN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J79KXA78XV72H22P98Y2",
+        "sourceKey": "mixed-01M9M3J79KXA78XV72H22P98Y2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J79KXA78XV72H22P98Y2",
+        "sourceKey": "mixed-01M9M3J79KXA78XV72H22P98Y2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J79XCWZZ635FRK5FSCRH",
+        "sourceKey": "mixed-01M9M3J79XCWZZ635FRK5FSCRH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J79XCWZZ635FRK5FSCRH",
+        "sourceKey": "mixed-01M9M3J79XCWZZ635FRK5FSCRH-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

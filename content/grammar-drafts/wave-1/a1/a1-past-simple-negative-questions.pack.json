@@ -1,0 +1,959 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-past-simple-negative-questions",
+  "lessonId": "01M94NSN3S8STEEQR5CVR4FRY3",
+  "sourceSha256": "0811ef452bd2ed18a5d1ca8e3ad66efce0f334d57a263426e601c22602bdde74",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSN3S8STEEQR5CVR4FRY4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN3S8STEEQR5CVR4FRY4-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN3TFY9QEJF0ZD06HMKA",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "see didn't your",
+            "didn't see your",
+            "didn't your see",
+            "your didn't see"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «didn't» trước «see» trong cụm «didn't see your».",
+            "Trong câu này dùng «didn't see your». Muốn nói ai đó đã không làm một việc trong quá khứ, đặt didn't ngay trước động từ chính. Didn't là dạng viết gọn của did not, và did là quá khứ của cả do lẫn does. Vì vậy ở quá khứ không còn phải chọn như don't / doesn't: mọi chủ ngữ đều dùng didn't.",
+            "«your» đứng sau «see» theo trật tự «didn't see your».",
+            "«your» ở cuối cụm «didn't see your», sau «see»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN3S8STEEQR5CVR4FRY4-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN3TFY9QEJF0ZD06HMKB",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "come didn't to",
+            "to didn't come",
+            "didn't come to",
+            "didn't to come"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «didn't» trước «come» trong cụm «didn't come to».",
+            "«to» ở cuối cụm «didn't come to», sau «come».",
+            "Trong câu này dùng «didn't come to». Muốn nói ai đó đã không làm một việc trong quá khứ, đặt didn't ngay trước động từ chính. Didn't là dạng viết gọn của did not, và did là quá khứ của cả do lẫn does. Vì vậy ở quá khứ không còn phải chọn như don't / doesn't: mọi chủ ngữ đều dùng didn't.",
+            "«to» đứng sau «come» theo trật tự «didn't come to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN3S8STEEQR5CVR4FRY4-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN3V0HXQ378Y5GJRN5P9",
+          "tokens": [
+            "We",
+            "book",
+            "didn't",
+            "a",
+            "table."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a didn't book",
+            "didn't book a",
+            "didn't a book"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «didn't» trước «book» trong cụm «didn't book a». Muốn nói ai đó đã không làm một việc trong quá khứ, đặt didn't ngay trước động từ chính. Didn't là dạng viết gọn của did not, và did là quá khứ của cả do lẫn does. Vì vậy ở quá khứ không còn phải chọn như don't / doesn't: mọi chủ ngữ đều dùng didn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + didn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN3TFY9QEJF0ZD06HMKA",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói ai đó đã không làm một việc trong quá khứ, đặt didn't ngay trước động từ chính. Didn't là dạng viết gọn của did not, và did là quá khứ của cả do lẫn does. Vì vậy ở quá khứ không còn phải chọn như don't / doesn't: mọi chủ ngữ đều dùng didn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + didn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN3TFY9QEJF0ZD06HMKA": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN3TFY9QEJF0ZD06HMKB": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN3V0HXQ378Y5GJRN5P9": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN46NKCMTYE0Q4E72JNE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN46NKCMTYE0Q4E72JNE-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSN48G9T0X4CQEBHJ3XSE",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "time didn't have",
+            "didn't have time",
+            "didn't time have",
+            "have didn't time"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» ở cuối cụm «didn't have time», sau «have».",
+            "Trong câu này dùng «didn't have time». Trong câu khẳng định, động từ ở dạng quá khứ (played, went). Nhưng khi câu đã có didn't thì ý quá khứ nằm ở did rồi, nên động từ chính trở về dạng gốc: I went → I didn't go; she bought → she didn't buy. Quy tắc này đúng cho cả động từ có quy tắc lẫn bất quy tắc.",
+            "«time» đứng sau «have» theo trật tự «didn't have time».",
+            "Đặt «didn't» trước «have» trong cụm «didn't have time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN46NKCMTYE0Q4E72JNE-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSN48G9T0X4CQEBHJ3XSF",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "didn't do the",
+            "do didn't the",
+            "didn't the do",
+            "the didn't do"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «didn't do the». Trong câu khẳng định, động từ ở dạng quá khứ (played, went). Nhưng khi câu đã có didn't thì ý quá khứ nằm ở did rồi, nên động từ chính trở về dạng gốc: I went → I didn't go; she bought → she didn't buy. Quy tắc này đúng cho cả động từ có quy tắc lẫn bất quy tắc.",
+            "Đặt «didn't» trước «do» trong cụm «didn't do the».",
+            "«the» đứng sau «do» theo trật tự «didn't do the».",
+            "«the» ở cuối cụm «didn't do the», sau «do»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN46NKCMTYE0Q4E72JNE-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M94NSN4CGG8ZTH0QHHT46TVQ",
+          "tokens": [
+            "I",
+            "see",
+            "didn't",
+            "the",
+            "email."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "didn't see the",
+            "the didn't see",
+            "didn't the see"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «didn't» trước «see» trong cụm «didn't see the». Trong câu khẳng định, động từ ở dạng quá khứ (played, went). Nhưng khi câu đã có didn't thì ý quá khứ nằm ở did rồi, nên động từ chính trở về dạng gốc: I went → I didn't go; she bought → she didn't buy. Quy tắc này đúng cho cả động từ có quy tắc lẫn bất quy tắc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "went → didn't go · saw → didn't see · had → didn't have · did → didn't do",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN46NKCMTYE0Q4E72JNF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trong câu khẳng định, động từ ở dạng quá khứ (played, went). Nhưng khi câu đã có didn't thì ý quá khứ nằm ở did rồi, nên động từ chính trở về dạng gốc: I went → I didn't go; she bought → she didn't buy. Quy tắc này đúng cho cả động từ có quy tắc lẫn bất quy tắc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc went → didn't go · saw → didn't see · had → didn't have · did → didn't do."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN48G9T0X4CQEBHJ3XSE": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN48G9T0X4CQEBHJ3XSF": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN4MQBMH9HCGRW8G0C10",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN4MQBMH9HCGRW8G0C10-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN4MQBMH9HCGRW8G0C11",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you the send",
+            "send you the",
+            "the you send",
+            "you send the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «send» theo trật tự «you send the».",
+            "Đặt «you» trước «send» trong cụm «you send the».",
+            "«the» ở cuối cụm «you send the», sau «send».",
+            "Trong câu này dùng «you send the». Để hỏi câu Có / Không về một việc trong quá khứ, đặt Did ở đầu câu, rồi tới chủ ngữ, rồi động từ ở dạng gốc. Giống câu phủ định, đã có Did thì động từ không còn ở dạng quá khứ nữa: You saw Tom → Did you see Tom? Mọi chủ ngữ đều dùng Did."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN4MQBMH9HCGRW8G0C10-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN4NY4BTKNETT1GEF4T0",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "Ms call Ha",
+            "Ha Ms call",
+            "call Ms Ha",
+            "Ms Ha call"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«call» đứng sau «Ha» theo trật tự «Ms Ha call».",
+            "Đặt «Ms» trước «Ha» trong cụm «Ms Ha call».",
+            "«call» ở cuối cụm «Ms Ha call», sau «Ha».",
+            "Trong câu này dùng «Ms Ha call». Để hỏi câu Có / Không về một việc trong quá khứ, đặt Did ở đầu câu, rồi tới chủ ngữ, rồi động từ ở dạng gốc. Giống câu phủ định, đã có Did thì động từ không còn ở dạng quá khứ nữa: You saw Tom → Did you see Tom? Mọi chủ ngữ đều dùng Did."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN4MQBMH9HCGRW8G0C10-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN4NY4BTKNETT1GEF4T1",
+          "tokens": [
+            "Did",
+            "guests",
+            "the",
+            "arrive",
+            "on",
+            "time?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the guests arrive",
+            "arrive the guests",
+            "the arrive guests"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «guests» trong cụm «the guests arrive». Để hỏi câu Có / Không về một việc trong quá khứ, đặt Did ở đầu câu, rồi tới chủ ngữ, rồi động từ ở dạng gốc. Giống câu phủ định, đã có Did thì động từ không còn ở dạng quá khứ nữa: You saw Tom → Did you see Tom? Mọi chủ ngữ đều dùng Did."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Did + S + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN4MQBMH9HCGRW8G0C11",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi câu Có / Không về một việc trong quá khứ, đặt Did ở đầu câu, rồi tới chủ ngữ, rồi động từ ở dạng gốc. Giống câu phủ định, đã có Did thì động từ không còn ở dạng quá khứ nữa: You saw Tom → Did you see Tom? Mọi chủ ngữ đều dùng Did.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Did + S + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN4MQBMH9HCGRW8G0C11": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN4NY4BTKNETT1GEF4T0": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN4NY4BTKNETT1GEF4T1": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN50ZDS0330TQ9GDY22V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN50ZDS0330TQ9GDY22V-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN51R0SS0M7DCPZNC84Y",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "my you get",
+            "get you my",
+            "you my get",
+            "you get my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«my» ở cuối cụm «you get my», sau «get».",
+            "Đặt «you» trước «get» trong cụm «you get my».",
+            "«my» đứng sau «get» theo trật tự «you get my».",
+            "Trong câu này dùng «you get my». Trả lời câu hỏi Did…? không cần nhắc lại cả câu: nói Yes hoặc No, rồi một đại từ và did hoặc didn't. Câu trả lời ngắn nhắc lại trợ động từ did, không nhắc lại động từ chính. Muốn dùng động từ chính thì nói thành câu đầy đủ: Yes, I saw it. / No, I didn't see it."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN50ZDS0330TQ9GDY22V-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN51R0SS0M7DCPZNC84Z",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "Peter to come",
+            "come Peter to",
+            "to Peter come",
+            "Peter come to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «come» theo trật tự «Peter come to».",
+            "Đặt «Peter» trước «come» trong cụm «Peter come to».",
+            "«to» ở cuối cụm «Peter come to», sau «come».",
+            "Trong câu này dùng «Peter come to». Trả lời câu hỏi Did…? không cần nhắc lại cả câu: nói Yes hoặc No, rồi một đại từ và did hoặc didn't. Câu trả lời ngắn nhắc lại trợ động từ did, không nhắc lại động từ chính. Muốn dùng động từ chính thì nói thành câu đầy đủ: Yes, I saw it. / No, I didn't see it."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN50ZDS0330TQ9GDY22V-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSN5241A3TDG9XPNSF0YW",
+          "tokens": [
+            "Did",
+            "flight",
+            "the",
+            "leave",
+            "on",
+            "time?",
+            "-",
+            "Yes,",
+            "it",
+            "did."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the leave flight",
+            "the flight leave",
+            "leave the flight"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «flight» trong cụm «the flight leave». Trả lời câu hỏi Did…? không cần nhắc lại cả câu: nói Yes hoặc No, rồi một đại từ và did hoặc didn't. Câu trả lời ngắn nhắc lại trợ động từ did, không nhắc lại động từ chính. Muốn dùng động từ chính thì nói thành câu đầy đủ: Yes, I saw it. / No, I didn't see it."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, S + did · No, S + didn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN51R0SS0M7DCPZNC84Y",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trả lời câu hỏi Did…? không cần nhắc lại cả câu: nói Yes hoặc No, rồi một đại từ và did hoặc didn't. Câu trả lời ngắn nhắc lại trợ động từ did, không nhắc lại động từ chính. Muốn dùng động từ chính thì nói thành câu đầy đủ: Yes, I saw it. / No, I didn't see it.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, S + did · No, S + didn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN51R0SS0M7DCPZNC84Y": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN51R0SS0M7DCPZNC84Z": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN5241A3TDG9XPNSF0YW": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN5EJVRNVREREEDS4VHC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN5EJVRNVREREEDS4VHC-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSN5JJZ2CPHEYMQE4HQPA",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "time the did",
+            "the time did",
+            "time did the",
+            "did time the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «did» theo trật tự «time did the».",
+            "«the» ở cuối cụm «time did the», sau «did».",
+            "Trong câu này dùng «time did the». Muốn hỏi chi tiết về một việc đã qua, đặt từ để hỏi lên đầu câu, phần sau xếp y như câu hỏi với Did: từ để hỏi + did + chủ ngữ + động từ dạng gốc. Ví dụ: Did you go to the beach? → Where did you go? Câu trả lời thường là câu khẳng định, không có did, nên động từ lại ở dạng quá khứ: I went to the beach.",
+            "Đặt «time» trước «did» trong cụm «time did the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN5EJVRNVREREEDS4VHC-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M94NSN5X2V9S5E7YB7J7ATYG",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "time the did",
+            "the time did",
+            "did time the",
+            "time did the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «did» theo trật tự «time did the».",
+            "«the» ở cuối cụm «time did the», sau «did».",
+            "Đặt «time» trước «did» trong cụm «time did the».",
+            "Trong câu này dùng «time did the». Muốn hỏi chi tiết về một việc đã qua, đặt từ để hỏi lên đầu câu, phần sau xếp y như câu hỏi với Did: từ để hỏi + did + chủ ngữ + động từ dạng gốc. Ví dụ: Did you go to the beach? → Where did you go? Câu trả lời thường là câu khẳng định, không có did, nên động từ lại ở dạng quá khứ: I went to the beach."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN5EJVRNVREREEDS4VHC-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSN5FQ9WADCCCYBAJSPC0",
+          "tokens": [
+            "What",
+            "you",
+            "did",
+            "buy",
+            "at",
+            "the",
+            "market?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "did buy you",
+            "buy did you",
+            "did you buy"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «did» trước «you» trong cụm «did you buy». Muốn hỏi chi tiết về một việc đã qua, đặt từ để hỏi lên đầu câu, phần sau xếp y như câu hỏi với Did: từ để hỏi + did + chủ ngữ + động từ dạng gốc. Ví dụ: Did you go to the beach? → Where did you go? Câu trả lời thường là câu khẳng định, không có did, nên động từ lại ở dạng quá khứ: I went to the beach."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "What / Where / When / Why / How + did + S + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN5FQ9WADCCCYBAJSPC0",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn hỏi chi tiết về một việc đã qua, đặt từ để hỏi lên đầu câu, phần sau xếp y như câu hỏi với Did: từ để hỏi + did + chủ ngữ + động từ dạng gốc. Ví dụ: Did you go to the beach? → Where did you go? Câu trả lời thường là câu khẳng định, không có did, nên động từ lại ở dạng quá khứ: I went to the beach.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc What / Where / When / Why / How + did + S + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN5JJZ2CPHEYMQE4HQPA": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN5FQ9WADCCCYBAJSPC0": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN5Y6Q6S44WFGDPY6DY9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN5Y6Q6S44WFGDPY6DY9-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M94NSN640B3MH6Q7E4D4KA5B",
+          "blankStart": 20,
+          "blankEnd": 34,
+          "options": [
+            "London in last",
+            "last in London",
+            "in last London",
+            "in London last"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «in» trước «London» trong cụm «in London last».",
+            "«last» ở cuối cụm «in London last», sau «London».",
+            "«last» đứng sau «London» theo trật tự «in London last».",
+            "Trong câu này dùng «in London last». Quá khứ đơn hay đi với các cụm chỉ một thời điểm đã qua. Yesterday: hôm qua, có thể thêm morning, afternoon, evening. Last đứng ngay trước một từ chỉ thời gian: last night, last week, last month, last year, last summer, last Monday. In đứng trước một năm đã qua: in 2010. Thấy các cụm này, hãy nghĩ ngay tới dạng quá khứ của động từ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN5Y6Q6S44WFGDPY6DY9-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN5Y6Q6S44WFGDPY6DYA",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "last my parents",
+            "my parents last",
+            "my last parents",
+            "parents my last"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«last» ở cuối cụm «my parents last», sau «parents».",
+            "Trong câu này dùng «my parents last». Quá khứ đơn hay đi với các cụm chỉ một thời điểm đã qua. Yesterday: hôm qua, có thể thêm morning, afternoon, evening. Last đứng ngay trước một từ chỉ thời gian: last night, last week, last month, last year, last summer, last Monday. In đứng trước một năm đã qua: in 2010. Thấy các cụm này, hãy nghĩ ngay tới dạng quá khứ của động từ.",
+            "«last» đứng sau «parents» theo trật tự «my parents last».",
+            "Đặt «my» trước «parents» trong cụm «my parents last»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN5Y6Q6S44WFGDPY6DY9-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M94NSN5ZZ9RTJDZWWKZ6BH2R",
+          "tokens": [
+            "She",
+            "phoned",
+            "bank",
+            "the",
+            "yesterday",
+            "morning."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the bank yesterday",
+            "yesterday the bank",
+            "the yesterday bank"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «bank» trong cụm «the bank yesterday». Quá khứ đơn hay đi với các cụm chỉ một thời điểm đã qua. Yesterday: hôm qua, có thể thêm morning, afternoon, evening. Last đứng ngay trước một từ chỉ thời gian: last night, last week, last month, last year, last summer, last Monday. In đứng trước một năm đã qua: in 2010. Thấy các cụm này, hãy nghĩ ngay tới dạng quá khứ của động từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "yesterday (morning / afternoon) · last + night / week / year / Monday · in + năm",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN5Y6Q6S44WFGDPY6DYA",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Quá khứ đơn hay đi với các cụm chỉ một thời điểm đã qua. Yesterday: hôm qua, có thể thêm morning, afternoon, evening. Last đứng ngay trước một từ chỉ thời gian: last night, last week, last month, last year, last summer, last Monday. In đứng trước một năm đã qua: in 2010. Thấy các cụm này, hãy nghĩ ngay tới dạng quá khứ của động từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc yesterday (morning / afternoon) · last + night / week / year / Monday · in + năm."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN5Y6Q6S44WFGDPY6DYA": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN5ZZ9RTJDZWWKZ6BH2R": [
+            {
+              "start": 11,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN6CJ0TSTVYMMVY4P0Y1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN6CJ0TSTVYMMVY4P0Y1-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSN6FY29TC81TZ91JVNAV",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "left an hour",
+            "an left hour",
+            "left hour an",
+            "hour left an"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «left an hour». Ago cho biết một việc xảy ra cách lúc đang nói bao lâu. Nó luôn đứng SAU một cụm chỉ khoảng thời gian: two days ago, an hour ago, three years ago, a long time ago. Việc đó đã qua nên động từ trong câu ở dạng quá khứ.",
+            "Đặt «left» trước «an» trong cụm «left an hour».",
+            "«hour» đứng sau «an» theo trật tự «left an hour».",
+            "«hour» ở cuối cụm «left an hour», sau «an»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN6CJ0TSTVYMMVY4P0Y1-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSN6FY29TC81TZ91JVNAW",
+          "blankStart": 21,
+          "blankEnd": 32,
+          "options": [
+            "long a time",
+            "a long time",
+            "a time long",
+            "time a long"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «a» trước «long» trong cụm «a long time».",
+            "Trong câu này dùng «a long time». Ago cho biết một việc xảy ra cách lúc đang nói bao lâu. Nó luôn đứng SAU một cụm chỉ khoảng thời gian: two days ago, an hour ago, three years ago, a long time ago. Việc đó đã qua nên động từ trong câu ở dạng quá khứ.",
+            "«time» đứng sau «long» theo trật tự «a long time».",
+            "«time» ở cuối cụm «a long time», sau «long»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN6CJ0TSTVYMMVY4P0Y1-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSN6FY29TC81TZ91JVNAX",
+          "tokens": [
+            "He",
+            "sent",
+            "the",
+            "two",
+            "email",
+            "days",
+            "ago."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "days email two",
+            "email days two",
+            "email two days"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «email» trước «two» trong cụm «email two days». Ago cho biết một việc xảy ra cách lúc đang nói bao lâu. Nó luôn đứng SAU một cụm chỉ khoảng thời gian: two days ago, an hour ago, three years ago, a long time ago. Việc đó đã qua nên động từ trong câu ở dạng quá khứ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "khoảng thời gian + ago (two days ago · an hour ago · a long time ago)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN6D5PG5QJYTFC6KG97D",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ago cho biết một việc xảy ra cách lúc đang nói bao lâu. Nó luôn đứng SAU một cụm chỉ khoảng thời gian: two days ago, an hour ago, three years ago, a long time ago. Việc đó đã qua nên động từ trong câu ở dạng quá khứ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc khoảng thời gian + ago (two days ago · an hour ago · a long time ago)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN6FY29TC81TZ91JVNAV": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN6FY29TC81TZ91JVNAW": [
+            {
+              "start": 21,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSN6FY29TC81TZ91JVNAX": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSN6VZSRHDN9RKGG45RQP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSN6VZSRHDN9RKGG45RQP-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M94NSN6XFFAQ17AN33VJREJA",
+          "blankStart": 16,
+          "blankEnd": 26,
+          "options": [
+            "and then I",
+            "I and then",
+            "and I then",
+            "then and I"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «and then I». Khi kể lại một ngày, một chuyến đi hay một câu chuyện, các việc xảy ra lần lượt và đều đã xong, nên mọi động từ đều ở quá khứ đơn. Ba từ nối cho biết thứ tự: First (đầu tiên) cho việc thứ nhất, Then (rồi, sau đó) và After that (sau việc ấy) cho các việc tiếp theo.",
+            "«I» ở cuối cụm «and then I», sau «then».",
+            "«I» đứng sau «then» theo trật tự «and then I».",
+            "Đặt «and» trước «then» trong cụm «and then I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSN6VZSRHDN9RKGG45RQP-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M94NSN70KNAZQ2AMS5GETVJM",
+          "blankStart": 19,
+          "blankEnd": 30,
+          "options": [
+            "and then he",
+            "he and then",
+            "then and he",
+            "and he then"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «and then he». Khi kể lại một ngày, một chuyến đi hay một câu chuyện, các việc xảy ra lần lượt và đều đã xong, nên mọi động từ đều ở quá khứ đơn. Ba từ nối cho biết thứ tự: First (đầu tiên) cho việc thứ nhất, Then (rồi, sau đó) và After that (sau việc ấy) cho các việc tiếp theo.",
+            "«he» ở cuối cụm «and then he», sau «then».",
+            "Đặt «and» trước «then» trong cụm «and then he».",
+            "«he» đứng sau «then» theo trật tự «and then he»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSN6VZSRHDN9RKGG45RQP-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M94NSN711J8F9P8BF1B2DGYN",
+          "tokens": [
+            "I",
+            "bought",
+            "a",
+            "ticket",
+            "then",
+            "and",
+            "I",
+            "got",
+            "on",
+            "the",
+            "train."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "and I then",
+            "and then I",
+            "I and then"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «and» trước «then» trong cụm «and then I». Khi kể lại một ngày, một chuyến đi hay một câu chuyện, các việc xảy ra lần lượt và đều đã xong, nên mọi động từ đều ở quá khứ đơn. Ba từ nối cho biết thứ tự: First (đầu tiên) cho việc thứ nhất, Then (rồi, sau đó) và After that (sau việc ấy) cho các việc tiếp theo."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "First, S + V2. Then S + V2. After that, S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSN6WPT4ANSY4VPNDSPTF",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể lại một ngày, một chuyến đi hay một câu chuyện, các việc xảy ra lần lượt và đều đã xong, nên mọi động từ đều ở quá khứ đơn. Ba từ nối cho biết thứ tự: First (đầu tiên) cho việc thứ nhất, Then (rồi, sau đó) và After that (sau việc ấy) cho các việc tiếp theo.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc First, S + V2. Then S + V2. After that, S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSN6XFFAQ17AN33VJREJA": [
+            {
+              "start": 16,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSN3S8STEEQR5CVR4FRY4",
+        "sourceKey": "mixed-01M94NSN3S8STEEQR5CVR4FRY4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN3S8STEEQR5CVR4FRY4",
+        "sourceKey": "mixed-01M94NSN3S8STEEQR5CVR4FRY4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN46NKCMTYE0Q4E72JNE",
+        "sourceKey": "mixed-01M94NSN46NKCMTYE0Q4E72JNE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN46NKCMTYE0Q4E72JNE",
+        "sourceKey": "mixed-01M94NSN46NKCMTYE0Q4E72JNE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN4MQBMH9HCGRW8G0C10",
+        "sourceKey": "mixed-01M94NSN4MQBMH9HCGRW8G0C10-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN4MQBMH9HCGRW8G0C10",
+        "sourceKey": "mixed-01M94NSN4MQBMH9HCGRW8G0C10-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN50ZDS0330TQ9GDY22V",
+        "sourceKey": "mixed-01M94NSN50ZDS0330TQ9GDY22V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN50ZDS0330TQ9GDY22V",
+        "sourceKey": "mixed-01M94NSN50ZDS0330TQ9GDY22V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN5EJVRNVREREEDS4VHC",
+        "sourceKey": "mixed-01M94NSN5EJVRNVREREEDS4VHC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN5EJVRNVREREEDS4VHC",
+        "sourceKey": "mixed-01M94NSN5EJVRNVREREEDS4VHC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN5Y6Q6S44WFGDPY6DY9",
+        "sourceKey": "mixed-01M94NSN5Y6Q6S44WFGDPY6DY9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN5Y6Q6S44WFGDPY6DY9",
+        "sourceKey": "mixed-01M94NSN5Y6Q6S44WFGDPY6DY9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN6CJ0TSTVYMMVY4P0Y1",
+        "sourceKey": "mixed-01M94NSN6CJ0TSTVYMMVY4P0Y1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN6CJ0TSTVYMMVY4P0Y1",
+        "sourceKey": "mixed-01M94NSN6CJ0TSTVYMMVY4P0Y1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSN6VZSRHDN9RKGG45RQP",
+        "sourceKey": "mixed-01M94NSN6VZSRHDN9RKGG45RQP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSN6VZSRHDN9RKGG45RQP",
+        "sourceKey": "mixed-01M94NSN6VZSRHDN9RKGG45RQP-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

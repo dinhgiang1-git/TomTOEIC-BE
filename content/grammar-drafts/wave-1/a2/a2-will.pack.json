@@ -1,0 +1,1025 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-will",
+  "lessonId": "01M9EYZ1HSW46HGVC4BRY8861K",
+  "sourceSha256": "50f6b0d17e63974fac06160a934a635fef60a4f1ce8fd89196e42050291704bc",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1HTPK65TPXRC3636MT5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1HTPK65TPXRC3636MT5-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1HVQA5D39SF8KMME0W3",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "start meeting will",
+            "will meeting start",
+            "meeting start will",
+            "meeting will start"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«start» ở cuối cụm «meeting will start», sau «will».",
+            "Đặt «meeting» trước «will» trong cụm «meeting will start».",
+            "«start» đứng sau «will» theo trật tự «meeting will start».",
+            "Trong câu này dùng «meeting will start». Will đứng sau chủ ngữ và trước động từ nguyên thể để nói về một việc trong tương lai. Will là động từ khuyết thiếu giống can nên không đổi theo chủ ngữ: I will, she will, they will, không bao giờ thêm -s. Động từ theo sau luôn ở dạng gốc: không -s, không -ing, không có to. Với be thì dùng nguyên dạng be: It will be hot."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1HTPK65TPXRC3636MT5-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1HWTH56E3TA1DNH4HCC",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "Hoa be will",
+            "will Hoa be",
+            "be Hoa will",
+            "Hoa will be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» đứng sau «will» theo trật tự «Hoa will be».",
+            "Đặt «Hoa» trước «will» trong cụm «Hoa will be».",
+            "«be» ở cuối cụm «Hoa will be», sau «will».",
+            "Trong câu này dùng «Hoa will be». Will đứng sau chủ ngữ và trước động từ nguyên thể để nói về một việc trong tương lai. Will là động từ khuyết thiếu giống can nên không đổi theo chủ ngữ: I will, she will, they will, không bao giờ thêm -s. Động từ theo sau luôn ở dạng gốc: không -s, không -ing, không có to. Với be thì dùng nguyên dạng be: It will be hot."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1HTPK65TPXRC3636MT5-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1HX4040P053KJNZ8JA1",
+          "tokens": [
+            "My",
+            "will",
+            "parents",
+            "visit",
+            "us",
+            "at",
+            "the",
+            "weekend."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "visit parents will",
+            "parents will visit",
+            "parents visit will"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «parents» trước «will» trong cụm «parents will visit». Will đứng sau chủ ngữ và trước động từ nguyên thể để nói về một việc trong tương lai. Will là động từ khuyết thiếu giống can nên không đổi theo chủ ngữ: I will, she will, they will, không bao giờ thêm -s. Động từ theo sau luôn ở dạng gốc: không -s, không -ing, không có to. Với be thì dùng nguyên dạng be: It will be hot."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1HTPK65TPXRC3636MT6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Will đứng sau chủ ngữ và trước động từ nguyên thể để nói về một việc trong tương lai. Will là động từ khuyết thiếu giống can nên không đổi theo chủ ngữ: I will, she will, they will, không bao giờ thêm -s. Động từ theo sau luôn ở dạng gốc: không -s, không -ing, không có to. Với be thì dùng nguyên dạng be: It will be hot.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1HVQA5D39SF8KMME0W3": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1HWTH56E3TA1DNH4HCC": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1HX4040P053KJNZ8JA1": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1JAEJJQSSX13VV6T8Y0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1JAEJJQSSX13VV6T8Y0-0",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ1JHE32MP8G049X5HK7R",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "call you this",
+            "call this you",
+            "you call this",
+            "this call you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «call you this». Khi nói, will thường được đọc lướt và dính vào chủ ngữ. Khi viết thân mật (tin nhắn, email cho đồng nghiệp), will sau đại từ được viết gọn thành 'll, dấu nháy thay cho hai chữ wi: I will → I'll, it will → it'll, they will → they'll. Hai cách viết cùng nghĩa và đều đúng.",
+            "«this» đứng sau «you» theo trật tự «call you this».",
+            "Đặt «call» trước «you» trong cụm «call you this».",
+            "«this» ở cuối cụm «call you this», sau «you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1JAEJJQSSX13VV6T8Y0-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ1JHE32MP8G049X5HK7S",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "you call back",
+            "back call you",
+            "call you back",
+            "call back you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «call» trước «you» trong cụm «call you back».",
+            "«back» ở cuối cụm «call you back», sau «you».",
+            "Trong câu này dùng «call you back». Khi nói, will thường được đọc lướt và dính vào chủ ngữ. Khi viết thân mật (tin nhắn, email cho đồng nghiệp), will sau đại từ được viết gọn thành 'll, dấu nháy thay cho hai chữ wi: I will → I'll, it will → it'll, they will → they'll. Hai cách viết cùng nghĩa và đều đúng.",
+            "«back» đứng sau «you» theo trật tự «call you back»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1JAEJJQSSX13VV6T8Y0-2",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ1JP5S8AB0BKXK9VE4M2",
+          "tokens": [
+            "I'll",
+            "you",
+            "see",
+            "on",
+            "Monday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "see on you",
+            "see you on",
+            "on see you"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «see» trước «you» trong cụm «see you on». Khi nói, will thường được đọc lướt và dính vào chủ ngữ. Khi viết thân mật (tin nhắn, email cho đồng nghiệp), will sau đại từ được viết gọn thành 'll, dấu nháy thay cho hai chữ wi: I will → I'll, it will → it'll, they will → they'll. Hai cách viết cùng nghĩa và đều đúng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I'll · you'll · he'll / she'll / it'll · we'll · they'll + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1JAEJJQSSX13VV6T8Y1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói, will thường được đọc lướt và dính vào chủ ngữ. Khi viết thân mật (tin nhắn, email cho đồng nghiệp), will sau đại từ được viết gọn thành 'll, dấu nháy thay cho hai chữ wi: I will → I'll, it will → it'll, they will → they'll. Hai cách viết cùng nghĩa và đều đúng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I'll · you'll · he'll / she'll / it'll · we'll · they'll + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ1JVJ74YVBK36535GJQG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1JVJ74YVBK36535GJQG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1JYGN6E29Q26B6AD0ZC",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "not will change",
+            "will change not",
+            "will not change",
+            "change will not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «will» trước «not» trong cụm «will not change».",
+            "«change» đứng sau «not» theo trật tự «will not change».",
+            "Trong câu này dùng «will not change». Câu phủ định thêm not ngay sau will; động từ phía sau vẫn ở dạng gốc. Khi nói và viết thông thường, will not được viết gọn thành won't. Đây là một dạng đặc biệt (không phải willn't) nên cần nhớ như một từ riêng. Won't dùng cho mọi chủ ngữ.",
+            "«change» ở cuối cụm «will not change», sau «not»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1JVJ74YVBK36535GJQG-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1K4FH7JJD2KM4ZMKNS7",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "not company will",
+            "will company not",
+            "company will not",
+            "company not will"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«not» ở cuối cụm «company will not», sau «will».",
+            "Đặt «company» trước «will» trong cụm «company will not».",
+            "Trong câu này dùng «company will not». Câu phủ định thêm not ngay sau will; động từ phía sau vẫn ở dạng gốc. Khi nói và viết thông thường, will not được viết gọn thành won't. Đây là một dạng đặc biệt (không phải willn't) nên cần nhớ như một từ riêng. Won't dùng cho mọi chủ ngữ.",
+            "«not» đứng sau «will» theo trật tự «company will not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1JVJ74YVBK36535GJQG-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1JW9SPPXA4J74G92P7P",
+          "tokens": [
+            "I",
+            "be",
+            "won't",
+            "in",
+            "the",
+            "office",
+            "tomorrow."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "won't in be",
+            "in won't be",
+            "won't be in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «won't» trước «be» trong cụm «won't be in». Câu phủ định thêm not ngay sau will; động từ phía sau vẫn ở dạng gốc. Khi nói và viết thông thường, will not được viết gọn thành won't. Đây là một dạng đặc biệt (không phải willn't) nên cần nhớ như một từ riêng. Won't dùng cho mọi chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will not / won't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1JW9SPPXA4J74G92P7P",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu phủ định thêm not ngay sau will; động từ phía sau vẫn ở dạng gốc. Khi nói và viết thông thường, will not được viết gọn thành won't. Đây là một dạng đặc biệt (không phải willn't) nên cần nhớ như một từ riêng. Won't dùng cho mọi chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will not / won't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1JYGN6E29Q26B6AD0ZC": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1JW9SPPXA4J74G92P7P": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1KB9EB0RT3HRVDKT32R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1KB9EB0RT3HRVDKT32R-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1KKX1XV6STRV3X2PE7K",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "the time will",
+            "time will the",
+            "time the will",
+            "will time the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «time will the», sau «will».",
+            "Trong câu này dùng «time will the». Câu hỏi Có / Không với will đưa Will lên trước chủ ngữ, sau chủ ngữ là động từ nguyên thể: Tom will be at the meeting → Will Tom be at the meeting? Vì will giống nhau với mọi chủ ngữ nên không phải chọn như Am / Is / Are, và cũng không cần thêm Do / Does.",
+            "«the» đứng sau «will» theo trật tự «time will the».",
+            "Đặt «time» trước «will» trong cụm «time will the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1KB9EB0RT3HRVDKT32R-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1KEA3DRX06DCSEC9ZZB",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "new will the",
+            "the will new",
+            "will the new",
+            "will new the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«new» ở cuối cụm «will the new», sau «the».",
+            "Đặt «will» trước «the» trong cụm «will the new».",
+            "Trong câu này dùng «will the new». Câu hỏi Có / Không với will đưa Will lên trước chủ ngữ, sau chủ ngữ là động từ nguyên thể: Tom will be at the meeting → Will Tom be at the meeting? Vì will giống nhau với mọi chủ ngữ nên không phải chọn như Am / Is / Are, và cũng không cần thêm Do / Does.",
+            "«new» đứng sau «the» theo trật tự «will the new»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1KB9EB0RT3HRVDKT32R-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1KS2HGT461N8KRPSRBH",
+          "tokens": [
+            "When",
+            "you",
+            "will",
+            "be",
+            "back?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "will you be",
+            "will be you",
+            "be will you"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «will» trước «you» trong cụm «will you be». Câu hỏi Có / Không với will đưa Will lên trước chủ ngữ, sau chủ ngữ là động từ nguyên thể: Tom will be at the meeting → Will Tom be at the meeting? Vì will giống nhau với mọi chủ ngữ nên không phải chọn như Am / Is / Are, và cũng không cần thêm Do / Does."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Will + S + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1KB9EB0RT3HRVDKT32S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi Có / Không với will đưa Will lên trước chủ ngữ, sau chủ ngữ là động từ nguyên thể: Tom will be at the meeting → Will Tom be at the meeting? Vì will giống nhau với mọi chủ ngữ nên không phải chọn như Am / Is / Are, và cũng không cần thêm Do / Does.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Will + S + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1KEA3DRX06DCSEC9ZZB": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1KWTS6Y533ZY65EGW8P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1KWTS6Y533ZY65EGW8P-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1KWTS6Y533ZY65EGW8Q",
+          "blankStart": 5,
+          "blankEnd": 14,
+          "options": [
+            "you at be",
+            "you be at",
+            "at you be",
+            "be you at"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«at» đứng sau «be» theo trật tự «you be at».",
+            "Trong câu này dùng «you be at». Trả lời câu hỏi Will…? không cần nhắc lại cả câu: nói Yes hoặc No, một đại từ, rồi will hoặc won't. Ở câu trả lời Yes, will đứng cuối câu và được đọc rõ nên phải viết đủ: Yes, I will. Câu trả lời No thường dùng dạng viết gọn won't: No, I won't.",
+            "«at» ở cuối cụm «you be at», sau «be».",
+            "Đặt «you» trước «be» trong cụm «you be at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1KWTS6Y533ZY65EGW8P-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1KXMG4RA49M14CHK15X",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "Hung finish the",
+            "finish Hung the",
+            "Hung the finish",
+            "the Hung finish"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Hung finish the». Trả lời câu hỏi Will…? không cần nhắc lại cả câu: nói Yes hoặc No, một đại từ, rồi will hoặc won't. Ở câu trả lời Yes, will đứng cuối câu và được đọc rõ nên phải viết đủ: Yes, I will. Câu trả lời No thường dùng dạng viết gọn won't: No, I won't.",
+            "Đặt «Hung» trước «finish» trong cụm «Hung finish the».",
+            "«the» đứng sau «finish» theo trật tự «Hung finish the».",
+            "«the» ở cuối cụm «Hung finish the», sau «finish»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1KWTS6Y533ZY65EGW8P-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1KY22N98V8RKJ4KWS96",
+          "tokens": [
+            "Will",
+            "restaurant",
+            "the",
+            "be",
+            "open?",
+            "-",
+            "Yes,",
+            "it",
+            "will."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the be restaurant",
+            "the restaurant be",
+            "be the restaurant"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «restaurant» trong cụm «the restaurant be». Trả lời câu hỏi Will…? không cần nhắc lại cả câu: nói Yes hoặc No, một đại từ, rồi will hoặc won't. Ở câu trả lời Yes, will đứng cuối câu và được đọc rõ nên phải viết đủ: Yes, I will. Câu trả lời No thường dùng dạng viết gọn won't: No, I won't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, S + will · No, S + won't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1KWTS6Y533ZY65EGW8Q",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trả lời câu hỏi Will…? không cần nhắc lại cả câu: nói Yes hoặc No, một đại từ, rồi will hoặc won't. Ở câu trả lời Yes, will đứng cuối câu và được đọc rõ nên phải viết đủ: Yes, I will. Câu trả lời No thường dùng dạng viết gọn won't: No, I won't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, S + will · No, S + won't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1KWTS6Y533ZY65EGW8Q": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1KXMG4RA49M14CHK15X": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1KY22N98V8RKJ4KWS96": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1MC708EMAARDHKPMMJP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1MC708EMAARDHKPMMJP-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1MJSY8MJ569T5KAEPEW",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "think will Lan",
+            "will think Lan",
+            "think Lan will",
+            "Lan think will"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«will» đứng sau «Lan» theo trật tự «think Lan will».",
+            "«will» ở cuối cụm «think Lan will», sau «Lan».",
+            "Trong câu này dùng «think Lan will». Will dùng để dự đoán: nói điều mình tin sẽ xảy ra trong tương lai. Đây là ý kiến riêng, có thể đúng hoặc sai, nên người nói hay mở đầu bằng I think (tôi nghĩ) rồi mới tới câu có will. Khi đoán một việc sẽ không xảy ra, cách nói tự nhiên là I don't think + câu khẳng định với will.",
+            "Đặt «think» trước «Lan» trong cụm «think Lan will»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1MC708EMAARDHKPMMJP-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1MP1E5D359Q7XCJHRQZ",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "think it will",
+            "will think it",
+            "it think will",
+            "think will it"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «think it will». Will dùng để dự đoán: nói điều mình tin sẽ xảy ra trong tương lai. Đây là ý kiến riêng, có thể đúng hoặc sai, nên người nói hay mở đầu bằng I think (tôi nghĩ) rồi mới tới câu có will. Khi đoán một việc sẽ không xảy ra, cách nói tự nhiên là I don't think + câu khẳng định với will.",
+            "«will» ở cuối cụm «think it will», sau «it».",
+            "Đặt «think» trước «it» trong cụm «think it will».",
+            "«will» đứng sau «it» theo trật tự «think it will»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1MC708EMAARDHKPMMJP-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1MR2HWBB9B4ZNBEE587",
+          "tokens": [
+            "I",
+            "it",
+            "think",
+            "will",
+            "be",
+            "sunny",
+            "tomorrow."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "think will it",
+            "think it will",
+            "will think it"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «think» trước «it» trong cụm «think it will». Will dùng để dự đoán: nói điều mình tin sẽ xảy ra trong tương lai. Đây là ý kiến riêng, có thể đúng hoặc sai, nên người nói hay mở đầu bằng I think (tôi nghĩ) rồi mới tới câu có will. Khi đoán một việc sẽ không xảy ra, cách nói tự nhiên là I don't think + câu khẳng định với will."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(I think) + S + will + V · I don't think + S + will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1MC708EMAARDHKPMMJQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Will dùng để dự đoán: nói điều mình tin sẽ xảy ra trong tương lai. Đây là ý kiến riêng, có thể đúng hoặc sai, nên người nói hay mở đầu bằng I think (tôi nghĩ) rồi mới tới câu có will. Khi đoán một việc sẽ không xảy ra, cách nói tự nhiên là I don't think + câu khẳng định với will.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (I think) + S + will + V · I don't think + S + will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ1MWEP1Q7Y0NHD6EGV6F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1MWEP1Q7Y0NHD6EGV6F-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1N0CJRY5P22XPFVCQCB",
+          "blankStart": 12,
+          "blankEnd": 29,
+          "options": [
+            "will probably not",
+            "probably will not",
+            "will not probably",
+            "not will probably"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will probably not». Probably (có lẽ) thêm vào câu dự đoán khi người nói thấy điều đó rất có thể đúng nhưng chưa chắc hẳn. Vị trí của nó tuỳ câu có not hay không. Câu khẳng định: probably đứng ngay sau will hoặc 'll (I'll probably be late). Câu phủ định với won't: probably đứng trước won't (She probably won't come).",
+            "Đặt «will» trước «probably» trong cụm «will probably not».",
+            "«not» đứng sau «probably» theo trật tự «will probably not».",
+            "«not» ở cuối cụm «will probably not», sau «probably»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1MWEP1Q7Y0NHD6EGV6F-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1N6PVSBX1K51ZEMT54T",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "not will probably",
+            "will probably not",
+            "will not probably",
+            "probably will not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«not» ở cuối cụm «will probably not», sau «probably».",
+            "Trong câu này dùng «will probably not». Probably (có lẽ) thêm vào câu dự đoán khi người nói thấy điều đó rất có thể đúng nhưng chưa chắc hẳn. Vị trí của nó tuỳ câu có not hay không. Câu khẳng định: probably đứng ngay sau will hoặc 'll (I'll probably be late). Câu phủ định với won't: probably đứng trước won't (She probably won't come).",
+            "«not» đứng sau «probably» theo trật tự «will probably not».",
+            "Đặt «will» trước «probably» trong cụm «will probably not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1MWEP1Q7Y0NHD6EGV6F-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1MYWP30XZRH19XM2MPR",
+          "tokens": [
+            "The",
+            "will",
+            "flight",
+            "probably",
+            "be",
+            "late."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "probably flight will",
+            "flight probably will",
+            "flight will probably"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «flight» trước «will» trong cụm «flight will probably». Probably (có lẽ) thêm vào câu dự đoán khi người nói thấy điều đó rất có thể đúng nhưng chưa chắc hẳn. Vị trí của nó tuỳ câu có not hay không. Câu khẳng định: probably đứng ngay sau will hoặc 'll (I'll probably be late). Câu phủ định với won't: probably đứng trước won't (She probably won't come)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "will probably + V · probably won't + V · will probably not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1MX6Q6M3PMJ77TE1JVY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Probably (có lẽ) thêm vào câu dự đoán khi người nói thấy điều đó rất có thể đúng nhưng chưa chắc hẳn. Vị trí của nó tuỳ câu có not hay không. Câu khẳng định: probably đứng ngay sau will hoặc 'll (I'll probably be late). Câu phủ định với won't: probably đứng trước won't (She probably won't come).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc will probably + V · probably won't + V · will probably not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1N0CJRY5P22XPFVCQCB": [
+            {
+              "start": 12,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1MYWP30XZRH19XM2MPR": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1ND9GJK9XSTWWKWD3BS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1ND9GJK9XSTWWKWD3BS-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1NG0SE0HZJZ4PQ3D5BN",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "walk think I'll",
+            "I'll think walk",
+            "think I'll walk",
+            "think walk I'll"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«walk» ở cuối cụm «think I'll walk», sau «I'll».",
+            "Đặt «think» trước «I'll» trong cụm «think I'll walk».",
+            "Trong câu này dùng «think I'll walk». Will còn dùng khi vừa quyết định làm một việc ngay lúc đang nói, trước đó chưa hề định sẵn. Người nói vừa nghe, vừa thấy hay vừa được hỏi điều gì đó rồi quyết luôn. Ví dụ điển hình là gọi món: xem thực đơn xong mới chọn nên nói I'll have a coffee, please. Dạng hay dùng nhất là I'll (hoặc We'll).",
+            "«walk» đứng sau «I'll» theo trật tự «think I'll walk»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1ND9GJK9XSTWWKWD3BS-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1NG0SE0HZJZ4PQ3D5BP",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "I'll take an",
+            "I'll an take",
+            "take I'll an",
+            "an I'll take"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I'll take an». Will còn dùng khi vừa quyết định làm một việc ngay lúc đang nói, trước đó chưa hề định sẵn. Người nói vừa nghe, vừa thấy hay vừa được hỏi điều gì đó rồi quyết luôn. Ví dụ điển hình là gọi món: xem thực đơn xong mới chọn nên nói I'll have a coffee, please. Dạng hay dùng nhất là I'll (hoặc We'll).",
+            "«an» đứng sau «take» theo trật tự «I'll take an».",
+            "Đặt «I'll» trước «take» trong cụm «I'll take an».",
+            "«an» ở cuối cụm «I'll take an», sau «take»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1ND9GJK9XSTWWKWD3BS-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1NHPH8MV25477SMGTM8",
+          "tokens": [
+            "That",
+            "jacket",
+            "is",
+            "nice.",
+            "try",
+            "I'll",
+            "it",
+            "on."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "it I'll try",
+            "I'll try it",
+            "I'll it try"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «I'll» trước «try» trong cụm «I'll try it». Will còn dùng khi vừa quyết định làm một việc ngay lúc đang nói, trước đó chưa hề định sẵn. Người nói vừa nghe, vừa thấy hay vừa được hỏi điều gì đó rồi quyết luôn. Ví dụ điển hình là gọi món: xem thực đơn xong mới chọn nên nói I'll have a coffee, please. Dạng hay dùng nhất là I'll (hoặc We'll)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I'll + V (quyết định ngay lúc nói)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1NE7T4ZKXY4X1PEVW4K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Will còn dùng khi vừa quyết định làm một việc ngay lúc đang nói, trước đó chưa hề định sẵn. Người nói vừa nghe, vừa thấy hay vừa được hỏi điều gì đó rồi quyết luôn. Ví dụ điển hình là gọi món: xem thực đơn xong mới chọn nên nói I'll have a coffee, please. Dạng hay dùng nhất là I'll (hoặc We'll).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I'll + V (quyết định ngay lúc nói)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1NG0SE0HZJZ4PQ3D5BN": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1NG0SE0HZJZ4PQ3D5BP": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1NHPH8MV25477SMGTM8": [
+            {
+              "start": 21,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1NW1AXBMYB4K628BC81",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1NW1AXBMYB4K628BC81-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1NXEPVR6M0ZZK42WCA3",
+          "blankStart": 5,
+          "blankEnd": 17,
+          "options": [
+            "send the you",
+            "send you the",
+            "the send you",
+            "you send the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «you» theo trật tự «send you the».",
+            "Trong câu này dùng «send you the». Will dùng để hứa: nói với ai đó rằng mình chắc chắn sẽ làm một việc, thường kèm mốc thời gian như tonight, tomorrow. Hứa sẽ không làm thì dùng won't. Có thể thêm I promise ở cuối câu cho chắc hơn. Will còn dùng để đề nghị giúp: thấy ai đó cần giúp, bạn nói mình sẽ làm việc đó cho họ, thường bắt đầu bằng I'll hoặc We'll.",
+            "«the» ở cuối cụm «send you the», sau «you».",
+            "Đặt «send» trước «you» trong cụm «send you the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1NW1AXBMYB4K628BC81-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1NYATX2XYZSERHNEDX3",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "it I'll carry",
+            "carry I'll it",
+            "I'll carry it",
+            "I'll it carry"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«it» ở cuối cụm «I'll carry it», sau «carry».",
+            "Đặt «I'll» trước «carry» trong cụm «I'll carry it».",
+            "Trong câu này dùng «I'll carry it». Will dùng để hứa: nói với ai đó rằng mình chắc chắn sẽ làm một việc, thường kèm mốc thời gian như tonight, tomorrow. Hứa sẽ không làm thì dùng won't. Có thể thêm I promise ở cuối câu cho chắc hơn. Will còn dùng để đề nghị giúp: thấy ai đó cần giúp, bạn nói mình sẽ làm việc đó cho họ, thường bắt đầu bằng I'll hoặc We'll.",
+            "«it» đứng sau «carry» theo trật tự «I'll carry it»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1NW1AXBMYB4K628BC81-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1NZKHRXASQR4RG27R5P",
+          "tokens": [
+            "You're",
+            "busy.",
+            "make",
+            "We'll",
+            "the",
+            "copies."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the We'll make",
+            "We'll make the",
+            "We'll the make"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «We'll» trước «make» trong cụm «We'll make the». Will dùng để hứa: nói với ai đó rằng mình chắc chắn sẽ làm một việc, thường kèm mốc thời gian như tonight, tomorrow. Hứa sẽ không làm thì dùng won't. Có thể thêm I promise ở cuối câu cho chắc hơn. Will còn dùng để đề nghị giúp: thấy ai đó cần giúp, bạn nói mình sẽ làm việc đó cho họ, thường bắt đầu bằng I'll hoặc We'll."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I'll / We'll + V · I won't + V (, I promise)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1NXEPVR6M0ZZK42WCA3",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Will dùng để hứa: nói với ai đó rằng mình chắc chắn sẽ làm một việc, thường kèm mốc thời gian như tonight, tomorrow. Hứa sẽ không làm thì dùng won't. Có thể thêm I promise ở cuối câu cho chắc hơn. Will còn dùng để đề nghị giúp: thấy ai đó cần giúp, bạn nói mình sẽ làm việc đó cho họ, thường bắt đầu bằng I'll hoặc We'll.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I'll / We'll + V · I won't + V (, I promise)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1NXEPVR6M0ZZK42WCA3": [
+            {
+              "start": 5,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1NYATX2XYZSERHNEDX3": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1NZKHRXASQR4RG27R5P": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1HTPK65TPXRC3636MT5",
+        "sourceKey": "mixed-01M9EYZ1HTPK65TPXRC3636MT5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1HTPK65TPXRC3636MT5",
+        "sourceKey": "mixed-01M9EYZ1HTPK65TPXRC3636MT5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1JAEJJQSSX13VV6T8Y0",
+        "sourceKey": "mixed-01M9EYZ1JAEJJQSSX13VV6T8Y0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1JAEJJQSSX13VV6T8Y0",
+        "sourceKey": "mixed-01M9EYZ1JAEJJQSSX13VV6T8Y0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1JVJ74YVBK36535GJQG",
+        "sourceKey": "mixed-01M9EYZ1JVJ74YVBK36535GJQG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1JVJ74YVBK36535GJQG",
+        "sourceKey": "mixed-01M9EYZ1JVJ74YVBK36535GJQG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1KB9EB0RT3HRVDKT32R",
+        "sourceKey": "mixed-01M9EYZ1KB9EB0RT3HRVDKT32R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1KB9EB0RT3HRVDKT32R",
+        "sourceKey": "mixed-01M9EYZ1KB9EB0RT3HRVDKT32R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1KWTS6Y533ZY65EGW8P",
+        "sourceKey": "mixed-01M9EYZ1KWTS6Y533ZY65EGW8P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1KWTS6Y533ZY65EGW8P",
+        "sourceKey": "mixed-01M9EYZ1KWTS6Y533ZY65EGW8P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1MC708EMAARDHKPMMJP",
+        "sourceKey": "mixed-01M9EYZ1MC708EMAARDHKPMMJP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1MC708EMAARDHKPMMJP",
+        "sourceKey": "mixed-01M9EYZ1MC708EMAARDHKPMMJP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1MWEP1Q7Y0NHD6EGV6F",
+        "sourceKey": "mixed-01M9EYZ1MWEP1Q7Y0NHD6EGV6F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1MWEP1Q7Y0NHD6EGV6F",
+        "sourceKey": "mixed-01M9EYZ1MWEP1Q7Y0NHD6EGV6F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1ND9GJK9XSTWWKWD3BS",
+        "sourceKey": "mixed-01M9EYZ1ND9GJK9XSTWWKWD3BS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1ND9GJK9XSTWWKWD3BS",
+        "sourceKey": "mixed-01M9EYZ1ND9GJK9XSTWWKWD3BS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1NW1AXBMYB4K628BC81",
+        "sourceKey": "mixed-01M9EYZ1NW1AXBMYB4K628BC81-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1NW1AXBMYB4K628BC81",
+        "sourceKey": "mixed-01M9EYZ1NW1AXBMYB4K628BC81-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,566 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-plural-nouns",
+  "lessonId": "01M94NSJVS5MFGK13R3W5T5NE5",
+  "sourceSha256": "f7555dcfffa6d3715065dc9475c9395e5494c5d73ee951d3c5a3977afe10cef1",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSJVS5MFGK13R3W5T5NE6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJVS5MFGK13R3W5T5NE6-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSJVS5MFGK13R3W5T5NE7",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "boxes very are",
+            "boxes are very",
+            "very boxes are",
+            "are boxes very"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«very» đứng sau «are» theo trật tự «boxes are very».",
+            "Trong câu này dùng «boxes are very». Phần lớn danh từ chỉ cần thêm -s để thành số nhiều: desk → desks. Danh từ tận cùng bằng s, ss, sh, ch, x thì thêm -es: box → boxes. Danh từ tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -es: city → cities; nếu trước y là nguyên âm (a, e, i, o, u) thì chỉ thêm -s: key → keys. Một số từ tận cùng bằng o thêm -es (potatoes), một số từ tận cùng bằng f, fe đổi thành -ves (shelf → shelves).",
+            "«very» ở cuối cụm «boxes are very», sau «are».",
+            "Đặt «boxes» trước «are» trong cụm «boxes are very»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJVS5MFGK13R3W5T5NE6-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSJVS5MFGK13R3W5T5NE8",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "very cities are",
+            "cities are very",
+            "cities very are",
+            "are cities very"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«very» ở cuối cụm «cities are very», sau «are».",
+            "Trong câu này dùng «cities are very». Phần lớn danh từ chỉ cần thêm -s để thành số nhiều: desk → desks. Danh từ tận cùng bằng s, ss, sh, ch, x thì thêm -es: box → boxes. Danh từ tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -es: city → cities; nếu trước y là nguyên âm (a, e, i, o, u) thì chỉ thêm -s: key → keys. Một số từ tận cùng bằng o thêm -es (potatoes), một số từ tận cùng bằng f, fe đổi thành -ves (shelf → shelves).",
+            "«very» đứng sau «are» theo trật tự «cities are very».",
+            "Đặt «cities» trước «are» trong cụm «cities are very»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJVS5MFGK13R3W5T5NE6-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSJVS5MFGK13R3W5T5NE9",
+          "tokens": [
+            "My",
+            "are",
+            "keys",
+            "in",
+            "the",
+            "car."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "in keys are",
+            "keys are in",
+            "keys in are"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «keys» trước «are» trong cụm «keys are in». Phần lớn danh từ chỉ cần thêm -s để thành số nhiều: desk → desks. Danh từ tận cùng bằng s, ss, sh, ch, x thì thêm -es: box → boxes. Danh từ tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -es: city → cities; nếu trước y là nguyên âm (a, e, i, o, u) thì chỉ thêm -s: key → keys. Một số từ tận cùng bằng o thêm -es (potatoes), một số từ tận cùng bằng f, fe đổi thành -ves (shelf → shelves)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + -s · N (s, ss, sh, ch, x) + -es · phụ âm + y → -ies",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJVS5MFGK13R3W5T5NE7",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần lớn danh từ chỉ cần thêm -s để thành số nhiều: desk → desks. Danh từ tận cùng bằng s, ss, sh, ch, x thì thêm -es: box → boxes. Danh từ tận cùng bằng phụ âm + y thì đổi y thành i rồi thêm -es: city → cities; nếu trước y là nguyên âm (a, e, i, o, u) thì chỉ thêm -s: key → keys. Một số từ tận cùng bằng o thêm -es (potatoes), một số từ tận cùng bằng f, fe đổi thành -ves (shelf → shelves).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + -s · N (s, ss, sh, ch, x) + -es · phụ âm + y → -ies."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSJVS5MFGK13R3W5T5NE7": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSJVS5MFGK13R3W5T5NE8": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSJVS5MFGK13R3W5T5NE9": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJWHX41FQR8TGXDK8MK9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJWHX41FQR8TGXDK8MK9-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSJWPD6RVEEW4BHRWY12E",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "two men at",
+            "at two men",
+            "men two at",
+            "two at men"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «two men at». Một số danh từ rất thông dụng không thêm -s mà có dạng số nhiều riêng, phải học thuộc: man → men, woman → women, child → children, person → people, tooth → teeth, foot → feet, mouse → mice. Sheep và fish giữ nguyên ở cả số ít lẫn số nhiều: one sheep, two sheep.",
+            "«at» ở cuối cụm «two men at», sau «men».",
+            "Đặt «two» trước «men» trong cụm «two men at».",
+            "«at» đứng sau «men» theo trật tự «two men at»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJWHX41FQR8TGXDK8MK9-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSJWQ1J2932ZWRTKBYVKJ",
+          "blankStart": 10,
+          "blankEnd": 24,
+          "options": [
+            "many people in",
+            "people many in",
+            "many in people",
+            "in many people"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «many people in». Một số danh từ rất thông dụng không thêm -s mà có dạng số nhiều riêng, phải học thuộc: man → men, woman → women, child → children, person → people, tooth → teeth, foot → feet, mouse → mice. Sheep và fish giữ nguyên ở cả số ít lẫn số nhiều: one sheep, two sheep.",
+            "Đặt «many» trước «people» trong cụm «many people in».",
+            "«in» đứng sau «people» theo trật tự «many people in».",
+            "«in» ở cuối cụm «many people in», sau «people»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJWHX41FQR8TGXDK8MK9-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSJX0G5AHDN2W4R6FZ51S",
+          "tokens": [
+            "There",
+            "are",
+            "people",
+            "five",
+            "in",
+            "my",
+            "family."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "in five people",
+            "five people in",
+            "five in people"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «five» trước «people» trong cụm «five people in». Một số danh từ rất thông dụng không thêm -s mà có dạng số nhiều riêng, phải học thuộc: man → men, woman → women, child → children, person → people, tooth → teeth, foot → feet, mouse → mice. Sheep và fish giữ nguyên ở cả số ít lẫn số nhiều: one sheep, two sheep."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "man → men · child → children · person → people · foot → feet",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJWJN2EAK4K8D844H521",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số danh từ rất thông dụng không thêm -s mà có dạng số nhiều riêng, phải học thuộc: man → men, woman → women, child → children, person → people, tooth → teeth, foot → feet, mouse → mice. Sheep và fish giữ nguyên ở cả số ít lẫn số nhiều: one sheep, two sheep.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc man → men · child → children · person → people · foot → feet."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSJX3JQPP74X5F6R4YS73",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJX3JQPP74X5F6R4YS73-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSJX4RXM1WFJ1ZC35X8F2",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "maps are on",
+            "are maps on",
+            "on maps are",
+            "maps on are"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «maps are on». Đuôi -s, -es của danh từ số nhiều có ba cách đọc, tuỳ vào âm đứng ngay trước nó. Sau các âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (thường viết s, ss, x, z, ce, sh, ch, ge) đuôi đọc là /ɪz/ và thêm một âm tiết: boxes, pages. Sau các âm vô thanh khác như /p/, /t/, /k/, /f/ đuôi đọc là /s/: maps, tickets. Sau các âm hữu thanh còn lại và sau nguyên âm đuôi đọc là /z/: bags, keys.",
+            "Đặt «maps» trước «are» trong cụm «maps are on».",
+            "«on» ở cuối cụm «maps are on», sau «are».",
+            "«on» đứng sau «are» theo trật tự «maps are on»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJX3JQPP74X5F6R4YS73-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSJX6ZT9YKCARF1RBMV1S",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "keys on are",
+            "on keys are",
+            "are keys on",
+            "keys are on"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«on» đứng sau «are» theo trật tự «keys are on».",
+            "«on» ở cuối cụm «keys are on», sau «are».",
+            "Đặt «keys» trước «are» trong cụm «keys are on».",
+            "Trong câu này dùng «keys are on». Đuôi -s, -es của danh từ số nhiều có ba cách đọc, tuỳ vào âm đứng ngay trước nó. Sau các âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (thường viết s, ss, x, z, ce, sh, ch, ge) đuôi đọc là /ɪz/ và thêm một âm tiết: boxes, pages. Sau các âm vô thanh khác như /p/, /t/, /k/, /f/ đuôi đọc là /s/: maps, tickets. Sau các âm hữu thanh còn lại và sau nguyên âm đuôi đọc là /z/: bags, keys."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJX3JQPP74X5F6R4YS73-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSJXBG3ZZ3FV1KTDQ0PGC",
+          "tokens": [
+            "The",
+            "are",
+            "cups",
+            "on",
+            "the",
+            "table."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "cups are on",
+            "on cups are",
+            "cups on are"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «cups» trước «are» trong cụm «cups are on». Đuôi -s, -es của danh từ số nhiều có ba cách đọc, tuỳ vào âm đứng ngay trước nó. Sau các âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (thường viết s, ss, x, z, ce, sh, ch, ge) đuôi đọc là /ɪz/ và thêm một âm tiết: boxes, pages. Sau các âm vô thanh khác như /p/, /t/, /k/, /f/ đuôi đọc là /s/: maps, tickets. Sau các âm hữu thanh còn lại và sau nguyên âm đuôi đọc là /z/: bags, keys."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "-s / -es đọc là /s/ · /z/ · /ɪz/",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJX4RXM1WFJ1ZC35X8F2",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đuôi -s, -es của danh từ số nhiều có ba cách đọc, tuỳ vào âm đứng ngay trước nó. Sau các âm /s/, /z/, /ʃ/, /tʃ/, /dʒ/ (thường viết s, ss, x, z, ce, sh, ch, ge) đuôi đọc là /ɪz/ và thêm một âm tiết: boxes, pages. Sau các âm vô thanh khác như /p/, /t/, /k/, /f/ đuôi đọc là /s/: maps, tickets. Sau các âm hữu thanh còn lại và sau nguyên âm đuôi đọc là /z/: bags, keys.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc -s / -es đọc là /s/ · /z/ · /ɪz/."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSJX4RXM1WFJ1ZC35X8F2": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSJX6ZT9YKCARF1RBMV1S": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJXNFS39ADPFS2YB4N8Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJXNFS39ADPFS2YB4N8Z-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSJXX9TP8SZ58RGGK7P7Y",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "have an umbrella",
+            "umbrella have an",
+            "an have umbrella",
+            "have umbrella an"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «have an umbrella». A và an nghĩa là 'một' nên chỉ đi với danh từ số ít: a ticket, an office. Khi nói về từ hai cái trở lên, danh từ phải ở số nhiều, kể cả khi đã có số đếm đứng trước: two tickets, ten offices. Danh từ số nhiều cũng đứng sau the (những cái người nghe đã biết) hoặc đứng một mình để nói chung về cả một loại: Dogs are friendly.",
+            "«umbrella» ở cuối cụm «have an umbrella», sau «an».",
+            "Đặt «have» trước «an» trong cụm «have an umbrella».",
+            "«umbrella» đứng sau «an» theo trật tự «have an umbrella»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJXNFS39ADPFS2YB4N8Z-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSJY441HHZQPMTAD30WH5",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "has apple an",
+            "an has apple",
+            "apple has an",
+            "has an apple"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«apple» đứng sau «an» theo trật tự «has an apple».",
+            "Đặt «has» trước «an» trong cụm «has an apple».",
+            "«apple» ở cuối cụm «has an apple», sau «an».",
+            "Trong câu này dùng «has an apple». A và an nghĩa là 'một' nên chỉ đi với danh từ số ít: a ticket, an office. Khi nói về từ hai cái trở lên, danh từ phải ở số nhiều, kể cả khi đã có số đếm đứng trước: two tickets, ten offices. Danh từ số nhiều cũng đứng sau the (những cái người nghe đã biết) hoặc đứng một mình để nói chung về cả một loại: Dogs are friendly."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJXNFS39ADPFS2YB4N8Z-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSJXNFS39ADPFS2YB4N90",
+          "tokens": [
+            "I",
+            "a",
+            "have",
+            "meeting",
+            "at",
+            "ten."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "meeting have a",
+            "have meeting a",
+            "have a meeting"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «have» trước «a» trong cụm «have a meeting». A và an nghĩa là 'một' nên chỉ đi với danh từ số ít: a ticket, an office. Khi nói về từ hai cái trở lên, danh từ phải ở số nhiều, kể cả khi đã có số đếm đứng trước: two tickets, ten offices. Danh từ số nhiều cũng đứng sau the (những cái người nghe đã biết) hoặc đứng một mình để nói chung về cả một loại: Dogs are friendly."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an + N số ít · số đếm (2+) + N số nhiều · N số nhiều (nói chung)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJXNFS39ADPFS2YB4N90",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "A và an nghĩa là 'một' nên chỉ đi với danh từ số ít: a ticket, an office. Khi nói về từ hai cái trở lên, danh từ phải ở số nhiều, kể cả khi đã có số đếm đứng trước: two tickets, ten offices. Danh từ số nhiều cũng đứng sau the (những cái người nghe đã biết) hoặc đứng một mình để nói chung về cả một loại: Dogs are friendly.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an + N số ít · số đếm (2+) + N số nhiều · N số nhiều (nói chung)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSJXNFS39ADPFS2YB4N90": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSJY9TGA90BZ61SHRANCA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSJY9TGA90BZ61SHRANCA-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSJYAY5NWQ082CKEETEPJ",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "of pair glasses",
+            "pair of glasses",
+            "glasses pair of",
+            "pair glasses of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «pair» trước «of» trong cụm «pair of glasses».",
+            "Trong câu này dùng «pair of glasses». Một số đồ vật gồm hai phần giống nhau nối liền nên tên của chúng luôn ở dạng số nhiều, dù chỉ nói về một cái: trousers (quần dài), jeans (quần bò), glasses (kính mắt), scissors (cái kéo). Chúng đi với are và không đi thẳng với a, an. Muốn đếm thì dùng a pair of: a pair of jeans, two pairs of trousers.",
+            "«glasses» ở cuối cụm «pair of glasses», sau «of».",
+            "«glasses» đứng sau «of» theo trật tự «pair of glasses»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSJY9TGA90BZ61SHRANCA-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSJYQMQ29MA4YRM8ZABHP",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "of are trousers",
+            "are of trousers",
+            "trousers of are",
+            "of trousers are"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«are» đứng sau «trousers» theo trật tự «of trousers are».",
+            "«are» ở cuối cụm «of trousers are», sau «trousers».",
+            "Đặt «of» trước «trousers» trong cụm «of trousers are».",
+            "Trong câu này dùng «of trousers are». Một số đồ vật gồm hai phần giống nhau nối liền nên tên của chúng luôn ở dạng số nhiều, dù chỉ nói về một cái: trousers (quần dài), jeans (quần bò), glasses (kính mắt), scissors (cái kéo). Chúng đi với are và không đi thẳng với a, an. Muốn đếm thì dùng a pair of: a pair of jeans, two pairs of trousers."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSJY9TGA90BZ61SHRANCA-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSJYR2JWGWDX68Z72WEMS",
+          "tokens": [
+            "This",
+            "of",
+            "pair",
+            "jeans",
+            "is",
+            "cheap."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "jeans pair of",
+            "pair jeans of",
+            "pair of jeans"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «pair» trước «of» trong cụm «pair of jeans». Một số đồ vật gồm hai phần giống nhau nối liền nên tên của chúng luôn ở dạng số nhiều, dù chỉ nói về một cái: trousers (quần dài), jeans (quần bò), glasses (kính mắt), scissors (cái kéo). Chúng đi với are và không đi thẳng với a, an. Muốn đếm thì dùng a pair of: a pair of jeans, two pairs of trousers."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "trousers / jeans / glasses / scissors + are · a pair of + N + is",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSJY9TGA90BZ61SHRANCB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số đồ vật gồm hai phần giống nhau nối liền nên tên của chúng luôn ở dạng số nhiều, dù chỉ nói về một cái: trousers (quần dài), jeans (quần bò), glasses (kính mắt), scissors (cái kéo). Chúng đi với are và không đi thẳng với a, an. Muốn đếm thì dùng a pair of: a pair of jeans, two pairs of trousers.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc trousers / jeans / glasses / scissors + are · a pair of + N + is."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSJYAY5NWQ082CKEETEPJ": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSJVS5MFGK13R3W5T5NE6",
+        "sourceKey": "mixed-01M94NSJVS5MFGK13R3W5T5NE6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJVS5MFGK13R3W5T5NE6",
+        "sourceKey": "mixed-01M94NSJVS5MFGK13R3W5T5NE6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJWHX41FQR8TGXDK8MK9",
+        "sourceKey": "mixed-01M94NSJWHX41FQR8TGXDK8MK9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJWHX41FQR8TGXDK8MK9",
+        "sourceKey": "mixed-01M94NSJWHX41FQR8TGXDK8MK9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJX3JQPP74X5F6R4YS73",
+        "sourceKey": "mixed-01M94NSJX3JQPP74X5F6R4YS73-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJX3JQPP74X5F6R4YS73",
+        "sourceKey": "mixed-01M94NSJX3JQPP74X5F6R4YS73-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJXNFS39ADPFS2YB4N8Z",
+        "sourceKey": "mixed-01M94NSJXNFS39ADPFS2YB4N8Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJXNFS39ADPFS2YB4N8Z",
+        "sourceKey": "mixed-01M94NSJXNFS39ADPFS2YB4N8Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSJY9TGA90BZ61SHRANCA",
+        "sourceKey": "mixed-01M94NSJY9TGA90BZ61SHRANCA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSJY9TGA90BZ61SHRANCA",
+        "sourceKey": "mixed-01M94NSJY9TGA90BZ61SHRANCA-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

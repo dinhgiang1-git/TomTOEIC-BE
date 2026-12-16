@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-this-that-these-those",
+  "lessonId": "01M94NSK13HGHVHV2BPPBM67V1",
+  "sourceSha256": "c77724c700a8eee9a00acff40b7f09c1bd1d41a7ac1e1ff31353fe932b557070",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSK1435YKFVA4TJ37PHA1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK1435YKFVA4TJ37PHA1-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK1435YKFVA4TJ37PHA2",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "coffee very is",
+            "is coffee very",
+            "coffee is very",
+            "very coffee is"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«very» đứng sau «is» theo trật tự «coffee is very».",
+            "Đặt «coffee» trước «is» trong cụm «coffee is very».",
+            "Trong câu này dùng «coffee is very». Khi chỉ vào một người hay một vật, chọn this nếu nó ở gần người nói (thường trong tầm tay) và that nếu nó ở xa hơn, như cuối phòng hay bên kia đường. Gần hay xa tính theo người nói: chiếc bút bạn đang cầm là this pen, chiếc bút trên bàn đằng kia là that pen.",
+            "«very» ở cuối cụm «coffee is very», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK1435YKFVA4TJ37PHA1-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK158ZGCHFKJK9MCBQ13",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "our building is",
+            "is building our",
+            "building our is",
+            "building is our"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«our» ở cuối cụm «building is our», sau «is».",
+            "Đặt «building» trước «is» trong cụm «building is our».",
+            "«our» đứng sau «is» theo trật tự «building is our».",
+            "Trong câu này dùng «building is our». Khi chỉ vào một người hay một vật, chọn this nếu nó ở gần người nói (thường trong tầm tay) và that nếu nó ở xa hơn, như cuối phòng hay bên kia đường. Gần hay xa tính theo người nói: chiếc bút bạn đang cầm là this pen, chiếc bút trên bàn đằng kia là that pen."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK1435YKFVA4TJ37PHA1-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK161VFJ7MTTBMS7HQ6K",
+          "tokens": [
+            "That",
+            "is",
+            "man",
+            "my",
+            "boss."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "my man is",
+            "man is my",
+            "man my is"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «man» trước «is» trong cụm «man is my». Khi chỉ vào một người hay một vật, chọn this nếu nó ở gần người nói (thường trong tầm tay) và that nếu nó ở xa hơn, như cuối phòng hay bên kia đường. Gần hay xa tính theo người nói: chiếc bút bạn đang cầm là this pen, chiếc bút trên bàn đằng kia là that pen."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "this + N số ít / không đếm được (gần) · that + N số ít / không đếm được (xa)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK1435YKFVA4TJ37PHA2",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chỉ vào một người hay một vật, chọn this nếu nó ở gần người nói (thường trong tầm tay) và that nếu nó ở xa hơn, như cuối phòng hay bên kia đường. Gần hay xa tính theo người nói: chiếc bút bạn đang cầm là this pen, chiếc bút trên bàn đằng kia là that pen.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc this + N số ít / không đếm được (gần) · that + N số ít / không đếm được (xa)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK1435YKFVA4TJ37PHA2": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK158ZGCHFKJK9MCBQ13": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK161VFJ7MTTBMS7HQ6K": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK1Q3AV1WXRQSE34FA0J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK1Q3AV1WXRQSE34FA0J-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK1RC99YD6V51S7AP96J",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "are people our",
+            "people our are",
+            "people are our",
+            "our people are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «people» trước «are» trong cụm «people are our».",
+            "«our» đứng sau «are» theo trật tự «people are our».",
+            "Trong câu này dùng «people are our». Khi nói về hai người, hai vật trở lên, this đổi thành these và that đổi thành those. Cách chọn gần hay xa giống hệt số ít: ở gần dùng these, ở xa dùng those. Danh từ đứng sau luôn ở dạng số nhiều: these files, those chairs.",
+            "«our» ở cuối cụm «people are our», sau «are»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK1Q3AV1WXRQSE34FA0J-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK1TA955A7DM0PHJX9KR",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "trousers too are",
+            "trousers are too",
+            "too trousers are",
+            "are trousers too"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«too» đứng sau «are» theo trật tự «trousers are too».",
+            "Trong câu này dùng «trousers are too». Khi nói về hai người, hai vật trở lên, this đổi thành these và that đổi thành those. Cách chọn gần hay xa giống hệt số ít: ở gần dùng these, ở xa dùng those. Danh từ đứng sau luôn ở dạng số nhiều: these files, those chairs.",
+            "«too» ở cuối cụm «trousers are too», sau «are».",
+            "Đặt «trousers» trước «are» trong cụm «trousers are too»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK1Q3AV1WXRQSE34FA0J-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M94NSK1WK5SD0A6MZ3TE2B7F",
+          "tokens": [
+            "Those",
+            "are",
+            "men",
+            "police",
+            "officers."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "men police are",
+            "men are police",
+            "police men are"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «men» trước «are» trong cụm «men are police». Khi nói về hai người, hai vật trở lên, this đổi thành these và that đổi thành those. Cách chọn gần hay xa giống hệt số ít: ở gần dùng these, ở xa dùng those. Danh từ đứng sau luôn ở dạng số nhiều: these files, those chairs."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "these + N số nhiều (gần) · those + N số nhiều (xa)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK1RC99YD6V51S7AP96H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói về hai người, hai vật trở lên, this đổi thành these và that đổi thành those. Cách chọn gần hay xa giống hệt số ít: ở gần dùng these, ở xa dùng those. Danh từ đứng sau luôn ở dạng số nhiều: these files, those chairs.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc these + N số nhiều (gần) · those + N số nhiều (xa)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK1RC99YD6V51S7AP96J": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK1TA955A7DM0PHJX9KR": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK28KHTRJKRSRBDYV336",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK28KHTRJKRSRBDYV336-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSK2ASGW3ZS8DXT1B7WT9",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "are the meeting",
+            "are meeting the",
+            "the are meeting",
+            "meeting are the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «are the meeting». Từ chỉ định có thể đứng một mình làm chủ ngữ để nói người hay vật đang được chỉ là ai, là gì, thế nào. This và that là số ít nên đi với is; these và those là số nhiều nên đi với are, và danh từ theo sau cũng ở số nhiều: These are my colleagues.",
+            "«meeting» đứng sau «the» theo trật tự «are the meeting».",
+            "Đặt «are» trước «the» trong cụm «are the meeting».",
+            "«meeting» ở cuối cụm «are the meeting», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK28KHTRJKRSRBDYV336-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSK2DAK36AS6DJV800JVX",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "are hotel our",
+            "are our hotel",
+            "hotel are our",
+            "our are hotel"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«hotel» đứng sau «our» theo trật tự «are our hotel».",
+            "Trong câu này dùng «are our hotel». Từ chỉ định có thể đứng một mình làm chủ ngữ để nói người hay vật đang được chỉ là ai, là gì, thế nào. This và that là số ít nên đi với is; these và those là số nhiều nên đi với are, và danh từ theo sau cũng ở số nhiều: These are my colleagues.",
+            "«hotel» ở cuối cụm «are our hotel», sau «our».",
+            "Đặt «are» trước «our» trong cụm «are our hotel»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK28KHTRJKRSRBDYV336-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSK2DAK36AS6DJV800JVY",
+          "tokens": [
+            "This",
+            "my",
+            "is",
+            "phone",
+            "number."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is phone my",
+            "phone is my",
+            "is my phone"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «my» trong cụm «is my phone». Từ chỉ định có thể đứng một mình làm chủ ngữ để nói người hay vật đang được chỉ là ai, là gì, thế nào. This và that là số ít nên đi với is; these và those là số nhiều nên đi với are, và danh từ theo sau cũng ở số nhiều: These are my colleagues."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "this / that + is … · these / those + are …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK28KHTRJKRSRBDYV337",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Từ chỉ định có thể đứng một mình làm chủ ngữ để nói người hay vật đang được chỉ là ai, là gì, thế nào. This và that là số ít nên đi với is; these và those là số nhiều nên đi với are, và danh từ theo sau cũng ở số nhiều: These are my colleagues.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc this / that + is … · these / those + are …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK2ASGW3ZS8DXT1B7WT9": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK2MADSR0F483X5ARQ85",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK2MADSR0F483X5ARQ85-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSK2MADSR0F483X5ARQ86",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "laptop is very",
+            "laptop very is",
+            "is laptop very",
+            "very laptop is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «laptop is very». Khi đứng trước danh từ, từ chỉ định cho biết rõ đang nói người hay vật nào: this report, those shoes. Nó chiếm luôn chỗ của mạo từ, nên không dùng cùng a, an, the. Khi cả cụm làm chủ ngữ, be chia theo danh từ: this bag is…, these bags are…",
+            "«very» đứng sau «is» theo trật tự «laptop is very».",
+            "Đặt «laptop» trước «is» trong cụm «laptop is very».",
+            "«very» ở cuối cụm «laptop is very», sau «is»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK2MADSR0F483X5ARQ85-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSK2MADSR0F483X5ARQ89",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "seats are for",
+            "for seats are",
+            "seats for are",
+            "are seats for"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «seats are for». Khi đứng trước danh từ, từ chỉ định cho biết rõ đang nói người hay vật nào: this report, those shoes. Nó chiếm luôn chỗ của mạo từ, nên không dùng cùng a, an, the. Khi cả cụm làm chủ ngữ, be chia theo danh từ: this bag is…, these bags are…",
+            "«for» ở cuối cụm «seats are for», sau «are».",
+            "«for» đứng sau «are» theo trật tự «seats are for».",
+            "Đặt «seats» trước «are» trong cụm «seats are for»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK2MADSR0F483X5ARQ85-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSK2MADSR0F483X5ARQ8A",
+          "tokens": [
+            "Those",
+            "are",
+            "shoes",
+            "too",
+            "small."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "shoes are too",
+            "too shoes are",
+            "shoes too are"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «shoes» trước «are» trong cụm «shoes are too». Khi đứng trước danh từ, từ chỉ định cho biết rõ đang nói người hay vật nào: this report, those shoes. Nó chiếm luôn chỗ của mạo từ, nên không dùng cùng a, an, the. Khi cả cụm làm chủ ngữ, be chia theo danh từ: this bag is…, these bags are…"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "this / that / these / those + N + is / are …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK2MADSR0F483X5ARQ86",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đứng trước danh từ, từ chỉ định cho biết rõ đang nói người hay vật nào: this report, those shoes. Nó chiếm luôn chỗ của mạo từ, nên không dùng cùng a, an, the. Khi cả cụm làm chủ ngữ, be chia theo danh từ: this bag is…, these bags are…",
+          "Đối chiếu thứ tự các thành phần với cấu trúc this / that / these / those + N + is / are …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK2MADSR0F483X5ARQ86": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK2MADSR0F483X5ARQ89": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK2MADSR0F483X5ARQ8A": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSK1435YKFVA4TJ37PHA1",
+        "sourceKey": "mixed-01M94NSK1435YKFVA4TJ37PHA1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK1435YKFVA4TJ37PHA1",
+        "sourceKey": "mixed-01M94NSK1435YKFVA4TJ37PHA1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK1Q3AV1WXRQSE34FA0J",
+        "sourceKey": "mixed-01M94NSK1Q3AV1WXRQSE34FA0J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK1Q3AV1WXRQSE34FA0J",
+        "sourceKey": "mixed-01M94NSK1Q3AV1WXRQSE34FA0J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK28KHTRJKRSRBDYV336",
+        "sourceKey": "mixed-01M94NSK28KHTRJKRSRBDYV336-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK28KHTRJKRSRBDYV336",
+        "sourceKey": "mixed-01M94NSK28KHTRJKRSRBDYV336-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK2MADSR0F483X5ARQ85",
+        "sourceKey": "mixed-01M94NSK2MADSR0F483X5ARQ85-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK2MADSR0F483X5ARQ85",
+        "sourceKey": "mixed-01M94NSK2MADSR0F483X5ARQ85-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

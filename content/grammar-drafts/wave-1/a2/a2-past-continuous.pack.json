@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-past-continuous",
+  "lessonId": "01M9EYZ16MEHRBJDAKFF11ERX9",
+  "sourceSha256": "8852de8037740cd70b72b760f3872e432279acc5a0dd353266ee34d85bb56409",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ16NS0KFG9YQRRMSGS0X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ16NS0KFG9YQRRMSGS0X-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ16QPC91HQ21YQZYKA7P",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "Lan talking was",
+            "was Lan talking",
+            "talking Lan was",
+            "Lan was talking"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«talking» đứng sau «was» theo trật tự «Lan was talking».",
+            "Đặt «Lan» trước «was» trong cụm «Lan was talking».",
+            "«talking» ở cuối cụm «Lan was talking», sau «was».",
+            "Trong câu này dùng «Lan was talking». Thì quá khứ tiếp diễn gồm was hoặc were và động từ chính thêm -ing. Was / were cho biết việc thuộc về quá khứ, đuôi -ing cho biết việc đang diễn ra dở dang vào lúc ấy. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. Động từ chính luôn giữ dạng -ing với mọi chủ ngữ."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ16NS0KFG9YQRRMSGS0X-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ16R7PC0N3NW4Y91N5VY",
+          "blankStart": 4,
+          "blankEnd": 26,
+          "options": [
+            "sleeping children were",
+            "were children sleeping",
+            "children were sleeping",
+            "children sleeping were"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«sleeping» ở cuối cụm «children were sleeping», sau «were».",
+            "Đặt «children» trước «were» trong cụm «children were sleeping».",
+            "Trong câu này dùng «children were sleeping». Thì quá khứ tiếp diễn gồm was hoặc were và động từ chính thêm -ing. Was / were cho biết việc thuộc về quá khứ, đuôi -ing cho biết việc đang diễn ra dở dang vào lúc ấy. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. Động từ chính luôn giữ dạng -ing với mọi chủ ngữ.",
+            "«sleeping» đứng sau «were» theo trật tự «children were sleeping»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ16NS0KFG9YQRRMSGS0X-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ16T6JYRF6E2Y1MT21FP",
+          "tokens": [
+            "The",
+            "was",
+            "receptionist",
+            "answering",
+            "the",
+            "phone."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "answering receptionist was",
+            "receptionist was answering",
+            "receptionist answering was"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «receptionist» trước «was» trong cụm «receptionist was answering». Thì quá khứ tiếp diễn gồm was hoặc were và động từ chính thêm -ing. Was / were cho biết việc thuộc về quá khứ, đuôi -ing cho biết việc đang diễn ra dở dang vào lúc ấy. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. Động từ chính luôn giữ dạng -ing với mọi chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ16P2XNK33H5CMNEP5Q2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì quá khứ tiếp diễn gồm was hoặc were và động từ chính thêm -ing. Was / were cho biết việc thuộc về quá khứ, đuôi -ing cho biết việc đang diễn ra dở dang vào lúc ấy. I, he, she, it và danh từ số ít đi với was; you, we, they và danh từ số nhiều đi với were. Động từ chính luôn giữ dạng -ing với mọi chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ16QPC91HQ21YQZYKA7P": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ16R7PC0N3NW4Y91N5VY": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ16T6JYRF6E2Y1MT21FP": [
+            {
+              "start": 4,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ177BJ2VMMP9X2H478BZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ177BJ2VMMP9X2H478BZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ17ARVND7ZX9T1WBXVS1",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "they were talking",
+            "were they talking",
+            "were talking they",
+            "talking were they"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «were» trước «they» trong cụm «were they talking».",
+            "Trong câu này dùng «were they talking». Câu phủ định thêm not sau was / were, thường viết gọn thành wasn't, weren't; động từ chính vẫn giữ -ing. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ: Were you waiting? Câu hỏi có từ để hỏi thì đặt What, Where, Why… lên đầu, trước was / were. Trả lời ngắn: Yes, I was. / No, they weren't.",
+            "«talking» đứng sau «they» theo trật tự «were they talking».",
+            "«talking» ở cuối cụm «were they talking», sau «they»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ177BJ2VMMP9X2H478BZ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ17CMCKP0EF51QW60XHJ",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "were you going",
+            "were going you",
+            "going were you",
+            "you were going"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «were you going». Câu phủ định thêm not sau was / were, thường viết gọn thành wasn't, weren't; động từ chính vẫn giữ -ing. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ: Were you waiting? Câu hỏi có từ để hỏi thì đặt What, Where, Why… lên đầu, trước was / were. Trả lời ngắn: Yes, I was. / No, they weren't.",
+            "«going» đứng sau «you» theo trật tự «were you going».",
+            "«going» ở cuối cụm «were you going», sau «you».",
+            "Đặt «were» trước «you» trong cụm «were you going»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ177BJ2VMMP9X2H478BZ-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ17F99W4PV89SEVP8B6V",
+          "tokens": [
+            "Why",
+            "the",
+            "was",
+            "baby",
+            "crying?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was baby the",
+            "was the baby",
+            "baby was the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «the» trong cụm «was the baby». Câu phủ định thêm not sau was / were, thường viết gọn thành wasn't, weren't; động từ chính vẫn giữ -ing. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ: Were you waiting? Câu hỏi có từ để hỏi thì đặt What, Where, Why… lên đầu, trước was / were. Trả lời ngắn: Yes, I was. / No, they weren't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + wasn't / weren't + V-ing · (Wh-) + was / were + S + V-ing?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ178ZH0KRB0WQ84FHKQS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu phủ định thêm not sau was / were, thường viết gọn thành wasn't, weren't; động từ chính vẫn giữ -ing. Câu hỏi Có / Không đưa Was hoặc Were lên trước chủ ngữ: Were you waiting? Câu hỏi có từ để hỏi thì đặt What, Where, Why… lên đầu, trước was / were. Trả lời ngắn: Yes, I was. / No, they weren't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + wasn't / weren't + V-ing · (Wh-) + was / were + S + V-ing?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ17ARVND7ZX9T1WBXVS1": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ17STT42PTS1DQMG352Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ17STT42PTS1DQMG352Y-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ17VCSQEHHFPWY5TF2WM",
+          "blankStart": 27,
+          "blankEnd": 39,
+          "options": [
+            "time At that",
+            "At that time",
+            "At time that",
+            "that At time"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«time» ở cuối cụm «At that time», sau «that».",
+            "Trong câu này dùng «At that time». Quá khứ tiếp diễn cho biết việc gì đang diễn ra tại một mốc thời gian cụ thể trong quá khứ. Việc đó bắt đầu trước mốc và vẫn còn tiếp tục sau mốc, tức là lúc ấy nó chưa xong. Câu không kể việc bắt đầu hay kết thúc khi nào, chỉ mô tả việc đang dở ở đúng thời điểm đó.",
+            "«time» đứng sau «that» theo trật tự «At that time».",
+            "Đặt «At» trước «that» trong cụm «At that time»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ17STT42PTS1DQMG352Y-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ17WF0ZBR8T54YT3P0MC",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "time week last",
+            "week time last",
+            "time last week",
+            "last time week"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«week» đứng sau «last» theo trật tự «time last week».",
+            "«week» ở cuối cụm «time last week», sau «last».",
+            "Trong câu này dùng «time last week». Quá khứ tiếp diễn cho biết việc gì đang diễn ra tại một mốc thời gian cụ thể trong quá khứ. Việc đó bắt đầu trước mốc và vẫn còn tiếp tục sau mốc, tức là lúc ấy nó chưa xong. Câu không kể việc bắt đầu hay kết thúc khi nào, chỉ mô tả việc đang dở ở đúng thời điểm đó.",
+            "Đặt «time» trước «last» trong cụm «time last week»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ17STT42PTS1DQMG352Y-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ17WF0ZBR8T54YT3P0MD",
+          "tokens": [
+            "At",
+            "eleven",
+            "last",
+            "o'clock",
+            "night",
+            "my",
+            "neighbours",
+            "were",
+            "still",
+            "playing",
+            "loud",
+            "music."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "o'clock last night",
+            "o'clock night last",
+            "night o'clock last"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «o'clock» trước «last» trong cụm «o'clock last night». Quá khứ tiếp diễn cho biết việc gì đang diễn ra tại một mốc thời gian cụ thể trong quá khứ. Việc đó bắt đầu trước mốc và vẫn còn tiếp tục sau mốc, tức là lúc ấy nó chưa xong. Câu không kể việc bắt đầu hay kết thúc khi nào, chỉ mô tả việc đang dở ở đúng thời điểm đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "at + giờ (yesterday / last night) · at that time + S + was / were + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ17STT42PTS1DQMG352Z",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Quá khứ tiếp diễn cho biết việc gì đang diễn ra tại một mốc thời gian cụ thể trong quá khứ. Việc đó bắt đầu trước mốc và vẫn còn tiếp tục sau mốc, tức là lúc ấy nó chưa xong. Câu không kể việc bắt đầu hay kết thúc khi nào, chỉ mô tả việc đang dở ở đúng thời điểm đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc at + giờ (yesterday / last night) · at that time + S + was / were + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ17VCSQEHHFPWY5TF2WM": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ17WF0ZBR8T54YT3P0MC": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ17WF0ZBR8T54YT3P0MD": [
+            {
+              "start": 10,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1894WSKDW983G1NMKKK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1894WSKDW983G1NMKKK-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ18GW7B4VT1NB16DBPGY",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "was when cooking",
+            "when was cooking",
+            "was cooking when",
+            "cooking was when"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«when» đứng sau «cooking» theo trật tự «was cooking when».",
+            "«when» ở cuối cụm «was cooking when», sau «cooking».",
+            "Trong câu này dùng «was cooking when». Khi kể chuyện, ta hay nói một việc dài đang diễn ra thì một việc ngắn xảy ra giữa chừng. Việc dài dùng quá khứ tiếp diễn; việc ngắn dùng quá khứ đơn và thường đứng sau when. Ví dụ: I was writing an email when the phone rang (đang viết email thì điện thoại reo).",
+            "Đặt «was» trước «cooking» trong cụm «was cooking when»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1894WSKDW983G1NMKKK-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ18PCVN2T6DR6SVZ7XGC",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "was sleeping when",
+            "was when sleeping",
+            "when was sleeping",
+            "sleeping was when"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was sleeping when». Khi kể chuyện, ta hay nói một việc dài đang diễn ra thì một việc ngắn xảy ra giữa chừng. Việc dài dùng quá khứ tiếp diễn; việc ngắn dùng quá khứ đơn và thường đứng sau when. Ví dụ: I was writing an email when the phone rang (đang viết email thì điện thoại reo).",
+            "«when» đứng sau «sleeping» theo trật tự «was sleeping when».",
+            "«when» ở cuối cụm «was sleeping when», sau «sleeping».",
+            "Đặt «was» trước «sleeping» trong cụm «was sleeping when»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1894WSKDW983G1NMKKK-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ18RJFT0XDE2TACE8HW9",
+          "tokens": [
+            "She",
+            "driving",
+            "was",
+            "when",
+            "her",
+            "phone",
+            "rang."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "when was driving",
+            "was when driving",
+            "was driving when"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «was» trước «driving» trong cụm «was driving when». Khi kể chuyện, ta hay nói một việc dài đang diễn ra thì một việc ngắn xảy ra giữa chừng. Việc dài dùng quá khứ tiếp diễn; việc ngắn dùng quá khứ đơn và thường đứng sau when. Ví dụ: I was writing an email when the phone rang (đang viết email thì điện thoại reo)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were + V-ing + when + S + V-ed / V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ18A40S2T2KNE7EQMPYA",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi kể chuyện, ta hay nói một việc dài đang diễn ra thì một việc ngắn xảy ra giữa chừng. Việc dài dùng quá khứ tiếp diễn; việc ngắn dùng quá khứ đơn và thường đứng sau when. Ví dụ: I was writing an email when the phone rang (đang viết email thì điện thoại reo).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were + V-ing + when + S + V-ed / V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ18X4CJ4951SZQ692FDC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ18X4CJ4951SZQ692FDC-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ18YT5ABD4FBDM05AF64",
+          "blankStart": 27,
+          "blankEnd": 41,
+          "options": [
+            "while Hung was",
+            "Hung while was",
+            "was while Hung",
+            "while was Hung"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «while Hung was». While nghĩa là \"trong lúc\", đứng trước một việc đang kéo dài, nên mệnh đề có while thường ở quá khứ tiếp diễn. Khi hai việc cùng diễn ra song song trong một khoảng thời gian, cả hai mệnh đề đều dùng quá khứ tiếp diễn: I was cooking while my wife was reading.",
+            "Đặt «while» trước «Hung» trong cụm «while Hung was».",
+            "«was» ở cuối cụm «while Hung was», sau «Hung».",
+            "«was» đứng sau «Hung» theo trật tự «while Hung was»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ18X4CJ4951SZQ692FDC-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1909SNJRT9NATXE611B",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "you while were",
+            "while were you",
+            "while you were",
+            "were while you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «while» trước «you» trong cụm «while you were».",
+            "«were» đứng sau «you» theo trật tự «while you were».",
+            "Trong câu này dùng «while you were». While nghĩa là \"trong lúc\", đứng trước một việc đang kéo dài, nên mệnh đề có while thường ở quá khứ tiếp diễn. Khi hai việc cùng diễn ra song song trong một khoảng thời gian, cả hai mệnh đề đều dùng quá khứ tiếp diễn: I was cooking while my wife was reading.",
+            "«were» ở cuối cụm «while you were», sau «you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ18X4CJ4951SZQ692FDC-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ193ZKA76ZWQVENN7TTY",
+          "tokens": [
+            "The",
+            "kids",
+            "playing",
+            "were",
+            "while",
+            "I",
+            "was",
+            "working."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "were while playing",
+            "were playing while",
+            "while were playing"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «were» trước «playing» trong cụm «were playing while». While nghĩa là \"trong lúc\", đứng trước một việc đang kéo dài, nên mệnh đề có while thường ở quá khứ tiếp diễn. Khi hai việc cùng diễn ra song song trong một khoảng thời gian, cả hai mệnh đề đều dùng quá khứ tiếp diễn: I was cooking while my wife was reading."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were + V-ing + while + S + was / were + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ18YT5ABD4FBDM05AF64",
+        "anchorSpans": [
+          {
+            "start": 27,
+            "end": 41,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "While nghĩa là \"trong lúc\", đứng trước một việc đang kéo dài, nên mệnh đề có while thường ở quá khứ tiếp diễn. Khi hai việc cùng diễn ra song song trong một khoảng thời gian, cả hai mệnh đề đều dùng quá khứ tiếp diễn: I was cooking while my wife was reading.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were + V-ing + while + S + was / were + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ18YT5ABD4FBDM05AF64": [
+            {
+              "start": 27,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1909SNJRT9NATXE611B": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ19F4ZBP393ENJBMQM19",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ19F4ZBP393ENJBMQM19-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ19M0EYGD416EVXPWEFZ",
+          "blankStart": 34,
+          "blankEnd": 49,
+          "options": [
+            "and email wrote",
+            "email and wrote",
+            "email wrote and",
+            "wrote email and"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «email» trước «and» trong cụm «email and wrote».",
+            "Trong câu này dùng «email and wrote». Khi các việc xảy ra lần lượt, việc trước xong rồi việc sau mới bắt đầu, thì không có việc nào đang dở cả, nên tất cả đều dùng quá khứ đơn. Trong câu có when, thì của vế còn lại làm đổi nghĩa: When she arrived, we ate (cô ấy đến rồi mới ăn) khác When she arrived, we were eating (lúc cô ấy đến thì đã đang ăn rồi).",
+            "«wrote» đứng sau «and» theo trật tự «email and wrote».",
+            "«wrote» ở cuối cụm «email and wrote», sau «and»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ19F4ZBP393ENJBMQM19-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ19P4SVYWCQBWKJE0QKF",
+          "blankStart": 28,
+          "blankEnd": 40,
+          "options": [
+            "bag left and",
+            "and bag left",
+            "left bag and",
+            "bag and left"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«left» đứng sau «and» theo trật tự «bag and left».",
+            "Đặt «bag» trước «and» trong cụm «bag and left».",
+            "«left» ở cuối cụm «bag and left», sau «and».",
+            "Trong câu này dùng «bag and left». Khi các việc xảy ra lần lượt, việc trước xong rồi việc sau mới bắt đầu, thì không có việc nào đang dở cả, nên tất cả đều dùng quá khứ đơn. Trong câu có when, thì của vế còn lại làm đổi nghĩa: When she arrived, we ate (cô ấy đến rồi mới ăn) khác When she arrived, we were eating (lúc cô ấy đến thì đã đang ăn rồi)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ19F4ZBP393ENJBMQM19-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ19S4DN0E5RJFKJHKD1N",
+          "tokens": [
+            "We",
+            "checked",
+            "in,",
+            "went",
+            "to",
+            "our",
+            "and",
+            "room",
+            "had",
+            "a",
+            "rest."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "room had and",
+            "room and had",
+            "had room and"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «room» trước «and» trong cụm «room and had». Khi các việc xảy ra lần lượt, việc trước xong rồi việc sau mới bắt đầu, thì không có việc nào đang dở cả, nên tất cả đều dùng quá khứ đơn. Trong câu có when, thì của vế còn lại làm đổi nghĩa: When she arrived, we ate (cô ấy đến rồi mới ăn) khác When she arrived, we were eating (lúc cô ấy đến thì đã đang ăn rồi)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "when / after + S + V2, S + V2 · S + V2, V2 and V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ19F4ZBP393ENJBMQM1A",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi các việc xảy ra lần lượt, việc trước xong rồi việc sau mới bắt đầu, thì không có việc nào đang dở cả, nên tất cả đều dùng quá khứ đơn. Trong câu có when, thì của vế còn lại làm đổi nghĩa: When she arrived, we ate (cô ấy đến rồi mới ăn) khác When she arrived, we were eating (lúc cô ấy đến thì đã đang ăn rồi).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc when / after + S + V2, S + V2 · S + V2, V2 and V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ19ZPGKVQREPHKD1VP48",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ19ZPGKVQREPHKD1VP48-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ1A11KPWSWEF6NTBAG14",
+          "blankStart": 4,
+          "blankEnd": 25,
+          "options": [
+            "didn't understand the",
+            "understand didn't the",
+            "didn't the understand",
+            "the didn't understand"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «didn't understand the». Động từ trạng thái không tả một việc ai đó làm mà tả điều người ta biết, tin, thích, muốn, cần hay có: know, understand, believe, like, love, hate, want, need, have (có), own. Trạng thái không phải là việc đang được làm, nên các động từ này dùng quá khứ đơn ngay cả khi trạng thái kéo dài suốt lúc một việc khác xảy ra: I knew the answer.",
+            "Đặt «didn't» trước «understand» trong cụm «didn't understand the».",
+            "«the» đứng sau «understand» theo trật tự «didn't understand the».",
+            "«the» ở cuối cụm «didn't understand the», sau «understand»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ19ZPGKVQREPHKD1VP48-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1A625YSTR1ZY6Q2K6WR",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you the know",
+            "you know the",
+            "the you know",
+            "know you the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «know» theo trật tự «you know the».",
+            "Trong câu này dùng «you know the». Động từ trạng thái không tả một việc ai đó làm mà tả điều người ta biết, tin, thích, muốn, cần hay có: know, understand, believe, like, love, hate, want, need, have (có), own. Trạng thái không phải là việc đang được làm, nên các động từ này dùng quá khứ đơn ngay cả khi trạng thái kéo dài suốt lúc một việc khác xảy ra: I knew the answer.",
+            "«the» ở cuối cụm «you know the», sau «know».",
+            "Đặt «you» trước «know» trong cụm «you know the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ19ZPGKVQREPHKD1VP48-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ1A7EMH68F5D1BWQT2E8",
+          "tokens": [
+            "He",
+            "want",
+            "didn't",
+            "a",
+            "room",
+            "near",
+            "the",
+            "lift."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a didn't want",
+            "didn't a want",
+            "didn't want a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «didn't» trước «want» trong cụm «didn't want a». Động từ trạng thái không tả một việc ai đó làm mà tả điều người ta biết, tin, thích, muốn, cần hay có: know, understand, believe, like, love, hate, want, need, have (có), own. Trạng thái không phải là việc đang được làm, nên các động từ này dùng quá khứ đơn ngay cả khi trạng thái kéo dài suốt lúc một việc khác xảy ra: I knew the answer."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "know / understand / like / want / need / have (= có) → V2, không dùng was / were + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1A0PZAXVR1PFQNSXBDJ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ trạng thái không tả một việc ai đó làm mà tả điều người ta biết, tin, thích, muốn, cần hay có: know, understand, believe, like, love, hate, want, need, have (có), own. Trạng thái không phải là việc đang được làm, nên các động từ này dùng quá khứ đơn ngay cả khi trạng thái kéo dài suốt lúc một việc khác xảy ra: I knew the answer.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc know / understand / like / want / need / have (= có) → V2, không dùng was / were + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1A11KPWSWEF6NTBAG14": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ16NS0KFG9YQRRMSGS0X",
+        "sourceKey": "mixed-01M9EYZ16NS0KFG9YQRRMSGS0X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ16NS0KFG9YQRRMSGS0X",
+        "sourceKey": "mixed-01M9EYZ16NS0KFG9YQRRMSGS0X-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ177BJ2VMMP9X2H478BZ",
+        "sourceKey": "mixed-01M9EYZ177BJ2VMMP9X2H478BZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ177BJ2VMMP9X2H478BZ",
+        "sourceKey": "mixed-01M9EYZ177BJ2VMMP9X2H478BZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ17STT42PTS1DQMG352Y",
+        "sourceKey": "mixed-01M9EYZ17STT42PTS1DQMG352Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ17STT42PTS1DQMG352Y",
+        "sourceKey": "mixed-01M9EYZ17STT42PTS1DQMG352Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1894WSKDW983G1NMKKK",
+        "sourceKey": "mixed-01M9EYZ1894WSKDW983G1NMKKK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1894WSKDW983G1NMKKK",
+        "sourceKey": "mixed-01M9EYZ1894WSKDW983G1NMKKK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ18X4CJ4951SZQ692FDC",
+        "sourceKey": "mixed-01M9EYZ18X4CJ4951SZQ692FDC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ18X4CJ4951SZQ692FDC",
+        "sourceKey": "mixed-01M9EYZ18X4CJ4951SZQ692FDC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ19F4ZBP393ENJBMQM19",
+        "sourceKey": "mixed-01M9EYZ19F4ZBP393ENJBMQM19-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ19F4ZBP393ENJBMQM19",
+        "sourceKey": "mixed-01M9EYZ19F4ZBP393ENJBMQM19-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ19ZPGKVQREPHKD1VP48",
+        "sourceKey": "mixed-01M9EYZ19ZPGKVQREPHKD1VP48-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ19ZPGKVQREPHKD1VP48",
+        "sourceKey": "mixed-01M9EYZ19ZPGKVQREPHKD1VP48-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

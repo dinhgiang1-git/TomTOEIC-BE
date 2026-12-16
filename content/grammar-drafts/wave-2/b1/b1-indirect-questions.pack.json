@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-indirect-questions",
+  "lessonId": "01M9M3J7JBWXDFE808X8GVYQQZ",
+  "sourceSha256": "0eff4c2b824bf963909d37f7bf2d003038b159d24f062e8e75b3de401de5e3f4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7JBWXDFE808X8GVYQR0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7JBWXDFE808X8GVYQR0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7JBWXDFE808X8GVYQR2",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "you tell me",
+            "tell you me",
+            "me you tell",
+            "you me tell"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you tell me». Câu hỏi gián tiếp là câu hỏi đặt sau một câu mở đầu như Do you know hay Can you tell me. Nó nghe lịch sự hơn hỏi thẳng. Phần sau từ để hỏi không đảo nữa mà theo trật tự câu khẳng định: từ để hỏi, rồi chủ ngữ, rồi be hoặc động từ khuyết thiếu (can, will, should). Ví dụ, hỏi thẳng Where is the lift? thành Do you know where the lift is?",
+            "Đặt «you» trước «tell» trong cụm «you tell me».",
+            "«me» ở cuối cụm «you tell me», sau «tell».",
+            "«me» đứng sau «tell» theo trật tự «you tell me»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7JBWXDFE808X8GVYQR0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7JBWXDFE808X8GVYQR3",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "you me tell",
+            "you tell me",
+            "me you tell",
+            "tell you me"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«me» đứng sau «tell» theo trật tự «you tell me».",
+            "Trong câu này dùng «you tell me». Câu hỏi gián tiếp là câu hỏi đặt sau một câu mở đầu như Do you know hay Can you tell me. Nó nghe lịch sự hơn hỏi thẳng. Phần sau từ để hỏi không đảo nữa mà theo trật tự câu khẳng định: từ để hỏi, rồi chủ ngữ, rồi be hoặc động từ khuyết thiếu (can, will, should). Ví dụ, hỏi thẳng Where is the lift? thành Do you know where the lift is?",
+            "«me» ở cuối cụm «you tell me», sau «tell».",
+            "Đặt «you» trước «tell» trong cụm «you tell me»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7JBWXDFE808X8GVYQR0-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7JBWXDFE808X8GVYQR5",
+          "tokens": [
+            "Can",
+            "tell",
+            "you",
+            "me",
+            "where",
+            "I",
+            "can",
+            "buy",
+            "a",
+            "SIM",
+            "card?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you tell me",
+            "you me tell",
+            "me you tell"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «tell» trong cụm «you tell me». Câu hỏi gián tiếp là câu hỏi đặt sau một câu mở đầu như Do you know hay Can you tell me. Nó nghe lịch sự hơn hỏi thẳng. Phần sau từ để hỏi không đảo nữa mà theo trật tự câu khẳng định: từ để hỏi, rồi chủ ngữ, rồi be hoặc động từ khuyết thiếu (can, will, should). Ví dụ, hỏi thẳng Where is the lift? thành Do you know where the lift is?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Do you know / Can you tell me + wh- + S + be / can / will…? · wh- (làm chủ ngữ) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7JBWXDFE808X8GVYQR1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi gián tiếp là câu hỏi đặt sau một câu mở đầu như Do you know hay Can you tell me. Nó nghe lịch sự hơn hỏi thẳng. Phần sau từ để hỏi không đảo nữa mà theo trật tự câu khẳng định: từ để hỏi, rồi chủ ngữ, rồi be hoặc động từ khuyết thiếu (can, will, should). Ví dụ, hỏi thẳng Where is the lift? thành Do you know where the lift is?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Do you know / Can you tell me + wh- + S + be / can / will…? · wh- (làm chủ ngữ) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7JBWXDFE808X8GVYQR2": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7JBWXDFE808X8GVYQR3": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7JBWXDFE808X8GVYQR5": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7JQH697WMYKXWFFK3QA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7JQH697WMYKXWFFK3QA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7JQH697WMYKXWFFK3QC",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "you me tell",
+            "tell you me",
+            "you tell me",
+            "me you tell"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«me» đứng sau «tell» theo trật tự «you tell me».",
+            "Đặt «you» trước «tell» trong cụm «you tell me».",
+            "Trong câu này dùng «you tell me». Câu hỏi thẳng ở hiện tại đơn và quá khứ đơn cần do, does, did, như What time does the bank open? Trong câu hỏi gián tiếp, bỏ hẳn do, does, did dùng để hỏi rồi chia lại động từ chính: chủ ngữ ngôi thứ ba số ít thì thêm -s, câu quá khứ thì chuyển sang V2. Ví dụ: Do you know what time the bank opens?",
+            "«me» ở cuối cụm «you tell me», sau «tell»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7JQH697WMYKXWFFK3QA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7JQH697WMYKXWFFK3QE",
+          "blankStart": 6,
+          "blankEnd": 17,
+          "options": [
+            "you tell me",
+            "you me tell",
+            "tell you me",
+            "me you tell"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you tell me». Câu hỏi thẳng ở hiện tại đơn và quá khứ đơn cần do, does, did, như What time does the bank open? Trong câu hỏi gián tiếp, bỏ hẳn do, does, did dùng để hỏi rồi chia lại động từ chính: chủ ngữ ngôi thứ ba số ít thì thêm -s, câu quá khứ thì chuyển sang V2. Ví dụ: Do you know what time the bank opens?",
+            "«me» đứng sau «tell» theo trật tự «you tell me».",
+            "Đặt «you» trước «tell» trong cụm «you tell me».",
+            "«me» ở cuối cụm «you tell me», sau «tell»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7JQH697WMYKXWFFK3QA-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7JQH697WMYKXWFFK3QJ",
+          "tokens": [
+            "Can",
+            "tell",
+            "you",
+            "me",
+            "what",
+            "time",
+            "the",
+            "conference",
+            "finishes?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you tell me",
+            "you me tell",
+            "me you tell"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «tell» trong cụm «you tell me». Câu hỏi thẳng ở hiện tại đơn và quá khứ đơn cần do, does, did, như What time does the bank open? Trong câu hỏi gián tiếp, bỏ hẳn do, does, did dùng để hỏi rồi chia lại động từ chính: chủ ngữ ngôi thứ ba số ít thì thêm -s, câu quá khứ thì chuyển sang V2. Ví dụ: Do you know what time the bank opens?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Do you know / Can you tell me + wh- + S + V(s/es) / V2? (không do, does, did)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7JQH697WMYKXWFFK3QB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu hỏi thẳng ở hiện tại đơn và quá khứ đơn cần do, does, did, như What time does the bank open? Trong câu hỏi gián tiếp, bỏ hẳn do, does, did dùng để hỏi rồi chia lại động từ chính: chủ ngữ ngôi thứ ba số ít thì thêm -s, câu quá khứ thì chuyển sang V2. Ví dụ: Do you know what time the bank opens?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Do you know / Can you tell me + wh- + S + V(s/es) / V2? (không do, does, did)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7JQH697WMYKXWFFK3QC": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7JQH697WMYKXWFFK3QE": [
+            {
+              "start": 6,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7JZ4EMYKCVZFAV0WV76",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7JZ4EMYKCVZFAV0WV76-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7JZ4EMYKCVZFAV0WV77",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "you know if",
+            "if you know",
+            "you if know",
+            "know you if"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you know if». Câu hỏi Yes/No (trả lời có hoặc không) không có từ để hỏi. Khi đặt nó sau Do you know hay Can you tell me, ta thêm if hoặc whether, nghĩa là liệu … có … không, rồi viết phần sau theo trật tự câu khẳng định. Ví dụ: Is the lift working? thành Do you know if the lift is working?",
+            "«if» ở cuối cụm «you know if», sau «know».",
+            "«if» đứng sau «know» theo trật tự «you know if».",
+            "Đặt «you» trước «know» trong cụm «you know if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7JZ4EMYKCVZFAV0WV76-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7K75174H3M1ED3CG6D3",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "tell you me",
+            "you tell me",
+            "me you tell",
+            "you me tell"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «tell» trong cụm «you tell me».",
+            "Trong câu này dùng «you tell me». Câu hỏi Yes/No (trả lời có hoặc không) không có từ để hỏi. Khi đặt nó sau Do you know hay Can you tell me, ta thêm if hoặc whether, nghĩa là liệu … có … không, rồi viết phần sau theo trật tự câu khẳng định. Ví dụ: Is the lift working? thành Do you know if the lift is working?",
+            "«me» ở cuối cụm «you tell me», sau «tell».",
+            "«me» đứng sau «tell» theo trật tự «you tell me»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7JZ4EMYKCVZFAV0WV76-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7K75174H3M1ED3CG6D4",
+          "tokens": [
+            "Do",
+            "know",
+            "you",
+            "if",
+            "Mr",
+            "Tanaka",
+            "has",
+            "arrived",
+            "yet?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you if know",
+            "you know if",
+            "if you know"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «you» trước «know» trong cụm «you know if». Câu hỏi Yes/No (trả lời có hoặc không) không có từ để hỏi. Khi đặt nó sau Do you know hay Can you tell me, ta thêm if hoặc whether, nghĩa là liệu … có … không, rồi viết phần sau theo trật tự câu khẳng định. Ví dụ: Is the lift working? thành Do you know if the lift is working?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Do you know / Can you tell me + if / whether + S + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7JZ4EMYKCVZFAV0WV77",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu hỏi Yes/No (trả lời có hoặc không) không có từ để hỏi. Khi đặt nó sau Do you know hay Can you tell me, ta thêm if hoặc whether, nghĩa là liệu … có … không, rồi viết phần sau theo trật tự câu khẳng định. Ví dụ: Is the lift working? thành Do you know if the lift is working?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Do you know / Can you tell me + if / whether + S + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7JZ4EMYKCVZFAV0WV77": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7K75174H3M1ED3CG6D3": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7K75174H3M1ED3CG6D4": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7KGHTD1KK5RSA5687NP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7KGHTD1KK5RSA5687NP-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7KGHTD1KK5RSA5687NR",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "if wonder the",
+            "the wonder if",
+            "wonder if the",
+            "wonder the if"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «wonder» trước «if» trong cụm «wonder if the».",
+            "«the» ở cuối cụm «wonder if the», sau «if».",
+            "Trong câu này dùng «wonder if the». Wonder nghĩa là tự hỏi, muốn biết. Ta dùng I wonder + từ để hỏi hoặc if, whether để nói ra điều mình đang thắc mắc, không bắt ai trả lời, nhưng ai biết thì có thể trả lời. Phần sau vẫn theo trật tự câu khẳng định: I wonder where the remote is.",
+            "«the» đứng sau «if» theo trật tự «wonder if the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7KGHTD1KK5RSA5687NP-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7KJMMSAZVYKFX1VH26M",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "it wonder whether",
+            "wonder it whether",
+            "whether wonder it",
+            "wonder whether it"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«it» ở cuối cụm «wonder whether it», sau «whether».",
+            "«it» đứng sau «whether» theo trật tự «wonder whether it».",
+            "Đặt «wonder» trước «whether» trong cụm «wonder whether it».",
+            "Trong câu này dùng «wonder whether it». Wonder nghĩa là tự hỏi, muốn biết. Ta dùng I wonder + từ để hỏi hoặc if, whether để nói ra điều mình đang thắc mắc, không bắt ai trả lời, nhưng ai biết thì có thể trả lời. Phần sau vẫn theo trật tự câu khẳng định: I wonder where the remote is."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7KGHTD1KK5RSA5687NP-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J7KJMMSAZVYKFX1VH26Q",
+          "tokens": [
+            "I",
+            "if",
+            "wonder",
+            "the",
+            "parcel",
+            "has",
+            "arrived."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the wonder if",
+            "wonder the if",
+            "wonder if the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «wonder» trước «if» trong cụm «wonder if the». Wonder nghĩa là tự hỏi, muốn biết. Ta dùng I wonder + từ để hỏi hoặc if, whether để nói ra điều mình đang thắc mắc, không bắt ai trả lời, nhưng ai biết thì có thể trả lời. Phần sau vẫn theo trật tự câu khẳng định: I wonder where the remote is."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I wonder + wh- / if / whether + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7KGHTD1KK5RSA5687NQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Wonder nghĩa là tự hỏi, muốn biết. Ta dùng I wonder + từ để hỏi hoặc if, whether để nói ra điều mình đang thắc mắc, không bắt ai trả lời, nhưng ai biết thì có thể trả lời. Phần sau vẫn theo trật tự câu khẳng định: I wonder where the remote is.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I wonder + wh- / if / whether + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7KGHTD1KK5RSA5687NR": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7KJMMSAZVYKFX1VH26M": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7KQHCTBJMJSK3FAVQB0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7KQHCTBJMJSK3FAVQB0-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7KXGK40XKV3EA4MZ04T",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "was if wondering",
+            "was wondering if",
+            "if was wondering",
+            "wondering was if"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«if» đứng sau «wondering» theo trật tự «was wondering if».",
+            "Trong câu này dùng «was wondering if». I was wondering if you could + động từ nguyên thể là cách nhờ người khác rất lịch sự, hay dùng với sếp, khách hàng, thầy cô hoặc trong email. Đổi you thành I hoặc we để xin phép cho mình: I was wondering if I could leave early today. Dù có dạng quá khứ tiếp diễn, câu này nói về bây giờ; dạng quá khứ chỉ làm lời nhờ nhẹ nhàng hơn.",
+            "«if» ở cuối cụm «was wondering if», sau «wondering».",
+            "Đặt «was» trước «wondering» trong cụm «was wondering if»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7KQHCTBJMJSK3FAVQB0-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7KXGK40XKV3EA4MZ04V",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "was wondering if",
+            "wondering was if",
+            "if was wondering",
+            "was if wondering"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was wondering if». I was wondering if you could + động từ nguyên thể là cách nhờ người khác rất lịch sự, hay dùng với sếp, khách hàng, thầy cô hoặc trong email. Đổi you thành I hoặc we để xin phép cho mình: I was wondering if I could leave early today. Dù có dạng quá khứ tiếp diễn, câu này nói về bây giờ; dạng quá khứ chỉ làm lời nhờ nhẹ nhàng hơn.",
+            "Đặt «was» trước «wondering» trong cụm «was wondering if».",
+            "«if» ở cuối cụm «was wondering if», sau «wondering».",
+            "«if» đứng sau «wondering» theo trật tự «was wondering if»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7KQHCTBJMJSK3FAVQB0-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7KXGK40XKV3EA4MZ04W",
+          "tokens": [
+            "I",
+            "wondering",
+            "was",
+            "if",
+            "you",
+            "could",
+            "send",
+            "me",
+            "the",
+            "price",
+            "list."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was wondering if",
+            "if was wondering",
+            "was if wondering"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «was» trước «wondering» trong cụm «was wondering if». I was wondering if you could + động từ nguyên thể là cách nhờ người khác rất lịch sự, hay dùng với sếp, khách hàng, thầy cô hoặc trong email. Đổi you thành I hoặc we để xin phép cho mình: I was wondering if I could leave early today. Dù có dạng quá khứ tiếp diễn, câu này nói về bây giờ; dạng quá khứ chỉ làm lời nhờ nhẹ nhàng hơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I was wondering if you could + V · I was wondering if I / we could + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7KXGK40XKV3EA4MZ04T",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "I was wondering if you could + động từ nguyên thể là cách nhờ người khác rất lịch sự, hay dùng với sếp, khách hàng, thầy cô hoặc trong email. Đổi you thành I hoặc we để xin phép cho mình: I was wondering if I could leave early today. Dù có dạng quá khứ tiếp diễn, câu này nói về bây giờ; dạng quá khứ chỉ làm lời nhờ nhẹ nhàng hơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I was wondering if you could + V · I was wondering if I / we could + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7KXGK40XKV3EA4MZ04T": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7KXGK40XKV3EA4MZ04V": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7KXGK40XKV3EA4MZ04W": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7JBWXDFE808X8GVYQR0",
+        "sourceKey": "mixed-01M9M3J7JBWXDFE808X8GVYQR0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7JBWXDFE808X8GVYQR0",
+        "sourceKey": "mixed-01M9M3J7JBWXDFE808X8GVYQR0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7JQH697WMYKXWFFK3QA",
+        "sourceKey": "mixed-01M9M3J7JQH697WMYKXWFFK3QA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7JQH697WMYKXWFFK3QA",
+        "sourceKey": "mixed-01M9M3J7JQH697WMYKXWFFK3QA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7JZ4EMYKCVZFAV0WV76",
+        "sourceKey": "mixed-01M9M3J7JZ4EMYKCVZFAV0WV76-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7JZ4EMYKCVZFAV0WV76",
+        "sourceKey": "mixed-01M9M3J7JZ4EMYKCVZFAV0WV76-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7KGHTD1KK5RSA5687NP",
+        "sourceKey": "mixed-01M9M3J7KGHTD1KK5RSA5687NP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7KGHTD1KK5RSA5687NP",
+        "sourceKey": "mixed-01M9M3J7KGHTD1KK5RSA5687NP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7KQHCTBJMJSK3FAVQB0",
+        "sourceKey": "mixed-01M9M3J7KQHCTBJMJSK3FAVQB0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7KQHCTBJMJSK3FAVQB0",
+        "sourceKey": "mixed-01M9M3J7KQHCTBJMJSK3FAVQB0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

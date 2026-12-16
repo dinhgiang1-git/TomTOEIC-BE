@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-relative-which-some-of-whom",
+  "lessonId": "01M9N7YH13FYB5X2FDC1XMFCRF",
+  "sourceSha256": "5419bda8ea146864584a07b0c5a5b05f5cec2dea4eeab4698ecb44890bbed686",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YH13FYB5X2FDC1XMFCRG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH13FYB5X2FDC1XMFCRG-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH16HTG262EYRQJBTSZG",
+          "blankStart": 45,
+          "blankEnd": 56,
+          "options": [
+            "was which a",
+            "which a was",
+            "which was a",
+            "a which was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «which» trước «was» trong cụm «which was a».",
+            "«a» đứng sau «was» theo trật tự «which was a».",
+            "Trong câu này dùng «which was a». Thường thì which sau dấu phẩy nói về danh từ đứng ngay trước nó. Nhưng which còn có thể thay cho cả việc vừa kể ở vế trước, để bạn nhận xét hoặc nói ra kết quả của việc đó. Bạn viết vế đầu, thêm dấu phẩy, rồi which + động từ: The train was cancelled, which meant we had to take a taxi. Cái khiến chúng tôi phải đi taxi là việc tàu bị huỷ, không phải con tàu.",
+            "«a» ở cuối cụm «which was a», sau «was»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH13FYB5X2FDC1XMFCRG-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH18AWR2DP5V5GRTZXFW",
+          "blankStart": 38,
+          "blankEnd": 52,
+          "options": [
+            "very which was",
+            "was which very",
+            "which was very",
+            "which very was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«very» ở cuối cụm «which was very», sau «was».",
+            "Đặt «which» trước «was» trong cụm «which was very».",
+            "Trong câu này dùng «which was very». Thường thì which sau dấu phẩy nói về danh từ đứng ngay trước nó. Nhưng which còn có thể thay cho cả việc vừa kể ở vế trước, để bạn nhận xét hoặc nói ra kết quả của việc đó. Bạn viết vế đầu, thêm dấu phẩy, rồi which + động từ: The train was cancelled, which meant we had to take a taxi. Cái khiến chúng tôi phải đi taxi là việc tàu bị huỷ, không phải con tàu.",
+            "«very» đứng sau «was» theo trật tự «which was very»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH13FYB5X2FDC1XMFCRG-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH19X9NM7KP56WV1RDMA",
+          "tokens": [
+            "Our",
+            "supplier",
+            "has",
+            "raised",
+            "its",
+            "prices",
+            "again,",
+            "is",
+            "which",
+            "a",
+            "real",
+            "problem",
+            "for",
+            "us."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "which is a",
+            "which a is",
+            "a which is"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «which» trước «is» trong cụm «which is a». Thường thì which sau dấu phẩy nói về danh từ đứng ngay trước nó. Nhưng which còn có thể thay cho cả việc vừa kể ở vế trước, để bạn nhận xét hoặc nói ra kết quả của việc đó. Bạn viết vế đầu, thêm dấu phẩy, rồi which + động từ: The train was cancelled, which meant we had to take a taxi. Cái khiến chúng tôi phải đi taxi là việc tàu bị huỷ, không phải con tàu."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (+ O), which + V (chia số ít) · ..., which is/was + Adj/N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH14XTJ68NJHS9BTZRD8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thường thì which sau dấu phẩy nói về danh từ đứng ngay trước nó. Nhưng which còn có thể thay cho cả việc vừa kể ở vế trước, để bạn nhận xét hoặc nói ra kết quả của việc đó. Bạn viết vế đầu, thêm dấu phẩy, rồi which + động từ: The train was cancelled, which meant we had to take a taxi. Cái khiến chúng tôi phải đi taxi là việc tàu bị huỷ, không phải con tàu.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (+ O), which + V (chia số ít) · ..., which is/was + Adj/N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH16HTG262EYRQJBTSZG": [
+            {
+              "start": 45,
+              "end": 56,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH1J2P7HF7XNWP298BQ6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH1J2P7HF7XNWP298BQ6-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH1J2P7HF7XNWP298BQ7",
+          "blankStart": 37,
+          "blankEnd": 52,
+          "options": [
+            "which really we",
+            "really which we",
+            "we which really",
+            "which we really"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«really» đứng sau «we» theo trật tự «which we really».",
+            "«really» ở cuối cụm «which we really», sau «we».",
+            "Đặt «which» trước «we» trong cụm «which we really».",
+            "Trong câu này dùng «which we really». Which thay cả câu không chỉ làm chủ ngữ mà còn có thể làm tân ngữ, tức là làm đối tượng của động từ phía sau. Khi đó sau which có chủ ngữ riêng rồi mới đến động từ. Cách này hay dùng để nói ai đó nghĩ gì, cảm thấy gì về việc vừa kể: She offered to help me move house, which I really appreciated."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH1J2P7HF7XNWP298BQ6-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH1MXMSR8QSJ5ZP74G77",
+          "blankStart": 34,
+          "blankEnd": 51,
+          "options": [
+            "which hadn't they",
+            "which they hadn't",
+            "they which hadn't",
+            "hadn't which they"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«hadn't» đứng sau «they» theo trật tự «which they hadn't».",
+            "Trong câu này dùng «which they hadn't». Which thay cả câu không chỉ làm chủ ngữ mà còn có thể làm tân ngữ, tức là làm đối tượng của động từ phía sau. Khi đó sau which có chủ ngữ riêng rồi mới đến động từ. Cách này hay dùng để nói ai đó nghĩ gì, cảm thấy gì về việc vừa kể: She offered to help me move house, which I really appreciated.",
+            "Đặt «which» trước «they» trong cụm «which they hadn't».",
+            "«hadn't» ở cuối cụm «which they hadn't», sau «they»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH1J2P7HF7XNWP298BQ6-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH1MXMSR8QSJ5ZP74G78",
+          "tokens": [
+            "My",
+            "son",
+            "tidied",
+            "his",
+            "room",
+            "without",
+            "being",
+            "asked,",
+            "I",
+            "which",
+            "found",
+            "quite",
+            "amazing."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "found which I",
+            "which I found",
+            "which found I"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «which» trước «I» trong cụm «which I found». Which thay cả câu không chỉ làm chủ ngữ mà còn có thể làm tân ngữ, tức là làm đối tượng của động từ phía sau. Khi đó sau which có chủ ngữ riêng rồi mới đến động từ. Cách này hay dùng để nói ai đó nghĩ gì, cảm thấy gì về việc vừa kể: She offered to help me move house, which I really appreciated."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (+ O), which + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH1J2P7HF7XNWP298BQ7",
+        "anchorSpans": [
+          {
+            "start": 37,
+            "end": 52,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Which thay cả câu không chỉ làm chủ ngữ mà còn có thể làm tân ngữ, tức là làm đối tượng của động từ phía sau. Khi đó sau which có chủ ngữ riêng rồi mới đến động từ. Cách này hay dùng để nói ai đó nghĩ gì, cảm thấy gì về việc vừa kể: She offered to help me move house, which I really appreciated.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (+ O), which + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH1J2P7HF7XNWP298BQ7": [
+            {
+              "start": 37,
+              "end": 52,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH1MXMSR8QSJ5ZP74G77": [
+            {
+              "start": 34,
+              "end": 51,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH1MXMSR8QSJ5ZP74G78": [
+            {
+              "start": 44,
+              "end": 57,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH20HT1M7B37B0MGJ66Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH20HT1M7B37B0MGJ66Z-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH20HT1M7B37B0MGJ670",
+          "blankStart": 38,
+          "blankEnd": 52,
+          "options": [
+            "very which are",
+            "which very are",
+            "which are very",
+            "are which very"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«very» ở cuối cụm «which are very», sau «are».",
+            "«very» đứng sau «are» theo trật tự «which are very».",
+            "Trong câu này dùng «which are very». Khi vế trước kết thúc bằng một danh từ, which có thể chỉ danh từ đó hoặc chỉ cả việc vừa kể. Bạn tự hỏi: điều nói sau which đúng với cái gì? I bought a new laptop, which is very light: cái nhẹ là chiếc laptop. I bought a new laptop, which wasn't really necessary: cái không cần thiết là việc mua laptop.",
+            "Đặt «which» trước «are» trong cụm «which are very»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH20HT1M7B37B0MGJ66Z-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH21M3B7PPY6HF2H4ZZA",
+          "blankStart": 39,
+          "blankEnd": 52,
+          "options": [
+            "the which was",
+            "was which the",
+            "which was the",
+            "which the was"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «which was the», sau «was».",
+            "Đặt «which» trước «was» trong cụm «which was the».",
+            "Trong câu này dùng «which was the». Khi vế trước kết thúc bằng một danh từ, which có thể chỉ danh từ đó hoặc chỉ cả việc vừa kể. Bạn tự hỏi: điều nói sau which đúng với cái gì? I bought a new laptop, which is very light: cái nhẹ là chiếc laptop. I bought a new laptop, which wasn't really necessary: cái không cần thiết là việc mua laptop.",
+            "«the» đứng sau «was» theo trật tự «which was the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH20HT1M7B37B0MGJ66Z-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH21M3B7PPY6HF2H4ZZB",
+          "tokens": [
+            "Minh",
+            "sent",
+            "the",
+            "client",
+            "the",
+            "price",
+            "list,",
+            "was",
+            "which",
+            "out",
+            "of",
+            "date."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "which out was",
+            "out which was",
+            "which was out"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «which» trước «was» trong cụm «which was out». Khi vế trước kết thúc bằng một danh từ, which có thể chỉ danh từ đó hoặc chỉ cả việc vừa kể. Bạn tự hỏi: điều nói sau which đúng với cái gì? I bought a new laptop, which is very light: cái nhẹ là chiếc laptop. I bought a new laptop, which wasn't really necessary: cái không cần thiết là việc mua laptop."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "..., N, which + V (chỉ N) ↔ ..., which + V số ít (chỉ cả việc)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH20HT1M7B37B0MGJ670",
+        "anchorSpans": [
+          {
+            "start": 38,
+            "end": 52,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi vế trước kết thúc bằng một danh từ, which có thể chỉ danh từ đó hoặc chỉ cả việc vừa kể. Bạn tự hỏi: điều nói sau which đúng với cái gì? I bought a new laptop, which is very light: cái nhẹ là chiếc laptop. I bought a new laptop, which wasn't really necessary: cái không cần thiết là việc mua laptop.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc ..., N, which + V (chỉ N) ↔ ..., which + V số ít (chỉ cả việc)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH20HT1M7B37B0MGJ670": [
+            {
+              "start": 38,
+              "end": 52,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH21M3B7PPY6HF2H4ZZA": [
+            {
+              "start": 39,
+              "end": 52,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH21M3B7PPY6HF2H4ZZB": [
+            {
+              "start": 37,
+              "end": 50,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH2EN19S6ZR56G8MDWJM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH2EN19S6ZR56G8MDWJM-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH2FE15AJG1C6VVT4HA5",
+          "blankStart": 27,
+          "blankEnd": 39,
+          "options": [
+            "both of whom",
+            "of both whom",
+            "whom both of",
+            "both whom of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «both of whom». Khi vừa nhắc tới một nhóm người và muốn nói thêm về một phần hay cả nhóm đó, bạn đặt từ chỉ số lượng + of whom sau dấu phẩy. Vì of là giới từ nên với người phải dùng whom, không dùng who. Ví dụ: The company has 50 employees, most of whom work from home.",
+            "Đặt «both» trước «of» trong cụm «both of whom».",
+            "«whom» ở cuối cụm «both of whom», sau «of».",
+            "«whom» đứng sau «of» theo trật tự «both of whom»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH2EN19S6ZR56G8MDWJM-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH2HCMB7KGX2SAXRKRF0",
+          "blankStart": 17,
+          "blankEnd": 29,
+          "options": [
+            "most of whom",
+            "of most whom",
+            "whom most of",
+            "most whom of"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «most of whom». Khi vừa nhắc tới một nhóm người và muốn nói thêm về một phần hay cả nhóm đó, bạn đặt từ chỉ số lượng + of whom sau dấu phẩy. Vì of là giới từ nên với người phải dùng whom, không dùng who. Ví dụ: The company has 50 employees, most of whom work from home.",
+            "Đặt «most» trước «of» trong cụm «most of whom».",
+            "«whom» ở cuối cụm «most of whom», sau «of».",
+            "«whom» đứng sau «of» theo trật tự «most of whom»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH2EN19S6ZR56G8MDWJM-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH2HCMB7KGX2SAXRKRF1",
+          "tokens": [
+            "I",
+            "sent",
+            "the",
+            "invitation",
+            "to",
+            "twenty",
+            "clients,",
+            "of",
+            "none",
+            "whom",
+            "have",
+            "replied",
+            "yet."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "none of whom",
+            "none whom of",
+            "whom none of"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «none» trước «of» trong cụm «none of whom». Khi vừa nhắc tới một nhóm người và muốn nói thêm về một phần hay cả nhóm đó, bạn đặt từ chỉ số lượng + of whom sau dấu phẩy. Vì of là giới từ nên với người phải dùng whom, không dùng who. Ví dụ: The company has 50 employees, most of whom work from home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (người), some/most/all/both/none/two + of whom + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH2FE15AJG1C6VVT4HA4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi vừa nhắc tới một nhóm người và muốn nói thêm về một phần hay cả nhóm đó, bạn đặt từ chỉ số lượng + of whom sau dấu phẩy. Vì of là giới từ nên với người phải dùng whom, không dùng who. Ví dụ: The company has 50 employees, most of whom work from home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (người), some/most/all/both/none/two + of whom + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH2FE15AJG1C6VVT4HA5": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH2HCMB7KGX2SAXRKRF0": [
+            {
+              "start": 17,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH2HCMB7KGX2SAXRKRF1": [
+            {
+              "start": 41,
+              "end": 53,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH2WA1FYKDX775TB8P1B",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH2WA1FYKDX775TB8P1B-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH2YM70N45XYX630XRYP",
+          "blankStart": 29,
+          "blankEnd": 42,
+          "options": [
+            "none which of",
+            "which none of",
+            "of none which",
+            "none of which"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«which» đứng sau «of» theo trật tự «none of which».",
+            "«which» ở cuối cụm «none of which», sau «of».",
+            "Đặt «none» trước «of» trong cụm «none of which».",
+            "Trong câu này dùng «none of which». Cách dùng giống of whom, nhưng nhóm được nói tới là đồ vật, con vật hoặc tổ chức như công ty, ngân hàng. Bạn đặt từ chỉ số lượng + of which sau dấu phẩy. Ví dụ: We received 40 orders yesterday, most of which came from Hanoi."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH2WA1FYKDX775TB8P1B-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH2YM70N45XYX630XRYQ",
+          "blankStart": 34,
+          "blankEnd": 46,
+          "options": [
+            "of two which",
+            "two which of",
+            "two of which",
+            "which two of"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «two» trước «of» trong cụm «two of which».",
+            "«which» đứng sau «of» theo trật tự «two of which».",
+            "Trong câu này dùng «two of which». Cách dùng giống of whom, nhưng nhóm được nói tới là đồ vật, con vật hoặc tổ chức như công ty, ngân hàng. Bạn đặt từ chỉ số lượng + of which sau dấu phẩy. Ví dụ: We received 40 orders yesterday, most of which came from Hanoi.",
+            "«which» ở cuối cụm «two of which», sau «of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH2WA1FYKDX775TB8P1B-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH2YM70N45XYX630XRYR",
+          "tokens": [
+            "She",
+            "received",
+            "two",
+            "job",
+            "offers,",
+            "of",
+            "both",
+            "which",
+            "looked",
+            "attractive."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "both which of",
+            "which both of",
+            "both of which"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «both» trước «of» trong cụm «both of which». Cách dùng giống of whom, nhưng nhóm được nói tới là đồ vật, con vật hoặc tổ chức như công ty, ngân hàng. Bạn đặt từ chỉ số lượng + of which sau dấu phẩy. Ví dụ: We received 40 orders yesterday, most of which came from Hanoi."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N (vật), some/most/all/both/none/two + of which + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH2X5V2X2KZKEX42DZWX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cách dùng giống of whom, nhưng nhóm được nói tới là đồ vật, con vật hoặc tổ chức như công ty, ngân hàng. Bạn đặt từ chỉ số lượng + of which sau dấu phẩy. Ví dụ: We received 40 orders yesterday, most of which came from Hanoi.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N (vật), some/most/all/both/none/two + of which + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH2YM70N45XYX630XRYP": [
+            {
+              "start": 29,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH2YM70N45XYX630XRYQ": [
+            {
+              "start": 34,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH2YM70N45XYX630XRYR": [
+            {
+              "start": 29,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YH3ASW99RAM9ETA9NRN2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YH3ASW99RAM9ETA9NRN2-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH3B7EJXE0TCMX1SFTY3",
+          "blankStart": 30,
+          "blankEnd": 41,
+          "options": [
+            "most and of",
+            "and most of",
+            "and of most",
+            "of and most"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «and» trước «most» trong cụm «and most of».",
+            "Trong câu này dùng «and most of». Them là đại từ, nó không tự nối được hai mệnh đề. Nếu sau dấu phẩy không có liên từ mà phần sau có động từ riêng, bạn phải dùng of whom hoặc of which. Nếu có liên từ như and, but, so, hoặc bắt đầu câu mới, thì dùng of them: I called three hotels, but none of them had a free room.",
+            "«of» đứng sau «most» theo trật tự «and most of».",
+            "«of» ở cuối cụm «and most of», sau «most»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YH3ASW99RAM9ETA9NRN2-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9N7YH3DFBM3WG979K0FHE89",
+          "blankStart": 36,
+          "blankEnd": 48,
+          "options": [
+            "of Most them",
+            "Most of them",
+            "them Most of",
+            "Most them of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «Most» trước «of» trong cụm «Most of them».",
+            "Trong câu này dùng «Most of them». Them là đại từ, nó không tự nối được hai mệnh đề. Nếu sau dấu phẩy không có liên từ mà phần sau có động từ riêng, bạn phải dùng of whom hoặc of which. Nếu có liên từ như and, but, so, hoặc bắt đầu câu mới, thì dùng of them: I called three hotels, but none of them had a free room.",
+            "«them» ở cuối cụm «Most of them», sau «of».",
+            "«them» đứng sau «of» theo trật tự «Most of them»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YH3ASW99RAM9ETA9NRN2-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9N7YH3GFPKJ7JTAPY1NYH91",
+          "tokens": [
+            "The",
+            "bus",
+            "was",
+            "full",
+            "of",
+            "tourists,",
+            "most",
+            "so",
+            "of",
+            "them",
+            "had",
+            "to",
+            "stand."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "so of most",
+            "of so most",
+            "so most of"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «so» trước «most» trong cụm «so most of». Them là đại từ, nó không tự nối được hai mệnh đề. Nếu sau dấu phẩy không có liên từ mà phần sau có động từ riêng, bạn phải dùng of whom hoặc of which. Nếu có liên từ như and, but, so, hoặc bắt đầu câu mới, thì dùng of them: I called three hotels, but none of them had a free room."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "..., most of whom/which + V ↔ ..., and/but/so + most of them + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YH3ASW99RAM9ETA9NRN3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Them là đại từ, nó không tự nối được hai mệnh đề. Nếu sau dấu phẩy không có liên từ mà phần sau có động từ riêng, bạn phải dùng of whom hoặc of which. Nếu có liên từ như and, but, so, hoặc bắt đầu câu mới, thì dùng of them: I called three hotels, but none of them had a free room.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc ..., most of whom/which + V ↔ ..., and/but/so + most of them + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YH3B7EJXE0TCMX1SFTY3": [
+            {
+              "start": 30,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YH3DFBM3WG979K0FHE89": [
+            {
+              "start": 36,
+              "end": 48,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YH13FYB5X2FDC1XMFCRG",
+        "sourceKey": "mixed-01M9N7YH13FYB5X2FDC1XMFCRG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH13FYB5X2FDC1XMFCRG",
+        "sourceKey": "mixed-01M9N7YH13FYB5X2FDC1XMFCRG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH1J2P7HF7XNWP298BQ6",
+        "sourceKey": "mixed-01M9N7YH1J2P7HF7XNWP298BQ6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH1J2P7HF7XNWP298BQ6",
+        "sourceKey": "mixed-01M9N7YH1J2P7HF7XNWP298BQ6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH20HT1M7B37B0MGJ66Z",
+        "sourceKey": "mixed-01M9N7YH20HT1M7B37B0MGJ66Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH20HT1M7B37B0MGJ66Z",
+        "sourceKey": "mixed-01M9N7YH20HT1M7B37B0MGJ66Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH2EN19S6ZR56G8MDWJM",
+        "sourceKey": "mixed-01M9N7YH2EN19S6ZR56G8MDWJM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH2EN19S6ZR56G8MDWJM",
+        "sourceKey": "mixed-01M9N7YH2EN19S6ZR56G8MDWJM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH2WA1FYKDX775TB8P1B",
+        "sourceKey": "mixed-01M9N7YH2WA1FYKDX775TB8P1B-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH2WA1FYKDX775TB8P1B",
+        "sourceKey": "mixed-01M9N7YH2WA1FYKDX775TB8P1B-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YH3ASW99RAM9ETA9NRN2",
+        "sourceKey": "mixed-01M9N7YH3ASW99RAM9ETA9NRN2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YH3ASW99RAM9ETA9NRN2",
+        "sourceKey": "mixed-01M9N7YH3ASW99RAM9ETA9NRN2-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

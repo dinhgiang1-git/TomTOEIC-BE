@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-word-order",
+  "lessonId": "01M94NSKSJQ8WX0YQCBCYSPQ5V",
+  "sourceSha256": "ac4901c2312e55c6bdede36f743d57e04504386fa79ecddc61bf61e28f3929e0",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKSJQ8WX0YQCBCYSPQ5W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKSJQ8WX0YQCBCYSPQ5W-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKSJQ8WX0YQCBCYSPQ5X",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "baby in sleeps",
+            "in baby sleeps",
+            "baby sleeps in",
+            "sleeps baby in"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«in» đứng sau «sleeps» theo trật tự «baby sleeps in».",
+            "«in» ở cuối cụm «baby sleeps in», sau «sleeps».",
+            "Trong câu này dùng «baby sleeps in». Câu tiếng Anh cơ bản có hai kiểu. Kiểu thứ nhất chỉ gồm chủ ngữ và động từ: The baby sleeps. Kiểu thứ hai có thêm tân ngữ, tức là người hay vật chịu tác động của động từ: I need a pen. Dùng kiểu nào là do động từ quyết định.",
+            "Đặt «baby» trước «sleeps» trong cụm «baby sleeps in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKSJQ8WX0YQCBCYSPQ5W-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKSJQ8WX0YQCBCYSPQ5Y",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "guests arrive at",
+            "at guests arrive",
+            "guests at arrive",
+            "arrive guests at"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «guests arrive at». Câu tiếng Anh cơ bản có hai kiểu. Kiểu thứ nhất chỉ gồm chủ ngữ và động từ: The baby sleeps. Kiểu thứ hai có thêm tân ngữ, tức là người hay vật chịu tác động của động từ: I need a pen. Dùng kiểu nào là do động từ quyết định.",
+            "«at» ở cuối cụm «guests arrive at», sau «arrive».",
+            "«at» đứng sau «arrive» theo trật tự «guests arrive at».",
+            "Đặt «guests» trước «arrive» trong cụm «guests arrive at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKSJQ8WX0YQCBCYSPQ5W-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKSJQ8WX0YQCBCYSPQ60",
+          "tokens": [
+            "Mai",
+            "a",
+            "wants",
+            "new",
+            "laptop."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "wants a new",
+            "wants new a",
+            "new wants a"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «wants» trước «a» trong cụm «wants a new». Câu tiếng Anh cơ bản có hai kiểu. Kiểu thứ nhất chỉ gồm chủ ngữ và động từ: The baby sleeps. Kiểu thứ hai có thêm tân ngữ, tức là người hay vật chịu tác động của động từ: I need a pen. Dùng kiểu nào là do động từ quyết định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V · S + V + O",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKSJQ8WX0YQCBCYSPQ5X",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu tiếng Anh cơ bản có hai kiểu. Kiểu thứ nhất chỉ gồm chủ ngữ và động từ: The baby sleeps. Kiểu thứ hai có thêm tân ngữ, tức là người hay vật chịu tác động của động từ: I need a pen. Dùng kiểu nào là do động từ quyết định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V · S + V + O."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKSJQ8WX0YQCBCYSPQ5X": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKSJQ8WX0YQCBCYSPQ5Y": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKSJQ8WX0YQCBCYSPQ60": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKT251GDQX6JRAENZPBK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKT251GDQX6JRAENZPBK-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKT4HRHFBCH78BJF6G32",
+          "blankStart": 16,
+          "blankEnd": 27,
+          "options": [
+            "He works in",
+            "in He works",
+            "He in works",
+            "works He in"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «He works in». Câu kể (câu trần thuật) tiếng Anh luôn phải có chủ ngữ đứng trước động từ, kể cả khi người nghe đã biết đang nói về ai (câu mệnh lệnh như Sit down là trường hợp riêng). Khi không muốn nhắc lại tên, hãy dùng đại từ: he cho một người nam, she cho một người nữ, it cho đồ vật hay con vật, they cho nhiều người hay nhiều vật.",
+            "«in» ở cuối cụm «He works in», sau «works».",
+            "«in» đứng sau «works» theo trật tự «He works in».",
+            "Đặt «He» trước «works» trong cụm «He works in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKT251GDQX6JRAENZPBK-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKT4HRHFBCH78BJF6G33",
+          "blankStart": 23,
+          "blankEnd": 35,
+          "options": [
+            "at She works",
+            "She at works",
+            "She works at",
+            "works She at"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«at» ở cuối cụm «She works at», sau «works».",
+            "«at» đứng sau «works» theo trật tự «She works at».",
+            "Trong câu này dùng «She works at». Câu kể (câu trần thuật) tiếng Anh luôn phải có chủ ngữ đứng trước động từ, kể cả khi người nghe đã biết đang nói về ai (câu mệnh lệnh như Sit down là trường hợp riêng). Khi không muốn nhắc lại tên, hãy dùng đại từ: he cho một người nam, she cho một người nữ, it cho đồ vật hay con vật, they cho nhiều người hay nhiều vật.",
+            "Đặt «She» trước «works» trong cụm «She works at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKT251GDQX6JRAENZPBK-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKT5XNHQQW0V5AQ5N84Q",
+          "tokens": [
+            "We",
+            "have",
+            "a",
+            "new",
+            "printer.",
+            "prints",
+            "It",
+            "very",
+            "fast."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "It very prints",
+            "It prints very",
+            "very It prints"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «It» trước «prints» trong cụm «It prints very». Câu kể (câu trần thuật) tiếng Anh luôn phải có chủ ngữ đứng trước động từ, kể cả khi người nghe đã biết đang nói về ai (câu mệnh lệnh như Sit down là trường hợp riêng). Khi không muốn nhắc lại tên, hãy dùng đại từ: he cho một người nam, she cho một người nữ, it cho đồ vật hay con vật, they cho nhiều người hay nhiều vật."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (he / she / it / we / you / they) + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKT4HRHFBCH78BJF6G32",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu kể (câu trần thuật) tiếng Anh luôn phải có chủ ngữ đứng trước động từ, kể cả khi người nghe đã biết đang nói về ai (câu mệnh lệnh như Sit down là trường hợp riêng). Khi không muốn nhắc lại tên, hãy dùng đại từ: he cho một người nam, she cho một người nữ, it cho đồ vật hay con vật, they cho nhiều người hay nhiều vật.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (he / she / it / we / you / they) + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKT4HRHFBCH78BJF6G32": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKT4HRHFBCH78BJF6G33": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKT5XNHQQW0V5AQ5N84Q": [
+            {
+              "start": 23,
+              "end": 37,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKTHTJQVPDCFT487164J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKTHTJQVPDCFT487164J-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKTM1EVEWXSBFNC3Z0NT",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "green boss drinks",
+            "boss green drinks",
+            "drinks boss green",
+            "boss drinks green"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«green» ở cuối cụm «boss drinks green», sau «drinks».",
+            "«green» đứng sau «drinks» theo trật tự «boss drinks green».",
+            "Đặt «boss» trước «drinks» trong cụm «boss drinks green».",
+            "Trong câu này dùng «boss drinks green». Thứ tự trong câu tiếng Anh là cố định: chủ ngữ, rồi động từ, rồi tân ngữ. Tiếng Anh dựa vào vị trí để biết ai làm và ai chịu tác động: phần đứng trước động từ là người làm, phần đứng sau là người hay vật chịu tác động. Đổi chỗ hai phần thì nghĩa câu đổi theo."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKTHTJQVPDCFT487164J-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKTNTBPRQ5NDW2FY4FG8",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "sells company office",
+            "company sells office",
+            "office company sells",
+            "company office sells"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «company» trước «sells» trong cụm «company sells office».",
+            "Trong câu này dùng «company sells office». Thứ tự trong câu tiếng Anh là cố định: chủ ngữ, rồi động từ, rồi tân ngữ. Tiếng Anh dựa vào vị trí để biết ai làm và ai chịu tác động: phần đứng trước động từ là người làm, phần đứng sau là người hay vật chịu tác động. Đổi chỗ hai phần thì nghĩa câu đổi theo.",
+            "«office» ở cuối cụm «company sells office», sau «sells».",
+            "«office» đứng sau «sells» theo trật tự «company sells office»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKTHTJQVPDCFT487164J-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKTNTBPRQ5NDW2FY4FGA",
+          "tokens": [
+            "Our",
+            "needs",
+            "team",
+            "a",
+            "new",
+            "designer."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "team needs a",
+            "a team needs",
+            "team a needs"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «team» trước «needs» trong cụm «team needs a». Thứ tự trong câu tiếng Anh là cố định: chủ ngữ, rồi động từ, rồi tân ngữ. Tiếng Anh dựa vào vị trí để biết ai làm và ai chịu tác động: phần đứng trước động từ là người làm, phần đứng sau là người hay vật chịu tác động. Đổi chỗ hai phần thì nghĩa câu đổi theo."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + O (thứ tự cố định)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKTHTJQVPDCFT487164K",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thứ tự trong câu tiếng Anh là cố định: chủ ngữ, rồi động từ, rồi tân ngữ. Tiếng Anh dựa vào vị trí để biết ai làm và ai chịu tác động: phần đứng trước động từ là người làm, phần đứng sau là người hay vật chịu tác động. Đổi chỗ hai phần thì nghĩa câu đổi theo.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + O (thứ tự cố định)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKTM1EVEWXSBFNC3Z0NT": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKTNTBPRQ5NDW2FY4FG8": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKTNTBPRQ5NDW2FY4FGA": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKV6V8TPN3TQJGP45ZFH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKV6V8TPN3TQJGP45ZFH-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKV7K5CTYBJCQ1H1EHWT",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "check my email",
+            "email check my",
+            "my check email",
+            "check email my"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «check my email». Phần nói thêm việc xảy ra ở đâu, khi nào (trạng ngữ) thường đứng cuối câu: sau động từ, và sau tân ngữ nếu câu có tân ngữ. Khi có cả hai thì nơi chốn thường đứng trước, thời gian đứng sau: I work in Hanoi on Mondays.",
+            "«email» ở cuối cụm «check my email», sau «my».",
+            "Đặt «check» trước «my» trong cụm «check my email».",
+            "«email» đứng sau «my» theo trật tự «check my email»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKV6V8TPN3TQJGP45ZFH-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKV7K5CTYBJCQ1H1EHWV",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "lunch has in",
+            "has lunch in",
+            "in has lunch",
+            "has in lunch"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «has» trước «lunch» trong cụm «has lunch in».",
+            "Trong câu này dùng «has lunch in». Phần nói thêm việc xảy ra ở đâu, khi nào (trạng ngữ) thường đứng cuối câu: sau động từ, và sau tân ngữ nếu câu có tân ngữ. Khi có cả hai thì nơi chốn thường đứng trước, thời gian đứng sau: I work in Hanoi on Mondays.",
+            "«in» ở cuối cụm «has lunch in», sau «lunch».",
+            "«in» đứng sau «lunch» theo trật tự «has lunch in»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKV6V8TPN3TQJGP45ZFH-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKV8P857Q6BYSEF1RVK4",
+          "tokens": [
+            "We",
+            "badminton",
+            "play",
+            "in",
+            "the",
+            "park",
+            "at",
+            "the",
+            "weekend."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "play in badminton",
+            "in play badminton",
+            "play badminton in"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «play» trước «badminton» trong cụm «play badminton in». Phần nói thêm việc xảy ra ở đâu, khi nào (trạng ngữ) thường đứng cuối câu: sau động từ, và sau tân ngữ nếu câu có tân ngữ. Khi có cả hai thì nơi chốn thường đứng trước, thời gian đứng sau: I work in Hanoi on Mondays."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + (O) + nơi chốn + thời gian",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKV7K5CTYBJCQ1H1EHWT",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần nói thêm việc xảy ra ở đâu, khi nào (trạng ngữ) thường đứng cuối câu: sau động từ, và sau tân ngữ nếu câu có tân ngữ. Khi có cả hai thì nơi chốn thường đứng trước, thời gian đứng sau: I work in Hanoi on Mondays.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + (O) + nơi chốn + thời gian."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKV7K5CTYBJCQ1H1EHWT": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKV7K5CTYBJCQ1H1EHWV": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKV8P857Q6BYSEF1RVK4": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKSJQ8WX0YQCBCYSPQ5W",
+        "sourceKey": "mixed-01M94NSKSJQ8WX0YQCBCYSPQ5W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKSJQ8WX0YQCBCYSPQ5W",
+        "sourceKey": "mixed-01M94NSKSJQ8WX0YQCBCYSPQ5W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKT251GDQX6JRAENZPBK",
+        "sourceKey": "mixed-01M94NSKT251GDQX6JRAENZPBK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKT251GDQX6JRAENZPBK",
+        "sourceKey": "mixed-01M94NSKT251GDQX6JRAENZPBK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKTHTJQVPDCFT487164J",
+        "sourceKey": "mixed-01M94NSKTHTJQVPDCFT487164J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKTHTJQVPDCFT487164J",
+        "sourceKey": "mixed-01M94NSKTHTJQVPDCFT487164J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKV6V8TPN3TQJGP45ZFH",
+        "sourceKey": "mixed-01M94NSKV6V8TPN3TQJGP45ZFH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKV6V8TPN3TQJGP45ZFH",
+        "sourceKey": "mixed-01M94NSKV6V8TPN3TQJGP45ZFH-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

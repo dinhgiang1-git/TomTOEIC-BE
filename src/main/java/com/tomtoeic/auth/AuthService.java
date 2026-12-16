@@ -51,7 +51,7 @@ public class AuthService {
         var existing = db.sql("SELECT id,email,display_name,avatar_url,role FROM auth.users WHERE google_subject=:sub").param("sub",identity.subject()).query(User.class).optional();
         if (existing.isPresent()) {
             db.sql("UPDATE auth.users SET avatar_url=:avatar WHERE id=:id").param("avatar",identity.avatarUrl(),java.sql.Types.VARCHAR).param("id",existing.get().id()).update();
-            return createSession(user(existing.get().id()));
+            return createSession(existing.get());
         }
         // Never link an existing password account solely by matching email.
         if (db.sql("SELECT count(*) FROM auth.users WHERE email=:email").param("email",email(identity.email())).query(Long.class).single() != 0)
@@ -78,8 +78,19 @@ public class AuthService {
         if (jwt != null) db.sql("UPDATE auth.sessions SET revoked_at=CURRENT_TIMESTAMP WHERE id=:id AND user_id=:uid AND revoked_at IS NULL")
             .param("id",jwt.getClaimAsString("sid")).param("uid",jwt.getSubject()).update();
     }
+    // Keep the stored admin permission separate from the non-delegable owner identity.
+    public static final String EFFECTIVE_ROLE = """
+        CASE WHEN role='ADMIN' AND google_subject IS NOT NULL AND email=:ownerEmail
+             THEN 'OWNER' ELSE role END AS role
+        """;
+
+    public String ownerEmail() {
+        return p.adminGoogleEmail() == null ? "" : email(p.adminGoogleEmail());
+    }
+
     public User user(String id) {
-        return db.sql("SELECT id,email,display_name,avatar_url,role FROM auth.users WHERE id=:id").param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
+        return db.sql("SELECT id,email,display_name,avatar_url," + EFFECTIVE_ROLE + " FROM auth.users WHERE id=:id")
+            .param("ownerEmail", ownerEmail()).param("id",id).query(User.class).optional().orElseThrow(AuthService::unauthorized);
     }
     @Transactional public void setPassword(String userId, Password request) {
         checkPassword(request.password());
@@ -99,7 +110,7 @@ public class AuthService {
         String sid=id(), token=refreshToken();
         db.sql("INSERT INTO auth.sessions(id,user_id,refresh_hash,expires_at) VALUES(:id,:uid,:hash,:expires)")
             .param("id",sid).param("uid",user.id()).param("hash",hash(token)).param("expires",Instant.now().plus(p.refreshTtl()).atOffset(ZoneOffset.UTC)).update();
-        return issue(user,sid,token);
+        return issue(user(user.id()),sid,token);
     }
     private Issued issue(User user, String sid, String refresh) {
         Instant now=Instant.now();

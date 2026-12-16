@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-perception-verbs",
+  "lessonId": "01M9M3J5RWR93H0ZQTP0A22FH1",
+  "sourceSha256": "6446dfd3a7aa92d0e3cfe1950ac5334c20bfb241261d3b6ec72ae3d1df776c3e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5RX8J60F7SCCEWGFVFX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5RX8J60F7SCCEWGFVFX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5RYQ0ZMZ6F8C9QG9CGY",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "the you hear",
+            "you the hear",
+            "hear you the",
+            "you hear the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «you hear the», sau «hear».",
+            "«the» đứng sau «hear» theo trật tự «you hear the».",
+            "Đặt «you» trước «hear» trong cụm «you hear the».",
+            "Trong câu này dùng «you hear the». See (thấy), hear (nghe thấy), watch (xem, quan sát) và notice (để ý thấy) là động từ giác quan, tức là động từ nói việc ta nhận ra điều gì bằng mắt hay tai. Khi ta bắt gặp một người hay vật giữa lúc họ đang làm gì, ta đặt người hay vật đó ngay sau động từ giác quan, rồi thêm động từ dạng -ing. Dạng -ing mang nghĩa đang: I saw Nam waiting at the bus stop là tôi thấy Nam lúc anh ấy đang đợi, chứ không biết anh ấy đợi từ bao giờ hay đợi đến lúc nào."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5RX8J60F7SCCEWGFVFX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5RZV8A35K1DWW46VQNP",
+          "blankStart": 9,
+          "blankEnd": 23,
+          "options": [
+            "didn't you see",
+            "see didn't you",
+            "you didn't see",
+            "didn't see you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«you» đứng sau «see» theo trật tự «didn't see you».",
+            "Đặt «didn't» trước «see» trong cụm «didn't see you».",
+            "«you» ở cuối cụm «didn't see you», sau «see».",
+            "Trong câu này dùng «didn't see you». See (thấy), hear (nghe thấy), watch (xem, quan sát) và notice (để ý thấy) là động từ giác quan, tức là động từ nói việc ta nhận ra điều gì bằng mắt hay tai. Khi ta bắt gặp một người hay vật giữa lúc họ đang làm gì, ta đặt người hay vật đó ngay sau động từ giác quan, rồi thêm động từ dạng -ing. Dạng -ing mang nghĩa đang: I saw Nam waiting at the bus stop là tôi thấy Nam lúc anh ấy đang đợi, chứ không biết anh ấy đợi từ bao giờ hay đợi đến lúc nào."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5RX8J60F7SCCEWGFVFX-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5RZV8A35K1DWW46VQNQ",
+          "tokens": [
+            "Did",
+            "hear",
+            "you",
+            "the",
+            "baby",
+            "crying",
+            "last",
+            "night?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you hear the",
+            "you the hear",
+            "the you hear"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «hear» trong cụm «you hear the». See (thấy), hear (nghe thấy), watch (xem, quan sát) và notice (để ý thấy) là động từ giác quan, tức là động từ nói việc ta nhận ra điều gì bằng mắt hay tai. Khi ta bắt gặp một người hay vật giữa lúc họ đang làm gì, ta đặt người hay vật đó ngay sau động từ giác quan, rồi thêm động từ dạng -ing. Dạng -ing mang nghĩa đang: I saw Nam waiting at the bus stop là tôi thấy Nam lúc anh ấy đang đợi, chứ không biết anh ấy đợi từ bao giờ hay đợi đến lúc nào."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "see / hear / watch / notice + O + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5RX8J60F7SCCEWGFVFY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "See (thấy), hear (nghe thấy), watch (xem, quan sát) và notice (để ý thấy) là động từ giác quan, tức là động từ nói việc ta nhận ra điều gì bằng mắt hay tai. Khi ta bắt gặp một người hay vật giữa lúc họ đang làm gì, ta đặt người hay vật đó ngay sau động từ giác quan, rồi thêm động từ dạng -ing. Dạng -ing mang nghĩa đang: I saw Nam waiting at the bus stop là tôi thấy Nam lúc anh ấy đang đợi, chứ không biết anh ấy đợi từ bao giờ hay đợi đến lúc nào.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc see / hear / watch / notice + O + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5RYQ0ZMZ6F8C9QG9CGY": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5RZV8A35K1DWW46VQNP": [
+            {
+              "start": 9,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5RZV8A35K1DWW46VQNQ": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5S69913EJ2BN5Z4XJFD",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5S69913EJ2BN5Z4XJFD-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5S69913EJ2BN5Z4XJFG",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you the hear",
+            "the you hear",
+            "you hear the",
+            "hear you the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «hear» theo trật tự «you hear the».",
+            "«the» ở cuối cụm «you hear the», sau «hear».",
+            "Trong câu này dùng «you hear the». Khi ta thấy hay nghe cả việc từ lúc bắt đầu đến lúc xong, động từ sau tân ngữ ở dạng gốc, tức là dạng nguyên mẫu không có to. Ví dụ I saw the taxi stop outside nghĩa là tôi thấy chiếc taxi chạy tới rồi dừng hẳn, tôi chứng kiến trọn việc dừng lại. Bài này luyện dạng gốc với see và hear.",
+            "Đặt «you» trước «hear» trong cụm «you hear the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5S69913EJ2BN5Z4XJFD-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5S69913EJ2BN5Z4XJFJ",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "didn't see him",
+            "see didn't him",
+            "him didn't see",
+            "didn't him see"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «didn't see him». Khi ta thấy hay nghe cả việc từ lúc bắt đầu đến lúc xong, động từ sau tân ngữ ở dạng gốc, tức là dạng nguyên mẫu không có to. Ví dụ I saw the taxi stop outside nghĩa là tôi thấy chiếc taxi chạy tới rồi dừng hẳn, tôi chứng kiến trọn việc dừng lại. Bài này luyện dạng gốc với see và hear.",
+            "Đặt «didn't» trước «see» trong cụm «didn't see him».",
+            "«him» ở cuối cụm «didn't see him», sau «see».",
+            "«him» đứng sau «see» theo trật tự «didn't see him»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5S69913EJ2BN5Z4XJFD-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J5SC3V65GCXBS1E3JJD7",
+          "tokens": [
+            "Did",
+            "see",
+            "anyone",
+            "the",
+            "thief",
+            "take",
+            "the",
+            "bag?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the anyone see",
+            "anyone the see",
+            "anyone see the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «anyone» trước «see» trong cụm «anyone see the». Khi ta thấy hay nghe cả việc từ lúc bắt đầu đến lúc xong, động từ sau tân ngữ ở dạng gốc, tức là dạng nguyên mẫu không có to. Ví dụ I saw the taxi stop outside nghĩa là tôi thấy chiếc taxi chạy tới rồi dừng hẳn, tôi chứng kiến trọn việc dừng lại. Bài này luyện dạng gốc với see và hear."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "see / hear + O + V (nguyên mẫu không to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5S69913EJ2BN5Z4XJFE",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi ta thấy hay nghe cả việc từ lúc bắt đầu đến lúc xong, động từ sau tân ngữ ở dạng gốc, tức là dạng nguyên mẫu không có to. Ví dụ I saw the taxi stop outside nghĩa là tôi thấy chiếc taxi chạy tới rồi dừng hẳn, tôi chứng kiến trọn việc dừng lại. Bài này luyện dạng gốc với see và hear.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc see / hear + O + V (nguyên mẫu không to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5S69913EJ2BN5Z4XJFG": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5S69913EJ2BN5Z4XJFJ": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5SJPPSJEB7V7S3RJNP7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5SJPPSJEB7V7S3RJNP7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5SJPPSJEB7V7S3RJNPB",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "could a hear",
+            "a could hear",
+            "hear could a",
+            "could hear a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«a» đứng sau «hear» theo trật tự «could hear a».",
+            "«a» ở cuối cụm «could hear a», sau «hear».",
+            "Đặt «could» trước «hear» trong cụm «could hear a».",
+            "Trong câu này dùng «could hear a». Hai dạng khác nhau ở chỗ ta thấy bao nhiêu phần của việc. Thấy một đoạn, lúc việc đang diễn ra thì dùng V-ing; thấy cả việc từ đầu đến cuối thì dùng dạng gốc. Việc rất ngắn, chỉ xảy ra một lần như cốc vỡ, ghi bàn thường dùng dạng gốc vì nó xong ngay: We heard a cup break. Việc ngắn nhưng lặp đi lặp lại như chó sủa, gõ cửa thì vẫn đang diễn ra khi ta nghe, nên dùng V-ing: I heard a dog barking."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5SJPPSJEB7V7S3RJNP7-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5SSCXF95FXX4XJ637YF",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "see you the",
+            "the you see",
+            "you the see",
+            "you see the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «you» trước «see» trong cụm «you see the».",
+            "«the» ở cuối cụm «you see the», sau «see».",
+            "«the» đứng sau «see» theo trật tự «you see the».",
+            "Trong câu này dùng «you see the». Hai dạng khác nhau ở chỗ ta thấy bao nhiêu phần của việc. Thấy một đoạn, lúc việc đang diễn ra thì dùng V-ing; thấy cả việc từ đầu đến cuối thì dùng dạng gốc. Việc rất ngắn, chỉ xảy ra một lần như cốc vỡ, ghi bàn thường dùng dạng gốc vì nó xong ngay: We heard a cup break. Việc ngắn nhưng lặp đi lặp lại như chó sủa, gõ cửa thì vẫn đang diễn ra khi ta nghe, nên dùng V-ing: I heard a dog barking."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5SJPPSJEB7V7S3RJNP7-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5SV8VQ3EH9FWWSDPBN4",
+          "tokens": [
+            "We",
+            "hear",
+            "could",
+            "the",
+            "workers",
+            "hammering",
+            "next",
+            "door",
+            "all",
+            "morning."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the could hear",
+            "could the hear",
+            "could hear the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «could» trước «hear» trong cụm «could hear the». Hai dạng khác nhau ở chỗ ta thấy bao nhiêu phần của việc. Thấy một đoạn, lúc việc đang diễn ra thì dùng V-ing; thấy cả việc từ đầu đến cuối thì dùng dạng gốc. Việc rất ngắn, chỉ xảy ra một lần như cốc vỡ, ghi bàn thường dùng dạng gốc vì nó xong ngay: We heard a cup break. Việc ngắn nhưng lặp đi lặp lại như chó sủa, gõ cửa thì vẫn đang diễn ra khi ta nghe, nên dùng V-ing: I heard a dog barking."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "see / hear + O + V-ing (một đoạn, lặp lại) ↔ see / hear + O + V (trọn việc, một lần)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5SJPPSJEB7V7S3RJNP8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hai dạng khác nhau ở chỗ ta thấy bao nhiêu phần của việc. Thấy một đoạn, lúc việc đang diễn ra thì dùng V-ing; thấy cả việc từ đầu đến cuối thì dùng dạng gốc. Việc rất ngắn, chỉ xảy ra một lần như cốc vỡ, ghi bàn thường dùng dạng gốc vì nó xong ngay: We heard a cup break. Việc ngắn nhưng lặp đi lặp lại như chó sủa, gõ cửa thì vẫn đang diễn ra khi ta nghe, nên dùng V-ing: I heard a dog barking.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc see / hear + O + V-ing (một đoạn, lặp lại) ↔ see / hear + O + V (trọn việc, một lần)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5SJPPSJEB7V7S3RJNPB": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5SXR4DQDGKB4HS0D0FK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5SXR4DQDGKB4HS0D0FK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5SXR4DQDGKB4HS0D0FQ",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "the can see",
+            "can the see",
+            "see can the",
+            "can see the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «can see the», sau «see».",
+            "«the» đứng sau «see» theo trật tự «can see the».",
+            "Đặt «can» trước «see» trong cụm «can see the».",
+            "Trong câu này dùng «can see the». Câu ở bài này có hai động từ, nhưng chỉ động từ giác quan được chia theo chủ ngữ và thì: sees, saw, can see, could hear. Động từ sau tân ngữ luôn giữ dạng gốc hoặc dạng -ing, không thêm -s, không đổi sang quá khứ. Ví dụ My dad sees the postman arrive at eight: sees được chia vì chủ ngữ là my dad, còn arrive giữ nguyên."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5SXR4DQDGKB4HS0D0FK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5SXR4DQDGKB4HS0D0FR",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "could hear the",
+            "hear could the",
+            "could the hear",
+            "the could hear"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «could hear the». Câu ở bài này có hai động từ, nhưng chỉ động từ giác quan được chia theo chủ ngữ và thì: sees, saw, can see, could hear. Động từ sau tân ngữ luôn giữ dạng gốc hoặc dạng -ing, không thêm -s, không đổi sang quá khứ. Ví dụ My dad sees the postman arrive at eight: sees được chia vì chủ ngữ là my dad, còn arrive giữ nguyên.",
+            "Đặt «could» trước «hear» trong cụm «could hear the».",
+            "«the» đứng sau «hear» theo trật tự «could hear the».",
+            "«the» ở cuối cụm «could hear the», sau «hear»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5SXR4DQDGKB4HS0D0FK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5T3TVHBNQ855RF6SXSQ",
+          "tokens": [
+            "I",
+            "hear",
+            "could",
+            "the",
+            "guide",
+            "explaining",
+            "the",
+            "history",
+            "of",
+            "the",
+            "temple."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the could hear",
+            "could the hear",
+            "could hear the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «could» trước «hear» trong cụm «could hear the». Câu ở bài này có hai động từ, nhưng chỉ động từ giác quan được chia theo chủ ngữ và thì: sees, saw, can see, could hear. Động từ sau tân ngữ luôn giữ dạng gốc hoặc dạng -ing, không thêm -s, không đổi sang quá khứ. Ví dụ My dad sees the postman arrive at eight: sees được chia vì chủ ngữ là my dad, còn arrive giữ nguyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + sees / saw / can see / could hear + O + V / V-ing (không to, không be, không chia)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5SXR4DQDGKB4HS0D0FM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu ở bài này có hai động từ, nhưng chỉ động từ giác quan được chia theo chủ ngữ và thì: sees, saw, can see, could hear. Động từ sau tân ngữ luôn giữ dạng gốc hoặc dạng -ing, không thêm -s, không đổi sang quá khứ. Ví dụ My dad sees the postman arrive at eight: sees được chia vì chủ ngữ là my dad, còn arrive giữ nguyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + sees / saw / can see / could hear + O + V / V-ing (không to, không be, không chia)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5SXR4DQDGKB4HS0D0FQ": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5SXR4DQDGKB4HS0D0FR": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5RX8J60F7SCCEWGFVFX",
+        "sourceKey": "mixed-01M9M3J5RX8J60F7SCCEWGFVFX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5RX8J60F7SCCEWGFVFX",
+        "sourceKey": "mixed-01M9M3J5RX8J60F7SCCEWGFVFX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5S69913EJ2BN5Z4XJFD",
+        "sourceKey": "mixed-01M9M3J5S69913EJ2BN5Z4XJFD-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5S69913EJ2BN5Z4XJFD",
+        "sourceKey": "mixed-01M9M3J5S69913EJ2BN5Z4XJFD-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5SJPPSJEB7V7S3RJNP7",
+        "sourceKey": "mixed-01M9M3J5SJPPSJEB7V7S3RJNP7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5SJPPSJEB7V7S3RJNP7",
+        "sourceKey": "mixed-01M9M3J5SJPPSJEB7V7S3RJNP7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5SXR4DQDGKB4HS0D0FK",
+        "sourceKey": "mixed-01M9M3J5SXR4DQDGKB4HS0D0FK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5SXR4DQDGKB4HS0D0FK",
+        "sourceKey": "mixed-01M9M3J5SXR4DQDGKB4HS0D0FK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,562 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-someone-anything-nobody",
+  "lessonId": "01M9EYZ2G22KX4W0T0JD0KT3W7",
+  "sourceSha256": "a533e78128c1919ef87da7573a104f0923d55e8fe04ba56bd5e0c587b3922c7d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2G341ES6X8J4XF65CTW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2G341ES6X8J4XF65CTW-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2G93JANZJ2T5NHBKR4E",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "his one knows",
+            "one knows his",
+            "knows one his",
+            "one his knows"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«his» ở cuối cụm «one knows his», sau «knows».",
+            "Trong câu này dùng «one knows his». Các đại từ bất định được ghép từ hai phần. Phần đầu cho biết nghĩa: some- (một… nào đó), any- (ai, gì, đâu; bất kỳ), no- (không), every- (mọi). Phần sau cho biết đang nói về gì: -one / -body chỉ người, -thing chỉ vật, -where chỉ nơi chốn. Ví dụ: someone, anything, nowhere, everybody.",
+            "Đặt «one» trước «knows» trong cụm «one knows his».",
+            "«his» đứng sau «knows» theo trật tự «one knows his»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2G341ES6X8J4XF65CTW-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2GMBRNAKFE4CGWKD16E",
+          "blankStart": 3,
+          "blankEnd": 12,
+          "options": [
+            "one is at",
+            "one at is",
+            "is one at",
+            "at one is"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «one is at». Các đại từ bất định được ghép từ hai phần. Phần đầu cho biết nghĩa: some- (một… nào đó), any- (ai, gì, đâu; bất kỳ), no- (không), every- (mọi). Phần sau cho biết đang nói về gì: -one / -body chỉ người, -thing chỉ vật, -where chỉ nơi chốn. Ví dụ: someone, anything, nowhere, everybody.",
+            "«at» đứng sau «is» theo trật tự «one is at».",
+            "Đặt «one» trước «is» trong cụm «one is at».",
+            "«at» ở cuối cụm «one is at», sau «is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2G341ES6X8J4XF65CTW-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2G341ES6X8J4XF65CTX",
+          "tokens": [
+            "Someone",
+            "waiting",
+            "is",
+            "for",
+            "you",
+            "at",
+            "reception."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is for waiting",
+            "is waiting for",
+            "for is waiting"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «waiting» trong cụm «is waiting for». Các đại từ bất định được ghép từ hai phần. Phần đầu cho biết nghĩa: some- (một… nào đó), any- (ai, gì, đâu; bất kỳ), no- (không), every- (mọi). Phần sau cho biết đang nói về gì: -one / -body chỉ người, -thing chỉ vật, -where chỉ nơi chốn. Ví dụ: someone, anything, nowhere, everybody."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "some- / any- / no- / every- + -one / -body / -thing / -where",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2G341ES6X8J4XF65CTX",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Các đại từ bất định được ghép từ hai phần. Phần đầu cho biết nghĩa: some- (một… nào đó), any- (ai, gì, đâu; bất kỳ), no- (không), every- (mọi). Phần sau cho biết đang nói về gì: -one / -body chỉ người, -thing chỉ vật, -where chỉ nơi chốn. Ví dụ: someone, anything, nowhere, everybody.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc some- / any- / no- / every- + -one / -body / -thing / -where."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2G341ES6X8J4XF65CTX": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2GNYT9XR3JHHFDJJF1T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2GNYT9XR3JHHFDJJF1T-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2GNYT9XR3JHHFDJJF1V",
+          "blankStart": 9,
+          "blankEnd": 24,
+          "options": [
+            "this called you",
+            "called this you",
+            "called you this",
+            "you called this"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«this» ở cuối cụm «called you this», sau «you».",
+            "«this» đứng sau «you» theo trật tự «called you this».",
+            "Trong câu này dùng «called you this». Chọn some- hay any- giống như chọn some, any trước danh từ. Câu khẳng định dùng some- vì nói về người hay vật có thật dù chưa rõ là ai, là gì. Câu hỏi và câu phủ định có not, never dùng any- (cho từ đứng sau động từ) vì chưa biết có hay không, hoặc nói là không có.",
+            "Đặt «called» trước «you» trong cụm «called you this»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2GNYT9XR3JHHFDJJF1T-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2GQSJJNPRDXAKS2ZRG3",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "eat didn't anything",
+            "didn't anything eat",
+            "didn't eat anything",
+            "anything didn't eat"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «didn't» trước «eat» trong cụm «didn't eat anything».",
+            "«anything» đứng sau «eat» theo trật tự «didn't eat anything».",
+            "Trong câu này dùng «didn't eat anything». Chọn some- hay any- giống như chọn some, any trước danh từ. Câu khẳng định dùng some- vì nói về người hay vật có thật dù chưa rõ là ai, là gì. Câu hỏi và câu phủ định có not, never dùng any- (cho từ đứng sau động từ) vì chưa biết có hay không, hoặc nói là không có.",
+            "«anything» ở cuối cụm «didn't eat anything», sau «eat»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2GNYT9XR3JHHFDJJF1T-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2GRZATYM68123FHKAVY",
+          "tokens": [
+            "Is",
+            "using",
+            "anyone",
+            "this",
+            "computer?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "anyone using this",
+            "anyone this using",
+            "this anyone using"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «anyone» trước «using» trong cụm «anyone using this». Chọn some- hay any- giống như chọn some, any trước danh từ. Câu khẳng định dùng some- vì nói về người hay vật có thật dù chưa rõ là ai, là gì. Câu hỏi và câu phủ định có not, never dùng any- (cho từ đứng sau động từ) vì chưa biết có hay không, hoặc nói là không có."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(+) some- · (−) not … any- · (?) any- · mời / xin: some-",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2GNYT9XR3JHHFDJJF1V",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Chọn some- hay any- giống như chọn some, any trước danh từ. Câu khẳng định dùng some- vì nói về người hay vật có thật dù chưa rõ là ai, là gì. Câu hỏi và câu phủ định có not, never dùng any- (cho từ đứng sau động từ) vì chưa biết có hay không, hoặc nói là không có.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (+) some- · (−) not … any- · (?) any- · mời / xin: some-."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2GNYT9XR3JHHFDJJF1V": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2GQSJJNPRDXAKS2ZRG3": [
+            {
+              "start": 2,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2GRZATYM68123FHKAVY": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2HBZERJQRGAB2H8Z8V7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2HBZERJQRGAB2H8Z8V7-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2HD9YX3EF8KE7JYJMBK",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "nothing was in",
+            "was in nothing",
+            "in was nothing",
+            "was nothing in"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «was» trước «nothing» trong cụm «was nothing in».",
+            "«in» đứng sau «nothing» theo trật tự «was nothing in».",
+            "«in» ở cuối cụm «was nothing in», sau «nothing».",
+            "Trong câu này dùng «was nothing in». Các từ bắt đầu bằng no- đã mang nghĩa phủ định, nên động từ để ở dạng khẳng định, không thêm not hay never. Có hai cách nói cùng nghĩa: I saw no one = I didn't see anyone. Khi muốn nói nghĩa phủ định: động từ có not, never thì dùng any-; động từ khẳng định thì dùng no-."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2HBZERJQRGAB2H8Z8V7-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ2HG29TYHMQHB0T6MSPT",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "nowhere had to",
+            "to had nowhere",
+            "had to nowhere",
+            "had nowhere to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «had» trước «nowhere» trong cụm «had nowhere to».",
+            "«to» ở cuối cụm «had nowhere to», sau «nowhere».",
+            "«to» đứng sau «nowhere» theo trật tự «had nowhere to».",
+            "Trong câu này dùng «had nowhere to». Các từ bắt đầu bằng no- đã mang nghĩa phủ định, nên động từ để ở dạng khẳng định, không thêm not hay never. Có hai cách nói cùng nghĩa: I saw no one = I didn't see anyone. Khi muốn nói nghĩa phủ định: động từ có not, never thì dùng any-; động từ khẳng định thì dùng no-."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2HBZERJQRGAB2H8Z8V7-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ2HKX0H29MG2XNM8B5TN",
+          "tokens": [
+            "I",
+            "nothing",
+            "have",
+            "to",
+            "say."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have nothing to",
+            "to have nothing",
+            "have to nothing"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «have» trước «nothing» trong cụm «have nothing to». Các từ bắt đầu bằng no- đã mang nghĩa phủ định, nên động từ để ở dạng khẳng định, không thêm not hay never. Có hai cách nói cùng nghĩa: I saw no one = I didn't see anyone. Khi muốn nói nghĩa phủ định: động từ có not, never thì dùng any-; động từ khẳng định thì dùng no-."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "nobody / nothing / nowhere + V khẳng định · not … any-",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2HC31YFYMTN7X6PNRP6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Các từ bắt đầu bằng no- đã mang nghĩa phủ định, nên động từ để ở dạng khẳng định, không thêm not hay never. Có hai cách nói cùng nghĩa: I saw no one = I didn't see anyone. Khi muốn nói nghĩa phủ định: động từ có not, never thì dùng any-; động từ khẳng định thì dùng no-.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc nobody / nothing / nowhere + V khẳng định · not … any-."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2HD9YX3EF8KE7JYJMBK": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2HG29TYHMQHB0T6MSPT": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2J2DJXJV52KFDXSJ2RP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2J2DJXJV52KFDXSJ2RP-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2JHZFGSM2RHE7DGMRFV",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "anyone there else",
+            "there else anyone",
+            "else there anyone",
+            "there anyone else"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «there» trước «anyone» trong cụm «there anyone else».",
+            "«else» đứng sau «anyone» theo trật tự «there anyone else».",
+            "«else» ở cuối cụm «there anyone else», sau «anyone».",
+            "Trong câu này dùng «there anyone else». Với danh từ, tính từ đứng trước: some nice food. Nhưng với các từ ghép như something, anyone, nowhere, tính từ đứng ngay sau: something nice, nothing new, somewhere quiet. Else (khác, nữa) cũng đứng sau như vậy: someone else là một người khác, anything else là gì nữa, everyone else là những người còn lại."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2J2DJXJV52KFDXSJ2RP-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2J9V03GJ4FBND4T908A",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "like cold something",
+            "something like cold",
+            "like something cold",
+            "cold like something"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«cold» đứng sau «something» theo trật tự «like something cold».",
+            "Đặt «like» trước «something» trong cụm «like something cold».",
+            "Trong câu này dùng «like something cold». Với danh từ, tính từ đứng trước: some nice food. Nhưng với các từ ghép như something, anyone, nowhere, tính từ đứng ngay sau: something nice, nothing new, somewhere quiet. Else (khác, nữa) cũng đứng sau như vậy: someone else là một người khác, anything else là gì nữa, everyone else là những người còn lại.",
+            "«cold» ở cuối cụm «like something cold», sau «something»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2J2DJXJV52KFDXSJ2RP-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ2JGB6FJ1287ZCTZM8KW",
+          "tokens": [
+            "She",
+            "something",
+            "bought",
+            "beautiful",
+            "for",
+            "her",
+            "mother."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "bought beautiful something",
+            "bought something beautiful",
+            "beautiful bought something"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «bought» trước «something» trong cụm «bought something beautiful». Với danh từ, tính từ đứng trước: some nice food. Nhưng với các từ ghép như something, anyone, nowhere, tính từ đứng ngay sau: something nice, nothing new, somewhere quiet. Else (khác, nữa) cũng đứng sau như vậy: someone else là một người khác, anything else là gì nữa, everyone else là những người còn lại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "something / anyone / nowhere … + Adj · + else",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2J2DJXJV52KFDXSJ2RQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với danh từ, tính từ đứng trước: some nice food. Nhưng với các từ ghép như something, anyone, nowhere, tính từ đứng ngay sau: something nice, nothing new, somewhere quiet. Else (khác, nữa) cũng đứng sau như vậy: someone else là một người khác, anything else là gì nữa, everyone else là những người còn lại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc something / anyone / nowhere … + Adj · + else."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ2JNJ89VDGVAJT37GZXJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2JNJ89VDGVAJT37GZXJ-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M9EYZ2JQ640Z2N4V4DQ8ZA2Q",
+          "blankStart": 8,
+          "blankEnd": 25,
+          "options": [
+            "their left laptop",
+            "laptop left their",
+            "left their laptop",
+            "left laptop their"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «left» trước «their» trong cụm «left their laptop».",
+            "«laptop» ở cuối cụm «left their laptop», sau «their».",
+            "Trong câu này dùng «left their laptop». Khi làm chủ ngữ, các đại từ bất định luôn là ngôi thứ ba số ít, nên động từ chia như với he, she: is, has, V-s, does, doesn't. Everyone, everybody, everything nói về nhiều người, nhiều thứ nhưng vẫn là số ít: Everyone is here. Khi nhắc lại một người chưa rõ là nam hay nữ, dùng they, their thay cho he / she, his / her.",
+            "«laptop» đứng sau «their» theo trật tự «left their laptop»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2JNJ89VDGVAJT37GZXJ-1",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ2JXBHVE6PSG0TJ13D9T",
+          "blankStart": 16,
+          "blankEnd": 31,
+          "options": [
+            "they but didn't",
+            "didn't but they",
+            "but they didn't",
+            "but didn't they"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «but» trước «they» trong cụm «but they didn't».",
+            "«didn't» ở cuối cụm «but they didn't», sau «they».",
+            "Trong câu này dùng «but they didn't». Khi làm chủ ngữ, các đại từ bất định luôn là ngôi thứ ba số ít, nên động từ chia như với he, she: is, has, V-s, does, doesn't. Everyone, everybody, everything nói về nhiều người, nhiều thứ nhưng vẫn là số ít: Everyone is here. Khi nhắc lại một người chưa rõ là nam hay nữ, dùng they, their thay cho he / she, his / her.",
+            "«didn't» đứng sau «they» theo trật tự «but they didn't»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2JNJ89VDGVAJT37GZXJ-2",
+          "trap": "PRONOUN_CASE",
+          "exerciseId": "01M9EYZ2K0R61G3C5JHSBHYPQ9",
+          "tokens": [
+            "Everyone",
+            "has",
+            "to",
+            "their",
+            "show",
+            "ticket",
+            "at",
+            "the",
+            "gate."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "ticket show their",
+            "show ticket their",
+            "show their ticket"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «show» trước «their» trong cụm «show their ticket». Khi làm chủ ngữ, các đại từ bất định luôn là ngôi thứ ba số ít, nên động từ chia như với he, she: is, has, V-s, does, doesn't. Everyone, everybody, everything nói về nhiều người, nhiều thứ nhưng vẫn là số ít: Everyone is here. Khi nhắc lại một người chưa rõ là nam hay nữ, dùng they, their thay cho he / she, his / her."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "everyone / someone / nobody + V số ít · … they / their",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2JPBD20HFYVGQR6X2K8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi làm chủ ngữ, các đại từ bất định luôn là ngôi thứ ba số ít, nên động từ chia như với he, she: is, has, V-s, does, doesn't. Everyone, everybody, everything nói về nhiều người, nhiều thứ nhưng vẫn là số ít: Everyone is here. Khi nhắc lại một người chưa rõ là nam hay nữ, dùng they, their thay cho he / she, his / her.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc everyone / someone / nobody + V số ít · … they / their."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2JQ640Z2N4V4DQ8ZA2Q": [
+            {
+              "start": 8,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2G341ES6X8J4XF65CTW",
+        "sourceKey": "mixed-01M9EYZ2G341ES6X8J4XF65CTW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2G341ES6X8J4XF65CTW",
+        "sourceKey": "mixed-01M9EYZ2G341ES6X8J4XF65CTW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2GNYT9XR3JHHFDJJF1T",
+        "sourceKey": "mixed-01M9EYZ2GNYT9XR3JHHFDJJF1T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2GNYT9XR3JHHFDJJF1T",
+        "sourceKey": "mixed-01M9EYZ2GNYT9XR3JHHFDJJF1T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2HBZERJQRGAB2H8Z8V7",
+        "sourceKey": "mixed-01M9EYZ2HBZERJQRGAB2H8Z8V7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2HBZERJQRGAB2H8Z8V7",
+        "sourceKey": "mixed-01M9EYZ2HBZERJQRGAB2H8Z8V7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2J2DJXJV52KFDXSJ2RP",
+        "sourceKey": "mixed-01M9EYZ2J2DJXJV52KFDXSJ2RP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2J2DJXJV52KFDXSJ2RP",
+        "sourceKey": "mixed-01M9EYZ2J2DJXJV52KFDXSJ2RP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2JNJ89VDGVAJT37GZXJ",
+        "sourceKey": "mixed-01M9EYZ2JNJ89VDGVAJT37GZXJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2JNJ89VDGVAJT37GZXJ",
+        "sourceKey": "mixed-01M9EYZ2JNJ89VDGVAJT37GZXJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-comparatives-more-most",
+  "lessonId": "01M9EYZ0KF52DCPYM3D2BYYV2G",
+  "sourceSha256": "3daf3437788d5a6edc839594e06efa90a8a035524575be4639337609558be86e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ0KG8EZNFQRVWHRSQQ9T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0KG8EZNFQRVWHRSQQ9T-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0KHX186GDD05JDRB4RM",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "is expensive more",
+            "is more expensive",
+            "expensive is more",
+            "more is expensive"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«expensive» đứng sau «more» theo trật tự «is more expensive».",
+            "Trong câu này dùng «is more expensive». Đếm âm tiết của tính từ để chọn cách so sánh. Một âm tiết: thêm -er, -est (cheap → cheaper, the cheapest); tận cùng bằng e chỉ thêm -r, -st (large → larger); một nguyên âm + một phụ âm thì gấp đôi phụ âm (big → bigger, hot → hotter). Hai âm tiết tận cùng bằng y: đổi y thành i rồi thêm -er, -est (easy → easier). Các tính từ hai âm tiết trở lên còn lại: giữ nguyên tính từ, đặt more, the most lên trước (more famous, the most expensive).",
+            "«expensive» ở cuối cụm «is more expensive», sau «more».",
+            "Đặt «is» trước «more» trong cụm «is more expensive»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0KG8EZNFQRVWHRSQQ9T-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0KJ689JM9SM801NNXY3",
+          "blankStart": 10,
+          "blankEnd": 29,
+          "options": [
+            "is comfortable more",
+            "more is comfortable",
+            "comfortable is more",
+            "is more comfortable"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«comfortable» đứng sau «more» theo trật tự «is more comfortable».",
+            "Đặt «is» trước «more» trong cụm «is more comfortable».",
+            "«comfortable» ở cuối cụm «is more comfortable», sau «more».",
+            "Trong câu này dùng «is more comfortable». Đếm âm tiết của tính từ để chọn cách so sánh. Một âm tiết: thêm -er, -est (cheap → cheaper, the cheapest); tận cùng bằng e chỉ thêm -r, -st (large → larger); một nguyên âm + một phụ âm thì gấp đôi phụ âm (big → bigger, hot → hotter). Hai âm tiết tận cùng bằng y: đổi y thành i rồi thêm -er, -est (easy → easier). Các tính từ hai âm tiết trở lên còn lại: giữ nguyên tính từ, đặt more, the most lên trước (more famous, the most expensive)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0KG8EZNFQRVWHRSQQ9T-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0KNVA2RZK12A0QTJT48",
+          "tokens": [
+            "I",
+            "more",
+            "feel",
+            "tired",
+            "than",
+            "I",
+            "did",
+            "yesterday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "tired feel more",
+            "feel more tired",
+            "feel tired more"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «feel» trước «more» trong cụm «feel more tired». Đếm âm tiết của tính từ để chọn cách so sánh. Một âm tiết: thêm -er, -est (cheap → cheaper, the cheapest); tận cùng bằng e chỉ thêm -r, -st (large → larger); một nguyên âm + một phụ âm thì gấp đôi phụ âm (big → bigger, hot → hotter). Hai âm tiết tận cùng bằng y: đổi y thành i rồi thêm -er, -est (easy → easier). Các tính từ hai âm tiết trở lên còn lại: giữ nguyên tính từ, đặt more, the most lên trước (more famous, the most expensive)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj ngắn + -er · more + Adj dài",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0KHX186GDD05JDRB4RM",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đếm âm tiết của tính từ để chọn cách so sánh. Một âm tiết: thêm -er, -est (cheap → cheaper, the cheapest); tận cùng bằng e chỉ thêm -r, -st (large → larger); một nguyên âm + một phụ âm thì gấp đôi phụ âm (big → bigger, hot → hotter). Hai âm tiết tận cùng bằng y: đổi y thành i rồi thêm -er, -est (easy → easier). Các tính từ hai âm tiết trở lên còn lại: giữ nguyên tính từ, đặt more, the most lên trước (more famous, the most expensive).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj ngắn + -er · more + Adj dài."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0KHX186GDD05JDRB4RM": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0KJ689JM9SM801NNXY3": [
+            {
+              "start": 10,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0KNVA2RZK12A0QTJT48": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0M6THYA2PZTMDVC7TD8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0M6THYA2PZTMDVC7TD8-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0M7PAK42VQDGK75000S",
+          "blankStart": 15,
+          "blankEnd": 34,
+          "options": [
+            "more important than",
+            "important more than",
+            "more than important",
+            "than more important"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «more important than». So sánh hơn của tính từ dài gồm hai phần: more đứng ngay trước tính từ (tính từ giữ nguyên, không thêm gì) và than đứng sau tính từ, trước người hay vật được so. Nghĩa \"hơn\" nằm ở more, còn than chỉ giới thiệu cái được so.",
+            "Đặt «more» trước «important» trong cụm «more important than».",
+            "«than» đứng sau «important» theo trật tự «more important than».",
+            "«than» ở cuối cụm «more important than», sau «important»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0M6THYA2PZTMDVC7TD8-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0M8W4F8AGHTXND44VQV",
+          "blankStart": 19,
+          "blankEnd": 36,
+          "options": [
+            "more than crowded",
+            "more crowded than",
+            "than more crowded",
+            "crowded more than"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«than» đứng sau «crowded» theo trật tự «more crowded than».",
+            "Trong câu này dùng «more crowded than». So sánh hơn của tính từ dài gồm hai phần: more đứng ngay trước tính từ (tính từ giữ nguyên, không thêm gì) và than đứng sau tính từ, trước người hay vật được so. Nghĩa \"hơn\" nằm ở more, còn than chỉ giới thiệu cái được so.",
+            "«than» ở cuối cụm «more crowded than», sau «crowded».",
+            "Đặt «more» trước «crowded» trong cụm «more crowded than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0M6THYA2PZTMDVC7TD8-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0M9ZAJWH28KP8J5YEKT",
+          "tokens": [
+            "Mr",
+            "Davies",
+            "is",
+            "patient",
+            "more",
+            "than",
+            "my",
+            "old",
+            "boss."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "than more patient",
+            "more than patient",
+            "more patient than"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «more» trước «patient» trong cụm «more patient than». So sánh hơn của tính từ dài gồm hai phần: more đứng ngay trước tính từ (tính từ giữ nguyên, không thêm gì) và than đứng sau tính từ, trước người hay vật được so. Nghĩa \"hơn\" nằm ở more, còn than chỉ giới thiệu cái được so."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "more + Adj dài + than + N · a more + Adj + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0M7PAK42VQDGK75000S",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "So sánh hơn của tính từ dài gồm hai phần: more đứng ngay trước tính từ (tính từ giữ nguyên, không thêm gì) và than đứng sau tính từ, trước người hay vật được so. Nghĩa \"hơn\" nằm ở more, còn than chỉ giới thiệu cái được so.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc more + Adj dài + than + N · a more + Adj + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0M7PAK42VQDGK75000S": [
+            {
+              "start": 15,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0M8W4F8AGHTXND44VQV": [
+            {
+              "start": 19,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0M9ZAJWH28KP8J5YEKT": [
+            {
+              "start": 13,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0MY8E8E4485ZZVA30GC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0MY8E8E4485ZZVA30GC-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0MZCYVCWG13MPZE5YTB",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "is the most",
+            "the is most",
+            "is most the",
+            "most is the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is the most». Tính từ nào đi với more thì so sánh nhất đi với the most: tính từ giữ nguyên, the most đứng trước (the most popular, the most expensive). Khi có danh từ, cả cụm đứng trước danh từ: the most beautiful beach. Nếu đã có tính từ sở hữu thì bỏ the: my most comfortable shoes.",
+            "Đặt «is» trước «the» trong cụm «is the most».",
+            "«most» đứng sau «the» theo trật tự «is the most».",
+            "«most» ở cuối cụm «is the most», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0MY8E8E4485ZZVA30GC-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0MZCYVCWG13MPZE5YTC",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "is the most",
+            "is most the",
+            "the is most",
+            "most is the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is the most». Tính từ nào đi với more thì so sánh nhất đi với the most: tính từ giữ nguyên, the most đứng trước (the most popular, the most expensive). Khi có danh từ, cả cụm đứng trước danh từ: the most beautiful beach. Nếu đã có tính từ sở hữu thì bỏ the: my most comfortable shoes.",
+            "«most» đứng sau «the» theo trật tự «is the most».",
+            "Đặt «is» trước «the» trong cụm «is the most».",
+            "«most» ở cuối cụm «is the most», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0MY8E8E4485ZZVA30GC-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0N05R2GGPJ8HT5VPY0Q",
+          "tokens": [
+            "It",
+            "the",
+            "was",
+            "most",
+            "boring",
+            "meeting",
+            "of",
+            "the",
+            "year."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "most was the",
+            "was the most",
+            "was most the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «the» trong cụm «was the most». Tính từ nào đi với more thì so sánh nhất đi với the most: tính từ giữ nguyên, the most đứng trước (the most popular, the most expensive). Khi có danh từ, cả cụm đứng trước danh từ: the most beautiful beach. Nếu đã có tính từ sở hữu thì bỏ the: my most comfortable shoes."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the most + Adj dài (+ N) + in / of …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0MZCYVCWG13MPZE5YTB",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Tính từ nào đi với more thì so sánh nhất đi với the most: tính từ giữ nguyên, the most đứng trước (the most popular, the most expensive). Khi có danh từ, cả cụm đứng trước danh từ: the most beautiful beach. Nếu đã có tính từ sở hữu thì bỏ the: my most comfortable shoes.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the most + Adj dài (+ N) + in / of …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0MZCYVCWG13MPZE5YTB": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0MZCYVCWG13MPZE5YTC": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0N05R2GGPJ8HT5VPY0Q": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0NPB077CQZ2XW3X7DSV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0NPB077CQZ2XW3X7DSV-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0NS9CWE99VSVPE53DZW",
+          "blankStart": 6,
+          "blankEnd": 23,
+          "options": [
+            "harder works than",
+            "works than harder",
+            "works harder than",
+            "than works harder"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «works» trước «harder» trong cụm «works harder than».",
+            "«than» đứng sau «harder» theo trật tự «works harder than».",
+            "Trong câu này dùng «works harder than». Trạng từ cũng có so sánh hơn, dùng khi so cách làm hay thời điểm của một việc. Trạng từ là tính từ thêm -ly luôn dùng more: more carefully, more slowly. Fast, hard, late, early thêm -er: faster, harder, later, earlier. Well thành better, badly thành worse. Sau đó vẫn dùng than.",
+            "«than» ở cuối cụm «works harder than», sau «harder»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0NPB077CQZ2XW3X7DSV-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0NS9CWE99VSVPE53DZX",
+          "blankStart": 12,
+          "blankEnd": 31,
+          "options": [
+            "finished later than",
+            "than finished later",
+            "later finished than",
+            "finished than later"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «finished later than». Trạng từ cũng có so sánh hơn, dùng khi so cách làm hay thời điểm của một việc. Trạng từ là tính từ thêm -ly luôn dùng more: more carefully, more slowly. Fast, hard, late, early thêm -er: faster, harder, later, earlier. Well thành better, badly thành worse. Sau đó vẫn dùng than.",
+            "«than» ở cuối cụm «finished later than», sau «later».",
+            "Đặt «finished» trước «later» trong cụm «finished later than».",
+            "«than» đứng sau «later» theo trật tự «finished later than»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0NPB077CQZ2XW3X7DSV-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ0NTFAEC8YRQDA29TB00",
+          "tokens": [
+            "He",
+            "speaks",
+            "better",
+            "English",
+            "than",
+            "me."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "English better than",
+            "English than better",
+            "than English better"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «English» trước «better» trong cụm «English better than». Trạng từ cũng có so sánh hơn, dùng khi so cách làm hay thời điểm của một việc. Trạng từ là tính từ thêm -ly luôn dùng more: more carefully, more slowly. Fast, hard, late, early thêm -er: faster, harder, later, earlier. Well thành better, badly thành worse. Sau đó vẫn dùng than."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "more + Adv-ly · faster / harder / later / earlier · better · worse (+ than)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0NQEGSH09S0Q99DDDJC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trạng từ cũng có so sánh hơn, dùng khi so cách làm hay thời điểm của một việc. Trạng từ là tính từ thêm -ly luôn dùng more: more carefully, more slowly. Fast, hard, late, early thêm -er: faster, harder, later, earlier. Well thành better, badly thành worse. Sau đó vẫn dùng than.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc more + Adv-ly · faster / harder / later / earlier · better · worse (+ than)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0NS9CWE99VSVPE53DZW": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0NS9CWE99VSVPE53DZX": [
+            {
+              "start": 12,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0NTFAEC8YRQDA29TB00": [
+            {
+              "start": 10,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0PCN73ZH58PPJN9SSBK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0PCN73ZH58PPJN9SSBK-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0PEBV69P2FJZPXRVWZX",
+          "blankStart": 25,
+          "blankEnd": 37,
+          "options": [
+            "old than the",
+            "than old the",
+            "than the old",
+            "the than old"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«old» ở cuối cụm «than the old», sau «the».",
+            "«old» đứng sau «the» theo trật tự «than the old».",
+            "Trong câu này dùng «than the old». Đuôi -er và more cùng mang nghĩa \"hơn\"; đuôi -est và the most cùng mang nghĩa \"nhất\". Vì vậy khi so sánh, chỉ dùng một trong hai cách, không dùng cả hai cùng lúc. Đã thêm -er thì không thêm more (bigger, không phải more bigger); đã thêm -est thì không thêm most (the tallest, không phải the most tallest).",
+            "Đặt «than» trước «the» trong cụm «than the old»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0PCN73ZH58PPJN9SSBK-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0PFART3Y9Z0NVE748NK",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "is the fastest",
+            "fastest is the",
+            "the is fastest",
+            "is fastest the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is the fastest». Đuôi -er và more cùng mang nghĩa \"hơn\"; đuôi -est và the most cùng mang nghĩa \"nhất\". Vì vậy khi so sánh, chỉ dùng một trong hai cách, không dùng cả hai cùng lúc. Đã thêm -er thì không thêm more (bigger, không phải more bigger); đã thêm -est thì không thêm most (the tallest, không phải the most tallest).",
+            "«fastest» ở cuối cụm «is the fastest», sau «the».",
+            "Đặt «is» trước «the» trong cụm «is the fastest».",
+            "«fastest» đứng sau «the» theo trật tự «is the fastest»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0PCN73ZH58PPJN9SSBK-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0PR9HHE4J924FQGPEZJ",
+          "tokens": [
+            "This",
+            "exercise",
+            "is",
+            "much",
+            "easier",
+            "the",
+            "than",
+            "last",
+            "one."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "than last the",
+            "than the last",
+            "last than the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «than» trước «the» trong cụm «than the last». Đuôi -er và more cùng mang nghĩa \"hơn\"; đuôi -est và the most cùng mang nghĩa \"nhất\". Vì vậy khi so sánh, chỉ dùng một trong hai cách, không dùng cả hai cùng lúc. Đã thêm -er thì không thêm more (bigger, không phải more bigger); đã thêm -est thì không thêm most (the tallest, không phải the most tallest)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adj-er hoặc more + Adj · Adj-est hoặc the most + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0PDDV9RYEFG0ZRX53E1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đuôi -er và more cùng mang nghĩa \"hơn\"; đuôi -est và the most cùng mang nghĩa \"nhất\". Vì vậy khi so sánh, chỉ dùng một trong hai cách, không dùng cả hai cùng lúc. Đã thêm -er thì không thêm more (bigger, không phải more bigger); đã thêm -est thì không thêm most (the tallest, không phải the most tallest).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adj-er hoặc more + Adj · Adj-est hoặc the most + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0PEBV69P2FJZPXRVWZX": [
+            {
+              "start": 25,
+              "end": 37,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0PFART3Y9Z0NVE748NK": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0PR9HHE4J924FQGPEZJ": [
+            {
+              "start": 29,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ0KG8EZNFQRVWHRSQQ9T",
+        "sourceKey": "mixed-01M9EYZ0KG8EZNFQRVWHRSQQ9T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0KG8EZNFQRVWHRSQQ9T",
+        "sourceKey": "mixed-01M9EYZ0KG8EZNFQRVWHRSQQ9T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0M6THYA2PZTMDVC7TD8",
+        "sourceKey": "mixed-01M9EYZ0M6THYA2PZTMDVC7TD8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0M6THYA2PZTMDVC7TD8",
+        "sourceKey": "mixed-01M9EYZ0M6THYA2PZTMDVC7TD8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0MY8E8E4485ZZVA30GC",
+        "sourceKey": "mixed-01M9EYZ0MY8E8E4485ZZVA30GC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0MY8E8E4485ZZVA30GC",
+        "sourceKey": "mixed-01M9EYZ0MY8E8E4485ZZVA30GC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0NPB077CQZ2XW3X7DSV",
+        "sourceKey": "mixed-01M9EYZ0NPB077CQZ2XW3X7DSV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0NPB077CQZ2XW3X7DSV",
+        "sourceKey": "mixed-01M9EYZ0NPB077CQZ2XW3X7DSV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0PCN73ZH58PPJN9SSBK",
+        "sourceKey": "mixed-01M9EYZ0PCN73ZH58PPJN9SSBK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0PCN73ZH58PPJN9SSBK",
+        "sourceKey": "mixed-01M9EYZ0PCN73ZH58PPJN9SSBK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

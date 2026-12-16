@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-adverb-position",
+  "lessonId": "01M9M3J6JF7HZ52JQZ0PVCW053",
+  "sourceSha256": "f1f6427bc8395ed310b3a718e2c2a5bbf239eb092eb6e1803397f2f0e518b046",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J6JF7HZ52JQZ0PVCW054",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6JF7HZ52JQZ0PVCW054-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6JF7HZ52JQZ0PVCW058",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "has been always",
+            "been has always",
+            "has always been",
+            "always has been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» đứng sau «always» theo trật tự «has always been».",
+            "«been» ở cuối cụm «has always been», sau «always».",
+            "Trong câu này dùng «has always been». Trạng từ giữa câu như always, usually, often, sometimes, never đứng sát động từ. Với động từ thường, nó đứng trước động từ: She often works late. Với be, trợ động từ (do, have, will) và động từ khuyết thiếu (can, should), nó đứng ngay sau từ đó, đúng chỗ của not: He is always on time. Khi phần động từ có hai từ như has been, will be, trạng từ đứng sau từ đầu tiên: She has always lived here.",
+            "Đặt «has» trước «always» trong cụm «has always been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6JF7HZ52JQZ0PVCW054-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6JSZ1EASPC94C8J7KRV",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "has never been",
+            "has been never",
+            "been has never",
+            "never has been"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has never been». Trạng từ giữa câu như always, usually, often, sometimes, never đứng sát động từ. Với động từ thường, nó đứng trước động từ: She often works late. Với be, trợ động từ (do, have, will) và động từ khuyết thiếu (can, should), nó đứng ngay sau từ đó, đúng chỗ của not: He is always on time. Khi phần động từ có hai từ như has been, will be, trạng từ đứng sau từ đầu tiên: She has always lived here.",
+            "«been» đứng sau «never» theo trật tự «has never been».",
+            "«been» ở cuối cụm «has never been», sau «never».",
+            "Đặt «has» trước «never» trong cụm «has never been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6JF7HZ52JQZ0PVCW054-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6JWPYRPZ60QG8QEA4Z0",
+          "tokens": [
+            "Anna",
+            "always",
+            "has",
+            "been",
+            "good",
+            "at",
+            "maths."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "been has always",
+            "has always been",
+            "has been always"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «has» trước «always» trong cụm «has always been». Trạng từ giữa câu như always, usually, often, sometimes, never đứng sát động từ. Với động từ thường, nó đứng trước động từ: She often works late. Với be, trợ động từ (do, have, will) và động từ khuyết thiếu (can, should), nó đứng ngay sau từ đó, đúng chỗ của not: He is always on time. Khi phần động từ có hai từ như has been, will be, trạng từ đứng sau từ đầu tiên: She has always lived here."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + Adv + V · S + be/can/will + Adv · S + has + Adv + been/V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6JF7HZ52JQZ0PVCW055",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trạng từ giữa câu như always, usually, often, sometimes, never đứng sát động từ. Với động từ thường, nó đứng trước động từ: She often works late. Với be, trợ động từ (do, have, will) và động từ khuyết thiếu (can, should), nó đứng ngay sau từ đó, đúng chỗ của not: He is always on time. Khi phần động từ có hai từ như has been, will be, trạng từ đứng sau từ đầu tiên: She has always lived here.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + Adv + V · S + be/can/will + Adv · S + has + Adv + been/V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6JF7HZ52JQZ0PVCW058": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6JWPYRPZ60QG8QEA4Z3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6JWPYRPZ60QG8QEA4Z3-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6JWPYRPZ60QG8QEA4Z4",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "read contract the",
+            "the read contract",
+            "contract read the",
+            "read the contract"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«contract» đứng sau «the» theo trật tự «read the contract».",
+            "Đặt «read» trước «the» trong cụm «read the contract».",
+            "«contract» ở cuối cụm «read the contract», sau «the».",
+            "Trong câu này dùng «read the contract». Trạng từ và cụm từ chỉ cách thức (carefully, by taxi), nơi chốn (at the office, there) và thời gian (yesterday, last week) thường đứng cuối câu, sau động từ và tân ngữ. Khi có nhiều cụm, xếp theo thứ tự cách thức → nơi chốn → thời gian, nên thời gian thường đứng sau cùng: She worked hard at the office yesterday. Muốn mở đầu bằng thời gian, chẳng hạn khi bắt đầu kể chuyện, bạn đưa cụm thời gian lên đầu câu và thường thêm dấu phẩy: Last Monday, our system stopped working."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6JWPYRPZ60QG8QEA4Z3-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6K2S5WETSCBDKNQR9X0",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "had lunch at",
+            "lunch had at",
+            "had at lunch",
+            "at had lunch"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «had lunch at». Trạng từ và cụm từ chỉ cách thức (carefully, by taxi), nơi chốn (at the office, there) và thời gian (yesterday, last week) thường đứng cuối câu, sau động từ và tân ngữ. Khi có nhiều cụm, xếp theo thứ tự cách thức → nơi chốn → thời gian, nên thời gian thường đứng sau cùng: She worked hard at the office yesterday. Muốn mở đầu bằng thời gian, chẳng hạn khi bắt đầu kể chuyện, bạn đưa cụm thời gian lên đầu câu và thường thêm dấu phẩy: Last Monday, our system stopped working.",
+            "Đặt «had» trước «lunch» trong cụm «had lunch at».",
+            "«at» đứng sau «lunch» theo trật tự «had lunch at».",
+            "«at» ở cuối cụm «had lunch at», sau «lunch»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6JWPYRPZ60QG8QEA4Z3-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J6K2S5WETSCBDKNQR9X1",
+          "tokens": [
+            "The",
+            "manager",
+            "new",
+            "spoke",
+            "very",
+            "clearly",
+            "at",
+            "the",
+            "meeting",
+            "this",
+            "morning."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "new spoke manager",
+            "spoke new manager",
+            "new manager spoke"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «new» trước «manager» trong cụm «new manager spoke». Trạng từ và cụm từ chỉ cách thức (carefully, by taxi), nơi chốn (at the office, there) và thời gian (yesterday, last week) thường đứng cuối câu, sau động từ và tân ngữ. Khi có nhiều cụm, xếp theo thứ tự cách thức → nơi chốn → thời gian, nên thời gian thường đứng sau cùng: She worked hard at the office yesterday. Muốn mở đầu bằng thời gian, chẳng hạn khi bắt đầu kể chuyện, bạn đưa cụm thời gian lên đầu câu và thường thêm dấu phẩy: Last Monday, our system stopped working."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + (O) + cách thức + nơi chốn + thời gian · thời gian, S + V + (O)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6JWPYRPZ60QG8QEA4Z4",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trạng từ và cụm từ chỉ cách thức (carefully, by taxi), nơi chốn (at the office, there) và thời gian (yesterday, last week) thường đứng cuối câu, sau động từ và tân ngữ. Khi có nhiều cụm, xếp theo thứ tự cách thức → nơi chốn → thời gian, nên thời gian thường đứng sau cùng: She worked hard at the office yesterday. Muốn mở đầu bằng thời gian, chẳng hạn khi bắt đầu kể chuyện, bạn đưa cụm thời gian lên đầu câu và thường thêm dấu phẩy: Last Monday, our system stopped working.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + (O) + cách thức + nơi chốn + thời gian · thời gian, S + V + (O)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6JWPYRPZ60QG8QEA4Z4": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6K2S5WETSCBDKNQR9X0": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6K2S5WETSCBDKNQR9X1": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6KF9E3BHNV31GNN12WA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6KF9E3BHNV31GNN12WA-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6KG521KRK6722ZQ35GR",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "no Hoa longer",
+            "Hoa longer no",
+            "longer Hoa no",
+            "Hoa no longer"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «Hoa» trước «no» trong cụm «Hoa no longer».",
+            "«longer» đứng sau «no» theo trật tự «Hoa no longer».",
+            "«longer» ở cuối cụm «Hoa no longer», sau «no».",
+            "Trong câu này dùng «Hoa no longer». Still nghĩa là vẫn còn, đứng giữa câu như always: trước động từ thường, sau be: Is it still raining? Muốn nói một việc trước đây có mà nay không còn, bạn dùng no longer, đứng giữa câu và động từ giữ dạng khẳng định: He no longer works here. Cách nói cùng nghĩa là not … any more (hoặc not … any longer): not đi với trợ động từ hay be, còn any more đứng cuối câu: He doesn't work here any more."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6KF9E3BHNV31GNN12WA-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6KH1ZH1AE7MXPADDV7B",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "is no longer",
+            "no is longer",
+            "is longer no",
+            "longer is no"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is no longer». Still nghĩa là vẫn còn, đứng giữa câu như always: trước động từ thường, sau be: Is it still raining? Muốn nói một việc trước đây có mà nay không còn, bạn dùng no longer, đứng giữa câu và động từ giữ dạng khẳng định: He no longer works here. Cách nói cùng nghĩa là not … any more (hoặc not … any longer): not đi với trợ động từ hay be, còn any more đứng cuối câu: He doesn't work here any more.",
+            "Đặt «is» trước «no» trong cụm «is no longer».",
+            "«longer» đứng sau «no» theo trật tự «is no longer».",
+            "«longer» ở cuối cụm «is no longer», sau «no»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6KF9E3BHNV31GNN12WA-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6KM4Q3Z0RDGWH0K5J2V",
+          "tokens": [
+            "We",
+            "longer",
+            "no",
+            "accept",
+            "cash",
+            "payments."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "no longer accept",
+            "no accept longer",
+            "accept no longer"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «no» trước «longer» trong cụm «no longer accept». Still nghĩa là vẫn còn, đứng giữa câu như always: trước động từ thường, sau be: Is it still raining? Muốn nói một việc trước đây có mà nay không còn, bạn dùng no longer, đứng giữa câu và động từ giữ dạng khẳng định: He no longer works here. Cách nói cùng nghĩa là not … any more (hoặc not … any longer): not đi với trợ động từ hay be, còn any more đứng cuối câu: He doesn't work here any more."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + still + V · S + be + still ↔ S + no longer + V · S + don't/isn't + V + any more",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6KF9E3BHNV31GNN12WB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Still nghĩa là vẫn còn, đứng giữa câu như always: trước động từ thường, sau be: Is it still raining? Muốn nói một việc trước đây có mà nay không còn, bạn dùng no longer, đứng giữa câu và động từ giữ dạng khẳng định: He no longer works here. Cách nói cùng nghĩa là not … any more (hoặc not … any longer): not đi với trợ động từ hay be, còn any more đứng cuối câu: He doesn't work here any more.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + still + V · S + be + still ↔ S + no longer + V · S + don't/isn't + V + any more."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6KG521KRK6722ZQ35GR": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6KH1ZH1AE7MXPADDV7B": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6KQRFYRHDMDA2FFRYQR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6KQRFYRHDMDA2FFRYQR-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6KQRFYRHDMDA2FFRYQT",
+          "blankStart": 8,
+          "blankEnd": 19,
+          "options": [
+            "pay by only",
+            "only pay by",
+            "pay only by",
+            "by pay only"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«by» đứng sau «only» theo trật tự «pay only by».",
+            "Đặt «pay» trước «only» trong cụm «pay only by».",
+            "Trong câu này dùng «pay only by». Only (chỉ) và even (ngay cả, thậm chí) đứng ngay trước phần muốn nhấn, nên đổi chỗ là đổi nghĩa: Only Lan replied là chỉ mình Lan trả lời, còn Lan replied only to me là Lan chỉ trả lời mỗi tôi. Khi nhấn cả việc làm, only và even đứng giữa câu như always: He even stayed late. Also, too và as well đều nghĩa là cũng: also đứng giữa câu (trước động từ thường, sau be), còn too và as well đứng cuối câu khẳng định: I also speak French = I speak French too.",
+            "«by» ở cuối cụm «pay only by», sau «only»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6KQRFYRHDMDA2FFRYQR-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J6KQRFYRHDMDA2FFRYQX",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "hotel has also",
+            "also hotel has",
+            "hotel also has",
+            "has hotel also"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«has» đứng sau «also» theo trật tự «hotel also has».",
+            "Đặt «hotel» trước «also» trong cụm «hotel also has».",
+            "Trong câu này dùng «hotel also has». Only (chỉ) và even (ngay cả, thậm chí) đứng ngay trước phần muốn nhấn, nên đổi chỗ là đổi nghĩa: Only Lan replied là chỉ mình Lan trả lời, còn Lan replied only to me là Lan chỉ trả lời mỗi tôi. Khi nhấn cả việc làm, only và even đứng giữa câu như always: He even stayed late. Also, too và as well đều nghĩa là cũng: also đứng giữa câu (trước động từ thường, sau be), còn too và as well đứng cuối câu khẳng định: I also speak French = I speak French too.",
+            "«has» ở cuối cụm «hotel also has», sau «also»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6KQRFYRHDMDA2FFRYQR-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J6KQRFYRHDMDA2FFRYR0",
+          "tokens": [
+            "The",
+            "museum",
+            "is",
+            "only",
+            "open",
+            "on",
+            "weekdays."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "on open only",
+            "open on only",
+            "open only on"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «open» trước «only» trong cụm «open only on». Only (chỉ) và even (ngay cả, thậm chí) đứng ngay trước phần muốn nhấn, nên đổi chỗ là đổi nghĩa: Only Lan replied là chỉ mình Lan trả lời, còn Lan replied only to me là Lan chỉ trả lời mỗi tôi. Khi nhấn cả việc làm, only và even đứng giữa câu như always: He even stayed late. Also, too và as well đều nghĩa là cũng: also đứng giữa câu (trước động từ thường, sau be), còn too và as well đứng cuối câu khẳng định: I also speak French = I speak French too."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "only/even + phần được nhấn · S + also + V · be + also ↔ S + V + O + too/as well",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6KQRFYRHDMDA2FFRYQS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Only (chỉ) và even (ngay cả, thậm chí) đứng ngay trước phần muốn nhấn, nên đổi chỗ là đổi nghĩa: Only Lan replied là chỉ mình Lan trả lời, còn Lan replied only to me là Lan chỉ trả lời mỗi tôi. Khi nhấn cả việc làm, only và even đứng giữa câu như always: He even stayed late. Also, too và as well đều nghĩa là cũng: also đứng giữa câu (trước động từ thường, sau be), còn too và as well đứng cuối câu khẳng định: I also speak French = I speak French too.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc only/even + phần được nhấn · S + also + V · be + also ↔ S + V + O + too/as well."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6KQRFYRHDMDA2FFRYQT": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6KQRFYRHDMDA2FFRYQX": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J6M65TMDVAD88K3823Q8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J6M65TMDVAD88K3823Q8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J6M65TMDVAD88K3823Q9",
+          "blankStart": 4,
+          "blankEnd": 25,
+          "options": [
+            "meeting probably will",
+            "meeting will probably",
+            "probably meeting will",
+            "will meeting probably"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«probably» đứng sau «will» theo trật tự «meeting will probably».",
+            "Trong câu này dùng «meeting will probably». Perhaps (có lẽ), probably (chắc là) và definitely (chắc chắn) cho biết bạn chắc đến mức nào về điều mình nói. Trong câu khẳng định, probably và definitely đứng giữa câu, sau will hoặc be: She'll probably be late. Trong câu phủ định, chúng đứng trước won't, isn't, doesn't vì chúng nói mức chắc chắn của cả ý phủ định: He probably won't come. Perhaps thì thường đứng đầu câu: Perhaps the train is late.",
+            "«probably» ở cuối cụm «meeting will probably», sau «will».",
+            "Đặt «meeting» trước «will» trong cụm «meeting will probably»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J6M65TMDVAD88K3823Q8-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6MBA3D7F36D1CQJP5VP",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "sales will probably",
+            "sales probably will",
+            "will sales probably",
+            "probably sales will"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «sales will probably». Perhaps (có lẽ), probably (chắc là) và definitely (chắc chắn) cho biết bạn chắc đến mức nào về điều mình nói. Trong câu khẳng định, probably và definitely đứng giữa câu, sau will hoặc be: She'll probably be late. Trong câu phủ định, chúng đứng trước won't, isn't, doesn't vì chúng nói mức chắc chắn của cả ý phủ định: He probably won't come. Perhaps thì thường đứng đầu câu: Perhaps the train is late.",
+            "«probably» đứng sau «will» theo trật tự «sales will probably».",
+            "Đặt «sales» trước «will» trong cụm «sales will probably».",
+            "«probably» ở cuối cụm «sales will probably», sau «will»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J6M65TMDVAD88K3823Q8-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J6MBA3D7F36D1CQJP5W0",
+          "tokens": [
+            "It",
+            "probably",
+            "will",
+            "be",
+            "sunny",
+            "tomorrow."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "be will probably",
+            "will be probably",
+            "will probably be"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «probably» trong cụm «will probably be». Perhaps (có lẽ), probably (chắc là) và definitely (chắc chắn) cho biết bạn chắc đến mức nào về điều mình nói. Trong câu khẳng định, probably và definitely đứng giữa câu, sau will hoặc be: She'll probably be late. Trong câu phủ định, chúng đứng trước won't, isn't, doesn't vì chúng nói mức chắc chắn của cả ý phủ định: He probably won't come. Perhaps thì thường đứng đầu câu: Perhaps the train is late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "will + probably/definitely + V ↔ probably/definitely + won't + V · perhaps + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6M65TMDVAD88K3823Q9",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Perhaps (có lẽ), probably (chắc là) và definitely (chắc chắn) cho biết bạn chắc đến mức nào về điều mình nói. Trong câu khẳng định, probably và definitely đứng giữa câu, sau will hoặc be: She'll probably be late. Trong câu phủ định, chúng đứng trước won't, isn't, doesn't vì chúng nói mức chắc chắn của cả ý phủ định: He probably won't come. Perhaps thì thường đứng đầu câu: Perhaps the train is late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc will + probably/definitely + V ↔ probably/definitely + won't + V · perhaps + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6M65TMDVAD88K3823Q9": [
+            {
+              "start": 4,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J6JF7HZ52JQZ0PVCW054",
+        "sourceKey": "mixed-01M9M3J6JF7HZ52JQZ0PVCW054-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6JF7HZ52JQZ0PVCW054",
+        "sourceKey": "mixed-01M9M3J6JF7HZ52JQZ0PVCW054-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6JWPYRPZ60QG8QEA4Z3",
+        "sourceKey": "mixed-01M9M3J6JWPYRPZ60QG8QEA4Z3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6JWPYRPZ60QG8QEA4Z3",
+        "sourceKey": "mixed-01M9M3J6JWPYRPZ60QG8QEA4Z3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6KF9E3BHNV31GNN12WA",
+        "sourceKey": "mixed-01M9M3J6KF9E3BHNV31GNN12WA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6KF9E3BHNV31GNN12WA",
+        "sourceKey": "mixed-01M9M3J6KF9E3BHNV31GNN12WA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6KQRFYRHDMDA2FFRYQR",
+        "sourceKey": "mixed-01M9M3J6KQRFYRHDMDA2FFRYQR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6KQRFYRHDMDA2FFRYQR",
+        "sourceKey": "mixed-01M9M3J6KQRFYRHDMDA2FFRYQR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J6M65TMDVAD88K3823Q8",
+        "sourceKey": "mixed-01M9M3J6M65TMDVAD88K3823Q8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J6M65TMDVAD88K3823Q8",
+        "sourceKey": "mixed-01M9M3J6M65TMDVAD88K3823Q8-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

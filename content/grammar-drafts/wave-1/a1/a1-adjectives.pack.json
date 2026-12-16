@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-adjectives",
+  "lessonId": "01M94NSK390A2HZWC3QWWP1E45",
+  "sourceSha256": "6479e8028045853a101b097604fc7b5cca7879a27d6dc7fbafc7efb714a21e59",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSK390A2HZWC3QWWP1E46",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK390A2HZWC3QWWP1E46-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK3BTZ11ZT8ET84PF8PV",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "an drives old",
+            "drives old an",
+            "old drives an",
+            "drives an old"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «drives» trước «an» trong cụm «drives an old».",
+            "«old» đứng sau «an» theo trật tự «drives an old».",
+            "«old» ở cuối cụm «drives an old», sau «an».",
+            "Trong câu này dùng «drives an old». Khi tính từ đi liền với danh từ, nó đứng ngay TRƯỚC danh từ: a new phone, black shoes. Nếu có mạo từ thì mạo từ đứng đầu cụm, rồi tới tính từ, rồi tới danh từ. Lúc này a hay an chọn theo âm đầu của tính từ, vì tính từ mới là từ đứng ngay sau: a big office, an old computer."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK390A2HZWC3QWWP1E46-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M94NSK3EW96R6GSJFB1RXDRW",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "an has orange",
+            "has an orange",
+            "has orange an",
+            "orange has an"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «has» trước «an» trong cụm «has an orange».",
+            "Trong câu này dùng «has an orange». Khi tính từ đi liền với danh từ, nó đứng ngay TRƯỚC danh từ: a new phone, black shoes. Nếu có mạo từ thì mạo từ đứng đầu cụm, rồi tới tính từ, rồi tới danh từ. Lúc này a hay an chọn theo âm đầu của tính từ, vì tính từ mới là từ đứng ngay sau: a big office, an old computer.",
+            "«orange» đứng sau «an» theo trật tự «has an orange».",
+            "«orange» ở cuối cụm «has an orange», sau «an»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK390A2HZWC3QWWP1E46-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M94NSK3GX5J4GWJ92E1FKA1B",
+          "tokens": [
+            "This",
+            "an",
+            "is",
+            "easy",
+            "job."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is easy an",
+            "is an easy",
+            "easy is an"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «an» trong cụm «is an easy». Khi tính từ đi liền với danh từ, nó đứng ngay TRƯỚC danh từ: a new phone, black shoes. Nếu có mạo từ thì mạo từ đứng đầu cụm, rồi tới tính từ, rồi tới danh từ. Lúc này a hay an chọn theo âm đầu của tính từ, vì tính từ mới là từ đứng ngay sau: a big office, an old computer."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(a / an / the) + Adj + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK3AF4MTNSVYCJ9XZZ7H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi tính từ đi liền với danh từ, nó đứng ngay TRƯỚC danh từ: a new phone, black shoes. Nếu có mạo từ thì mạo từ đứng đầu cụm, rồi tới tính từ, rồi tới danh từ. Lúc này a hay an chọn theo âm đầu của tính từ, vì tính từ mới là từ đứng ngay sau: a big office, an old computer.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (a / an / the) + Adj + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK3BTZ11ZT8ET84PF8PV": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK3EW96R6GSJFB1RXDRW": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK3W9KAEVEZ6S2AHBHX4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK3W9KAEVEZ6S2AHBHX4-0",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSK3W9KAEVEZ6S2AHBHXE",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "is weather cold",
+            "weather cold is",
+            "cold weather is",
+            "weather is cold"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «weather» trước «is» trong cụm «weather is cold».",
+            "«cold» đứng sau «is» theo trật tự «weather is cold».",
+            "«cold» ở cuối cụm «weather is cold», sau «is».",
+            "Trong câu này dùng «weather is cold». Tính từ cũng hay đứng sau am, is, are để nói chủ ngữ thế nào: The room is clean. Khi đó sau tính từ không cần danh từ. Nếu sau be chỉ có tính từ thì không dùng a / an: She is friendly. Chỉ khi có thêm danh từ đếm được số ít mới cần a / an: She is a friendly person."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK3W9KAEVEZ6S2AHBHX4-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSK44TS2YN4CWWMPY8FHZ",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "is a quiet",
+            "quiet is a",
+            "is quiet a",
+            "a is quiet"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is a quiet». Tính từ cũng hay đứng sau am, is, are để nói chủ ngữ thế nào: The room is clean. Khi đó sau tính từ không cần danh từ. Nếu sau be chỉ có tính từ thì không dùng a / an: She is friendly. Chỉ khi có thêm danh từ đếm được số ít mới cần a / an: She is a friendly person.",
+            "«quiet» ở cuối cụm «is a quiet», sau «a».",
+            "«quiet» đứng sau «a» theo trật tự «is a quiet».",
+            "Đặt «is» trước «a» trong cụm «is a quiet»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK3W9KAEVEZ6S2AHBHX4-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSK450ACDPGZ6YA50X69M",
+          "tokens": [
+            "Peter",
+            "an",
+            "is",
+            "excellent",
+            "driver."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is excellent an",
+            "excellent is an",
+            "is an excellent"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «an» trong cụm «is an excellent». Tính từ cũng hay đứng sau am, is, are để nói chủ ngữ thế nào: The room is clean. Khi đó sau tính từ không cần danh từ. Nếu sau be chỉ có tính từ thì không dùng a / an: She is friendly. Chỉ khi có thêm danh từ đếm được số ít mới cần a / an: She is a friendly person."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are + Adj",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK3W9KAEVEZ6S2AHBHX5",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Tính từ cũng hay đứng sau am, is, are để nói chủ ngữ thế nào: The room is clean. Khi đó sau tính từ không cần danh từ. Nếu sau be chỉ có tính từ thì không dùng a / an: She is friendly. Chỉ khi có thêm danh từ đếm được số ít mới cần a / an: She is a friendly person.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are + Adj."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M94NSK4CD084XN2KZHGCF32J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK4CD084XN2KZHGCF32J-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSK4G31PFWJ2BHHMEQWZQ",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "are two sisters",
+            "two are sisters",
+            "two sisters are",
+            "sisters two are"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«are» ở cuối cụm «two sisters are», sau «sisters».",
+            "«are» đứng sau «sisters» theo trật tự «two sisters are».",
+            "Trong câu này dùng «two sisters are». Danh từ số nhiều thêm -s, còn tính từ thì không đổi theo số ít hay số nhiều. Dù mô tả một hay nhiều người, nhiều vật, tính từ vẫn giữ nguyên: a new chair → two new chairs; The chair is new → The chairs are new. Việc báo số nhiều là của danh từ và của are.",
+            "Đặt «two» trước «sisters» trong cụm «two sisters are»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK4CD084XN2KZHGCF32J-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSK4F0T3FNEA1THNNZC1A",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "are Mai good",
+            "Mai good are",
+            "good Mai are",
+            "Mai are good"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «Mai» trước «are» trong cụm «Mai are good».",
+            "«good» đứng sau «are» theo trật tự «Mai are good».",
+            "«good» ở cuối cụm «Mai are good», sau «are».",
+            "Trong câu này dùng «Mai are good». Danh từ số nhiều thêm -s, còn tính từ thì không đổi theo số ít hay số nhiều. Dù mô tả một hay nhiều người, nhiều vật, tính từ vẫn giữ nguyên: a new chair → two new chairs; The chair is new → The chairs are new. Việc báo số nhiều là của danh từ và của are."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK4CD084XN2KZHGCF32J-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M94NSK4HXSM7NP8ZRN0HACK3",
+          "tokens": [
+            "I",
+            "the",
+            "like",
+            "blue",
+            "shirts."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "like the blue",
+            "blue like the",
+            "like blue the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «like» trước «the» trong cụm «like the blue». Danh từ số nhiều thêm -s, còn tính từ thì không đổi theo số ít hay số nhiều. Dù mô tả một hay nhiều người, nhiều vật, tính từ vẫn giữ nguyên: a new chair → two new chairs; The chair is new → The chairs are new. Việc báo số nhiều là của danh từ và của are."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a big N → two big Ns · the Ns are big",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK4D1QRK1M1X4B2EKJA0",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Danh từ số nhiều thêm -s, còn tính từ thì không đổi theo số ít hay số nhiều. Dù mô tả một hay nhiều người, nhiều vật, tính từ vẫn giữ nguyên: a new chair → two new chairs; The chair is new → The chairs are new. Việc báo số nhiều là của danh từ và của are.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a big N → two big Ns · the Ns are big."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK4G31PFWJ2BHHMEQWZQ": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK4F0T3FNEA1THNNZC1A": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSK4WW5WSDHNQWZVHK0MS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSK4WW5WSDHNQWZVHK0MS-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK4X4210T4ADGVV1V725",
+          "blankStart": 12,
+          "blankEnd": 23,
+          "options": [
+            "is very bad",
+            "is bad very",
+            "very is bad",
+            "bad is very"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is very bad». Very nghĩa là rất, dùng để làm tính từ mạnh hơn: busy là bận, very busy là rất bận. Very luôn đứng ngay trước tính từ. Khi có mạo từ và danh từ, very nằm giữa mạo từ và tính từ: a very good idea.",
+            "«bad» đứng sau «very» theo trật tự «is very bad».",
+            "Đặt «is» trước «very» trong cụm «is very bad».",
+            "«bad» ở cuối cụm «is very bad», sau «very»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSK4WW5WSDHNQWZVHK0MS-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK4X4210T4ADGVV1V726",
+          "blankStart": 10,
+          "blankEnd": 21,
+          "options": [
+            "a good very",
+            "very a good",
+            "a very good",
+            "good a very"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«good» đứng sau «very» theo trật tự «a very good».",
+            "Đặt «a» trước «very» trong cụm «a very good».",
+            "Trong câu này dùng «a very good». Very nghĩa là rất, dùng để làm tính từ mạnh hơn: busy là bận, very busy là rất bận. Very luôn đứng ngay trước tính từ. Khi có mạo từ và danh từ, very nằm giữa mạo từ và tính từ: a very good idea.",
+            "«good» ở cuối cụm «a very good», sau «very»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSK4WW5WSDHNQWZVHK0MS-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSK4Y2PKWCA2AJK77PHJV",
+          "tokens": [
+            "It's",
+            "very",
+            "a",
+            "old",
+            "building."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a old very",
+            "a very old",
+            "old a very"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «a» trước «very» trong cụm «a very old». Very nghĩa là rất, dùng để làm tính từ mạnh hơn: busy là bận, very busy là rất bận. Very luôn đứng ngay trước tính từ. Khi có mạo từ và danh từ, very nằm giữa mạo từ và tính từ: a very good idea."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + very + Adj · a + very + Adj + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSK4X4210T4ADGVV1V725",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Very nghĩa là rất, dùng để làm tính từ mạnh hơn: busy là bận, very busy là rất bận. Very luôn đứng ngay trước tính từ. Khi có mạo từ và danh từ, very nằm giữa mạo từ và tính từ: a very good idea.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + very + Adj · a + very + Adj + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSK4X4210T4ADGVV1V725": [
+            {
+              "start": 12,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK4X4210T4ADGVV1V726": [
+            {
+              "start": 10,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSK4Y2PKWCA2AJK77PHJV": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSK390A2HZWC3QWWP1E46",
+        "sourceKey": "mixed-01M94NSK390A2HZWC3QWWP1E46-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK390A2HZWC3QWWP1E46",
+        "sourceKey": "mixed-01M94NSK390A2HZWC3QWWP1E46-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK3W9KAEVEZ6S2AHBHX4",
+        "sourceKey": "mixed-01M94NSK3W9KAEVEZ6S2AHBHX4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK3W9KAEVEZ6S2AHBHX4",
+        "sourceKey": "mixed-01M94NSK3W9KAEVEZ6S2AHBHX4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK4CD084XN2KZHGCF32J",
+        "sourceKey": "mixed-01M94NSK4CD084XN2KZHGCF32J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK4CD084XN2KZHGCF32J",
+        "sourceKey": "mixed-01M94NSK4CD084XN2KZHGCF32J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSK4WW5WSDHNQWZVHK0MS",
+        "sourceKey": "mixed-01M94NSK4WW5WSDHNQWZVHK0MS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSK4WW5WSDHNQWZVHK0MS",
+        "sourceKey": "mixed-01M94NSK4WW5WSDHNQWZVHK0MS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

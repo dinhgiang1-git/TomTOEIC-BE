@@ -1,0 +1,956 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-although-despite",
+  "lessonId": "01M9M3J5YSTM72XPVTVRC48ND0",
+  "sourceSha256": "16e7633e4ceaba0b5a31076b1e40889f5cdbd56cd2486bcdb433a550b6a37e77",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5YSTM72XPVTVRC48ND1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5YSTM72XPVTVRC48ND1-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5YSTM72XPVTVRC48ND3",
+          "blankStart": 15,
+          "blankEnd": 33,
+          "options": [
+            "beach the although",
+            "although beach the",
+            "the beach although",
+            "beach although the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» đứng sau «although» theo trật tự «beach although the».",
+            "Đặt «beach» trước «although» trong cụm «beach although the».",
+            "«the» ở cuối cụm «beach although the», sau «although».",
+            "Trong câu này dùng «beach although the». Dùng although khi kể hai việc mà việc thứ hai làm người nghe bất ngờ. Vế có although nêu một sự việc, còn mệnh đề chính (vế còn lại) nói điều vẫn xảy ra dù có sự việc đó. Ví dụ: Although the hotel was expensive, we stayed there for a week."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5YSTM72XPVTVRC48ND1-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5YSTM72XPVTVRC48ND6",
+          "blankStart": 18,
+          "blankEnd": 33,
+          "options": [
+            "job he although",
+            "job although he",
+            "although job he",
+            "he job although"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«he» đứng sau «although» theo trật tự «job although he».",
+            "Trong câu này dùng «job although he». Dùng although khi kể hai việc mà việc thứ hai làm người nghe bất ngờ. Vế có although nêu một sự việc, còn mệnh đề chính (vế còn lại) nói điều vẫn xảy ra dù có sự việc đó. Ví dụ: Although the hotel was expensive, we stayed there for a week.",
+            "Đặt «job» trước «although» trong cụm «job although he».",
+            "«he» ở cuối cụm «job although he», sau «although»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5YSTM72XPVTVRC48ND1-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5YSTM72XPVTVRC48ND9",
+          "tokens": [
+            "I",
+            "bought",
+            "the",
+            "although",
+            "laptop",
+            "it",
+            "was",
+            "quite",
+            "expensive."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "laptop although it",
+            "laptop it although",
+            "it laptop although"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «laptop» trước «although» trong cụm «laptop although it». Dùng although khi kể hai việc mà việc thứ hai làm người nghe bất ngờ. Vế có although nêu một sự việc, còn mệnh đề chính (vế còn lại) nói điều vẫn xảy ra dù có sự việc đó. Ví dụ: Although the hotel was expensive, we stayed there for a week."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Although + S + V, S + V · S + V although + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5YSTM72XPVTVRC48ND2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng although khi kể hai việc mà việc thứ hai làm người nghe bất ngờ. Vế có although nêu một sự việc, còn mệnh đề chính (vế còn lại) nói điều vẫn xảy ra dù có sự việc đó. Ví dụ: Although the hotel was expensive, we stayed there for a week.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Although + S + V, S + V · S + V although + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5YSTM72XPVTVRC48ND3": [
+            {
+              "start": 15,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5YSTM72XPVTVRC48ND6": [
+            {
+              "start": 18,
+              "end": 33,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5Z40VPZJ2WJSTMD7JXP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5Z40VPZJ2WJSTMD7JXP-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J5Z40VPZJ2WJSTMD7JXT",
+          "blankStart": 10,
+          "blankEnd": 29,
+          "options": [
+            "even working though",
+            "working even though",
+            "though working even",
+            "working though even"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «working» trước «even» trong cụm «working even though».",
+            "Trong câu này dùng «working even though». Though và even though đứng đúng chỗ của although: trước một mệnh đề, ở đầu câu hay sau mệnh đề chính. Though cùng nghĩa với although nhưng hay gặp khi nói hơn. Even though nhấn mạnh hơn, cho thấy điều ở mệnh đề chính càng bất ngờ: Even though he was ill, Peter flew to Singapore for the meeting.",
+            "«though» ở cuối cụm «working even though», sau «even».",
+            "«though» đứng sau «even» theo trật tự «working even though»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5Z40VPZJ2WJSTMD7JXP-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J5Z40VPZJ2WJSTMD7JXZ",
+          "blankStart": 26,
+          "blankEnd": 45,
+          "options": [
+            "though jogging even",
+            "jogging though even",
+            "jogging even though",
+            "even jogging though"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«though» ở cuối cụm «jogging even though», sau «even».",
+            "«though» đứng sau «even» theo trật tự «jogging even though».",
+            "Trong câu này dùng «jogging even though». Though và even though đứng đúng chỗ của although: trước một mệnh đề, ở đầu câu hay sau mệnh đề chính. Though cùng nghĩa với although nhưng hay gặp khi nói hơn. Even though nhấn mạnh hơn, cho thấy điều ở mệnh đề chính càng bất ngờ: Even though he was ill, Peter flew to Singapore for the meeting.",
+            "Đặt «jogging» trước «even» trong cụm «jogging even though»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5Z40VPZJ2WJSTMD7JXP-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9M3J5ZD2H9J351B4QAC5ZRS",
+          "tokens": [
+            "She",
+            "didn't",
+            "even",
+            "complain",
+            "though",
+            "the",
+            "food",
+            "arrived",
+            "cold."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "though complain even",
+            "complain though even",
+            "complain even though"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «complain» trước «even» trong cụm «complain even though». Though và even though đứng đúng chỗ của although: trước một mệnh đề, ở đầu câu hay sau mệnh đề chính. Though cùng nghĩa với although nhưng hay gặp khi nói hơn. Even though nhấn mạnh hơn, cho thấy điều ở mệnh đề chính càng bất ngờ: Even though he was ill, Peter flew to Singapore for the meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Though + S + V, S + V · Even though + S + V, S + V · S + V (even) though + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5Z40VPZJ2WJSTMD7JXQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Though và even though đứng đúng chỗ của although: trước một mệnh đề, ở đầu câu hay sau mệnh đề chính. Though cùng nghĩa với although nhưng hay gặp khi nói hơn. Even though nhấn mạnh hơn, cho thấy điều ở mệnh đề chính càng bất ngờ: Even though he was ill, Peter flew to Singapore for the meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Though + S + V, S + V · Even though + S + V, S + V · S + V (even) though + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5Z40VPZJ2WJSTMD7JXT": [
+            {
+              "start": 10,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5ZH9ANNMZNS4Z5J0P13",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5ZH9ANNMZNS4Z5J0P13-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J5ZH9ANNMZNS4Z5J0P14",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "new office is",
+            "new is office",
+            "office new is",
+            "is new office"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «new office is». Khi nói chuyện hoặc nhắn tin, người ta hay đặt though ở cuối câu thứ hai để cho thấy câu đó trái với câu trước, nghĩa như dù vậy, nhưng mà, có điều. Ở vị trí này though không nối hai mệnh đề, hai câu đứng riêng và có dấu chấm ở giữa. Ví dụ: The hotel was a bit noisy. The breakfast was great, though.",
+            "«is» đứng sau «office» theo trật tự «new office is».",
+            "Đặt «new» trước «office» trong cụm «new office is».",
+            "«is» ở cuối cụm «new office is», sau «office»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5ZH9ANNMZNS4Z5J0P13-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J5ZH9ANNMZNS4Z5J0P15",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "like you the",
+            "the you like",
+            "you the like",
+            "you like the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «you» trước «like» trong cụm «you like the».",
+            "«the» ở cuối cụm «you like the», sau «like».",
+            "«the» đứng sau «like» theo trật tự «you like the».",
+            "Trong câu này dùng «you like the». Khi nói chuyện hoặc nhắn tin, người ta hay đặt though ở cuối câu thứ hai để cho thấy câu đó trái với câu trước, nghĩa như dù vậy, nhưng mà, có điều. Ở vị trí này though không nối hai mệnh đề, hai câu đứng riêng và có dấu chấm ở giữa. Ví dụ: The hotel was a bit noisy. The breakfast was great, though."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5ZH9ANNMZNS4Z5J0P13-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J5ZH9ANNMZNS4Z5J0P16",
+          "tokens": [
+            "I",
+            "come",
+            "can't",
+            "to",
+            "the",
+            "party.",
+            "Thanks",
+            "for",
+            "inviting",
+            "me,",
+            "though."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "can't come to",
+            "to can't come",
+            "can't to come"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «can't» trước «come» trong cụm «can't come to». Khi nói chuyện hoặc nhắn tin, người ta hay đặt though ở cuối câu thứ hai để cho thấy câu đó trái với câu trước, nghĩa như dù vậy, nhưng mà, có điều. Ở vị trí này though không nối hai mệnh đề, hai câu đứng riêng và có dấu chấm ở giữa. Ví dụ: The hotel was a bit noisy. The breakfast was great, though."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V. S + V, though",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5ZH9ANNMZNS4Z5J0P14",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nói chuyện hoặc nhắn tin, người ta hay đặt though ở cuối câu thứ hai để cho thấy câu đó trái với câu trước, nghĩa như dù vậy, nhưng mà, có điều. Ở vị trí này though không nối hai mệnh đề, hai câu đứng riêng và có dấu chấm ở giữa. Ví dụ: The hotel was a bit noisy. The breakfast was great, though.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V. S + V, though."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5ZH9ANNMZNS4Z5J0P14": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ZH9ANNMZNS4Z5J0P15": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ZH9ANNMZNS4Z5J0P16": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5ZTJQPEDGFGCA7VGS61",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5ZTJQPEDGFGCA7VGS61-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5ZTJQPEDGFGCA7VGS63",
+          "blankStart": 19,
+          "blankEnd": 32,
+          "options": [
+            "caught but we",
+            "but caught we",
+            "but we caught",
+            "we but caught"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«caught» ở cuối cụm «but we caught», sau «we».",
+            "«caught» đứng sau «we» theo trật tự «but we caught».",
+            "Trong câu này dùng «but we caught». Tiếng Việt hay nói mặc dù … nhưng …, nên người Việt dễ viết cả although lẫn but trong một câu. Tiếng Anh thì hai mệnh đề chỉ cần một từ nối: although đứng trước vế nêu sự việc, còn but đứng trước vế nêu điều vẫn xảy ra. Ví dụ: Although the taxi was late, we caught the train, hoặc The taxi was late, but we caught the train.",
+            "Đặt «but» trước «we» trong cụm «but we caught»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5ZTJQPEDGFGCA7VGS61-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5ZTJQPEDGFGCA7VGS65",
+          "blankStart": 32,
+          "blankEnd": 45,
+          "options": [
+            "it's but very",
+            "very but it's",
+            "but it's very",
+            "but very it's"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «but» trước «it's» trong cụm «but it's very».",
+            "«very» ở cuối cụm «but it's very», sau «it's».",
+            "Trong câu này dùng «but it's very». Tiếng Việt hay nói mặc dù … nhưng …, nên người Việt dễ viết cả although lẫn but trong một câu. Tiếng Anh thì hai mệnh đề chỉ cần một từ nối: although đứng trước vế nêu sự việc, còn but đứng trước vế nêu điều vẫn xảy ra. Ví dụ: Although the taxi was late, we caught the train, hoặc The taxi was late, but we caught the train.",
+            "«very» đứng sau «it's» theo trật tự «but it's very»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5ZTJQPEDGFGCA7VGS61-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J60151368NHJ33SXVAKV",
+          "tokens": [
+            "I've",
+            "sent",
+            "the",
+            "invoice",
+            "twice,",
+            "the",
+            "but",
+            "client",
+            "hasn't",
+            "paid",
+            "yet."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "but the client",
+            "but client the",
+            "client but the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «but» trước «the» trong cụm «but the client». Tiếng Việt hay nói mặc dù … nhưng …, nên người Việt dễ viết cả although lẫn but trong một câu. Tiếng Anh thì hai mệnh đề chỉ cần một từ nối: although đứng trước vế nêu sự việc, còn but đứng trước vế nêu điều vẫn xảy ra. Ví dụ: Although the taxi was late, we caught the train, hoặc The taxi was late, but we caught the train."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Although + S + V, S + V ↔ S + V, but S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5ZTJQPEDGFGCA7VGS62",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Tiếng Việt hay nói mặc dù … nhưng …, nên người Việt dễ viết cả although lẫn but trong một câu. Tiếng Anh thì hai mệnh đề chỉ cần một từ nối: although đứng trước vế nêu sự việc, còn but đứng trước vế nêu điều vẫn xảy ra. Ví dụ: Although the taxi was late, we caught the train, hoặc The taxi was late, but we caught the train.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Although + S + V, S + V ↔ S + V, but S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5ZTJQPEDGFGCA7VGS63": [
+            {
+              "start": 19,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ZTJQPEDGFGCA7VGS65": [
+            {
+              "start": 32,
+              "end": 45,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J60151368NHJ33SXVAKV": [
+            {
+              "start": 29,
+              "end": 43,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J60B4MZREJNR7TGK16TQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J60B4MZREJNR7TGK16TQ-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J60B4MZREJNR7TGK16TS",
+          "blankStart": 31,
+          "blankEnd": 42,
+          "options": [
+            "of in spite",
+            "spite in of",
+            "in spite of",
+            "in of spite"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«of» ở cuối cụm «in spite of», sau «spite».",
+            "Đặt «in» trước «spite» trong cụm «in spite of».",
+            "Trong câu này dùng «in spite of». Despite và in spite of nghĩa là mặc dù, bất chấp. Ta dùng chúng khi một việc vẫn xảy ra dù có điều trái ngược. Hai cách cùng nghĩa và đều là giới từ, nên phía sau là một danh từ hoặc cụm danh từ, không phải cả câu có chủ ngữ và động từ: The flight left on time despite the storm. Despite là một từ, in spite of là ba từ.",
+            "«of» đứng sau «spite» theo trật tự «in spite of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J60B4MZREJNR7TGK16TQ-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J60B4MZREJNR7TGK16TX",
+          "blankStart": 23,
+          "blankEnd": 34,
+          "options": [
+            "of in spite",
+            "in spite of",
+            "spite in of",
+            "in of spite"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«of» ở cuối cụm «in spite of», sau «spite».",
+            "Trong câu này dùng «in spite of». Despite và in spite of nghĩa là mặc dù, bất chấp. Ta dùng chúng khi một việc vẫn xảy ra dù có điều trái ngược. Hai cách cùng nghĩa và đều là giới từ, nên phía sau là một danh từ hoặc cụm danh từ, không phải cả câu có chủ ngữ và động từ: The flight left on time despite the storm. Despite là một từ, in spite of là ba từ.",
+            "Đặt «in» trước «spite» trong cụm «in spite of».",
+            "«of» đứng sau «spite» theo trật tự «in spite of»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J60B4MZREJNR7TGK16TQ-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9M3J60B4MZREJNR7TGK16TZ",
+          "tokens": [
+            "The",
+            "team",
+            "finished",
+            "the",
+            "project",
+            "spite",
+            "in",
+            "of",
+            "a",
+            "small",
+            "budget."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "in spite of",
+            "in of spite",
+            "of in spite"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «in» trước «spite» trong cụm «in spite of». Despite và in spite of nghĩa là mặc dù, bất chấp. Ta dùng chúng khi một việc vẫn xảy ra dù có điều trái ngược. Hai cách cùng nghĩa và đều là giới từ, nên phía sau là một danh từ hoặc cụm danh từ, không phải cả câu có chủ ngữ và động từ: The flight left on time despite the storm. Despite là một từ, in spite of là ba từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Despite / in spite of + N, S + V · S + V + despite / in spite of + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J60B4MZREJNR7TGK16TR",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Despite và in spite of nghĩa là mặc dù, bất chấp. Ta dùng chúng khi một việc vẫn xảy ra dù có điều trái ngược. Hai cách cùng nghĩa và đều là giới từ, nên phía sau là một danh từ hoặc cụm danh từ, không phải cả câu có chủ ngữ và động từ: The flight left on time despite the storm. Despite là một từ, in spite of là ba từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Despite / in spite of + N, S + V · S + V + despite / in spite of + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J60B4MZREJNR7TGK16TS": [
+            {
+              "start": 31,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J60B4MZREJNR7TGK16TX": [
+            {
+              "start": 23,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J60P60BRJ79BG1D6CY40",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J60P60BRJ79BG1D6CY40-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J60P60BRJ79BG1D6CY45",
+          "blankStart": 35,
+          "blankEnd": 46,
+          "options": [
+            "in of spite",
+            "of in spite",
+            "in spite of",
+            "spite in of"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«of» đứng sau «spite» theo trật tự «in spite of».",
+            "«of» ở cuối cụm «in spite of», sau «spite».",
+            "Trong câu này dùng «in spite of». Muốn nêu điều trái ngược bằng một hành động thay vì danh từ, ta đặt động từ thêm -ing sau despite hoặc in spite of, vì sau giới từ động từ phải ở dạng -ing. Be cũng đổi thành being: Despite being tired, Mai finished the report. Việc không xảy ra thì đặt not trước V-ing: despite not having a map.",
+            "Đặt «in» trước «spite» trong cụm «in spite of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J60P60BRJ79BG1D6CY40-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J60P60BRJ79BG1D6CY46",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "spite of not",
+            "spite not of",
+            "not spite of",
+            "of spite not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «spite of not». Muốn nêu điều trái ngược bằng một hành động thay vì danh từ, ta đặt động từ thêm -ing sau despite hoặc in spite of, vì sau giới từ động từ phải ở dạng -ing. Be cũng đổi thành being: Despite being tired, Mai finished the report. Việc không xảy ra thì đặt not trước V-ing: despite not having a map.",
+            "«not» đứng sau «of» theo trật tự «spite of not».",
+            "«not» ở cuối cụm «spite of not», sau «of».",
+            "Đặt «spite» trước «of» trong cụm «spite of not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J60P60BRJ79BG1D6CY40-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J60P60BRJ79BG1D6CY48",
+          "tokens": [
+            "He",
+            "kept",
+            "smiling",
+            "spite",
+            "in",
+            "of",
+            "feeling",
+            "nervous."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "in spite of",
+            "in of spite",
+            "of in spite"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «in» trước «spite» trong cụm «in spite of». Muốn nêu điều trái ngược bằng một hành động thay vì danh từ, ta đặt động từ thêm -ing sau despite hoặc in spite of, vì sau giới từ động từ phải ở dạng -ing. Be cũng đổi thành being: Despite being tired, Mai finished the report. Việc không xảy ra thì đặt not trước V-ing: despite not having a map."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Despite / in spite of + (not) V-ing, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J60P60BRJ79BG1D6CY41",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nêu điều trái ngược bằng một hành động thay vì danh từ, ta đặt động từ thêm -ing sau despite hoặc in spite of, vì sau giới từ động từ phải ở dạng -ing. Be cũng đổi thành being: Despite being tired, Mai finished the report. Việc không xảy ra thì đặt not trước V-ing: despite not having a map.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Despite / in spite of + (not) V-ing, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J60P60BRJ79BG1D6CY45": [
+            {
+              "start": 35,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J60P60BRJ79BG1D6CY46": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J610D4FDXXRG01FDCF2W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J610D4FDXXRG01FDCF2W-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J610D4FDXXRG01FDCF2X",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "fact the that",
+            "the fact that",
+            "the that fact",
+            "that the fact"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «the» trước «fact» trong cụm «the fact that».",
+            "Trong câu này dùng «the fact that». Khi muốn giữ nguyên cả một mệnh đề (có chủ ngữ và động từ chia thì) sau despite, ta thêm the fact that vào giữa. The fact là danh từ, nghĩa là sự thật, điều; phần that phía sau nói rõ điều đó là gì: Despite the fact that the bus was late, I got to work on time. In spite of the fact that dùng y như vậy.",
+            "«that» đứng sau «fact» theo trật tự «the fact that».",
+            "«that» ở cuối cụm «the fact that», sau «fact»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J610D4FDXXRG01FDCF2W-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J610D4FDXXRG01FDCF2Y",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "the spite of",
+            "spite of the",
+            "spite the of",
+            "of spite the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «spite of the», sau «of».",
+            "Trong câu này dùng «spite of the». Khi muốn giữ nguyên cả một mệnh đề (có chủ ngữ và động từ chia thì) sau despite, ta thêm the fact that vào giữa. The fact là danh từ, nghĩa là sự thật, điều; phần that phía sau nói rõ điều đó là gì: Despite the fact that the bus was late, I got to work on time. In spite of the fact that dùng y như vậy.",
+            "«the» đứng sau «of» theo trật tự «spite of the».",
+            "Đặt «spite» trước «of» trong cụm «spite of the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J610D4FDXXRG01FDCF2W-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J610D4FDXXRG01FDCF2Z",
+          "tokens": [
+            "Our",
+            "team",
+            "won",
+            "the",
+            "contract",
+            "the",
+            "despite",
+            "fact",
+            "that",
+            "we",
+            "were",
+            "the",
+            "smallest",
+            "company."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "fact despite the",
+            "despite the fact",
+            "despite fact the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «despite» trước «the» trong cụm «despite the fact». Khi muốn giữ nguyên cả một mệnh đề (có chủ ngữ và động từ chia thì) sau despite, ta thêm the fact that vào giữa. The fact là danh từ, nghĩa là sự thật, điều; phần that phía sau nói rõ điều đó là gì: Despite the fact that the bus was late, I got to work on time. In spite of the fact that dùng y như vậy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "despite / in spite of + the fact that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J610D4FDXXRG01FDCF2X",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn giữ nguyên cả một mệnh đề (có chủ ngữ và động từ chia thì) sau despite, ta thêm the fact that vào giữa. The fact là danh từ, nghĩa là sự thật, điều; phần that phía sau nói rõ điều đó là gì: Despite the fact that the bus was late, I got to work on time. In spite of the fact that dùng y như vậy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc despite / in spite of + the fact that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J610D4FDXXRG01FDCF2X": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J610D4FDXXRG01FDCF2Y": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J610D4FDXXRG01FDCF2Z": [
+            {
+              "start": 26,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J619HSDQ46M0WE2XWGMT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J619HSDQ46M0WE2XWGMT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J61GNB580AXZYNVXQ8DX",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "the that fact",
+            "fact the that",
+            "the fact that",
+            "that the fact"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«that» đứng sau «fact» theo trật tự «the fact that».",
+            "Đặt «the» trước «fact» trong cụm «the fact that».",
+            "Trong câu này dùng «the fact that». Although (đã học) đứng trước một mệnh đề, còn despite đứng trước danh từ hoặc V-ing, nên hai câu cùng nghĩa có thể đổi qua lại. Vế chính giữ nguyên, chỉ đổi vế sau although: cùng chủ ngữ thì bỏ chủ ngữ và đổi động từ sang V-ing (although she was busy → despite being busy); có danh từ gọi tên sự việc thì dùng danh từ (although it snowed → despite the snow); câu nào cũng đổi được bằng despite the fact that.",
+            "«that» ở cuối cụm «the fact that», sau «fact»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J619HSDQ46M0WE2XWGMT-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J61KPFVQ7DAJF19FMBAS",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "the fact that",
+            "the that fact",
+            "that the fact",
+            "fact the that"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the fact that». Although (đã học) đứng trước một mệnh đề, còn despite đứng trước danh từ hoặc V-ing, nên hai câu cùng nghĩa có thể đổi qua lại. Vế chính giữ nguyên, chỉ đổi vế sau although: cùng chủ ngữ thì bỏ chủ ngữ và đổi động từ sang V-ing (although she was busy → despite being busy); có danh từ gọi tên sự việc thì dùng danh từ (although it snowed → despite the snow); câu nào cũng đổi được bằng despite the fact that.",
+            "«that» đứng sau «fact» theo trật tự «the fact that».",
+            "«that» ở cuối cụm «the fact that», sau «fact».",
+            "Đặt «the» trước «fact» trong cụm «the fact that»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J619HSDQ46M0WE2XWGMT-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J61KPFVQ7DAJF19FMBB2",
+          "tokens": [
+            "Despite",
+            "fact",
+            "the",
+            "that",
+            "the",
+            "manager",
+            "was",
+            "away,",
+            "the",
+            "team",
+            "finished",
+            "the",
+            "project."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the fact that",
+            "the that fact",
+            "that the fact"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «the» trước «fact» trong cụm «the fact that». Although (đã học) đứng trước một mệnh đề, còn despite đứng trước danh từ hoặc V-ing, nên hai câu cùng nghĩa có thể đổi qua lại. Vế chính giữ nguyên, chỉ đổi vế sau although: cùng chủ ngữ thì bỏ chủ ngữ và đổi động từ sang V-ing (although she was busy → despite being busy); có danh từ gọi tên sự việc thì dùng danh từ (although it snowed → despite the snow); câu nào cũng đổi được bằng despite the fact that."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "although + S + V ↔ despite + N / (not) V-ing / the fact that + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J619HSDQ46M0WE2XWGMV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Although (đã học) đứng trước một mệnh đề, còn despite đứng trước danh từ hoặc V-ing, nên hai câu cùng nghĩa có thể đổi qua lại. Vế chính giữ nguyên, chỉ đổi vế sau although: cùng chủ ngữ thì bỏ chủ ngữ và đổi động từ sang V-ing (although she was busy → despite being busy); có danh từ gọi tên sự việc thì dùng danh từ (although it snowed → despite the snow); câu nào cũng đổi được bằng despite the fact that.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc although + S + V ↔ despite + N / (not) V-ing / the fact that + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J61GNB580AXZYNVXQ8DX": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5YSTM72XPVTVRC48ND1",
+        "sourceKey": "mixed-01M9M3J5YSTM72XPVTVRC48ND1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5YSTM72XPVTVRC48ND1",
+        "sourceKey": "mixed-01M9M3J5YSTM72XPVTVRC48ND1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5Z40VPZJ2WJSTMD7JXP",
+        "sourceKey": "mixed-01M9M3J5Z40VPZJ2WJSTMD7JXP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5Z40VPZJ2WJSTMD7JXP",
+        "sourceKey": "mixed-01M9M3J5Z40VPZJ2WJSTMD7JXP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5ZH9ANNMZNS4Z5J0P13",
+        "sourceKey": "mixed-01M9M3J5ZH9ANNMZNS4Z5J0P13-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5ZH9ANNMZNS4Z5J0P13",
+        "sourceKey": "mixed-01M9M3J5ZH9ANNMZNS4Z5J0P13-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5ZTJQPEDGFGCA7VGS61",
+        "sourceKey": "mixed-01M9M3J5ZTJQPEDGFGCA7VGS61-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5ZTJQPEDGFGCA7VGS61",
+        "sourceKey": "mixed-01M9M3J5ZTJQPEDGFGCA7VGS61-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J60B4MZREJNR7TGK16TQ",
+        "sourceKey": "mixed-01M9M3J60B4MZREJNR7TGK16TQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J60B4MZREJNR7TGK16TQ",
+        "sourceKey": "mixed-01M9M3J60B4MZREJNR7TGK16TQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J60P60BRJ79BG1D6CY40",
+        "sourceKey": "mixed-01M9M3J60P60BRJ79BG1D6CY40-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J60P60BRJ79BG1D6CY40",
+        "sourceKey": "mixed-01M9M3J60P60BRJ79BG1D6CY40-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J610D4FDXXRG01FDCF2W",
+        "sourceKey": "mixed-01M9M3J610D4FDXXRG01FDCF2W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J610D4FDXXRG01FDCF2W",
+        "sourceKey": "mixed-01M9M3J610D4FDXXRG01FDCF2W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J619HSDQ46M0WE2XWGMT",
+        "sourceKey": "mixed-01M9M3J619HSDQ46M0WE2XWGMT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J619HSDQ46M0WE2XWGMT",
+        "sourceKey": "mixed-01M9M3J619HSDQ46M0WE2XWGMT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

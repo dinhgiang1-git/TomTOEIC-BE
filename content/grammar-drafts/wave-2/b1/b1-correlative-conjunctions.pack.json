@@ -1,0 +1,740 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-correlative-conjunctions",
+  "lessonId": "01M9M3J65F0Q3W07YKPB32TKC7",
+  "sourceSha256": "eb4105366adfbf05ba0a3351c797fb5fa59596d5bd2414b2ee76e9d85f2e4ce7",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J65F0Q3W07YKPB32TKC8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J65F0Q3W07YKPB32TKC8-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J65NRD56Y9EDT3KVAM2H",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "and both Paris",
+            "Paris both and",
+            "both Paris and",
+            "both and Paris"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«and» ở cuối cụm «both Paris and», sau «Paris».",
+            "Đặt «both» trước «Paris» trong cụm «both Paris and».",
+            "Trong câu này dùng «both Paris and». Dùng both… and khi muốn nói cả hai người, hai vật hay hai việc đều đúng. Both đứng ngay trước vế thứ nhất, and đứng ngay trước vế thứ hai. Hai vế có thể là hai chủ ngữ, hai tân ngữ hay hai tính từ: Both Lan and Minh work in sales.",
+            "«and» đứng sau «Paris» theo trật tự «both Paris and»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J65F0Q3W07YKPB32TKC8-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J65NRD56Y9EDT3KVAM2J",
+          "blankStart": 19,
+          "blankEnd": 36,
+          "options": [
+            "and both friendly",
+            "both and friendly",
+            "both friendly and",
+            "friendly both and"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«and» ở cuối cụm «both friendly and», sau «friendly».",
+            "«and» đứng sau «friendly» theo trật tự «both friendly and».",
+            "Trong câu này dùng «both friendly and». Dùng both… and khi muốn nói cả hai người, hai vật hay hai việc đều đúng. Both đứng ngay trước vế thứ nhất, and đứng ngay trước vế thứ hai. Hai vế có thể là hai chủ ngữ, hai tân ngữ hay hai tính từ: Both Lan and Minh work in sales.",
+            "Đặt «both» trước «friendly» trong cụm «both friendly and»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J65F0Q3W07YKPB32TKC8-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J65NRD56Y9EDT3KVAM2M",
+          "tokens": [
+            "She",
+            "speaks",
+            "English",
+            "both",
+            "and",
+            "Japanese."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "both and English",
+            "and both English",
+            "both English and"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «both» trước «English» trong cụm «both English and». Dùng both… and khi muốn nói cả hai người, hai vật hay hai việc đều đúng. Both đứng ngay trước vế thứ nhất, and đứng ngay trước vế thứ hai. Hai vế có thể là hai chủ ngữ, hai tân ngữ hay hai tính từ: Both Lan and Minh work in sales."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "both + A + and + B",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J65F0Q3W07YKPB32TKC9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng both… and khi muốn nói cả hai người, hai vật hay hai việc đều đúng. Both đứng ngay trước vế thứ nhất, and đứng ngay trước vế thứ hai. Hai vế có thể là hai chủ ngữ, hai tân ngữ hay hai tính từ: Both Lan and Minh work in sales.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc both + A + and + B."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J65NRD56Y9EDT3KVAM2H": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J65NRD56Y9EDT3KVAM2J": [
+            {
+              "start": 19,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J65NRD56Y9EDT3KVAM2M": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J65Z0H2CHG5D7VTHCEE4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J65Z0H2CHG5D7VTHCEE4-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6622FQTJ6RGQJKQ2PNM",
+          "blankStart": 12,
+          "blankEnd": 28,
+          "options": [
+            "either online or",
+            "or either online",
+            "either or online",
+            "online either or"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «either online or». Dùng either… or khi chỉ có hai lựa chọn và chỉ một trong hai xảy ra. Either đứng ngay trước vế thứ nhất, or đứng ngay trước vế thứ hai. Hai vế có thể là danh từ, động từ hay cụm chỉ thời gian, nơi chốn: You can pay either online or at the counter.",
+            "«or» ở cuối cụm «either online or», sau «online».",
+            "«or» đứng sau «online» theo trật tự «either online or».",
+            "Đặt «either» trước «online» trong cụm «either online or»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J65Z0H2CHG5D7VTHCEE4-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J6622FQTJ6RGQJKQ2PNR",
+          "blankStart": 24,
+          "blankEnd": 39,
+          "options": [
+            "either or today",
+            "or either today",
+            "either today or",
+            "today either or"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«or» đứng sau «today» theo trật tự «either today or».",
+            "«or» ở cuối cụm «either today or», sau «today».",
+            "Trong câu này dùng «either today or». Dùng either… or khi chỉ có hai lựa chọn và chỉ một trong hai xảy ra. Either đứng ngay trước vế thứ nhất, or đứng ngay trước vế thứ hai. Hai vế có thể là danh từ, động từ hay cụm chỉ thời gian, nơi chốn: You can pay either online or at the counter.",
+            "Đặt «either» trước «today» trong cụm «either today or»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J65Z0H2CHG5D7VTHCEE4-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J6622FQTJ6RGQJKQ2PNW",
+          "tokens": [
+            "We",
+            "can",
+            "eat",
+            "Italian",
+            "either",
+            "or",
+            "Vietnamese",
+            "food",
+            "tonight."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "either or Italian",
+            "either Italian or",
+            "or either Italian"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «either» trước «Italian» trong cụm «either Italian or». Dùng either… or khi chỉ có hai lựa chọn và chỉ một trong hai xảy ra. Either đứng ngay trước vế thứ nhất, or đứng ngay trước vế thứ hai. Hai vế có thể là danh từ, động từ hay cụm chỉ thời gian, nơi chốn: You can pay either online or at the counter."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "either + A + or + B",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J6622FQTJ6RGQJKQ2PNM",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng either… or khi chỉ có hai lựa chọn và chỉ một trong hai xảy ra. Either đứng ngay trước vế thứ nhất, or đứng ngay trước vế thứ hai. Hai vế có thể là danh từ, động từ hay cụm chỉ thời gian, nơi chốn: You can pay either online or at the counter.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc either + A + or + B."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J6622FQTJ6RGQJKQ2PNM": [
+            {
+              "start": 12,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J6622FQTJ6RGQJKQ2PNR": [
+            {
+              "start": 24,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J66EE5DPQ0ZERA754MZV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J66EE5DPQ0ZERA754MZV-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J66EE5DPQ0ZERA754MZY",
+          "blankStart": 2,
+          "blankEnd": 19,
+          "options": [
+            "nor neither smoke",
+            "neither nor smoke",
+            "neither smoke nor",
+            "smoke neither nor"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«nor» ở cuối cụm «neither smoke nor», sau «smoke».",
+            "«nor» đứng sau «smoke» theo trật tự «neither smoke nor».",
+            "Trong câu này dùng «neither smoke nor». Dùng neither… nor khi cả hai đều không đúng. Cặp này đã mang nghĩa phủ định, nên động từ giữ dạng khẳng định: Neither Quang nor Lisa came to the party. Nếu động từ đã ở dạng phủ định (don't, didn't, can't), bạn dùng either… or thay cho neither… nor: I didn't see either Quang or Lisa.",
+            "Đặt «neither» trước «smoke» trong cụm «neither smoke nor»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J66EE5DPQ0ZERA754MZV-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J66EE5DPQ0ZERA754MZZ",
+          "blankStart": 20,
+          "blankEnd": 36,
+          "options": [
+            "neither fast nor",
+            "neither nor fast",
+            "fast neither nor",
+            "nor neither fast"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «neither fast nor». Dùng neither… nor khi cả hai đều không đúng. Cặp này đã mang nghĩa phủ định, nên động từ giữ dạng khẳng định: Neither Quang nor Lisa came to the party. Nếu động từ đã ở dạng phủ định (don't, didn't, can't), bạn dùng either… or thay cho neither… nor: I didn't see either Quang or Lisa.",
+            "«nor» đứng sau «fast» theo trật tự «neither fast nor».",
+            "Đặt «neither» trước «fast» trong cụm «neither fast nor».",
+            "«nor» ở cuối cụm «neither fast nor», sau «fast»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J66EE5DPQ0ZERA754MZV-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9M3J66K229BGAQ31TY62P9F",
+          "tokens": [
+            "She",
+            "can",
+            "drive",
+            "neither",
+            "nor",
+            "ride",
+            "a",
+            "motorbike."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "nor neither drive",
+            "neither nor drive",
+            "neither drive nor"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «neither» trước «drive» trong cụm «neither drive nor». Dùng neither… nor khi cả hai đều không đúng. Cặp này đã mang nghĩa phủ định, nên động từ giữ dạng khẳng định: Neither Quang nor Lisa came to the party. Nếu động từ đã ở dạng phủ định (don't, didn't, can't), bạn dùng either… or thay cho neither… nor: I didn't see either Quang or Lisa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "neither + A + nor + B (V khẳng định) · S + V phủ định + either A or B",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J66EE5DPQ0ZERA754MZW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng neither… nor khi cả hai đều không đúng. Cặp này đã mang nghĩa phủ định, nên động từ giữ dạng khẳng định: Neither Quang nor Lisa came to the party. Nếu động từ đã ở dạng phủ định (don't, didn't, can't), bạn dùng either… or thay cho neither… nor: I didn't see either Quang or Lisa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc neither + A + nor + B (V khẳng định) · S + V phủ định + either A or B."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J66EE5DPQ0ZERA754MZY": [
+            {
+              "start": 2,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J66EE5DPQ0ZERA754MZZ": [
+            {
+              "start": 20,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J66K229BGAQ31TY62PA1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J66K229BGAQ31TY62PA1-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J66K229BGAQ31TY62PA2",
+          "blankStart": 16,
+          "blankEnd": 27,
+          "options": [
+            "is only not",
+            "only is not",
+            "not is only",
+            "is not only"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«only» đứng sau «not» theo trật tự «is not only».",
+            "«only» ở cuối cụm «is not only», sau «not».",
+            "Đặt «is» trước «not» trong cụm «is not only».",
+            "Trong câu này dùng «is not only». Dùng not only… but also để thêm một ý nữa vào ý đầu, và ý thêm vào thường đáng chú ý hơn. Not only đứng ngay trước vế thứ nhất, but also đứng ngay trước vế thứ hai; vế có thể là danh từ, tính từ, động từ hay cụm có giới từ: The new printer is not only fast but also quiet."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J66K229BGAQ31TY62PA1-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J66K229BGAQ31TY62PA3",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "speaks not only",
+            "only speaks not",
+            "speaks only not",
+            "not speaks only"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «speaks not only». Dùng not only… but also để thêm một ý nữa vào ý đầu, và ý thêm vào thường đáng chú ý hơn. Not only đứng ngay trước vế thứ nhất, but also đứng ngay trước vế thứ hai; vế có thể là danh từ, tính từ, động từ hay cụm có giới từ: The new printer is not only fast but also quiet.",
+            "«only» ở cuối cụm «speaks not only», sau «not».",
+            "«only» đứng sau «not» theo trật tự «speaks not only».",
+            "Đặt «speaks» trước «not» trong cụm «speaks not only»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J66K229BGAQ31TY62PA1-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J66XFST2JNV1V7TX7P5T",
+          "tokens": [
+            "The",
+            "course",
+            "helped",
+            "not",
+            "me",
+            "only",
+            "with",
+            "grammar",
+            "but",
+            "also",
+            "with",
+            "listening."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "only me not",
+            "me not only",
+            "me only not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «me» trước «not» trong cụm «me not only». Dùng not only… but also để thêm một ý nữa vào ý đầu, và ý thêm vào thường đáng chú ý hơn. Not only đứng ngay trước vế thứ nhất, but also đứng ngay trước vế thứ hai; vế có thể là danh từ, tính từ, động từ hay cụm có giới từ: The new printer is not only fast but also quiet."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + not only + A + but also + B",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J66K229BGAQ31TY62PA2",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng not only… but also để thêm một ý nữa vào ý đầu, và ý thêm vào thường đáng chú ý hơn. Not only đứng ngay trước vế thứ nhất, but also đứng ngay trước vế thứ hai; vế có thể là danh từ, tính từ, động từ hay cụm có giới từ: The new printer is not only fast but also quiet.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + not only + A + but also + B."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J66K229BGAQ31TY62PA2": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J66K229BGAQ31TY62PA3": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J66XFST2JNV1V7TX7P5T": [
+            {
+              "start": 18,
+              "end": 29,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J677Z6SFFN2GCJSPNWH4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J677Z6SFFN2GCJSPNWH4-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J677Z6SFFN2GCJSPNWH5",
+          "blankStart": 12,
+          "blankEnd": 27,
+          "options": [
+            "the manager nor",
+            "manager nor the",
+            "manager the nor",
+            "nor manager the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «manager nor the», sau «nor».",
+            "Trong câu này dùng «manager nor the». Khi either… or hoặc neither… nor nối hai chủ ngữ, động từ chia theo vế thứ hai, tức vế đứng sát động từ. Ví dụ: Neither my boss nor my colleagues know about it, vì my colleagues là số nhiều. Riêng both… and thì cả hai vế cùng có mặt, nên động từ luôn chia số nhiều.",
+            "«the» đứng sau «nor» theo trật tự «manager nor the».",
+            "Đặt «manager» trước «nor» trong cụm «manager nor the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J677Z6SFFN2GCJSPNWH4-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J677Z6SFFN2GCJSPNWH6",
+          "blankStart": 12,
+          "blankEnd": 27,
+          "options": [
+            "the drivers nor",
+            "drivers the nor",
+            "drivers nor the",
+            "nor drivers the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «drivers nor the», sau «nor».",
+            "«the» đứng sau «nor» theo trật tự «drivers nor the».",
+            "Trong câu này dùng «drivers nor the». Khi either… or hoặc neither… nor nối hai chủ ngữ, động từ chia theo vế thứ hai, tức vế đứng sát động từ. Ví dụ: Neither my boss nor my colleagues know about it, vì my colleagues là số nhiều. Riêng both… and thì cả hai vế cùng có mặt, nên động từ luôn chia số nhiều.",
+            "Đặt «drivers» trước «nor» trong cụm «drivers nor the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J677Z6SFFN2GCJSPNWH4-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9M3J677Z6SFFN2GCJSPNWH7",
+          "tokens": [
+            "Either",
+            "my",
+            "or",
+            "parents",
+            "my",
+            "sister",
+            "is",
+            "going",
+            "to",
+            "meet",
+            "me",
+            "at",
+            "the",
+            "airport."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "parents my or",
+            "my parents or",
+            "parents or my"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «parents» trước «or» trong cụm «parents or my». Khi either… or hoặc neither… nor nối hai chủ ngữ, động từ chia theo vế thứ hai, tức vế đứng sát động từ. Ví dụ: Neither my boss nor my colleagues know about it, vì my colleagues là số nhiều. Riêng both… and thì cả hai vế cùng có mặt, nên động từ luôn chia số nhiều."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "either/neither + A + or/nor + B + V (chia theo B) ↔ both + A + and + B + V số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J677Z6SFFN2GCJSPNWH5",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi either… or hoặc neither… nor nối hai chủ ngữ, động từ chia theo vế thứ hai, tức vế đứng sát động từ. Ví dụ: Neither my boss nor my colleagues know about it, vì my colleagues là số nhiều. Riêng both… and thì cả hai vế cùng có mặt, nên động từ luôn chia số nhiều.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc either/neither + A + or/nor + B + V (chia theo B) ↔ both + A + and + B + V số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J677Z6SFFN2GCJSPNWH5": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J677Z6SFFN2GCJSPNWH6": [
+            {
+              "start": 12,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J677Z6SFFN2GCJSPNWH7": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J67NCY5H6XFRDXSR0Y1H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J67NCY5H6XFRDXSR0Y1H-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J67NCY5H6XFRDXSR0Y1J",
+          "blankStart": 21,
+          "blankEnd": 32,
+          "options": [
+            "only is not",
+            "is only not",
+            "is not only",
+            "not is only"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«only» ở cuối cụm «is not only», sau «not».",
+            "«only» đứng sau «not» theo trật tự «is not only».",
+            "Trong câu này dùng «is not only». Các vế được nối bằng cặp liên từ, hay bằng and, or trong một chuỗi, phải làm cùng một việc trong câu: tính từ đi với tính từ, danh từ đi với danh từ. Nếu các vế là động từ cùng đứng sau một từ như like, can, enjoy thì phải cùng một dạng: I enjoy reading, cooking and going to the gym. Cách viết này gọi là cấu trúc song song.",
+            "Đặt «is» trước «not» trong cụm «is not only»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J67NCY5H6XFRDXSR0Y1H-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J67NCY5H6XFRDXSR0Y1R",
+          "blankStart": 11,
+          "blankEnd": 22,
+          "options": [
+            "is not only",
+            "not is only",
+            "is only not",
+            "only is not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is not only». Các vế được nối bằng cặp liên từ, hay bằng and, or trong một chuỗi, phải làm cùng một việc trong câu: tính từ đi với tính từ, danh từ đi với danh từ. Nếu các vế là động từ cùng đứng sau một từ như like, can, enjoy thì phải cùng một dạng: I enjoy reading, cooking and going to the gym. Cách viết này gọi là cấu trúc song song.",
+            "Đặt «is» trước «not» trong cụm «is not only».",
+            "«only» đứng sau «not» theo trật tự «is not only».",
+            "«only» ở cuối cụm «is not only», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J67NCY5H6XFRDXSR0Y1H-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J67V2WN03HXDNZ2MFMK4",
+          "tokens": [
+            "The",
+            "new",
+            "assistant",
+            "not",
+            "is",
+            "only",
+            "polite",
+            "but",
+            "also",
+            "careful."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "is only not",
+            "is not only",
+            "only is not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «not» trong cụm «is not only». Các vế được nối bằng cặp liên từ, hay bằng and, or trong một chuỗi, phải làm cùng một việc trong câu: tính từ đi với tính từ, danh từ đi với danh từ. Nếu các vế là động từ cùng đứng sau một từ như like, can, enjoy thì phải cùng một dạng: I enjoy reading, cooking and going to the gym. Cách viết này gọi là cấu trúc song song."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not only + Adj + but also + Adj · either + V + or + V · V-ing, V-ing and V-ing · to V, V and V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J67NCY5H6XFRDXSR0Y1J",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Các vế được nối bằng cặp liên từ, hay bằng and, or trong một chuỗi, phải làm cùng một việc trong câu: tính từ đi với tính từ, danh từ đi với danh từ. Nếu các vế là động từ cùng đứng sau một từ như like, can, enjoy thì phải cùng một dạng: I enjoy reading, cooking and going to the gym. Cách viết này gọi là cấu trúc song song.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not only + Adj + but also + Adj · either + V + or + V · V-ing, V-ing and V-ing · to V, V and V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J67NCY5H6XFRDXSR0Y1J": [
+            {
+              "start": 21,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J65F0Q3W07YKPB32TKC8",
+        "sourceKey": "mixed-01M9M3J65F0Q3W07YKPB32TKC8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J65F0Q3W07YKPB32TKC8",
+        "sourceKey": "mixed-01M9M3J65F0Q3W07YKPB32TKC8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J65Z0H2CHG5D7VTHCEE4",
+        "sourceKey": "mixed-01M9M3J65Z0H2CHG5D7VTHCEE4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J65Z0H2CHG5D7VTHCEE4",
+        "sourceKey": "mixed-01M9M3J65Z0H2CHG5D7VTHCEE4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J66EE5DPQ0ZERA754MZV",
+        "sourceKey": "mixed-01M9M3J66EE5DPQ0ZERA754MZV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J66EE5DPQ0ZERA754MZV",
+        "sourceKey": "mixed-01M9M3J66EE5DPQ0ZERA754MZV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J66K229BGAQ31TY62PA1",
+        "sourceKey": "mixed-01M9M3J66K229BGAQ31TY62PA1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J66K229BGAQ31TY62PA1",
+        "sourceKey": "mixed-01M9M3J66K229BGAQ31TY62PA1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J677Z6SFFN2GCJSPNWH4",
+        "sourceKey": "mixed-01M9M3J677Z6SFFN2GCJSPNWH4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J677Z6SFFN2GCJSPNWH4",
+        "sourceKey": "mixed-01M9M3J677Z6SFFN2GCJSPNWH4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J67NCY5H6XFRDXSR0Y1H",
+        "sourceKey": "mixed-01M9M3J67NCY5H6XFRDXSR0Y1H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J67NCY5H6XFRDXSR0Y1H",
+        "sourceKey": "mixed-01M9M3J67NCY5H6XFRDXSR0Y1H-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

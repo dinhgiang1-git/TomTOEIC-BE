@@ -140,6 +140,11 @@ class DiagnosticIntegrationTest {
         readyBank();var attempt=start();send("POST",BASE+attempt.path("id").asText()+"/submit",user,answers(0)).andExpect(status().isOk());
         var plan=body(send("GET","/api/roadmap/current",user,null).andExpect(status().isOk()).andReturn());assertThat(plan.path("contentReady").asBoolean()).isFalse();assertThat(plan.path("tasks").size()).isEqualTo(1);var task=plan.path("tasks").get(0);
         assertThat(task.path("targetRef").asText()).isEqualTo("/tu-vung/a1/?unit=test-unit");assertThat(task.path("estimatedMinutes").asInt()).isEqualTo(30);assertThat(task.path("taskDate").asText()).isEqualTo("2026-12-09");
+        String retired=AssessmentJson.id();
+        db.sql("INSERT INTO assessment.daily_tasks(id,plan_id,user_id,task_date,position,task_type,title,target_ref,estimated_minutes) VALUES(:id,:plan,:user,DATE '2026-12-09',2,'VOCAB_FSRS','Review','/on-tap/',10)")
+            .param("id",retired).param("plan",plan.path("plan").path("id").asText()).param("user",user).update();
+        send("GET","/api/roadmap/current",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.tasks.length()").value(1)).andExpect(jsonPath("$.weeklyProgress.total").value(1));
+        send("POST","/api/roadmap/tasks/"+retired+"/complete",user,null).andExpect(status().isNotFound());
         String route="/api/roadmap/tasks/"+task.path("id").asText()+"/complete";send("POST",route,other,null).andExpect(status().isNotFound());var completed=body(send("POST",route,user,null).andExpect(status().isOk()).andReturn());now=now.plusSeconds(1);
         assertThat(body(send("POST",route,user,null).andExpect(status().isOk()).andReturn()).path("completedAt")).isEqualTo(completed.path("completedAt"));assertThat(count("leaderboard.awards")).isZero();
         now=now.plusSeconds(60);send("GET","/api/roadmap/current",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.tasks[0].taskDate").value("2026-12-10")).andExpect(jsonPath("$.weeklyProgress.total").value(2)).andExpect(jsonPath("$.weeklyProgress.completed").value(1));
@@ -157,6 +162,22 @@ class DiagnosticIntegrationTest {
         db.sql("INSERT INTO grammar.patterns(id,lesson_id,slug,position,details_loaded) VALUES(:id,:lesson,'pattern',0,true)").param("id",pattern).param("lesson",fixtureGrammarLesson).update();
         readyBank();var attempt=start();var submit=answers(0);for(var question:attempt.path("questions")) answer(submit,question.path("id").asText(),"A");send("POST",BASE+attempt.path("id").asText()+"/submit",user,submit).andExpect(status().isOk());
         send("GET","/api/roadmap/current",user,null).andExpect(status().isOk()).andExpect(jsonPath("$.tasks[0].targetRef").value("/ngu-phap/c1-c2/?book=advanced-grammar&lesson=test-advanced"));
+    }
+
+    @Test void roadmapOnlySuggestsVideosStillInTheCatalogue() throws Exception {
+        String retired=AssessmentJson.id(), published=AssessmentJson.id();
+        try {
+            String insert="INSERT INTO listening.videos(id,youtube_id,slug,title,channel,level,metadata,content_version,catalog_active) VALUES(:id,:youtube,:slug,'Test video','test','A1','{}','v1',:active)";
+            db.sql(insert).param("id",retired).param("youtube","rmapHidden1").param("slug","a-hidden").param("active",false).update();
+            db.sql(insert).param("id",published).param("youtube","rmapPublic1").param("slug","b-visible").param("active",true).update();
+            readyBank();
+            var attempt=start();
+            send("POST",BASE+attempt.path("id").asText()+"/submit",user,answers(0)).andExpect(status().isOk());
+            send("GET","/api/roadmap/current",user,null).andExpect(status().isOk())
+                .andExpect(jsonPath("$.tasks[0].targetRef").value("/luyen-nghe/?video="+published));
+        } finally {
+            db.sql("DELETE FROM listening.videos WHERE id IN (:retired,:published)").param("retired",retired).param("published",published).update();
+        }
     }
 
     @Test void miniTestRoadmapTaskExistsOnlyForPublishedFreeRealContent() throws Exception {

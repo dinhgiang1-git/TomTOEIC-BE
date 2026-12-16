@@ -1,0 +1,727 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-present-perfect-for-since",
+  "lessonId": "01M9EYZ4APS6YK31W5DMAXYS05",
+  "sourceSha256": "3190579d0672739e605bfe8351d62b7d93b76c6c6748a8765e72d7ff089a7224",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ4AQP2PS8J5T5909X425",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4AQP2PS8J5T5909X425-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ4B0RYS4Y76ZGG11Q57B",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "for has worked",
+            "has worked for",
+            "worked has for",
+            "has for worked"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«for» ở cuối cụm «has worked for», sau «worked».",
+            "Trong câu này dùng «has worked for». Thì hiện tại hoàn thành còn dùng cho một tình trạng bắt đầu trong quá khứ và vẫn tiếp tục tới bây giờ: I have lived here for ten years nghĩa là mười năm trước tôi đến đây và hiện vẫn sống ở đây. Cách dùng này hay gặp với các động từ chỉ trạng thái như be, have, know, live, work, like.",
+            "Đặt «has» trước «worked» trong cụm «has worked for».",
+            "«for» đứng sau «worked» theo trật tự «has worked for»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4AQP2PS8J5T5909X425-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4AQP2PS8J5T5909X426",
+          "blankStart": 21,
+          "blankEnd": 33,
+          "options": [
+            "city for ten",
+            "ten city for",
+            "for city ten",
+            "city ten for"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «city for ten». Thì hiện tại hoàn thành còn dùng cho một tình trạng bắt đầu trong quá khứ và vẫn tiếp tục tới bây giờ: I have lived here for ten years nghĩa là mười năm trước tôi đến đây và hiện vẫn sống ở đây. Cách dùng này hay gặp với các động từ chỉ trạng thái như be, have, know, live, work, like.",
+            "«ten» ở cuối cụm «city for ten», sau «for».",
+            "Đặt «city» trước «for» trong cụm «city for ten».",
+            "«ten» đứng sau «for» theo trật tự «city for ten»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4AQP2PS8J5T5909X425-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4ASB384DDEVRG674GC2",
+          "tokens": [
+            "We",
+            "have",
+            "known",
+            "each",
+            "for",
+            "other",
+            "a",
+            "long",
+            "time."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "other a for",
+            "other for a",
+            "a other for"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «other» trước «for» trong cụm «other for a». Thì hiện tại hoàn thành còn dùng cho một tình trạng bắt đầu trong quá khứ và vẫn tiếp tục tới bây giờ: I have lived here for ten years nghĩa là mười năm trước tôi đến đây và hiện vẫn sống ở đây. Cách dùng này hay gặp với các động từ chỉ trạng thái như be, have, know, live, work, like."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have / has + V3 + for / since …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4AQP2PS8J5T5909X426",
+        "anchorSpans": [
+          {
+            "start": 21,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Thì hiện tại hoàn thành còn dùng cho một tình trạng bắt đầu trong quá khứ và vẫn tiếp tục tới bây giờ: I have lived here for ten years nghĩa là mười năm trước tôi đến đây và hiện vẫn sống ở đây. Cách dùng này hay gặp với các động từ chỉ trạng thái như be, have, know, live, work, like.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have / has + V3 + for / since …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4AQP2PS8J5T5909X426": [
+            {
+              "start": 21,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4ASB384DDEVRG674GC2": [
+            {
+              "start": 19,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4B7177DTN35ANR13SHC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4B7177DTN35ANR13SHC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4B7177DTN35ANR13SHD",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "waited have for",
+            "have waited for",
+            "have for waited",
+            "for have waited"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «have» trước «waited» trong cụm «have waited for».",
+            "Trong câu này dùng «have waited for». For đi với một khoảng thời gian, cho biết việc đã kéo dài bao lâu tính tới bây giờ: for two hours, for three days, for six months, for ten years, for a long time, for ages. Sau for là độ dài thời gian chứ không phải thời điểm bắt đầu.",
+            "«for» đứng sau «waited» theo trật tự «have waited for».",
+            "«for» ở cuối cụm «have waited for», sau «waited»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4B7177DTN35ANR13SHC-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ4BJVNKBB3SD4Q0T8RR5",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "waited have for",
+            "for have waited",
+            "have waited for",
+            "have for waited"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «have» trước «waited» trong cụm «have waited for».",
+            "«for» ở cuối cụm «have waited for», sau «waited».",
+            "Trong câu này dùng «have waited for». For đi với một khoảng thời gian, cho biết việc đã kéo dài bao lâu tính tới bây giờ: for two hours, for three days, for six months, for ten years, for a long time, for ages. Sau for là độ dài thời gian chứ không phải thời điểm bắt đầu.",
+            "«for» đứng sau «waited» theo trật tự «have waited for»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4B7177DTN35ANR13SHC-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4B7177DTN35ANR13SHE",
+          "tokens": [
+            "She",
+            "has",
+            "been",
+            "in",
+            "for",
+            "Hanoi",
+            "three",
+            "days."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "Hanoi for three",
+            "three Hanoi for",
+            "Hanoi three for"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Hanoi» trước «for» trong cụm «Hanoi for three». For đi với một khoảng thời gian, cho biết việc đã kéo dài bao lâu tính tới bây giờ: for two hours, for three days, for six months, for ten years, for a long time, for ages. Sau for là độ dài thời gian chứ không phải thời điểm bắt đầu."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have / has + V3 + for + khoảng thời gian",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4B7177DTN35ANR13SHD",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "For đi với một khoảng thời gian, cho biết việc đã kéo dài bao lâu tính tới bây giờ: for two hours, for three days, for six months, for ten years, for a long time, for ages. Sau for là độ dài thời gian chứ không phải thời điểm bắt đầu.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have / has + V3 + for + khoảng thời gian."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4B7177DTN35ANR13SHD": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4B7177DTN35ANR13SHE": [
+            {
+              "start": 16,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4BNEW9NEWFM77RP6T63",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4BNEW9NEWFM77RP6T63-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ4BTYZBW7PTJ87T7KD9B",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "has since rained",
+            "since has rained",
+            "has rained since",
+            "rained has since"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«since» đứng sau «rained» theo trật tự «has rained since».",
+            "«since» ở cuối cụm «has rained since», sau «rained».",
+            "Trong câu này dùng «has rained since». Since đi với thời điểm bắt đầu: since 2019, since Monday, since last week, since ten o'clock, since my birthday. Sau since cũng có thể là một mệnh đề ở quá khứ đơn nêu mốc bắt đầu: I have known her since we were at school.",
+            "Đặt «has» trước «rained» trong cụm «has rained since»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4BNEW9NEWFM77RP6T63-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4BRRKMB1A8NWP6YPTWD",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "here he since",
+            "he here since",
+            "since here he",
+            "here since he"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«he» đứng sau «since» theo trật tự «here since he».",
+            "«he» ở cuối cụm «here since he», sau «since».",
+            "Đặt «here» trước «since» trong cụm «here since he».",
+            "Trong câu này dùng «here since he». Since đi với thời điểm bắt đầu: since 2019, since Monday, since last week, since ten o'clock, since my birthday. Sau since cũng có thể là một mệnh đề ở quá khứ đơn nêu mốc bắt đầu: I have known her since we were at school."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4BNEW9NEWFM77RP6T63-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4BSGS1FSDGCSKDTQVZJ",
+          "tokens": [
+            "I",
+            "have",
+            "known",
+            "since",
+            "Tom",
+            "we",
+            "were",
+            "children."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "we Tom since",
+            "Tom we since",
+            "Tom since we"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Tom» trước «since» trong cụm «Tom since we». Since đi với thời điểm bắt đầu: since 2019, since Monday, since last week, since ten o'clock, since my birthday. Sau since cũng có thể là một mệnh đề ở quá khứ đơn nêu mốc bắt đầu: I have known her since we were at school."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have / has + V3 + since + mốc thời gian · since + S + V (quá khứ đơn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4BPPXN5NSRVSJ3QW8JP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Since đi với thời điểm bắt đầu: since 2019, since Monday, since last week, since ten o'clock, since my birthday. Sau since cũng có thể là một mệnh đề ở quá khứ đơn nêu mốc bắt đầu: I have known her since we were at school.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have / has + V3 + since + mốc thời gian · since + S + V (quá khứ đơn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4BRRKMB1A8NWP6YPTWD": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4BSGS1FSDGCSKDTQVZJ": [
+            {
+              "start": 13,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4C5M5H0AZQ4T7TREGBB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4C5M5H0AZQ4T7TREGBB-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4C6F74A6S8WVZVGN7E6",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "long have you",
+            "have long you",
+            "you long have",
+            "long you have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «long have you». Để hỏi một tình trạng đã kéo dài bao lâu tính tới bây giờ, dùng How long + have / has + chủ ngữ + quá khứ phân từ. Câu trả lời có thể là for + khoảng thời gian hoặc since + mốc thời gian, và có thể đáp gọn: How long have you lived here? - For two years. / Since 2022.",
+            "Đặt «long» trước «have» trong cụm «long have you».",
+            "«you» ở cuối cụm «long have you», sau «have».",
+            "«you» đứng sau «have» theo trật tự «long have you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4C5M5H0AZQ4T7TREGBB-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4C6F74A6S8WVZVGN7E7",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "long she has",
+            "has long she",
+            "she long has",
+            "long has she"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«she» đứng sau «has» theo trật tự «long has she».",
+            "Đặt «long» trước «has» trong cụm «long has she».",
+            "«she» ở cuối cụm «long has she», sau «has».",
+            "Trong câu này dùng «long has she». Để hỏi một tình trạng đã kéo dài bao lâu tính tới bây giờ, dùng How long + have / has + chủ ngữ + quá khứ phân từ. Câu trả lời có thể là for + khoảng thời gian hoặc since + mốc thời gian, và có thể đáp gọn: How long have you lived here? - For two years. / Since 2022."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4C5M5H0AZQ4T7TREGBB-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4C778NKKXHGG6XEKNMQ",
+          "tokens": [
+            "How",
+            "have",
+            "long",
+            "you",
+            "known",
+            "Minh?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you long have",
+            "long you have",
+            "long have you"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «long» trước «have» trong cụm «long have you». Để hỏi một tình trạng đã kéo dài bao lâu tính tới bây giờ, dùng How long + have / has + chủ ngữ + quá khứ phân từ. Câu trả lời có thể là for + khoảng thời gian hoặc since + mốc thời gian, và có thể đáp gọn: How long have you lived here? - For two years. / Since 2022."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How long + have / has + S + V3? - For … / Since …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4C6F74A6S8WVZVGN7E6",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi một tình trạng đã kéo dài bao lâu tính tới bây giờ, dùng How long + have / has + chủ ngữ + quá khứ phân từ. Câu trả lời có thể là for + khoảng thời gian hoặc since + mốc thời gian, và có thể đáp gọn: How long have you lived here? - For two years. / Since 2022.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How long + have / has + S + V3? - For … / Since …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4C6F74A6S8WVZVGN7E6": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4C6F74A6S8WVZVGN7E7": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4C778NKKXHGG6XEKNMQ": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4CMGRZD8TFFTHZJKQ0N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4CMGRZD8TFFTHZJKQ0N-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4CNN8VC36460F3F015B",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "it weeks since",
+            "weeks since it",
+            "since weeks it",
+            "weeks it since"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«it» ở cuối cụm «weeks since it», sau «since».",
+            "Trong câu này dùng «weeks since it». Đây là một cách khác để nói đã bao lâu kể từ lần cuối một việc xảy ra. Câu bắt đầu bằng It's (It is) hoặc It's been (It has been), tiếp theo là khoảng thời gian, rồi since và một mệnh đề ở quá khứ đơn: It's two years since I saw her. Câu này cùng nghĩa với I haven't seen her for two years.",
+            "Đặt «weeks» trước «since» trong cụm «weeks since it».",
+            "«it» đứng sau «since» theo trật tự «weeks since it»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4CMGRZD8TFFTHZJKQ0N-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4CPRDA6NJZQ5HKDGCDK",
+          "blankStart": 9,
+          "blankEnd": 20,
+          "options": [
+            "it is since",
+            "is since it",
+            "since is it",
+            "is it since"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «it» trong cụm «is it since».",
+            "«since» đứng sau «it» theo trật tự «is it since».",
+            "«since» ở cuối cụm «is it since», sau «it».",
+            "Trong câu này dùng «is it since». Đây là một cách khác để nói đã bao lâu kể từ lần cuối một việc xảy ra. Câu bắt đầu bằng It's (It is) hoặc It's been (It has been), tiếp theo là khoảng thời gian, rồi since và một mệnh đề ở quá khứ đơn: It's two years since I saw her. Câu này cùng nghĩa với I haven't seen her for two years."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4CMGRZD8TFFTHZJKQ0N-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ4CMGRZD8TFFTHZJKQ0P",
+          "tokens": [
+            "It's",
+            "two",
+            "since",
+            "years",
+            "I",
+            "saw",
+            "her."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "years since I",
+            "years I since",
+            "I years since"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «years» trước «since» trong cụm «years since I». Đây là một cách khác để nói đã bao lâu kể từ lần cuối một việc xảy ra. Câu bắt đầu bằng It's (It is) hoặc It's been (It has been), tiếp theo là khoảng thời gian, rồi since và một mệnh đề ở quá khứ đơn: It's two years since I saw her. Câu này cùng nghĩa với I haven't seen her for two years."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It's / It has been + khoảng thời gian + since + S + V (quá khứ đơn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4CMGRZD8TFFTHZJKQ0P",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đây là một cách khác để nói đã bao lâu kể từ lần cuối một việc xảy ra. Câu bắt đầu bằng It's (It is) hoặc It's been (It has been), tiếp theo là khoảng thời gian, rồi since và một mệnh đề ở quá khứ đơn: It's two years since I saw her. Câu này cùng nghĩa với I haven't seen her for two years.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It's / It has been + khoảng thời gian + since + S + V (quá khứ đơn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4CNN8VC36460F3F015B": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4CPRDA6NJZQ5HKDGCDK": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4CMGRZD8TFFTHZJKQ0P": [
+            {
+              "start": 9,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ4D3Z89K617RBMPS99NT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ4D3Z89K617RBMPS99NT-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ4DE9RMYWBS7RKPKY6K5",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "have for worked",
+            "have worked for",
+            "worked have for",
+            "for have worked"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«for» đứng sau «worked» theo trật tự «have worked for».",
+            "Trong câu này dùng «have worked for». Two years ago và for two years đều có \"hai năm\" nhưng nói hai điều khác nhau. Ago cho biết một việc xảy ra vào lúc nào, tính lùi từ bây giờ, nên đi với quá khứ đơn: I moved here two years ago. For cho biết việc đã kéo dài bao lâu tới bây giờ, đi với hiện tại hoàn thành: I have lived here for two years.",
+            "Đặt «have» trước «worked» trong cụm «have worked for».",
+            "«for» ở cuối cụm «have worked for», sau «worked»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ4D3Z89K617RBMPS99NT-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4D5DB0AF5EZTTHJTFHS",
+          "blankStart": 13,
+          "blankEnd": 25,
+          "options": [
+            "two here for",
+            "for here two",
+            "here for two",
+            "here two for"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«two» ở cuối cụm «here for two», sau «for».",
+            "Đặt «here» trước «for» trong cụm «here for two».",
+            "Trong câu này dùng «here for two». Two years ago và for two years đều có \"hai năm\" nhưng nói hai điều khác nhau. Ago cho biết một việc xảy ra vào lúc nào, tính lùi từ bây giờ, nên đi với quá khứ đơn: I moved here two years ago. For cho biết việc đã kéo dài bao lâu tới bây giờ, đi với hiện tại hoàn thành: I have lived here for two years.",
+            "«two» đứng sau «for» theo trật tự «here for two»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ4D3Z89K617RBMPS99NT-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ4D6A48PCT9VHP277J1J",
+          "tokens": [
+            "She",
+            "has",
+            "had",
+            "this",
+            "for",
+            "job",
+            "a",
+            "month."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "a job for",
+            "job for a",
+            "job a for"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «job» trước «for» trong cụm «job for a». Two years ago và for two years đều có \"hai năm\" nhưng nói hai điều khác nhau. Ago cho biết một việc xảy ra vào lúc nào, tính lùi từ bây giờ, nên đi với quá khứ đơn: I moved here two years ago. For cho biết việc đã kéo dài bao lâu tới bây giờ, đi với hiện tại hoàn thành: I have lived here for two years."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "quá khứ đơn + khoảng thời gian + ago ↔ have / has + V3 + for + khoảng thời gian",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ4D4FAGC2Y7RAJJARYY9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Two years ago và for two years đều có \"hai năm\" nhưng nói hai điều khác nhau. Ago cho biết một việc xảy ra vào lúc nào, tính lùi từ bây giờ, nên đi với quá khứ đơn: I moved here two years ago. For cho biết việc đã kéo dài bao lâu tới bây giờ, đi với hiện tại hoàn thành: I have lived here for two years.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc quá khứ đơn + khoảng thời gian + ago ↔ have / has + V3 + for + khoảng thời gian."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ4D5DB0AF5EZTTHJTFHS": [
+            {
+              "start": 13,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ4D6A48PCT9VHP277J1J": [
+            {
+              "start": 17,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ4AQP2PS8J5T5909X425",
+        "sourceKey": "mixed-01M9EYZ4AQP2PS8J5T5909X425-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4AQP2PS8J5T5909X425",
+        "sourceKey": "mixed-01M9EYZ4AQP2PS8J5T5909X425-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4B7177DTN35ANR13SHC",
+        "sourceKey": "mixed-01M9EYZ4B7177DTN35ANR13SHC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4B7177DTN35ANR13SHC",
+        "sourceKey": "mixed-01M9EYZ4B7177DTN35ANR13SHC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4BNEW9NEWFM77RP6T63",
+        "sourceKey": "mixed-01M9EYZ4BNEW9NEWFM77RP6T63-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4BNEW9NEWFM77RP6T63",
+        "sourceKey": "mixed-01M9EYZ4BNEW9NEWFM77RP6T63-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4C5M5H0AZQ4T7TREGBB",
+        "sourceKey": "mixed-01M9EYZ4C5M5H0AZQ4T7TREGBB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4C5M5H0AZQ4T7TREGBB",
+        "sourceKey": "mixed-01M9EYZ4C5M5H0AZQ4T7TREGBB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4CMGRZD8TFFTHZJKQ0N",
+        "sourceKey": "mixed-01M9EYZ4CMGRZD8TFFTHZJKQ0N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4CMGRZD8TFFTHZJKQ0N",
+        "sourceKey": "mixed-01M9EYZ4CMGRZD8TFFTHZJKQ0N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ4D3Z89K617RBMPS99NT",
+        "sourceKey": "mixed-01M9EYZ4D3Z89K617RBMPS99NT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ4D3Z89K617RBMPS99NT",
+        "sourceKey": "mixed-01M9EYZ4D3Z89K617RBMPS99NT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

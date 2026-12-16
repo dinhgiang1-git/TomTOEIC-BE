@@ -1,0 +1,1118 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-third-conditional",
+  "lessonId": "01M9N7YFQVWWAFVNP6JVQ6XMEK",
+  "sourceSha256": "b7fced02d1e55f51564225a2082d6b76618b6cdf99c70b7dbcdfc6a13ca98588",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFQVWWAFVNP6JVQ6XMEM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFQVWWAFVNP6JVQ6XMEM-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFQWV0K50QYZBXK4GVW9",
+          "blankStart": 34,
+          "blankEnd": 46,
+          "options": [
+            "would I have",
+            "I have would",
+            "I would have",
+            "have I would"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «I» trước «would» trong cụm «I would have».",
+            "«have» đứng sau «would» theo trật tự «I would have».",
+            "Trong câu này dùng «I would have». Câu điều kiện loại 3 dùng khi nhìn lại một việc đã qua và tưởng tượng nó diễn ra khác đi, thường để nói tiếc nuối. Vế if dùng quá khứ hoàn thành had + V3 (V3 là quá khứ phân từ), vế chính dùng would have + V3 để nói kết quả khi ấy. Ví dụ: If I had known, I would have come nghĩa là thật ra tôi không biết nên tôi đã không đến.",
+            "«have» ở cuối cụm «I would have», sau «would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFQVWWAFVNP6JVQ6XMEM-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFQWV0K50QYZBXK4GVWA",
+          "blankStart": 36,
+          "blankEnd": 53,
+          "options": [
+            "would parcel have",
+            "have parcel would",
+            "parcel would have",
+            "parcel have would"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «parcel» trước «would» trong cụm «parcel would have».",
+            "«have» ở cuối cụm «parcel would have», sau «would».",
+            "Trong câu này dùng «parcel would have». Câu điều kiện loại 3 dùng khi nhìn lại một việc đã qua và tưởng tượng nó diễn ra khác đi, thường để nói tiếc nuối. Vế if dùng quá khứ hoàn thành had + V3 (V3 là quá khứ phân từ), vế chính dùng would have + V3 để nói kết quả khi ấy. Ví dụ: If I had known, I would have come nghĩa là thật ra tôi không biết nên tôi đã không đến.",
+            "«have» đứng sau «would» theo trật tự «parcel would have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFQVWWAFVNP6JVQ6XMEM-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFQX6DHBEGM7WYRPS8AP",
+          "tokens": [
+            "We",
+            "have",
+            "would",
+            "won",
+            "the",
+            "contract",
+            "if",
+            "we",
+            "had",
+            "offered",
+            "a",
+            "lower",
+            "price."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "would have won",
+            "won would have",
+            "would won have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «would» trước «have» trong cụm «would have won». Câu điều kiện loại 3 dùng khi nhìn lại một việc đã qua và tưởng tượng nó diễn ra khác đi, thường để nói tiếc nuối. Vế if dùng quá khứ hoàn thành had + V3 (V3 là quá khứ phân từ), vế chính dùng would have + V3 để nói kết quả khi ấy. Ví dụ: If I had known, I would have come nghĩa là thật ra tôi không biết nên tôi đã không đến."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + had + V3, S + would have + V3 · S + would have + V3 + if + S + had + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFQWV0K50QYZBXK4GVW9",
+        "anchorSpans": [
+          {
+            "start": 34,
+            "end": 46,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu điều kiện loại 3 dùng khi nhìn lại một việc đã qua và tưởng tượng nó diễn ra khác đi, thường để nói tiếc nuối. Vế if dùng quá khứ hoàn thành had + V3 (V3 là quá khứ phân từ), vế chính dùng would have + V3 để nói kết quả khi ấy. Ví dụ: If I had known, I would have come nghĩa là thật ra tôi không biết nên tôi đã không đến.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + had + V3, S + would have + V3 · S + would have + V3 + if + S + had + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFQWV0K50QYZBXK4GVW9": [
+            {
+              "start": 34,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFQWV0K50QYZBXK4GVWA": [
+            {
+              "start": 36,
+              "end": 53,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFQX6DHBEGM7WYRPS8AP": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFRBBSVXHMQWZ1MDX1T8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFRBBSVXHMQWZ1MDX1T8-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFRBBSVXHMQWZ1MDX1T9",
+          "blankStart": 28,
+          "blankEnd": 40,
+          "options": [
+            "I have could",
+            "have I could",
+            "could I have",
+            "I could have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» đứng sau «could» theo trật tự «I could have».",
+            "«have» ở cuối cụm «I could have», sau «could».",
+            "Đặt «I» trước «could» trong cụm «I could have».",
+            "Trong câu này dùng «I could have». Không phải lúc nào kết quả tưởng tượng cũng chắc chắn. Khi đó vế chính thay would bằng could (đã có thể làm được) hoặc might (có lẽ đã, nhưng không chắc), còn have + V3 giữ nguyên. Ví dụ: If you had called me, I could have helped nghĩa là nếu bạn gọi thì tôi đã có thể giúp."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFRBBSVXHMQWZ1MDX1T8-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFRDRXBHPHVJQAR1NRVK",
+          "blankStart": 26,
+          "blankEnd": 39,
+          "options": [
+            "have we might",
+            "might we have",
+            "we have might",
+            "we might have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» ở cuối cụm «we might have», sau «might».",
+            "Đặt «we» trước «might» trong cụm «we might have».",
+            "«have» đứng sau «might» theo trật tự «we might have».",
+            "Trong câu này dùng «we might have». Không phải lúc nào kết quả tưởng tượng cũng chắc chắn. Khi đó vế chính thay would bằng could (đã có thể làm được) hoặc might (có lẽ đã, nhưng không chắc), còn have + V3 giữ nguyên. Ví dụ: If you had called me, I could have helped nghĩa là nếu bạn gọi thì tôi đã có thể giúp."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFRBBSVXHMQWZ1MDX1T8-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFRDRXBHPHVJQAR1NRVM",
+          "tokens": [
+            "Linh",
+            "have",
+            "could",
+            "helped",
+            "you",
+            "if",
+            "you",
+            "had",
+            "called",
+            "her."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "helped could have",
+            "could have helped",
+            "could helped have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «could» trước «have» trong cụm «could have helped». Không phải lúc nào kết quả tưởng tượng cũng chắc chắn. Khi đó vế chính thay would bằng could (đã có thể làm được) hoặc might (có lẽ đã, nhưng không chắc), còn have + V3 giữ nguyên. Ví dụ: If you had called me, I could have helped nghĩa là nếu bạn gọi thì tôi đã có thể giúp."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + had + V3, S + could have / might have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFRBBSVXHMQWZ1MDX1T9",
+        "anchorSpans": [
+          {
+            "start": 28,
+            "end": 40,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Không phải lúc nào kết quả tưởng tượng cũng chắc chắn. Khi đó vế chính thay would bằng could (đã có thể làm được) hoặc might (có lẽ đã, nhưng không chắc), còn have + V3 giữ nguyên. Ví dụ: If you had called me, I could have helped nghĩa là nếu bạn gọi thì tôi đã có thể giúp.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + had + V3, S + could have / might have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFRBBSVXHMQWZ1MDX1T9": [
+            {
+              "start": 28,
+              "end": 40,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFRDRXBHPHVJQAR1NRVK": [
+            {
+              "start": 26,
+              "end": 39,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFRDRXBHPHVJQAR1NRVM": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFRS6SPCHM5PEES0QE4Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFRS6SPCHM5PEES0QE4Y-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFRW7PTJJ59748434JFP",
+          "blankStart": 47,
+          "blankEnd": 61,
+          "options": [
+            "might have not",
+            "might not have",
+            "have might not",
+            "not might have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» đứng sau «not» theo trật tự «might not have».",
+            "Trong câu này dùng «might not have». Khi một việc đã thật sự xảy ra, ta tưởng tượng nó không xảy ra bằng cách thêm not. Vế if dùng hadn't + V3, vế chính dùng wouldn't have, couldn't have hoặc might not have + V3. Mỗi vế phủ định riêng, nên có thể phủ định một vế hoặc cả hai: If I hadn't missed the bus, I wouldn't have been late.",
+            "«have» ở cuối cụm «might not have», sau «not».",
+            "Đặt «might» trước «not» trong cụm «might not have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFRS6SPCHM5PEES0QE4Y-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFS0NEPETGH2EEXQFB7R",
+          "blankStart": 32,
+          "blankEnd": 46,
+          "options": [
+            "might have not",
+            "have might not",
+            "might not have",
+            "not might have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» đứng sau «not» theo trật tự «might not have».",
+            "«have» ở cuối cụm «might not have», sau «not».",
+            "Trong câu này dùng «might not have». Khi một việc đã thật sự xảy ra, ta tưởng tượng nó không xảy ra bằng cách thêm not. Vế if dùng hadn't + V3, vế chính dùng wouldn't have, couldn't have hoặc might not have + V3. Mỗi vế phủ định riêng, nên có thể phủ định một vế hoặc cả hai: If I hadn't missed the bus, I wouldn't have been late.",
+            "Đặt «might» trước «not» trong cụm «might not have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFRS6SPCHM5PEES0QE4Y-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFS3QGFM3B461R7P9PS7",
+          "tokens": [
+            "If",
+            "the",
+            "waiter",
+            "hadn't",
+            "been",
+            "so",
+            "friendly,",
+            "we",
+            "not",
+            "might",
+            "have",
+            "left",
+            "a",
+            "tip."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "have might not",
+            "might not have",
+            "might have not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «might» trước «not» trong cụm «might not have». Khi một việc đã thật sự xảy ra, ta tưởng tượng nó không xảy ra bằng cách thêm not. Vế if dùng hadn't + V3, vế chính dùng wouldn't have, couldn't have hoặc might not have + V3. Mỗi vế phủ định riêng, nên có thể phủ định một vế hoặc cả hai: If I hadn't missed the bus, I wouldn't have been late."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + hadn't + V3, S + would have + V3 · S + wouldn't / couldn't / might not + have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFRTB4M24XY16348W1HZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi một việc đã thật sự xảy ra, ta tưởng tượng nó không xảy ra bằng cách thêm not. Vế if dùng hadn't + V3, vế chính dùng wouldn't have, couldn't have hoặc might not have + V3. Mỗi vế phủ định riêng, nên có thể phủ định một vế hoặc cả hai: If I hadn't missed the bus, I wouldn't have been late.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + hadn't + V3, S + would have + V3 · S + wouldn't / couldn't / might not + have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFRW7PTJJ59748434JFP": [
+            {
+              "start": 47,
+              "end": 61,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFS8K55DX67WXW637PGR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFS8K55DX67WXW637PGR-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFS9777WYQMWF2V9ETG5",
+          "blankStart": 29,
+          "blankEnd": 44,
+          "options": [
+            "I'd have bought",
+            "have I'd bought",
+            "I'd bought have",
+            "bought I'd have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I'd have bought». Khi nói và viết thân mật, cả had và would sau đại từ đều viết gọn thành 'd, nên một câu loại 3 có thể có hai chữ 'd mang hai nghĩa khác nhau. Cách nhận biết: nhìn động từ ngay sau 'd. Nếu là have thì 'd là would, nếu là V3 thì 'd là had: If I'd known, I'd have come.",
+            "Đặt «I'd» trước «have» trong cụm «I'd have bought».",
+            "«bought» đứng sau «have» theo trật tự «I'd have bought».",
+            "«bought» ở cuối cụm «I'd have bought», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFS8K55DX67WXW637PGR-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFS9777WYQMWF2V9ETG6",
+          "blankStart": 16,
+          "blankEnd": 31,
+          "options": [
+            "have I'd driven",
+            "driven I'd have",
+            "I'd have driven",
+            "I'd driven have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «I'd» trước «have» trong cụm «I'd have driven».",
+            "«driven» ở cuối cụm «I'd have driven», sau «have».",
+            "Trong câu này dùng «I'd have driven». Khi nói và viết thân mật, cả had và would sau đại từ đều viết gọn thành 'd, nên một câu loại 3 có thể có hai chữ 'd mang hai nghĩa khác nhau. Cách nhận biết: nhìn động từ ngay sau 'd. Nếu là have thì 'd là would, nếu là V3 thì 'd là had: If I'd known, I'd have come.",
+            "«driven» đứng sau «have» theo trật tự «I'd have driven»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFS8K55DX67WXW637PGR-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFSA5M1CS8GMWD1RMKYV",
+          "tokens": [
+            "She'd",
+            "have",
+            "called",
+            "you",
+            "if",
+            "had",
+            "she'd",
+            "your",
+            "number."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "she'd had your",
+            "your she'd had",
+            "she'd your had"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «she'd» trước «had» trong cụm «she'd had your». Khi nói và viết thân mật, cả had và would sau đại từ đều viết gọn thành 'd, nên một câu loại 3 có thể có hai chữ 'd mang hai nghĩa khác nhau. Cách nhận biết: nhìn động từ ngay sau 'd. Nếu là have thì 'd là would, nếu là V3 thì 'd là had: If I'd known, I'd have come."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S'd + V3 (= had) ↔ S'd + have + V3 (= would)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFS9777WYQMWF2V9ETG5",
+        "anchorSpans": [
+          {
+            "start": 29,
+            "end": 44,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nói và viết thân mật, cả had và would sau đại từ đều viết gọn thành 'd, nên một câu loại 3 có thể có hai chữ 'd mang hai nghĩa khác nhau. Cách nhận biết: nhìn động từ ngay sau 'd. Nếu là have thì 'd là would, nếu là V3 thì 'd là had: If I'd known, I'd have come.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S'd + V3 (= had) ↔ S'd + have + V3 (= would)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFS9777WYQMWF2V9ETG5": [
+            {
+              "start": 29,
+              "end": 44,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFS9777WYQMWF2V9ETG6": [
+            {
+              "start": 16,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFSA5M1CS8GMWD1RMKYV": [
+            {
+              "start": 25,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFSPPX1K6PCVDQXSNK33",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFSPPX1K6PCVDQXSNK33-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFSPPX1K6PCVDQXSNK34",
+          "blankStart": 20,
+          "blankEnd": 33,
+          "options": [
+            "I drive would",
+            "I would drive",
+            "would I drive",
+            "drive I would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«drive» đứng sau «would» theo trật tự «I would drive».",
+            "Trong câu này dùng «I would drive». Dùng loại 2 khi điều bạn tưởng tượng thuộc về bây giờ hoặc sau này. Đó có thể là một điều khác với sự thật hiện tại, hoặc một việc trong tương lai mà bạn thấy khó xảy ra. Vế if dùng quá khứ đơn, vế chính dùng would + động từ nguyên thể: If I had more time, I would help you. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo rằng điều đó không có thật lúc này.",
+            "Đặt «I» trước «would» trong cụm «I would drive».",
+            "«drive» ở cuối cụm «I would drive», sau «would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFSPPX1K6PCVDQXSNK33-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFSQQGSMHSAPFKK0Q7EQ",
+          "blankStart": 33,
+          "blankEnd": 47,
+          "options": [
+            "she would call",
+            "she call would",
+            "call she would",
+            "would she call"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «she would call». Dùng loại 2 khi điều bạn tưởng tượng thuộc về bây giờ hoặc sau này. Đó có thể là một điều khác với sự thật hiện tại, hoặc một việc trong tương lai mà bạn thấy khó xảy ra. Vế if dùng quá khứ đơn, vế chính dùng would + động từ nguyên thể: If I had more time, I would help you. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo rằng điều đó không có thật lúc này.",
+            "«call» đứng sau «would» theo trật tự «she would call».",
+            "«call» ở cuối cụm «she would call», sau «would».",
+            "Đặt «she» trước «would» trong cụm «she would call»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFSPPX1K6PCVDQXSNK33-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFSR9MDAHB179R8W4JHS",
+          "tokens": [
+            "Would",
+            "you",
+            "take",
+            "the",
+            "if",
+            "job",
+            "they",
+            "offered",
+            "you",
+            "more",
+            "money",
+            "next",
+            "year?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "job if they",
+            "they job if",
+            "job they if"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «job» trước «if» trong cụm «job if they». Dùng loại 2 khi điều bạn tưởng tượng thuộc về bây giờ hoặc sau này. Đó có thể là một điều khác với sự thật hiện tại, hoặc một việc trong tương lai mà bạn thấy khó xảy ra. Vế if dùng quá khứ đơn, vế chính dùng would + động từ nguyên thể: If I had more time, I would help you. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo rằng điều đó không có thật lúc này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V2/ed, S + would + V (bây giờ · sau này)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFSPPX1K6PCVDQXSNK34",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng loại 2 khi điều bạn tưởng tượng thuộc về bây giờ hoặc sau này. Đó có thể là một điều khác với sự thật hiện tại, hoặc một việc trong tương lai mà bạn thấy khó xảy ra. Vế if dùng quá khứ đơn, vế chính dùng would + động từ nguyên thể: If I had more time, I would help you. Dạng quá khứ ở đây không nói về quá khứ, nó chỉ báo rằng điều đó không có thật lúc này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V2/ed, S + would + V (bây giờ · sau này)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFSPPX1K6PCVDQXSNK34": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFSQQGSMHSAPFKK0Q7EQ": [
+            {
+              "start": 33,
+              "end": 47,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFSR9MDAHB179R8W4JHS": [
+            {
+              "start": 19,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFT4K4B53XB69NGSQJG1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFT4K4B53XB69NGSQJG1-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9N7YFTAJH5H9BSF4T7V9YJZ",
+          "blankStart": 39,
+          "blankEnd": 53,
+          "options": [
+            "would have had",
+            "would had have",
+            "have would had",
+            "had would have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «would have had». Dùng loại 3 khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi. Việc đó đã xong, không thay đổi được nữa, nên câu thường mang ý tiếc nuối. Vế if dùng had + V3 (quá khứ phân từ), vế chính dùng would have + V3: If I had set an alarm, I wouldn't have overslept.",
+            "«had» đứng sau «have» theo trật tự «would have had».",
+            "Đặt «would» trước «have» trong cụm «would have had».",
+            "«had» ở cuối cụm «would have had», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFT4K4B53XB69NGSQJG1-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFT5CNCWR6PF68246XQD",
+          "blankStart": 36,
+          "blankEnd": 53,
+          "options": [
+            "would parcel have",
+            "parcel would have",
+            "parcel have would",
+            "have parcel would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «parcel» trước «would» trong cụm «parcel would have».",
+            "Trong câu này dùng «parcel would have». Dùng loại 3 khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi. Việc đó đã xong, không thay đổi được nữa, nên câu thường mang ý tiếc nuối. Vế if dùng had + V3 (quá khứ phân từ), vế chính dùng would have + V3: If I had set an alarm, I wouldn't have overslept.",
+            "«have» đứng sau «would» theo trật tự «parcel would have».",
+            "«have» ở cuối cụm «parcel would have», sau «would»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFT4K4B53XB69NGSQJG1-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFT5CNCWR6PF68246XQE",
+          "tokens": [
+            "If",
+            "it",
+            "hadn't",
+            "rained",
+            "yesterday,",
+            "would",
+            "we",
+            "have",
+            "played",
+            "football."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "have we would",
+            "we have would",
+            "we would have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «we» trước «would» trong cụm «we would have». Dùng loại 3 khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi. Việc đó đã xong, không thay đổi được nữa, nên câu thường mang ý tiếc nuối. Vế if dùng had + V3 (quá khứ phân từ), vế chính dùng would have + V3: If I had set an alarm, I wouldn't have overslept."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + had + V3, S + would have + V3 (việc đã qua)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFT5CNCWR6PF68246XQC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng loại 3 khi bạn tưởng tượng một việc trong quá khứ đã xảy ra khác đi. Việc đó đã xong, không thay đổi được nữa, nên câu thường mang ý tiếc nuối. Vế if dùng had + V3 (quá khứ phân từ), vế chính dùng would have + V3: If I had set an alarm, I wouldn't have overslept.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + had + V3, S + would have + V3 (việc đã qua)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFT5CNCWR6PF68246XQD": [
+            {
+              "start": 36,
+              "end": 53,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFT5CNCWR6PF68246XQE": [
+            {
+              "start": 31,
+              "end": 44,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFTHEFSWA3B9Z4FKN66V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFTHEFSWA3B9Z4FKN66V-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFTMEEPBDY9QEJK8BG8J",
+          "blankStart": 29,
+          "blankEnd": 42,
+          "options": [
+            "we could have",
+            "have we could",
+            "we have could",
+            "could we have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «we could have». Ở vế chính, could và might đứng được ở chỗ của would. Could nghĩa là có thể, tức là làm được; might nghĩa là có lẽ, tức là chưa chắc. Loại 2 dùng could hoặc might + nguyên thể: If I spoke Korean, I could work in Seoul. Loại 3 dùng could have hoặc might have + V3: If Hung had applied, he might have got the job.",
+            "«have» ở cuối cụm «we could have», sau «could».",
+            "«have» đứng sau «could» theo trật tự «we could have».",
+            "Đặt «we» trước «could» trong cụm «we could have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFTHEFSWA3B9Z4FKN66V-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFTMEEPBDY9QEJK8BG8K",
+          "blankStart": 33,
+          "blankEnd": 46,
+          "options": [
+            "have he might",
+            "he have might",
+            "he might have",
+            "might he have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» ở cuối cụm «he might have», sau «might».",
+            "«have» đứng sau «might» theo trật tự «he might have».",
+            "Trong câu này dùng «he might have». Ở vế chính, could và might đứng được ở chỗ của would. Could nghĩa là có thể, tức là làm được; might nghĩa là có lẽ, tức là chưa chắc. Loại 2 dùng could hoặc might + nguyên thể: If I spoke Korean, I could work in Seoul. Loại 3 dùng could have hoặc might have + V3: If Hung had applied, he might have got the job.",
+            "Đặt «he» trước «might» trong cụm «he might have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFTHEFSWA3B9Z4FKN66V-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFTN69JDGMFTTJZ4B5DT",
+          "tokens": [
+            "If",
+            "you",
+            "hadn't",
+            "reminded",
+            "me,",
+            "might",
+            "I",
+            "have",
+            "forgotten",
+            "the",
+            "appointment."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "I have might",
+            "have I might",
+            "I might have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «I» trước «might» trong cụm «I might have». Ở vế chính, could và might đứng được ở chỗ của would. Could nghĩa là có thể, tức là làm được; might nghĩa là có lẽ, tức là chưa chắc. Loại 2 dùng could hoặc might + nguyên thể: If I spoke Korean, I could work in Seoul. Loại 3 dùng could have hoặc might have + V3: If Hung had applied, he might have got the job."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "If + S + V2, S + could / might + V ↔ If + S + had + V3, S + could / might have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFTK75YTXRJRZF46VZ2G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ở vế chính, could và might đứng được ở chỗ của would. Could nghĩa là có thể, tức là làm được; might nghĩa là có lẽ, tức là chưa chắc. Loại 2 dùng could hoặc might + nguyên thể: If I spoke Korean, I could work in Seoul. Loại 3 dùng could have hoặc might have + V3: If Hung had applied, he might have got the job.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc If + S + V2, S + could / might + V ↔ If + S + had + V3, S + could / might have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFTMEEPBDY9QEJK8BG8J": [
+            {
+              "start": 29,
+              "end": 42,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFTMEEPBDY9QEJK8BG8K": [
+            {
+              "start": 33,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFTN69JDGMFTTJZ4B5DT": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFTZPTTJR3624D6HBB98",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFTZPTTJR3624D6HBB98-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFV0BE7KYZYST0Y5E9JQ",
+          "blankStart": 24,
+          "blankEnd": 36,
+          "options": [
+            "would I have",
+            "I would have",
+            "I have would",
+            "have I would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «I» trước «would» trong cụm «I would have».",
+            "Trong câu này dùng «I would have». Nhiều sự thật đúng cả hôm qua lẫn hôm nay, như I don't speak French. Khi đó đừng dựa vào sự thật ấy, mà hỏi: việc trong câu tưởng tượng diễn ra lúc nào? Nếu là bây giờ hay sau này thì dùng loại 2: If I spoke French, I would reply to this client. Nếu là việc lẽ ra đã xảy ra rồi thì dùng loại 3: If I had spoken French, I would have understood the guide last summer.",
+            "«have» đứng sau «would» theo trật tự «I would have».",
+            "«have» ở cuối cụm «I would have», sau «would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFTZPTTJR3624D6HBB98-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFV1JRZZS6G58TMD0DHW",
+          "blankStart": 35,
+          "blankEnd": 48,
+          "options": [
+            "would he have",
+            "he would have",
+            "he have would",
+            "have he would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «he» trước «would» trong cụm «he would have».",
+            "Trong câu này dùng «he would have». Nhiều sự thật đúng cả hôm qua lẫn hôm nay, như I don't speak French. Khi đó đừng dựa vào sự thật ấy, mà hỏi: việc trong câu tưởng tượng diễn ra lúc nào? Nếu là bây giờ hay sau này thì dùng loại 2: If I spoke French, I would reply to this client. Nếu là việc lẽ ra đã xảy ra rồi thì dùng loại 3: If I had spoken French, I would have understood the guide last summer.",
+            "«have» đứng sau «would» theo trật tự «he would have».",
+            "«have» ở cuối cụm «he would have», sau «would»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFTZPTTJR3624D6HBB98-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9N7YFV2T9K1BTW0T1SBJ0WN",
+          "tokens": [
+            "If",
+            "my",
+            "sister",
+            "hadn't",
+            "been",
+            "afraid",
+            "of",
+            "flying,",
+            "would",
+            "she",
+            "have",
+            "visited",
+            "us",
+            "in",
+            "Australia",
+            "last",
+            "year."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "she have would",
+            "she would have",
+            "have she would"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «she» trước «would» trong cụm «she would have». Nhiều sự thật đúng cả hôm qua lẫn hôm nay, như I don't speak French. Khi đó đừng dựa vào sự thật ấy, mà hỏi: việc trong câu tưởng tượng diễn ra lúc nào? Nếu là bây giờ hay sau này thì dùng loại 2: If I spoke French, I would reply to this client. Nếu là việc lẽ ra đã xảy ra rồi thì dùng loại 3: If I had spoken French, I would have understood the guide last summer."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "bây giờ / sau này: If + S + V2, S + would + V ↔ đã qua: If + S + had + V3, S + would have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFV0BE7KYZYST0Y5E9JP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Nhiều sự thật đúng cả hôm qua lẫn hôm nay, như I don't speak French. Khi đó đừng dựa vào sự thật ấy, mà hỏi: việc trong câu tưởng tượng diễn ra lúc nào? Nếu là bây giờ hay sau này thì dùng loại 2: If I spoke French, I would reply to this client. Nếu là việc lẽ ra đã xảy ra rồi thì dùng loại 3: If I had spoken French, I would have understood the guide last summer.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc bây giờ / sau này: If + S + V2, S + would + V ↔ đã qua: If + S + had + V3, S + would have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFV0BE7KYZYST0Y5E9JQ": [
+            {
+              "start": 24,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFV1JRZZS6G58TMD0DHW": [
+            {
+              "start": 35,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFV2T9K1BTW0T1SBJ0WN": [
+            {
+              "start": 43,
+              "end": 57,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFVDT0YJ6BJXNZPD3G9P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFVDT0YJ6BJXNZPD3G9P-0",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YFVHMBP48XNVCDKFQWXD",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "at holiday the",
+            "holiday at the",
+            "the holiday at",
+            "holiday the at"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «holiday» trước «at» trong cụm «holiday at the».",
+            "Trong câu này dùng «holiday at the». Câu có mốc thời gian thì chọn loại dễ hơn nhiều. Mốc như now, at the moment, tomorrow, next week chỉ bây giờ hoặc sau này, nên dùng loại 2; mốc như yesterday, last night, last year, two days ago chỉ việc đã qua, nên dùng loại 3. Hai vế nói về cùng một thời gian, nên mốc đứng ở vế nào cũng quyết định cả câu: If the manager were here now, she would sign the form.",
+            "«the» ở cuối cụm «holiday at the», sau «at».",
+            "«the» đứng sau «at» theo trật tự «holiday at the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFVDT0YJ6BJXNZPD3G9P-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YFVRMCR5JQSDFA37BSCP",
+          "blankStart": 30,
+          "blankEnd": 41,
+          "options": [
+            "trip the at",
+            "trip at the",
+            "at trip the",
+            "the trip at"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «at» theo trật tự «trip at the».",
+            "Trong câu này dùng «trip at the». Câu có mốc thời gian thì chọn loại dễ hơn nhiều. Mốc như now, at the moment, tomorrow, next week chỉ bây giờ hoặc sau này, nên dùng loại 2; mốc như yesterday, last night, last year, two days ago chỉ việc đã qua, nên dùng loại 3. Hai vế nói về cùng một thời gian, nên mốc đứng ở vế nào cũng quyết định cả câu: If the manager were here now, she would sign the form.",
+            "Đặt «trip» trước «at» trong cụm «trip at the».",
+            "«the» ở cuối cụm «trip at the», sau «at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFVDT0YJ6BJXNZPD3G9P-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YFVESP7962AXW0PZCZSZ",
+          "tokens": [
+            "If",
+            "you",
+            "had",
+            "come",
+            "to",
+            "dinner",
+            "the",
+            "last",
+            "night,",
+            "you",
+            "would",
+            "have",
+            "enjoyed",
+            "it."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "last the dinner",
+            "the last dinner",
+            "the dinner last"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «the» trước «dinner» trong cụm «the dinner last». Câu có mốc thời gian thì chọn loại dễ hơn nhiều. Mốc như now, at the moment, tomorrow, next week chỉ bây giờ hoặc sau này, nên dùng loại 2; mốc như yesterday, last night, last year, two days ago chỉ việc đã qua, nên dùng loại 3. Hai vế nói về cùng một thời gian, nên mốc đứng ở vế nào cũng quyết định cả câu: If the manager were here now, she would sign the form."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "now · at the moment · tomorrow · next week → loại 2 ↔ yesterday · last year · ago → loại 3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFVESP7962AXW0PZCZSY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu có mốc thời gian thì chọn loại dễ hơn nhiều. Mốc như now, at the moment, tomorrow, next week chỉ bây giờ hoặc sau này, nên dùng loại 2; mốc như yesterday, last night, last year, two days ago chỉ việc đã qua, nên dùng loại 3. Hai vế nói về cùng một thời gian, nên mốc đứng ở vế nào cũng quyết định cả câu: If the manager were here now, she would sign the form.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc now · at the moment · tomorrow · next week → loại 2 ↔ yesterday · last year · ago → loại 3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFVESP7962AXW0PZCZSZ": [
+            {
+              "start": 19,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFQVWWAFVNP6JVQ6XMEM",
+        "sourceKey": "mixed-01M9N7YFQVWWAFVNP6JVQ6XMEM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFQVWWAFVNP6JVQ6XMEM",
+        "sourceKey": "mixed-01M9N7YFQVWWAFVNP6JVQ6XMEM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFRBBSVXHMQWZ1MDX1T8",
+        "sourceKey": "mixed-01M9N7YFRBBSVXHMQWZ1MDX1T8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFRBBSVXHMQWZ1MDX1T8",
+        "sourceKey": "mixed-01M9N7YFRBBSVXHMQWZ1MDX1T8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFRS6SPCHM5PEES0QE4Y",
+        "sourceKey": "mixed-01M9N7YFRS6SPCHM5PEES0QE4Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFRS6SPCHM5PEES0QE4Y",
+        "sourceKey": "mixed-01M9N7YFRS6SPCHM5PEES0QE4Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFS8K55DX67WXW637PGR",
+        "sourceKey": "mixed-01M9N7YFS8K55DX67WXW637PGR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFS8K55DX67WXW637PGR",
+        "sourceKey": "mixed-01M9N7YFS8K55DX67WXW637PGR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFSPPX1K6PCVDQXSNK33",
+        "sourceKey": "mixed-01M9N7YFSPPX1K6PCVDQXSNK33-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFSPPX1K6PCVDQXSNK33",
+        "sourceKey": "mixed-01M9N7YFSPPX1K6PCVDQXSNK33-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFT4K4B53XB69NGSQJG1",
+        "sourceKey": "mixed-01M9N7YFT4K4B53XB69NGSQJG1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFT4K4B53XB69NGSQJG1",
+        "sourceKey": "mixed-01M9N7YFT4K4B53XB69NGSQJG1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFTHEFSWA3B9Z4FKN66V",
+        "sourceKey": "mixed-01M9N7YFTHEFSWA3B9Z4FKN66V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFTHEFSWA3B9Z4FKN66V",
+        "sourceKey": "mixed-01M9N7YFTHEFSWA3B9Z4FKN66V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFTZPTTJR3624D6HBB98",
+        "sourceKey": "mixed-01M9N7YFTZPTTJR3624D6HBB98-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFTZPTTJR3624D6HBB98",
+        "sourceKey": "mixed-01M9N7YFTZPTTJR3624D6HBB98-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFVDT0YJ6BJXNZPD3G9P",
+        "sourceKey": "mixed-01M9N7YFVDT0YJ6BJXNZPD3G9P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFVDT0YJ6BJXNZPD3G9P",
+        "sourceKey": "mixed-01M9N7YFVDT0YJ6BJXNZPD3G9P-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

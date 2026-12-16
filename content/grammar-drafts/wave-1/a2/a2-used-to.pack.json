@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-used-to",
+  "lessonId": "01M9EYZ1F37RV3H3Q62YR9YTXE",
+  "sourceSha256": "b6554d2b600ab7fcc89934b2dbe53ac4ff9411a53dc8cba991f131742d175c48",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1F37RV3H3Q62YR9YTXF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1F37RV3H3Q62YR9YTXF-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1F4YHS1BHVE8SBAM9S4",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "to used drive",
+            "used to drive",
+            "drive used to",
+            "used drive to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «used» trước «to» trong cụm «used to drive».",
+            "Trong câu này dùng «used to drive». Used to + động từ nguyên thể nói về một điều trong quá khứ đã lặp lại nhiều lần hoặc kéo dài một thời gian, và bây giờ không còn như vậy nữa. Có hai loại: thói quen cũ, tức việc ngày xưa làm đi làm lại (used to walk, used to play), và trạng thái cũ, tức điều từng đúng trong một thời gian dài (used to live, used to have, used to like, used to be).",
+            "«drive» ở cuối cụm «used to drive», sau «to».",
+            "«drive» đứng sau «to» theo trật tự «used to drive»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1F37RV3H3Q62YR9YTXF-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1F5BW5GF882X45MVTE0",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "used to live",
+            "live used to",
+            "used live to",
+            "to used live"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «used to live». Used to + động từ nguyên thể nói về một điều trong quá khứ đã lặp lại nhiều lần hoặc kéo dài một thời gian, và bây giờ không còn như vậy nữa. Có hai loại: thói quen cũ, tức việc ngày xưa làm đi làm lại (used to walk, used to play), và trạng thái cũ, tức điều từng đúng trong một thời gian dài (used to live, used to have, used to like, used to be).",
+            "«live» ở cuối cụm «used to live», sau «to».",
+            "«live» đứng sau «to» theo trật tự «used to live».",
+            "Đặt «used» trước «to» trong cụm «used to live»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1F37RV3H3Q62YR9YTXF-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1F5BW5GF882X45MVTE1",
+          "tokens": [
+            "We",
+            "to",
+            "used",
+            "have",
+            "lunch",
+            "together",
+            "every",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have used to",
+            "used have to",
+            "used to have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to have». Used to + động từ nguyên thể nói về một điều trong quá khứ đã lặp lại nhiều lần hoặc kéo dài một thời gian, và bây giờ không còn như vậy nữa. Có hai loại: thói quen cũ, tức việc ngày xưa làm đi làm lại (used to walk, used to play), và trạng thái cũ, tức điều từng đúng trong một thời gian dài (used to live, used to have, used to like, used to be)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + used to + V (thói quen / trạng thái ngày xưa)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1F4YHS1BHVE8SBAM9S4",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Used to + động từ nguyên thể nói về một điều trong quá khứ đã lặp lại nhiều lần hoặc kéo dài một thời gian, và bây giờ không còn như vậy nữa. Có hai loại: thói quen cũ, tức việc ngày xưa làm đi làm lại (used to walk, used to play), và trạng thái cũ, tức điều từng đúng trong một thời gian dài (used to live, used to have, used to like, used to be).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + used to + V (thói quen / trạng thái ngày xưa)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1F4YHS1BHVE8SBAM9S4": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1F5BW5GF882X45MVTE0": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1F5BW5GF882X45MVTE1": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1FME51G8NZDSHWPW8MV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1FME51G8NZDSHWPW8MV-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1FNX2VH97MS99P90WGD",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "used to be",
+            "be used to",
+            "to used be",
+            "used be to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «used to be». Câu khẳng định xếp theo thứ tự: chủ ngữ + used to + động từ nguyên thể. Used là dạng quá khứ nên giữ nguyên với mọi chủ ngữ, kể cả he, she, it: She used to play, không thêm -s. Động từ sau used to luôn ở dạng gốc. Để nói trước đây ở đâu đó có cái gì, dùng There used to be…",
+            "«be» ở cuối cụm «used to be», sau «to».",
+            "Đặt «used» trước «to» trong cụm «used to be».",
+            "«be» đứng sau «to» theo trật tự «used to be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1FME51G8NZDSHWPW8MV-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1FPZ823P5QF41H100P8",
+          "blankStart": 6,
+          "blankEnd": 16,
+          "options": [
+            "be used to",
+            "used be to",
+            "to used be",
+            "used to be"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«be» ở cuối cụm «used to be», sau «to».",
+            "«be» đứng sau «to» theo trật tự «used to be».",
+            "Đặt «used» trước «to» trong cụm «used to be».",
+            "Trong câu này dùng «used to be». Câu khẳng định xếp theo thứ tự: chủ ngữ + used to + động từ nguyên thể. Used là dạng quá khứ nên giữ nguyên với mọi chủ ngữ, kể cả he, she, it: She used to play, không thêm -s. Động từ sau used to luôn ở dạng gốc. Để nói trước đây ở đâu đó có cái gì, dùng There used to be…"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1FME51G8NZDSHWPW8MV-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1FRBCSTM8QHS2BMVRD5",
+          "tokens": [
+            "There",
+            "to",
+            "used",
+            "be",
+            "a",
+            "lot",
+            "of",
+            "trees",
+            "in",
+            "this",
+            "park."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "used be to",
+            "used to be",
+            "be used to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to be». Câu khẳng định xếp theo thứ tự: chủ ngữ + used to + động từ nguyên thể. Used là dạng quá khứ nên giữ nguyên với mọi chủ ngữ, kể cả he, she, it: She used to play, không thêm -s. Động từ sau used to luôn ở dạng gốc. Để nói trước đây ở đâu đó có cái gì, dùng There used to be…"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + used to + V · There used to be + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1FNX2VH97MS99P90WGC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu khẳng định xếp theo thứ tự: chủ ngữ + used to + động từ nguyên thể. Used là dạng quá khứ nên giữ nguyên với mọi chủ ngữ, kể cả he, she, it: She used to play, không thêm -s. Động từ sau used to luôn ở dạng gốc. Để nói trước đây ở đâu đó có cái gì, dùng There used to be…",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + used to + V · There used to be + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1FNX2VH97MS99P90WGD": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1FPZ823P5QF41H100P8": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1FRBCSTM8QHS2BMVRD5": [
+            {
+              "start": 6,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1G48YHVGH8BCJ0PTY6C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1G48YHVGH8BCJ0PTY6C-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1G5THXV42P784EN58NS",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "to didn't use",
+            "use didn't to",
+            "didn't use to",
+            "didn't to use"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «didn't use to», sau «use».",
+            "Đặt «didn't» trước «use» trong cụm «didn't use to».",
+            "Trong câu này dùng «didn't use to». Câu phủ định dùng didn't + use to + động từ nguyên thể, với mọi chủ ngữ. Giống mọi động từ ở quá khứ đơn, khi đã có didn't thì ý quá khứ nằm ở did, nên used trở về dạng gốc use: We didn't use to have a car. Viết đủ did not use to cũng đúng, nghe trang trọng hơn.",
+            "«to» đứng sau «use» theo trật tự «didn't use to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1G48YHVGH8BCJ0PTY6C-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1G684TE9P3BVT8RT9D5",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "to didn't use",
+            "use didn't to",
+            "didn't to use",
+            "didn't use to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «didn't use to», sau «use».",
+            "Đặt «didn't» trước «use» trong cụm «didn't use to».",
+            "«to» đứng sau «use» theo trật tự «didn't use to».",
+            "Trong câu này dùng «didn't use to». Câu phủ định dùng didn't + use to + động từ nguyên thể, với mọi chủ ngữ. Giống mọi động từ ở quá khứ đơn, khi đã có didn't thì ý quá khứ nằm ở did, nên used trở về dạng gốc use: We didn't use to have a car. Viết đủ did not use to cũng đúng, nghe trang trọng hơn."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1G48YHVGH8BCJ0PTY6C-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1G7Y43G4F96BV7G716B",
+          "tokens": [
+            "We",
+            "use",
+            "didn't",
+            "to",
+            "have",
+            "a",
+            "meeting",
+            "room."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "didn't to use",
+            "didn't use to",
+            "to didn't use"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «didn't» trước «use» trong cụm «didn't use to». Câu phủ định dùng didn't + use to + động từ nguyên thể, với mọi chủ ngữ. Giống mọi động từ ở quá khứ đơn, khi đã có didn't thì ý quá khứ nằm ở did, nên used trở về dạng gốc use: We didn't use to have a car. Viết đủ did not use to cũng đúng, nghe trang trọng hơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + didn't + use to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1G5THXV42P784EN58NS",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Câu phủ định dùng didn't + use to + động từ nguyên thể, với mọi chủ ngữ. Giống mọi động từ ở quá khứ đơn, khi đã có didn't thì ý quá khứ nằm ở did, nên used trở về dạng gốc use: We didn't use to have a car. Viết đủ did not use to cũng đúng, nghe trang trọng hơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + didn't + use to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1G5THXV42P784EN58NS": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1G684TE9P3BVT8RT9D5": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1G7Y43G4F96BV7G716B": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1GPT1C0Y3VTB2H2GH1K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1GPT1C0Y3VTB2H2GH1K-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1GQV438EKH5P30B1Z8P",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "to you use",
+            "you to use",
+            "you use to",
+            "use you to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «you use to», sau «use».",
+            "«to» đứng sau «use» theo trật tự «you use to».",
+            "Trong câu này dùng «you use to». Để hỏi ai đó ngày xưa có làm gì không, đưa Did lên đầu câu, rồi chủ ngữ, rồi use to và động từ nguyên thể. Đã có Did nên viết use, không có d. Trả lời ngắn thường là Yes, I did. / No, I didn't.; cũng có thể nói Yes, I used to. Câu hỏi có từ để hỏi: What / Where / How + did + chủ ngữ + use to + V?",
+            "Đặt «you» trước «use» trong cụm «you use to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1GPT1C0Y3VTB2H2GH1K-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1GRHZ4JWDX17R8XATRP",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "use she to",
+            "she to use",
+            "to she use",
+            "she use to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «she» trước «use» trong cụm «she use to».",
+            "«to» đứng sau «use» theo trật tự «she use to».",
+            "«to» ở cuối cụm «she use to», sau «use».",
+            "Trong câu này dùng «she use to». Để hỏi ai đó ngày xưa có làm gì không, đưa Did lên đầu câu, rồi chủ ngữ, rồi use to và động từ nguyên thể. Đã có Did nên viết use, không có d. Trả lời ngắn thường là Yes, I did. / No, I didn't.; cũng có thể nói Yes, I used to. Câu hỏi có từ để hỏi: What / Where / How + did + chủ ngữ + use to + V?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1GPT1C0Y3VTB2H2GH1K-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1GRHZ4JWDX17R8XATRQ",
+          "tokens": [
+            "Did",
+            "use",
+            "they",
+            "to",
+            "have",
+            "a",
+            "shop?",
+            "-",
+            "Yes,",
+            "they",
+            "used",
+            "to."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to they use",
+            "they to use",
+            "they use to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «they» trước «use» trong cụm «they use to». Để hỏi ai đó ngày xưa có làm gì không, đưa Did lên đầu câu, rồi chủ ngữ, rồi use to và động từ nguyên thể. Đã có Did nên viết use, không có d. Trả lời ngắn thường là Yes, I did. / No, I didn't.; cũng có thể nói Yes, I used to. Câu hỏi có từ để hỏi: What / Where / How + did + chủ ngữ + use to + V?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Did + S + use to + V? · Wh- + did + S + use to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1GQV438EKH5P30B1Z8P",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi ai đó ngày xưa có làm gì không, đưa Did lên đầu câu, rồi chủ ngữ, rồi use to và động từ nguyên thể. Đã có Did nên viết use, không có d. Trả lời ngắn thường là Yes, I did. / No, I didn't.; cũng có thể nói Yes, I used to. Câu hỏi có từ để hỏi: What / Where / How + did + chủ ngữ + use to + V?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Did + S + use to + V? · Wh- + did + S + use to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1GQV438EKH5P30B1Z8P": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1GRHZ4JWDX17R8XATRP": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1GRHZ4JWDX17R8XATRQ": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1H8FX6P7PCTWGQX1AXK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1H8FX6P7PCTWGQX1AXK-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ1HBG9R1BDSM3D1YKKZC",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "used to go",
+            "go used to",
+            "to used go",
+            "used go to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «used to go». Used to không dùng cho việc chỉ xảy ra một lần vào một lúc cụ thể (last Saturday, two days ago); khi đó dùng quá khứ đơn. Used to cũng không đi với cụm nói rõ cả giai đoạn ngày xưa ấy dài bao lâu (for five years) hay việc xảy ra tổng cộng mấy lần (three times). Những trường hợp này đều dùng quá khứ đơn.",
+            "«go» ở cuối cụm «used to go», sau «to».",
+            "Đặt «used» trước «to» trong cụm «used to go».",
+            "«go» đứng sau «to» theo trật tự «used to go»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1H8FX6P7PCTWGQX1AXK-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ1HFVF7TTGAVT64KY6FM",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "used to call",
+            "used call to",
+            "call used to",
+            "to used call"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «used to call». Used to không dùng cho việc chỉ xảy ra một lần vào một lúc cụ thể (last Saturday, two days ago); khi đó dùng quá khứ đơn. Used to cũng không đi với cụm nói rõ cả giai đoạn ngày xưa ấy dài bao lâu (for five years) hay việc xảy ra tổng cộng mấy lần (three times). Những trường hợp này đều dùng quá khứ đơn.",
+            "«call» đứng sau «to» theo trật tự «used to call».",
+            "«call» ở cuối cụm «used to call», sau «to».",
+            "Đặt «used» trước «to» trong cụm «used to call»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1H8FX6P7PCTWGQX1AXK-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ1HHZDGXAJCVKJF0V7XH",
+          "tokens": [
+            "They",
+            "to",
+            "used",
+            "eat",
+            "out",
+            "twice",
+            "a",
+            "month."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "eat used to",
+            "used to eat",
+            "used eat to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to eat». Used to không dùng cho việc chỉ xảy ra một lần vào một lúc cụ thể (last Saturday, two days ago); khi đó dùng quá khứ đơn. Used to cũng không đi với cụm nói rõ cả giai đoạn ngày xưa ấy dài bao lâu (for five years) hay việc xảy ra tổng cộng mấy lần (three times). Những trường hợp này đều dùng quá khứ đơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "một lần cụ thể · for + cả quãng thời gian · tổng số lần → V2 (không dùng used to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1H9B5FCPR7BMA6GP36G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Used to không dùng cho việc chỉ xảy ra một lần vào một lúc cụ thể (last Saturday, two days ago); khi đó dùng quá khứ đơn. Used to cũng không đi với cụm nói rõ cả giai đoạn ngày xưa ấy dài bao lâu (for five years) hay việc xảy ra tổng cộng mấy lần (three times). Những trường hợp này đều dùng quá khứ đơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc một lần cụ thể · for + cả quãng thời gian · tổng số lần → V2 (không dùng used to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1HBG9R1BDSM3D1YKKZC": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1F37RV3H3Q62YR9YTXF",
+        "sourceKey": "mixed-01M9EYZ1F37RV3H3Q62YR9YTXF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1F37RV3H3Q62YR9YTXF",
+        "sourceKey": "mixed-01M9EYZ1F37RV3H3Q62YR9YTXF-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1FME51G8NZDSHWPW8MV",
+        "sourceKey": "mixed-01M9EYZ1FME51G8NZDSHWPW8MV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1FME51G8NZDSHWPW8MV",
+        "sourceKey": "mixed-01M9EYZ1FME51G8NZDSHWPW8MV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1G48YHVGH8BCJ0PTY6C",
+        "sourceKey": "mixed-01M9EYZ1G48YHVGH8BCJ0PTY6C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1G48YHVGH8BCJ0PTY6C",
+        "sourceKey": "mixed-01M9EYZ1G48YHVGH8BCJ0PTY6C-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1GPT1C0Y3VTB2H2GH1K",
+        "sourceKey": "mixed-01M9EYZ1GPT1C0Y3VTB2H2GH1K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1GPT1C0Y3VTB2H2GH1K",
+        "sourceKey": "mixed-01M9EYZ1GPT1C0Y3VTB2H2GH1K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1H8FX6P7PCTWGQX1AXK",
+        "sourceKey": "mixed-01M9EYZ1H8FX6P7PCTWGQX1AXK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1H8FX6P7PCTWGQX1AXK",
+        "sourceKey": "mixed-01M9EYZ1H8FX6P7PCTWGQX1AXK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

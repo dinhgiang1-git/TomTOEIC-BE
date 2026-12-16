@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-be-supposed-to",
+  "lessonId": "01M9M3J59YR6W1XSXPTNY8TZC7",
+  "sourceSha256": "45728c4c89ba6fc44326f7d768c1ad78296f149ffb9f12cc4d84b3094e29464c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J59YR6W1XSXPTNY8TZC8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J59YR6W1XSXPTNY8TZC8-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J59YR6W1XSXPTNY8TZC9",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "supposed are to",
+            "to are supposed",
+            "are to supposed",
+            "are supposed to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «are» trước «supposed» trong cụm «are supposed to».",
+            "«to» ở cuối cụm «are supposed to», sau «supposed».",
+            "«to» đứng sau «supposed» theo trật tự «are supposed to».",
+            "Trong câu này dùng «are supposed to». Dùng am, is, are supposed to + động từ nguyên thể để nói việc mà một quy định hay một thoả thuận đòi hỏi. Quy định có thể là luật, nội quy công ty. Thoả thuận có thể là lời hẹn hay việc người khác giao cho bạn. Be chia theo chủ ngữ, còn supposed to giữ nguyên: Staff are supposed to wear ID badges."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J59YR6W1XSXPTNY8TZC8-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J59YR6W1XSXPTNY8TZCC",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "is supposed to",
+            "is to supposed",
+            "to is supposed",
+            "supposed is to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is supposed to». Dùng am, is, are supposed to + động từ nguyên thể để nói việc mà một quy định hay một thoả thuận đòi hỏi. Quy định có thể là luật, nội quy công ty. Thoả thuận có thể là lời hẹn hay việc người khác giao cho bạn. Be chia theo chủ ngữ, còn supposed to giữ nguyên: Staff are supposed to wear ID badges.",
+            "«to» đứng sau «supposed» theo trật tự «is supposed to».",
+            "«to» ở cuối cụm «is supposed to», sau «supposed».",
+            "Đặt «is» trước «supposed» trong cụm «is supposed to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J59YR6W1XSXPTNY8TZC8-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5A2C0EMP29QBV4ZVTH0",
+          "tokens": [
+            "The",
+            "manager",
+            "supposed",
+            "is",
+            "to",
+            "approve",
+            "every",
+            "order",
+            "over",
+            "500",
+            "pounds."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is supposed to",
+            "to is supposed",
+            "is to supposed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «supposed» trong cụm «is supposed to». Dùng am, is, are supposed to + động từ nguyên thể để nói việc mà một quy định hay một thoả thuận đòi hỏi. Quy định có thể là luật, nội quy công ty. Thoả thuận có thể là lời hẹn hay việc người khác giao cho bạn. Be chia theo chủ ngữ, còn supposed to giữ nguyên: Staff are supposed to wear ID badges."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am/is/are + supposed to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J59YR6W1XSXPTNY8TZC9",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng am, is, are supposed to + động từ nguyên thể để nói việc mà một quy định hay một thoả thuận đòi hỏi. Quy định có thể là luật, nội quy công ty. Thoả thuận có thể là lời hẹn hay việc người khác giao cho bạn. Be chia theo chủ ngữ, còn supposed to giữ nguyên: Staff are supposed to wear ID badges.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am/is/are + supposed to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J59YR6W1XSXPTNY8TZC9": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J59YR6W1XSXPTNY8TZCC": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5A2C0EMP29QBV4ZVTH0": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5A96WPCV05T1J1BS0M8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5A96WPCV05T1J1BS0M8-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5A96WPCV05T1J1BS0MA",
+          "blankStart": 6,
+          "blankEnd": 21,
+          "options": [
+            "to not supposed",
+            "not supposed to",
+            "not to supposed",
+            "supposed not to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «not supposed to», sau «supposed».",
+            "Trong câu này dùng «not supposed to». Muốn nói theo quy định hay thoả thuận thì không được làm gì, bạn thêm not sau be: You aren't supposed to park here. Muốn hỏi mình có phải làm gì không, bạn đưa be lên trước chủ ngữ: Are we supposed to dress formally? Câu hỏi có từ để hỏi thì đặt what, when, where trước be.",
+            "«to» đứng sau «supposed» theo trật tự «not supposed to».",
+            "Đặt «not» trước «supposed» trong cụm «not supposed to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5A96WPCV05T1J1BS0M8-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J5AF0A074J22ZEAXM1FJ",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "not to supposed",
+            "to not supposed",
+            "not supposed to",
+            "supposed not to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «supposed» theo trật tự «not supposed to».",
+            "«to» ở cuối cụm «not supposed to», sau «supposed».",
+            "Trong câu này dùng «not supposed to». Muốn nói theo quy định hay thoả thuận thì không được làm gì, bạn thêm not sau be: You aren't supposed to park here. Muốn hỏi mình có phải làm gì không, bạn đưa be lên trước chủ ngữ: Are we supposed to dress formally? Câu hỏi có từ để hỏi thì đặt what, when, where trước be.",
+            "Đặt «not» trước «supposed» trong cụm «not supposed to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5A96WPCV05T1J1BS0M8-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J5AM3WZY5FM97ZHSCG2F",
+          "tokens": [
+            "You're",
+            "supposed",
+            "not",
+            "to",
+            "wear",
+            "shoes",
+            "inside",
+            "the",
+            "temple."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not to supposed",
+            "to not supposed",
+            "not supposed to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «not» trước «supposed» trong cụm «not supposed to». Muốn nói theo quy định hay thoả thuận thì không được làm gì, bạn thêm not sau be: You aren't supposed to park here. Muốn hỏi mình có phải làm gì không, bạn đưa be lên trước chủ ngữ: Are we supposed to dress formally? Câu hỏi có từ để hỏi thì đặt what, when, where trước be."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am not/isn't/aren't + supposed to + V · Am/Is/Are + S + supposed to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5A96WPCV05T1J1BS0M9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói theo quy định hay thoả thuận thì không được làm gì, bạn thêm not sau be: You aren't supposed to park here. Muốn hỏi mình có phải làm gì không, bạn đưa be lên trước chủ ngữ: Are we supposed to dress formally? Câu hỏi có từ để hỏi thì đặt what, when, where trước be.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am not/isn't/aren't + supposed to + V · Am/Is/Are + S + supposed to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5A96WPCV05T1J1BS0MA": [
+            {
+              "start": 6,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5ASCJMHEH6ZBRQ3NDMH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5ASCJMHEH6ZBRQ3NDMH-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5ASCJMHEH6ZBRQ3NDMJ",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "was supposed to",
+            "to was supposed",
+            "was to supposed",
+            "supposed was to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was supposed to». Dùng was, were supposed to + động từ nguyên thể để nói điều lẽ ra phải xảy ra theo kế hoạch, theo lịch hay lời hứa trong quá khứ, và thường là nó đã không xảy ra. Vì thế câu hay có but và lý do: The parcel was supposed to arrive on Monday, but it came on Thursday. Dạng phủ định wasn't, weren't supposed to nói việc lẽ ra không được làm, vậy mà vẫn xảy ra.",
+            "«to» ở cuối cụm «was supposed to», sau «supposed».",
+            "«to» đứng sau «supposed» theo trật tự «was supposed to».",
+            "Đặt «was» trước «supposed» trong cụm «was supposed to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5ASCJMHEH6ZBRQ3NDMH-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5ASCJMHEH6ZBRQ3NDMK",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "supposed was to",
+            "was to supposed",
+            "was supposed to",
+            "to was supposed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «was» trước «supposed» trong cụm «was supposed to».",
+            "«to» đứng sau «supposed» theo trật tự «was supposed to».",
+            "Trong câu này dùng «was supposed to». Dùng was, were supposed to + động từ nguyên thể để nói điều lẽ ra phải xảy ra theo kế hoạch, theo lịch hay lời hứa trong quá khứ, và thường là nó đã không xảy ra. Vì thế câu hay có but và lý do: The parcel was supposed to arrive on Monday, but it came on Thursday. Dạng phủ định wasn't, weren't supposed to nói việc lẽ ra không được làm, vậy mà vẫn xảy ra.",
+            "«to» ở cuối cụm «was supposed to», sau «supposed»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5ASCJMHEH6ZBRQ3NDMH-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5ASCJMHEH6ZBRQ3NDMM",
+          "tokens": [
+            "We",
+            "supposed",
+            "were",
+            "to",
+            "fly",
+            "at",
+            "seven,",
+            "but",
+            "the",
+            "airline",
+            "cancelled",
+            "the",
+            "flight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "were to supposed",
+            "were supposed to",
+            "to were supposed"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «were» trước «supposed» trong cụm «were supposed to». Dùng was, were supposed to + động từ nguyên thể để nói điều lẽ ra phải xảy ra theo kế hoạch, theo lịch hay lời hứa trong quá khứ, và thường là nó đã không xảy ra. Vì thế câu hay có but và lý do: The parcel was supposed to arrive on Monday, but it came on Thursday. Dạng phủ định wasn't, weren't supposed to nói việc lẽ ra không được làm, vậy mà vẫn xảy ra."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were + supposed to + V (, but …) · S + wasn't/weren't + supposed to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5ASCJMHEH6ZBRQ3NDMJ",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng was, were supposed to + động từ nguyên thể để nói điều lẽ ra phải xảy ra theo kế hoạch, theo lịch hay lời hứa trong quá khứ, và thường là nó đã không xảy ra. Vì thế câu hay có but và lý do: The parcel was supposed to arrive on Monday, but it came on Thursday. Dạng phủ định wasn't, weren't supposed to nói việc lẽ ra không được làm, vậy mà vẫn xảy ra.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were + supposed to + V (, but …) · S + wasn't/weren't + supposed to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5ASCJMHEH6ZBRQ3NDMJ": [
+            {
+              "start": 11,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ASCJMHEH6ZBRQ3NDMK": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5ASCJMHEH6ZBRQ3NDMM": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5B3JAPQFZN2526YGGRR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5B3JAPQFZN2526YGGRR-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5B3JAPQFZN2526YGGRS",
+          "blankStart": 44,
+          "blankEnd": 58,
+          "options": [
+            "is to supposed",
+            "supposed is to",
+            "is supposed to",
+            "to is supposed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «supposed» theo trật tự «is supposed to».",
+            "Đặt «is» trước «supposed» trong cụm «is supposed to».",
+            "Trong câu này dùng «is supposed to». Khi kể lại lời người khác nhận xét về một quán ăn, một bộ phim, một sản phẩm hay một người, bạn dùng is, are supposed to be + tính từ hoặc danh từ, nghĩa là nghe nói, người ta bảo. Người nói thường chưa tự mình thấy mà chỉ chuyển lại lời người khác: The new phone is supposed to be really fast.",
+            "«to» ở cuối cụm «is supposed to», sau «supposed»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5B3JAPQFZN2526YGGRR-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5B3JAPQFZN2526YGGRV",
+          "blankStart": 19,
+          "blankEnd": 33,
+          "options": [
+            "supposed is to",
+            "to is supposed",
+            "is to supposed",
+            "is supposed to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «supposed» trong cụm «is supposed to».",
+            "«to» ở cuối cụm «is supposed to», sau «supposed».",
+            "«to» đứng sau «supposed» theo trật tự «is supposed to».",
+            "Trong câu này dùng «is supposed to». Khi kể lại lời người khác nhận xét về một quán ăn, một bộ phim, một sản phẩm hay một người, bạn dùng is, are supposed to be + tính từ hoặc danh từ, nghĩa là nghe nói, người ta bảo. Người nói thường chưa tự mình thấy mà chỉ chuyển lại lời người khác: The new phone is supposed to be really fast."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5B3JAPQFZN2526YGGRR-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5B3JAPQFZN2526YGGRW",
+          "tokens": [
+            "These",
+            "headphones",
+            "supposed",
+            "are",
+            "to",
+            "be",
+            "great",
+            "for",
+            "long",
+            "flights."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "are supposed to",
+            "are to supposed",
+            "to are supposed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «are» trước «supposed» trong cụm «are supposed to». Khi kể lại lời người khác nhận xét về một quán ăn, một bộ phim, một sản phẩm hay một người, bạn dùng is, are supposed to be + tính từ hoặc danh từ, nghĩa là nghe nói, người ta bảo. Người nói thường chưa tự mình thấy mà chỉ chuyển lại lời người khác: The new phone is supposed to be really fast."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + is/are + supposed to be + Adj/N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5B3JAPQFZN2526YGGRS",
+        "anchorSpans": [
+          {
+            "start": 44,
+            "end": 58,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể lại lời người khác nhận xét về một quán ăn, một bộ phim, một sản phẩm hay một người, bạn dùng is, are supposed to be + tính từ hoặc danh từ, nghĩa là nghe nói, người ta bảo. Người nói thường chưa tự mình thấy mà chỉ chuyển lại lời người khác: The new phone is supposed to be really fast.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + is/are + supposed to be + Adj/N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5B3JAPQFZN2526YGGRS": [
+            {
+              "start": 44,
+              "end": 58,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5B3JAPQFZN2526YGGRV": [
+            {
+              "start": 19,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5B3JAPQFZN2526YGGRW": [
+            {
+              "start": 17,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J59YR6W1XSXPTNY8TZC8",
+        "sourceKey": "mixed-01M9M3J59YR6W1XSXPTNY8TZC8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J59YR6W1XSXPTNY8TZC8",
+        "sourceKey": "mixed-01M9M3J59YR6W1XSXPTNY8TZC8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5A96WPCV05T1J1BS0M8",
+        "sourceKey": "mixed-01M9M3J5A96WPCV05T1J1BS0M8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5A96WPCV05T1J1BS0M8",
+        "sourceKey": "mixed-01M9M3J5A96WPCV05T1J1BS0M8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5ASCJMHEH6ZBRQ3NDMH",
+        "sourceKey": "mixed-01M9M3J5ASCJMHEH6ZBRQ3NDMH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5ASCJMHEH6ZBRQ3NDMH",
+        "sourceKey": "mixed-01M9M3J5ASCJMHEH6ZBRQ3NDMH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5B3JAPQFZN2526YGGRR",
+        "sourceKey": "mixed-01M9M3J5B3JAPQFZN2526YGGRR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5B3JAPQFZN2526YGGRR",
+        "sourceKey": "mixed-01M9M3J5B3JAPQFZN2526YGGRR-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,599 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-to-infinitive",
+  "lessonId": "01M9EYZ340M3CXE20YVKJ0FDKK",
+  "sourceSha256": "6ff06bdf81ddb42827d8cdb42dab10ee7d6c331b2ca9178ea75aea93ca6dcfc2",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ3423RF6E29JDW3S4KJ4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3423RF6E29JDW3S4KJ4-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ344F3GM95YSX0P7XMXS",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "to want book",
+            "want book to",
+            "book want to",
+            "want to book"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «want» trước «to» trong cụm «want to book».",
+            "«book» đứng sau «to» theo trật tự «want to book».",
+            "«book» ở cuối cụm «want to book», sau «to».",
+            "Trong câu này dùng «want to book». Sau want, need, hope, decide, learn và plan, việc mà chủ ngữ làm được viết ở dạng to + động từ gốc: I want to leave. Chỉ động từ thứ nhất chia theo chủ ngữ và thì (wants, decided); động từ sau to luôn ở dạng gốc, không thêm -s hay -ed."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3423RF6E29JDW3S4KJ4-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3469SJ420780G2CGJST",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "finish need to",
+            "to need finish",
+            "need finish to",
+            "need to finish"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«finish» ở cuối cụm «need to finish», sau «to».",
+            "Đặt «need» trước «to» trong cụm «need to finish».",
+            "«finish» đứng sau «to» theo trật tự «need to finish».",
+            "Trong câu này dùng «need to finish». Sau want, need, hope, decide, learn và plan, việc mà chủ ngữ làm được viết ở dạng to + động từ gốc: I want to leave. Chỉ động từ thứ nhất chia theo chủ ngữ và thì (wants, decided); động từ sau to luôn ở dạng gốc, không thêm -s hay -ed."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3423RF6E29JDW3S4KJ4-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ34DJR0RPDGAK3N4PQMQ",
+          "tokens": [
+            "Do",
+            "want",
+            "you",
+            "to",
+            "pay",
+            "by",
+            "card?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you to want",
+            "to you want",
+            "you want to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «want» trong cụm «you want to». Sau want, need, hope, decide, learn và plan, việc mà chủ ngữ làm được viết ở dạng to + động từ gốc: I want to leave. Chỉ động từ thứ nhất chia theo chủ ngữ và thì (wants, decided); động từ sau to luôn ở dạng gốc, không thêm -s hay -ed."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "want / need / hope / decide / learn / plan + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ344F3GM95YSX0P7XMXS",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau want, need, hope, decide, learn và plan, việc mà chủ ngữ làm được viết ở dạng to + động từ gốc: I want to leave. Chỉ động từ thứ nhất chia theo chủ ngữ và thì (wants, decided); động từ sau to luôn ở dạng gốc, không thêm -s hay -ed.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc want / need / hope / decide / learn / plan + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ344F3GM95YSX0P7XMXS": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ3469SJ420780G2CGJST": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ34WC5Z4X4RV7A51D8NM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ34WC5Z4X4RV7A51D8NM-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ34Y2NNNK8Y78DQF79CV",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "try to not",
+            "not try to",
+            "to try not",
+            "try not to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «not» theo trật tự «try not to».",
+            "Đặt «try» trước «not» trong cụm «try not to».",
+            "«to» ở cuối cụm «try not to», sau «not».",
+            "Trong câu này dùng «try not to». Muốn nói chủ ngữ quyết định, định hoặc cố gắng KHÔNG làm một việc, đặt not ngay trước to: decided not to go. Not đứng trước phần nào thì phủ định phần đó, nên ở đây not phủ định việc đứng sau to chứ không phủ định việc quyết định."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ34WC5Z4X4RV7A51D8NM-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ353CF5MF5BVWCZQ542Z",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "not plan to",
+            "plan to not",
+            "plan not to",
+            "to plan not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «plan» trước «not» trong cụm «plan not to».",
+            "«to» đứng sau «not» theo trật tự «plan not to».",
+            "Trong câu này dùng «plan not to». Muốn nói chủ ngữ quyết định, định hoặc cố gắng KHÔNG làm một việc, đặt not ngay trước to: decided not to go. Not đứng trước phần nào thì phủ định phần đó, nên ở đây not phủ định việc đứng sau to chứ không phủ định việc quyết định.",
+            "«to» ở cuối cụm «plan not to», sau «not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ34WC5Z4X4RV7A51D8NM-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ35B8B45BPKAQH7TRB0F",
+          "tokens": [
+            "They",
+            "not",
+            "plan",
+            "to",
+            "change",
+            "the",
+            "price."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to plan not",
+            "plan to not",
+            "plan not to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «plan» trước «not» trong cụm «plan not to». Muốn nói chủ ngữ quyết định, định hoặc cố gắng KHÔNG làm một việc, đặt not ngay trước to: decided not to go. Not đứng trước phần nào thì phủ định phần đó, nên ở đây not phủ định việc đứng sau to chứ không phủ định việc quyết định."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "decide / try / plan + not + to V · so sánh: don't / didn't + want / need + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ34XZFPAQDV1NXDFZRRB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói chủ ngữ quyết định, định hoặc cố gắng KHÔNG làm một việc, đặt not ngay trước to: decided not to go. Not đứng trước phần nào thì phủ định phần đó, nên ở đây not phủ định việc đứng sau to chứ không phủ định việc quyết định.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc decide / try / plan + not + to V · so sánh: don't / didn't + want / need + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ34Y2NNNK8Y78DQF79CV": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ353CF5MF5BVWCZQ542Z": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ35NWB4ZX0F0FHCRV3RH",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ35NWB4ZX0F0FHCRV3RH-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ35NWB4ZX0F0FHCRV3RJ",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "want you to",
+            "you want to",
+            "want to you",
+            "to want you"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «want you to». Sau want và ask có thể thêm một người (tân ngữ) trước to. Người đứng giữa chính là người làm việc sau to: I want you to come nghĩa là tôi muốn BẠN đến. Nếu là đại từ thì dùng dạng tân ngữ: me, you, him, her, us, them. Với help, sau người có thể dùng động từ gốc hoặc to + động từ gốc.",
+            "Đặt «want» trước «you» trong cụm «want you to».",
+            "«to» đứng sau «you» theo trật tự «want you to».",
+            "«to» ở cuối cụm «want you to», sau «you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ35NWB4ZX0F0FHCRV3RH-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ35RSDMNVGPAZG1PCCEF",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "her ask to",
+            "ask her to",
+            "to ask her",
+            "ask to her"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «ask» trước «her» trong cụm «ask her to».",
+            "Trong câu này dùng «ask her to». Sau want và ask có thể thêm một người (tân ngữ) trước to. Người đứng giữa chính là người làm việc sau to: I want you to come nghĩa là tôi muốn BẠN đến. Nếu là đại từ thì dùng dạng tân ngữ: me, you, him, her, us, them. Với help, sau người có thể dùng động từ gốc hoặc to + động từ gốc.",
+            "«to» ở cuối cụm «ask her to», sau «her».",
+            "«to» đứng sau «her» theo trật tự «ask her to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ35NWB4ZX0F0FHCRV3RH-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ35Z26G9HW9XBBSKE4VA",
+          "tokens": [
+            "Do",
+            "you",
+            "me",
+            "want",
+            "to",
+            "open",
+            "the",
+            "window?"
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "want me to",
+            "to want me",
+            "want to me"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «want» trước «me» trong cụm «want me to». Sau want và ask có thể thêm một người (tân ngữ) trước to. Người đứng giữa chính là người làm việc sau to: I want you to come nghĩa là tôi muốn BẠN đến. Nếu là đại từ thì dùng dạng tân ngữ: me, you, him, her, us, them. Với help, sau người có thể dùng động từ gốc hoặc to + động từ gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "want / ask + O + to V · help + O + (to) V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ35NWB4ZX0F0FHCRV3RJ",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 13,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau want và ask có thể thêm một người (tân ngữ) trước to. Người đứng giữa chính là người làm việc sau to: I want you to come nghĩa là tôi muốn BẠN đến. Nếu là đại từ thì dùng dạng tân ngữ: me, you, him, her, us, them. Với help, sau người có thể dùng động từ gốc hoặc to + động từ gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc want / ask + O + to V · help + O + (to) V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ35NWB4ZX0F0FHCRV3RJ": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ35RSDMNVGPAZG1PCCEF": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ36A0ZYNTM1NR8CB15FP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ36A0ZYNTM1NR8CB15FP-0",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ36GFJNN4N8BGB5H5AEK",
+          "blankStart": 8,
+          "blankEnd": 18,
+          "options": [
+            "to glad be",
+            "glad to be",
+            "glad be to",
+            "be glad to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «glad» trước «to» trong cụm «glad to be».",
+            "Trong câu này dùng «glad to be». Sau be và các tính từ chỉ cảm xúc như happy, glad, sorry, dùng to + động từ gốc để nói cảm xúc đó gắn với việc gì: I'm glad to see you (vui vì được gặp bạn). Be chia theo chủ ngữ và thì, còn động từ sau to luôn ở dạng gốc. Người làm việc sau to chính là chủ ngữ.",
+            "«be» đứng sau «to» theo trật tự «glad to be».",
+            "«be» ở cuối cụm «glad to be», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ36A0ZYNTM1NR8CB15FP-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ36SNWN4MH1M57MPEYPT",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "glad to be",
+            "glad be to",
+            "be glad to",
+            "to glad be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «glad to be». Sau be và các tính từ chỉ cảm xúc như happy, glad, sorry, dùng to + động từ gốc để nói cảm xúc đó gắn với việc gì: I'm glad to see you (vui vì được gặp bạn). Be chia theo chủ ngữ và thì, còn động từ sau to luôn ở dạng gốc. Người làm việc sau to chính là chủ ngữ.",
+            "«be» đứng sau «to» theo trật tự «glad to be».",
+            "«be» ở cuối cụm «glad to be», sau «to».",
+            "Đặt «glad» trước «to» trong cụm «glad to be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ36A0ZYNTM1NR8CB15FP-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ36A0ZYNTM1NR8CB15FQ",
+          "tokens": [
+            "I'm",
+            "to",
+            "happy",
+            "answer",
+            "your",
+            "questions."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "answer happy to",
+            "happy answer to",
+            "happy to answer"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «happy» trước «to» trong cụm «happy to answer». Sau be và các tính từ chỉ cảm xúc như happy, glad, sorry, dùng to + động từ gốc để nói cảm xúc đó gắn với việc gì: I'm glad to see you (vui vì được gặp bạn). Be chia theo chủ ngữ và thì, còn động từ sau to luôn ở dạng gốc. Người làm việc sau to chính là chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be + happy / glad / sorry + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ36A0ZYNTM1NR8CB15FQ",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau be và các tính từ chỉ cảm xúc như happy, glad, sorry, dùng to + động từ gốc để nói cảm xúc đó gắn với việc gì: I'm glad to see you (vui vì được gặp bạn). Be chia theo chủ ngữ và thì, còn động từ sau to luôn ở dạng gốc. Người làm việc sau to chính là chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be + happy / glad / sorry + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ36A0ZYNTM1NR8CB15FQ": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ36YPHDA4HPHAKGW369T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ36YPHDA4HPHAKGW369T-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ36ZFN03ESH82DWXN0C4",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "know to what",
+            "know what to",
+            "to know what",
+            "what know to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «what» theo trật tự «know what to».",
+            "Trong câu này dùng «know what to». Sau know, decide, learn có thể dùng một từ để hỏi (what, where, who, how) rồi to + động từ gốc: what to do (nên làm gì), where to go (nên đi đâu), who to ask (nên hỏi ai), how to use (cách dùng). Cụm này gọn hơn nhiều so với một mệnh đề đầy đủ.",
+            "«to» ở cuối cụm «know what to», sau «what».",
+            "Đặt «know» trước «what» trong cụm «know what to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ36YPHDA4HPHAKGW369T-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ370N45HWV843Z9366S0",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "know how to",
+            "to know how",
+            "how know to",
+            "know to how"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «know how to». Sau know, decide, learn có thể dùng một từ để hỏi (what, where, who, how) rồi to + động từ gốc: what to do (nên làm gì), where to go (nên đi đâu), who to ask (nên hỏi ai), how to use (cách dùng). Cụm này gọn hơn nhiều so với một mệnh đề đầy đủ.",
+            "«to» ở cuối cụm «know how to», sau «how».",
+            "Đặt «know» trước «how» trong cụm «know how to».",
+            "«to» đứng sau «how» theo trật tự «know how to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ36YPHDA4HPHAKGW369T-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ371P72DKDJBXW162PGK",
+          "tokens": [
+            "We",
+            "can't",
+            "where",
+            "decide",
+            "to",
+            "stay",
+            "in",
+            "Hue."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "decide where to",
+            "decide to where",
+            "to decide where"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «decide» trước «where» trong cụm «decide where to». Sau know, decide, learn có thể dùng một từ để hỏi (what, where, who, how) rồi to + động từ gốc: what to do (nên làm gì), where to go (nên đi đâu), who to ask (nên hỏi ai), how to use (cách dùng). Cụm này gọn hơn nhiều so với một mệnh đề đầy đủ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "know / decide / learn + what / where / who / how + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ36ZFN03ESH82DWXN0C4",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau know, decide, learn có thể dùng một từ để hỏi (what, where, who, how) rồi to + động từ gốc: what to do (nên làm gì), where to go (nên đi đâu), who to ask (nên hỏi ai), how to use (cách dùng). Cụm này gọn hơn nhiều so với một mệnh đề đầy đủ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc know / decide / learn + what / where / who / how + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ36ZFN03ESH82DWXN0C4": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ370N45HWV843Z9366S0": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ371P72DKDJBXW162PGK": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ3423RF6E29JDW3S4KJ4",
+        "sourceKey": "mixed-01M9EYZ3423RF6E29JDW3S4KJ4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3423RF6E29JDW3S4KJ4",
+        "sourceKey": "mixed-01M9EYZ3423RF6E29JDW3S4KJ4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ34WC5Z4X4RV7A51D8NM",
+        "sourceKey": "mixed-01M9EYZ34WC5Z4X4RV7A51D8NM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ34WC5Z4X4RV7A51D8NM",
+        "sourceKey": "mixed-01M9EYZ34WC5Z4X4RV7A51D8NM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ35NWB4ZX0F0FHCRV3RH",
+        "sourceKey": "mixed-01M9EYZ35NWB4ZX0F0FHCRV3RH-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ35NWB4ZX0F0FHCRV3RH",
+        "sourceKey": "mixed-01M9EYZ35NWB4ZX0F0FHCRV3RH-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ36A0ZYNTM1NR8CB15FP",
+        "sourceKey": "mixed-01M9EYZ36A0ZYNTM1NR8CB15FP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ36A0ZYNTM1NR8CB15FP",
+        "sourceKey": "mixed-01M9EYZ36A0ZYNTM1NR8CB15FP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ36YPHDA4HPHAKGW369T",
+        "sourceKey": "mixed-01M9EYZ36YPHDA4HPHAKGW369T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ36YPHDA4HPHAKGW369T",
+        "sourceKey": "mixed-01M9EYZ36YPHDA4HPHAKGW369T-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

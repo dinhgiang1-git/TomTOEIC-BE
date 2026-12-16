@@ -1,0 +1,490 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-infinitive-passive-perfect",
+  "lessonId": "01M9N7YGC66SAEVH1VJBKRMY9B",
+  "sourceSha256": "ba1249d8a8a843e4429ba6e1442f06225cf4d126e0f3b73f1b5057755cee5737",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGC66SAEVH1VJBKRMY9C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGC66SAEVH1VJBKRMY9C-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGC7D04VKYNVFKSXXVYH",
+          "blankStart": 2,
+          "blankEnd": 12,
+          "options": [
+            "to want be",
+            "want be to",
+            "want to be",
+            "be want to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «want» trước «to» trong cụm «want to be».",
+            "«be» đứng sau «to» theo trật tự «want to be».",
+            "Trong câu này dùng «want to be». Sau các động từ đi với to như want, hope, expect, would like, need, ta thường dùng to + động từ nguyên thể. Nhưng khi chủ ngữ không tự làm việc đó mà được hoặc bị người khác làm, ta đổi sang dạng bị động: to be + V3 (quá khứ phân từ). Ví dụ: I want to be told the results nghĩa là tôi muốn được người khác báo kết quả. Be ở đây luôn giữ dạng gốc vì đứng ngay sau to.",
+            "«be» ở cuối cụm «want to be», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGC66SAEVH1VJBKRMY9C-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGC973NP5Q204YS4BTYZ",
+          "blankStart": 10,
+          "blankEnd": 22,
+          "options": [
+            "be expect to",
+            "to expect be",
+            "expect to be",
+            "expect be to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«be» ở cuối cụm «expect to be», sau «to».",
+            "Đặt «expect» trước «to» trong cụm «expect to be».",
+            "Trong câu này dùng «expect to be». Sau các động từ đi với to như want, hope, expect, would like, need, ta thường dùng to + động từ nguyên thể. Nhưng khi chủ ngữ không tự làm việc đó mà được hoặc bị người khác làm, ta đổi sang dạng bị động: to be + V3 (quá khứ phân từ). Ví dụ: I want to be told the results nghĩa là tôi muốn được người khác báo kết quả. Be ở đây luôn giữ dạng gốc vì đứng ngay sau to.",
+            "«be» đứng sau «to» theo trật tự «expect to be»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGC66SAEVH1VJBKRMY9C-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGC973NP5Q204YS4BTZ0",
+          "tokens": [
+            "I",
+            "don't",
+            "to",
+            "like",
+            "be",
+            "interrupted",
+            "when",
+            "I'm",
+            "on",
+            "the",
+            "phone."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "like to be",
+            "like be to",
+            "be like to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «like» trước «to» trong cụm «like to be». Sau các động từ đi với to như want, hope, expect, would like, need, ta thường dùng to + động từ nguyên thể. Nhưng khi chủ ngữ không tự làm việc đó mà được hoặc bị người khác làm, ta đổi sang dạng bị động: to be + V3 (quá khứ phân từ). Ví dụ: I want to be told the results nghĩa là tôi muốn được người khác báo kết quả. Be ở đây luôn giữ dạng gốc vì đứng ngay sau to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + want / hope / expect / would like / need + to be + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGC7D04VKYNVFKSXXVYH",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 12,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau các động từ đi với to như want, hope, expect, would like, need, ta thường dùng to + động từ nguyên thể. Nhưng khi chủ ngữ không tự làm việc đó mà được hoặc bị người khác làm, ta đổi sang dạng bị động: to be + V3 (quá khứ phân từ). Ví dụ: I want to be told the results nghĩa là tôi muốn được người khác báo kết quả. Be ở đây luôn giữ dạng gốc vì đứng ngay sau to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + want / hope / expect / would like / need + to be + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGC7D04VKYNVFKSXXVYH": [
+            {
+              "start": 2,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGC973NP5Q204YS4BTYZ": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGC973NP5Q204YS4BTZ0": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGCMNFQD68VZTWG62TWC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGCMNFQD68VZTWG62TWC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGCQG1J90GJ42XD0ZPG7",
+          "blankStart": 10,
+          "blankEnd": 22,
+          "options": [
+            "to seem have",
+            "seem to have",
+            "seem have to",
+            "have seem to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «seem» trước «to» trong cụm «seem to have».",
+            "Trong câu này dùng «seem to have». Sau seem, to + động từ nguyên thể nói về cùng lúc: He seems to be busy là bây giờ anh ấy có vẻ bận. Khi việc đó đã xảy ra trước lúc của động từ chính, ta dùng to have + V3: He seems to have left nghĩa là trông như anh ấy đã đi rồi. Nếu động từ chính ở quá khứ như seemed, việc ở dạng to have xảy ra trước thời điểm quá khứ đó.",
+            "«have» đứng sau «to» theo trật tự «seem to have».",
+            "«have» ở cuối cụm «seem to have», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGCMNFQD68VZTWG62TWC-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGCRA18N8MNQN5K4DWS4",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "seem to have",
+            "have seem to",
+            "to seem have",
+            "seem have to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «seem to have». Sau seem, to + động từ nguyên thể nói về cùng lúc: He seems to be busy là bây giờ anh ấy có vẻ bận. Khi việc đó đã xảy ra trước lúc của động từ chính, ta dùng to have + V3: He seems to have left nghĩa là trông như anh ấy đã đi rồi. Nếu động từ chính ở quá khứ như seemed, việc ở dạng to have xảy ra trước thời điểm quá khứ đó.",
+            "«have» ở cuối cụm «seem to have», sau «to».",
+            "Đặt «seem» trước «to» trong cụm «seem to have».",
+            "«have» đứng sau «to» theo trật tự «seem to have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGCMNFQD68VZTWG62TWC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGCTSDJG8EJ8E7HJPF0R",
+          "tokens": [
+            "Our",
+            "competitors",
+            "to",
+            "appear",
+            "have",
+            "lowered",
+            "their",
+            "prices."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "appear have to",
+            "have appear to",
+            "appear to have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «appear» trước «to» trong cụm «appear to have». Sau seem, to + động từ nguyên thể nói về cùng lúc: He seems to be busy là bây giờ anh ấy có vẻ bận. Khi việc đó đã xảy ra trước lúc của động từ chính, ta dùng to have + V3: He seems to have left nghĩa là trông như anh ấy đã đi rồi. Nếu động từ chính ở quá khứ như seemed, việc ở dạng to have xảy ra trước thời điểm quá khứ đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + seem / appear / claim / pretend + to have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGCMNFQD68VZTWG62TWD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau seem, to + động từ nguyên thể nói về cùng lúc: He seems to be busy là bây giờ anh ấy có vẻ bận. Khi việc đó đã xảy ra trước lúc của động từ chính, ta dùng to have + V3: He seems to have left nghĩa là trông như anh ấy đã đi rồi. Nếu động từ chính ở quá khứ như seemed, việc ở dạng to have xảy ra trước thời điểm quá khứ đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + seem / appear / claim / pretend + to have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGCQG1J90GJ42XD0ZPG7": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGD21Z81PW0M6DD0F35N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGD21Z81PW0M6DD0F35N-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGD32VS4XZ5CXXBY5MTP",
+          "blankStart": 17,
+          "blankEnd": 29,
+          "options": [
+            "to been have",
+            "have to been",
+            "been to have",
+            "to have been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «to have been».",
+            "Đặt «to» trước «have» trong cụm «to have been».",
+            "«been» ở cuối cụm «to have been», sau «have».",
+            "Trong câu này dùng «to have been». Dùng khi chủ ngữ được hoặc bị người khác làm gì, và việc đó đã xảy ra trước lúc của động từ chính. Ta ghép hai dạng lại: have cho biết việc đã xảy ra trước, been + V3 cho biết chủ ngữ chịu việc đó. Ví dụ: The parcel seems to have been opened nghĩa là bưu kiện có vẻ đã bị ai đó mở ra."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGD21Z81PW0M6DD0F35N-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGD4CQR2211MG9RWFS1G",
+          "blankStart": 18,
+          "blankEnd": 30,
+          "options": [
+            "to been have",
+            "been to have",
+            "have to been",
+            "to have been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «to have been».",
+            "«been» ở cuối cụm «to have been», sau «have».",
+            "Đặt «to» trước «have» trong cụm «to have been».",
+            "Trong câu này dùng «to have been». Dùng khi chủ ngữ được hoặc bị người khác làm gì, và việc đó đã xảy ra trước lúc của động từ chính. Ta ghép hai dạng lại: have cho biết việc đã xảy ra trước, been + V3 cho biết chủ ngữ chịu việc đó. Ví dụ: The parcel seems to have been opened nghĩa là bưu kiện có vẻ đã bị ai đó mở ra."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGD21Z81PW0M6DD0F35N-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGD4CQR2211MG9RWFS1H",
+          "tokens": [
+            "Jack",
+            "claims",
+            "have",
+            "to",
+            "been",
+            "offered",
+            "a",
+            "job",
+            "in",
+            "Singapore."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to have been",
+            "to been have",
+            "been to have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «to» trước «have» trong cụm «to have been». Dùng khi chủ ngữ được hoặc bị người khác làm gì, và việc đó đã xảy ra trước lúc của động từ chính. Ta ghép hai dạng lại: have cho biết việc đã xảy ra trước, been + V3 cho biết chủ ngữ chịu việc đó. Ví dụ: The parcel seems to have been opened nghĩa là bưu kiện có vẻ đã bị ai đó mở ra."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + seem / appear / claim / be lucky + to have been + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGD32VS4XZ5CXXBY5MTP",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi chủ ngữ được hoặc bị người khác làm gì, và việc đó đã xảy ra trước lúc của động từ chính. Ta ghép hai dạng lại: have cho biết việc đã xảy ra trước, been + V3 cho biết chủ ngữ chịu việc đó. Ví dụ: The parcel seems to have been opened nghĩa là bưu kiện có vẻ đã bị ai đó mở ra.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + seem / appear / claim / be lucky + to have been + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGD32VS4XZ5CXXBY5MTP": [
+            {
+              "start": 17,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGD4CQR2211MG9RWFS1G": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGD4CQR2211MG9RWFS1H": [
+            {
+              "start": 12,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGDHE6XJ00HN6XFYJ299",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGDHE6XJ00HN6XFYJ299-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGDJTJCQGW77SCD3CA12",
+          "blankStart": 50,
+          "blankEnd": 60,
+          "options": [
+            "need to be",
+            "need be to",
+            "be need to",
+            "to need be"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «need to be». Khi nói một vật cần được làm gì, người Anh hay dùng need + V-ing, ngắn hơn need + to be + V3. Sau need, dạng -ing tự mang nghĩa bị động dù không có be: My shirt needs ironing nghĩa là áo cần được là, giống My shirt needs to be ironed. Nếu chủ ngữ tự làm việc đó thì vẫn dùng need to V: I need to iron my shirt.",
+            "«be» đứng sau «to» theo trật tự «need to be».",
+            "«be» ở cuối cụm «need to be», sau «to».",
+            "Đặt «need» trước «to» trong cụm «need to be»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGDHE6XJ00HN6XFYJ299-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YGDXJXASTBCTQ01WJ8VS",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "need wash to",
+            "need to wash",
+            "to need wash",
+            "wash need to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«wash» đứng sau «to» theo trật tự «need to wash».",
+            "Trong câu này dùng «need to wash». Khi nói một vật cần được làm gì, người Anh hay dùng need + V-ing, ngắn hơn need + to be + V3. Sau need, dạng -ing tự mang nghĩa bị động dù không có be: My shirt needs ironing nghĩa là áo cần được là, giống My shirt needs to be ironed. Nếu chủ ngữ tự làm việc đó thì vẫn dùng need to V: I need to iron my shirt.",
+            "Đặt «need» trước «to» trong cụm «need to wash».",
+            "«wash» ở cuối cụm «need to wash», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGDHE6XJ00HN6XFYJ299-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGDMDXNC3JDZFQFJ87JC",
+          "tokens": [
+            "The",
+            "grass",
+            "need",
+            "doesn't",
+            "cutting",
+            "this",
+            "week."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "doesn't cutting need",
+            "cutting doesn't need",
+            "doesn't need cutting"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «doesn't» trước «need» trong cụm «doesn't need cutting». Khi nói một vật cần được làm gì, người Anh hay dùng need + V-ing, ngắn hơn need + to be + V3. Sau need, dạng -ing tự mang nghĩa bị động dù không có be: My shirt needs ironing nghĩa là áo cần được là, giống My shirt needs to be ironed. Nếu chủ ngữ tự làm việc đó thì vẫn dùng need to V: I need to iron my shirt."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (vật) + need(s) + V-ing = need(s) + to be + V3 ↔ S (người) + need(s) + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGDHE6XJ00HN6XFYJ29A",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói một vật cần được làm gì, người Anh hay dùng need + V-ing, ngắn hơn need + to be + V3. Sau need, dạng -ing tự mang nghĩa bị động dù không có be: My shirt needs ironing nghĩa là áo cần được là, giống My shirt needs to be ironed. Nếu chủ ngữ tự làm việc đó thì vẫn dùng need to V: I need to iron my shirt.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (vật) + need(s) + V-ing = need(s) + to be + V3 ↔ S (người) + need(s) + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGDJTJCQGW77SCD3CA12": [
+            {
+              "start": 50,
+              "end": 60,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGDMDXNC3JDZFQFJ87JC": [
+            {
+              "start": 10,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGC66SAEVH1VJBKRMY9C",
+        "sourceKey": "mixed-01M9N7YGC66SAEVH1VJBKRMY9C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGC66SAEVH1VJBKRMY9C",
+        "sourceKey": "mixed-01M9N7YGC66SAEVH1VJBKRMY9C-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGCMNFQD68VZTWG62TWC",
+        "sourceKey": "mixed-01M9N7YGCMNFQD68VZTWG62TWC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGCMNFQD68VZTWG62TWC",
+        "sourceKey": "mixed-01M9N7YGCMNFQD68VZTWG62TWC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGD21Z81PW0M6DD0F35N",
+        "sourceKey": "mixed-01M9N7YGD21Z81PW0M6DD0F35N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGD21Z81PW0M6DD0F35N",
+        "sourceKey": "mixed-01M9N7YGD21Z81PW0M6DD0F35N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGDHE6XJ00HN6XFYJ299",
+        "sourceKey": "mixed-01M9N7YGDHE6XJ00HN6XFYJ299-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGDHE6XJ00HN6XFYJ299",
+        "sourceKey": "mixed-01M9N7YGDHE6XJ00HN6XFYJ299-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

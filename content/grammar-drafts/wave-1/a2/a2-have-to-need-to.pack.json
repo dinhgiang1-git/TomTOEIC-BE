@@ -1,0 +1,630 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-have-to-need-to",
+  "lessonId": "01M9EYZ2530RTWGDWS9GGMNKZF",
+  "sourceSha256": "7f91d140be546bfb16d280b5f6f4b9c84cef492d86612f6affb0a07bd4cff3d0",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ254KRADKVAAT8X5TP62",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ254KRADKVAAT8X5TP62-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ254KRADKVAAT8X5TP63",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "have to start",
+            "start have to",
+            "have start to",
+            "to have start"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «have to start». Have to dùng để nói một việc là bắt buộc, thường do bên ngoài đặt ra: nội quy, lịch làm việc, công việc, người khác. Have ở đây là động từ thường nên đổi theo chủ ngữ: he, she, it và danh từ số ít dùng has to, các chủ ngữ còn lại dùng have to. Động từ sau to luôn ở dạng gốc.",
+            "«start» ở cuối cụm «have to start», sau «to».",
+            "«start» đứng sau «to» theo trật tự «have to start».",
+            "Đặt «have» trước «to» trong cụm «have to start»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ254KRADKVAAT8X5TP62-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2558PEC2SFZ8JQRD910",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "has Lan to",
+            "Lan has to",
+            "Lan to has",
+            "to Lan has"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «Lan» trước «has» trong cụm «Lan has to».",
+            "Trong câu này dùng «Lan has to». Have to dùng để nói một việc là bắt buộc, thường do bên ngoài đặt ra: nội quy, lịch làm việc, công việc, người khác. Have ở đây là động từ thường nên đổi theo chủ ngữ: he, she, it và danh từ số ít dùng has to, các chủ ngữ còn lại dùng have to. Động từ sau to luôn ở dạng gốc.",
+            "«to» đứng sau «has» theo trật tự «Lan has to».",
+            "«to» ở cuối cụm «Lan has to», sau «has»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ254KRADKVAAT8X5TP62-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2558PEC2SFZ8JQRD911",
+          "tokens": [
+            "We",
+            "to",
+            "have",
+            "wear",
+            "ID",
+            "cards",
+            "in",
+            "the",
+            "office."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have to wear",
+            "have wear to",
+            "wear have to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «have» trước «to» trong cụm «have to wear». Have to dùng để nói một việc là bắt buộc, thường do bên ngoài đặt ra: nội quy, lịch làm việc, công việc, người khác. Have ở đây là động từ thường nên đổi theo chủ ngữ: he, she, it và danh từ số ít dùng has to, các chủ ngữ còn lại dùng have to. Động từ sau to luôn ở dạng gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have to / has to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ254KRADKVAAT8X5TP63",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Have to dùng để nói một việc là bắt buộc, thường do bên ngoài đặt ra: nội quy, lịch làm việc, công việc, người khác. Have ở đây là động từ thường nên đổi theo chủ ngữ: he, she, it và danh từ số ít dùng has to, các chủ ngữ còn lại dùng have to. Động từ sau to luôn ở dạng gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have to / has to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ254KRADKVAAT8X5TP63": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2558PEC2SFZ8JQRD910": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2558PEC2SFZ8JQRD911": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ25PCDQFZB4R17T1413N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ25PCDQFZB4R17T1413N-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ25VEYM7GKPY9FHT80J2",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "had has to",
+            "to has had",
+            "has had to",
+            "has to had"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «has» trước «had» trong cụm «has had to».",
+            "«to» ở cuối cụm «has had to», sau «had».",
+            "Trong câu này dùng «has had to». Để nói việc đã phải làm trong quá khứ, dùng had to cho mọi chủ ngữ, thường kèm mốc thời gian đã qua như yesterday, last week. Ở thì hiện tại hoàn thành, have to thành have had to (has had to với he, she, it): dùng khi việc phải làm có liên quan tới hiện tại và câu không nêu mốc thời gian đã qua.",
+            "«to» đứng sau «had» theo trật tự «has had to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ25PCDQFZB4R17T1413N-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ25Y900YD60DF7AJ9GRB",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "to has had",
+            "has to had",
+            "has had to",
+            "had has to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «has had to», sau «had».",
+            "«to» đứng sau «had» theo trật tự «has had to».",
+            "Trong câu này dùng «has had to». Để nói việc đã phải làm trong quá khứ, dùng had to cho mọi chủ ngữ, thường kèm mốc thời gian đã qua như yesterday, last week. Ở thì hiện tại hoàn thành, have to thành have had to (has had to với he, she, it): dùng khi việc phải làm có liên quan tới hiện tại và câu không nêu mốc thời gian đã qua.",
+            "Đặt «has» trước «had» trong cụm «has had to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ25PCDQFZB4R17T1413N-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ261K6YYWWR3TY3JHX8Q",
+          "tokens": [
+            "The",
+            "company",
+            "had",
+            "has",
+            "to",
+            "cut",
+            "its",
+            "prices."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "has had to",
+            "to has had",
+            "has to had"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «has» trước «had» trong cụm «has had to». Để nói việc đã phải làm trong quá khứ, dùng had to cho mọi chủ ngữ, thường kèm mốc thời gian đã qua như yesterday, last week. Ở thì hiện tại hoàn thành, have to thành have had to (has had to với he, she, it): dùng khi việc phải làm có liên quan tới hiện tại và câu không nêu mốc thời gian đã qua."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had to + V · S + have / has had to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ25QDB1Z752J2PQM6Z3P",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói việc đã phải làm trong quá khứ, dùng had to cho mọi chủ ngữ, thường kèm mốc thời gian đã qua như yesterday, last week. Ở thì hiện tại hoàn thành, have to thành have had to (has had to với he, she, it): dùng khi việc phải làm có liên quan tới hiện tại và câu không nêu mốc thời gian đã qua.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had to + V · S + have / has had to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ25VEYM7GKPY9FHT80J2": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ26948CEP823JMYEZ1HA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ26948CEP823JMYEZ1HA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ26AGS2M8XW0VSDNZ4VV",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "to don't have",
+            "have don't to",
+            "don't have to",
+            "don't to have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «don't have to», sau «have».",
+            "Đặt «don't» trước «have» trong cụm «don't have to».",
+            "Trong câu này dùng «don't have to». Don't have to nghĩa là không cần: việc đó không bắt buộc, không làm cũng được, muốn làm vẫn được. Vì have là động từ thường, câu phủ định mượn don't, doesn't (hiện tại) hoặc didn't (quá khứ) đặt trước have to. Sau doesn't và didn't, has / had quay về dạng gốc have.",
+            "«to» đứng sau «have» theo trật tự «don't have to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ26948CEP823JMYEZ1HA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ26BBQ5ZCZABECWCH2MG",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "doesn't to have",
+            "have doesn't to",
+            "doesn't have to",
+            "to doesn't have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «have» theo trật tự «doesn't have to».",
+            "Đặt «doesn't» trước «have» trong cụm «doesn't have to».",
+            "Trong câu này dùng «doesn't have to». Don't have to nghĩa là không cần: việc đó không bắt buộc, không làm cũng được, muốn làm vẫn được. Vì have là động từ thường, câu phủ định mượn don't, doesn't (hiện tại) hoặc didn't (quá khứ) đặt trước have to. Sau doesn't và didn't, has / had quay về dạng gốc have.",
+            "«to» ở cuối cụm «doesn't have to», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ26948CEP823JMYEZ1HA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ26BBQ5ZCZABECWCH2MH",
+          "tokens": [
+            "We",
+            "have",
+            "didn't",
+            "to",
+            "wait.",
+            "The",
+            "doctor",
+            "saw",
+            "us",
+            "at",
+            "once."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to didn't have",
+            "didn't to have",
+            "didn't have to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «didn't» trước «have» trong cụm «didn't have to». Don't have to nghĩa là không cần: việc đó không bắt buộc, không làm cũng được, muốn làm vẫn được. Vì have là động từ thường, câu phủ định mượn don't, doesn't (hiện tại) hoặc didn't (quá khứ) đặt trước have to. Sau doesn't và didn't, has / had quay về dạng gốc have."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't / didn't + have to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ26AGS2M8XW0VSDNZ4VV",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Don't have to nghĩa là không cần: việc đó không bắt buộc, không làm cũng được, muốn làm vẫn được. Vì have là động từ thường, câu phủ định mượn don't, doesn't (hiện tại) hoặc didn't (quá khứ) đặt trước have to. Sau doesn't và didn't, has / had quay về dạng gốc have.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't / didn't + have to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ26AGS2M8XW0VSDNZ4VV": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ26BBQ5ZCZABECWCH2MG": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ26BBQ5ZCZABECWCH2MH": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ26W6F3R9G5C46RFD9J6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ26W6F3R9G5C46RFD9J6-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ26XG0H4MM3G8GGFCZRB",
+          "blankStart": 3,
+          "blankEnd": 12,
+          "options": [
+            "have I to",
+            "to I have",
+            "I to have",
+            "I have to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «I» trước «have» trong cụm «I have to».",
+            "«to» ở cuối cụm «I have to», sau «have».",
+            "«to» đứng sau «have» theo trật tự «I have to».",
+            "Trong câu này dùng «I have to». Để hỏi một việc có bắt buộc không, đặt câu hỏi như với động từ thường: Do, Does hoặc Did lên đầu câu, rồi đến chủ ngữ và have to. Does dùng cho he, she, it ở hiện tại; Do cho các chủ ngữ còn lại; Did cho quá khứ. Trả lời ngắn bằng trợ động từ: Yes, you do. / No, she doesn't. Có từ để hỏi (What time, Where, When) thì đặt nó trước do / does / did."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ26W6F3R9G5C46RFD9J6-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ26YJVJV7Y09JCFXGSAX",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "Chen have to",
+            "Chen to have",
+            "have Chen to",
+            "to Chen have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Chen have to». Để hỏi một việc có bắt buộc không, đặt câu hỏi như với động từ thường: Do, Does hoặc Did lên đầu câu, rồi đến chủ ngữ và have to. Does dùng cho he, she, it ở hiện tại; Do cho các chủ ngữ còn lại; Did cho quá khứ. Trả lời ngắn bằng trợ động từ: Yes, you do. / No, she doesn't. Có từ để hỏi (What time, Where, When) thì đặt nó trước do / does / did.",
+            "«to» đứng sau «have» theo trật tự «Chen have to».",
+            "Đặt «Chen» trước «have» trong cụm «Chen have to».",
+            "«to» ở cuối cụm «Chen have to», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ26W6F3R9G5C46RFD9J6-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ26ZXNE1DSSCACJ8EGBA",
+          "tokens": [
+            "Did",
+            "have",
+            "you",
+            "to",
+            "pay",
+            "extra",
+            "for",
+            "the",
+            "luggage?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you to have",
+            "to you have",
+            "you have to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «have» trong cụm «you have to». Để hỏi một việc có bắt buộc không, đặt câu hỏi như với động từ thường: Do, Does hoặc Did lên đầu câu, rồi đến chủ ngữ và have to. Does dùng cho he, she, it ở hiện tại; Do cho các chủ ngữ còn lại; Did cho quá khứ. Trả lời ngắn bằng trợ động từ: Yes, you do. / No, she doesn't. Có từ để hỏi (What time, Where, When) thì đặt nó trước do / does / did."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Do / Does / Did + S + have to + V? · Wh- + do / does / did + S + have to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ26XG0H4MM3G8GGFCZRB",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 12,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để hỏi một việc có bắt buộc không, đặt câu hỏi như với động từ thường: Do, Does hoặc Did lên đầu câu, rồi đến chủ ngữ và have to. Does dùng cho he, she, it ở hiện tại; Do cho các chủ ngữ còn lại; Did cho quá khứ. Trả lời ngắn bằng trợ động từ: Yes, you do. / No, she doesn't. Có từ để hỏi (What time, Where, When) thì đặt nó trước do / does / did.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Do / Does / Did + S + have to + V? · Wh- + do / does / did + S + have to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ26XG0H4MM3G8GGFCZRB": [
+            {
+              "start": 3,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ26YJVJV7Y09JCFXGSAX": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ26ZXNE1DSSCACJ8EGBA": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ27GN567J6W4VWXRBHXG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ27GN567J6W4VWXRBHXG-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ27HPJN3X7YARQQA3VAX",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "need print to",
+            "to need print",
+            "print need to",
+            "need to print"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«print» đứng sau «to» theo trật tự «need to print».",
+            "Đặt «need» trước «to» trong cụm «need to print».",
+            "«print» ở cuối cụm «need to print», sau «to».",
+            "Trong câu này dùng «need to print». Need to + động từ dạng gốc nghĩa là cần làm gì. Need là động từ thường nên dùng giống have to: he, she, it dùng needs to; phủ định dùng don't / doesn't need to; câu hỏi dùng Do / Does. Have to nhấn mạnh việc bắt buộc (quy định, lịch, người khác yêu cầu), need to nhấn mạnh việc đó cần thiết, để đạt mục đích hoặc vì hoàn cảnh; nhiều câu dùng được cả hai."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ27GN567J6W4VWXRBHXG-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ27JQNC53MREMK1YHFP8",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "renew needs to",
+            "needs renew to",
+            "needs to renew",
+            "to needs renew"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«renew» ở cuối cụm «needs to renew», sau «to».",
+            "«renew» đứng sau «to» theo trật tự «needs to renew».",
+            "Trong câu này dùng «needs to renew». Need to + động từ dạng gốc nghĩa là cần làm gì. Need là động từ thường nên dùng giống have to: he, she, it dùng needs to; phủ định dùng don't / doesn't need to; câu hỏi dùng Do / Does. Have to nhấn mạnh việc bắt buộc (quy định, lịch, người khác yêu cầu), need to nhấn mạnh việc đó cần thiết, để đạt mục đích hoặc vì hoàn cảnh; nhiều câu dùng được cả hai.",
+            "Đặt «needs» trước «to» trong cụm «needs to renew»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ27GN567J6W4VWXRBHXG-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ27K2G5796PD2Q6WX1QW",
+          "tokens": [
+            "You",
+            "need",
+            "don't",
+            "to",
+            "bring",
+            "anything.",
+            "We",
+            "have",
+            "everything."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't to need",
+            "don't need to",
+            "to don't need"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «don't» trước «need» trong cụm «don't need to». Need to + động từ dạng gốc nghĩa là cần làm gì. Need là động từ thường nên dùng giống have to: he, she, it dùng needs to; phủ định dùng don't / doesn't need to; câu hỏi dùng Do / Does. Have to nhấn mạnh việc bắt buộc (quy định, lịch, người khác yêu cầu), need to nhấn mạnh việc đó cần thiết, để đạt mục đích hoặc vì hoàn cảnh; nhiều câu dùng được cả hai."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + need to / needs to + V · S + don't / doesn't need to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ27HPJN3X7YARQQA3VAX",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Need to + động từ dạng gốc nghĩa là cần làm gì. Need là động từ thường nên dùng giống have to: he, she, it dùng needs to; phủ định dùng don't / doesn't need to; câu hỏi dùng Do / Does. Have to nhấn mạnh việc bắt buộc (quy định, lịch, người khác yêu cầu), need to nhấn mạnh việc đó cần thiết, để đạt mục đích hoặc vì hoàn cảnh; nhiều câu dùng được cả hai.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + need to / needs to + V · S + don't / doesn't need to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ27HPJN3X7YARQQA3VAX": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ27JQNC53MREMK1YHFP8": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ27K2G5796PD2Q6WX1QW": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ254KRADKVAAT8X5TP62",
+        "sourceKey": "mixed-01M9EYZ254KRADKVAAT8X5TP62-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ254KRADKVAAT8X5TP62",
+        "sourceKey": "mixed-01M9EYZ254KRADKVAAT8X5TP62-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ25PCDQFZB4R17T1413N",
+        "sourceKey": "mixed-01M9EYZ25PCDQFZB4R17T1413N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ25PCDQFZB4R17T1413N",
+        "sourceKey": "mixed-01M9EYZ25PCDQFZB4R17T1413N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ26948CEP823JMYEZ1HA",
+        "sourceKey": "mixed-01M9EYZ26948CEP823JMYEZ1HA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ26948CEP823JMYEZ1HA",
+        "sourceKey": "mixed-01M9EYZ26948CEP823JMYEZ1HA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ26W6F3R9G5C46RFD9J6",
+        "sourceKey": "mixed-01M9EYZ26W6F3R9G5C46RFD9J6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ26W6F3R9G5C46RFD9J6",
+        "sourceKey": "mixed-01M9EYZ26W6F3R9G5C46RFD9J6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ27GN567J6W4VWXRBHXG",
+        "sourceKey": "mixed-01M9EYZ27GN567J6W4VWXRBHXG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ27GN567J6W4VWXRBHXG",
+        "sourceKey": "mixed-01M9EYZ27GN567J6W4VWXRBHXG-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

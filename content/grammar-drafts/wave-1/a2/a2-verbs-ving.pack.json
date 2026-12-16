@@ -1,0 +1,751 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-verbs-ving",
+  "lessonId": "01M9EYZ37J65ANXSBRFS61H7Y4",
+  "sourceSha256": "5271a04ce00a02134a091cc8bf6c056e305a36cefe59d178738e9ea16ad515b5",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ37KQ68XGVG8W4TGW51A",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ37KQ68XGVG8W4TGW51A-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ37NDE7445FKDJVJ70QZ",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "you waiting mind",
+            "mind you waiting",
+            "waiting you mind",
+            "you mind waiting"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«waiting» đứng sau «mind» theo trật tự «you mind waiting».",
+            "Đặt «you» trước «mind» trong cụm «you mind waiting».",
+            "«waiting» ở cuối cụm «you mind waiting», sau «mind».",
+            "Trong câu này dùng «you mind waiting». Một nhóm động từ khác lại đòi động từ theo sau ở dạng -ing: enjoy, finish, mind, avoid, keep, practise, suggest, miss, give up. Nhóm này thường nói về việc đang có, đã có hoặc vẫn hay xảy ra, chứ không phải điều mình định làm."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ37KQ68XGVG8W4TGW51A-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ37VK079CPTDN8VG6PY1",
+          "blankStart": 2,
+          "blankEnd": 20,
+          "options": [
+            "mind don't working",
+            "working don't mind",
+            "don't mind working",
+            "don't working mind"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «don't» trước «mind» trong cụm «don't mind working».",
+            "«working» ở cuối cụm «don't mind working», sau «mind».",
+            "Trong câu này dùng «don't mind working». Một nhóm động từ khác lại đòi động từ theo sau ở dạng -ing: enjoy, finish, mind, avoid, keep, practise, suggest, miss, give up. Nhóm này thường nói về việc đang có, đã có hoặc vẫn hay xảy ra, chứ không phải điều mình định làm.",
+            "«working» đứng sau «mind» theo trật tự «don't mind working»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ37KQ68XGVG8W4TGW51A-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ37W7XPPPW8M9HKKJAP7",
+          "tokens": [
+            "You",
+            "practise",
+            "should",
+            "speaking",
+            "English",
+            "every",
+            "day."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "speaking should practise",
+            "should practise speaking",
+            "should speaking practise"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «should» trước «practise» trong cụm «should practise speaking». Một nhóm động từ khác lại đòi động từ theo sau ở dạng -ing: enjoy, finish, mind, avoid, keep, practise, suggest, miss, give up. Nhóm này thường nói về việc đang có, đã có hoặc vẫn hay xảy ra, chứ không phải điều mình định làm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "enjoy / finish / mind / avoid / keep / practise / suggest / miss + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ37MQDZM8V9AB0GEXKSJ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một nhóm động từ khác lại đòi động từ theo sau ở dạng -ing: enjoy, finish, mind, avoid, keep, practise, suggest, miss, give up. Nhóm này thường nói về việc đang có, đã có hoặc vẫn hay xảy ra, chứ không phải điều mình định làm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc enjoy / finish / mind / avoid / keep / practise / suggest / miss + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ37NDE7445FKDJVJ70QZ": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ38B7BV8ZF6WNPG1E11T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ38B7BV8ZF6WNPG1E11T-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ38JXF2N4A4D52TVX84S",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "checking you finish",
+            "you checking finish",
+            "finish you checking",
+            "you finish checking"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«checking» ở cuối cụm «you finish checking», sau «finish».",
+            "«checking» đứng sau «finish» theo trật tự «you finish checking».",
+            "Đặt «you» trước «finish» trong cụm «you finish checking».",
+            "Trong câu này dùng «you finish checking». Động từ đi ngay sau finish, stop (thôi, ngừng), keep, practise và avoid phải ở dạng -ing, không dùng to hay động từ gốc: finish working, keep trying. Động từ đứng trước vẫn chia theo chủ ngữ và thì (keeps, stopped, finished), còn dạng -ing giữ nguyên."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ38B7BV8ZF6WNPG1E11T-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ38QFF89NCK5V11QF06B",
+          "blankStart": 7,
+          "blankEnd": 23,
+          "options": [
+            "you looking keep",
+            "looking you keep",
+            "keep you looking",
+            "you keep looking"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«looking» đứng sau «keep» theo trật tự «you keep looking».",
+            "«looking» ở cuối cụm «you keep looking», sau «keep».",
+            "Đặt «you» trước «keep» trong cụm «you keep looking».",
+            "Trong câu này dùng «you keep looking». Động từ đi ngay sau finish, stop (thôi, ngừng), keep, practise và avoid phải ở dạng -ing, không dùng to hay động từ gốc: finish working, keep trying. Động từ đứng trước vẫn chia theo chủ ngữ và thì (keeps, stopped, finished), còn dạng -ing giữ nguyên."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ38B7BV8ZF6WNPG1E11T-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ38RP1YKWEENWA8577XH",
+          "tokens": [
+            "We",
+            "finish",
+            "didn't",
+            "packing",
+            "until",
+            "midnight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "didn't finish packing",
+            "didn't packing finish",
+            "packing didn't finish"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «didn't» trước «finish» trong cụm «didn't finish packing». Động từ đi ngay sau finish, stop (thôi, ngừng), keep, practise và avoid phải ở dạng -ing, không dùng to hay động từ gốc: finish working, keep trying. Động từ đứng trước vẫn chia theo chủ ngữ và thì (keeps, stopped, finished), còn dạng -ing giữ nguyên."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "finish / stop / keep / practise / avoid + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ38CS70EE04W2JPVHJS3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ đi ngay sau finish, stop (thôi, ngừng), keep, practise và avoid phải ở dạng -ing, không dùng to hay động từ gốc: finish working, keep trying. Động từ đứng trước vẫn chia theo chủ ngữ và thì (keeps, stopped, finished), còn dạng -ing giữ nguyên.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc finish / stop / keep / practise / avoid + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ390RGFHYB8MYW4C0SXP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ390RGFHYB8MYW4C0SXP-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ391PGDR638PT8YP8QZG",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "booking suggest the",
+            "suggest the booking",
+            "the suggest booking",
+            "suggest booking the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «suggest» trước «booking» trong cụm «suggest booking the».",
+            "«the» đứng sau «booking» theo trật tự «suggest booking the».",
+            "«the» ở cuối cụm «suggest booking the», sau «booking».",
+            "Trong câu này dùng «suggest booking the». Suggest dùng để đưa ra một gợi ý về việc nên làm. Động từ đi ngay sau suggest ở dạng -ing: suggest taking a taxi. Câu thường không nói rõ ai sẽ làm việc đó; người nghe tự hiểu theo tình huống. Đó có thể là cả nhóm (Anna suggested having lunch together) hoặc chỉ người nghe (The doctor suggested walking every day)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ390RGFHYB8MYW4C0SXP-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ397C6NXTT90BWKXB0EB",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "the suggest calling",
+            "calling suggest the",
+            "suggest calling the",
+            "suggest the calling"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «suggest calling the», sau «calling».",
+            "Đặt «suggest» trước «calling» trong cụm «suggest calling the».",
+            "Trong câu này dùng «suggest calling the». Suggest dùng để đưa ra một gợi ý về việc nên làm. Động từ đi ngay sau suggest ở dạng -ing: suggest taking a taxi. Câu thường không nói rõ ai sẽ làm việc đó; người nghe tự hiểu theo tình huống. Đó có thể là cả nhóm (Anna suggested having lunch together) hoặc chỉ người nghe (The doctor suggested walking every day).",
+            "«the» đứng sau «calling» theo trật tự «suggest calling the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ390RGFHYB8MYW4C0SXP-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ39AN9RXKQCFMNEZ49AE",
+          "tokens": [
+            "I",
+            "leaving",
+            "suggest",
+            "before",
+            "the",
+            "traffic",
+            "gets",
+            "bad."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "suggest leaving before",
+            "suggest before leaving",
+            "before suggest leaving"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «suggest» trước «leaving» trong cụm «suggest leaving before». Suggest dùng để đưa ra một gợi ý về việc nên làm. Động từ đi ngay sau suggest ở dạng -ing: suggest taking a taxi. Câu thường không nói rõ ai sẽ làm việc đó; người nghe tự hiểu theo tình huống. Đó có thể là cả nhóm (Anna suggested having lunch together) hoặc chỉ người nghe (The doctor suggested walking every day)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "suggest + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ390RGFHYB8MYW4C0SXQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Suggest dùng để đưa ra một gợi ý về việc nên làm. Động từ đi ngay sau suggest ở dạng -ing: suggest taking a taxi. Câu thường không nói rõ ai sẽ làm việc đó; người nghe tự hiểu theo tình huống. Đó có thể là cả nhóm (Anna suggested having lunch together) hoặc chỉ người nghe (The doctor suggested walking every day).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc suggest + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ391PGDR638PT8YP8QZG": [
+            {
+              "start": 2,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ39MRJ7PY1KXKMEFPQHM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ39MRJ7PY1KXKMEFPQHM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ39N2DY363D74DP070N6",
+          "blankStart": 6,
+          "blankEnd": 22,
+          "options": [
+            "you sending mind",
+            "mind you sending",
+            "sending you mind",
+            "you mind sending"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«sending» đứng sau «mind» theo trật tự «you mind sending».",
+            "Đặt «you» trước «mind» trong cụm «you mind sending».",
+            "«sending» ở cuối cụm «you mind sending», sau «mind».",
+            "Trong câu này dùng «you mind sending». Mind nghĩa là thấy phiền, thấy ngại; động từ đi sau mind ở dạng -ing. Would you mind + V-ing? là cách nhờ rất lịch sự, người được hỏi là người làm việc đó. Do you mind + V-ing? cũng dùng để nhờ nhưng kém trang trọng hơn một chút. I don't mind + V-ing nghĩa là tôi không ngại làm việc gì."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ39MRJ7PY1KXKMEFPQHM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ39PKNMGSDMNPJ3BTEPG",
+          "blankStart": 6,
+          "blankEnd": 23,
+          "options": [
+            "you speaking mind",
+            "mind you speaking",
+            "you mind speaking",
+            "speaking you mind"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«speaking» đứng sau «mind» theo trật tự «you mind speaking».",
+            "Đặt «you» trước «mind» trong cụm «you mind speaking».",
+            "Trong câu này dùng «you mind speaking». Mind nghĩa là thấy phiền, thấy ngại; động từ đi sau mind ở dạng -ing. Would you mind + V-ing? là cách nhờ rất lịch sự, người được hỏi là người làm việc đó. Do you mind + V-ing? cũng dùng để nhờ nhưng kém trang trọng hơn một chút. I don't mind + V-ing nghĩa là tôi không ngại làm việc gì.",
+            "«speaking» ở cuối cụm «you mind speaking», sau «mind»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ39MRJ7PY1KXKMEFPQHM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ39PKNMGSDMNPJ3BTEPH",
+          "tokens": [
+            "Do",
+            "mind",
+            "you",
+            "waiting",
+            "outside?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "waiting you mind",
+            "you waiting mind",
+            "you mind waiting"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «you» trước «mind» trong cụm «you mind waiting». Mind nghĩa là thấy phiền, thấy ngại; động từ đi sau mind ở dạng -ing. Would you mind + V-ing? là cách nhờ rất lịch sự, người được hỏi là người làm việc đó. Do you mind + V-ing? cũng dùng để nhờ nhưng kém trang trọng hơn một chút. I don't mind + V-ing nghĩa là tôi không ngại làm việc gì."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Would you mind / Do you mind + V-ing? · I don't mind + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ39N2DY363D74DP070N6",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Mind nghĩa là thấy phiền, thấy ngại; động từ đi sau mind ở dạng -ing. Would you mind + V-ing? là cách nhờ rất lịch sự, người được hỏi là người làm việc đó. Do you mind + V-ing? cũng dùng để nhờ nhưng kém trang trọng hơn một chút. I don't mind + V-ing nghĩa là tôi không ngại làm việc gì.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Would you mind / Do you mind + V-ing? · I don't mind + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ39N2DY363D74DP070N6": [
+            {
+              "start": 6,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ39PKNMGSDMNPJ3BTEPG": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ39PKNMGSDMNPJ3BTEPH": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3AA2ND4D5CNGSKHZCGN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3AA2ND4D5CNGSKHZCGN-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3AJ518T84QEZCZV5XF9",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "didn't fishing go",
+            "go didn't fishing",
+            "fishing didn't go",
+            "didn't go fishing"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«fishing» đứng sau «go» theo trật tự «didn't go fishing».",
+            "Đặt «didn't» trước «go» trong cụm «didn't go fishing».",
+            "«fishing» ở cuối cụm «didn't go fishing», sau «go».",
+            "Trong câu này dùng «didn't go fishing». Với một số hoạt động thể thao, giải trí quen thuộc, tiếng Anh dùng go + dạng -ing của hoạt động đó: go swimming (đi bơi), go shopping (đi mua sắm), go running, go cycling, go fishing, go camping, go dancing. Go chia bình thường theo chủ ngữ và thì: goes, went."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3AA2ND4D5CNGSKHZCGN-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3AN6DSR3ZD3NAQM2F3T",
+          "blankStart": 4,
+          "blankEnd": 23,
+          "options": [
+            "doesn't shopping go",
+            "shopping doesn't go",
+            "go doesn't shopping",
+            "doesn't go shopping"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«shopping» đứng sau «go» theo trật tự «doesn't go shopping».",
+            "«shopping» ở cuối cụm «doesn't go shopping», sau «go».",
+            "Đặt «doesn't» trước «go» trong cụm «doesn't go shopping».",
+            "Trong câu này dùng «doesn't go shopping». Với một số hoạt động thể thao, giải trí quen thuộc, tiếng Anh dùng go + dạng -ing của hoạt động đó: go swimming (đi bơi), go shopping (đi mua sắm), go running, go cycling, go fishing, go camping, go dancing. Go chia bình thường theo chủ ngữ và thì: goes, went."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3AA2ND4D5CNGSKHZCGN-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3AQF6959GGM4PXJ39AZ",
+          "tokens": [
+            "I",
+            "go",
+            "often",
+            "shopping",
+            "on",
+            "Saturdays."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "often go shopping",
+            "often shopping go",
+            "shopping often go"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «often» trước «go» trong cụm «often go shopping». Với một số hoạt động thể thao, giải trí quen thuộc, tiếng Anh dùng go + dạng -ing của hoạt động đó: go swimming (đi bơi), go shopping (đi mua sắm), go running, go cycling, go fishing, go camping, go dancing. Go chia bình thường theo chủ ngữ và thì: goes, went."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "go + V-ing (go swimming, go shopping, go fishing)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3AB01BW36TQVHD20MZB",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Với một số hoạt động thể thao, giải trí quen thuộc, tiếng Anh dùng go + dạng -ing của hoạt động đó: go swimming (đi bơi), go shopping (đi mua sắm), go running, go cycling, go fishing, go camping, go dancing. Go chia bình thường theo chủ ngữ và thì: goes, went.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc go + V-ing (go swimming, go shopping, go fishing)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9EYZ3B09C92SNXS452GGZMM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3B09C92SNXS452GGZMM-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9EYZ3B09C92SNXS452GGZMN",
+          "blankStart": 2,
+          "blankEnd": 12,
+          "options": [
+            "go want to",
+            "want to go",
+            "want go to",
+            "to want go"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«go» ở cuối cụm «want to go», sau «to».",
+            "Trong câu này dùng «want to go». Khi hai động từ đi liền nhau, động từ đứng trước quyết định dạng của động từ đứng sau. Sau want, hope, decide, plan, agree, promise, offer, refuse, learn, need, động từ thứ hai luôn ở dạng to + nguyên thể. Nhóm này thường nói về điều mình muốn hoặc định làm, tức là việc còn ở phía trước.",
+            "«go» đứng sau «to» theo trật tự «want to go».",
+            "Đặt «want» trước «to» trong cụm «want to go»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3B09C92SNXS452GGZMM-1",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3BC36JZGFM1HXYAPN4G",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "want you to",
+            "you want to",
+            "you to want",
+            "to you want"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «want» trong cụm «you want to».",
+            "Trong câu này dùng «you want to». Khi hai động từ đi liền nhau, động từ đứng trước quyết định dạng của động từ đứng sau. Sau want, hope, decide, plan, agree, promise, offer, refuse, learn, need, động từ thứ hai luôn ở dạng to + nguyên thể. Nhóm này thường nói về điều mình muốn hoặc định làm, tức là việc còn ở phía trước.",
+            "«to» đứng sau «want» theo trật tự «you want to».",
+            "«to» ở cuối cụm «you want to», sau «want»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3B09C92SNXS452GGZMM-2",
+          "trap": "PREPOSITION",
+          "exerciseId": "01M9EYZ3BESXPZZ9PGYDJ8D5Z9",
+          "tokens": [
+            "I",
+            "to",
+            "promise",
+            "be",
+            "careful."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "promise to be",
+            "promise be to",
+            "be promise to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «promise» trước «to» trong cụm «promise to be». Khi hai động từ đi liền nhau, động từ đứng trước quyết định dạng của động từ đứng sau. Sau want, hope, decide, plan, agree, promise, offer, refuse, learn, need, động từ thứ hai luôn ở dạng to + nguyên thể. Nhóm này thường nói về điều mình muốn hoặc định làm, tức là việc còn ở phía trước."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "want / hope / decide / plan / agree / promise / offer / refuse + to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3B09C92SNXS452GGZMN",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 12,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi hai động từ đi liền nhau, động từ đứng trước quyết định dạng của động từ đứng sau. Sau want, hope, decide, plan, agree, promise, offer, refuse, learn, need, động từ thứ hai luôn ở dạng to + nguyên thể. Nhóm này thường nói về điều mình muốn hoặc định làm, tức là việc còn ở phía trước.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc want / hope / decide / plan / agree / promise / offer / refuse + to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3B09C92SNXS452GGZMN": [
+            {
+              "start": 2,
+              "end": 12,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ3BRPZH21K8TRGKVCJKX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ3BRPZH21K8TRGKVCJKX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ3BTZ7SFJFX28N6S39MD",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "like get to",
+            "like to get",
+            "to like get",
+            "get like to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«get» đứng sau «to» theo trật tự «like to get».",
+            "Trong câu này dùng «like to get». Like, love, hate, prefer, start và begin đi được với cả V-ing lẫn to V, nghĩa gần như không đổi: It started raining và It started to rain đều đúng. Với like, love, hate, người Anh hay dùng V-ing khi nói sở thích nói chung: I love dancing.",
+            "Đặt «like» trước «to» trong cụm «like to get».",
+            "«get» ở cuối cụm «like to get», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ3BRPZH21K8TRGKVCJKX-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3BZKPRHXC64GF8YS8R1",
+          "blankStart": 2,
+          "blankEnd": 12,
+          "options": [
+            "to hate be",
+            "hate be to",
+            "hate to be",
+            "be hate to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «hate» trước «to» trong cụm «hate to be».",
+            "«be» đứng sau «to» theo trật tự «hate to be».",
+            "Trong câu này dùng «hate to be». Like, love, hate, prefer, start và begin đi được với cả V-ing lẫn to V, nghĩa gần như không đổi: It started raining và It started to rain đều đúng. Với like, love, hate, người Anh hay dùng V-ing khi nói sở thích nói chung: I love dancing.",
+            "«be» ở cuối cụm «hate to be», sau «to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ3BRPZH21K8TRGKVCJKX-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ3C213R3N4712NECFGXD",
+          "tokens": [
+            "We",
+            "to",
+            "love",
+            "travel",
+            "by",
+            "train."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "love travel to",
+            "love to travel",
+            "travel love to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «love» trước «to» trong cụm «love to travel». Like, love, hate, prefer, start và begin đi được với cả V-ing lẫn to V, nghĩa gần như không đổi: It started raining và It started to rain đều đúng. Với like, love, hate, người Anh hay dùng V-ing khi nói sở thích nói chung: I love dancing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "like / love / hate / prefer / start / begin + V-ing · to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ3BSXRGQ7Y043P8XQJ2T",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Like, love, hate, prefer, start và begin đi được với cả V-ing lẫn to V, nghĩa gần như không đổi: It started raining và It started to rain đều đúng. Với like, love, hate, người Anh hay dùng V-ing khi nói sở thích nói chung: I love dancing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc like / love / hate / prefer / start / begin + V-ing · to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ3BTZ7SFJFX28N6S39MD": [
+            {
+              "start": 2,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ37KQ68XGVG8W4TGW51A",
+        "sourceKey": "mixed-01M9EYZ37KQ68XGVG8W4TGW51A-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ37KQ68XGVG8W4TGW51A",
+        "sourceKey": "mixed-01M9EYZ37KQ68XGVG8W4TGW51A-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ38B7BV8ZF6WNPG1E11T",
+        "sourceKey": "mixed-01M9EYZ38B7BV8ZF6WNPG1E11T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ38B7BV8ZF6WNPG1E11T",
+        "sourceKey": "mixed-01M9EYZ38B7BV8ZF6WNPG1E11T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ390RGFHYB8MYW4C0SXP",
+        "sourceKey": "mixed-01M9EYZ390RGFHYB8MYW4C0SXP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ390RGFHYB8MYW4C0SXP",
+        "sourceKey": "mixed-01M9EYZ390RGFHYB8MYW4C0SXP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ39MRJ7PY1KXKMEFPQHM",
+        "sourceKey": "mixed-01M9EYZ39MRJ7PY1KXKMEFPQHM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ39MRJ7PY1KXKMEFPQHM",
+        "sourceKey": "mixed-01M9EYZ39MRJ7PY1KXKMEFPQHM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3AA2ND4D5CNGSKHZCGN",
+        "sourceKey": "mixed-01M9EYZ3AA2ND4D5CNGSKHZCGN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3AA2ND4D5CNGSKHZCGN",
+        "sourceKey": "mixed-01M9EYZ3AA2ND4D5CNGSKHZCGN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3B09C92SNXS452GGZMM",
+        "sourceKey": "mixed-01M9EYZ3B09C92SNXS452GGZMM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3B09C92SNXS452GGZMM",
+        "sourceKey": "mixed-01M9EYZ3B09C92SNXS452GGZMM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ3BRPZH21K8TRGKVCJKX",
+        "sourceKey": "mixed-01M9EYZ3BRPZH21K8TRGKVCJKX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ3BRPZH21K8TRGKVCJKX",
+        "sourceKey": "mixed-01M9EYZ3BRPZH21K8TRGKVCJKX-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

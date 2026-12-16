@@ -96,14 +96,14 @@ class LeaderboardIntegrationTest {
         now("2026-12-10T17:00:01Z");assertThat(boards.board("streak",user).me().currentStreak()).isZero();
         rewards.verifiedCorrect(user,Kind.GRAMMAR,exercise);assertThat(boards.board("streak",user).me().currentStreak()).isEqualTo(1);
     }
-    @Test void ranksAcrossAllParticipantsTopTenAndExcludesInactiveUsers() throws Exception {
-        for (int i=1;i<=12;i++) {
+    @Test void ranksAcrossAllParticipantsTopFifteenAndExcludesInactiveUsers() throws Exception {
+        for (int i=1;i<=17;i++) {
             String other=user("Learner "+i);for (int score=0;score<i;score++) rewards.verifiedCorrect(other,Kind.GRAMMAR,id());
         }
         rewards.verifiedCorrect(user,Kind.GRAMMAR,exercise);
-        var board=boards.board("points",user);assertThat(board.top()).hasSize(10);assertThat(board.totalParticipants()).isEqualTo(13);assertThat(board.top().getFirst().totalPoints()).isEqualTo(12);assertThat(board.me().rank()).isGreaterThan(10);
+        var board=boards.board("points",user);assertThat(board.top()).hasSize(15);assertThat(board.totalParticipants()).isEqualTo(18);assertThat(board.top().getFirst().totalPoints()).isEqualTo(17);assertThat(board.me().rank()).isGreaterThan(15);
         String winner=board.top().getFirst().userId();db.sql("UPDATE auth.users SET deactivated_at=CURRENT_TIMESTAMP WHERE id=:id").param("id",winner).update();
-        assertThat(boards.board("points",user).totalParticipants()).isEqualTo(12);
+        assertThat(boards.board("points",user).totalParticipants()).isEqualTo(17);
         var result=mvc.perform(get("/api/leaderboard").with(jwt().jwt(j -> j.subject(user)))).andExpect(status().isOk()).andReturn();
         assertThat(result.getResponse().getContentAsString()).doesNotContain("email","password","googleSubject");
     }

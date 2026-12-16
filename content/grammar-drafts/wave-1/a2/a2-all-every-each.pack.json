@@ -1,0 +1,476 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-all-every-each",
+  "lessonId": "01M9EYZ0Y03JQ79SJD243JJT9X",
+  "sourceSha256": "ce49ae9491aaae731afa3c5319b03b23a276264ab6922e670eac141980299a15",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ0Y1NYW011RMET69WMVT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0Y1NYW011RMET69WMVT-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0YBHZMGMYE7W572ZP52",
+          "blankStart": 13,
+          "blankEnd": 30,
+          "options": [
+            "kitchen every few",
+            "kitchen few every",
+            "few kitchen every",
+            "every kitchen few"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «kitchen every few». Every nghĩa là mọi, … nào cũng, không trừ ai. Tuy nói về cả nhóm nhưng every gọi tên từng thành viên, nên danh từ sau nó ở số ít: every employee, every room. Khi làm chủ ngữ, cụm này là ngôi thứ ba số ít, nên động từ ở hiện tại đơn chia số ít: Every employee has a badge.",
+            "«few» đứng sau «every» theo trật tự «kitchen every few».",
+            "«few» ở cuối cụm «kitchen every few», sau «every».",
+            "Đặt «kitchen» trước «every» trong cụm «kitchen every few»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0Y1NYW011RMET69WMVT-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0YMR4Z532YSQ5HD3S2W",
+          "blankStart": 12,
+          "blankEnd": 27,
+          "options": [
+            "Hanoi few every",
+            "few Hanoi every",
+            "every Hanoi few",
+            "Hanoi every few"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«few» đứng sau «every» theo trật tự «Hanoi every few».",
+            "«few» ở cuối cụm «Hanoi every few», sau «every».",
+            "Đặt «Hanoi» trước «every» trong cụm «Hanoi every few».",
+            "Trong câu này dùng «Hanoi every few». Every nghĩa là mọi, … nào cũng, không trừ ai. Tuy nói về cả nhóm nhưng every gọi tên từng thành viên, nên danh từ sau nó ở số ít: every employee, every room. Khi làm chủ ngữ, cụm này là ngôi thứ ba số ít, nên động từ ở hiện tại đơn chia số ít: Every employee has a badge."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0Y1NYW011RMET69WMVT-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0Y6TDKAKXKHP18RNCSW",
+          "tokens": [
+            "The",
+            "shuttle",
+            "bus",
+            "every",
+            "leaves",
+            "twenty",
+            "minutes."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "leaves every twenty",
+            "twenty leaves every",
+            "leaves twenty every"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «leaves» trước «every» trong cụm «leaves every twenty». Every nghĩa là mọi, … nào cũng, không trừ ai. Tuy nói về cả nhóm nhưng every gọi tên từng thành viên, nên danh từ sau nó ở số ít: every employee, every room. Khi làm chủ ngữ, cụm này là ngôi thứ ba số ít, nên động từ ở hiện tại đơn chia số ít: Every employee has a badge."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "every + N số ít + V số ít · every + số / few + N số nhiều",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0Y2ZVBMVN8V03S8PHQ8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Every nghĩa là mọi, … nào cũng, không trừ ai. Tuy nói về cả nhóm nhưng every gọi tên từng thành viên, nên danh từ sau nó ở số ít: every employee, every room. Khi làm chủ ngữ, cụm này là ngôi thứ ba số ít, nên động từ ở hiện tại đơn chia số ít: Every employee has a badge.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc every + N số ít + V số ít · every + số / few + N số nhiều."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0Y6TDKAKXKHP18RNCSW": [
+            {
+              "start": 16,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0YNJP7639YWKCN28WR2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0YNJP7639YWKCN28WR2-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0YSDHYJ93VRW42TTB7H",
+          "blankStart": 21,
+          "blankEnd": 31,
+          "options": [
+            "us each of",
+            "each us of",
+            "of each us",
+            "each of us"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«us» ở cuối cụm «each of us», sau «of».",
+            "«us» đứng sau «of» theo trật tự «each of us».",
+            "Đặt «each» trước «of» trong cụm «each of us».",
+            "Trong câu này dùng «each of us». Each nghĩa là mỗi. Giống every, each đi với danh từ số ít và động từ số ít: Each guest gets a key. Khác nhau ở góc nhìn: every nhìn cả nhóm và nhấn không trừ ai, còn each nhìn từng người, từng cái riêng lẻ, nên hay dùng khi mỗi người nhận hay làm một việc riêng. Nhiều câu dùng từ nào cũng được."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0YNJP7639YWKCN28WR2-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ0YXXSRCE0KZBW5ZJRYY",
+          "blankStart": 19,
+          "blankEnd": 29,
+          "options": [
+            "my each of",
+            "each my of",
+            "of each my",
+            "each of my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«my» ở cuối cụm «each of my», sau «of».",
+            "«my» đứng sau «of» theo trật tự «each of my».",
+            "Đặt «each» trước «of» trong cụm «each of my».",
+            "Trong câu này dùng «each of my». Each nghĩa là mỗi. Giống every, each đi với danh từ số ít và động từ số ít: Each guest gets a key. Khác nhau ở góc nhìn: every nhìn cả nhóm và nhấn không trừ ai, còn each nhìn từng người, từng cái riêng lẻ, nên hay dùng khi mỗi người nhận hay làm một việc riêng. Nhiều câu dùng từ nào cũng được."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0YNJP7639YWKCN28WR2-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0YPJTPD8MEG2MS9TVA9",
+          "tokens": [
+            "There",
+            "is",
+            "a",
+            "car",
+            "park",
+            "on",
+            "each",
+            "of",
+            "side",
+            "the",
+            "building."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "side of the",
+            "side the of",
+            "the side of"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «side» trước «of» trong cụm «side of the». Each nghĩa là mỗi. Giống every, each đi với danh từ số ít và động từ số ít: Each guest gets a key. Khác nhau ở góc nhìn: every nhìn cả nhóm và nhấn không trừ ai, còn each nhìn từng người, từng cái riêng lẻ, nên hay dùng khi mỗi người nhận hay làm một việc riêng. Nhiều câu dùng từ nào cũng được."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "each + N số ít · each of + the / my / these + N số nhiều · each of us / them",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0YPJTPD8MEG2MS9TVA8",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Each nghĩa là mỗi. Giống every, each đi với danh từ số ít và động từ số ít: Each guest gets a key. Khác nhau ở góc nhìn: every nhìn cả nhóm và nhấn không trừ ai, còn each nhìn từng người, từng cái riêng lẻ, nên hay dùng khi mỗi người nhận hay làm một việc riêng. Nhiều câu dùng từ nào cũng được.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc each + N số ít · each of + the / my / these + N số nhiều · each of us / them."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0YSDHYJ93VRW42TTB7H": [
+            {
+              "start": 21,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0YPJTPD8MEG2MS9TVA9": [
+            {
+              "start": 28,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0ZAT608QE0ZY25PS73J",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0ZAT608QE0ZY25PS73J-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0ZC7AWX7J7HTDMH5C5H",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "people of the",
+            "of people the",
+            "the of people",
+            "of the people"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«people» ở cuối cụm «of the people», sau «the».",
+            "«people» đứng sau «the» theo trật tự «of the people».",
+            "Đặt «of» trước «the» trong cụm «of the people».",
+            "Trong câu này dùng «of the people». All là tất cả, most là phần lớn. Nói chung về người hay vật thì đặt all / most ngay trước danh từ, không có the và không có of: Most people like music. Nói về một nhóm cụ thể đã biết thì dùng all of the / most of the (hoặc my, our, these thay cho the): most of my colleagues. Danh từ đếm được số nhiều đi với động từ số nhiều (Most of my colleagues are…); danh từ không đếm được đi với động từ số ít (Most of the information is…, All the money is…)."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0ZAT608QE0ZY25PS73J-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0ZFFRX9CSAZV6546G53",
+          "blankStart": 5,
+          "blankEnd": 23,
+          "options": [
+            "information of the",
+            "the of information",
+            "of information the",
+            "of the information"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«information» ở cuối cụm «of the information», sau «the».",
+            "Đặt «of» trước «the» trong cụm «of the information».",
+            "«information» đứng sau «the» theo trật tự «of the information».",
+            "Trong câu này dùng «of the information». All là tất cả, most là phần lớn. Nói chung về người hay vật thì đặt all / most ngay trước danh từ, không có the và không có of: Most people like music. Nói về một nhóm cụ thể đã biết thì dùng all of the / most of the (hoặc my, our, these thay cho the): most of my colleagues. Danh từ đếm được số nhiều đi với động từ số nhiều (Most of my colleagues are…); danh từ không đếm được đi với động từ số ít (Most of the information is…, All the money is…)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0ZAT608QE0ZY25PS73J-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ0ZJEZCE8E5Z8455Q8TQ",
+          "tokens": [
+            "Most",
+            "the",
+            "of",
+            "shops",
+            "here",
+            "close",
+            "at",
+            "nine."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of the shops",
+            "shops of the",
+            "of shops the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «of» trước «the» trong cụm «of the shops». All là tất cả, most là phần lớn. Nói chung về người hay vật thì đặt all / most ngay trước danh từ, không có the và không có of: Most people like music. Nói về một nhóm cụ thể đã biết thì dùng all of the / most of the (hoặc my, our, these thay cho the): most of my colleagues. Danh từ đếm được số nhiều đi với động từ số nhiều (Most of my colleagues are…); danh từ không đếm được đi với động từ số ít (Most of the information is…, All the money is…)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "all / most + N số nhiều (nói chung) · all (of) the / most of the + N (nhóm cụ thể)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0ZBGAA17ACGJ45YZN37",
+        "anchorSpans": [],
+        "bulletRules": [
+          "All là tất cả, most là phần lớn. Nói chung về người hay vật thì đặt all / most ngay trước danh từ, không có the và không có of: Most people like music. Nói về một nhóm cụ thể đã biết thì dùng all of the / most of the (hoặc my, our, these thay cho the): most of my colleagues. Danh từ đếm được số nhiều đi với động từ số nhiều (Most of my colleagues are…); danh từ không đếm được đi với động từ số ít (Most of the information is…, All the money is…).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc all / most + N số nhiều (nói chung) · all (of) the / most of the + N (nhóm cụ thể)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0ZC7AWX7J7HTDMH5C5H": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0ZFFRX9CSAZV6546G53": [
+            {
+              "start": 5,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0ZYF0WJCW60QGX9GFZJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0ZYF0WJCW60QGX9GFZJ-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0ZZDG1Y03Z0DCTH5DX4",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "whole spent the",
+            "spent the whole",
+            "the spent whole",
+            "spent whole the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«whole» ở cuối cụm «spent the whole», sau «the».",
+            "Trong câu này dùng «spent the whole». The whole nghĩa là cả, toàn bộ một thứ, đi với danh từ đếm được số ít: the whole team, the whole week. Whole đứng sau the hoặc sau my, our… (my whole family). Half nghĩa là một nửa: trước a / an thì half đứng trực tiếp (half an hour, half a day); trước the, my thì có of hay không đều đúng (half of the class = half the class); trước us, them phải có of.",
+            "Đặt «spent» trước «the» trong cụm «spent the whole».",
+            "«whole» đứng sau «the» theo trật tự «spent the whole»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0ZYF0WJCW60QGX9GFZJ-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ102F1WRQZX9SAZMKY59",
+          "blankStart": 14,
+          "blankEnd": 28,
+          "options": [
+            "lasted an half",
+            "half lasted an",
+            "lasted half an",
+            "an lasted half"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«an» đứng sau «half» theo trật tự «lasted half an».",
+            "Đặt «lasted» trước «half» trong cụm «lasted half an».",
+            "Trong câu này dùng «lasted half an». The whole nghĩa là cả, toàn bộ một thứ, đi với danh từ đếm được số ít: the whole team, the whole week. Whole đứng sau the hoặc sau my, our… (my whole family). Half nghĩa là một nửa: trước a / an thì half đứng trực tiếp (half an hour, half a day); trước the, my thì có of hay không đều đúng (half of the class = half the class); trước us, them phải có of.",
+            "«an» ở cuối cụm «lasted half an», sau «half»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0ZYF0WJCW60QGX9GFZJ-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ102F1WRQZX9SAZMKY5A",
+          "tokens": [
+            "Half",
+            "the",
+            "of",
+            "employees",
+            "are",
+            "on",
+            "holiday",
+            "this",
+            "week."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of the employees",
+            "of employees the",
+            "employees of the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «of» trước «the» trong cụm «of the employees». The whole nghĩa là cả, toàn bộ một thứ, đi với danh từ đếm được số ít: the whole team, the whole week. Whole đứng sau the hoặc sau my, our… (my whole family). Half nghĩa là một nửa: trước a / an thì half đứng trực tiếp (half an hour, half a day); trước the, my thì có of hay không đều đúng (half of the class = half the class); trước us, them phải có of."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the / my whole + N số ít · all day · half a / an + N · half (of) the + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0ZZDG1Y03Z0DCTH5DX4",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "The whole nghĩa là cả, toàn bộ một thứ, đi với danh từ đếm được số ít: the whole team, the whole week. Whole đứng sau the hoặc sau my, our… (my whole family). Half nghĩa là một nửa: trước a / an thì half đứng trực tiếp (half an hour, half a day); trước the, my thì có of hay không đều đúng (half of the class = half the class); trước us, them phải có of.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the / my whole + N số ít · all day · half a / an + N · half (of) the + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0ZZDG1Y03Z0DCTH5DX4": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ102F1WRQZX9SAZMKY59": [
+            {
+              "start": 14,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ102F1WRQZX9SAZMKY5A": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ0Y1NYW011RMET69WMVT",
+        "sourceKey": "mixed-01M9EYZ0Y1NYW011RMET69WMVT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0Y1NYW011RMET69WMVT",
+        "sourceKey": "mixed-01M9EYZ0Y1NYW011RMET69WMVT-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0YNJP7639YWKCN28WR2",
+        "sourceKey": "mixed-01M9EYZ0YNJP7639YWKCN28WR2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0YNJP7639YWKCN28WR2",
+        "sourceKey": "mixed-01M9EYZ0YNJP7639YWKCN28WR2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0ZAT608QE0ZY25PS73J",
+        "sourceKey": "mixed-01M9EYZ0ZAT608QE0ZY25PS73J-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0ZAT608QE0ZY25PS73J",
+        "sourceKey": "mixed-01M9EYZ0ZAT608QE0ZY25PS73J-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0ZYF0WJCW60QGX9GFZJ",
+        "sourceKey": "mixed-01M9EYZ0ZYF0WJCW60QGX9GFZJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0ZYF0WJCW60QGX9GFZJ",
+        "sourceKey": "mixed-01M9EYZ0ZYF0WJCW60QGX9GFZJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

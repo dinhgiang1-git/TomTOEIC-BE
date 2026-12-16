@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-ving-subject-after-prepositions",
+  "lessonId": "01M9M3J5JKP4S6EX0NXFGBM78M",
+  "sourceSha256": "38c85164a44d1807eeb5fdeda2521544298c76c7c3cba5f26114fc89c729f405",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5JMB04Z9JFJQV0C0266",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5JMB04Z9JFJQV0C0266-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5JMB04Z9JFJQV0C0267",
+          "blankStart": 9,
+          "blankEnd": 20,
+          "options": [
+            "is good for",
+            "for is good",
+            "is for good",
+            "good is for"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is good for». Khi muốn nói về chính một việc như bơi, nấu ăn hay dậy sớm, ta thêm -ing vào động từ rồi đặt nó ở đầu câu làm chủ ngữ. Động từ thêm -ing dùng như danh từ thế này gọi là danh động từ. Có thể thêm tân ngữ hoặc trạng từ phía sau, và cả cụm là chủ ngữ: Getting up early is hard for me.",
+            "«for» ở cuối cụm «is good for», sau «good».",
+            "«for» đứng sau «good» theo trật tự «is good for».",
+            "Đặt «is» trước «good» trong cụm «is good for»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5JMB04Z9JFJQV0C0266-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5JNNBY1PKWN3Y02DC30",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "up early isn't",
+            "early up isn't",
+            "up isn't early",
+            "isn't up early"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «up early isn't». Khi muốn nói về chính một việc như bơi, nấu ăn hay dậy sớm, ta thêm -ing vào động từ rồi đặt nó ở đầu câu làm chủ ngữ. Động từ thêm -ing dùng như danh từ thế này gọi là danh động từ. Có thể thêm tân ngữ hoặc trạng từ phía sau, và cả cụm là chủ ngữ: Getting up early is hard for me.",
+            "Đặt «up» trước «early» trong cụm «up early isn't».",
+            "«isn't» đứng sau «early» theo trật tự «up early isn't».",
+            "«isn't» ở cuối cụm «up early isn't», sau «early»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5JMB04Z9JFJQV0C0266-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5JNNBY1PKWN3Y02DC32",
+          "tokens": [
+            "Is",
+            "expensive",
+            "parking",
+            "near",
+            "your",
+            "office?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "parking expensive near",
+            "parking near expensive",
+            "near parking expensive"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «parking» trước «expensive» trong cụm «parking expensive near». Khi muốn nói về chính một việc như bơi, nấu ăn hay dậy sớm, ta thêm -ing vào động từ rồi đặt nó ở đầu câu làm chủ ngữ. Động từ thêm -ing dùng như danh từ thế này gọi là danh động từ. Có thể thêm tân ngữ hoặc trạng từ phía sau, và cả cụm là chủ ngữ: Getting up early is hard for me."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V-ing (+ O / Adv) + V (chia như he, she, it)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5JMB04Z9JFJQV0C0267",
+        "anchorSpans": [
+          {
+            "start": 9,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn nói về chính một việc như bơi, nấu ăn hay dậy sớm, ta thêm -ing vào động từ rồi đặt nó ở đầu câu làm chủ ngữ. Động từ thêm -ing dùng như danh từ thế này gọi là danh động từ. Có thể thêm tân ngữ hoặc trạng từ phía sau, và cả cụm là chủ ngữ: Getting up early is hard for me.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V-ing (+ O / Adv) + V (chia như he, she, it)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5JMB04Z9JFJQV0C0267": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5JNNBY1PKWN3Y02DC30": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5JNNBY1PKWN3Y02DC32": [
+            {
+              "start": 3,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5JXWW8DXBNAE9TB9EQ2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5JXWW8DXBNAE9TB9EQ2-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5JXWW8DXBNAE9TB9EQ6",
+          "blankStart": 9,
+          "blankEnd": 24,
+          "options": [
+            "and are cycling",
+            "cycling and are",
+            "and cycling are",
+            "are and cycling"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«are» đứng sau «cycling» theo trật tự «and cycling are».",
+            "Đặt «and» trước «cycling» trong cụm «and cycling are».",
+            "Trong câu này dùng «and cycling are». Dù sau danh động từ có danh từ số nhiều, như games trong playing computer games, phần chính của chủ ngữ vẫn là playing, tức là một việc. Vì vậy động từ vẫn chia số ít: Booking flights for the managers is my job. Chỉ khi có hai việc nối với nhau bằng and, như swimming and cycling, thì thường dùng are vì chủ ngữ gồm hai việc.",
+            "«are» ở cuối cụm «and cycling are», sau «cycling»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5JXWW8DXBNAE9TB9EQ2-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5K7HF3NQZT9B4MGF4SD",
+          "blankStart": 10,
+          "blankEnd": 26,
+          "options": [
+            "and are speaking",
+            "are and speaking",
+            "speaking and are",
+            "and speaking are"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«are» đứng sau «speaking» theo trật tự «and speaking are».",
+            "«are» ở cuối cụm «and speaking are», sau «speaking».",
+            "Đặt «and» trước «speaking» trong cụm «and speaking are».",
+            "Trong câu này dùng «and speaking are». Dù sau danh động từ có danh từ số nhiều, như games trong playing computer games, phần chính của chủ ngữ vẫn là playing, tức là một việc. Vì vậy động từ vẫn chia số ít: Booking flights for the managers is my job. Chỉ khi có hai việc nối với nhau bằng and, như swimming and cycling, thì thường dùng are vì chủ ngữ gồm hai việc."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5JXWW8DXBNAE9TB9EQ2-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5KCW9R8EQ6D2XERTMMV",
+          "tokens": [
+            "Running",
+            "swimming",
+            "and",
+            "are",
+            "good",
+            "for",
+            "your",
+            "heart."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "and are swimming",
+            "and swimming are",
+            "are and swimming"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «and» trước «swimming» trong cụm «and swimming are». Dù sau danh động từ có danh từ số nhiều, như games trong playing computer games, phần chính của chủ ngữ vẫn là playing, tức là một việc. Vì vậy động từ vẫn chia số ít: Booking flights for the managers is my job. Chỉ khi có hai việc nối với nhau bằng and, như swimming and cycling, thì thường dùng are vì chủ ngữ gồm hai việc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V-ing + N số nhiều + is / was / V-s · V-ing and V-ing + are / were",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5JXWW8DXBNAE9TB9EQ3",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dù sau danh động từ có danh từ số nhiều, như games trong playing computer games, phần chính của chủ ngữ vẫn là playing, tức là một việc. Vì vậy động từ vẫn chia số ít: Booking flights for the managers is my job. Chỉ khi có hai việc nối với nhau bằng and, như swimming and cycling, thì thường dùng are vì chủ ngữ gồm hai việc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V-ing + N số nhiều + is / was / V-s · V-ing and V-ing + are / were."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5JXWW8DXBNAE9TB9EQ6": [
+            {
+              "start": 9,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5KFAV7WX9ESXZ192KQK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5KFAV7WX9ESXZ192KQK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5KFAV7WX9ESXZ192KQM",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "is hobby taking",
+            "hobby is taking",
+            "taking hobby is",
+            "hobby taking is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «hobby» trước «is» trong cụm «hobby is taking».",
+            "Trong câu này dùng «hobby is taking». Danh động từ cũng đứng sau be để nói sở thích, công việc hay vấn đề của ai đó là việc gì: My job is answering customer emails. Câu này trông giống thì hiện tại tiếp diễn nhưng nghĩa khác: hai bên be cùng chỉ một việc, nên đảo lại được mà nghĩa không đổi (Answering customer emails is my job).",
+            "«taking» ở cuối cụm «hobby is taking», sau «is».",
+            "«taking» đứng sau «is» theo trật tự «hobby is taking»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5KFAV7WX9ESXZ192KQK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5KFAV7WX9ESXZ192KQN",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "is job training",
+            "job training is",
+            "training job is",
+            "job is training"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «job» trước «is» trong cụm «job is training».",
+            "«training» đứng sau «is» theo trật tự «job is training».",
+            "«training» ở cuối cụm «job is training», sau «is».",
+            "Trong câu này dùng «job is training». Danh động từ cũng đứng sau be để nói sở thích, công việc hay vấn đề của ai đó là việc gì: My job is answering customer emails. Câu này trông giống thì hiện tại tiếp diễn nhưng nghĩa khác: hai bên be cùng chỉ một việc, nên đảo lại được mà nghĩa không đổi (Answering customer emails is my job)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5KFAV7WX9ESXZ192KQK-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5KG4H9SK1DZX206NJGX",
+          "tokens": [
+            "The",
+            "part",
+            "hardest",
+            "was",
+            "finding",
+            "a",
+            "parking",
+            "space."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "hardest was part",
+            "was hardest part",
+            "hardest part was"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hardest» trước «part» trong cụm «hardest part was». Danh động từ cũng đứng sau be để nói sở thích, công việc hay vấn đề của ai đó là việc gì: My job is answering customer emails. Câu này trông giống thì hiện tại tiếp diễn nhưng nghĩa khác: hai bên be cùng chỉ một việc, nên đảo lại được mà nghĩa không đổi (Answering customer emails is my job)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + be + V-ing (+ O) (= V-ing + be + N) ↔ S + be + V-ing (tiếp diễn)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5KFAV7WX9ESXZ192KQM",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Danh động từ cũng đứng sau be để nói sở thích, công việc hay vấn đề của ai đó là việc gì: My job is answering customer emails. Câu này trông giống thì hiện tại tiếp diễn nhưng nghĩa khác: hai bên be cùng chỉ một việc, nên đảo lại được mà nghĩa không đổi (Answering customer emails is my job).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + be + V-ing (+ O) (= V-ing + be + N) ↔ S + be + V-ing (tiếp diễn)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5KFAV7WX9ESXZ192KQM": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5KFAV7WX9ESXZ192KQN": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5KG4H9SK1DZX206NJGX": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5KV3TJ2F3HBCG827GRX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5KV3TJ2F3HBCG827GRX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5KW04VHQKAVCYYSB6EQ",
+          "blankStart": 12,
+          "blankEnd": 34,
+          "options": [
+            "meeting saying without",
+            "saying meeting without",
+            "meeting without saying",
+            "without meeting saying"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«saying» đứng sau «without» theo trật tự «meeting without saying».",
+            "«saying» ở cuối cụm «meeting without saying», sau «without».",
+            "Trong câu này dùng «meeting without saying». Without là giới từ, nghĩa là không có. Khi sau without là một việc, ta dùng danh động từ, nghĩa là mà không làm việc đó: He left without saying goodbye. Danh động từ không đổi theo thì; thì của câu do động từ chính cho biết.",
+            "Đặt «meeting» trước «without» trong cụm «meeting without saying»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5KV3TJ2F3HBCG827GRX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5KW04VHQKAVCYYSB6ER",
+          "blankStart": 20,
+          "blankEnd": 41,
+          "options": [
+            "without plane showing",
+            "plane without showing",
+            "plane showing without",
+            "showing plane without"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «plane» trước «without» trong cụm «plane without showing».",
+            "Trong câu này dùng «plane without showing». Without là giới từ, nghĩa là không có. Khi sau without là một việc, ta dùng danh động từ, nghĩa là mà không làm việc đó: He left without saying goodbye. Danh động từ không đổi theo thì; thì của câu do động từ chính cho biết.",
+            "«showing» đứng sau «without» theo trật tự «plane without showing».",
+            "«showing» ở cuối cụm «plane without showing», sau «without»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5KV3TJ2F3HBCG827GRX-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5KXQA9BRMQHK6J9B7N0",
+          "tokens": [
+            "She",
+            "sent",
+            "the",
+            "without",
+            "email",
+            "checking",
+            "the",
+            "attachment."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "email checking without",
+            "checking email without",
+            "email without checking"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «email» trước «without» trong cụm «email without checking». Without là giới từ, nghĩa là không có. Khi sau without là một việc, ta dùng danh động từ, nghĩa là mà không làm việc đó: He left without saying goodbye. Danh động từ không đổi theo thì; thì của câu do động từ chính cho biết."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + without + V-ing (+ O) · Without + V-ing, S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5KW04VHQKAVCYYSB6EQ",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 34,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Without là giới từ, nghĩa là không có. Khi sau without là một việc, ta dùng danh động từ, nghĩa là mà không làm việc đó: He left without saying goodbye. Danh động từ không đổi theo thì; thì của câu do động từ chính cho biết.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + without + V-ing (+ O) · Without + V-ing, S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5KW04VHQKAVCYYSB6EQ": [
+            {
+              "start": 12,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5KW04VHQKAVCYYSB6ER": [
+            {
+              "start": 20,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5KXQA9BRMQHK6J9B7N0": [
+            {
+              "start": 13,
+              "end": 35,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5M71J2ZK4EDHCR6ZGWT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5M71J2ZK4EDHCR6ZGWT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5MAVTV6C8616CNMC3R0",
+          "blankStart": 9,
+          "blankEnd": 25,
+          "options": [
+            "we closed before",
+            "before closed we",
+            "closed before we",
+            "closed we before"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«we» ở cuối cụm «closed before we», sau «before».",
+            "Đặt «closed» trước «before» trong cụm «closed before we».",
+            "Trong câu này dùng «closed before we». Before và after còn là liên từ, nên sau chúng có thể là cả một mệnh đề có chủ ngữ và động từ riêng: after I finished work. Nếu người làm việc đó chính là chủ ngữ của câu thì dùng V-ing hay mệnh đề đều đúng. Nếu người làm là người hoặc vật khác thì phải dùng mệnh đề có chủ ngữ riêng: We went home after the film ended.",
+            "«we» đứng sau «before» theo trật tự «closed before we»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5M71J2ZK4EDHCR6ZGWT-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5MAVTV6C8616CNMC3R1",
+          "blankStart": 17,
+          "blankEnd": 34,
+          "options": [
+            "your hotel before",
+            "hotel your before",
+            "before hotel your",
+            "hotel before your"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«your» ở cuối cụm «hotel before your», sau «before».",
+            "«your» đứng sau «before» theo trật tự «hotel before your».",
+            "Đặt «hotel» trước «before» trong cụm «hotel before your».",
+            "Trong câu này dùng «hotel before your». Before và after còn là liên từ, nên sau chúng có thể là cả một mệnh đề có chủ ngữ và động từ riêng: after I finished work. Nếu người làm việc đó chính là chủ ngữ của câu thì dùng V-ing hay mệnh đề đều đúng. Nếu người làm là người hoặc vật khác thì phải dùng mệnh đề có chủ ngữ riêng: We went home after the film ended."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5M71J2ZK4EDHCR6ZGWT-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5MC9C64HADZEGMMFYEA",
+          "tokens": [
+            "I",
+            "finished",
+            "the",
+            "before",
+            "report",
+            "my",
+            "boss",
+            "came",
+            "back."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "report my before",
+            "report before my",
+            "my report before"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «report» trước «before» trong cụm «report before my». Before và after còn là liên từ, nên sau chúng có thể là cả một mệnh đề có chủ ngữ và động từ riêng: after I finished work. Nếu người làm việc đó chính là chủ ngữ của câu thì dùng V-ing hay mệnh đề đều đúng. Nếu người làm là người hoặc vật khác thì phải dùng mệnh đề có chủ ngữ riêng: We went home after the film ended."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "before / after + V-ing = before / after + S + V (cùng S) · before / after + S khác + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5M8T60T90XPVY9M0WYY",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Before và after còn là liên từ, nên sau chúng có thể là cả một mệnh đề có chủ ngữ và động từ riêng: after I finished work. Nếu người làm việc đó chính là chủ ngữ của câu thì dùng V-ing hay mệnh đề đều đúng. Nếu người làm là người hoặc vật khác thì phải dùng mệnh đề có chủ ngữ riêng: We went home after the film ended.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc before / after + V-ing = before / after + S + V (cùng S) · before / after + S khác + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5MAVTV6C8616CNMC3R0": [
+            {
+              "start": 9,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5MAVTV6C8616CNMC3R1": [
+            {
+              "start": 17,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5JMB04Z9JFJQV0C0266",
+        "sourceKey": "mixed-01M9M3J5JMB04Z9JFJQV0C0266-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5JMB04Z9JFJQV0C0266",
+        "sourceKey": "mixed-01M9M3J5JMB04Z9JFJQV0C0266-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5JXWW8DXBNAE9TB9EQ2",
+        "sourceKey": "mixed-01M9M3J5JXWW8DXBNAE9TB9EQ2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5JXWW8DXBNAE9TB9EQ2",
+        "sourceKey": "mixed-01M9M3J5JXWW8DXBNAE9TB9EQ2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5KFAV7WX9ESXZ192KQK",
+        "sourceKey": "mixed-01M9M3J5KFAV7WX9ESXZ192KQK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5KFAV7WX9ESXZ192KQK",
+        "sourceKey": "mixed-01M9M3J5KFAV7WX9ESXZ192KQK-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5KV3TJ2F3HBCG827GRX",
+        "sourceKey": "mixed-01M9M3J5KV3TJ2F3HBCG827GRX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5KV3TJ2F3HBCG827GRX",
+        "sourceKey": "mixed-01M9M3J5KV3TJ2F3HBCG827GRX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5M71J2ZK4EDHCR6ZGWT",
+        "sourceKey": "mixed-01M9M3J5M71J2ZK4EDHCR6ZGWT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5M71J2ZK4EDHCR6ZGWT",
+        "sourceKey": "mixed-01M9M3J5M71J2ZK4EDHCR6ZGWT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

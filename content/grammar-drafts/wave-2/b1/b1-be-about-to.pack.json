@@ -1,0 +1,535 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-be-about-to",
+  "lessonId": "01M9M3J4Z7TX3FKWPDX36E3WC5",
+  "sourceSha256": "9ecaad861a37e17b23fb158b2d080c8c64e526afc3f2397546599d4399056976",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4ZCHHXETNX3S2TFAS3C",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4ZCHHXETNX3S2TFAS3C-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J4ZCHHXETNX3S2TFAS3D",
+          "blankStart": 41,
+          "blankEnd": 52,
+          "options": [
+            "to is about",
+            "is about to",
+            "about is to",
+            "is to about"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is about to», sau «about».",
+            "Trong câu này dùng «is about to». Dùng be about to khi một việc sắp xảy ra ngay, chỉ vài giây hay vài phút nữa thôi. Lập câu bằng am, is, are chọn theo chủ ngữ, rồi thêm about to và động từ nguyên thể: The bus is about to leave. Ở đây about không có nghĩa là về; about to đi liền với nhau và nghĩa là sắp sửa, tức việc chưa bắt đầu nhưng đã rất gần.",
+            "Đặt «is» trước «about» trong cụm «is about to».",
+            "«to» đứng sau «about» theo trật tự «is about to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4ZCHHXETNX3S2TFAS3C-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J4ZCHHXETNX3S2TFAS3E",
+          "blankStart": 13,
+          "blankEnd": 24,
+          "options": [
+            "to is about",
+            "is about to",
+            "is to about",
+            "about is to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is about to», sau «about».",
+            "Trong câu này dùng «is about to». Dùng be about to khi một việc sắp xảy ra ngay, chỉ vài giây hay vài phút nữa thôi. Lập câu bằng am, is, are chọn theo chủ ngữ, rồi thêm about to và động từ nguyên thể: The bus is about to leave. Ở đây about không có nghĩa là về; about to đi liền với nhau và nghĩa là sắp sửa, tức việc chưa bắt đầu nhưng đã rất gần.",
+            "«to» đứng sau «about» theo trật tự «is about to».",
+            "Đặt «is» trước «about» trong cụm «is about to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4ZCHHXETNX3S2TFAS3C-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J4ZFB85HGDEHST4A6EGV",
+          "tokens": [
+            "The",
+            "shop",
+            "about",
+            "is",
+            "to",
+            "close,",
+            "so",
+            "the",
+            "staff",
+            "are",
+            "counting",
+            "the",
+            "money."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is about to",
+            "to is about",
+            "is to about"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «about» trong cụm «is about to». Dùng be about to khi một việc sắp xảy ra ngay, chỉ vài giây hay vài phút nữa thôi. Lập câu bằng am, is, are chọn theo chủ ngữ, rồi thêm about to và động từ nguyên thể: The bus is about to leave. Ở đây about không có nghĩa là về; about to đi liền với nhau và nghĩa là sắp sửa, tức việc chưa bắt đầu nhưng đã rất gần."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am/is/are + about to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4ZCHHXETNX3S2TFAS3D",
+        "anchorSpans": [
+          {
+            "start": 41,
+            "end": 52,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng be about to khi một việc sắp xảy ra ngay, chỉ vài giây hay vài phút nữa thôi. Lập câu bằng am, is, are chọn theo chủ ngữ, rồi thêm about to và động từ nguyên thể: The bus is about to leave. Ở đây about không có nghĩa là về; about to đi liền với nhau và nghĩa là sắp sửa, tức việc chưa bắt đầu nhưng đã rất gần.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am/is/are + about to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4ZCHHXETNX3S2TFAS3D": [
+            {
+              "start": 41,
+              "end": 52,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4ZCHHXETNX3S2TFAS3E": [
+            {
+              "start": 13,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4ZFB85HGDEHST4A6EGV": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4ZTZ8TK1NT9ZBCEQ013",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4ZTZ8TK1NT9ZBCEQ013-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4ZVXRF2NFH9E4DPEHNM",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "to was about",
+            "was to about",
+            "about was to",
+            "was about to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «was about to», sau «about».",
+            "«to» đứng sau «about» theo trật tự «was about to».",
+            "Đặt «was» trước «about» trong cụm «was about to».",
+            "Trong câu này dùng «was about to». Khi kể chuyện đã qua, dùng was about to hoặc were about to để nói lúc đó mình sắp làm một việc. Câu thường nối với vế when ở quá khứ đơn, kể việc bất ngờ xen vào: I was about to leave when the phone rang. Nghĩa là tôi vừa định đi thì điện thoại reo, và có khi sau đó tôi không đi nữa."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4ZTZ8TK1NT9ZBCEQ013-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4ZVXRF2NFH9E4DPEHNN",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "about were to",
+            "were about to",
+            "were to about",
+            "to were about"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «were» trước «about» trong cụm «were about to».",
+            "Trong câu này dùng «were about to». Khi kể chuyện đã qua, dùng was about to hoặc were about to để nói lúc đó mình sắp làm một việc. Câu thường nối với vế when ở quá khứ đơn, kể việc bất ngờ xen vào: I was about to leave when the phone rang. Nghĩa là tôi vừa định đi thì điện thoại reo, và có khi sau đó tôi không đi nữa.",
+            "«to» đứng sau «about» theo trật tự «were about to».",
+            "«to» ở cuối cụm «were about to», sau «about»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4ZTZ8TK1NT9ZBCEQ013-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4ZVXRF2NFH9E4DPEHNP",
+          "tokens": [
+            "She",
+            "about",
+            "was",
+            "to",
+            "send",
+            "the",
+            "email",
+            "when",
+            "she",
+            "noticed",
+            "a",
+            "mistake."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "to was about",
+            "was to about",
+            "was about to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «was» trước «about» trong cụm «was about to». Khi kể chuyện đã qua, dùng was about to hoặc were about to để nói lúc đó mình sắp làm một việc. Câu thường nối với vế when ở quá khứ đơn, kể việc bất ngờ xen vào: I was about to leave when the phone rang. Nghĩa là tôi vừa định đi thì điện thoại reo, và có khi sau đó tôi không đi nữa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was/were + about to + V + when + S + V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4ZVXRF2NFH9E4DPEHNM",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi kể chuyện đã qua, dùng was about to hoặc were about to để nói lúc đó mình sắp làm một việc. Câu thường nối với vế when ở quá khứ đơn, kể việc bất ngờ xen vào: I was about to leave when the phone rang. Nghĩa là tôi vừa định đi thì điện thoại reo, và có khi sau đó tôi không đi nữa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was/were + about to + V + when + S + V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4ZVXRF2NFH9E4DPEHNM": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4ZVXRF2NFH9E4DPEHNN": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4ZVXRF2NFH9E4DPEHNP": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J507T9S69ANF1KD5XX62",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J507T9S69ANF1KD5XX62-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J508ZSXVRX08PXWSQ9WE",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "to is about",
+            "is to about",
+            "about is to",
+            "is about to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «is about to», sau «about».",
+            "«to» đứng sau «about» theo trật tự «is about to».",
+            "Đặt «is» trước «about» trong cụm «is about to».",
+            "Trong câu này dùng «is about to». Be about to đã mang sẵn nghĩa sắp xảy ra ngay, nên không thêm mốc thời gian như tomorrow, tonight, next week hay at six o'clock. Muốn nói rõ việc xảy ra lúc nào thì dùng be going to, vì nó nói được cả việc gần lẫn việc xa: We're going to visit the factory next week. Khi việc sắp xảy ra ngay, dùng cả hai đều đúng, nhưng about to nghe gấp hơn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J507T9S69ANF1KD5XX62-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J508ZSXVRX08PXWSQ9WF",
+          "blankStart": 5,
+          "blankEnd": 16,
+          "options": [
+            "going is to",
+            "to is going",
+            "is going to",
+            "is to going"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «going» trong cụm «is going to».",
+            "«to» ở cuối cụm «is going to», sau «going».",
+            "Trong câu này dùng «is going to». Be about to đã mang sẵn nghĩa sắp xảy ra ngay, nên không thêm mốc thời gian như tomorrow, tonight, next week hay at six o'clock. Muốn nói rõ việc xảy ra lúc nào thì dùng be going to, vì nó nói được cả việc gần lẫn việc xa: We're going to visit the factory next week. Khi việc sắp xảy ra ngay, dùng cả hai đều đúng, nhưng about to nghe gấp hơn.",
+            "«to» đứng sau «going» theo trật tự «is going to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J507T9S69ANF1KD5XX62-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J509BYKPEGYFAK5GSZG9",
+          "tokens": [
+            "We're",
+            "to",
+            "going",
+            "open",
+            "a",
+            "new",
+            "branch",
+            "next",
+            "year."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "going open to",
+            "open going to",
+            "going to open"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «going» trước «to» trong cụm «going to open». Be about to đã mang sẵn nghĩa sắp xảy ra ngay, nên không thêm mốc thời gian như tomorrow, tonight, next week hay at six o'clock. Muốn nói rõ việc xảy ra lúc nào thì dùng be going to, vì nó nói được cả việc gần lẫn việc xa: We're going to visit the factory next week. Khi việc sắp xảy ra ngay, dùng cả hai đều đúng, nhưng about to nghe gấp hơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be about to + V (không mốc thời gian) ↔ be going to + V + tomorrow / next week",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J508ZSXVRX08PXWSQ9WE",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Be about to đã mang sẵn nghĩa sắp xảy ra ngay, nên không thêm mốc thời gian như tomorrow, tonight, next week hay at six o'clock. Muốn nói rõ việc xảy ra lúc nào thì dùng be going to, vì nó nói được cả việc gần lẫn việc xa: We're going to visit the factory next week. Khi việc sắp xảy ra ngay, dùng cả hai đều đúng, nhưng about to nghe gấp hơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be about to + V (không mốc thời gian) ↔ be going to + V + tomorrow / next week."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J508ZSXVRX08PXWSQ9WE": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J508ZSXVRX08PXWSQ9WF": [
+            {
+              "start": 5,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J509BYKPEGYFAK5GSZG9": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J50PSXPY5GBGA9FC6F4X",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J50PSXPY5GBGA9FC6F4X-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J50PSXPY5GBGA9FC6F4Y",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "was about to",
+            "was to about",
+            "about was to",
+            "to was about"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was about to». Hai dạng đều có was, were nên rất dễ nhầm. Was about to + V nghĩa là lúc việc kia xen vào, việc của mình chưa bắt đầu, mới chỉ định làm. Was + V-ing là quá khứ tiếp diễn: việc đã bắt đầu và đang diễn ra. So sánh: I was having lunch when he called là tôi đang ăn dở, còn I was about to have lunch when he called là tôi sắp ăn.",
+            "«to» đứng sau «about» theo trật tự «was about to».",
+            "Đặt «was» trước «about» trong cụm «was about to».",
+            "«to» ở cuối cụm «was about to», sau «about»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J50PSXPY5GBGA9FC6F4X-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J50QC9Z4GYH1148RY94P",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "was to about",
+            "was about to",
+            "about was to",
+            "to was about"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «about» theo trật tự «was about to».",
+            "Trong câu này dùng «was about to». Hai dạng đều có was, were nên rất dễ nhầm. Was about to + V nghĩa là lúc việc kia xen vào, việc của mình chưa bắt đầu, mới chỉ định làm. Was + V-ing là quá khứ tiếp diễn: việc đã bắt đầu và đang diễn ra. So sánh: I was having lunch when he called là tôi đang ăn dở, còn I was about to have lunch when he called là tôi sắp ăn.",
+            "Đặt «was» trước «about» trong cụm «was about to».",
+            "«to» ở cuối cụm «was about to», sau «about»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J50PSXPY5GBGA9FC6F4X-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J50S56R16PYSRW8TXG81",
+          "tokens": [
+            "We",
+            "about",
+            "were",
+            "to",
+            "drive",
+            "to",
+            "the",
+            "airport",
+            "when",
+            "the",
+            "airline",
+            "cancelled",
+            "our",
+            "flight."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "were to about",
+            "to were about",
+            "were about to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «were» trước «about» trong cụm «were about to». Hai dạng đều có was, were nên rất dễ nhầm. Was about to + V nghĩa là lúc việc kia xen vào, việc của mình chưa bắt đầu, mới chỉ định làm. Was + V-ing là quá khứ tiếp diễn: việc đã bắt đầu và đang diễn ra. So sánh: I was having lunch when he called là tôi đang ăn dở, còn I was about to have lunch when he called là tôi sắp ăn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "was/were about to + V (chưa bắt đầu) ↔ was/were + V-ing (đang làm)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J50PSXPY5GBGA9FC6F4Y",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hai dạng đều có was, were nên rất dễ nhầm. Was about to + V nghĩa là lúc việc kia xen vào, việc của mình chưa bắt đầu, mới chỉ định làm. Was + V-ing là quá khứ tiếp diễn: việc đã bắt đầu và đang diễn ra. So sánh: I was having lunch when he called là tôi đang ăn dở, còn I was about to have lunch when he called là tôi sắp ăn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc was/were about to + V (chưa bắt đầu) ↔ was/were + V-ing (đang làm)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J50PSXPY5GBGA9FC6F4Y": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J50QC9Z4GYH1148RY94P": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J50S56R16PYSRW8TXG81": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4ZCHHXETNX3S2TFAS3C",
+        "sourceKey": "mixed-01M9M3J4ZCHHXETNX3S2TFAS3C-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4ZCHHXETNX3S2TFAS3C",
+        "sourceKey": "mixed-01M9M3J4ZCHHXETNX3S2TFAS3C-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4ZTZ8TK1NT9ZBCEQ013",
+        "sourceKey": "mixed-01M9M3J4ZTZ8TK1NT9ZBCEQ013-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4ZTZ8TK1NT9ZBCEQ013",
+        "sourceKey": "mixed-01M9M3J4ZTZ8TK1NT9ZBCEQ013-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J507T9S69ANF1KD5XX62",
+        "sourceKey": "mixed-01M9M3J507T9S69ANF1KD5XX62-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J507T9S69ANF1KD5XX62",
+        "sourceKey": "mixed-01M9M3J507T9S69ANF1KD5XX62-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J50PSXPY5GBGA9FC6F4X",
+        "sourceKey": "mixed-01M9M3J50PSXPY5GBGA9FC6F4X-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J50PSXPY5GBGA9FC6F4X",
+        "sourceKey": "mixed-01M9M3J50PSXPY5GBGA9FC6F4X-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

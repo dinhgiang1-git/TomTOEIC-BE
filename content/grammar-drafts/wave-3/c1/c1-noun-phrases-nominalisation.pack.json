@@ -1,0 +1,756 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-noun-phrases-nominalisation",
+  "lessonId": "01M9QYAME3JK0G2X3R248ZMPZN",
+  "sourceSha256": "7555baa72ef5a0b63001b4b31c9b33cfec2056434465b2f5def926ceb7bf9a54",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAME4N4DN4QQQRJH73W5Z",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAME4N4DN4QQQRJH73W5Z-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAME6T2W3HB8QBQ33SYZ9",
+          "blankStart": 17,
+          "blankEnd": 29,
+          "options": [
+            "close the to",
+            "the close to",
+            "close to the",
+            "to close the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «to» theo trật tự «close to the».",
+            "«the» ở cuối cụm «close to the», sau «to».",
+            "Trong câu này dùng «close to the». Cụm danh từ là một danh từ chính cùng các từ nói rõ thêm về nó. Tính từ, V3 hay V-ing đứng một mình (có thể kèm trạng từ như very, newly) thì đặt trước danh từ chính: a newly opened branch. Nếu chúng có cụm từ theo sau thì cả cụm phải đứng sau danh từ chính: a hotel close to the airport. Cụm giới từ, cụm to V và mệnh đề quan hệ luôn đứng sau danh từ chính.",
+            "Đặt «close» trước «to» trong cụm «close to the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAME4N4DN4QQQRJH73W5Z-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMEDYVSTQT3AXPSBMW0R",
+          "blankStart": 25,
+          "blankEnd": 37,
+          "options": [
+            "close to the",
+            "the close to",
+            "to close the",
+            "close the to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «close to the». Cụm danh từ là một danh từ chính cùng các từ nói rõ thêm về nó. Tính từ, V3 hay V-ing đứng một mình (có thể kèm trạng từ như very, newly) thì đặt trước danh từ chính: a newly opened branch. Nếu chúng có cụm từ theo sau thì cả cụm phải đứng sau danh từ chính: a hotel close to the airport. Cụm giới từ, cụm to V và mệnh đề quan hệ luôn đứng sau danh từ chính.",
+            "«the» ở cuối cụm «close to the», sau «to».",
+            "Đặt «close» trước «to» trong cụm «close to the».",
+            "«the» đứng sau «to» theo trật tự «close to the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAME4N4DN4QQQRJH73W5Z-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAME6T2W3HB8QBQ33SYZA",
+          "tokens": [
+            "All",
+            "the",
+            "staff",
+            "involved",
+            "must",
+            "the",
+            "attend",
+            "training",
+            "session."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "attend training the",
+            "training attend the",
+            "attend the training"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «attend» trước «the» trong cụm «attend the training». Cụm danh từ là một danh từ chính cùng các từ nói rõ thêm về nó. Tính từ, V3 hay V-ing đứng một mình (có thể kèm trạng từ như very, newly) thì đặt trước danh từ chính: a newly opened branch. Nếu chúng có cụm từ theo sau thì cả cụm phải đứng sau danh từ chính: a hotel close to the airport. Cụm giới từ, cụm to V và mệnh đề quan hệ luôn đứng sau danh từ chính."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "(the/a) + (Adv) + Adj/V3/V-ing + N · N + Adj/V3/V-ing + cụm theo sau · N + giới từ/to V/mệnh đề quan hệ",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAME5B1110VGV756BKJZS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Cụm danh từ là một danh từ chính cùng các từ nói rõ thêm về nó. Tính từ, V3 hay V-ing đứng một mình (có thể kèm trạng từ như very, newly) thì đặt trước danh từ chính: a newly opened branch. Nếu chúng có cụm từ theo sau thì cả cụm phải đứng sau danh từ chính: a hotel close to the airport. Cụm giới từ, cụm to V và mệnh đề quan hệ luôn đứng sau danh từ chính.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc (the/a) + (Adv) + Adj/V3/V-ing + N · N + Adj/V3/V-ing + cụm theo sau · N + giới từ/to V/mệnh đề quan hệ."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAME6T2W3HB8QBQ33SYZ9": [
+            {
+              "start": 17,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAME6T2W3HB8QBQ33SYZA": [
+            {
+              "start": 28,
+              "end": 47,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMEKSH78FPSK2E5PZK61",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMEKSH78FPSK2E5PZK61-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMEKSH78FPSK2E5PZK62",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "closure the of",
+            "closure of the",
+            "of closure the",
+            "the closure of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «of» theo trật tự «closure of the».",
+            "Trong câu này dùng «closure of the». Danh hoá là nói ý của động từ hay tính từ bằng một danh từ: close thành closure, important thành importance. Danh từ không mang tân ngữ ngay sau nó được nên cần từ nối. Thường thì thứ bị tác động hoặc thứ được nói tới đi sau of: the cancellation of the order. Với rise, increase, fall, drop, thứ tăng giảm đi sau in, còn con số đi sau of: an increase of 10% in sales.",
+            "Đặt «closure» trước «of» trong cụm «closure of the».",
+            "«the» ở cuối cụm «closure of the», sau «of»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMEKSH78FPSK2E5PZK61-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9QYAMENG36PGP6G614P2RN9",
+          "blankStart": 17,
+          "blankEnd": 31,
+          "options": [
+            "an of increase",
+            "increase an of",
+            "an increase of",
+            "of an increase"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«of» đứng sau «increase» theo trật tự «an increase of».",
+            "Đặt «an» trước «increase» trong cụm «an increase of».",
+            "Trong câu này dùng «an increase of». Danh hoá là nói ý của động từ hay tính từ bằng một danh từ: close thành closure, important thành importance. Danh từ không mang tân ngữ ngay sau nó được nên cần từ nối. Thường thì thứ bị tác động hoặc thứ được nói tới đi sau of: the cancellation of the order. Với rise, increase, fall, drop, thứ tăng giảm đi sau in, còn con số đi sau of: an increase of 10% in sales.",
+            "«of» ở cuối cụm «an increase of», sau «increase»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMEKSH78FPSK2E5PZK61-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9QYAMESV04GCVVX2BMP8B72",
+          "tokens": [
+            "There",
+            "has",
+            "been",
+            "a",
+            "steady",
+            "in",
+            "increase",
+            "the",
+            "number",
+            "of",
+            "tourists."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "increase the in",
+            "increase in the",
+            "the increase in"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «increase» trước «in» trong cụm «increase in the». Danh hoá là nói ý của động từ hay tính từ bằng một danh từ: close thành closure, important thành importance. Danh từ không mang tân ngữ ngay sau nó được nên cần từ nối. Thường thì thứ bị tác động hoặc thứ được nói tới đi sau of: the cancellation of the order. Với rise, increase, fall, drop, thứ tăng giảm đi sau in, còn con số đi sau of: an increase of 10% in sales."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + N + of + N (the closure of the factory) · rise/increase/fall/drop + in + N · an increase of + số",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMEKSH78FPSK2E5PZK62",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Danh hoá là nói ý của động từ hay tính từ bằng một danh từ: close thành closure, important thành importance. Danh từ không mang tân ngữ ngay sau nó được nên cần từ nối. Thường thì thứ bị tác động hoặc thứ được nói tới đi sau of: the cancellation of the order. Với rise, increase, fall, drop, thứ tăng giảm đi sau in, còn con số đi sau of: an increase of 10% in sales.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + N + of + N (the closure of the factory) · rise/increase/fall/drop + in + N · an increase of + số."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMEKSH78FPSK2E5PZK62": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMENG36PGP6G614P2RN9": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMF1AHN1Q6WD82AA0GV1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMF1AHN1Q6WD82AA0GV1-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAMF1AHN1Q6WD82AA0GV2",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "reliance on a",
+            "reliance a on",
+            "on reliance a",
+            "a reliance on"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «reliance on a». Động từ hay tính từ vốn có giới từ đi kèm thì danh từ của nó thường giữ giới từ đó: respond to thành a response to, depend on thành dependence on. Động từ vốn đi với to V thì danh từ cũng đi với to V: decide to thành a decision to, refuse to thành a refusal to. Ví dụ: Their failure to reply cost them the contract.",
+            "«a» đứng sau «on» theo trật tự «reliance on a».",
+            "Đặt «reliance» trước «on» trong cụm «reliance on a».",
+            "«a» ở cuối cụm «reliance on a», sau «on»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMF1AHN1Q6WD82AA0GV1-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAMF27ZAJ7KFX6Z6Y9JQH",
+          "blankStart": 25,
+          "blankEnd": 38,
+          "options": [
+            "to a response",
+            "a response to",
+            "a to response",
+            "response a to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «a response to», sau «response».",
+            "Trong câu này dùng «a response to». Động từ hay tính từ vốn có giới từ đi kèm thì danh từ của nó thường giữ giới từ đó: respond to thành a response to, depend on thành dependence on. Động từ vốn đi với to V thì danh từ cũng đi với to V: decide to thành a decision to, refuse to thành a refusal to. Ví dụ: Their failure to reply cost them the contract.",
+            "«to» đứng sau «response» theo trật tự «a response to».",
+            "Đặt «a» trước «response» trong cụm «a response to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMF1AHN1Q6WD82AA0GV1-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAMF27ZAJ7KFX6Z6Y9JQJ",
+          "tokens": [
+            "The",
+            "new",
+            "tax",
+            "will",
+            "have",
+            "a",
+            "big",
+            "on",
+            "effect",
+            "small",
+            "shops."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "effect small on",
+            "effect on small",
+            "small effect on"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «effect» trước «on» trong cụm «effect on small». Động từ hay tính từ vốn có giới từ đi kèm thì danh từ của nó thường giữ giới từ đó: respond to thành a response to, depend on thành dependence on. Động từ vốn đi với to V thì danh từ cũng đi với to V: decide to thành a decision to, refuse to thành a refusal to. Ví dụ: Their failure to reply cost them the contract."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N + giới từ riêng (reliance on, response to, need for, effect on) · N + to V (decision to, failure to, refusal to, attempt to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMF1AHN1Q6WD82AA0GV2",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Động từ hay tính từ vốn có giới từ đi kèm thì danh từ của nó thường giữ giới từ đó: respond to thành a response to, depend on thành dependence on. Động từ vốn đi với to V thì danh từ cũng đi với to V: decide to thành a decision to, refuse to thành a refusal to. Ví dụ: Their failure to reply cost them the contract.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N + giới từ riêng (reliance on, response to, need for, effect on) · N + to V (decision to, failure to, refusal to, attempt to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMF1AHN1Q6WD82AA0GV2": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMF27ZAJ7KFX6Z6Y9JQH": [
+            {
+              "start": 25,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMF27ZAJ7KFX6Z6Y9JQJ": [
+            {
+              "start": 28,
+              "end": 43,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMFGZHWQTCWFMK6PGH1E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMFGZHWQTCWFMK6PGH1E-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMFJGDSKXDQ28ESQFSVK",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "was decision taken",
+            "decision was taken",
+            "decision taken was",
+            "taken decision was"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «decision» trước «was» trong cụm «decision was taken».",
+            "Trong câu này dùng «decision was taken». Khi danh hoá cả một câu, động từ thành danh từ và trạng từ thành tính từ đứng trước nó: expanded quickly thành the quick expansion. Người làm việc đó thành sở hữu cách hoặc đi sau by (the board's approval, the approval by the board); chủ ngữ của động từ không có tân ngữ đi sau of hoặc thành tính từ sở hữu (the guests arrived thành the arrival of the guests, she arrived thành her arrival). Trạng từ thời gian như yesterday thì thành sở hữu cách: yesterday's meeting.",
+            "«taken» đứng sau «was» theo trật tự «decision was taken».",
+            "«taken» ở cuối cụm «decision was taken», sau «was»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMFGZHWQTCWFMK6PGH1E-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9QYAMFTBK04ZX4KF5CWTP97",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "taken decision was",
+            "was decision taken",
+            "decision taken was",
+            "decision was taken"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«taken» ở cuối cụm «decision was taken», sau «was».",
+            "Đặt «decision» trước «was» trong cụm «decision was taken».",
+            "«taken» đứng sau «was» theo trật tự «decision was taken».",
+            "Trong câu này dùng «decision was taken». Khi danh hoá cả một câu, động từ thành danh từ và trạng từ thành tính từ đứng trước nó: expanded quickly thành the quick expansion. Người làm việc đó thành sở hữu cách hoặc đi sau by (the board's approval, the approval by the board); chủ ngữ của động từ không có tân ngữ đi sau of hoặc thành tính từ sở hữu (the guests arrived thành the arrival of the guests, she arrived thành her arrival). Trạng từ thời gian như yesterday thì thành sở hữu cách: yesterday's meeting."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMFGZHWQTCWFMK6PGH1E-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMFGZHWQTCWFMK6PGH1F",
+          "tokens": [
+            "The",
+            "rapid",
+            "of",
+            "expansion",
+            "the",
+            "company",
+            "created",
+            "many",
+            "new",
+            "jobs."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "the expansion of",
+            "expansion the of",
+            "expansion of the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «expansion» trước «of» trong cụm «expansion of the». Khi danh hoá cả một câu, động từ thành danh từ và trạng từ thành tính từ đứng trước nó: expanded quickly thành the quick expansion. Người làm việc đó thành sở hữu cách hoặc đi sau by (the board's approval, the approval by the board); chủ ngữ của động từ không có tân ngữ đi sau of hoặc thành tính từ sở hữu (the guests arrived thành the arrival of the guests, she arrived thành her arrival). Trạng từ thời gian như yesterday thì thành sở hữu cách: yesterday's meeting."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Adv + V → Adj + N (rapidly grow → rapid growth) · S's + N · the + N + by/of + S · the decision was taken to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMFGZHWQTCWFMK6PGH1F",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi danh hoá cả một câu, động từ thành danh từ và trạng từ thành tính từ đứng trước nó: expanded quickly thành the quick expansion. Người làm việc đó thành sở hữu cách hoặc đi sau by (the board's approval, the approval by the board); chủ ngữ của động từ không có tân ngữ đi sau of hoặc thành tính từ sở hữu (the guests arrived thành the arrival of the guests, she arrived thành her arrival). Trạng từ thời gian như yesterday thì thành sở hữu cách: yesterday's meeting.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Adv + V → Adj + N (rapidly grow → rapid growth) · S's + N · the + N + by/of + S · the decision was taken to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMFJGDSKXDQ28ESQFSVK": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMFGZHWQTCWFMK6PGH1F": [
+            {
+              "start": 10,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMFYRY0SAQP5Z34PX4A4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMFYRY0SAQP5Z34PX4A4-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9QYAMFZNBHYS17P813DRXCJ",
+          "blankStart": 20,
+          "blankEnd": 33,
+          "options": [
+            "the extent to",
+            "the to extent",
+            "extent the to",
+            "to the extent"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the extent to». The extent to which nghĩa là mức độ mà, dùng để biến một câu hỏi kiểu How far… hay How much… thành cụm danh từ. Vì người ta nói to a large extent nên giới từ to đi cùng extent và đứng trước which. Sau đó là mệnh đề theo trật tự khẳng định, chủ ngữ rồi đến động từ: We measured the extent to which customers use the app.",
+            "«to» đứng sau «extent» theo trật tự «the extent to».",
+            "Đặt «the» trước «extent» trong cụm «the extent to».",
+            "«to» ở cuối cụm «the extent to», sau «extent»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMFYRY0SAQP5Z34PX4A4-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9QYAMFZNBHYS17P813DRXCK",
+          "blankStart": 18,
+          "blankEnd": 31,
+          "options": [
+            "the extent to",
+            "to the extent",
+            "extent the to",
+            "the to extent"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «the extent to». The extent to which nghĩa là mức độ mà, dùng để biến một câu hỏi kiểu How far… hay How much… thành cụm danh từ. Vì người ta nói to a large extent nên giới từ to đi cùng extent và đứng trước which. Sau đó là mệnh đề theo trật tự khẳng định, chủ ngữ rồi đến động từ: We measured the extent to which customers use the app.",
+            "«to» ở cuối cụm «the extent to», sau «extent».",
+            "Đặt «the» trước «extent» trong cụm «the extent to».",
+            "«to» đứng sau «extent» theo trật tự «the extent to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMFYRY0SAQP5Z34PX4A4-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9QYAMG0NTYWPRT8TF5T33CV",
+          "tokens": [
+            "The",
+            "to",
+            "extent",
+            "which",
+            "staff",
+            "use",
+            "the",
+            "new",
+            "software",
+            "is",
+            "surprisingly",
+            "low."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "extent which to",
+            "which extent to",
+            "extent to which"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «extent» trước «to» trong cụm «extent to which». The extent to which nghĩa là mức độ mà, dùng để biến một câu hỏi kiểu How far… hay How much… thành cụm danh từ. Vì người ta nói to a large extent nên giới từ to đi cùng extent và đứng trước which. Sau đó là mệnh đề theo trật tự khẳng định, chủ ngữ rồi đến động từ: We measured the extent to which customers use the app."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the extent to which + S + V · to a large/some/certain extent",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMFZNBHYS17P813DRXCJ",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 33,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "The extent to which nghĩa là mức độ mà, dùng để biến một câu hỏi kiểu How far… hay How much… thành cụm danh từ. Vì người ta nói to a large extent nên giới từ to đi cùng extent và đứng trước which. Sau đó là mệnh đề theo trật tự khẳng định, chủ ngữ rồi đến động từ: We measured the extent to which customers use the app.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the extent to which + S + V · to a large/some/certain extent."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMFZNBHYS17P813DRXCJ": [
+            {
+              "start": 20,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMFZNBHYS17P813DRXCK": [
+            {
+              "start": 18,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMG0NTYWPRT8TF5T33CV": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMGC86MNDXKB9NDM0G0P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMGC86MNDXKB9NDM0G0P-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMGC86MNDXKB9NDM0G0Q",
+          "blankStart": 18,
+          "blankEnd": 30,
+          "options": [
+            "the rooms in",
+            "rooms the in",
+            "rooms in the",
+            "in rooms the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» ở cuối cụm «rooms in the», sau «in».",
+            "«the» đứng sau «in» theo trật tự «rooms in the».",
+            "Trong câu này dùng «rooms in the». Khi cụm danh từ dài làm chủ ngữ, danh từ đứng sát động từ thường không phải danh từ chính. Hãy bỏ phần đứng sau (cụm giới từ, cụm rút gọn, mệnh đề quan hệ) để tìm danh từ chính, rồi chia động từ theo nó. Ví dụ: The price of these flights is too high, vì danh từ chính là price.",
+            "Đặt «rooms» trước «in» trong cụm «rooms in the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMGC86MNDXKB9NDM0G0P-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMGDV0ASQAS5163QYPR7",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "the results of",
+            "results of the",
+            "of results the",
+            "results the of"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «results of the», sau «of».",
+            "Trong câu này dùng «results of the». Khi cụm danh từ dài làm chủ ngữ, danh từ đứng sát động từ thường không phải danh từ chính. Hãy bỏ phần đứng sau (cụm giới từ, cụm rút gọn, mệnh đề quan hệ) để tìm danh từ chính, rồi chia động từ theo nó. Ví dụ: The price of these flights is too high, vì danh từ chính là price.",
+            "Đặt «results» trước «of» trong cụm «results of the».",
+            "«the» đứng sau «of» theo trật tự «results of the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMGC86MNDXKB9NDM0G0P-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMGEAVTESE5SZ903PE56",
+          "tokens": [
+            "The",
+            "of",
+            "number",
+            "online",
+            "orders",
+            "is",
+            "growing",
+            "every",
+            "month."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "number online of",
+            "number of online",
+            "online number of"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «number» trước «of» trong cụm «number of online». Khi cụm danh từ dài làm chủ ngữ, danh từ đứng sát động từ thường không phải danh từ chính. Hãy bỏ phần đứng sau (cụm giới từ, cụm rút gọn, mệnh đề quan hệ) để tìm danh từ chính, rồi chia động từ theo nó. Ví dụ: The price of these flights is too high, vì danh từ chính là price."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + N số ít + of/in… + N số nhiều + V số ít · a number of / most of / half of / 30% of + N + V theo N · the number of + N + is",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMGC86MNDXKB9NDM0G0Q",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 30,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi cụm danh từ dài làm chủ ngữ, danh từ đứng sát động từ thường không phải danh từ chính. Hãy bỏ phần đứng sau (cụm giới từ, cụm rút gọn, mệnh đề quan hệ) để tìm danh từ chính, rồi chia động từ theo nó. Ví dụ: The price of these flights is too high, vì danh từ chính là price.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + N số ít + of/in… + N số nhiều + V số ít · a number of / most of / half of / 30% of + N + V theo N · the number of + N + is."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMGC86MNDXKB9NDM0G0Q": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMGDV0ASQAS5163QYPR7": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMGEAVTESE5SZ903PE56": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAME4N4DN4QQQRJH73W5Z",
+        "sourceKey": "mixed-01M9QYAME4N4DN4QQQRJH73W5Z-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAME4N4DN4QQQRJH73W5Z",
+        "sourceKey": "mixed-01M9QYAME4N4DN4QQQRJH73W5Z-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMEKSH78FPSK2E5PZK61",
+        "sourceKey": "mixed-01M9QYAMEKSH78FPSK2E5PZK61-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMEKSH78FPSK2E5PZK61",
+        "sourceKey": "mixed-01M9QYAMEKSH78FPSK2E5PZK61-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMF1AHN1Q6WD82AA0GV1",
+        "sourceKey": "mixed-01M9QYAMF1AHN1Q6WD82AA0GV1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMF1AHN1Q6WD82AA0GV1",
+        "sourceKey": "mixed-01M9QYAMF1AHN1Q6WD82AA0GV1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMFGZHWQTCWFMK6PGH1E",
+        "sourceKey": "mixed-01M9QYAMFGZHWQTCWFMK6PGH1E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMFGZHWQTCWFMK6PGH1E",
+        "sourceKey": "mixed-01M9QYAMFGZHWQTCWFMK6PGH1E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMFYRY0SAQP5Z34PX4A4",
+        "sourceKey": "mixed-01M9QYAMFYRY0SAQP5Z34PX4A4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMFYRY0SAQP5Z34PX4A4",
+        "sourceKey": "mixed-01M9QYAMFYRY0SAQP5Z34PX4A4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMGC86MNDXKB9NDM0G0P",
+        "sourceKey": "mixed-01M9QYAMGC86MNDXKB9NDM0G0P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMGC86MNDXKB9NDM0G0P",
+        "sourceKey": "mixed-01M9QYAMGC86MNDXKB9NDM0G0P-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

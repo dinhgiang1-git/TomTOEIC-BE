@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-deduction-past",
+  "lessonId": "01M9N7YFBMPGTKJA7FAYH7TQKX",
+  "sourceSha256": "c34f83ff51d19ecd860543b7e4a39ac37d6eced6e007cf10155ac5e779b0f18a",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YFBMPGTKJA7FAYH7TQKY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFBMPGTKJA7FAYH7TQKY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFBNWEPESBEJ0FJTH632",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "must have been",
+            "been must have",
+            "have must been",
+            "must been have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «must have been». Khi muốn đoán về một việc đã xảy ra mà bạn không tận mắt thấy, bạn giữ nguyên động từ khuyết thiếu (must, may, might, could, can't) rồi thêm have và quá khứ phân từ (V3, dạng thứ ba của động từ). Động từ khuyết thiếu cho biết bạn chắc đến đâu, còn have + V3 đưa lời đoán về quá khứ. Đoán về hiện tại là He must be tired, đoán về quá khứ là He must have been tired.",
+            "«been» ở cuối cụm «must have been», sau «have».",
+            "Đặt «must» trước «have» trong cụm «must have been».",
+            "«been» đứng sau «have» theo trật tự «must have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFBMPGTKJA7FAYH7TQKY-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFBSKEQGBVYA52MSDW85",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "been must have",
+            "have must been",
+            "must been have",
+            "must have been"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«been» ở cuối cụm «must have been», sau «have».",
+            "Đặt «must» trước «have» trong cụm «must have been».",
+            "«been» đứng sau «have» theo trật tự «must have been».",
+            "Trong câu này dùng «must have been». Khi muốn đoán về một việc đã xảy ra mà bạn không tận mắt thấy, bạn giữ nguyên động từ khuyết thiếu (must, may, might, could, can't) rồi thêm have và quá khứ phân từ (V3, dạng thứ ba của động từ). Động từ khuyết thiếu cho biết bạn chắc đến đâu, còn have + V3 đưa lời đoán về quá khứ. Đoán về hiện tại là He must be tired, đoán về quá khứ là He must have been tired."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFBMPGTKJA7FAYH7TQKY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFBY2V5VDRD6MW0YGRS6",
+          "tokens": [
+            "Phong",
+            "have",
+            "must",
+            "been",
+            "at",
+            "the",
+            "gym",
+            "last",
+            "night."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "must have been",
+            "been must have",
+            "must been have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «must» trước «have» trong cụm «must have been». Khi muốn đoán về một việc đã xảy ra mà bạn không tận mắt thấy, bạn giữ nguyên động từ khuyết thiếu (must, may, might, could, can't) rồi thêm have và quá khứ phân từ (V3, dạng thứ ba của động từ). Động từ khuyết thiếu cho biết bạn chắc đến đâu, còn have + V3 đưa lời đoán về quá khứ. Đoán về hiện tại là He must be tired, đoán về quá khứ là He must have been tired."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must / may / might / could / can't + have + V3 · must be → must have been",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFBNWEPESBEJ0FJTH632",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 26,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn đoán về một việc đã xảy ra mà bạn không tận mắt thấy, bạn giữ nguyên động từ khuyết thiếu (must, may, might, could, can't) rồi thêm have và quá khứ phân từ (V3, dạng thứ ba của động từ). Động từ khuyết thiếu cho biết bạn chắc đến đâu, còn have + V3 đưa lời đoán về quá khứ. Đoán về hiện tại là He must be tired, đoán về quá khứ là He must have been tired.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must / may / might / could / can't + have + V3 · must be → must have been."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFBNWEPESBEJ0FJTH632": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFC4NR5GC111SGE5RP8D",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFC4NR5GC111SGE5RP8D-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFC566HMN66TX87RJWS7",
+          "blankStart": 20,
+          "blankEnd": 38,
+          "options": [
+            "must Everyone have",
+            "Everyone have must",
+            "Everyone must have",
+            "have Everyone must"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «Everyone» trước «must» trong cụm «Everyone must have».",
+            "«have» đứng sau «must» theo trật tự «Everyone must have».",
+            "Trong câu này dùng «Everyone must have». Dùng must have + V3 khi bạn gần như chắc chắn một việc đã xảy ra, nghĩa là chắc hẳn đã, chắc là đã. Bạn không tận mắt thấy, nhưng có một bằng chứng rõ ràng ngay lúc này. Ví dụ: Her eyes are red. She must have cried.",
+            "«have» ở cuối cụm «Everyone must have», sau «must»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFC4NR5GC111SGE5RP8D-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFC566HMN66TX87RJWS8",
+          "blankStart": 23,
+          "blankEnd": 36,
+          "options": [
+            "You have must",
+            "must You have",
+            "You must have",
+            "have You must"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» đứng sau «must» theo trật tự «You must have».",
+            "Đặt «You» trước «must» trong cụm «You must have».",
+            "Trong câu này dùng «You must have». Dùng must have + V3 khi bạn gần như chắc chắn một việc đã xảy ra, nghĩa là chắc hẳn đã, chắc là đã. Bạn không tận mắt thấy, nhưng có một bằng chứng rõ ràng ngay lúc này. Ví dụ: Her eyes are red. She must have cried.",
+            "«have» ở cuối cụm «You must have», sau «must»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFC4NR5GC111SGE5RP8D-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFC69580VQRT0XE9VB4Z",
+          "tokens": [
+            "The",
+            "kitchen",
+            "smells",
+            "of",
+            "fish.",
+            "must",
+            "Dad",
+            "have",
+            "cooked",
+            "dinner."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "have Dad must",
+            "Dad have must",
+            "Dad must have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Dad» trước «must» trong cụm «Dad must have». Dùng must have + V3 khi bạn gần như chắc chắn một việc đã xảy ra, nghĩa là chắc hẳn đã, chắc là đã. Bạn không tận mắt thấy, nhưng có một bằng chứng rõ ràng ngay lúc này. Ví dụ: Her eyes are red. She must have cried."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must have + V3 (+ O)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFC566HMN66TX87RJWS7",
+        "anchorSpans": [
+          {
+            "start": 20,
+            "end": 38,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng must have + V3 khi bạn gần như chắc chắn một việc đã xảy ra, nghĩa là chắc hẳn đã, chắc là đã. Bạn không tận mắt thấy, nhưng có một bằng chứng rõ ràng ngay lúc này. Ví dụ: Her eyes are red. She must have cried.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must have + V3 (+ O)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFC566HMN66TX87RJWS7": [
+            {
+              "start": 20,
+              "end": 38,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFC566HMN66TX87RJWS8": [
+            {
+              "start": 23,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFC69580VQRT0XE9VB4Z": [
+            {
+              "start": 28,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFCKWT8FJKFGH1WQ6JEM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFCKWT8FJKFGH1WQ6JEM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFCM6HF63BY26K3CWQGH",
+          "blankStart": 14,
+          "blankEnd": 28,
+          "options": [
+            "might She have",
+            "She have might",
+            "She might have",
+            "have She might"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «She» trước «might» trong cụm «She might have».",
+            "«have» đứng sau «might» theo trật tự «She might have».",
+            "Trong câu này dùng «She might have». Khi bạn nghĩ một việc có thể đã xảy ra nhưng chưa chắc, dùng may have, might have hoặc could have + V3. Ba dạng này gần như cùng nghĩa: có lẽ đã, có thể đã. Ví dụ: Kate is late. She might have missed the train.",
+            "«have» ở cuối cụm «She might have», sau «might»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFCKWT8FJKFGH1WQ6JEM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFCM6HF63BY26K3CWQGJ",
+          "blankStart": 33,
+          "blankEnd": 43,
+          "options": [
+            "I may have",
+            "have I may",
+            "I have may",
+            "may I have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «I may have». Khi bạn nghĩ một việc có thể đã xảy ra nhưng chưa chắc, dùng may have, might have hoặc could have + V3. Ba dạng này gần như cùng nghĩa: có lẽ đã, có thể đã. Ví dụ: Kate is late. She might have missed the train.",
+            "«have» ở cuối cụm «I may have», sau «may».",
+            "«have» đứng sau «may» theo trật tự «I may have».",
+            "Đặt «I» trước «may» trong cụm «I may have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFCKWT8FJKFGH1WQ6JEM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFCNHA46SXPMVYNT3R17",
+          "tokens": [
+            "The",
+            "could",
+            "email",
+            "have",
+            "gone",
+            "into",
+            "your",
+            "spam",
+            "folder."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "email have could",
+            "email could have",
+            "have email could"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «email» trước «could» trong cụm «email could have». Khi bạn nghĩ một việc có thể đã xảy ra nhưng chưa chắc, dùng may have, might have hoặc could have + V3. Ba dạng này gần như cùng nghĩa: có lẽ đã, có thể đã. Ví dụ: Kate is late. She might have missed the train."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may / might / could + have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFCM6HF63BY26K3CWQGH",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi bạn nghĩ một việc có thể đã xảy ra nhưng chưa chắc, dùng may have, might have hoặc could have + V3. Ba dạng này gần như cùng nghĩa: có lẽ đã, có thể đã. Ví dụ: Kate is late. She might have missed the train.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may / might / could + have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFCM6HF63BY26K3CWQGH": [
+            {
+              "start": 14,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFCM6HF63BY26K3CWQGJ": [
+            {
+              "start": 33,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFCNHA46SXPMVYNT3R17": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFD3ZYRWVVAZBSAB151N",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFD3ZYRWVVAZBSAB151N-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFD3ZYRWVVAZBSAB151P",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "not might have",
+            "might have not",
+            "have might not",
+            "might not have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «might» trước «not» trong cụm «might not have».",
+            "«have» đứng sau «not» theo trật tự «might not have».",
+            "«have» ở cuối cụm «might not have», sau «not».",
+            "Trong câu này dùng «might not have». Muốn nói có lẽ một việc đã không xảy ra, bạn thêm not ngay sau may hoặc might: may not have, might not have + V3. Câu này vẫn chỉ là đoán, bạn chưa chắc chắn. Ví dụ: He might not have seen your message."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFD3ZYRWVVAZBSAB151N-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFD3ZYRWVVAZBSAB151Q",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "may have not",
+            "not may have",
+            "have may not",
+            "may not have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» đứng sau «not» theo trật tự «may not have».",
+            "Đặt «may» trước «not» trong cụm «may not have».",
+            "«have» ở cuối cụm «may not have», sau «not».",
+            "Trong câu này dùng «may not have». Muốn nói có lẽ một việc đã không xảy ra, bạn thêm not ngay sau may hoặc might: may not have, might not have + V3. Câu này vẫn chỉ là đoán, bạn chưa chắc chắn. Ví dụ: He might not have seen your message."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFD3ZYRWVVAZBSAB151N-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFD4ZGB5Q7ZV998QR6CS",
+          "tokens": [
+            "I",
+            "not",
+            "might",
+            "have",
+            "locked",
+            "the",
+            "door.",
+            "Can",
+            "you",
+            "check?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "might have not",
+            "have might not",
+            "might not have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «might» trước «not» trong cụm «might not have». Muốn nói có lẽ một việc đã không xảy ra, bạn thêm not ngay sau may hoặc might: may not have, might not have + V3. Câu này vẫn chỉ là đoán, bạn chưa chắc chắn. Ví dụ: He might not have seen your message."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may not / might not + have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFD3ZYRWVVAZBSAB151P",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn nói có lẽ một việc đã không xảy ra, bạn thêm not ngay sau may hoặc might: may not have, might not have + V3. Câu này vẫn chỉ là đoán, bạn chưa chắc chắn. Ví dụ: He might not have seen your message.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may not / might not + have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFD3ZYRWVVAZBSAB151P": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFD3ZYRWVVAZBSAB151Q": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFD4ZGB5Q7ZV998QR6CS": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFDMF9WQGBYJKVC9KT8Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFDMF9WQGBYJKVC9KT8Y-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFDMF9WQGBYJKVC9KT8Z",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "have can't stolen",
+            "can't have stolen",
+            "stolen can't have",
+            "can't stolen have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «can't» trước «have» trong cụm «can't have stolen».",
+            "Trong câu này dùng «can't have stolen». Dùng can't have hoặc couldn't have + V3 khi bạn gần như chắc chắn một việc đã không xảy ra, nghĩa là không thể nào đã. Hai dạng này dùng như nhau và là mặt trái của must have. Ví dụ: He can't have driven here. His car is at home.",
+            "«stolen» ở cuối cụm «can't have stolen», sau «have».",
+            "«stolen» đứng sau «have» theo trật tự «can't have stolen»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFDMF9WQGBYJKVC9KT8Y-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFDN8EQYKHSA6SPNN957",
+          "blankStart": 12,
+          "blankEnd": 33,
+          "options": [
+            "have couldn't arrived",
+            "couldn't have arrived",
+            "couldn't arrived have",
+            "arrived couldn't have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «couldn't» trước «have» trong cụm «couldn't have arrived».",
+            "Trong câu này dùng «couldn't have arrived». Dùng can't have hoặc couldn't have + V3 khi bạn gần như chắc chắn một việc đã không xảy ra, nghĩa là không thể nào đã. Hai dạng này dùng như nhau và là mặt trái của must have. Ví dụ: He can't have driven here. His car is at home.",
+            "«arrived» đứng sau «have» theo trật tự «couldn't have arrived».",
+            "«arrived» ở cuối cụm «couldn't have arrived», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFDMF9WQGBYJKVC9KT8Y-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFDP1JJYHPBAEG4K9RCK",
+          "tokens": [
+            "She",
+            "have",
+            "can't",
+            "been",
+            "at",
+            "the",
+            "party.",
+            "She",
+            "was",
+            "in",
+            "Da",
+            "Nang."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "can't have been",
+            "been can't have",
+            "can't been have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «can't» trước «have» trong cụm «can't have been». Dùng can't have hoặc couldn't have + V3 khi bạn gần như chắc chắn một việc đã không xảy ra, nghĩa là không thể nào đã. Hai dạng này dùng như nhau và là mặt trái của must have. Ví dụ: He can't have driven here. His car is at home."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can't / couldn't + have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFDMF9WQGBYJKVC9KT8Z",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng can't have hoặc couldn't have + V3 khi bạn gần như chắc chắn một việc đã không xảy ra, nghĩa là không thể nào đã. Hai dạng này dùng như nhau và là mặt trái của must have. Ví dụ: He can't have driven here. His car is at home.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can't / couldn't + have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFDMF9WQGBYJKVC9KT8Z": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFDN8EQYKHSA6SPNN957": [
+            {
+              "start": 12,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFDP1JJYHPBAEG4K9RCK": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFE4PXH5JVTS94MN633K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFE4PXH5JVTS94MN633K-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFE6N8JC39X5Q9V035DA",
+          "blankStart": 23,
+          "blankEnd": 35,
+          "options": [
+            "He must have",
+            "He have must",
+            "have He must",
+            "must He have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «He must have». Trước khi chọn, hãy hỏi: người nói có biết chuyện gì đã xảy ra không? Không biết chắc thì câu đang đoán: gần như chắc dùng must have, chỉ nghĩ là có thể dùng could have hoặc might have. Biết rõ việc đó đã không xảy ra thì câu đang tiếc hoặc trách: dùng should have (lẽ ra nên) hoặc could have (lẽ ra đã có thể). Ví dụ: The lights are off. They must have gone out ↔ I didn't revise. I should have revised.",
+            "«have» đứng sau «must» theo trật tự «He must have».",
+            "«have» ở cuối cụm «He must have», sau «must».",
+            "Đặt «He» trước «must» trong cụm «He must have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFE4PXH5JVTS94MN633K-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFE6N8JC39X5Q9V035DB",
+          "blankStart": 39,
+          "blankEnd": 52,
+          "options": [
+            "should I have",
+            "I should have",
+            "have I should",
+            "I have should"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «I» trước «should» trong cụm «I should have».",
+            "Trong câu này dùng «I should have». Trước khi chọn, hãy hỏi: người nói có biết chuyện gì đã xảy ra không? Không biết chắc thì câu đang đoán: gần như chắc dùng must have, chỉ nghĩ là có thể dùng could have hoặc might have. Biết rõ việc đó đã không xảy ra thì câu đang tiếc hoặc trách: dùng should have (lẽ ra nên) hoặc could have (lẽ ra đã có thể). Ví dụ: The lights are off. They must have gone out ↔ I didn't revise. I should have revised.",
+            "«have» ở cuối cụm «I should have», sau «should».",
+            "«have» đứng sau «should» theo trật tự «I should have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFE4PXH5JVTS94MN633K-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFE7VRB8BZR5PRRJRADB",
+          "tokens": [
+            "Where's",
+            "the",
+            "taxi?",
+            "-",
+            "The",
+            "could",
+            "driver",
+            "have",
+            "gone",
+            "to",
+            "the",
+            "wrong",
+            "address."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "have driver could",
+            "driver have could",
+            "driver could have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «driver» trước «could» trong cụm «driver could have». Trước khi chọn, hãy hỏi: người nói có biết chuyện gì đã xảy ra không? Không biết chắc thì câu đang đoán: gần như chắc dùng must have, chỉ nghĩ là có thể dùng could have hoặc might have. Biết rõ việc đó đã không xảy ra thì câu đang tiếc hoặc trách: dùng should have (lẽ ra nên) hoặc could have (lẽ ra đã có thể). Ví dụ: The lights are off. They must have gone out ↔ I didn't revise. I should have revised."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "đoán: must have / could have / might have + V3 ↔ tiếc, trách: should have / could have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFE6N8JC39X5Q9V035DA",
+        "anchorSpans": [
+          {
+            "start": 23,
+            "end": 35,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trước khi chọn, hãy hỏi: người nói có biết chuyện gì đã xảy ra không? Không biết chắc thì câu đang đoán: gần như chắc dùng must have, chỉ nghĩ là có thể dùng could have hoặc might have. Biết rõ việc đó đã không xảy ra thì câu đang tiếc hoặc trách: dùng should have (lẽ ra nên) hoặc could have (lẽ ra đã có thể). Ví dụ: The lights are off. They must have gone out ↔ I didn't revise. I should have revised.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc đoán: must have / could have / might have + V3 ↔ tiếc, trách: should have / could have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFE6N8JC39X5Q9V035DA": [
+            {
+              "start": 23,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFE6N8JC39X5Q9V035DB": [
+            {
+              "start": 39,
+              "end": 52,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFE7VRB8BZR5PRRJRADB": [
+            {
+              "start": 24,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YFBMPGTKJA7FAYH7TQKY",
+        "sourceKey": "mixed-01M9N7YFBMPGTKJA7FAYH7TQKY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFBMPGTKJA7FAYH7TQKY",
+        "sourceKey": "mixed-01M9N7YFBMPGTKJA7FAYH7TQKY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFC4NR5GC111SGE5RP8D",
+        "sourceKey": "mixed-01M9N7YFC4NR5GC111SGE5RP8D-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFC4NR5GC111SGE5RP8D",
+        "sourceKey": "mixed-01M9N7YFC4NR5GC111SGE5RP8D-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFCKWT8FJKFGH1WQ6JEM",
+        "sourceKey": "mixed-01M9N7YFCKWT8FJKFGH1WQ6JEM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFCKWT8FJKFGH1WQ6JEM",
+        "sourceKey": "mixed-01M9N7YFCKWT8FJKFGH1WQ6JEM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFD3ZYRWVVAZBSAB151N",
+        "sourceKey": "mixed-01M9N7YFD3ZYRWVVAZBSAB151N-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFD3ZYRWVVAZBSAB151N",
+        "sourceKey": "mixed-01M9N7YFD3ZYRWVVAZBSAB151N-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFDMF9WQGBYJKVC9KT8Y",
+        "sourceKey": "mixed-01M9N7YFDMF9WQGBYJKVC9KT8Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFDMF9WQGBYJKVC9KT8Y",
+        "sourceKey": "mixed-01M9N7YFDMF9WQGBYJKVC9KT8Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFE4PXH5JVTS94MN633K",
+        "sourceKey": "mixed-01M9N7YFE4PXH5JVTS94MN633K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFE4PXH5JVTS94MN633K",
+        "sourceKey": "mixed-01M9N7YFE4PXH5JVTS94MN633K-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-future-perfect-continuous",
+  "lessonId": "01M9N7YF75XZJHEQYTS8H11DMZ",
+  "sourceSha256": "3b3842feea2b6bfa9b1f77f2db6d3db4d28ef0ab1cb239ec00b4295ed0972318",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YF76Q1SM06HKGYS7S6CX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF76Q1SM06HKGYS7S6CX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF78GNWE680EDCXDWATE",
+          "blankStart": 22,
+          "blankEnd": 36,
+          "options": [
+            "will been have",
+            "been will have",
+            "will have been",
+            "have will been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «will have been».",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Trong câu này dùng «will have been». Động từ của thì này gồm bốn phần đứng liền nhau: will + have + been + động từ thêm -ing. Bốn phần ấy giữ nguyên với mọi chủ ngữ, I hay she cũng vậy: She will have been working here for five years. Phủ định thì thêm not sau will thành won't have been. Câu hỏi thì chỉ đưa will lên trước chủ ngữ.",
+            "Đặt «will» trước «have» trong cụm «will have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF76Q1SM06HKGYS7S6CX-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF7B3DWR5JYE9JNGF255",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "have will been",
+            "been will have",
+            "will have been",
+            "will been have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Trong câu này dùng «will have been». Động từ của thì này gồm bốn phần đứng liền nhau: will + have + been + động từ thêm -ing. Bốn phần ấy giữ nguyên với mọi chủ ngữ, I hay she cũng vậy: She will have been working here for five years. Phủ định thì thêm not sau will thành won't have been. Câu hỏi thì chỉ đưa will lên trước chủ ngữ.",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF76Q1SM06HKGYS7S6CX-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF7B3DWR5JYE9JNGF256",
+          "tokens": [
+            "By",
+            "6",
+            "pm,",
+            "the",
+            "engineers",
+            "have",
+            "will",
+            "been",
+            "repairing",
+            "the",
+            "machine",
+            "for",
+            "eight",
+            "hours."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "been will have",
+            "will have been",
+            "will been have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have been». Động từ của thì này gồm bốn phần đứng liền nhau: will + have + been + động từ thêm -ing. Bốn phần ấy giữ nguyên với mọi chủ ngữ, I hay she cũng vậy: She will have been working here for five years. Phủ định thì thêm not sau will thành won't have been. Câu hỏi thì chỉ đưa will lên trước chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will have been + V-ing · S + won't have been + V-ing · Will + S + have been + V-ing?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF771B2NZQDJW45KNBSM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ của thì này gồm bốn phần đứng liền nhau: will + have + been + động từ thêm -ing. Bốn phần ấy giữ nguyên với mọi chủ ngữ, I hay she cũng vậy: She will have been working here for five years. Phủ định thì thêm not sau will thành won't have been. Câu hỏi thì chỉ đưa will lên trước chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will have been + V-ing · S + won't have been + V-ing · Will + S + have been + V-ing?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF78GNWE680EDCXDWATE": [
+            {
+              "start": 22,
+              "end": 36,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF7MR0F2EGG97DHMBPSV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF7MR0F2EGG97DHMBPSV-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF7NYYTHHXBM9D9T01WF",
+          "blankStart": 29,
+          "blankEnd": 43,
+          "options": [
+            "will have been",
+            "been will have",
+            "have will been",
+            "will been have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will have been». Dùng thì này khi bạn đứng ở một mốc trong tương lai rồi nhìn lại xem một việc đã kéo dài bao lâu. Việc ấy bắt đầu trước mốc, kéo dài liên tục đến mốc, và có thể còn tiếp sau đó. Mốc thường nói bằng by (by June, by the end of the year), còn độ dài nói bằng for: By June, I'll have been studying French for three years.",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF7MR0F2EGG97DHMBPSV-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF7Q8R446Y9HDP6X1XP8",
+          "blankStart": 36,
+          "blankEnd": 50,
+          "options": [
+            "will been have",
+            "will have been",
+            "have will been",
+            "been will have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «will have been».",
+            "Trong câu này dùng «will have been». Dùng thì này khi bạn đứng ở một mốc trong tương lai rồi nhìn lại xem một việc đã kéo dài bao lâu. Việc ấy bắt đầu trước mốc, kéo dài liên tục đến mốc, và có thể còn tiếp sau đó. Mốc thường nói bằng by (by June, by the end of the year), còn độ dài nói bằng for: By June, I'll have been studying French for three years.",
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "«been» ở cuối cụm «will have been», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF7MR0F2EGG97DHMBPSV-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF7S31VFSBKMJZA21T0C",
+          "tokens": [
+            "By",
+            "the",
+            "end",
+            "of",
+            "the",
+            "week,",
+            "the",
+            "workers",
+            "have",
+            "will",
+            "been",
+            "painting",
+            "the",
+            "office",
+            "for",
+            "six",
+            "days."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "will been have",
+            "will have been",
+            "been will have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have been». Dùng thì này khi bạn đứng ở một mốc trong tương lai rồi nhìn lại xem một việc đã kéo dài bao lâu. Việc ấy bắt đầu trước mốc, kéo dài liên tục đến mốc, và có thể còn tiếp sau đó. Mốc thường nói bằng by (by June, by the end of the year), còn độ dài nói bằng for: By June, I'll have been studying French for three years."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "by + mốc tương lai / by the time + S + V (hiện tại), S + will have been + V-ing + for + khoảng thời gian",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF7NYYTHHXBM9D9T01WF",
+        "anchorSpans": [
+          {
+            "start": 29,
+            "end": 43,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng thì này khi bạn đứng ở một mốc trong tương lai rồi nhìn lại xem một việc đã kéo dài bao lâu. Việc ấy bắt đầu trước mốc, kéo dài liên tục đến mốc, và có thể còn tiếp sau đó. Mốc thường nói bằng by (by June, by the end of the year), còn độ dài nói bằng for: By June, I'll have been studying French for three years.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc by + mốc tương lai / by the time + S + V (hiện tại), S + will have been + V-ing + for + khoảng thời gian."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF7NYYTHHXBM9D9T01WF": [
+            {
+              "start": 29,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF7Q8R446Y9HDP6X1XP8": [
+            {
+              "start": 36,
+              "end": 50,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF836853RA71AYV2W3W3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF836853RA71AYV2W3W3-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF87SJ0AZTCGSVSTNGGM",
+          "blankStart": 32,
+          "blankEnd": 46,
+          "options": [
+            "have will been",
+            "been will have",
+            "will have been",
+            "will been have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Trong câu này dùng «will have been». Thì này còn dùng để đoán một việc đã kéo dài đến bây giờ hoặc vừa mới dừng, khi bạn không tận mắt thấy nhưng khá chắc. Lúc này will không nói về tương lai mà cho biết người nói tin vào lời đoán của mình, tiếng Việt dịch là chắc là. Ta thường đoán từ dấu vết đang thấy: Look at his eyes. He'll have been crying.",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF836853RA71AYV2W3W3-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF88BS1KBJW7ES1QTXWK",
+          "blankStart": 46,
+          "blankEnd": 60,
+          "options": [
+            "been will have",
+            "will been have",
+            "will have been",
+            "have will been"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «will have been».",
+            "Trong câu này dùng «will have been». Thì này còn dùng để đoán một việc đã kéo dài đến bây giờ hoặc vừa mới dừng, khi bạn không tận mắt thấy nhưng khá chắc. Lúc này will không nói về tương lai mà cho biết người nói tin vào lời đoán của mình, tiếng Việt dịch là chắc là. Ta thường đoán từ dấu vết đang thấy: Look at his eyes. He'll have been crying.",
+            "Đặt «will» trước «have» trong cụm «will have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF836853RA71AYV2W3W3-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF892VF8N443WN0NM4CG",
+          "tokens": [
+            "The",
+            "office",
+            "is",
+            "a",
+            "mess.",
+            "The",
+            "team",
+            "have",
+            "will",
+            "been",
+            "working",
+            "late",
+            "again."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "will been have",
+            "will have been",
+            "been will have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have been». Thì này còn dùng để đoán một việc đã kéo dài đến bây giờ hoặc vừa mới dừng, khi bạn không tận mắt thấy nhưng khá chắc. Lúc này will không nói về tương lai mà cho biết người nói tin vào lời đoán của mình, tiếng Việt dịch là chắc là. Ta thường đoán từ dấu vết đang thấy: Look at his eyes. He'll have been crying."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + will have been + V-ing (+ all day / for hours) ↔ S + will have + V3 (+ by now)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF836853RA71AYV2W3W4",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Thì này còn dùng để đoán một việc đã kéo dài đến bây giờ hoặc vừa mới dừng, khi bạn không tận mắt thấy nhưng khá chắc. Lúc này will không nói về tương lai mà cho biết người nói tin vào lời đoán của mình, tiếng Việt dịch là chắc là. Ta thường đoán từ dấu vết đang thấy: Look at his eyes. He'll have been crying.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + will have been + V-ing (+ all day / for hours) ↔ S + will have + V3 (+ by now)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {}
+      }
+    },
+    {
+      "patternId": "01M9N7YF8GZ71HXPNXXKNPN7NV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF8GZ71HXPNXXKNPN7NV-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF8HZ2FWXBGBWCAMH1CK",
+          "blankStart": 33,
+          "blankEnd": 47,
+          "options": [
+            "have will been",
+            "will have been",
+            "been will have",
+            "will been have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "Trong câu này dùng «will have been». Bài trước bạn đã học will have + V3 để nói một việc đã xong tính đến một mốc tương lai. Khi muốn nói việc kéo dài bao lâu, dùng will have been + V-ing: By June, she'll have been writing her book for a year. Khi muốn nói việc đã xong, hoặc làm được bao nhiêu, dùng will have + V3: By June, she'll have written ten chapters.",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF8GZ71HXPNXXKNPN7NV-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF8KBWRHSTRXBTMYGY83",
+          "blankStart": 18,
+          "blankEnd": 32,
+          "options": [
+            "have will been",
+            "will have been",
+            "been will have",
+            "will been have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "Trong câu này dùng «will have been». Bài trước bạn đã học will have + V3 để nói một việc đã xong tính đến một mốc tương lai. Khi muốn nói việc kéo dài bao lâu, dùng will have been + V-ing: By June, she'll have been writing her book for a year. Khi muốn nói việc đã xong, hoặc làm được bao nhiêu, dùng will have + V3: By June, she'll have written ten chapters.",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF8GZ71HXPNXXKNPN7NV-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF8NNDTY8JHKR5W0QEX5",
+          "tokens": [
+            "By",
+            "5",
+            "pm,",
+            "the",
+            "helpline",
+            "staff",
+            "have",
+            "will",
+            "been",
+            "taking",
+            "calls",
+            "for",
+            "nine",
+            "hours."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "will been have",
+            "been will have",
+            "will have been"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have been». Bài trước bạn đã học will have + V3 để nói một việc đã xong tính đến một mốc tương lai. Khi muốn nói việc kéo dài bao lâu, dùng will have been + V-ing: By June, she'll have been writing her book for a year. Khi muốn nói việc đã xong, hoặc làm được bao nhiêu, dùng will have + V3: By June, she'll have written ten chapters."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "will have been + V-ing (kéo dài bao lâu) ↔ will have + V3 (đã xong / được bao nhiêu)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF8GZ71HXPNXXKNPN7NW",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bài trước bạn đã học will have + V3 để nói một việc đã xong tính đến một mốc tương lai. Khi muốn nói việc kéo dài bao lâu, dùng will have been + V-ing: By June, she'll have been writing her book for a year. Khi muốn nói việc đã xong, hoặc làm được bao nhiêu, dùng will have + V3: By June, she'll have written ten chapters.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc will have been + V-ing (kéo dài bao lâu) ↔ will have + V3 (đã xong / được bao nhiêu)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF8HZ2FWXBGBWCAMH1CK": [
+            {
+              "start": 33,
+              "end": 47,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF8XR2NVR18X3R8BA7NK",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF8XR2NVR18X3R8BA7NK-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF8ZMKXNV1R6BS8K7Q6J",
+          "blankStart": 22,
+          "blankEnd": 36,
+          "options": [
+            "been will have",
+            "will have been",
+            "have will been",
+            "will been have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Trong câu này dùng «will have been». Một số động từ không chỉ hành động mà chỉ tình trạng kéo dài, như know (biết, quen), own (sở hữu), have nghĩa là có, belong (thuộc về) và be. Những động từ này không thêm -ing, nên khi muốn nói tình trạng kéo dài bao lâu tính đến một mốc tương lai, ta dùng will have + V3: By Christmas, I'll have known Tom for ten years.",
+            "Đặt «will» trước «have» trong cụm «will have been».",
+            "«been» đứng sau «have» theo trật tự «will have been»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF8XR2NVR18X3R8BA7NK-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF91F6BKT3YM46M3C7WJ",
+          "blankStart": 40,
+          "blankEnd": 54,
+          "options": [
+            "will been have",
+            "will have been",
+            "been will have",
+            "have will been"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«been» đứng sau «have» theo trật tự «will have been».",
+            "Trong câu này dùng «will have been». Một số động từ không chỉ hành động mà chỉ tình trạng kéo dài, như know (biết, quen), own (sở hữu), have nghĩa là có, belong (thuộc về) và be. Những động từ này không thêm -ing, nên khi muốn nói tình trạng kéo dài bao lâu tính đến một mốc tương lai, ta dùng will have + V3: By Christmas, I'll have known Tom for ten years.",
+            "«been» ở cuối cụm «will have been», sau «have».",
+            "Đặt «will» trước «have» trong cụm «will have been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF8XR2NVR18X3R8BA7NK-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YF92FD80WJC0JEP67HXD",
+          "tokens": [
+            "By",
+            "the",
+            "time",
+            "the",
+            "contract",
+            "ends,",
+            "our",
+            "firm",
+            "have",
+            "will",
+            "been",
+            "their",
+            "partner",
+            "for",
+            "twelve",
+            "years."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "been will have",
+            "will have been",
+            "will been have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have been». Một số động từ không chỉ hành động mà chỉ tình trạng kéo dài, như know (biết, quen), own (sở hữu), have nghĩa là có, belong (thuộc về) và be. Những động từ này không thêm -ing, nên khi muốn nói tình trạng kéo dài bao lâu tính đến một mốc tương lai, ta dùng will have + V3: By Christmas, I'll have known Tom for ten years."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "know / own / have / be / belong → S + will have + V3 + for … (không dùng been + V-ing)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF8Y90YSDREPV3YCXZWN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Một số động từ không chỉ hành động mà chỉ tình trạng kéo dài, như know (biết, quen), own (sở hữu), have nghĩa là có, belong (thuộc về) và be. Những động từ này không thêm -ing, nên khi muốn nói tình trạng kéo dài bao lâu tính đến một mốc tương lai, ta dùng will have + V3: By Christmas, I'll have known Tom for ten years.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc know / own / have / be / belong → S + will have + V3 + for … (không dùng been + V-ing)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF8ZMKXNV1R6BS8K7Q6J": [
+            {
+              "start": 22,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF91F6BKT3YM46M3C7WJ": [
+            {
+              "start": 40,
+              "end": 54,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YF76Q1SM06HKGYS7S6CX",
+        "sourceKey": "mixed-01M9N7YF76Q1SM06HKGYS7S6CX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF76Q1SM06HKGYS7S6CX",
+        "sourceKey": "mixed-01M9N7YF76Q1SM06HKGYS7S6CX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF7MR0F2EGG97DHMBPSV",
+        "sourceKey": "mixed-01M9N7YF7MR0F2EGG97DHMBPSV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF7MR0F2EGG97DHMBPSV",
+        "sourceKey": "mixed-01M9N7YF7MR0F2EGG97DHMBPSV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF836853RA71AYV2W3W3",
+        "sourceKey": "mixed-01M9N7YF836853RA71AYV2W3W3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF836853RA71AYV2W3W3",
+        "sourceKey": "mixed-01M9N7YF836853RA71AYV2W3W3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF8GZ71HXPNXXKNPN7NV",
+        "sourceKey": "mixed-01M9N7YF8GZ71HXPNXXKNPN7NV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF8GZ71HXPNXXKNPN7NV",
+        "sourceKey": "mixed-01M9N7YF8GZ71HXPNXXKNPN7NV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF8XR2NVR18X3R8BA7NK",
+        "sourceKey": "mixed-01M9N7YF8XR2NVR18X3R8BA7NK-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF8XR2NVR18X3R8BA7NK",
+        "sourceKey": "mixed-01M9N7YF8XR2NVR18X3R8BA7NK-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

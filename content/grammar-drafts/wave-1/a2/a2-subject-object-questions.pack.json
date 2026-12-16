@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-subject-object-questions",
+  "lessonId": "01M9EYZ07G7DM5DRRPMHR1DDQ2",
+  "sourceSha256": "8bc987d1bb9614f3c77f96d341ef419b4924aac7e5f01408877331ababaabb1a",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ07HRMQV590ZV0YAAVYP",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ07HRMQV590ZV0YAAVYP-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ07PW80VVXEBYVZMTT0A",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "is waiting at",
+            "is at waiting",
+            "waiting is at",
+            "at is waiting"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is waiting at». Khi Who hoặc What hỏi về người hay vật thực hiện hành động, nó chính là chủ ngữ. Chỉ cần đặt Who / What vào chỗ của chủ ngữ, ngay trước động từ; câu giữ trật tự câu khẳng định và không mượn do, does, did. Động từ chia như với he, she, it: hiện tại đơn thêm -s (Who knows?), quá khứ dùng dạng quá khứ (Who called?), be là is hoặc was.",
+            "«at» đứng sau «waiting» theo trật tự «is waiting at».",
+            "Đặt «is» trước «waiting» trong cụm «is waiting at».",
+            "«at» ở cuối cụm «is waiting at», sau «waiting»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ07HRMQV590ZV0YAAVYP-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ07S02YEQ756TZPKMRW4",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "the didn't sign",
+            "didn't the sign",
+            "sign didn't the",
+            "didn't sign the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «didn't sign the», sau «sign».",
+            "«the» đứng sau «sign» theo trật tự «didn't sign the».",
+            "Đặt «didn't» trước «sign» trong cụm «didn't sign the».",
+            "Trong câu này dùng «didn't sign the». Khi Who hoặc What hỏi về người hay vật thực hiện hành động, nó chính là chủ ngữ. Chỉ cần đặt Who / What vào chỗ của chủ ngữ, ngay trước động từ; câu giữ trật tự câu khẳng định và không mượn do, does, did. Động từ chia như với he, she, it: hiện tại đơn thêm -s (Who knows?), quá khứ dùng dạng quá khứ (Who called?), be là is hoặc was."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ07HRMQV590ZV0YAAVYP-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ07TYH8QAZ3HQFAN0BNM",
+          "tokens": [
+            "Who",
+            "the",
+            "left",
+            "lights",
+            "on?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "left the lights",
+            "lights left the",
+            "left lights the"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «left» trước «the» trong cụm «left the lights». Khi Who hoặc What hỏi về người hay vật thực hiện hành động, nó chính là chủ ngữ. Chỉ cần đặt Who / What vào chỗ của chủ ngữ, ngay trước động từ; câu giữ trật tự câu khẳng định và không mượn do, does, did. Động từ chia như với he, she, it: hiện tại đơn thêm -s (Who knows?), quá khứ dùng dạng quá khứ (Who called?), be là is hoặc was."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Who / What + V (+ O)?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ07KEP3SQPCVKY4SDFAG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi Who hoặc What hỏi về người hay vật thực hiện hành động, nó chính là chủ ngữ. Chỉ cần đặt Who / What vào chỗ của chủ ngữ, ngay trước động từ; câu giữ trật tự câu khẳng định và không mượn do, does, did. Động từ chia như với he, she, it: hiện tại đơn thêm -s (Who knows?), quá khứ dùng dạng quá khứ (Who called?), be là is hoặc was.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Who / What + V (+ O)?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ07PW80VVXEBYVZMTT0A": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ07S02YEQ756TZPKMRW4": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ07TYH8QAZ3HQFAN0BNM": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ08H5J19HWK216DNASG6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ08H5J19HWK216DNASG6-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ08QDRNWE5NF5EK1JMD7",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "did you do",
+            "did do you",
+            "do did you",
+            "you did do"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «did you do». Khi Who hoặc What hỏi về người hay vật chịu tác động của hành động, nó là tân ngữ và câu đã có chủ ngữ riêng (you, she, your boss…). Who / What vẫn đứng đầu câu, phần sau theo trật tự câu hỏi: với động từ thường, thêm do, does (hiện tại) hoặc did (quá khứ) trước chủ ngữ, rồi đến động từ nguyên thể. Câu có be hoặc can thì đưa be, can lên trước chủ ngữ, không mượn do.",
+            "«do» đứng sau «you» theo trật tự «did you do».",
+            "«do» ở cuối cụm «did you do», sau «you».",
+            "Đặt «did» trước «you» trong cụm «did you do»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ08H5J19HWK216DNASG6-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ08J618JWF4NK6XDX9C5",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you did meet",
+            "did you meet",
+            "meet did you",
+            "did meet you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «did» trước «you» trong cụm «did you meet».",
+            "Trong câu này dùng «did you meet». Khi Who hoặc What hỏi về người hay vật chịu tác động của hành động, nó là tân ngữ và câu đã có chủ ngữ riêng (you, she, your boss…). Who / What vẫn đứng đầu câu, phần sau theo trật tự câu hỏi: với động từ thường, thêm do, does (hiện tại) hoặc did (quá khứ) trước chủ ngữ, rồi đến động từ nguyên thể. Câu có be hoặc can thì đưa be, can lên trước chủ ngữ, không mượn do.",
+            "«meet» ở cuối cụm «did you meet», sau «you».",
+            "«meet» đứng sau «you» theo trật tự «did you meet»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ08H5J19HWK216DNASG6-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ08KEK1T1TP5RM0TC9SC",
+          "tokens": [
+            "What",
+            "your",
+            "does",
+            "manager",
+            "want?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "does manager your",
+            "does your manager",
+            "manager does your"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «does» trước «your» trong cụm «does your manager». Khi Who hoặc What hỏi về người hay vật chịu tác động của hành động, nó là tân ngữ và câu đã có chủ ngữ riêng (you, she, your boss…). Who / What vẫn đứng đầu câu, phần sau theo trật tự câu hỏi: với động từ thường, thêm do, does (hiện tại) hoặc did (quá khứ) trước chủ ngữ, rồi đến động từ nguyên thể. Câu có be hoặc can thì đưa be, can lên trước chủ ngữ, không mượn do."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Who / What + do / does / did + S + V? · Who / What + be / can + S …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ08J618JWF4NK6XDX9C5",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi Who hoặc What hỏi về người hay vật chịu tác động của hành động, nó là tân ngữ và câu đã có chủ ngữ riêng (you, she, your boss…). Who / What vẫn đứng đầu câu, phần sau theo trật tự câu hỏi: với động từ thường, thêm do, does (hiện tại) hoặc did (quá khứ) trước chủ ngữ, rồi đến động từ nguyên thể. Câu có be hoặc can thì đưa be, can lên trước chủ ngữ, không mượn do.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Who / What + do / does / did + S + V? · Who / What + be / can + S …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ08QDRNWE5NF5EK1JMD7": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ08J618JWF4NK6XDX9C5": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ08KEK1T1TP5RM0TC9SC": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ09D3S633K94G6V07PH5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ09D3S633K94G6V07PH5-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ09FG3K3AVPF5F1DPB1K",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "you did have",
+            "did you have",
+            "did have you",
+            "have did you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «did» trước «you» trong cụm «did you have».",
+            "Trong câu này dùng «did you have». Khi Who hoặc What hỏi về người hay vật đứng sau một giới từ (with, for, about, at, to, of…), Who / What lên đầu câu còn giới từ ở lại đúng chỗ của nó trong câu trả lời, thường là cuối câu hỏi: I went with Tom → Who did you go with? Cách này dùng cho cả câu có do, does, did lẫn câu có be: What are you looking for?",
+            "«have» đứng sau «you» theo trật tự «did you have».",
+            "«have» ở cuối cụm «did you have», sau «you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ09D3S633K94G6V07PH5-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ09GERWZJVDVD2FJ29GY",
+          "blankStart": 5,
+          "blankEnd": 20,
+          "options": [
+            "waiting are you",
+            "you are waiting",
+            "are you waiting",
+            "are waiting you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«waiting» ở cuối cụm «are you waiting», sau «you».",
+            "Đặt «are» trước «you» trong cụm «are you waiting».",
+            "Trong câu này dùng «are you waiting». Khi Who hoặc What hỏi về người hay vật đứng sau một giới từ (with, for, about, at, to, of…), Who / What lên đầu câu còn giới từ ở lại đúng chỗ của nó trong câu trả lời, thường là cuối câu hỏi: I went with Tom → Who did you go with? Cách này dùng cho cả câu có do, does, did lẫn câu có be: What are you looking for?",
+            "«waiting» đứng sau «you» theo trật tự «are you waiting»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ09D3S633K94G6V07PH5-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ09H46GQAR9NB8MNV80R",
+          "tokens": [
+            "What",
+            "the",
+            "is",
+            "meeting",
+            "about?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is meeting the",
+            "is the meeting",
+            "meeting is the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «the» trong cụm «is the meeting». Khi Who hoặc What hỏi về người hay vật đứng sau một giới từ (with, for, about, at, to, of…), Who / What lên đầu câu còn giới từ ở lại đúng chỗ của nó trong câu trả lời, thường là cuối câu hỏi: I went with Tom → Who did you go with? Cách này dùng cho cả câu có do, does, did lẫn câu có be: What are you looking for?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Who / What + trợ động từ / be + S + (V) + giới từ?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ09FG3K3AVPF5F1DPB1K",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi Who hoặc What hỏi về người hay vật đứng sau một giới từ (with, for, about, at, to, of…), Who / What lên đầu câu còn giới từ ở lại đúng chỗ của nó trong câu trả lời, thường là cuối câu hỏi: I went with Tom → Who did you go with? Cách này dùng cho cả câu có do, does, did lẫn câu có be: What are you looking for?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Who / What + trợ động từ / be + S + (V) + giới từ?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ09FG3K3AVPF5F1DPB1K": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ09GERWZJVDVD2FJ29GY": [
+            {
+              "start": 5,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ09H46GQAR9NB8MNV80R": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0A78PX1MX62ZDSG7S3G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0A78PX1MX62ZDSG7S3G-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ0ACNHG3YRFCJ52YWYG8",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "did the storm",
+            "the did storm",
+            "did storm the",
+            "storm did the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «did the storm». Để biết Who / What là chủ ngữ hay tân ngữ, hãy nghĩ tới câu trả lời. Nếu người được hỏi đứng ở vị trí chủ ngữ của câu trả lời (Lan phoned Minh → Who phoned Minh?), câu hỏi không có do, does, did. Nếu người đó đứng sau động từ (Lan phoned Minh → Who did Lan phone?), câu hỏi cần trợ động từ và có một chủ ngữ khác.",
+            "Đặt «did» trước «the» trong cụm «did the storm».",
+            "«storm» đứng sau «the» theo trật tự «did the storm».",
+            "«storm» ở cuối cụm «did the storm», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0A78PX1MX62ZDSG7S3G-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ0AHERPQD8VDFQ1ZVRMA",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "the did manager",
+            "did manager the",
+            "did the manager",
+            "manager did the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «did» trước «the» trong cụm «did the manager».",
+            "«manager» đứng sau «the» theo trật tự «did the manager».",
+            "Trong câu này dùng «did the manager». Để biết Who / What là chủ ngữ hay tân ngữ, hãy nghĩ tới câu trả lời. Nếu người được hỏi đứng ở vị trí chủ ngữ của câu trả lời (Lan phoned Minh → Who phoned Minh?), câu hỏi không có do, does, did. Nếu người đó đứng sau động từ (Lan phoned Minh → Who did Lan phone?), câu hỏi cần trợ động từ và có một chủ ngữ khác.",
+            "«manager» ở cuối cụm «did the manager», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0A78PX1MX62ZDSG7S3G-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ0AJPZHGTG6A0N48SEJK",
+          "tokens": [
+            "What",
+            "the",
+            "did",
+            "customer",
+            "order?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "customer did the",
+            "did customer the",
+            "did the customer"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «did» trước «the» trong cụm «did the customer». Để biết Who / What là chủ ngữ hay tân ngữ, hãy nghĩ tới câu trả lời. Nếu người được hỏi đứng ở vị trí chủ ngữ của câu trả lời (Lan phoned Minh → Who phoned Minh?), câu hỏi không có do, does, did. Nếu người đó đứng sau động từ (Lan phoned Minh → Who did Lan phone?), câu hỏi cần trợ động từ và có một chủ ngữ khác."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Who + V + O? (chủ ngữ) ↔ Who + did + S + V? (tân ngữ)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0A8R1XPSTMBQDKBXDSV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để biết Who / What là chủ ngữ hay tân ngữ, hãy nghĩ tới câu trả lời. Nếu người được hỏi đứng ở vị trí chủ ngữ của câu trả lời (Lan phoned Minh → Who phoned Minh?), câu hỏi không có do, does, did. Nếu người đó đứng sau động từ (Lan phoned Minh → Who did Lan phone?), câu hỏi cần trợ động từ và có một chủ ngữ khác.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Who + V + O? (chủ ngữ) ↔ Who + did + S + V? (tân ngữ)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0ACNHG3YRFCJ52YWYG8": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ07HRMQV590ZV0YAAVYP",
+        "sourceKey": "mixed-01M9EYZ07HRMQV590ZV0YAAVYP-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ07HRMQV590ZV0YAAVYP",
+        "sourceKey": "mixed-01M9EYZ07HRMQV590ZV0YAAVYP-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ08H5J19HWK216DNASG6",
+        "sourceKey": "mixed-01M9EYZ08H5J19HWK216DNASG6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ08H5J19HWK216DNASG6",
+        "sourceKey": "mixed-01M9EYZ08H5J19HWK216DNASG6-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ09D3S633K94G6V07PH5",
+        "sourceKey": "mixed-01M9EYZ09D3S633K94G6V07PH5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ09D3S633K94G6V07PH5",
+        "sourceKey": "mixed-01M9EYZ09D3S633K94G6V07PH5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0A78PX1MX62ZDSG7S3G",
+        "sourceKey": "mixed-01M9EYZ0A78PX1MX62ZDSG7S3G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0A78PX1MX62ZDSG7S3G",
+        "sourceKey": "mixed-01M9EYZ0A78PX1MX62ZDSG7S3G-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

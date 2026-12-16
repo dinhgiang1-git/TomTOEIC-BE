@@ -1,0 +1,627 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-but-for-otherwise",
+  "lessonId": "01M9QYAMK45A3AGCCMK81BAKWY",
+  "sourceSha256": "90ff721214bcdff47a69666272a04455363b285d13caae21a7af4d97c3573427",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMK5C85BKY2DTSCBAYDM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMK5C85BKY2DTSCBAYDM-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMK7AFVSZVP2WCPX9W7J",
+          "blankStart": 30,
+          "blankEnd": 41,
+          "options": [
+            "send we may",
+            "may we send",
+            "we may send",
+            "we send may"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«send» ở cuối cụm «we may send», sau «may».",
+            "Đặt «we» trước «may» trong cụm «we may send».",
+            "Trong câu này dùng «we may send». Without còn dùng cho điều có thể xảy ra thật, không phải tưởng tượng: nếu thiếu một thứ hoặc không làm một việc thì chuyện gì sẽ đến. Vế kết quả dùng will, can, may + V như câu điều kiện loại 1, hoặc thì hiện tại đơn nếu đó là điều lúc nào cũng đúng. Sau without có thể là danh từ hoặc V-ing: You won't get a refund without the receipt.",
+            "«send» đứng sau «may» theo trật tự «we may send»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMK5C85BKY2DTSCBAYDM-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMK7AFVSZVP2WCPX9W7K",
+          "blankStart": 7,
+          "blankEnd": 25,
+          "options": [
+            "enough die without",
+            "die enough without",
+            "without die enough",
+            "die without enough"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«enough» ở cuối cụm «die without enough», sau «without».",
+            "«enough» đứng sau «without» theo trật tự «die without enough».",
+            "Đặt «die» trước «without» trong cụm «die without enough».",
+            "Trong câu này dùng «die without enough». Without còn dùng cho điều có thể xảy ra thật, không phải tưởng tượng: nếu thiếu một thứ hoặc không làm một việc thì chuyện gì sẽ đến. Vế kết quả dùng will, can, may + V như câu điều kiện loại 1, hoặc thì hiện tại đơn nếu đó là điều lúc nào cũng đúng. Sau without có thể là danh từ hoặc V-ing: You won't get a refund without the receipt."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMK5C85BKY2DTSCBAYDM-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMK8DT7ZTM4M4AH9J077",
+          "tokens": [
+            "Can",
+            "I",
+            "enter",
+            "the",
+            "without",
+            "building",
+            "a",
+            "staff",
+            "card?"
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "a building without",
+            "building a without",
+            "building without a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «building» trước «without» trong cụm «building without a». Without còn dùng cho điều có thể xảy ra thật, không phải tưởng tượng: nếu thiếu một thứ hoặc không làm một việc thì chuyện gì sẽ đến. Vế kết quả dùng will, can, may + V như câu điều kiện loại 1, hoặc thì hiện tại đơn nếu đó là điều lúc nào cũng đúng. Sau without có thể là danh từ hoặc V-ing: You won't get a refund without the receipt."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "without + N / V-ing, S + will / can / may + V · S + V (hiện tại đơn) + without + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMK5C85BKY2DTSCBAYDN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Without còn dùng cho điều có thể xảy ra thật, không phải tưởng tượng: nếu thiếu một thứ hoặc không làm một việc thì chuyện gì sẽ đến. Vế kết quả dùng will, can, may + V như câu điều kiện loại 1, hoặc thì hiện tại đơn nếu đó là điều lúc nào cũng đúng. Sau without có thể là danh từ hoặc V-ing: You won't get a refund without the receipt.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc without + N / V-ing, S + will / can / may + V · S + V (hiện tại đơn) + without + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMK7AFVSZVP2WCPX9W7J": [
+            {
+              "start": 30,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMK7AFVSZVP2WCPX9W7K": [
+            {
+              "start": 7,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMK8DT7ZTM4M4AH9J077": [
+            {
+              "start": 16,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMKK8D557HN4SSH42HF7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMKK8D557HN4SSH42HF7-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMKMTS1DRMGJ6JSK0TME",
+          "blankStart": 35,
+          "blankEnd": 50,
+          "options": [
+            "office be would",
+            "office would be",
+            "would office be",
+            "be office would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«be» đứng sau «would» theo trật tự «office would be».",
+            "Trong câu này dùng «office would be». Dùng để tưởng tượng hiện tại hoặc sắp tới sẽ khác ra sao nếu không có một người hay một thứ đang có thật. Vế kết quả dùng would, could hoặc might + V nguyên thể, giống câu điều kiện loại 2. Ví dụ: Without my glasses, I couldn't read this contract, nghĩa là If I didn't have my glasses, I couldn't read this contract.",
+            "Đặt «office» trước «would» trong cụm «office would be».",
+            "«be» ở cuối cụm «office would be», sau «would»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMKK8D557HN4SSH42HF7-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMKPV1MKAQVAZHCYW93C",
+          "blankStart": 35,
+          "blankEnd": 49,
+          "options": [
+            "might shop not",
+            "not shop might",
+            "shop not might",
+            "shop might not"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «shop» trước «might» trong cụm «shop might not».",
+            "«not» ở cuối cụm «shop might not», sau «might».",
+            "«not» đứng sau «might» theo trật tự «shop might not».",
+            "Trong câu này dùng «shop might not». Dùng để tưởng tượng hiện tại hoặc sắp tới sẽ khác ra sao nếu không có một người hay một thứ đang có thật. Vế kết quả dùng would, could hoặc might + V nguyên thể, giống câu điều kiện loại 2. Ví dụ: Without my glasses, I couldn't read this contract, nghĩa là If I didn't have my glasses, I couldn't read this contract."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMKK8D557HN4SSH42HF7-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMKPV1MKAQVAZHCYW93D",
+          "tokens": [
+            "What",
+            "would",
+            "you",
+            "without",
+            "do",
+            "your",
+            "assistant?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "your do without",
+            "do your without",
+            "do without your"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «do» trước «without» trong cụm «do without your». Dùng để tưởng tượng hiện tại hoặc sắp tới sẽ khác ra sao nếu không có một người hay một thứ đang có thật. Vế kết quả dùng would, could hoặc might + V nguyên thể, giống câu điều kiện loại 2. Ví dụ: Without my glasses, I couldn't read this contract, nghĩa là If I didn't have my glasses, I couldn't read this contract."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "but for / without + N, S + would / could / might + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMKMTS1DRMGJ6JSK0TMD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng để tưởng tượng hiện tại hoặc sắp tới sẽ khác ra sao nếu không có một người hay một thứ đang có thật. Vế kết quả dùng would, could hoặc might + V nguyên thể, giống câu điều kiện loại 2. Ví dụ: Without my glasses, I couldn't read this contract, nghĩa là If I didn't have my glasses, I couldn't read this contract.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc but for / without + N, S + would / could / might + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMKMTS1DRMGJ6JSK0TME": [
+            {
+              "start": 35,
+              "end": 50,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMKPV1MKAQVAZHCYW93C": [
+            {
+              "start": 35,
+              "end": 49,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMKPV1MKAQVAZHCYW93D": [
+            {
+              "start": 15,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMM1RVZB6ADH4P0KH1ZB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMM1RVZB6ADH4P0KH1ZB-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMM1RVZB6ADH4P0KH1ZC",
+          "blankStart": 19,
+          "blankEnd": 31,
+          "options": [
+            "I have would",
+            "have I would",
+            "I would have",
+            "would I have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» đứng sau «would» theo trật tự «I would have».",
+            "«have» ở cuối cụm «I would have», sau «would».",
+            "Trong câu này dùng «I would have». Dùng khi nhìn lại một việc đã xảy ra và muốn nói rằng nếu không có một người hay một việc nào đó thì kết quả đã khác. Bạn đặt but for hoặc without trước danh từ hay đại từ, thay cho cả một vế If… hadn't…. Vế kết quả dùng would have + V3 như câu điều kiện loại 3: But for your help, I would have missed the deadline, nghĩa là If you hadn't helped me, I would have missed the deadline.",
+            "Đặt «I» trước «would» trong cụm «I would have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMM1RVZB6ADH4P0KH1ZB-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMM2EVQAQNZX5R57FN1B",
+          "blankStart": 17,
+          "blankEnd": 30,
+          "options": [
+            "have we would",
+            "we have would",
+            "would we have",
+            "we would have"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«have» ở cuối cụm «we would have», sau «would».",
+            "«have» đứng sau «would» theo trật tự «we would have».",
+            "Đặt «we» trước «would» trong cụm «we would have».",
+            "Trong câu này dùng «we would have». Dùng khi nhìn lại một việc đã xảy ra và muốn nói rằng nếu không có một người hay một việc nào đó thì kết quả đã khác. Bạn đặt but for hoặc without trước danh từ hay đại từ, thay cho cả một vế If… hadn't…. Vế kết quả dùng would have + V3 như câu điều kiện loại 3: But for your help, I would have missed the deadline, nghĩa là If you hadn't helped me, I would have missed the deadline."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMM1RVZB6ADH4P0KH1ZB-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMM3B6W51EQ02Q1E5B21",
+          "tokens": [
+            "But",
+            "for",
+            "the",
+            "heavy",
+            "rain,",
+            "the",
+            "outdoor",
+            "would",
+            "event",
+            "have",
+            "been",
+            "a",
+            "great",
+            "success."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "event would have",
+            "event have would",
+            "have event would"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «event» trước «would» trong cụm «event would have». Dùng khi nhìn lại một việc đã xảy ra và muốn nói rằng nếu không có một người hay một việc nào đó thì kết quả đã khác. Bạn đặt but for hoặc without trước danh từ hay đại từ, thay cho cả một vế If… hadn't…. Vế kết quả dùng would have + V3 như câu điều kiện loại 3: But for your help, I would have missed the deadline, nghĩa là If you hadn't helped me, I would have missed the deadline."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "but for / without + N, S + would (not) have V3 · S + would have V3 + without + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMM1RVZB6ADH4P0KH1ZC",
+        "anchorSpans": [
+          {
+            "start": 19,
+            "end": 31,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng khi nhìn lại một việc đã xảy ra và muốn nói rằng nếu không có một người hay một việc nào đó thì kết quả đã khác. Bạn đặt but for hoặc without trước danh từ hay đại từ, thay cho cả một vế If… hadn't…. Vế kết quả dùng would have + V3 như câu điều kiện loại 3: But for your help, I would have missed the deadline, nghĩa là If you hadn't helped me, I would have missed the deadline.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc but for / without + N, S + would (not) have V3 · S + would have V3 + without + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMM1RVZB6ADH4P0KH1ZC": [
+            {
+              "start": 19,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMM2EVQAQNZX5R57FN1B": [
+            {
+              "start": 17,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMM3B6W51EQ02Q1E5B21": [
+            {
+              "start": 36,
+              "end": 52,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMMF9EQG4CVDE2N4NKWN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMMF9EQG4CVDE2N4NKWN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMMGJES0HY80P85VTY5F",
+          "blankStart": 22,
+          "blankEnd": 35,
+          "options": [
+            "we'll or else",
+            "or we'll else",
+            "else or we'll",
+            "or else we'll"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«we'll» ở cuối cụm «or else we'll», sau «else».",
+            "«we'll» đứng sau «else» theo trật tự «or else we'll».",
+            "Đặt «or» trước «else» trong cụm «or else we'll».",
+            "Trong câu này dùng «or else we'll». Khi nói một việc cần làm hoặc nên làm, rồi muốn cảnh báo chuyện gì sẽ xảy ra nếu không làm, bạn mở đầu vế sau bằng otherwise hoặc or else, nghĩa là nếu không thì. Điều kiện đã nằm sẵn ở vế đầu, nên vế sau chỉ cần nói hậu quả, thường với will, can, might + V. Ví dụ: Leave now; otherwise you'll miss the train."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMMF9EQG4CVDE2N4NKWN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMMJBPSKJ8BE3SEAY005",
+          "blankStart": 18,
+          "blankEnd": 32,
+          "options": [
+            "or you'll else",
+            "or else you'll",
+            "you'll or else",
+            "else or you'll"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«you'll» đứng sau «else» theo trật tự «or else you'll».",
+            "Trong câu này dùng «or else you'll». Khi nói một việc cần làm hoặc nên làm, rồi muốn cảnh báo chuyện gì sẽ xảy ra nếu không làm, bạn mở đầu vế sau bằng otherwise hoặc or else, nghĩa là nếu không thì. Điều kiện đã nằm sẵn ở vế đầu, nên vế sau chỉ cần nói hậu quả, thường với will, can, might + V. Ví dụ: Leave now; otherwise you'll miss the train.",
+            "«you'll» ở cuối cụm «or else you'll», sau «else».",
+            "Đặt «or» trước «else» trong cụm «or else you'll»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMMF9EQG4CVDE2N4NKWN-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMMMCCPMRNHAW4N9RS64",
+          "tokens": [
+            "Write",
+            "the",
+            "address",
+            "clearly,",
+            "else",
+            "or",
+            "the",
+            "courier",
+            "might",
+            "not",
+            "find",
+            "the",
+            "house."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "or else the",
+            "the or else",
+            "or the else"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «or» trước «else» trong cụm «or else the». Khi nói một việc cần làm hoặc nên làm, rồi muốn cảnh báo chuyện gì sẽ xảy ra nếu không làm, bạn mở đầu vế sau bằng otherwise hoặc or else, nghĩa là nếu không thì. Điều kiện đã nằm sẵn ở vế đầu, nên vế sau chỉ cần nói hậu quả, thường với will, can, might + V. Ví dụ: Leave now; otherwise you'll miss the train."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V; otherwise S + will / can / might + V · S + V, or else S + will + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMMF9EQG4CVDE2N4NKWP",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói một việc cần làm hoặc nên làm, rồi muốn cảnh báo chuyện gì sẽ xảy ra nếu không làm, bạn mở đầu vế sau bằng otherwise hoặc or else, nghĩa là nếu không thì. Điều kiện đã nằm sẵn ở vế đầu, nên vế sau chỉ cần nói hậu quả, thường với will, can, might + V. Ví dụ: Leave now; otherwise you'll miss the train.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V; otherwise S + will / can / might + V · S + V, or else S + will + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMMGJES0HY80P85VTY5F": [
+            {
+              "start": 22,
+              "end": 35,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMMJBPSKJ8BE3SEAY005": [
+            {
+              "start": 18,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMMWX1JJAC2T0Q46ZDZX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMMWX1JJAC2T0Q46ZDZX-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMMXKZT5ASAKBQFY3HNN",
+          "blankStart": 34,
+          "blankEnd": 46,
+          "options": [
+            "have I would",
+            "I would have",
+            "would I have",
+            "I have would"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«have» ở cuối cụm «I would have», sau «would».",
+            "Trong câu này dùng «I would have». Otherwise và or else còn dùng sau một sự thật, để tưởng tượng mọi chuyện sẽ khác thế nào nếu sự thật ấy không như vậy. Kết quả tưởng tượng trong quá khứ dùng would, could, might have + V3; kết quả tưởng tượng ở bây giờ dùng would, could + V. Ví dụ: I was ill; otherwise I would have come to your party, ở đây otherwise nghĩa là nếu tôi không ốm.",
+            "Đặt «I» trước «would» trong cụm «I would have».",
+            "«have» đứng sau «would» theo trật tự «I would have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMMWX1JJAC2T0Q46ZDZX-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMMYWKEPXBNH9ZQZ0V8F",
+          "blankStart": 43,
+          "blankEnd": 60,
+          "options": [
+            "client have would",
+            "have client would",
+            "client would have",
+            "would client have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» đứng sau «would» theo trật tự «client would have».",
+            "«have» ở cuối cụm «client would have», sau «would».",
+            "Trong câu này dùng «client would have». Otherwise và or else còn dùng sau một sự thật, để tưởng tượng mọi chuyện sẽ khác thế nào nếu sự thật ấy không như vậy. Kết quả tưởng tượng trong quá khứ dùng would, could, might have + V3; kết quả tưởng tượng ở bây giờ dùng would, could + V. Ví dụ: I was ill; otherwise I would have come to your party, ở đây otherwise nghĩa là nếu tôi không ốm.",
+            "Đặt «client» trước «would» trong cụm «client would have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMMWX1JJAC2T0Q46ZDZX-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9QYAMN0CM83EWJDMFFJH2WV",
+          "tokens": [
+            "The",
+            "shop",
+            "was",
+            "closed;",
+            "otherwise",
+            "would",
+            "I",
+            "have",
+            "bought",
+            "you",
+            "a",
+            "present."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "I have would",
+            "have I would",
+            "I would have"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «I» trước «would» trong cụm «I would have». Otherwise và or else còn dùng sau một sự thật, để tưởng tượng mọi chuyện sẽ khác thế nào nếu sự thật ấy không như vậy. Kết quả tưởng tượng trong quá khứ dùng would, could, might have + V3; kết quả tưởng tượng ở bây giờ dùng would, could + V. Ví dụ: I was ill; otherwise I would have come to your party, ở đây otherwise nghĩa là nếu tôi không ốm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (sự thật); otherwise S + would have V3 · S + V (sự thật); otherwise S + would + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMMXKZT5ASAKBQFY3HNN",
+        "anchorSpans": [
+          {
+            "start": 34,
+            "end": 46,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Otherwise và or else còn dùng sau một sự thật, để tưởng tượng mọi chuyện sẽ khác thế nào nếu sự thật ấy không như vậy. Kết quả tưởng tượng trong quá khứ dùng would, could, might have + V3; kết quả tưởng tượng ở bây giờ dùng would, could + V. Ví dụ: I was ill; otherwise I would have come to your party, ở đây otherwise nghĩa là nếu tôi không ốm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (sự thật); otherwise S + would have V3 · S + V (sự thật); otherwise S + would + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMMXKZT5ASAKBQFY3HNN": [
+            {
+              "start": 34,
+              "end": 46,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMMYWKEPXBNH9ZQZ0V8F": [
+            {
+              "start": 43,
+              "end": 60,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMK5C85BKY2DTSCBAYDM",
+        "sourceKey": "mixed-01M9QYAMK5C85BKY2DTSCBAYDM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMK5C85BKY2DTSCBAYDM",
+        "sourceKey": "mixed-01M9QYAMK5C85BKY2DTSCBAYDM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMKK8D557HN4SSH42HF7",
+        "sourceKey": "mixed-01M9QYAMKK8D557HN4SSH42HF7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMKK8D557HN4SSH42HF7",
+        "sourceKey": "mixed-01M9QYAMKK8D557HN4SSH42HF7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMM1RVZB6ADH4P0KH1ZB",
+        "sourceKey": "mixed-01M9QYAMM1RVZB6ADH4P0KH1ZB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMM1RVZB6ADH4P0KH1ZB",
+        "sourceKey": "mixed-01M9QYAMM1RVZB6ADH4P0KH1ZB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMMF9EQG4CVDE2N4NKWN",
+        "sourceKey": "mixed-01M9QYAMMF9EQG4CVDE2N4NKWN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMMF9EQG4CVDE2N4NKWN",
+        "sourceKey": "mixed-01M9QYAMMF9EQG4CVDE2N4NKWN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMMWX1JJAC2T0Q46ZDZX",
+        "sourceKey": "mixed-01M9QYAMMWX1JJAC2T0Q46ZDZX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMMWX1JJAC2T0Q46ZDZX",
+        "sourceKey": "mixed-01M9QYAMMWX1JJAC2T0Q46ZDZX-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

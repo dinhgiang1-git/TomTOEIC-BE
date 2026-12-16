@@ -1,0 +1,1078 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-must-mustnt-be-allowed-to",
+  "lessonId": "01M9EYZ2871NY5FSJ0S2Y0VMMV",
+  "sourceSha256": "da9d7f5e174fdc2a85203671d562f2a0437891454cff4af15d98aa65b28ff945",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ2884RRHJHGF7VRXKJ5A",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2884RRHJHGF7VRXKJ5A-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ289JDEZEJF44YZX25R8",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "visitors must sign",
+            "visitors sign must",
+            "must visitors sign",
+            "sign visitors must"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «visitors must sign». Must nói một việc phải làm. Hai trường hợp hay gặp: nội quy, luật lệ ở công ty, trường học, nơi công cộng; và việc chính người nói thấy cần, như khi tự nhắc mình hoặc dặn người nghe điều quan trọng. Must giữ nguyên với mọi chủ ngữ, không thêm -s, và đi thẳng với động từ dạng gốc, không có to.",
+            "«sign» đứng sau «must» theo trật tự «visitors must sign».",
+            "Đặt «visitors» trước «must» trong cụm «visitors must sign».",
+            "«sign» ở cuối cụm «visitors must sign», sau «must»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2884RRHJHGF7VRXKJ5A-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ28EW66YBCQ56KCNTA2S",
+          "blankStart": 6,
+          "blankEnd": 23,
+          "options": [
+            "must guests check",
+            "guests check must",
+            "check guests must",
+            "guests must check"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «guests» trước «must» trong cụm «guests must check».",
+            "«check» đứng sau «must» theo trật tự «guests must check».",
+            "«check» ở cuối cụm «guests must check», sau «must».",
+            "Trong câu này dùng «guests must check». Must nói một việc phải làm. Hai trường hợp hay gặp: nội quy, luật lệ ở công ty, trường học, nơi công cộng; và việc chính người nói thấy cần, như khi tự nhắc mình hoặc dặn người nghe điều quan trọng. Must giữ nguyên với mọi chủ ngữ, không thêm -s, và đi thẳng với động từ dạng gốc, không có to."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2884RRHJHGF7VRXKJ5A-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ28MBN5NEGTDE7EJ4W3N",
+          "tokens": [
+            "All",
+            "must",
+            "workers",
+            "wear",
+            "a",
+            "helmet",
+            "on",
+            "the",
+            "building",
+            "site."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "wear workers must",
+            "workers must wear",
+            "workers wear must"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «workers» trước «must» trong cụm «workers must wear». Must nói một việc phải làm. Hai trường hợp hay gặp: nội quy, luật lệ ở công ty, trường học, nơi công cộng; và việc chính người nói thấy cần, như khi tự nhắc mình hoặc dặn người nghe điều quan trọng. Must giữ nguyên với mọi chủ ngữ, không thêm -s, và đi thẳng với động từ dạng gốc, không có to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ289JDEZEJF44YZX25R8",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Must nói một việc phải làm. Hai trường hợp hay gặp: nội quy, luật lệ ở công ty, trường học, nơi công cộng; và việc chính người nói thấy cần, như khi tự nhắc mình hoặc dặn người nghe điều quan trọng. Must giữ nguyên với mọi chủ ngữ, không thêm -s, và đi thẳng với động từ dạng gốc, không có to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ289JDEZEJF44YZX25R8": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ28EW66YBCQ56KCNTA2S": [
+            {
+              "start": 6,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ28WVN7Z1CJ9ZY2NPFAC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ28WVN7Z1CJ9ZY2NPFAC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ28X7M26D1X9MYP8J7G7",
+          "blankStart": 6,
+          "blankEnd": 20,
+          "options": [
+            "must share not",
+            "share must not",
+            "not must share",
+            "must not share"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«share» đứng sau «not» theo trật tự «must not share».",
+            "«share» ở cuối cụm «must not share», sau «not».",
+            "Đặt «must» trước «not» trong cụm «must not share».",
+            "Trong câu này dùng «must not share». Muốn nói một việc bị cấm, thêm not sau must: must not, viết gọn là mustn't. Mustn't hay dùng khi nói và viết thân mật; must not hay gặp trong nội quy, biển báo. Nghĩa là không được làm, vì làm thì sai quy định hoặc có hại. Mustn't đọc là /ˈmʌsnt/, chữ t đầu không đọc."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ28WVN7Z1CJ9ZY2NPFAC-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ29010QMWT9W48RG62P1",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "must not stand",
+            "stand must not",
+            "not must stand",
+            "must stand not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «must not stand». Muốn nói một việc bị cấm, thêm not sau must: must not, viết gọn là mustn't. Mustn't hay dùng khi nói và viết thân mật; must not hay gặp trong nội quy, biển báo. Nghĩa là không được làm, vì làm thì sai quy định hoặc có hại. Mustn't đọc là /ˈmʌsnt/, chữ t đầu không đọc.",
+            "«stand» ở cuối cụm «must not stand», sau «not».",
+            "Đặt «must» trước «not» trong cụm «must not stand».",
+            "«stand» đứng sau «not» theo trật tự «must not stand»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ28WVN7Z1CJ9ZY2NPFAC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ29201X0VQPCSYDE1X1B",
+          "tokens": [
+            "Visitors",
+            "not",
+            "must",
+            "feed",
+            "the",
+            "animals."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "must not feed",
+            "feed must not",
+            "must feed not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «must» trước «not» trong cụm «must not feed». Muốn nói một việc bị cấm, thêm not sau must: must not, viết gọn là mustn't. Mustn't hay dùng khi nói và viết thân mật; must not hay gặp trong nội quy, biển báo. Nghĩa là không được làm, vì làm thì sai quy định hoặc có hại. Mustn't đọc là /ˈmʌsnt/, chữ t đầu không đọc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + mustn't / must not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ28X7M26D1X9MYP8J7G6",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn nói một việc bị cấm, thêm not sau must: must not, viết gọn là mustn't. Mustn't hay dùng khi nói và viết thân mật; must not hay gặp trong nội quy, biển báo. Nghĩa là không được làm, vì làm thì sai quy định hoặc có hại. Mustn't đọc là /ˈmʌsnt/, chữ t đầu không đọc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + mustn't / must not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ28X7M26D1X9MYP8J7G7": [
+            {
+              "start": 6,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ29010QMWT9W48RG62P1": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ29DVYSRN3KY4S4XMGB1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ29DVYSRN3KY4S4XMGB1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ29EE80C8SPHVKVS8GBD",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "may smoke not",
+            "smoke may not",
+            "may not smoke",
+            "not may smoke"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«smoke» đứng sau «not» theo trật tự «may not smoke».",
+            "«smoke» ở cuối cụm «may not smoke», sau «not».",
+            "Trong câu này dùng «may not smoke». Trong nội quy và thông báo, may dùng để nói một việc được phép, may not để nói một việc không được phép. May trang trọng hơn can nên hợp với văn bản của công ty, khách sạn, bảo tàng, hãng bay. May là động từ khuyết thiếu: giữ nguyên với mọi chủ ngữ, không thêm -s, đi với động từ dạng gốc không to.",
+            "Đặt «may» trước «not» trong cụm «may not smoke»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ29DVYSRN3KY4S4XMGB1-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ29GM62F9VKTDHEMY2FQ",
+          "blankStart": 11,
+          "blankEnd": 24,
+          "options": [
+            "may leave not",
+            "not may leave",
+            "leave may not",
+            "may not leave"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«leave» đứng sau «not» theo trật tự «may not leave».",
+            "Đặt «may» trước «not» trong cụm «may not leave».",
+            "«leave» ở cuối cụm «may not leave», sau «not».",
+            "Trong câu này dùng «may not leave». Trong nội quy và thông báo, may dùng để nói một việc được phép, may not để nói một việc không được phép. May trang trọng hơn can nên hợp với văn bản của công ty, khách sạn, bảo tàng, hãng bay. May là động từ khuyết thiếu: giữ nguyên với mọi chủ ngữ, không thêm -s, đi với động từ dạng gốc không to."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ29DVYSRN3KY4S4XMGB1-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ29MFZ4SKDVVEVZ6CKE7",
+          "tokens": [
+            "Customers",
+            "not",
+            "may",
+            "return",
+            "sale",
+            "items."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "return may not",
+            "may not return",
+            "may return not"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «may» trước «not» trong cụm «may not return». Trong nội quy và thông báo, may dùng để nói một việc được phép, may not để nói một việc không được phép. May trang trọng hơn can nên hợp với văn bản của công ty, khách sạn, bảo tàng, hãng bay. May là động từ khuyết thiếu: giữ nguyên với mọi chủ ngữ, không thêm -s, đi với động từ dạng gốc không to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + may + V · S + may not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ29EE80C8SPHVKVS8GBC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Trong nội quy và thông báo, may dùng để nói một việc được phép, may not để nói một việc không được phép. May trang trọng hơn can nên hợp với văn bản của công ty, khách sạn, bảo tàng, hãng bay. May là động từ khuyết thiếu: giữ nguyên với mọi chủ ngữ, không thêm -s, đi với động từ dạng gốc không to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + may + V · S + may not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ29EE80C8SPHVKVS8GBD": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ29GM62F9VKTDHEMY2FQ": [
+            {
+              "start": 11,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ29Z4FGF6W2X66F0FWK7",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ29Z4FGF6W2X66F0FWK7-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ2A2KY92PG0AM7K41KVD",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "not to allowed",
+            "not allowed to",
+            "allowed not to",
+            "to not allowed"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «allowed» theo trật tự «not allowed to».",
+            "Trong câu này dùng «not allowed to». Be allowed to nghĩa là được phép, thường vì có người hoặc quy định cho phép. Be chia theo chủ ngữ (am, is, are); allowed to giữ nguyên, sau to là động từ dạng gốc. Phủ định thêm not sau be: isn't allowed to, I'm not allowed to. Câu hỏi đưa be lên trước chủ ngữ: Are we allowed to…?",
+            "Đặt «not» trước «allowed» trong cụm «not allowed to».",
+            "«to» ở cuối cụm «not allowed to», sau «allowed»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ29Z4FGF6W2X66F0FWK7-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9EYZ2A2KY92PG0AM7K41KVE",
+          "blankStart": 15,
+          "blankEnd": 28,
+          "options": [
+            "to is allowed",
+            "is to allowed",
+            "allowed is to",
+            "is allowed to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «is allowed to», sau «allowed».",
+            "«to» đứng sau «allowed» theo trật tự «is allowed to».",
+            "Đặt «is» trước «allowed» trong cụm «is allowed to».",
+            "Trong câu này dùng «is allowed to». Be allowed to nghĩa là được phép, thường vì có người hoặc quy định cho phép. Be chia theo chủ ngữ (am, is, are); allowed to giữ nguyên, sau to là động từ dạng gốc. Phủ định thêm not sau be: isn't allowed to, I'm not allowed to. Câu hỏi đưa be lên trước chủ ngữ: Are we allowed to…?"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ29Z4FGF6W2X66F0FWK7-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9EYZ2A69EBZ2B3WZ2E6GFA5",
+          "tokens": [
+            "Students",
+            "allowed",
+            "are",
+            "to",
+            "use",
+            "the",
+            "library",
+            "until",
+            "9",
+            "pm."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "are to allowed",
+            "are allowed to",
+            "to are allowed"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «are» trước «allowed» trong cụm «are allowed to». Be allowed to nghĩa là được phép, thường vì có người hoặc quy định cho phép. Be chia theo chủ ngữ (am, is, are); allowed to giữ nguyên, sau to là động từ dạng gốc. Phủ định thêm not sau be: isn't allowed to, I'm not allowed to. Câu hỏi đưa be lên trước chủ ngữ: Are we allowed to…?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are (not) allowed to + V · Am / Is / Are + S + allowed to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2A0WCKMZPJE4V1QX3HM",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Be allowed to nghĩa là được phép, thường vì có người hoặc quy định cho phép. Be chia theo chủ ngữ (am, is, are); allowed to giữ nguyên, sau to là động từ dạng gốc. Phủ định thêm not sau be: isn't allowed to, I'm not allowed to. Câu hỏi đưa be lên trước chủ ngữ: Are we allowed to…?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are (not) allowed to + V · Am / Is / Are + S + allowed to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2A2KY92PG0AM7K41KVD": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2A2KY92PG0AM7K41KVE": [
+            {
+              "start": 15,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2AJ1K7N356JRKTPYQTA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2AJ1K7N356JRKTPYQTA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2AM2645ZWWGEVQJN4M9",
+          "blankStart": 14,
+          "blankEnd": 28,
+          "options": [
+            "was allowed to",
+            "to was allowed",
+            "allowed was to",
+            "was to allowed"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «was allowed to». Must, mustn't và may không có dạng quá khứ để nói về quy định ngày trước, cũng không đứng sau will vì hai động từ khuyết thiếu không đi liền nhau. Vì vậy nói được phép hay không được phép ở quá khứ và tương lai thì dùng be allowed to. Quá khứ: was (I, he, she, it) hoặc were (you, we, they) + allowed to. Tương lai: will be allowed to, phủ định là won't be allowed to.",
+            "«to» ở cuối cụm «was allowed to», sau «allowed».",
+            "Đặt «was» trước «allowed» trong cụm «was allowed to».",
+            "«to» đứng sau «allowed» theo trật tự «was allowed to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2AJ1K7N356JRKTPYQTA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2APCNNC8W19R5AZRX1E",
+          "blankStart": 8,
+          "blankEnd": 21,
+          "options": [
+            "allowed be to",
+            "be allowed to",
+            "to be allowed",
+            "be to allowed"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «be» trước «allowed» trong cụm «be allowed to».",
+            "Trong câu này dùng «be allowed to». Must, mustn't và may không có dạng quá khứ để nói về quy định ngày trước, cũng không đứng sau will vì hai động từ khuyết thiếu không đi liền nhau. Vì vậy nói được phép hay không được phép ở quá khứ và tương lai thì dùng be allowed to. Quá khứ: was (I, he, she, it) hoặc were (you, we, they) + allowed to. Tương lai: will be allowed to, phủ định là won't be allowed to.",
+            "«to» ở cuối cụm «be allowed to», sau «allowed».",
+            "«to» đứng sau «allowed» theo trật tự «be allowed to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2AJ1K7N356JRKTPYQTA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2AQ5NW2SC833A8D0172",
+          "tokens": [
+            "You",
+            "won't",
+            "allowed",
+            "be",
+            "to",
+            "board",
+            "without",
+            "your",
+            "passport."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "be allowed to",
+            "be to allowed",
+            "to be allowed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «be» trước «allowed» trong cụm «be allowed to». Must, mustn't và may không có dạng quá khứ để nói về quy định ngày trước, cũng không đứng sau will vì hai động từ khuyết thiếu không đi liền nhau. Vì vậy nói được phép hay không được phép ở quá khứ và tương lai thì dùng be allowed to. Quá khứ: was (I, he, she, it) hoặc were (you, we, they) + allowed to. Tương lai: will be allowed to, phủ định là won't be allowed to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + was / were (not) allowed to + V · S + will / won't be allowed to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2AK7T0FVBWHSMFHC60J",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Must, mustn't và may không có dạng quá khứ để nói về quy định ngày trước, cũng không đứng sau will vì hai động từ khuyết thiếu không đi liền nhau. Vì vậy nói được phép hay không được phép ở quá khứ và tương lai thì dùng be allowed to. Quá khứ: was (I, he, she, it) hoặc were (you, we, they) + allowed to. Tương lai: will be allowed to, phủ định là won't be allowed to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + was / were (not) allowed to + V · S + will / won't be allowed to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2AM2645ZWWGEVQJN4M9": [
+            {
+              "start": 14,
+              "end": 28,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2APCNNC8W19R5AZRX1E": [
+            {
+              "start": 8,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2AQ5NW2SC833A8D0172": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2BCV8NQ2J1SQ27AN17T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2BCV8NQ2J1SQ27AN17T-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2BDN61AYE9PF30REA6Z",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "start have to",
+            "to have start",
+            "have to start",
+            "have start to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«start» ở cuối cụm «have to start», sau «to».",
+            "Đặt «have» trước «to» trong cụm «have to start».",
+            "Trong câu này dùng «have to start». Must và have to đều nghĩa là phải. Dùng must khi chính người nói thấy việc đó cần thiết hoặc quan trọng: I must call my mother (tôi tự thấy phải gọi). Dùng have to khi sự bắt buộc đến từ bên ngoài như luật, nội quy công ty, lịch làm việc, hoàn cảnh: I have to wear a uniform at work.",
+            "«start» đứng sau «to» theo trật tự «have to start»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2BCV8NQ2J1SQ27AN17T-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2BGRJ013TMN0M0QEKYK",
+          "blankStart": 7,
+          "blankEnd": 19,
+          "options": [
+            "have to wear",
+            "have wear to",
+            "wear have to",
+            "to have wear"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «have to wear». Must và have to đều nghĩa là phải. Dùng must khi chính người nói thấy việc đó cần thiết hoặc quan trọng: I must call my mother (tôi tự thấy phải gọi). Dùng have to khi sự bắt buộc đến từ bên ngoài như luật, nội quy công ty, lịch làm việc, hoàn cảnh: I have to wear a uniform at work.",
+            "«wear» đứng sau «to» theo trật tự «have to wear».",
+            "«wear» ở cuối cụm «have to wear», sau «to».",
+            "Đặt «have» trước «to» trong cụm «have to wear»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2BCV8NQ2J1SQ27AN17T-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2BJDHZGZF5VY01F5736",
+          "tokens": [
+            "She",
+            "to",
+            "has",
+            "take",
+            "two",
+            "buses",
+            "to",
+            "get",
+            "to",
+            "the",
+            "office."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "has to take",
+            "has take to",
+            "take has to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «has» trước «to» trong cụm «has to take». Must và have to đều nghĩa là phải. Dùng must khi chính người nói thấy việc đó cần thiết hoặc quan trọng: I must call my mother (tôi tự thấy phải gọi). Dùng have to khi sự bắt buộc đến từ bên ngoài như luật, nội quy công ty, lịch làm việc, hoàn cảnh: I have to wear a uniform at work."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + must + V (tự thấy cần) ↔ S + have to / has to + V (quy định, hoàn cảnh)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2BDN61AYE9PF30REA6Y",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Must và have to đều nghĩa là phải. Dùng must khi chính người nói thấy việc đó cần thiết hoặc quan trọng: I must call my mother (tôi tự thấy phải gọi). Dùng have to khi sự bắt buộc đến từ bên ngoài như luật, nội quy công ty, lịch làm việc, hoàn cảnh: I have to wear a uniform at work.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + must + V (tự thấy cần) ↔ S + have to / has to + V (quy định, hoàn cảnh)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2BDN61AYE9PF30REA6Z": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2BGRJ013TMN0M0QEKYK": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2BJDHZGZF5VY01F5736": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2C2JR21ZE5JVVPQVVVA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2C2JR21ZE5JVVPQVVVA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2C4K059H2JY70N0HA74",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "don't to have",
+            "don't have to",
+            "to don't have",
+            "have don't to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «have» theo trật tự «don't have to».",
+            "Trong câu này dùng «don't have to». Ở dạng khẳng định must và have to gần nghĩa, nhưng ở dạng phủ định thì hai dạng khác hẳn nhau. Mustn't nghĩa là không được phép, bị cấm, làm là sai hoặc nguy hiểm: You mustn't park here. Don't have to nghĩa là không cần, không bắt buộc, làm cũng được mà không làm cũng được: You don't have to pay.",
+            "«to» ở cuối cụm «don't have to», sau «have».",
+            "Đặt «don't» trước «have» trong cụm «don't have to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2C2JR21ZE5JVVPQVVVA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2C6P25AP1ED0DJQM5YW",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "doesn't have to",
+            "to doesn't have",
+            "have doesn't to",
+            "doesn't to have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «doesn't have to». Ở dạng khẳng định must và have to gần nghĩa, nhưng ở dạng phủ định thì hai dạng khác hẳn nhau. Mustn't nghĩa là không được phép, bị cấm, làm là sai hoặc nguy hiểm: You mustn't park here. Don't have to nghĩa là không cần, không bắt buộc, làm cũng được mà không làm cũng được: You don't have to pay.",
+            "«to» ở cuối cụm «doesn't have to», sau «have».",
+            "Đặt «doesn't» trước «have» trong cụm «doesn't have to».",
+            "«to» đứng sau «have» theo trật tự «doesn't have to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2C2JR21ZE5JVVPQVVVA-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2C73VQZF33GZRFBXZ47",
+          "tokens": [
+            "You",
+            "have",
+            "don't",
+            "to",
+            "tell",
+            "me",
+            "if",
+            "you",
+            "don't",
+            "want",
+            "to."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "don't to have",
+            "don't have to",
+            "to don't have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «don't» trước «have» trong cụm «don't have to». Ở dạng khẳng định must và have to gần nghĩa, nhưng ở dạng phủ định thì hai dạng khác hẳn nhau. Mustn't nghĩa là không được phép, bị cấm, làm là sai hoặc nguy hiểm: You mustn't park here. Don't have to nghĩa là không cần, không bắt buộc, làm cũng được mà không làm cũng được: You don't have to pay."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + mustn't + V (cấm) ↔ S + don't / doesn't have to + V (không cần)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2C39TPT9MQBR1VT0P6P",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Ở dạng khẳng định must và have to gần nghĩa, nhưng ở dạng phủ định thì hai dạng khác hẳn nhau. Mustn't nghĩa là không được phép, bị cấm, làm là sai hoặc nguy hiểm: You mustn't park here. Don't have to nghĩa là không cần, không bắt buộc, làm cũng được mà không làm cũng được: You don't have to pay.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + mustn't + V (cấm) ↔ S + don't / doesn't have to + V (không cần)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2C4K059H2JY70N0HA74": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2C6P25AP1ED0DJQM5YW": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2C73VQZF33GZRFBXZ47": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2CNWA46HGA8S3ZS5J86",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2CNWA46HGA8S3ZS5J86-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2CP313TAFMAVGN388SJ",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "will have to",
+            "have will to",
+            "to will have",
+            "will to have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «will have to». Must chỉ dùng cho hiện tại và việc sắp tới gần. Khi nói về sự bắt buộc trong quá khứ, cả must lẫn have to đều chuyển thành had to. Khi nói về tương lai với will, ta dùng will have to. Phủ định là didn't have to (đã không cần) và won't have to (sẽ không cần).",
+            "Đặt «will» trước «have» trong cụm «will have to».",
+            "«to» ở cuối cụm «will have to», sau «have».",
+            "«to» đứng sau «have» theo trật tự «will have to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2CNWA46HGA8S3ZS5J86-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2CR3BMSKWN42R5VDNH2",
+          "blankStart": 26,
+          "blankEnd": 38,
+          "options": [
+            "to will have",
+            "have will to",
+            "will to have",
+            "will have to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «will have to», sau «have».",
+            "Đặt «will» trước «have» trong cụm «will have to».",
+            "«to» đứng sau «have» theo trật tự «will have to».",
+            "Trong câu này dùng «will have to». Must chỉ dùng cho hiện tại và việc sắp tới gần. Khi nói về sự bắt buộc trong quá khứ, cả must lẫn have to đều chuyển thành had to. Khi nói về tương lai với will, ta dùng will have to. Phủ định là didn't have to (đã không cần) và won't have to (sẽ không cần)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2CNWA46HGA8S3ZS5J86-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ2CT2JQRQSVFA41MH4ZN",
+          "tokens": [
+            "You",
+            "have",
+            "will",
+            "to",
+            "speak",
+            "English",
+            "in",
+            "your",
+            "new",
+            "job."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "will to have",
+            "to will have",
+            "will have to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «will» trước «have» trong cụm «will have to». Must chỉ dùng cho hiện tại và việc sắp tới gần. Khi nói về sự bắt buộc trong quá khứ, cả must lẫn have to đều chuyển thành had to. Khi nói về tương lai với will, ta dùng will have to. Phủ định là didn't have to (đã không cần) và won't have to (sẽ không cần)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + had to + V (quá khứ) · S + will have to + V (tương lai)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2CNWA46HGA8S3ZS5J87",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Must chỉ dùng cho hiện tại và việc sắp tới gần. Khi nói về sự bắt buộc trong quá khứ, cả must lẫn have to đều chuyển thành had to. Khi nói về tương lai với will, ta dùng will have to. Phủ định là didn't have to (đã không cần) và won't have to (sẽ không cần).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + had to + V (quá khứ) · S + will have to + V (tương lai)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2CP313TAFMAVGN388SJ": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2CR3BMSKWN42R5VDNH2": [
+            {
+              "start": 26,
+              "end": 38,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ2D4PETZ3S9KF96AW2JF",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ2D4PETZ3S9KF96AW2JF-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2D54TG28Q383N0JS9GJ",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "must try this",
+            "try must this",
+            "must this try",
+            "this must try"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «must try this». Must không chỉ nói về nghĩa vụ. Trong hội thoại thân mật, You must + V là cách khuyên hoặc mời rất nhiệt tình, khi người nói thấy một việc rất hay, rất đáng làm: You must try this cake (bạn nhất định phải thử bánh này). Người nghe không bị bắt buộc; đây là lời rủ, lời giới thiệu thân tình.",
+            "Đặt «must» trước «try» trong cụm «must try this».",
+            "«this» đứng sau «try» theo trật tự «must try this».",
+            "«this» ở cuối cụm «must try this», sau «try»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ2D4PETZ3S9KF96AW2JF-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2D54TG28Q383N0JS9GK",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "come must and",
+            "must come and",
+            "and must come",
+            "must and come"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «must» trước «come» trong cụm «must come and».",
+            "Trong câu này dùng «must come and». Must không chỉ nói về nghĩa vụ. Trong hội thoại thân mật, You must + V là cách khuyên hoặc mời rất nhiệt tình, khi người nói thấy một việc rất hay, rất đáng làm: You must try this cake (bạn nhất định phải thử bánh này). Người nghe không bị bắt buộc; đây là lời rủ, lời giới thiệu thân tình.",
+            "«and» ở cuối cụm «must come and», sau «come».",
+            "«and» đứng sau «come» theo trật tự «must come and»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ2D4PETZ3S9KF96AW2JF-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ2D691VG6WK7KWFEMKWH",
+          "tokens": [
+            "You",
+            "visit",
+            "must",
+            "Hoi",
+            "An",
+            "when",
+            "you",
+            "are",
+            "in",
+            "Vietnam."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "must Hoi visit",
+            "Hoi must visit",
+            "must visit Hoi"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «must» trước «visit» trong cụm «must visit Hoi». Must không chỉ nói về nghĩa vụ. Trong hội thoại thân mật, You must + V là cách khuyên hoặc mời rất nhiệt tình, khi người nói thấy một việc rất hay, rất đáng làm: You must try this cake (bạn nhất định phải thử bánh này). Người nghe không bị bắt buộc; đây là lời rủ, lời giới thiệu thân tình."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "You must + V (khuyên nhiệt tình, mời thân mật)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ2D54TG28Q383N0JS9GJ",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Must không chỉ nói về nghĩa vụ. Trong hội thoại thân mật, You must + V là cách khuyên hoặc mời rất nhiệt tình, khi người nói thấy một việc rất hay, rất đáng làm: You must try this cake (bạn nhất định phải thử bánh này). Người nghe không bị bắt buộc; đây là lời rủ, lời giới thiệu thân tình.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc You must + V (khuyên nhiệt tình, mời thân mật)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ2D54TG28Q383N0JS9GJ": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2D54TG28Q383N0JS9GK": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ2D691VG6WK7KWFEMKWH": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ2884RRHJHGF7VRXKJ5A",
+        "sourceKey": "mixed-01M9EYZ2884RRHJHGF7VRXKJ5A-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2884RRHJHGF7VRXKJ5A",
+        "sourceKey": "mixed-01M9EYZ2884RRHJHGF7VRXKJ5A-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ28WVN7Z1CJ9ZY2NPFAC",
+        "sourceKey": "mixed-01M9EYZ28WVN7Z1CJ9ZY2NPFAC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ28WVN7Z1CJ9ZY2NPFAC",
+        "sourceKey": "mixed-01M9EYZ28WVN7Z1CJ9ZY2NPFAC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ29DVYSRN3KY4S4XMGB1",
+        "sourceKey": "mixed-01M9EYZ29DVYSRN3KY4S4XMGB1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ29DVYSRN3KY4S4XMGB1",
+        "sourceKey": "mixed-01M9EYZ29DVYSRN3KY4S4XMGB1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ29Z4FGF6W2X66F0FWK7",
+        "sourceKey": "mixed-01M9EYZ29Z4FGF6W2X66F0FWK7-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ29Z4FGF6W2X66F0FWK7",
+        "sourceKey": "mixed-01M9EYZ29Z4FGF6W2X66F0FWK7-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2AJ1K7N356JRKTPYQTA",
+        "sourceKey": "mixed-01M9EYZ2AJ1K7N356JRKTPYQTA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2AJ1K7N356JRKTPYQTA",
+        "sourceKey": "mixed-01M9EYZ2AJ1K7N356JRKTPYQTA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2BCV8NQ2J1SQ27AN17T",
+        "sourceKey": "mixed-01M9EYZ2BCV8NQ2J1SQ27AN17T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2BCV8NQ2J1SQ27AN17T",
+        "sourceKey": "mixed-01M9EYZ2BCV8NQ2J1SQ27AN17T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2C2JR21ZE5JVVPQVVVA",
+        "sourceKey": "mixed-01M9EYZ2C2JR21ZE5JVVPQVVVA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2C2JR21ZE5JVVPQVVVA",
+        "sourceKey": "mixed-01M9EYZ2C2JR21ZE5JVVPQVVVA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2CNWA46HGA8S3ZS5J86",
+        "sourceKey": "mixed-01M9EYZ2CNWA46HGA8S3ZS5J86-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2CNWA46HGA8S3ZS5J86",
+        "sourceKey": "mixed-01M9EYZ2CNWA46HGA8S3ZS5J86-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ2D4PETZ3S9KF96AW2JF",
+        "sourceKey": "mixed-01M9EYZ2D4PETZ3S9KF96AW2JF-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ2D4PETZ3S9KF96AW2JF",
+        "sourceKey": "mixed-01M9EYZ2D4PETZ3S9KF96AW2JF-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

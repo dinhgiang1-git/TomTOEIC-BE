@@ -1,0 +1,845 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-be-used-to",
+  "lessonId": "01M9M3J5TDV5GQ3GS4VN5071KR",
+  "sourceSha256": "f923df39769203f538a1c601222fb2c6759bcc09c2fd10b30870b454ec431e09",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5TDV5GQ3GS4VN5071KS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5TDV5GQ3GS4VN5071KS-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J5TDV5GQ3GS4VN5071KV",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "is used to",
+            "to is used",
+            "used is to",
+            "is to used"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is used to». Dùng be used to khi một điều không còn lạ hay khó với bạn nữa, vì bạn đã gặp nó nhiều lần. Nghĩa là đã quen với. Be chia theo chủ ngữ (am, is, are), còn used to giữ nguyên. Sau to là danh từ hoặc đại từ: I'm used to the noise now. Câu phủ định thêm not sau be, câu hỏi đưa be lên trước chủ ngữ.",
+            "«to» ở cuối cụm «is used to», sau «used».",
+            "Đặt «is» trước «used» trong cụm «is used to».",
+            "«to» đứng sau «used» theo trật tự «is used to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5TDV5GQ3GS4VN5071KS-1",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J5TDV5GQ3GS4VN5071M3",
+          "blankStart": 17,
+          "blankEnd": 27,
+          "options": [
+            "to is used",
+            "is to used",
+            "is used to",
+            "used is to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «is used to», sau «used».",
+            "«to» đứng sau «used» theo trật tự «is used to».",
+            "Trong câu này dùng «is used to». Dùng be used to khi một điều không còn lạ hay khó với bạn nữa, vì bạn đã gặp nó nhiều lần. Nghĩa là đã quen với. Be chia theo chủ ngữ (am, is, are), còn used to giữ nguyên. Sau to là danh từ hoặc đại từ: I'm used to the noise now. Câu phủ định thêm not sau be, câu hỏi đưa be lên trước chủ ngữ.",
+            "Đặt «is» trước «used» trong cụm «is used to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5TDV5GQ3GS4VN5071KS-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J5TKNFSZE7M0018MF5HC",
+          "tokens": [
+            "I'm",
+            "used",
+            "not",
+            "to",
+            "this",
+            "keyboard,",
+            "so",
+            "I",
+            "type",
+            "slowly."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not used to",
+            "to not used",
+            "not to used"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «not» trước «used» trong cụm «not used to». Dùng be used to khi một điều không còn lạ hay khó với bạn nữa, vì bạn đã gặp nó nhiều lần. Nghĩa là đã quen với. Be chia theo chủ ngữ (am, is, are), còn used to giữ nguyên. Sau to là danh từ hoặc đại từ: I'm used to the noise now. Câu phủ định thêm not sau be, câu hỏi đưa be lên trước chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + am / is / are (not) + used to + N · Am / Is / Are + S + used to + N?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5TDV5GQ3GS4VN5071KT",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Dùng be used to khi một điều không còn lạ hay khó với bạn nữa, vì bạn đã gặp nó nhiều lần. Nghĩa là đã quen với. Be chia theo chủ ngữ (am, is, are), còn used to giữ nguyên. Sau to là danh từ hoặc đại từ: I'm used to the noise now. Câu phủ định thêm not sau be, câu hỏi đưa be lên trước chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + am / is / are (not) + used to + N · Am / Is / Are + S + used to + N?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5TDV5GQ3GS4VN5071KV": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5TPTZND9968HGRXTJNG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5TPTZND9968HGRXTJNG-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5TPTZND9968HGRXTJNR",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "used not to",
+            "to not used",
+            "not to used",
+            "not used to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «not» trước «used» trong cụm «not used to».",
+            "«to» ở cuối cụm «not used to», sau «used».",
+            "«to» đứng sau «used» theo trật tự «not used to».",
+            "Trong câu này dùng «not used to». Khi điều bạn đã quen là một việc làm, động từ sau to phải ở dạng -ing: I'm used to working late. Lý do là to ở đây là giới từ, giống to trong look forward to. Sau giới từ là danh từ hoặc V-ing, không phải động từ nguyên thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5TPTZND9968HGRXTJNG-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5V20XAFYFMBN9SN8MC2",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "to not used",
+            "used not to",
+            "not to used",
+            "not used to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «not used to», sau «used».",
+            "Đặt «not» trước «used» trong cụm «not used to».",
+            "«to» đứng sau «used» theo trật tự «not used to».",
+            "Trong câu này dùng «not used to». Khi điều bạn đã quen là một việc làm, động từ sau to phải ở dạng -ing: I'm used to working late. Lý do là to ở đây là giới từ, giống to trong look forward to. Sau giới từ là danh từ hoặc V-ing, không phải động từ nguyên thể."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5TPTZND9968HGRXTJNG-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5TPTZND9968HGRXTJNH",
+          "tokens": [
+            "I'm",
+            "to",
+            "used",
+            "getting",
+            "up",
+            "at",
+            "six."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "used getting to",
+            "getting used to",
+            "used to getting"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to getting». Khi điều bạn đã quen là một việc làm, động từ sau to phải ở dạng -ing: I'm used to working late. Lý do là to ở đây là giới từ, giống to trong look forward to. Sau giới từ là danh từ hoặc V-ing, không phải động từ nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be (not) + used to + V-ing · Be + S + used to + V-ing?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5TPTZND9968HGRXTJNH",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi điều bạn đã quen là một việc làm, động từ sau to phải ở dạng -ing: I'm used to working late. Lý do là to ở đây là giới từ, giống to trong look forward to. Sau giới từ là danh từ hoặc V-ing, không phải động từ nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be (not) + used to + V-ing · Be + S + used to + V-ing?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5TPTZND9968HGRXTJNH": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5V20XAFYFMBN9SN8MC4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5V20XAFYFMBN9SN8MC4-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5V20XAFYFMBN9SN8MC5",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "getting used to",
+            "used getting to",
+            "getting to used",
+            "to getting used"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «getting used to». Get used to nói về quá trình: từ chỗ thấy lạ đến chỗ thấy bình thường, nghĩa là dần quen, trở nên quen. Get ở đây nghĩa là trở nên, giống get tired, get cold. Sau to vẫn là danh từ hoặc V-ing: I'm slowly getting used to my new job.",
+            "Đặt «getting» trước «used» trong cụm «getting used to».",
+            "«to» đứng sau «used» theo trật tự «getting used to».",
+            "«to» ở cuối cụm «getting used to», sau «used»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5V20XAFYFMBN9SN8MC4-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5V20XAFYFMBN9SN8MC6",
+          "blankStart": 23,
+          "blankEnd": 34,
+          "options": [
+            "to got used",
+            "got used to",
+            "got to used",
+            "used got to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «got used to», sau «used».",
+            "Trong câu này dùng «got used to». Get used to nói về quá trình: từ chỗ thấy lạ đến chỗ thấy bình thường, nghĩa là dần quen, trở nên quen. Get ở đây nghĩa là trở nên, giống get tired, get cold. Sau to vẫn là danh từ hoặc V-ing: I'm slowly getting used to my new job.",
+            "«to» đứng sau «used» theo trật tự «got used to».",
+            "Đặt «got» trước «used» trong cụm «got used to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5V20XAFYFMBN9SN8MC4-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5V20XAFYFMBN9SN8MC7",
+          "tokens": [
+            "The",
+            "work",
+            "is",
+            "hard",
+            "at",
+            "first,",
+            "but",
+            "you",
+            "used",
+            "get",
+            "to",
+            "it."
+          ],
+          "errorTokenStart": 8,
+          "errorTokenEnd": 11,
+          "correctionOptions": [
+            "get to used",
+            "to get used",
+            "get used to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «get» trước «used» trong cụm «get used to». Get used to nói về quá trình: từ chỗ thấy lạ đến chỗ thấy bình thường, nghĩa là dần quen, trở nên quen. Get ở đây nghĩa là trở nên, giống get tired, get cold. Sau to vẫn là danh từ hoặc V-ing: I'm slowly getting used to my new job."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + get / gets / got used to + N / V-ing · be getting used to · didn't get used to",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5V20XAFYFMBN9SN8MC5",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Get used to nói về quá trình: từ chỗ thấy lạ đến chỗ thấy bình thường, nghĩa là dần quen, trở nên quen. Get ở đây nghĩa là trở nên, giống get tired, get cold. Sau to vẫn là danh từ hoặc V-ing: I'm slowly getting used to my new job.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + get / gets / got used to + N / V-ing · be getting used to · didn't get used to."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5V20XAFYFMBN9SN8MC5": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5V20XAFYFMBN9SN8MC6": [
+            {
+              "start": 23,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5V20XAFYFMBN9SN8MC7": [
+            {
+              "start": 35,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5VCF8CV7KB424V6CA9P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5VCF8CV7KB424V6CA9P-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5VCF8CV7KB424V6CA9R",
+          "blankStart": 25,
+          "blankEnd": 36,
+          "options": [
+            "to get used",
+            "used get to",
+            "get to used",
+            "get used to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «get used to», sau «used».",
+            "Đặt «get» trước «used» trong cụm «get used to».",
+            "«to» đứng sau «used» theo trật tự «get used to».",
+            "Trong câu này dùng «get used to». Hai cụm dùng được ở nhiều thì: chỉ be hoặc get thay đổi, còn used to + N / V-ing giữ nguyên. Quá khứ: was / were used to (hồi đó đã quen). Tương lai: will be used to, will get used to. Hiện tại hoàn thành: have / has got used to, ví dụ You'll soon get used to the weather."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5VCF8CV7KB424V6CA9P-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5VCF8CV7KB424V6CA9S",
+          "blankStart": 9,
+          "blankEnd": 20,
+          "options": [
+            "used got to",
+            "to got used",
+            "got used to",
+            "got to used"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «got» trước «used» trong cụm «got used to».",
+            "«to» ở cuối cụm «got used to», sau «used».",
+            "Trong câu này dùng «got used to». Hai cụm dùng được ở nhiều thì: chỉ be hoặc get thay đổi, còn used to + N / V-ing giữ nguyên. Quá khứ: was / were used to (hồi đó đã quen). Tương lai: will be used to, will get used to. Hiện tại hoàn thành: have / has got used to, ví dụ You'll soon get used to the weather.",
+            "«to» đứng sau «used» theo trật tự «got used to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5VCF8CV7KB424V6CA9P-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5VCF8CV7KB424V6CA9T",
+          "tokens": [
+            "I",
+            "can't",
+            "used",
+            "get",
+            "to",
+            "this",
+            "cold",
+            "weather."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "get used to",
+            "to get used",
+            "get to used"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «get» trước «used» trong cụm «get used to». Hai cụm dùng được ở nhiều thì: chỉ be hoặc get thay đổi, còn used to + N / V-ing giữ nguyên. Quá khứ: was / were used to (hồi đó đã quen). Tương lai: will be used to, will get used to. Hiện tại hoàn thành: have / has got used to, ví dụ You'll soon get used to the weather."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "was / were used to · will be / will get used to · have / has got used to · can / can't get used to + N / V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5VCF8CV7KB424V6CA9Q",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Hai cụm dùng được ở nhiều thì: chỉ be hoặc get thay đổi, còn used to + N / V-ing giữ nguyên. Quá khứ: was / were used to (hồi đó đã quen). Tương lai: will be used to, will get used to. Hiện tại hoàn thành: have / has got used to, ví dụ You'll soon get used to the weather.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc was / were used to · will be / will get used to · have / has got used to · can / can't get used to + N / V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5VCF8CV7KB424V6CA9R": [
+            {
+              "start": 25,
+              "end": 36,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5VCF8CV7KB424V6CA9S": [
+            {
+              "start": 9,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5VCF8CV7KB424V6CA9T": [
+            {
+              "start": 8,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5VNSNYD2HJE79HQEDWV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5VNSNYD2HJE79HQEDWV-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5VNSNYD2HJE79HQEDWW",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "used take to",
+            "take used to",
+            "to used take",
+            "used to take"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«take» đứng sau «to» theo trật tự «used to take».",
+            "«take» ở cuối cụm «used to take», sau «to».",
+            "Đặt «used» trước «to» trong cụm «used to take».",
+            "Trong câu này dùng «used to take». Dùng used to khi kể một thói quen hay một trạng thái trước đây mà bây giờ đã thay đổi. Sau used to luôn là động từ nguyên thể, và dạng này giống nhau với mọi ngôi: I used to work in a bank. Câu phủ định và câu hỏi mượn did, nên used bỏ chữ d thành use: didn't use to, Did you use to…?"
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5VNSNYD2HJE79HQEDWV-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5VNSNYD2HJE79HQEDWX",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "office used to",
+            "office to used",
+            "to office used",
+            "used office to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «office used to». Dùng used to khi kể một thói quen hay một trạng thái trước đây mà bây giờ đã thay đổi. Sau used to luôn là động từ nguyên thể, và dạng này giống nhau với mọi ngôi: I used to work in a bank. Câu phủ định và câu hỏi mượn did, nên used bỏ chữ d thành use: didn't use to, Did you use to…?",
+            "«to» đứng sau «used» theo trật tự «office used to».",
+            "«to» ở cuối cụm «office used to», sau «used».",
+            "Đặt «office» trước «used» trong cụm «office used to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5VNSNYD2HJE79HQEDWV-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9M3J5VNSNYD2HJE79HQEDWY",
+          "tokens": [
+            "Mai",
+            "to",
+            "used",
+            "call",
+            "her",
+            "clients",
+            "every",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "used call to",
+            "used to call",
+            "call used to"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to call». Dùng used to khi kể một thói quen hay một trạng thái trước đây mà bây giờ đã thay đổi. Sau used to luôn là động từ nguyên thể, và dạng này giống nhau với mọi ngôi: I used to work in a bank. Câu phủ định và câu hỏi mượn did, nên used bỏ chữ d thành use: didn't use to, Did you use to…?"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + used to + V · S + didn't use to + V · Did + S + use to + V?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5VNSNYD2HJE79HQEDWW",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Dùng used to khi kể một thói quen hay một trạng thái trước đây mà bây giờ đã thay đổi. Sau used to luôn là động từ nguyên thể, và dạng này giống nhau với mọi ngôi: I used to work in a bank. Câu phủ định và câu hỏi mượn did, nên used bỏ chữ d thành use: didn't use to, Did you use to…?",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + used to + V · S + didn't use to + V · Did + S + use to + V?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5VNSNYD2HJE79HQEDWW": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5VNSNYD2HJE79HQEDWX": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5VNSNYD2HJE79HQEDWY": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5W47RDGQ1XT5KNK775Y",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5W47RDGQ1XT5KNK775Y-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5W90NDSYVPPNSADPFA3",
+          "blankStart": 4,
+          "blankEnd": 16,
+          "options": [
+            "to used cook",
+            "used to cook",
+            "used cook to",
+            "cook used to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «used» trước «to» trong cụm «used to cook».",
+            "Trong câu này dùng «used to cook». Hai dạng đều có chữ to, nhưng vai trò của to khác nhau. Ở used to, to đi liền với động từ như trong to go, nên sau đó là động từ nguyên thể: I used to live alone. Ở be used to, to là giới từ giống of hay about, nên sau đó là danh từ hoặc động từ thêm -ing: I'm used to living alone.",
+            "«cook» đứng sau «to» theo trật tự «used to cook».",
+            "«cook» ở cuối cụm «used to cook», sau «to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5W47RDGQ1XT5KNK775Y-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5W90NDSYVPPNSADPFA4",
+          "blankStart": 4,
+          "blankEnd": 14,
+          "options": [
+            "to is used",
+            "is used to",
+            "used is to",
+            "is to used"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is used to», sau «used».",
+            "Trong câu này dùng «is used to». Hai dạng đều có chữ to, nhưng vai trò của to khác nhau. Ở used to, to đi liền với động từ như trong to go, nên sau đó là động từ nguyên thể: I used to live alone. Ở be used to, to là giới từ giống of hay about, nên sau đó là danh từ hoặc động từ thêm -ing: I'm used to living alone.",
+            "Đặt «is» trước «used» trong cụm «is used to».",
+            "«to» đứng sau «used» theo trật tự «is used to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5W47RDGQ1XT5KNK775Y-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5W90NDSYVPPNSADPFA5",
+          "tokens": [
+            "I",
+            "to",
+            "used",
+            "drive",
+            "to",
+            "work,",
+            "so",
+            "I'm",
+            "not",
+            "used",
+            "to",
+            "taking",
+            "the",
+            "train."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "used drive to",
+            "drive used to",
+            "used to drive"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «used» trước «to» trong cụm «used to drive». Hai dạng đều có chữ to, nhưng vai trò của to khác nhau. Ở used to, to đi liền với động từ như trong to go, nên sau đó là động từ nguyên thể: I used to live alone. Ở be used to, to là giới từ giống of hay about, nên sau đó là danh từ hoặc động từ thêm -ing: I'm used to living alone."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "used to + V ↔ be / get used to + V-ing / N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5W90NDSYVPPNSADPFA3",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 16,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Hai dạng đều có chữ to, nhưng vai trò của to khác nhau. Ở used to, to đi liền với động từ như trong to go, nên sau đó là động từ nguyên thể: I used to live alone. Ở be used to, to là giới từ giống of hay about, nên sau đó là danh từ hoặc động từ thêm -ing: I'm used to living alone.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc used to + V ↔ be / get used to + V-ing / N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5W90NDSYVPPNSADPFA3": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5W90NDSYVPPNSADPFA4": [
+            {
+              "start": 4,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5W90NDSYVPPNSADPFA5": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5WKQBX29WJXYHQKP3PJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5WKQBX29WJXYHQKP3PJ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J5WKQBX29WJXYHQKP3PP",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "used still not",
+            "still used not",
+            "not still used",
+            "still not used"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«used» ở cuối cụm «still not used», sau «not».",
+            "«used» đứng sau «not» theo trật tự «still not used».",
+            "Đặt «still» trước «not» trong cụm «still not used».",
+            "Trong câu này dùng «still not used». Khi gặp used to, hãy nhìn ngay trước chữ used. Nếu có be, kể cả dạng viết gọn 'm, 's, 're, isn't, aren't, thì câu nói đã quen: She's used to cooking. Nếu không có be hay get thì câu kể việc trước đây: She used to cook. Khi nghe, 's rất dễ bị nuốt mất, nên hãy để ý thêm từ sau to là V-ing hay V nguyên thể."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5WKQBX29WJXYHQKP3PJ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5WQ8ADHAD6R5E7TPR5J",
+          "blankStart": 7,
+          "blankEnd": 21,
+          "options": [
+            "not still used",
+            "still used not",
+            "used still not",
+            "still not used"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «still» trước «not» trong cụm «still not used».",
+            "«used» đứng sau «not» theo trật tự «still not used».",
+            "«used» ở cuối cụm «still not used», sau «not».",
+            "Trong câu này dùng «still not used». Khi gặp used to, hãy nhìn ngay trước chữ used. Nếu có be, kể cả dạng viết gọn 'm, 's, 're, isn't, aren't, thì câu nói đã quen: She's used to cooking. Nếu không có be hay get thì câu kể việc trước đây: She used to cook. Khi nghe, 's rất dễ bị nuốt mất, nên hãy để ý thêm từ sau to là V-ing hay V nguyên thể."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5WKQBX29WJXYHQKP3PJ-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J5WVBFGACR28SKHSRYA6",
+          "tokens": [
+            "I'm",
+            "not",
+            "still",
+            "used",
+            "to",
+            "my",
+            "new",
+            "phone."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "still not used",
+            "still used not",
+            "used still not"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «still» trước «not» trong cụm «still not used». Khi gặp used to, hãy nhìn ngay trước chữ used. Nếu có be, kể cả dạng viết gọn 'm, 's, 're, isn't, aren't, thì câu nói đã quen: She's used to cooking. Nếu không có be hay get thì câu kể việc trước đây: She used to cook. Khi nghe, 's rất dễ bị nuốt mất, nên hãy để ý thêm từ sau to là V-ing hay V nguyên thể."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + 'm / 's / 're + (still) (not) + used to + V-ing / N ↔ S + used to + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5WKQBX29WJXYHQKP3PK",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi gặp used to, hãy nhìn ngay trước chữ used. Nếu có be, kể cả dạng viết gọn 'm, 's, 're, isn't, aren't, thì câu nói đã quen: She's used to cooking. Nếu không có be hay get thì câu kể việc trước đây: She used to cook. Khi nghe, 's rất dễ bị nuốt mất, nên hãy để ý thêm từ sau to là V-ing hay V nguyên thể.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + 'm / 's / 're + (still) (not) + used to + V-ing / N ↔ S + used to + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5WKQBX29WJXYHQKP3PP": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5TDV5GQ3GS4VN5071KS",
+        "sourceKey": "mixed-01M9M3J5TDV5GQ3GS4VN5071KS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5TDV5GQ3GS4VN5071KS",
+        "sourceKey": "mixed-01M9M3J5TDV5GQ3GS4VN5071KS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5TPTZND9968HGRXTJNG",
+        "sourceKey": "mixed-01M9M3J5TPTZND9968HGRXTJNG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5TPTZND9968HGRXTJNG",
+        "sourceKey": "mixed-01M9M3J5TPTZND9968HGRXTJNG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5V20XAFYFMBN9SN8MC4",
+        "sourceKey": "mixed-01M9M3J5V20XAFYFMBN9SN8MC4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5V20XAFYFMBN9SN8MC4",
+        "sourceKey": "mixed-01M9M3J5V20XAFYFMBN9SN8MC4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5VCF8CV7KB424V6CA9P",
+        "sourceKey": "mixed-01M9M3J5VCF8CV7KB424V6CA9P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5VCF8CV7KB424V6CA9P",
+        "sourceKey": "mixed-01M9M3J5VCF8CV7KB424V6CA9P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5VNSNYD2HJE79HQEDWV",
+        "sourceKey": "mixed-01M9M3J5VNSNYD2HJE79HQEDWV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5VNSNYD2HJE79HQEDWV",
+        "sourceKey": "mixed-01M9M3J5VNSNYD2HJE79HQEDWV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5W47RDGQ1XT5KNK775Y",
+        "sourceKey": "mixed-01M9M3J5W47RDGQ1XT5KNK775Y-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5W47RDGQ1XT5KNK775Y",
+        "sourceKey": "mixed-01M9M3J5W47RDGQ1XT5KNK775Y-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5WKQBX29WJXYHQKP3PJ",
+        "sourceKey": "mixed-01M9M3J5WKQBX29WJXYHQKP3PJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5WKQBX29WJXYHQKP3PJ",
+        "sourceKey": "mixed-01M9M3J5WKQBX29WJXYHQKP3PJ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

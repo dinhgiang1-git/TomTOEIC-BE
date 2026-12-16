@@ -1,0 +1,498 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-offers-suggestions",
+  "lessonId": "01M9EYZ1ZQC5F8MARZV9CR1A9T",
+  "sourceSha256": "2f79c10001307356d1be3ba83f78d88b4837d553c0655e1edf65e3043a19a6a4",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1ZRKMPX9YPDBG5A9855",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1ZRKMPX9YPDBG5A9855-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1ZWV04VHJMEDAJ9KNP5",
+          "blankStart": 21,
+          "blankEnd": 34,
+          "options": [
+            "press Shall I",
+            "I Shall press",
+            "Shall I press",
+            "Shall press I"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«press» ở cuối cụm «Shall I press», sau «I».",
+            "Đặt «Shall» trước «I» trong cụm «Shall I press».",
+            "Trong câu này dùng «Shall I press». Khi thấy người khác có vẻ cần giúp, bạn hỏi Shall I rồi nói việc mình sẵn sàng làm cho họ. Người làm là bạn, người được lợi là người nghe. Shall là động từ khuyết thiếu như can, could nên động từ theo sau ở dạng gốc. Nhận lời thì đáp Yes, please; từ chối thì đáp No, thanks.",
+            "«press» đứng sau «I» theo trật tự «Shall I press»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1ZRKMPX9YPDBG5A9855-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ1ZX2089KRENK7NTDN7E",
+          "blankStart": 19,
+          "blankEnd": 31,
+          "options": [
+            "turn Shall I",
+            "Shall turn I",
+            "Shall I turn",
+            "I Shall turn"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«turn» ở cuối cụm «Shall I turn», sau «I».",
+            "«turn» đứng sau «I» theo trật tự «Shall I turn».",
+            "Trong câu này dùng «Shall I turn». Khi thấy người khác có vẻ cần giúp, bạn hỏi Shall I rồi nói việc mình sẵn sàng làm cho họ. Người làm là bạn, người được lợi là người nghe. Shall là động từ khuyết thiếu như can, could nên động từ theo sau ở dạng gốc. Nhận lời thì đáp Yes, please; từ chối thì đáp No, thanks.",
+            "Đặt «Shall» trước «I» trong cụm «Shall I turn»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1ZRKMPX9YPDBG5A9855-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ20389PPSEWQH2GJSGBC",
+          "tokens": [
+            "You",
+            "look",
+            "tired.",
+            "I",
+            "Shall",
+            "cook",
+            "dinner",
+            "tonight?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "Shall I cook",
+            "cook Shall I",
+            "Shall cook I"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Shall» trước «I» trong cụm «Shall I cook». Khi thấy người khác có vẻ cần giúp, bạn hỏi Shall I rồi nói việc mình sẵn sàng làm cho họ. Người làm là bạn, người được lợi là người nghe. Shall là động từ khuyết thiếu như can, could nên động từ theo sau ở dạng gốc. Nhận lời thì đáp Yes, please; từ chối thì đáp No, thanks."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Shall I + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1ZSTYSFE97RYEC925M2",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi thấy người khác có vẻ cần giúp, bạn hỏi Shall I rồi nói việc mình sẵn sàng làm cho họ. Người làm là bạn, người được lợi là người nghe. Shall là động từ khuyết thiếu như can, could nên động từ theo sau ở dạng gốc. Nhận lời thì đáp Yes, please; từ chối thì đáp No, thanks.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Shall I + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1ZWV04VHJMEDAJ9KNP5": [
+            {
+              "start": 21,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1ZX2089KRENK7NTDN7E": [
+            {
+              "start": 19,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ20B7EDPCPPTAMJBR8SN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ20B7EDPCPPTAMJBR8SN-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ20D08HPME5TQXH11RKK",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "Shall we take",
+            "we Shall take",
+            "Shall take we",
+            "take Shall we"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Shall we take». Shall we dùng để rủ người nghe cùng làm một việc. Chỉ khác Shall I ở chủ ngữ: we gồm cả người nói và người nghe nên việc đó hai bên cùng làm. Sau Shall we vẫn là động từ dạng gốc. Đồng ý thì có thể đáp Good idea hoặc OK; từ chối lịch sự thì bắt đầu bằng Sorry.",
+            "Đặt «Shall» trước «we» trong cụm «Shall we take».",
+            "«take» đứng sau «we» theo trật tự «Shall we take».",
+            "«take» ở cuối cụm «Shall we take», sau «we»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ20B7EDPCPPTAMJBR8SN-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ20CTBTQS5SC446TGCEQ",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "we lunch have",
+            "have we lunch",
+            "lunch we have",
+            "we have lunch"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«lunch» đứng sau «have» theo trật tự «we have lunch».",
+            "Đặt «we» trước «have» trong cụm «we have lunch».",
+            "«lunch» ở cuối cụm «we have lunch», sau «have».",
+            "Trong câu này dùng «we have lunch». Shall we dùng để rủ người nghe cùng làm một việc. Chỉ khác Shall I ở chủ ngữ: we gồm cả người nói và người nghe nên việc đó hai bên cùng làm. Sau Shall we vẫn là động từ dạng gốc. Đồng ý thì có thể đáp Good idea hoặc OK; từ chối lịch sự thì bắt đầu bằng Sorry."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ20B7EDPCPPTAMJBR8SN-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ20D08HPME5TQXH11RKJ",
+          "tokens": [
+            "Shall",
+            "start",
+            "we",
+            "the",
+            "meeting",
+            "now?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the we start",
+            "we the start",
+            "we start the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «we» trước «start» trong cụm «we start the». Shall we dùng để rủ người nghe cùng làm một việc. Chỉ khác Shall I ở chủ ngữ: we gồm cả người nói và người nghe nên việc đó hai bên cùng làm. Sau Shall we vẫn là động từ dạng gốc. Đồng ý thì có thể đáp Good idea hoặc OK; từ chối lịch sự thì bắt đầu bằng Sorry."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Shall we + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ20CTBTQS5SC446TGCEQ",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Shall we dùng để rủ người nghe cùng làm một việc. Chỉ khác Shall I ở chủ ngữ: we gồm cả người nói và người nghe nên việc đó hai bên cùng làm. Sau Shall we vẫn là động từ dạng gốc. Đồng ý thì có thể đáp Good idea hoặc OK; từ chối lịch sự thì bắt đầu bằng Sorry.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Shall we + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ20D08HPME5TQXH11RKK": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ20CTBTQS5SC446TGCEQ": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ20D08HPME5TQXH11RKJ": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ20XRB5D8WTDYF11YC15",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ20XRB5D8WTDYF11YC15-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ20Z344HJ4X2ZJE3A4S1",
+          "blankStart": 21,
+          "blankEnd": 31,
+          "options": [
+            "go Why not",
+            "not Why go",
+            "Why not go",
+            "Why go not"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«go» ở cuối cụm «Why not go», sau «not».",
+            "Đặt «Why» trước «not» trong cụm «Why not go».",
+            "Trong câu này dùng «Why not go». Ba cách nói này trông như câu hỏi lý do nhưng thật ra là lời gợi ý. Why don't you…? gợi ý việc người nghe nên làm. Why don't we…? gợi ý việc hai bên cùng làm. Why not…? ngắn gọn, không nêu ai làm. Cả ba đều đi với động từ dạng gốc.",
+            "«go» đứng sau «not» theo trật tự «Why not go»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ20XRB5D8WTDYF11YC15-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ20Z344HJ4X2ZJE3A4RZ",
+          "blankStart": 14,
+          "blankEnd": 27,
+          "options": [
+            "Why you don't",
+            "Why don't you",
+            "you Why don't",
+            "don't Why you"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«you» đứng sau «don't» theo trật tự «Why don't you».",
+            "Trong câu này dùng «Why don't you». Ba cách nói này trông như câu hỏi lý do nhưng thật ra là lời gợi ý. Why don't you…? gợi ý việc người nghe nên làm. Why don't we…? gợi ý việc hai bên cùng làm. Why not…? ngắn gọn, không nêu ai làm. Cả ba đều đi với động từ dạng gốc.",
+            "«you» ở cuối cụm «Why don't you», sau «don't».",
+            "Đặt «Why» trước «don't» trong cụm «Why don't you»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ20XRB5D8WTDYF11YC15-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ212W8AVRNPDXGYH17HZ",
+          "tokens": [
+            "It's",
+            "sunny",
+            "today.",
+            "don't",
+            "Why",
+            "we",
+            "have",
+            "a",
+            "picnic?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "we Why don't",
+            "Why we don't",
+            "Why don't we"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Why» trước «don't» trong cụm «Why don't we». Ba cách nói này trông như câu hỏi lý do nhưng thật ra là lời gợi ý. Why don't you…? gợi ý việc người nghe nên làm. Why don't we…? gợi ý việc hai bên cùng làm. Why not…? ngắn gọn, không nêu ai làm. Cả ba đều đi với động từ dạng gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Why don't you / we + V …? · Why not + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ20Z344HJ4X2ZJE3A4RZ",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ba cách nói này trông như câu hỏi lý do nhưng thật ra là lời gợi ý. Why don't you…? gợi ý việc người nghe nên làm. Why don't we…? gợi ý việc hai bên cùng làm. Why not…? ngắn gọn, không nêu ai làm. Cả ba đều đi với động từ dạng gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Why don't you / we + V …? · Why not + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ20Z344HJ4X2ZJE3A4S1": [
+            {
+              "start": 21,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ20Z344HJ4X2ZJE3A4RZ": [
+            {
+              "start": 14,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ212W8AVRNPDXGYH17HZ": [
+            {
+              "start": 18,
+              "end": 30,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ21K6DH7D6VSBXM7DZP0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ21K6DH7D6VSBXM7DZP0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ21NMMVF2DPE04Q5ETWZ",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "How some about",
+            "some How about",
+            "How about some",
+            "about How some"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«some» đứng sau «about» theo trật tự «How about some».",
+            "«some» ở cuối cụm «How about some», sau «about».",
+            "Trong câu này dùng «How about some». How about và What about là hai cụm cố định dùng để gợi ý, nghĩa như nhau. Phía sau là một động từ thêm -ing (gợi ý một việc để làm) hoặc một danh từ (gợi ý một món, một nơi, một ngày giờ). Đây là điểm khác với Shall we và Why don't we, vốn đi với động từ dạng gốc.",
+            "Đặt «How» trước «about» trong cụm «How about some»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ21K6DH7D6VSBXM7DZP0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ21NMMVF2DPE04Q5ETX0",
+          "blankStart": 16,
+          "blankEnd": 34,
+          "options": [
+            "What Tuesday about",
+            "about What Tuesday",
+            "Tuesday What about",
+            "What about Tuesday"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«Tuesday» đứng sau «about» theo trật tự «What about Tuesday».",
+            "Đặt «What» trước «about» trong cụm «What about Tuesday».",
+            "«Tuesday» ở cuối cụm «What about Tuesday», sau «about».",
+            "Trong câu này dùng «What about Tuesday». How about và What about là hai cụm cố định dùng để gợi ý, nghĩa như nhau. Phía sau là một động từ thêm -ing (gợi ý một việc để làm) hoặc một danh từ (gợi ý một món, một nơi, một ngày giờ). Đây là điểm khác với Shall we và Why don't we, vốn đi với động từ dạng gốc."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ21K6DH7D6VSBXM7DZP0-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ21REQV9Z3VDJ8Y4P20F",
+          "tokens": [
+            "We're",
+            "bored.",
+            "-",
+            "about",
+            "How",
+            "playing",
+            "cards?"
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "How about playing",
+            "How playing about",
+            "playing How about"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «How» trước «about» trong cụm «How about playing». How about và What about là hai cụm cố định dùng để gợi ý, nghĩa như nhau. Phía sau là một động từ thêm -ing (gợi ý một việc để làm) hoặc một danh từ (gợi ý một món, một nơi, một ngày giờ). Đây là điểm khác với Shall we và Why don't we, vốn đi với động từ dạng gốc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "How about / What about + V-ing / N …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ21M27SEREW2H2BSMBXX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "How about và What about là hai cụm cố định dùng để gợi ý, nghĩa như nhau. Phía sau là một động từ thêm -ing (gợi ý một việc để làm) hoặc một danh từ (gợi ý một món, một nơi, một ngày giờ). Đây là điểm khác với Shall we và Why don't we, vốn đi với động từ dạng gốc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc How about / What about + V-ing / N …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ21NMMVF2DPE04Q5ETWZ": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ21NMMVF2DPE04Q5ETX0": [
+            {
+              "start": 16,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ21REQV9Z3VDJ8Y4P20F": [
+            {
+              "start": 15,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1ZRKMPX9YPDBG5A9855",
+        "sourceKey": "mixed-01M9EYZ1ZRKMPX9YPDBG5A9855-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1ZRKMPX9YPDBG5A9855",
+        "sourceKey": "mixed-01M9EYZ1ZRKMPX9YPDBG5A9855-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ20B7EDPCPPTAMJBR8SN",
+        "sourceKey": "mixed-01M9EYZ20B7EDPCPPTAMJBR8SN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ20B7EDPCPPTAMJBR8SN",
+        "sourceKey": "mixed-01M9EYZ20B7EDPCPPTAMJBR8SN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ20XRB5D8WTDYF11YC15",
+        "sourceKey": "mixed-01M9EYZ20XRB5D8WTDYF11YC15-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ20XRB5D8WTDYF11YC15",
+        "sourceKey": "mixed-01M9EYZ20XRB5D8WTDYF11YC15-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ21K6DH7D6VSBXM7DZP0",
+        "sourceKey": "mixed-01M9EYZ21K6DH7D6VSBXM7DZP0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ21K6DH7D6VSBXM7DZP0",
+        "sourceKey": "mixed-01M9EYZ21K6DH7D6VSBXM7DZP0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

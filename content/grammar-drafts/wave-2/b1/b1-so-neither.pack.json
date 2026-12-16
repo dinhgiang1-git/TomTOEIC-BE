@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-so-neither",
+  "lessonId": "01M9M3J4CFBF0VMCCHAQNBP70Q",
+  "sourceSha256": "c8bd3bd0d0d8d60ad3935bc291d6cdf5e4046033322305654782581c01482d7d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4CFBF0VMCCHAQNBP70R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4CFBF0VMCCHAQNBP70R-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J4CFBF0VMCCHAQNBP70X",
+          "blankStart": 24,
+          "blankEnd": 34,
+          "options": [
+            "So my does",
+            "So does my",
+            "my So does",
+            "does So my"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«my» đứng sau «does» theo trật tự «So does my».",
+            "Trong câu này dùng «So does my». Khi ai đó nói một câu khẳng định và điều đó cũng đúng với bạn, bạn đáp thật ngắn bằng So + trợ động từ + chủ ngữ, nghĩa là ai đó cũng vậy. Nếu câu đầu dùng động từ thường ở hiện tại đơn thì trợ động từ là do hoặc does. Ví dụ: I work from home on Fridays. - So do I. Câu đáp không nhắc lại động từ chính, vì do đã đứng thay cho cả phần đó.",
+            "«my» ở cuối cụm «So does my», sau «does».",
+            "Đặt «So» trước «does» trong cụm «So does my»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4CFBF0VMCCHAQNBP70R-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J4CFBF0VMCCHAQNBP70Y",
+          "blankStart": 38,
+          "blankEnd": 47,
+          "options": [
+            "do So our",
+            "So do our",
+            "So our do",
+            "our So do"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «So» trước «do» trong cụm «So do our».",
+            "Trong câu này dùng «So do our». Khi ai đó nói một câu khẳng định và điều đó cũng đúng với bạn, bạn đáp thật ngắn bằng So + trợ động từ + chủ ngữ, nghĩa là ai đó cũng vậy. Nếu câu đầu dùng động từ thường ở hiện tại đơn thì trợ động từ là do hoặc does. Ví dụ: I work from home on Fridays. - So do I. Câu đáp không nhắc lại động từ chính, vì do đã đứng thay cho cả phần đó.",
+            "«our» đứng sau «do» theo trật tự «So do our».",
+            "«our» ở cuối cụm «So do our», sau «do»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4CFBF0VMCCHAQNBP70R-2",
+          "trap": "SV_AGREEMENT",
+          "exerciseId": "01M9M3J4CFBF0VMCCHAQNBP710",
+          "tokens": [
+            "Hoa",
+            "speaks",
+            "Japanese.",
+            "-",
+            "does",
+            "So",
+            "her",
+            "husband."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "So does her",
+            "her So does",
+            "So her does"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «So» trước «does» trong cụm «So does her». Khi ai đó nói một câu khẳng định và điều đó cũng đúng với bạn, bạn đáp thật ngắn bằng So + trợ động từ + chủ ngữ, nghĩa là ai đó cũng vậy. Nếu câu đầu dùng động từ thường ở hiện tại đơn thì trợ động từ là do hoặc does. Ví dụ: I work from home on Fridays. - So do I. Câu đáp không nhắc lại động từ chính, vì do đã đứng thay cho cả phần đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (hiện tại đơn) - So + do/does + S",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4CFBF0VMCCHAQNBP70S",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi ai đó nói một câu khẳng định và điều đó cũng đúng với bạn, bạn đáp thật ngắn bằng So + trợ động từ + chủ ngữ, nghĩa là ai đó cũng vậy. Nếu câu đầu dùng động từ thường ở hiện tại đơn thì trợ động từ là do hoặc does. Ví dụ: I work from home on Fridays. - So do I. Câu đáp không nhắc lại động từ chính, vì do đã đứng thay cho cả phần đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (hiện tại đơn) - So + do/does + S."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4CFBF0VMCCHAQNBP70X": [
+            {
+              "start": 24,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4CFBF0VMCCHAQNBP70Y": [
+            {
+              "start": 38,
+              "end": 47,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4CW6BS6Q92315W53A26",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4CW6BS6Q92315W53A26-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4CY7K36E6EAVGWY5AFE",
+          "blankStart": 22,
+          "blankEnd": 31,
+          "options": [
+            "So can my",
+            "can So my",
+            "So my can",
+            "my So can"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «So can my». Câu đáp dùng lại trợ động từ của câu đầu và giữ nguyên thì. Nếu câu đầu có be (am, is, are, was, were), động từ khuyết thiếu (can, will, should) hoặc have, has của hiện tại hoàn thành hay have got thì dùng lại chính từ đó; nếu câu đầu có động từ thường ở quá khứ đơn thì mượn did. Ví dụ: I was late this morning. - So was I. Dạng của từ đó đổi theo chủ ngữ câu đáp: I đi với am, was; she đi với is, has.",
+            "Đặt «So» trước «can» trong cụm «So can my».",
+            "«my» đứng sau «can» theo trật tự «So can my».",
+            "«my» ở cuối cụm «So can my», sau «can»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4CW6BS6Q92315W53A26-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4CY7K36E6EAVGWY5AFG",
+          "blankStart": 37,
+          "blankEnd": 46,
+          "options": [
+            "did So my",
+            "So my did",
+            "my So did",
+            "So did my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «So» trước «did» trong cụm «So did my».",
+            "«my» đứng sau «did» theo trật tự «So did my».",
+            "«my» ở cuối cụm «So did my», sau «did».",
+            "Trong câu này dùng «So did my». Câu đáp dùng lại trợ động từ của câu đầu và giữ nguyên thì. Nếu câu đầu có be (am, is, are, was, were), động từ khuyết thiếu (can, will, should) hoặc have, has của hiện tại hoàn thành hay have got thì dùng lại chính từ đó; nếu câu đầu có động từ thường ở quá khứ đơn thì mượn did. Ví dụ: I was late this morning. - So was I. Dạng của từ đó đổi theo chủ ngữ câu đáp: I đi với am, was; she đi với is, has."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4CW6BS6Q92315W53A26-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4D3Z210HQ894C5NGTJ3",
+          "tokens": [
+            "I",
+            "had",
+            "pho",
+            "for",
+            "breakfast.",
+            "-",
+            "did",
+            "So",
+            "my",
+            "wife."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "my So did",
+            "So my did",
+            "So did my"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «So» trước «did» trong cụm «So did my». Câu đáp dùng lại trợ động từ của câu đầu và giữ nguyên thì. Nếu câu đầu có be (am, is, are, was, were), động từ khuyết thiếu (can, will, should) hoặc have, has của hiện tại hoàn thành hay have got thì dùng lại chính từ đó; nếu câu đầu có động từ thường ở quá khứ đơn thì mượn did. Ví dụ: I was late this morning. - So was I. Dạng của từ đó đổi theo chủ ngữ câu đáp: I đi với am, was; she đi với is, has."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "be / can / will / have → So + be/can/will/have + S · V2 → So + did + S",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4CW6BS6Q92315W53A27",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Câu đáp dùng lại trợ động từ của câu đầu và giữ nguyên thì. Nếu câu đầu có be (am, is, are, was, were), động từ khuyết thiếu (can, will, should) hoặc have, has của hiện tại hoàn thành hay have got thì dùng lại chính từ đó; nếu câu đầu có động từ thường ở quá khứ đơn thì mượn did. Ví dụ: I was late this morning. - So was I. Dạng của từ đó đổi theo chủ ngữ câu đáp: I đi với am, was; she đi với is, has.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc be / can / will / have → So + be/can/will/have + S · V2 → So + did + S."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4CY7K36E6EAVGWY5AFE": [
+            {
+              "start": 22,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4CY7K36E6EAVGWY5AFG": [
+            {
+              "start": 37,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4DAC43STYY0W2367N6M",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4DAC43STYY0W2367N6M-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4DNVZFCX99WWB34XHQZ",
+          "blankStart": 16,
+          "blankEnd": 30,
+          "options": [
+            "can Neither my",
+            "Neither my can",
+            "my Neither can",
+            "Neither can my"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «Neither» trước «can» trong cụm «Neither can my».",
+            "«my» đứng sau «can» theo trật tự «Neither can my».",
+            "«my» ở cuối cụm «Neither can my», sau «can».",
+            "Trong câu này dùng «Neither can my». Khi người kia nói một câu phủ định và điều đó cũng đúng với bạn, bạn đáp bằng Neither hoặc Nor + trợ động từ + chủ ngữ, nghĩa là ai đó cũng không. Trợ động từ chọn giống câu với So: theo thì của câu đầu và theo chủ ngữ của câu đáp. Ví dụ: I didn't get the email. - Neither did I."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4DAC43STYY0W2367N6M-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4DAC43STYY0W2367N6R",
+          "blankStart": 40,
+          "blankEnd": 54,
+          "options": [
+            "the Neither is",
+            "Neither is the",
+            "is Neither the",
+            "Neither the is"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» ở cuối cụm «Neither is the», sau «is».",
+            "Trong câu này dùng «Neither is the». Khi người kia nói một câu phủ định và điều đó cũng đúng với bạn, bạn đáp bằng Neither hoặc Nor + trợ động từ + chủ ngữ, nghĩa là ai đó cũng không. Trợ động từ chọn giống câu với So: theo thì của câu đầu và theo chủ ngữ của câu đáp. Ví dụ: I didn't get the email. - Neither did I.",
+            "Đặt «Neither» trước «is» trong cụm «Neither is the».",
+            "«the» đứng sau «is» theo trật tự «Neither is the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4DAC43STYY0W2367N6M-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4DDEM07TT9KWWQ6WYN8",
+          "tokens": [
+            "I've",
+            "never",
+            "been",
+            "to",
+            "London.",
+            "-",
+            "has",
+            "Neither",
+            "my",
+            "wife."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "Neither has my",
+            "my Neither has",
+            "Neither my has"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «Neither» trước «has» trong cụm «Neither has my». Khi người kia nói một câu phủ định và điều đó cũng đúng với bạn, bạn đáp bằng Neither hoặc Nor + trợ động từ + chủ ngữ, nghĩa là ai đó cũng không. Trợ động từ chọn giống câu với So: theo thì của câu đầu và theo chủ ngữ của câu đáp. Ví dụ: I didn't get the email. - Neither did I."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't/can't/didn't/isn't… - Neither/Nor + aux + S",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4DAC43STYY0W2367N6N",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi người kia nói một câu phủ định và điều đó cũng đúng với bạn, bạn đáp bằng Neither hoặc Nor + trợ động từ + chủ ngữ, nghĩa là ai đó cũng không. Trợ động từ chọn giống câu với So: theo thì của câu đầu và theo chủ ngữ của câu đáp. Ví dụ: I didn't get the email. - Neither did I.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't/can't/didn't/isn't… - Neither/Nor + aux + S."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4DAC43STYY0W2367N6R": [
+            {
+              "start": 40,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4DDEM07TT9KWWQ6WYN8": [
+            {
+              "start": 29,
+              "end": 43,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4DSE0RACXHE3KF3K0JW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4DSE0RACXHE3KF3K0JW-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4DSE0RACXHE3KF3K0JY",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "don't to want",
+            "to don't want",
+            "want don't to",
+            "don't want to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» đứng sau «want» theo trật tự «don't want to».",
+            "«to» ở cuối cụm «don't want to», sau «want».",
+            "Đặt «don't» trước «want» trong cụm «don't want to».",
+            "Trong câu này dùng «don't want to». Khi nói chuyện với bạn bè, người nhà hoặc khi nhắn tin, người ta hay đáp thật gọn: Me too (tôi cũng vậy) cho câu khẳng định và Me neither (tôi cũng không) cho câu phủ định. Hai cách đáp này không có trợ động từ nên bạn không phải chọn thì hay chọn do, does, did. Ví dụ: I'm so tired today. - Me too."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4DSE0RACXHE3KF3K0JW-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4DVYS9HZX3HDTTQEDHD",
+          "blankStart": 2,
+          "blankEnd": 23,
+          "options": [
+            "didn't the understand",
+            "the didn't understand",
+            "didn't understand the",
+            "understand didn't the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «understand» theo trật tự «didn't understand the».",
+            "«the» ở cuối cụm «didn't understand the», sau «understand».",
+            "Trong câu này dùng «didn't understand the». Khi nói chuyện với bạn bè, người nhà hoặc khi nhắn tin, người ta hay đáp thật gọn: Me too (tôi cũng vậy) cho câu khẳng định và Me neither (tôi cũng không) cho câu phủ định. Hai cách đáp này không có trợ động từ nên bạn không phải chọn thì hay chọn do, does, did. Ví dụ: I'm so tired today. - Me too.",
+            "Đặt «didn't» trước «understand» trong cụm «didn't understand the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4DSE0RACXHE3KF3K0JW-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J4DVYS9HZX3HDTTQEDHF",
+          "tokens": [
+            "I'm",
+            "feeling",
+            "not",
+            "well",
+            "today.",
+            "-",
+            "Me",
+            "neither."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "not feeling well",
+            "not well feeling",
+            "well not feeling"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «not» trước «feeling» trong cụm «not feeling well». Khi nói chuyện với bạn bè, người nhà hoặc khi nhắn tin, người ta hay đáp thật gọn: Me too (tôi cũng vậy) cho câu khẳng định và Me neither (tôi cũng không) cho câu phủ định. Hai cách đáp này không có trợ động từ nên bạn không phải chọn thì hay chọn do, does, did. Ví dụ: I'm so tired today. - Me too."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "câu khẳng định - Me too ↔ câu phủ định - Me neither",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4DSE0RACXHE3KF3K0JX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói chuyện với bạn bè, người nhà hoặc khi nhắn tin, người ta hay đáp thật gọn: Me too (tôi cũng vậy) cho câu khẳng định và Me neither (tôi cũng không) cho câu phủ định. Hai cách đáp này không có trợ động từ nên bạn không phải chọn thì hay chọn do, does, did. Ví dụ: I'm so tired today. - Me too.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc câu khẳng định - Me too ↔ câu phủ định - Me neither."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4DSE0RACXHE3KF3K0JY": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4DVYS9HZX3HDTTQEDHD": [
+            {
+              "start": 2,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4DVYS9HZX3HDTTQEDHF": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4E52PDMGEECY0KMYHH6",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4E52PDMGEECY0KMYHH6-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4EBESENAMCTZMC25B3A",
+          "blankStart": 33,
+          "blankEnd": 41,
+          "options": [
+            "gym a as",
+            "as a gym",
+            "a gym as",
+            "a as gym"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «a» trước «gym» trong cụm «a gym as».",
+            "«as» ở cuối cụm «a gym as», sau «gym».",
+            "Trong câu này dùng «a gym as». Bạn cũng có thể nói cũng bằng một câu có thứ tự bình thường, chủ ngữ đứng trước, rồi đặt too hoặc as well ở cuối câu khẳng định, còn either ở cuối câu phủ định. Ví dụ: I don't like horror films, and my sister doesn't like them either. Câu có thể nói gọn thành chủ ngữ + trợ động từ: I do too, I don't either, với trợ động từ chọn như ở câu So và Neither.",
+            "«as» đứng sau «gym» theo trật tự «a gym as»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4E52PDMGEECY0KMYHH6-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4EBESENAMCTZMC25B3G",
+          "blankStart": 9,
+          "blankEnd": 21,
+          "options": [
+            "a as receipt",
+            "a receipt as",
+            "receipt a as",
+            "as a receipt"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«as» đứng sau «receipt» theo trật tự «a receipt as».",
+            "Trong câu này dùng «a receipt as». Bạn cũng có thể nói cũng bằng một câu có thứ tự bình thường, chủ ngữ đứng trước, rồi đặt too hoặc as well ở cuối câu khẳng định, còn either ở cuối câu phủ định. Ví dụ: I don't like horror films, and my sister doesn't like them either. Câu có thể nói gọn thành chủ ngữ + trợ động từ: I do too, I don't either, với trợ động từ chọn như ở câu So và Neither.",
+            "Đặt «a» trước «receipt» trong cụm «a receipt as».",
+            "«as» ở cuối cụm «a receipt as», sau «receipt»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4E52PDMGEECY0KMYHH6-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4EBESENAMCTZMC25B3M",
+          "tokens": [
+            "My",
+            "son",
+            "loves",
+            "swimming.",
+            "He",
+            "cycling",
+            "enjoys",
+            "as",
+            "well."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "enjoys cycling as",
+            "as enjoys cycling",
+            "enjoys as cycling"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «enjoys» trước «cycling» trong cụm «enjoys cycling as». Bạn cũng có thể nói cũng bằng một câu có thứ tự bình thường, chủ ngữ đứng trước, rồi đặt too hoặc as well ở cuối câu khẳng định, còn either ở cuối câu phủ định. Ví dụ: I don't like horror films, and my sister doesn't like them either. Câu có thể nói gọn thành chủ ngữ + trợ động từ: I do too, I don't either, với trợ động từ chọn như ở câu So và Neither."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (O) + too/as well ↔ S + aux-n't + V (O) + either · S + aux + too ↔ S + aux-n't + either",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4E52PDMGEECY0KMYHH7",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bạn cũng có thể nói cũng bằng một câu có thứ tự bình thường, chủ ngữ đứng trước, rồi đặt too hoặc as well ở cuối câu khẳng định, còn either ở cuối câu phủ định. Ví dụ: I don't like horror films, and my sister doesn't like them either. Câu có thể nói gọn thành chủ ngữ + trợ động từ: I do too, I don't either, với trợ động từ chọn như ở câu So và Neither.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (O) + too/as well ↔ S + aux-n't + V (O) + either · S + aux + too ↔ S + aux-n't + either."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4EBESENAMCTZMC25B3A": [
+            {
+              "start": 33,
+              "end": 41,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4CFBF0VMCCHAQNBP70R",
+        "sourceKey": "mixed-01M9M3J4CFBF0VMCCHAQNBP70R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4CFBF0VMCCHAQNBP70R",
+        "sourceKey": "mixed-01M9M3J4CFBF0VMCCHAQNBP70R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4CW6BS6Q92315W53A26",
+        "sourceKey": "mixed-01M9M3J4CW6BS6Q92315W53A26-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4CW6BS6Q92315W53A26",
+        "sourceKey": "mixed-01M9M3J4CW6BS6Q92315W53A26-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4DAC43STYY0W2367N6M",
+        "sourceKey": "mixed-01M9M3J4DAC43STYY0W2367N6M-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4DAC43STYY0W2367N6M",
+        "sourceKey": "mixed-01M9M3J4DAC43STYY0W2367N6M-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4DSE0RACXHE3KF3K0JW",
+        "sourceKey": "mixed-01M9M3J4DSE0RACXHE3KF3K0JW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4DSE0RACXHE3KF3K0JW",
+        "sourceKey": "mixed-01M9M3J4DSE0RACXHE3KF3K0JW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4E52PDMGEECY0KMYHH6",
+        "sourceKey": "mixed-01M9M3J4E52PDMGEECY0KMYHH6-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4E52PDMGEECY0KMYHH6",
+        "sourceKey": "mixed-01M9M3J4E52PDMGEECY0KMYHH6-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

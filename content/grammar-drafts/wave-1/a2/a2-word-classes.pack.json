@@ -1,0 +1,471 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-word-classes",
+  "lessonId": "01M9EYZ0G3MD93MSCNKR3W1GBH",
+  "sourceSha256": "c6ab13d4888a440369382b548cf5ff621a0df5f8b3079ec88b3b3b6a4a578c6c",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ0G5VHZRD5612XG9Q77D",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0G5VHZRD5612XG9Q77D-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0G8GB1VCXCFSE27XEZX",
+          "blankStart": 10,
+          "blankEnd": 23,
+          "options": [
+            "the of ticket",
+            "of the ticket",
+            "of ticket the",
+            "ticket of the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «of» trước «the» trong cụm «of the ticket».",
+            "Trong câu này dùng «of the ticket». Mạo từ a, an, the và các từ sở hữu như my, your, his báo hiệu phía sau có một danh từ. Nếu có tính từ thì tính từ chen vào giữa, còn danh từ luôn đứng cuối cụm: a new phone, your advice. Vì vậy khi điền từ, hãy nhìn phía sau chỗ trống: nếu còn danh từ thì chỗ trống thường cần tính từ (đôi khi là danh từ ghép: the sales department); nếu còn tính từ + danh từ (a ___ expensive watch) thì cần trạng từ như very, really; hết cụm rồi thì cần danh từ.",
+            "«ticket» đứng sau «the» theo trật tự «of the ticket».",
+            "«ticket» ở cuối cụm «of the ticket», sau «the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0G5VHZRD5612XG9Q77D-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0GA5KDZ9NDY35ZVX61H",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "the like colour",
+            "colour like the",
+            "like the colour",
+            "like colour the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «like» trước «the» trong cụm «like the colour».",
+            "«colour» ở cuối cụm «like the colour», sau «the».",
+            "Trong câu này dùng «like the colour». Mạo từ a, an, the và các từ sở hữu như my, your, his báo hiệu phía sau có một danh từ. Nếu có tính từ thì tính từ chen vào giữa, còn danh từ luôn đứng cuối cụm: a new phone, your advice. Vì vậy khi điền từ, hãy nhìn phía sau chỗ trống: nếu còn danh từ thì chỗ trống thường cần tính từ (đôi khi là danh từ ghép: the sales department); nếu còn tính từ + danh từ (a ___ expensive watch) thì cần trạng từ như very, really; hết cụm rồi thì cần danh từ.",
+            "«colour» đứng sau «the» theo trật tự «like the colour»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0G5VHZRD5612XG9Q77D-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ0GD0B279F43VHAVM1XD",
+          "tokens": [
+            "He",
+            "an",
+            "bought",
+            "expensive",
+            "watch."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "expensive bought an",
+            "bought an expensive",
+            "bought expensive an"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «bought» trước «an» trong cụm «bought an expensive». Mạo từ a, an, the và các từ sở hữu như my, your, his báo hiệu phía sau có một danh từ. Nếu có tính từ thì tính từ chen vào giữa, còn danh từ luôn đứng cuối cụm: a new phone, your advice. Vì vậy khi điền từ, hãy nhìn phía sau chỗ trống: nếu còn danh từ thì chỗ trống thường cần tính từ (đôi khi là danh từ ghép: the sales department); nếu còn tính từ + danh từ (a ___ expensive watch) thì cần trạng từ như very, really; hết cụm rồi thì cần danh từ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "a / an / the / my + (Adj) + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0G6CW4AXXEGKRP3PZJQ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mạo từ a, an, the và các từ sở hữu như my, your, his báo hiệu phía sau có một danh từ. Nếu có tính từ thì tính từ chen vào giữa, còn danh từ luôn đứng cuối cụm: a new phone, your advice. Vì vậy khi điền từ, hãy nhìn phía sau chỗ trống: nếu còn danh từ thì chỗ trống thường cần tính từ (đôi khi là danh từ ghép: the sales department); nếu còn tính từ + danh từ (a ___ expensive watch) thì cần trạng từ như very, really; hết cụm rồi thì cần danh từ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc a / an / the / my + (Adj) + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0G8GB1VCXCFSE27XEZX": [
+            {
+              "start": 10,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0GA5KDZ9NDY35ZVX61H": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0H457FJVSYYEVGRFWRW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0H457FJVSYYEVGRFWRW-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9EYZ0HBGGYXVEDSB5SSH90B",
+          "blankStart": 12,
+          "blankEnd": 24,
+          "options": [
+            "hot was very",
+            "was very hot",
+            "very was hot",
+            "was hot very"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«hot» ở cuối cụm «was very hot», sau «very».",
+            "Trong câu này dùng «was very hot». Sau be (am, is, are, was, were), từ cho biết chủ ngữ thế nào là tính từ: The room is clean. Very (rất) đứng trước tính từ để tăng mức độ: very clean. Còn khi câu nói chủ ngữ là ai, là gì thì sau be là cụm danh từ: danh từ số ít đếm được cần a, an, the (She is a nurse); danh từ số nhiều có thể không có mạo từ (They are nurses).",
+            "Đặt «was» trước «very» trong cụm «was very hot».",
+            "«hot» đứng sau «very» theo trật tự «was very hot»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0H457FJVSYYEVGRFWRW-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ0HD8FF0M87V4H92WY2Z",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "is very heavy",
+            "heavy is very",
+            "is heavy very",
+            "very is heavy"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is very heavy». Sau be (am, is, are, was, were), từ cho biết chủ ngữ thế nào là tính từ: The room is clean. Very (rất) đứng trước tính từ để tăng mức độ: very clean. Còn khi câu nói chủ ngữ là ai, là gì thì sau be là cụm danh từ: danh từ số ít đếm được cần a, an, the (She is a nurse); danh từ số nhiều có thể không có mạo từ (They are nurses).",
+            "«heavy» ở cuối cụm «is very heavy», sau «very».",
+            "«heavy» đứng sau «very» theo trật tự «is very heavy».",
+            "Đặt «is» trước «very» trong cụm «is very heavy»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0H457FJVSYYEVGRFWRW-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9EYZ0HKBSBYEMNPW5F97STG",
+          "tokens": [
+            "The",
+            "shops",
+            "very",
+            "were",
+            "busy",
+            "on",
+            "Saturday."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "were very busy",
+            "were busy very",
+            "busy were very"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «were» trước «very» trong cụm «were very busy». Sau be (am, is, are, was, were), từ cho biết chủ ngữ thế nào là tính từ: The room is clean. Very (rất) đứng trước tính từ để tăng mức độ: very clean. Còn khi câu nói chủ ngữ là ai, là gì thì sau be là cụm danh từ: danh từ số ít đếm được cần a, an, the (She is a nurse); danh từ số nhiều có thể không có mạo từ (They are nurses)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + be + (very) + Adj · S + be + a / an + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0H457FJVSYYEVGRFWRX",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau be (am, is, are, was, were), từ cho biết chủ ngữ thế nào là tính từ: The room is clean. Very (rất) đứng trước tính từ để tăng mức độ: very clean. Còn khi câu nói chủ ngữ là ai, là gì thì sau be là cụm danh từ: danh từ số ít đếm được cần a, an, the (She is a nurse); danh từ số nhiều có thể không có mạo từ (They are nurses).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + be + (very) + Adj · S + be + a / an + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0HBGGYXVEDSB5SSH90B": [
+            {
+              "start": 12,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0J0SSAHGKTQR8VMZY3F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0J0SSAHGKTQR8VMZY3F-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0J1JBHHJJWA1NM6DQ35",
+          "blankStart": 7,
+          "blankEnd": 24,
+          "options": [
+            "read contract the",
+            "read the contract",
+            "contract read the",
+            "the read contract"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«contract» đứng sau «the» theo trật tự «read the contract».",
+            "Trong câu này dùng «read the contract». Trạng từ cách thức bổ nghĩa cho động từ, cho biết một việc được làm như thế nào. Phần lớn được tạo bằng cách thêm -ly vào tính từ: careful → carefully, clear → clearly. Trạng từ đứng sau động từ, hoặc sau tân ngữ nếu câu có tân ngữ: He speaks English well.",
+            "«contract» ở cuối cụm «read the contract», sau «the».",
+            "Đặt «read» trước «the» trong cụm «read the contract»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0J0SSAHGKTQR8VMZY3F-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0J2P2C8FTAZKG8GDJZ7",
+          "blankStart": 3,
+          "blankEnd": 24,
+          "options": [
+            "the answered question",
+            "answered the question",
+            "question answered the",
+            "answered question the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «answered» trước «the» trong cụm «answered the question».",
+            "Trong câu này dùng «answered the question». Trạng từ cách thức bổ nghĩa cho động từ, cho biết một việc được làm như thế nào. Phần lớn được tạo bằng cách thêm -ly vào tính từ: careful → carefully, clear → clearly. Trạng từ đứng sau động từ, hoặc sau tân ngữ nếu câu có tân ngữ: He speaks English well.",
+            "«question» ở cuối cụm «answered the question», sau «the».",
+            "«question» đứng sau «the» theo trật tự «answered the question»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0J0SSAHGKTQR8VMZY3F-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0J4QAJSMGDTRF0E0VBD",
+          "tokens": [
+            "The",
+            "worked",
+            "team",
+            "very",
+            "quickly."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "very team worked",
+            "team very worked",
+            "team worked very"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «team» trước «worked» trong cụm «team worked very». Trạng từ cách thức bổ nghĩa cho động từ, cho biết một việc được làm như thế nào. Phần lớn được tạo bằng cách thêm -ly vào tính từ: careful → carefully, clear → clearly. Trạng từ đứng sau động từ, hoặc sau tân ngữ nếu câu có tân ngữ: He speaks English well."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V + (O) + Adv (-ly)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0J1JBHHJJWA1NM6DQ35",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trạng từ cách thức bổ nghĩa cho động từ, cho biết một việc được làm như thế nào. Phần lớn được tạo bằng cách thêm -ly vào tính từ: careful → carefully, clear → clearly. Trạng từ đứng sau động từ, hoặc sau tân ngữ nếu câu có tân ngữ: He speaks English well.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V + (O) + Adv (-ly)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0J1JBHHJJWA1NM6DQ35": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0J2P2C8FTAZKG8GDJZ7": [
+            {
+              "start": 3,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0J4QAJSMGDTRF0E0VBD": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ0JS9TS95DCPK5WWG6WG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ0JS9TS95DCPK5WWG6WG-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0JVJX6JG97F6SHZNY0K",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "runs successful a",
+            "runs a successful",
+            "a runs successful",
+            "successful runs a"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«successful» đứng sau «a» theo trật tự «runs a successful».",
+            "Trong câu này dùng «runs a successful». Khi đề cho vài dạng của cùng một từ, đừng dịch nghĩa vội. Hãy xác định chỗ trống cần từ loại nào trước: cuối cụm sau a, the, my là danh từ; trước danh từ hoặc sau be (very) là tính từ; sau động từ thường (chỉ hành động) hay sau tân ngữ là trạng từ; riêng sau các động từ nối như look, seem, feel, become thì dùng tính từ, giống sau be. Sau đó mới chọn dạng thuộc từ loại ấy.",
+            "Đặt «runs» trước «a» trong cụm «runs a successful».",
+            "«successful» ở cuối cụm «runs a successful», sau «a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ0JS9TS95DCPK5WWG6WG-1",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9EYZ0KB42S5BD0Z8TA9JW9B",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "is successful a",
+            "is a successful",
+            "successful is a",
+            "a is successful"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«successful» đứng sau «a» theo trật tự «is a successful».",
+            "Trong câu này dùng «is a successful». Khi đề cho vài dạng của cùng một từ, đừng dịch nghĩa vội. Hãy xác định chỗ trống cần từ loại nào trước: cuối cụm sau a, the, my là danh từ; trước danh từ hoặc sau be (very) là tính từ; sau động từ thường (chỉ hành động) hay sau tân ngữ là trạng từ; riêng sau các động từ nối như look, seem, feel, become thì dùng tính từ, giống sau be. Sau đó mới chọn dạng thuộc từ loại ấy.",
+            "«successful» ở cuối cụm «is a successful», sau «a».",
+            "Đặt «is» trước «a» trong cụm «is a successful»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ0JS9TS95DCPK5WWG6WG-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9EYZ0JT00SX5RSCY0BPHATP",
+          "tokens": [
+            "Her",
+            "concert",
+            "first",
+            "was",
+            "a",
+            "real",
+            "success."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "was first concert",
+            "first was concert",
+            "first concert was"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «first» trước «concert» trong cụm «first concert was». Khi đề cho vài dạng của cùng một từ, đừng dịch nghĩa vội. Hãy xác định chỗ trống cần từ loại nào trước: cuối cụm sau a, the, my là danh từ; trước danh từ hoặc sau be (very) là tính từ; sau động từ thường (chỉ hành động) hay sau tân ngữ là trạng từ; riêng sau các động từ nối như look, seem, feel, become thì dùng tính từ, giống sau be. Sau đó mới chọn dạng thuộc từ loại ấy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "success (N) · successful (Adj) · successfully (Adv)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ0JT00SX5RSCY0BPHATP",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi đề cho vài dạng của cùng một từ, đừng dịch nghĩa vội. Hãy xác định chỗ trống cần từ loại nào trước: cuối cụm sau a, the, my là danh từ; trước danh từ hoặc sau be (very) là tính từ; sau động từ thường (chỉ hành động) hay sau tân ngữ là trạng từ; riêng sau các động từ nối như look, seem, feel, become thì dùng tính từ, giống sau be. Sau đó mới chọn dạng thuộc từ loại ấy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc success (N) · successful (Adj) · successfully (Adv)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ0JVJX6JG97F6SHZNY0K": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ0JT00SX5RSCY0BPHATP": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ0G5VHZRD5612XG9Q77D",
+        "sourceKey": "mixed-01M9EYZ0G5VHZRD5612XG9Q77D-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0G5VHZRD5612XG9Q77D",
+        "sourceKey": "mixed-01M9EYZ0G5VHZRD5612XG9Q77D-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0H457FJVSYYEVGRFWRW",
+        "sourceKey": "mixed-01M9EYZ0H457FJVSYYEVGRFWRW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0H457FJVSYYEVGRFWRW",
+        "sourceKey": "mixed-01M9EYZ0H457FJVSYYEVGRFWRW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0J0SSAHGKTQR8VMZY3F",
+        "sourceKey": "mixed-01M9EYZ0J0SSAHGKTQR8VMZY3F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0J0SSAHGKTQR8VMZY3F",
+        "sourceKey": "mixed-01M9EYZ0J0SSAHGKTQR8VMZY3F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ0JS9TS95DCPK5WWG6WG",
+        "sourceKey": "mixed-01M9EYZ0JS9TS95DCPK5WWG6WG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ0JS9TS95DCPK5WWG6WG",
+        "sourceKey": "mixed-01M9EYZ0JS9TS95DCPK5WWG6WG-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

@@ -1,0 +1,625 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-should-have-could-have",
+  "lessonId": "01M9N7YF9BNS9B2H8K6NQC3SJ4",
+  "sourceSha256": "bcab9a3d8bbaf648902a235fcbbcf7b6f749cc1f22ae2a2bcf4b5b7cdaaa94ff",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YF9CGYCP56FWKS6AEFYW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF9CGYCP56FWKS6AEFYW-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF9CGYCP56FWKS6AEFYX",
+          "blankStart": 2,
+          "blankEnd": 21,
+          "options": [
+            "checked should have",
+            "should have checked",
+            "have should checked",
+            "should checked have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«checked» ở cuối cụm «should have checked», sau «have».",
+            "Trong câu này dùng «should have checked». Khi nhìn lại một việc đã qua và thấy lẽ ra nên làm khác đi, ta dùng should have cộng V3 (quá khứ phân từ, tức cột 3 trong bảng động từ). Câu này cho biết việc đó đã không xảy ra, và giờ không sửa được nữa. Ví dụ: I should have booked a table là tôi đã không đặt bàn, giờ tôi thấy tiếc.",
+            "Đặt «should» trước «have» trong cụm «should have checked».",
+            "«checked» đứng sau «have» theo trật tự «should have checked»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF9CGYCP56FWKS6AEFYW-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF9D8S3JJGP1GBCGE5WC",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "should told have",
+            "have should told",
+            "should have told",
+            "told should have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«told» đứng sau «have» theo trật tự «should have told».",
+            "Đặt «should» trước «have» trong cụm «should have told».",
+            "Trong câu này dùng «should have told». Khi nhìn lại một việc đã qua và thấy lẽ ra nên làm khác đi, ta dùng should have cộng V3 (quá khứ phân từ, tức cột 3 trong bảng động từ). Câu này cho biết việc đó đã không xảy ra, và giờ không sửa được nữa. Ví dụ: I should have booked a table là tôi đã không đặt bàn, giờ tôi thấy tiếc.",
+            "«told» ở cuối cụm «should have told», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF9CGYCP56FWKS6AEFYW-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF9D8S3JJGP1GBCGE5WD",
+          "tokens": [
+            "We",
+            "have",
+            "should",
+            "left",
+            "home",
+            "earlier;",
+            "the",
+            "traffic",
+            "was",
+            "terrible."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "left should have",
+            "should have left",
+            "should left have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «should» trước «have» trong cụm «should have left». Khi nhìn lại một việc đã qua và thấy lẽ ra nên làm khác đi, ta dùng should have cộng V3 (quá khứ phân từ, tức cột 3 trong bảng động từ). Câu này cho biết việc đó đã không xảy ra, và giờ không sửa được nữa. Ví dụ: I should have booked a table là tôi đã không đặt bàn, giờ tôi thấy tiếc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + should have + V3 · Should + S + have + V3?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF9CGYCP56FWKS6AEFYX",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nhìn lại một việc đã qua và thấy lẽ ra nên làm khác đi, ta dùng should have cộng V3 (quá khứ phân từ, tức cột 3 trong bảng động từ). Câu này cho biết việc đó đã không xảy ra, và giờ không sửa được nữa. Ví dụ: I should have booked a table là tôi đã không đặt bàn, giờ tôi thấy tiếc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + should have + V3 · Should + S + have + V3?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF9CGYCP56FWKS6AEFYX": [
+            {
+              "start": 2,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF9D8S3JJGP1GBCGE5WC": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF9D8S3JJGP1GBCGE5WD": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YF9R4HN22M1VJTQS3WWZ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YF9R4HN22M1VJTQS3WWZ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF9VY53219C8ZHXY31JP",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "should not have",
+            "not should have",
+            "have should not",
+            "should have not"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «should not have». Khi một việc đã xảy ra rồi và giờ bạn thấy lẽ ra không nên làm, hãy dùng shouldn't have cộng V3. Câu này ngược với should have: việc đó có xảy ra thật. Ví dụ: I shouldn't have stayed up so late là tôi đã thức khuya, và giờ tôi mệt nên thấy tiếc.",
+            "Đặt «should» trước «not» trong cụm «should not have».",
+            "«have» ở cuối cụm «should not have», sau «not».",
+            "«have» đứng sau «not» theo trật tự «should not have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YF9R4HN22M1VJTQS3WWZ-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFA10PPDC7ZAKWT26K2E",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "not should have",
+            "should not have",
+            "have should not",
+            "should have not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «should» trước «not» trong cụm «should not have».",
+            "Trong câu này dùng «should not have». Khi một việc đã xảy ra rồi và giờ bạn thấy lẽ ra không nên làm, hãy dùng shouldn't have cộng V3. Câu này ngược với should have: việc đó có xảy ra thật. Ví dụ: I shouldn't have stayed up so late là tôi đã thức khuya, và giờ tôi mệt nên thấy tiếc.",
+            "«have» ở cuối cụm «should not have», sau «not».",
+            "«have» đứng sau «not» theo trật tự «should not have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YF9R4HN22M1VJTQS3WWZ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YF9S4MHBF2K9GVNAHS40",
+          "tokens": [
+            "I",
+            "have",
+            "shouldn't",
+            "drunk",
+            "so",
+            "much",
+            "coffee",
+            "this",
+            "afternoon."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "drunk shouldn't have",
+            "shouldn't have drunk",
+            "shouldn't drunk have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «shouldn't» trước «have» trong cụm «shouldn't have drunk». Khi một việc đã xảy ra rồi và giờ bạn thấy lẽ ra không nên làm, hãy dùng shouldn't have cộng V3. Câu này ngược với should have: việc đó có xảy ra thật. Ví dụ: I shouldn't have stayed up so late là tôi đã thức khuya, và giờ tôi mệt nên thấy tiếc."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + shouldn't have + V3 (= should not have + V3)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YF9S4MHBF2K9GVNAHS40",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi một việc đã xảy ra rồi và giờ bạn thấy lẽ ra không nên làm, hãy dùng shouldn't have cộng V3. Câu này ngược với should have: việc đó có xảy ra thật. Ví dụ: I shouldn't have stayed up so late là tôi đã thức khuya, và giờ tôi mệt nên thấy tiếc.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + shouldn't have + V3 (= should not have + V3)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YF9VY53219C8ZHXY31JP": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YF9S4MHBF2K9GVNAHS40": [
+            {
+              "start": 2,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFA5J2ZWPBQVVA0GE0Q2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFA5J2ZWPBQVVA0GE0Q2-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFA5J2ZWPBQVVA0GE0Q3",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "have could called",
+            "called could have",
+            "could called have",
+            "could have called"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «could» trước «have» trong cụm «could have called».",
+            "«called» ở cuối cụm «could have called», sau «have».",
+            "«called» đứng sau «have» theo trật tự «could have called».",
+            "Trong câu này dùng «could have called». Could have cộng V3 nói một việc lúc đó làm được, có cơ hội hoặc rất dễ, nhưng đã không làm. Nói về người khác thì đây là lời trách, thường kèm chút bực bội: You could have called me! Nói về chính mình thì đây là lời tiếc một cơ hội đã bỏ lỡ: I could have got a cheaper ticket."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFA5J2ZWPBQVVA0GE0Q2-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFA7S2T8FBQ1V9DJV3HJ",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "could have got",
+            "could got have",
+            "got could have",
+            "have could got"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «could have got». Could have cộng V3 nói một việc lúc đó làm được, có cơ hội hoặc rất dễ, nhưng đã không làm. Nói về người khác thì đây là lời trách, thường kèm chút bực bội: You could have called me! Nói về chính mình thì đây là lời tiếc một cơ hội đã bỏ lỡ: I could have got a cheaper ticket.",
+            "«got» đứng sau «have» theo trật tự «could have got».",
+            "«got» ở cuối cụm «could have got», sau «have».",
+            "Đặt «could» trước «have» trong cụm «could have got»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFA5J2ZWPBQVVA0GE0Q2-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFA8GKW3F0N3GK9MPMHQ",
+          "tokens": [
+            "He",
+            "have",
+            "could",
+            "helped",
+            "us",
+            "with",
+            "the",
+            "report,",
+            "but",
+            "he",
+            "went",
+            "home",
+            "early."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "could have helped",
+            "could helped have",
+            "helped could have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «could» trước «have» trong cụm «could have helped». Could have cộng V3 nói một việc lúc đó làm được, có cơ hội hoặc rất dễ, nhưng đã không làm. Nói về người khác thì đây là lời trách, thường kèm chút bực bội: You could have called me! Nói về chính mình thì đây là lời tiếc một cơ hội đã bỏ lỡ: I could have got a cheaper ticket."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + could have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFA5J2ZWPBQVVA0GE0Q3",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Could have cộng V3 nói một việc lúc đó làm được, có cơ hội hoặc rất dễ, nhưng đã không làm. Nói về người khác thì đây là lời trách, thường kèm chút bực bội: You could have called me! Nói về chính mình thì đây là lời tiếc một cơ hội đã bỏ lỡ: I could have got a cheaper ticket.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + could have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFA5J2ZWPBQVVA0GE0Q3": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFA7S2T8FBQ1V9DJV3HJ": [
+            {
+              "start": 2,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFA8GKW3F0N3GK9MPMHQ": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFAM5PWVDGVJVJHTD8AA",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFAM5PWVDGVJVJHTD8AA-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFANPBDHABZ0A0VF29DE",
+          "blankStart": 4,
+          "blankEnd": 26,
+          "options": [
+            "should apologised have",
+            "should have apologised",
+            "have should apologised",
+            "apologised should have"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«apologised» đứng sau «have» theo trật tự «should have apologised».",
+            "Trong câu này dùng «should have apologised». Should cộng động từ nguyên thể là lời khuyên cho bây giờ hay sắp tới, còn kịp làm; could cộng động từ nguyên thể là một gợi ý. Khi việc đã qua, không còn làm lại được, ta mới thêm have và V3. So sánh: You should apologise to her today (vẫn kịp) với You should have apologised yesterday (đã muộn).",
+            "Đặt «should» trước «have» trong cụm «should have apologised».",
+            "«apologised» ở cuối cụm «should have apologised», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFAM5PWVDGVJVJHTD8AA-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFAPYFRBJ8CB5FA5Y3HS",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "used could have",
+            "could have used",
+            "could used have",
+            "have could used"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«used» ở cuối cụm «could have used», sau «have».",
+            "Trong câu này dùng «could have used». Should cộng động từ nguyên thể là lời khuyên cho bây giờ hay sắp tới, còn kịp làm; could cộng động từ nguyên thể là một gợi ý. Khi việc đã qua, không còn làm lại được, ta mới thêm have và V3. So sánh: You should apologise to her today (vẫn kịp) với You should have apologised yesterday (đã muộn).",
+            "«used» đứng sau «have» theo trật tự «could have used».",
+            "Đặt «could» trước «have» trong cụm «could have used»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFAM5PWVDGVJVJHTD8AA-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFASP44GE39D8WZY14CT",
+          "tokens": [
+            "I",
+            "have",
+            "should",
+            "brought",
+            "more",
+            "water",
+            "on",
+            "the",
+            "hike."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "should have brought",
+            "brought should have",
+            "should brought have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «should» trước «have» trong cụm «should have brought». Should cộng động từ nguyên thể là lời khuyên cho bây giờ hay sắp tới, còn kịp làm; could cộng động từ nguyên thể là một gợi ý. Khi việc đã qua, không còn làm lại được, ta mới thêm have và V3. So sánh: You should apologise to her today (vẫn kịp) với You should have apologised yesterday (đã muộn)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "should / could + V (bây giờ, lần sau) ↔ should / could have + V3 (việc đã qua)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFANPBDHABZ0A0VF29DD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Should cộng động từ nguyên thể là lời khuyên cho bây giờ hay sắp tới, còn kịp làm; could cộng động từ nguyên thể là một gợi ý. Khi việc đã qua, không còn làm lại được, ta mới thêm have và V3. So sánh: You should apologise to her today (vẫn kịp) với You should have apologised yesterday (đã muộn).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc should / could + V (bây giờ, lần sau) ↔ should / could have + V3 (việc đã qua)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFANPBDHABZ0A0VF29DE": [
+            {
+              "start": 4,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFAPYFRBJ8CB5FA5Y3HS": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YFB49Q47GMFH53T20DDW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YFB49Q47GMFH53T20DDW-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9N7YFBG2CFSBBQR6JJZ2R1G",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "dad have could",
+            "could dad have",
+            "dad could have",
+            "have dad could"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«have» đứng sau «could» theo trật tự «dad could have».",
+            "Đặt «dad» trước «could» trong cụm «dad could have».",
+            "Trong câu này dùng «dad could have». Should và could là động từ khuyết thiếu, nên từ đứng sau luôn ở dạng nguyên thể. Vì vậy have giữ nguyên với mọi chủ ngữ, kể cả she, he, my dad, không đổi thành has hay had. Sau have là V3 giống thì hiện tại hoàn thành, nhất là với động từ bất quy tắc: gone, taken, written chứ không phải went, took, wrote, ví dụ She should have gone home earlier.",
+            "«have» ở cuối cụm «dad could have», sau «could»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YFB49Q47GMFH53T20DDW-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFB59C1JNCVTPVQ852WX",
+          "blankStart": 4,
+          "blankEnd": 21,
+          "options": [
+            "should have known",
+            "have should known",
+            "known should have",
+            "should known have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «should have known». Should và could là động từ khuyết thiếu, nên từ đứng sau luôn ở dạng nguyên thể. Vì vậy have giữ nguyên với mọi chủ ngữ, kể cả she, he, my dad, không đổi thành has hay had. Sau have là V3 giống thì hiện tại hoàn thành, nhất là với động từ bất quy tắc: gone, taken, written chứ không phải went, took, wrote, ví dụ She should have gone home earlier.",
+            "Đặt «should» trước «have» trong cụm «should have known».",
+            "«known» ở cuối cụm «should have known», sau «have».",
+            "«known» đứng sau «have» theo trật tự «should have known»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YFB49Q47GMFH53T20DDW-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YFB6GV61EW8A0FR0E0E3",
+          "tokens": [
+            "The",
+            "could",
+            "courier",
+            "have",
+            "rung",
+            "the",
+            "bell!"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "courier have could",
+            "courier could have",
+            "have courier could"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «courier» trước «could» trong cụm «courier could have». Should và could là động từ khuyết thiếu, nên từ đứng sau luôn ở dạng nguyên thể. Vì vậy have giữ nguyên với mọi chủ ngữ, kể cả she, he, my dad, không đổi thành has hay had. Sau have là V3 giống thì hiện tại hoàn thành, nhất là với động từ bất quy tắc: gone, taken, written chứ không phải went, took, wrote, ví dụ She should have gone home earlier."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S (he, she, my dad…) + should / shouldn't / could + have + V3 · should've, could've (không viết should of)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YFB59C1JNCVTPVQ852WX",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Should và could là động từ khuyết thiếu, nên từ đứng sau luôn ở dạng nguyên thể. Vì vậy have giữ nguyên với mọi chủ ngữ, kể cả she, he, my dad, không đổi thành has hay had. Sau have là V3 giống thì hiện tại hoàn thành, nhất là với động từ bất quy tắc: gone, taken, written chứ không phải went, took, wrote, ví dụ She should have gone home earlier.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S (he, she, my dad…) + should / shouldn't / could + have + V3 · should've, could've (không viết should of)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YFB59C1JNCVTPVQ852WX": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YFB6GV61EW8A0FR0E0E3": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YF9CGYCP56FWKS6AEFYW",
+        "sourceKey": "mixed-01M9N7YF9CGYCP56FWKS6AEFYW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF9CGYCP56FWKS6AEFYW",
+        "sourceKey": "mixed-01M9N7YF9CGYCP56FWKS6AEFYW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YF9R4HN22M1VJTQS3WWZ",
+        "sourceKey": "mixed-01M9N7YF9R4HN22M1VJTQS3WWZ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YF9R4HN22M1VJTQS3WWZ",
+        "sourceKey": "mixed-01M9N7YF9R4HN22M1VJTQS3WWZ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFA5J2ZWPBQVVA0GE0Q2",
+        "sourceKey": "mixed-01M9N7YFA5J2ZWPBQVVA0GE0Q2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFA5J2ZWPBQVVA0GE0Q2",
+        "sourceKey": "mixed-01M9N7YFA5J2ZWPBQVVA0GE0Q2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFAM5PWVDGVJVJHTD8AA",
+        "sourceKey": "mixed-01M9N7YFAM5PWVDGVJVJHTD8AA-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFAM5PWVDGVJVJHTD8AA",
+        "sourceKey": "mixed-01M9N7YFAM5PWVDGVJVJHTD8AA-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YFB49Q47GMFH53T20DDW",
+        "sourceKey": "mixed-01M9N7YFB49Q47GMFH53T20DDW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YFB49Q47GMFH53T20DDW",
+        "sourceKey": "mixed-01M9N7YFB49Q47GMFH53T20DDW-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

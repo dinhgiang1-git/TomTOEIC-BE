@@ -1,0 +1,631 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-have-got",
+  "lessonId": "01M94NSM17GCMKRM09TNFMN7AM",
+  "sourceSha256": "4931be7e61ebc74880e04aa40401cf8e1e1cb7ca4a11064fe5483f7b27decc0e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSM17GCMKRM09TNFMN7AN",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM17GCMKRM09TNFMN7AN-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM18ES6CRVXV93K5Q9CX",
+          "blankStart": 2,
+          "blankEnd": 14,
+          "options": [
+            "have two got",
+            "have got two",
+            "two have got",
+            "got have two"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«two» đứng sau «got» theo trật tự «have got two».",
+            "Trong câu này dùng «have got two». Have got dùng để nói ai đó có gì ở hiện tại: đồ vật, người thân, vật nuôi. He, she, it và danh từ số ít dùng has got; các chủ ngữ còn lại dùng have got. Nghĩa giống have: I have got a car = I have a car.",
+            "«two» ở cuối cụm «have got two», sau «got».",
+            "Đặt «have» trước «got» trong cụm «have got two»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM17GCMKRM09TNFMN7AN-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM1971Y2EYQD75F032W8",
+          "blankStart": 5,
+          "blankEnd": 14,
+          "options": [
+            "got has a",
+            "has a got",
+            "a has got",
+            "has got a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «has» trước «got» trong cụm «has got a».",
+            "«a» đứng sau «got» theo trật tự «has got a».",
+            "«a» ở cuối cụm «has got a», sau «got».",
+            "Trong câu này dùng «has got a». Have got dùng để nói ai đó có gì ở hiện tại: đồ vật, người thân, vật nuôi. He, she, it và danh từ số ít dùng has got; các chủ ngữ còn lại dùng have got. Nghĩa giống have: I have got a car = I have a car."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM17GCMKRM09TNFMN7AN-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM1971Y2EYQD75F032W9",
+          "tokens": [
+            "We",
+            "got",
+            "have",
+            "a",
+            "small",
+            "garden."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "have got a",
+            "have a got",
+            "a have got"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «have» trước «got» trong cụm «have got a». Have got dùng để nói ai đó có gì ở hiện tại: đồ vật, người thân, vật nuôi. He, she, it và danh từ số ít dùng has got; các chủ ngữ còn lại dùng have got. Nghĩa giống have: I have got a car = I have a car."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have got / has got + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM18ES6CRVXV93K5Q9CX",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Have got dùng để nói ai đó có gì ở hiện tại: đồ vật, người thân, vật nuôi. He, she, it và danh từ số ít dùng has got; các chủ ngữ còn lại dùng have got. Nghĩa giống have: I have got a car = I have a car.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have got / has got + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM18ES6CRVXV93K5Q9CX": [
+            {
+              "start": 2,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM1971Y2EYQD75F032W8": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM1971Y2EYQD75F032W9": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM1PTDC6VQNJ0QHMA01G",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM1PTDC6VQNJ0QHMA01G-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSM1PTDC6VQNJ0QHMA01J",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "meeting got a",
+            "got meeting a",
+            "a got meeting",
+            "got a meeting"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«meeting» ở cuối cụm «got a meeting», sau «a».",
+            "«meeting» đứng sau «a» theo trật tự «got a meeting».",
+            "Đặt «got» trước «a» trong cụm «got a meeting».",
+            "Trong câu này dùng «got a meeting». Khi nói và viết thân mật, have và has trước got được viết gọn: I have got → I've got, she has got → she's got. Dấu nháy thay cho chữ ha."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM1PTDC6VQNJ0QHMA01G-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSM1PTDC6VQNJ0QHMA01M",
+          "blankStart": 6,
+          "blankEnd": 15,
+          "options": [
+            "new got a",
+            "a got new",
+            "got new a",
+            "got a new"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«new» ở cuối cụm «got a new», sau «a».",
+            "Đặt «got» trước «a» trong cụm «got a new».",
+            "«new» đứng sau «a» theo trật tự «got a new».",
+            "Trong câu này dùng «got a new». Khi nói và viết thân mật, have và has trước got được viết gọn: I have got → I've got, she has got → she's got. Dấu nháy thay cho chữ ha."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM1PTDC6VQNJ0QHMA01G-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSM1PTDC6VQNJ0QHMA01N",
+          "tokens": [
+            "He's",
+            "three",
+            "got",
+            "cousins",
+            "in",
+            "Da",
+            "Nang."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "got three cousins",
+            "got cousins three",
+            "cousins got three"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «got» trước «three» trong cụm «got three cousins». Khi nói và viết thân mật, have và has trước got được viết gọn: I have got → I've got, she has got → she's got. Dấu nháy thay cho chữ ha."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "'ve got · 's got",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM1PTDC6VQNJ0QHMA01H",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi nói và viết thân mật, have và has trước got được viết gọn: I have got → I've got, she has got → she's got. Dấu nháy thay cho chữ ha.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc 've got · 's got."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM1PTDC6VQNJ0QHMA01J": [
+            {
+              "start": 6,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM1PTDC6VQNJ0QHMA01M": [
+            {
+              "start": 6,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM1PTDC6VQNJ0QHMA01N": [
+            {
+              "start": 5,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM26Z7MGJBH3095YHPR8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM26Z7MGJBH3095YHPR8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM26Z7MGJBH3095YHPR9",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "haven't any got",
+            "any haven't got",
+            "haven't got any",
+            "got haven't any"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«any» đứng sau «got» theo trật tự «haven't got any».",
+            "«any» ở cuối cụm «haven't got any», sau «got».",
+            "Trong câu này dùng «haven't got any». Trong have got, have / has đóng vai trợ động từ nên câu phủ định và câu hỏi không cần do. Phủ định: thêm not sau have / has (haven't got, hasn't got). Câu hỏi: đưa Have / Has lên trước chủ ngữ, got vẫn đứng sau chủ ngữ.",
+            "Đặt «haven't» trước «got» trong cụm «haven't got any»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM26Z7MGJBH3095YHPR8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM272CN2H9XRDN9HZ2WF",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "a hasn't got",
+            "hasn't got a",
+            "got hasn't a",
+            "hasn't a got"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«a» ở cuối cụm «hasn't got a», sau «got».",
+            "Trong câu này dùng «hasn't got a». Trong have got, have / has đóng vai trợ động từ nên câu phủ định và câu hỏi không cần do. Phủ định: thêm not sau have / has (haven't got, hasn't got). Câu hỏi: đưa Have / Has lên trước chủ ngữ, got vẫn đứng sau chủ ngữ.",
+            "Đặt «hasn't» trước «got» trong cụm «hasn't got a».",
+            "«a» đứng sau «got» theo trật tự «hasn't got a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM26Z7MGJBH3095YHPR8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM272CN2H9XRDN9HZ2WG",
+          "tokens": [
+            "Have",
+            "got",
+            "you",
+            "a",
+            "minute?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "you got a",
+            "you a got",
+            "a you got"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «you» trước «got» trong cụm «you got a». Trong have got, have / has đóng vai trợ động từ nên câu phủ định và câu hỏi không cần do. Phủ định: thêm not sau have / has (haven't got, hasn't got). Câu hỏi: đưa Have / Has lên trước chủ ngữ, got vẫn đứng sau chủ ngữ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + haven't / hasn't got · Have / Has + S + got …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM26Z7MGJBH3095YHPR9",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong have got, have / has đóng vai trợ động từ nên câu phủ định và câu hỏi không cần do. Phủ định: thêm not sau have / has (haven't got, hasn't got). Câu hỏi: đưa Have / Has lên trước chủ ngữ, got vẫn đứng sau chủ ngữ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + haven't / hasn't got · Have / Has + S + got …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM26Z7MGJBH3095YHPR9": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM272CN2H9XRDN9HZ2WF": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM272CN2H9XRDN9HZ2WG": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM2MND82PTKKY77847J4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM2MND82PTKKY77847J4-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM2N0SKKYBC1H527P7KD",
+          "blankStart": 5,
+          "blankEnd": 14,
+          "options": [
+            "a you got",
+            "you a got",
+            "got you a",
+            "you got a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«a» ở cuối cụm «you got a», sau «got».",
+            "«a» đứng sau «got» theo trật tự «you got a».",
+            "Đặt «you» trước «got» trong cụm «you got a».",
+            "Trong câu này dùng «you got a». Trả lời ngắn cho câu hỏi Have / Has … got? chỉ gồm Yes hoặc No, một đại từ và have / has (hoặc haven't / hasn't), không nhắc lại got: Yes, I have. / No, she hasn't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM2MND82PTKKY77847J4-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM2P47YY4QHM47927MZE",
+          "blankStart": 4,
+          "blankEnd": 12,
+          "options": [
+            "he got a",
+            "a he got",
+            "got he a",
+            "he a got"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «he got a». Trả lời ngắn cho câu hỏi Have / Has … got? chỉ gồm Yes hoặc No, một đại từ và have / has (hoặc haven't / hasn't), không nhắc lại got: Yes, I have. / No, she hasn't.",
+            "«a» ở cuối cụm «he got a», sau «got».",
+            "Đặt «he» trước «got» trong cụm «he got a».",
+            "«a» đứng sau «got» theo trật tự «he got a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM2MND82PTKKY77847J4-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM2P47YY4QHM47927MZF",
+          "tokens": [
+            "Has",
+            "got",
+            "Mai",
+            "a",
+            "sister?",
+            "-",
+            "Yes,",
+            "she",
+            "has."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a Mai got",
+            "Mai got a",
+            "Mai a got"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Mai» trước «got» trong cụm «Mai got a». Trả lời ngắn cho câu hỏi Have / Has … got? chỉ gồm Yes hoặc No, một đại từ và have / has (hoặc haven't / hasn't), không nhắc lại got: Yes, I have. / No, she hasn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, S + have / has · No, S + haven't / hasn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM2N0SKKYBC1H527P7KD",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trả lời ngắn cho câu hỏi Have / Has … got? chỉ gồm Yes hoặc No, một đại từ và have / has (hoặc haven't / hasn't), không nhắc lại got: Yes, I have. / No, she hasn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, S + have / has · No, S + haven't / hasn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM2N0SKKYBC1H527P7KD": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM2P47YY4QHM47927MZE": [
+            {
+              "start": 4,
+              "end": 12,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM2P47YY4QHM47927MZF": [
+            {
+              "start": 4,
+              "end": 13,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSM34XKRD10M8NGVYDB4V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSM34XKRD10M8NGVYDB4V-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM352EPV85VET92N75VF",
+          "blankStart": 5,
+          "blankEnd": 14,
+          "options": [
+            "a you got",
+            "got you a",
+            "you got a",
+            "you a got"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«a» ở cuối cụm «you got a», sau «got».",
+            "Đặt «you» trước «got» trong cụm «you got a».",
+            "Trong câu này dùng «you got a». Có hai cách nói ai có gì, cùng nghĩa và đều đúng. Cách 1: have got (haven't got, Have you got…?). Cách 2: dùng have như động từ thường ở hiện tại đơn (don't / doesn't have, Do / Does … have…?). Đã chọn cách nào thì đi trọn theo cách đó.",
+            "«a» đứng sau «got» theo trật tự «you got a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSM34XKRD10M8NGVYDB4V-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM352EPV85VET92N75VG",
+          "blankStart": 3,
+          "blankEnd": 13,
+          "options": [
+            "you have a",
+            "a you have",
+            "have you a",
+            "you a have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you have a». Có hai cách nói ai có gì, cùng nghĩa và đều đúng. Cách 1: have got (haven't got, Have you got…?). Cách 2: dùng have như động từ thường ở hiện tại đơn (don't / doesn't have, Do / Does … have…?). Đã chọn cách nào thì đi trọn theo cách đó.",
+            "«a» ở cuối cụm «you have a», sau «have».",
+            "Đặt «you» trước «have» trong cụm «you have a».",
+            "«a» đứng sau «have» theo trật tự «you have a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSM34XKRD10M8NGVYDB4V-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSM37Z4JEXD5XGCKKAREQ",
+          "tokens": [
+            "She",
+            "got",
+            "hasn't",
+            "a",
+            "credit",
+            "card."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "hasn't a got",
+            "a hasn't got",
+            "hasn't got a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «hasn't» trước «got» trong cụm «hasn't got a». Có hai cách nói ai có gì, cùng nghĩa và đều đúng. Cách 1: have got (haven't got, Have you got…?). Cách 2: dùng have như động từ thường ở hiện tại đơn (don't / doesn't have, Do / Does … have…?). Đã chọn cách nào thì đi trọn theo cách đó."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "have got ↔ have (do / does)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSM352EPV85VET92N75VF",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 14,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có hai cách nói ai có gì, cùng nghĩa và đều đúng. Cách 1: have got (haven't got, Have you got…?). Cách 2: dùng have như động từ thường ở hiện tại đơn (don't / doesn't have, Do / Does … have…?). Đã chọn cách nào thì đi trọn theo cách đó.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc have got ↔ have (do / does)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSM352EPV85VET92N75VF": [
+            {
+              "start": 5,
+              "end": 14,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM352EPV85VET92N75VG": [
+            {
+              "start": 3,
+              "end": 13,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSM37Z4JEXD5XGCKKAREQ": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSM17GCMKRM09TNFMN7AN",
+        "sourceKey": "mixed-01M94NSM17GCMKRM09TNFMN7AN-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM17GCMKRM09TNFMN7AN",
+        "sourceKey": "mixed-01M94NSM17GCMKRM09TNFMN7AN-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM1PTDC6VQNJ0QHMA01G",
+        "sourceKey": "mixed-01M94NSM1PTDC6VQNJ0QHMA01G-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM1PTDC6VQNJ0QHMA01G",
+        "sourceKey": "mixed-01M94NSM1PTDC6VQNJ0QHMA01G-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM26Z7MGJBH3095YHPR8",
+        "sourceKey": "mixed-01M94NSM26Z7MGJBH3095YHPR8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM26Z7MGJBH3095YHPR8",
+        "sourceKey": "mixed-01M94NSM26Z7MGJBH3095YHPR8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM2MND82PTKKY77847J4",
+        "sourceKey": "mixed-01M94NSM2MND82PTKKY77847J4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM2MND82PTKKY77847J4",
+        "sourceKey": "mixed-01M94NSM2MND82PTKKY77847J4-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSM34XKRD10M8NGVYDB4V",
+        "sourceKey": "mixed-01M94NSM34XKRD10M8NGVYDB4V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSM34XKRD10M8NGVYDB4V",
+        "sourceKey": "mixed-01M94NSM34XKRD10M8NGVYDB4V-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

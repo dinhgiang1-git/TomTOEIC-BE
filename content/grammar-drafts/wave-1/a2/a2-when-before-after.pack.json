@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-when-before-after",
+  "lessonId": "01M9EYZ1AGPZT7NEWFDRPNGEPB",
+  "sourceSha256": "df2519adca8067d74df0efdd62945b29a194bca05ab8151b8aa6ccaee5943363",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ1AH7M05JR3GQKRSWN1W",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1AH7M05JR3GQKRSWN1W-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1ANEQTWWGX1RX2WE8JS",
+          "blankStart": 13,
+          "blankEnd": 26,
+          "options": [
+            "when angry we",
+            "angry we when",
+            "we angry when",
+            "angry when we"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «angry» trước «when» trong cụm «angry when we».",
+            "«we» đứng sau «when» theo trật tự «angry when we».",
+            "«we» ở cuối cụm «angry when we», sau «when».",
+            "Trong câu này dùng «angry when we». When mở đầu một mệnh đề thời gian, cho biết việc ở mệnh đề chính xảy ra cùng lúc hoặc ngay sau việc đứng sau when. Sau when là mệnh đề đủ chủ ngữ và động từ chia. Kể việc đã xảy ra thì hai mệnh đề dùng quá khứ đơn; nói về thói quen thì cả hai dùng hiện tại đơn."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1AH7M05JR3GQKRSWN1W-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ1AR9VSYHK2QMPJ4KTVN",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "smiled when she",
+            "smiled she when",
+            "when smiled she",
+            "she smiled when"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «smiled when she». When mở đầu một mệnh đề thời gian, cho biết việc ở mệnh đề chính xảy ra cùng lúc hoặc ngay sau việc đứng sau when. Sau when là mệnh đề đủ chủ ngữ và động từ chia. Kể việc đã xảy ra thì hai mệnh đề dùng quá khứ đơn; nói về thói quen thì cả hai dùng hiện tại đơn.",
+            "«she» đứng sau «when» theo trật tự «smiled when she».",
+            "Đặt «smiled» trước «when» trong cụm «smiled when she».",
+            "«she» ở cuối cụm «smiled when she», sau «when»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1AH7M05JR3GQKRSWN1W-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ1ATE31QPK8C2TP128K4",
+          "tokens": [
+            "The",
+            "shop",
+            "was",
+            "when",
+            "closed",
+            "we",
+            "got",
+            "there."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "we closed when",
+            "closed we when",
+            "closed when we"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «closed» trước «when» trong cụm «closed when we». When mở đầu một mệnh đề thời gian, cho biết việc ở mệnh đề chính xảy ra cùng lúc hoặc ngay sau việc đứng sau when. Sau when là mệnh đề đủ chủ ngữ và động từ chia. Kể việc đã xảy ra thì hai mệnh đề dùng quá khứ đơn; nói về thói quen thì cả hai dùng hiện tại đơn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When + S + V, S + V · S + V + when + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1AH7M05JR3GQKRSWN1X",
+        "anchorSpans": [],
+        "bulletRules": [
+          "When mở đầu một mệnh đề thời gian, cho biết việc ở mệnh đề chính xảy ra cùng lúc hoặc ngay sau việc đứng sau when. Sau when là mệnh đề đủ chủ ngữ và động từ chia. Kể việc đã xảy ra thì hai mệnh đề dùng quá khứ đơn; nói về thói quen thì cả hai dùng hiện tại đơn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When + S + V, S + V · S + V + when + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1ANEQTWWGX1RX2WE8JS": [
+            {
+              "start": 13,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1B31T6EYMPF4HK9PZS1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1B31T6EYMPF4HK9PZS1-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1B31T6EYMPF4HK9PZS2",
+          "blankStart": 18,
+          "blankEnd": 32,
+          "options": [
+            "before email I",
+            "email before I",
+            "I email before",
+            "email I before"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «email» trước «before» trong cụm «email before I».",
+            "Trong câu này dùng «email before I». Before và after cho biết thứ tự hai việc. Với before, việc ở mệnh đề chính xảy ra trước việc đứng sau before; với after, việc ở mệnh đề chính xảy ra sau việc đứng sau after. Theo sau hai từ này có thể là một mệnh đề (after I finished) hoặc một danh từ (after lunch, before the meeting).",
+            "«I» ở cuối cụm «email before I», sau «before».",
+            "«I» đứng sau «before» theo trật tự «email before I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1B31T6EYMPF4HK9PZS1-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1B5PKD906E7TPG3WJXX",
+          "blankStart": 15,
+          "blankEnd": 32,
+          "options": [
+            "she office before",
+            "before office she",
+            "office she before",
+            "office before she"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«she» ở cuối cụm «office before she», sau «before».",
+            "Đặt «office» trước «before» trong cụm «office before she».",
+            "«she» đứng sau «before» theo trật tự «office before she».",
+            "Trong câu này dùng «office before she». Before và after cho biết thứ tự hai việc. Với before, việc ở mệnh đề chính xảy ra trước việc đứng sau before; với after, việc ở mệnh đề chính xảy ra sau việc đứng sau after. Theo sau hai từ này có thể là một mệnh đề (after I finished) hoặc một danh từ (after lunch, before the meeting)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1B31T6EYMPF4HK9PZS1-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9EYZ1B7QF07G9ZPFZPNFW23",
+          "tokens": [
+            "He",
+            "reads",
+            "the",
+            "before",
+            "news",
+            "he",
+            "goes",
+            "to",
+            "work."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "news before he",
+            "news he before",
+            "he news before"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «news» trước «before» trong cụm «news before he». Before và after cho biết thứ tự hai việc. Với before, việc ở mệnh đề chính xảy ra trước việc đứng sau before; với after, việc ở mệnh đề chính xảy ra sau việc đứng sau after. Theo sau hai từ này có thể là một mệnh đề (after I finished) hoặc một danh từ (after lunch, before the meeting)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "before / after + S + V · before / after + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1B31T6EYMPF4HK9PZS2",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Before và after cho biết thứ tự hai việc. Với before, việc ở mệnh đề chính xảy ra trước việc đứng sau before; với after, việc ở mệnh đề chính xảy ra sau việc đứng sau after. Theo sau hai từ này có thể là một mệnh đề (after I finished) hoặc một danh từ (after lunch, before the meeting).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc before / after + S + V · before / after + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1B31T6EYMPF4HK9PZS2": [
+            {
+              "start": 18,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1B5PKD906E7TPG3WJXX": [
+            {
+              "start": 15,
+              "end": 32,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1BKWNKMR8A0PJEECBQ3",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1BKWNKMR8A0PJEECBQ3-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1BNEAMYK4CT4H4DKKG1",
+          "blankStart": 17,
+          "blankEnd": 33,
+          "options": [
+            "talking when the",
+            "talking the when",
+            "when talking the",
+            "the talking when"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «talking when the». Mệnh đề thời gian có thể đứng đầu câu hoặc đứng sau mệnh đề chính mà nghĩa không đổi. Thứ tự hai việc do when, before, after quyết định chứ không do việc nào được nói trước: Before I left, I saved the file và I saved the file before I left cùng nghĩa là lưu tệp trước, ra về sau.",
+            "«the» đứng sau «when» theo trật tự «talking when the».",
+            "Đặt «talking» trước «when» trong cụm «talking when the».",
+            "«the» ở cuối cụm «talking when the», sau «when»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1BKWNKMR8A0PJEECBQ3-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1BPGTP51XETBFV1XF08",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "before file I",
+            "file I before",
+            "I file before",
+            "file before I"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «file» trước «before» trong cụm «file before I».",
+            "«I» đứng sau «before» theo trật tự «file before I».",
+            "«I» ở cuối cụm «file before I», sau «before».",
+            "Trong câu này dùng «file before I». Mệnh đề thời gian có thể đứng đầu câu hoặc đứng sau mệnh đề chính mà nghĩa không đổi. Thứ tự hai việc do when, before, after quyết định chứ không do việc nào được nói trước: Before I left, I saved the file và I saved the file before I left cùng nghĩa là lưu tệp trước, ra về sau."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1BKWNKMR8A0PJEECBQ3-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1BQDEVHM787E5KPN104",
+          "tokens": [
+            "Lisa",
+            "had",
+            "a",
+            "cup",
+            "of",
+            "after",
+            "tea",
+            "she",
+            "got",
+            "home."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "she tea after",
+            "tea she after",
+            "tea after she"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «tea» trước «after» trong cụm «tea after she». Mệnh đề thời gian có thể đứng đầu câu hoặc đứng sau mệnh đề chính mà nghĩa không đổi. Thứ tự hai việc do when, before, after quyết định chứ không do việc nào được nói trước: Before I left, I saved the file và I saved the file before I left cùng nghĩa là lưu tệp trước, ra về sau."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "When / Before / After …, S + V · S + V + when / before / after …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1BMJVZZY7VDG2NVHPWN",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Mệnh đề thời gian có thể đứng đầu câu hoặc đứng sau mệnh đề chính mà nghĩa không đổi. Thứ tự hai việc do when, before, after quyết định chứ không do việc nào được nói trước: Before I left, I saved the file và I saved the file before I left cùng nghĩa là lưu tệp trước, ra về sau.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc When / Before / After …, S + V · S + V + when / before / after …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1BNEAMYK4CT4H4DKKG1": [
+            {
+              "start": 17,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1BPGTP51XETBFV1XF08": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1BQDEVHM787E5KPN104": [
+            {
+              "start": 18,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ1C60M7KR0G812EMJ2YT",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ1C60M7KR0G812EMJ2YT-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1C89KZQTKF3N19BTDYD",
+          "blankStart": 16,
+          "blankEnd": 41,
+          "options": [
+            "using instructions before",
+            "instructions using before",
+            "instructions before using",
+            "before instructions using"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«using» ở cuối cụm «instructions before using», sau «before».",
+            "«using» đứng sau «before» theo trật tự «instructions before using».",
+            "Trong câu này dùng «instructions before using». Sau before và after có thể dùng ngay động từ thêm -ing thay cho cả mệnh đề: After I finished the report, I went home → After finishing the report, I went home. Cách này gọn hơn vì không cần chủ ngữ, và dạng -ing giữ nguyên dù câu nói về quá khứ hay hiện tại.",
+            "Đặt «instructions» trước «before» trong cụm «instructions before using»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ1C60M7KR0G812EMJ2YT-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1C9CATQN49T5TXAC7Z3",
+          "blankStart": 8,
+          "blankEnd": 27,
+          "options": [
+            "better taking after",
+            "better after taking",
+            "taking better after",
+            "after better taking"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«taking» đứng sau «after» theo trật tự «better after taking».",
+            "Trong câu này dùng «better after taking». Sau before và after có thể dùng ngay động từ thêm -ing thay cho cả mệnh đề: After I finished the report, I went home → After finishing the report, I went home. Cách này gọn hơn vì không cần chủ ngữ, và dạng -ing giữ nguyên dù câu nói về quá khứ hay hiện tại.",
+            "«taking» ở cuối cụm «better after taking», sau «after».",
+            "Đặt «better» trước «after» trong cụm «better after taking»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ1C60M7KR0G812EMJ2YT-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9EYZ1CAAYQ61D6YRK7AVQAS",
+          "tokens": [
+            "She",
+            "always",
+            "checks",
+            "the",
+            "before",
+            "weather",
+            "going",
+            "out."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "weather before going",
+            "going weather before",
+            "weather going before"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «weather» trước «before» trong cụm «weather before going». Sau before và after có thể dùng ngay động từ thêm -ing thay cho cả mệnh đề: After I finished the report, I went home → After finishing the report, I went home. Cách này gọn hơn vì không cần chủ ngữ, và dạng -ing giữ nguyên dù câu nói về quá khứ hay hiện tại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "before / after + V-ing, S + V · S + V + before / after + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ1C60M7KR0G812EMJ2YV",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Sau before và after có thể dùng ngay động từ thêm -ing thay cho cả mệnh đề: After I finished the report, I went home → After finishing the report, I went home. Cách này gọn hơn vì không cần chủ ngữ, và dạng -ing giữ nguyên dù câu nói về quá khứ hay hiện tại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc before / after + V-ing, S + V · S + V + before / after + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ1C89KZQTKF3N19BTDYD": [
+            {
+              "start": 16,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1C9CATQN49T5TXAC7Z3": [
+            {
+              "start": 8,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ1CAAYQ61D6YRK7AVQAS": [
+            {
+              "start": 22,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ1AH7M05JR3GQKRSWN1W",
+        "sourceKey": "mixed-01M9EYZ1AH7M05JR3GQKRSWN1W-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1AH7M05JR3GQKRSWN1W",
+        "sourceKey": "mixed-01M9EYZ1AH7M05JR3GQKRSWN1W-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1B31T6EYMPF4HK9PZS1",
+        "sourceKey": "mixed-01M9EYZ1B31T6EYMPF4HK9PZS1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1B31T6EYMPF4HK9PZS1",
+        "sourceKey": "mixed-01M9EYZ1B31T6EYMPF4HK9PZS1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1BKWNKMR8A0PJEECBQ3",
+        "sourceKey": "mixed-01M9EYZ1BKWNKMR8A0PJEECBQ3-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1BKWNKMR8A0PJEECBQ3",
+        "sourceKey": "mixed-01M9EYZ1BKWNKMR8A0PJEECBQ3-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ1C60M7KR0G812EMJ2YT",
+        "sourceKey": "mixed-01M9EYZ1C60M7KR0G812EMJ2YT-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ1C60M7KR0G812EMJ2YT",
+        "sourceKey": "mixed-01M9EYZ1C60M7KR0G812EMJ2YT-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

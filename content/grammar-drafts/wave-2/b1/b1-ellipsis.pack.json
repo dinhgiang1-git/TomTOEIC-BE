@@ -1,0 +1,725 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-ellipsis",
+  "lessonId": "01M9M3J7QZS526ZEP2MGXPXMQB",
+  "sourceSha256": "394fdb7ce9455f01a12f474508efff7c2c4ad5e9e2046c465979b0294cc490e8",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J7QZS526ZEP2MGXPXMQC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7QZS526ZEP2MGXPXMQC-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7QZS526ZEP2MGXPXMQG",
+          "blankStart": 41,
+          "blankEnd": 50,
+          "options": [
+            "is but it",
+            "but is it",
+            "it but is",
+            "but it is"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«is» ở cuối cụm «but it is», sau «it».",
+            "«is» đứng sau «it» theo trật tự «but it is».",
+            "Đặt «but» trước «it» trong cụm «but it is».",
+            "Trong câu này dùng «but it is». Khi vế sau lặp lại động từ vừa nói ở vế trước, bạn chỉ giữ chủ ngữ và trợ động từ, động từ khuyết thiếu (can, will, should…) hoặc be, rồi bỏ phần còn lại. Mẹo: nghĩ vế sau ở dạng đầy đủ, rồi dừng ngay sau từ đó: I can't drive, but my brother can. Cách này cũng dùng khi trả lời câu của người khác: Can you come? - Sorry, I can't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7QZS526ZEP2MGXPXMQC-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7R3ER5GZ8NC52EP2ZBP",
+          "blankStart": 34,
+          "blankEnd": 43,
+          "options": [
+            "is but it",
+            "but it is",
+            "it but is",
+            "but is it"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«is» ở cuối cụm «but it is», sau «it».",
+            "Trong câu này dùng «but it is». Khi vế sau lặp lại động từ vừa nói ở vế trước, bạn chỉ giữ chủ ngữ và trợ động từ, động từ khuyết thiếu (can, will, should…) hoặc be, rồi bỏ phần còn lại. Mẹo: nghĩ vế sau ở dạng đầy đủ, rồi dừng ngay sau từ đó: I can't drive, but my brother can. Cách này cũng dùng khi trả lời câu của người khác: Can you come? - Sorry, I can't.",
+            "Đặt «but» trước «it» trong cụm «but it is».",
+            "«is» đứng sau «it» theo trật tự «but it is»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7QZS526ZEP2MGXPXMQC-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7R9G0M5K9BBZ8PDGZA9",
+          "tokens": [
+            "The",
+            "shop",
+            "wasn't",
+            "open",
+            "yesterday,",
+            "it",
+            "but",
+            "is",
+            "today."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "is but it",
+            "but is it",
+            "but it is"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «but» trước «it» trong cụm «but it is». Khi vế sau lặp lại động từ vừa nói ở vế trước, bạn chỉ giữ chủ ngữ và trợ động từ, động từ khuyết thiếu (can, will, should…) hoặc be, rồi bỏ phần còn lại. Mẹo: nghĩ vế sau ở dạng đầy đủ, rồi dừng ngay sau từ đó: I can't drive, but my brother can. Cách này cũng dùng khi trả lời câu của người khác: Can you come? - Sorry, I can't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V…, but / and + S + can · will · is · have (+ not) (bỏ phần sau)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7QZS526ZEP2MGXPXMQD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi vế sau lặp lại động từ vừa nói ở vế trước, bạn chỉ giữ chủ ngữ và trợ động từ, động từ khuyết thiếu (can, will, should…) hoặc be, rồi bỏ phần còn lại. Mẹo: nghĩ vế sau ở dạng đầy đủ, rồi dừng ngay sau từ đó: I can't drive, but my brother can. Cách này cũng dùng khi trả lời câu của người khác: Can you come? - Sorry, I can't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V…, but / and + S + can · will · is · have (+ not) (bỏ phần sau)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7QZS526ZEP2MGXPXMQG": [
+            {
+              "start": 41,
+              "end": 50,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7RBJFVAZ4NECT2XWN9K",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7RBJFVAZ4NECT2XWN9K-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7RBJFVAZ4NECT2XWN9M",
+          "blankStart": 18,
+          "blankEnd": 32,
+          "options": [
+            "my but husband",
+            "husband but my",
+            "but husband my",
+            "but my husband"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «but» trước «my» trong cụm «but my husband».",
+            "«husband» ở cuối cụm «but my husband», sau «my».",
+            "«husband» đứng sau «my» theo trật tự «but my husband».",
+            "Trong câu này dùng «but my husband». Có khi vế sau, nếu viết đủ, chỉ có một động từ thường ở hiện tại đơn hay quá khứ đơn, nên không có trợ động từ nào để giữ lại. Lúc đó bạn thêm do, does hoặc did giống như khi đặt câu hỏi, rồi bỏ động từ: I don't eat meat, but my husband does. Ở đây does thay cho eats meat."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7RBJFVAZ4NECT2XWN9K-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7RDH1F0B59VPZWYK2HN",
+          "blankStart": 30,
+          "blankEnd": 48,
+          "options": [
+            "her but colleagues",
+            "but colleagues her",
+            "but her colleagues",
+            "colleagues but her"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «but» trước «her» trong cụm «but her colleagues».",
+            "«colleagues» đứng sau «her» theo trật tự «but her colleagues».",
+            "Trong câu này dùng «but her colleagues». Có khi vế sau, nếu viết đủ, chỉ có một động từ thường ở hiện tại đơn hay quá khứ đơn, nên không có trợ động từ nào để giữ lại. Lúc đó bạn thêm do, does hoặc did giống như khi đặt câu hỏi, rồi bỏ động từ: I don't eat meat, but my husband does. Ở đây does thay cho eats meat.",
+            "«colleagues» ở cuối cụm «but her colleagues», sau «her»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7RBJFVAZ4NECT2XWN9K-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9M3J7RDH1F0B59VPZWYK2HP",
+          "tokens": [
+            "I",
+            "didn't",
+            "see",
+            "the",
+            "email,",
+            "my",
+            "but",
+            "assistant",
+            "did."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "but assistant my",
+            "assistant but my",
+            "but my assistant"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «but» trước «my» trong cụm «but my assistant». Có khi vế sau, nếu viết đủ, chỉ có một động từ thường ở hiện tại đơn hay quá khứ đơn, nên không có trợ động từ nào để giữ lại. Lúc đó bạn thêm do, does hoặc did giống như khi đặt câu hỏi, rồi bỏ động từ: I don't eat meat, but my husband does. Ở đây does thay cho eats meat."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V (thường)…, but / and + S + do · does · did (+ n't)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7RBJFVAZ4NECT2XWN9M",
+        "anchorSpans": [
+          {
+            "start": 18,
+            "end": 32,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có khi vế sau, nếu viết đủ, chỉ có một động từ thường ở hiện tại đơn hay quá khứ đơn, nên không có trợ động từ nào để giữ lại. Lúc đó bạn thêm do, does hoặc did giống như khi đặt câu hỏi, rồi bỏ động từ: I don't eat meat, but my husband does. Ở đây does thay cho eats meat.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V (thường)…, but / and + S + do · does · did (+ n't)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7RBJFVAZ4NECT2XWN9M": [
+            {
+              "start": 18,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7RDH1F0B59VPZWYK2HN": [
+            {
+              "start": 30,
+              "end": 48,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7RDH1F0B59VPZWYK2HP": [
+            {
+              "start": 24,
+              "end": 40,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7RPMB2QXPF9RPRVF1NX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7RPMB2QXPF9RPRVF1NX-0",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7RPMB2QXPF9RPRVF1P5",
+          "blankStart": 2,
+          "blankEnd": 16,
+          "options": [
+            "want didn't to",
+            "didn't to want",
+            "didn't want to",
+            "to didn't want"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «didn't» trước «want» trong cụm «didn't want to».",
+            "«to» đứng sau «want» theo trật tự «didn't want to».",
+            "Trong câu này dùng «didn't want to». Sau những từ thường đi với to V như would love, would like, want, need, mean, have, used, plan, be happy, bạn có thể bỏ động từ khi người nghe đã biết đó là việc gì. Nhưng to phải giữ lại, vì to báo cho người nghe biết ở đó có một việc vừa được nhắc tới: Would you like to join us? - I'd love to.",
+            "«to» ở cuối cụm «didn't want to», sau «want»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7RPMB2QXPF9RPRVF1NX-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7RYP7F8E71ZAA4QR9FX",
+          "blankStart": 3,
+          "blankEnd": 14,
+          "options": [
+            "you to want",
+            "to you want",
+            "you want to",
+            "want you to"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» đứng sau «want» theo trật tự «you want to».",
+            "«to» ở cuối cụm «you want to», sau «want».",
+            "Trong câu này dùng «you want to». Sau những từ thường đi với to V như would love, would like, want, need, mean, have, used, plan, be happy, bạn có thể bỏ động từ khi người nghe đã biết đó là việc gì. Nhưng to phải giữ lại, vì to báo cho người nghe biết ở đó có một việc vừa được nhắc tới: Would you like to join us? - I'd love to.",
+            "Đặt «you» trước «want» trong cụm «you want to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7RPMB2QXPF9RPRVF1NX-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7RPMB2QXPF9RPRVF1NY",
+          "tokens": [
+            "Would",
+            "you",
+            "to",
+            "like",
+            "join",
+            "us",
+            "for",
+            "dinner?",
+            "-",
+            "I'd",
+            "love",
+            "to."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "like to join",
+            "join like to",
+            "like join to"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «like» trước «to» trong cụm «like to join». Sau những từ thường đi với to V như would love, would like, want, need, mean, have, used, plan, be happy, bạn có thể bỏ động từ khi người nghe đã biết đó là việc gì. Nhưng to phải giữ lại, vì to báo cho người nghe biết ở đó có một việc vừa được nhắc tới: Would you like to join us? - I'd love to."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + would love · want · need · mean · have · used · be happy + to · S + V + not to",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7RPMB2QXPF9RPRVF1NY",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau những từ thường đi với to V như would love, would like, want, need, mean, have, used, plan, be happy, bạn có thể bỏ động từ khi người nghe đã biết đó là việc gì. Nhưng to phải giữ lại, vì to báo cho người nghe biết ở đó có một việc vừa được nhắc tới: Would you like to join us? - I'd love to.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + would love · want · need · mean · have · used · be happy + to · S + V + not to."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7RPMB2QXPF9RPRVF1NY": [
+            {
+              "start": 10,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7S0TQJDRV7GAM3RFGW5",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7S0TQJDRV7GAM3RFGW5-0",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J7S5EDR4VS59N1B11633",
+          "blankStart": 41,
+          "blankEnd": 52,
+          "options": [
+            "if want you",
+            "want if you",
+            "if you want",
+            "you if want"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«want» đứng sau «you» theo trật tự «if you want».",
+            "«want» ở cuối cụm «if you want», sau «you».",
+            "Trong câu này dùng «if you want». Có hai trường hợp bạn được bỏ luôn cả to. Thứ nhất là want, like, would like đứng sau if hay when: Stay for dinner if you like. Thứ hai là những động từ đứng một mình vẫn đủ nghĩa như try, forget, remember, agree, refuse, promise: Did you pay the bill? - Sorry, I forgot. Ở hai trường hợp này, giữ to (I forgot to) cũng đúng.",
+            "Đặt «if» trước «you» trong cụm «if you want»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7S0TQJDRV7GAM3RFGW5-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J7S9A0MV1SKEJ8SVK0BZ",
+          "blankStart": 40,
+          "blankEnd": 53,
+          "options": [
+            "if you'd like",
+            "you'd if like",
+            "if like you'd",
+            "like if you'd"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «if you'd like». Có hai trường hợp bạn được bỏ luôn cả to. Thứ nhất là want, like, would like đứng sau if hay when: Stay for dinner if you like. Thứ hai là những động từ đứng một mình vẫn đủ nghĩa như try, forget, remember, agree, refuse, promise: Did you pay the bill? - Sorry, I forgot. Ở hai trường hợp này, giữ to (I forgot to) cũng đúng.",
+            "Đặt «if» trước «you'd» trong cụm «if you'd like».",
+            "«like» đứng sau «you'd» theo trật tự «if you'd like».",
+            "«like» ở cuối cụm «if you'd like», sau «you'd»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7S0TQJDRV7GAM3RFGW5-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J7S0TQJDRV7GAM3RFGW6",
+          "tokens": [
+            "You",
+            "can",
+            "join",
+            "us",
+            "if",
+            "later",
+            "you",
+            "want."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "you later if",
+            "later you if",
+            "later if you"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «later» trước «if» trong cụm «later if you». Có hai trường hợp bạn được bỏ luôn cả to. Thứ nhất là want, like, would like đứng sau if hay when: Stay for dinner if you like. Thứ hai là những động từ đứng một mình vẫn đủ nghĩa như try, forget, remember, agree, refuse, promise: Did you pay the bill? - Sorry, I forgot. Ở hai trường hợp này, giữ to (I forgot to) cũng đúng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "if / when + S + want · like · would like (to) · S + forgot · tried · refused · agreed · promised (to)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7S0TQJDRV7GAM3RFGW6",
+        "anchorSpans": [
+          {
+            "start": 16,
+            "end": 28,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Có hai trường hợp bạn được bỏ luôn cả to. Thứ nhất là want, like, would like đứng sau if hay when: Stay for dinner if you like. Thứ hai là những động từ đứng một mình vẫn đủ nghĩa như try, forget, remember, agree, refuse, promise: Did you pay the bill? - Sorry, I forgot. Ở hai trường hợp này, giữ to (I forgot to) cũng đúng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc if / when + S + want · like · would like (to) · S + forgot · tried · refused · agreed · promised (to)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7S0TQJDRV7GAM3RFGW6": [
+            {
+              "start": 16,
+              "end": 28,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7S9A0MV1SKEJ8SVK0C0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7S9A0MV1SKEJ8SVK0C0-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7S9A0MV1SKEJ8SVK0C1",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "and in sat",
+            "in and sat",
+            "in sat and",
+            "sat in and"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «in» trước «and» trong cụm «in and sat».",
+            "Trong câu này dùng «in and sat». Khi cùng một chủ ngữ làm hai việc và bạn nối bằng and, but hay or, vế sau không cần nhắc lại chủ ngữ, vì người nghe vừa biết ai làm: Linh came in and sat down next to me. Động từ ở vế sau vẫn giữ đúng thì của nó như khi viết đủ.",
+            "«sat» đứng sau «and» theo trật tự «in and sat».",
+            "«sat» ở cuối cụm «in and sat», sau «and»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7S9A0MV1SKEJ8SVK0C0-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7S9A0MV1SKEJ8SVK0C2",
+          "blankStart": 13,
+          "blankEnd": 30,
+          "options": [
+            "called didn't but",
+            "called but didn't",
+            "but called didn't",
+            "didn't called but"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«didn't» đứng sau «but» theo trật tự «called but didn't».",
+            "Trong câu này dùng «called but didn't». Khi cùng một chủ ngữ làm hai việc và bạn nối bằng and, but hay or, vế sau không cần nhắc lại chủ ngữ, vì người nghe vừa biết ai làm: Linh came in and sat down next to me. Động từ ở vế sau vẫn giữ đúng thì của nó như khi viết đủ.",
+            "Đặt «called» trước «but» trong cụm «called but didn't».",
+            "«didn't» ở cuối cụm «called but didn't», sau «but»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7S9A0MV1SKEJ8SVK0C0-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9M3J7S9A0MV1SKEJ8SVK0C3",
+          "tokens": [
+            "Every",
+            "morning",
+            "I",
+            "check",
+            "my",
+            "and",
+            "emails",
+            "plan",
+            "my",
+            "day."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "plan emails and",
+            "emails and plan",
+            "emails plan and"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «emails» trước «and» trong cụm «emails and plan». Khi cùng một chủ ngữ làm hai việc và bạn nối bằng and, but hay or, vế sau không cần nhắc lại chủ ngữ, vì người nghe vừa biết ai làm: Linh came in and sat down next to me. Động từ ở vế sau vẫn giữ đúng thì của nó như khi viết đủ."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V1 + and / but / or + V2 (không lặp lại S)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7S9A0MV1SKEJ8SVK0C1",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi cùng một chủ ngữ làm hai việc và bạn nối bằng and, but hay or, vế sau không cần nhắc lại chủ ngữ, vì người nghe vừa biết ai làm: Linh came in and sat down next to me. Động từ ở vế sau vẫn giữ đúng thì của nó như khi viết đủ.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V1 + and / but / or + V2 (không lặp lại S)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7S9A0MV1SKEJ8SVK0C1": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7S9A0MV1SKEJ8SVK0C2": [
+            {
+              "start": 13,
+              "end": 30,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7S9A0MV1SKEJ8SVK0C3": [
+            {
+              "start": 25,
+              "end": 40,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J7SN22A18117H3Z11RYG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J7SN22A18117H3Z11RYG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7SN22A18117H3Z11RYH",
+          "blankStart": 11,
+          "blankEnd": 23,
+          "options": [
+            "read not but",
+            "but read not",
+            "read but not",
+            "not read but"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«not» đứng sau «but» theo trật tự «read but not».",
+            "Đặt «read» trước «but» trong cụm «read but not».",
+            "Trong câu này dùng «read but not». Khi hai việc có cùng chủ ngữ và cùng trợ động từ hay động từ khuyết thiếu, vế sau bỏ cả hai, chỉ giữ động từ: You should rest and drink plenty of water. Động từ vế sau có đúng dạng mà trợ động từ dùng chung cần: sau should, can, didn't là V nguyên thể, sau has là V3, sau are là V-ing.",
+            "«not» ở cuối cụm «read but not», sau «but»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J7SN22A18117H3Z11RYG-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J7SN22A18117H3Z11RYP",
+          "blankStart": 13,
+          "blankEnd": 27,
+          "options": [
+            "but photos not",
+            "photos but not",
+            "not photos but",
+            "photos not but"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «photos» trước «but» trong cụm «photos but not».",
+            "Trong câu này dùng «photos but not». Khi hai việc có cùng chủ ngữ và cùng trợ động từ hay động từ khuyết thiếu, vế sau bỏ cả hai, chỉ giữ động từ: You should rest and drink plenty of water. Động từ vế sau có đúng dạng mà trợ động từ dùng chung cần: sau should, can, didn't là V nguyên thể, sau has là V3, sau are là V-ing.",
+            "«not» ở cuối cụm «photos but not», sau «but».",
+            "«not» đứng sau «but» theo trật tự «photos but not»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J7SN22A18117H3Z11RYG-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J7SXYKTCX4GFBWEKV3MR",
+          "tokens": [
+            "The",
+            "new",
+            "intern",
+            "can",
+            "answer",
+            "the",
+            "but",
+            "phone",
+            "not",
+            "make",
+            "decisions."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "phone not but",
+            "phone but not",
+            "not phone but"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «phone» trước «but» trong cụm «phone but not». Khi hai việc có cùng chủ ngữ và cùng trợ động từ hay động từ khuyết thiếu, vế sau bỏ cả hai, chỉ giữ động từ: You should rest and drink plenty of water. Động từ vế sau có đúng dạng mà trợ động từ dùng chung cần: sau should, can, didn't là V nguyên thể, sau has là V3, sau are là V-ing."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + can · will · should · be · have + V1 and / or + V2 · S + aux + V1 but not + V2 · S + aux-n't + V1 or V2",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J7SN22A18117H3Z11RYH",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 23,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi hai việc có cùng chủ ngữ và cùng trợ động từ hay động từ khuyết thiếu, vế sau bỏ cả hai, chỉ giữ động từ: You should rest and drink plenty of water. Động từ vế sau có đúng dạng mà trợ động từ dùng chung cần: sau should, can, didn't là V nguyên thể, sau has là V3, sau are là V-ing.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + can · will · should · be · have + V1 and / or + V2 · S + aux + V1 but not + V2 · S + aux-n't + V1 or V2."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J7SN22A18117H3Z11RYH": [
+            {
+              "start": 11,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J7SN22A18117H3Z11RYP": [
+            {
+              "start": 13,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J7QZS526ZEP2MGXPXMQC",
+        "sourceKey": "mixed-01M9M3J7QZS526ZEP2MGXPXMQC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7QZS526ZEP2MGXPXMQC",
+        "sourceKey": "mixed-01M9M3J7QZS526ZEP2MGXPXMQC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7RBJFVAZ4NECT2XWN9K",
+        "sourceKey": "mixed-01M9M3J7RBJFVAZ4NECT2XWN9K-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7RBJFVAZ4NECT2XWN9K",
+        "sourceKey": "mixed-01M9M3J7RBJFVAZ4NECT2XWN9K-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7RPMB2QXPF9RPRVF1NX",
+        "sourceKey": "mixed-01M9M3J7RPMB2QXPF9RPRVF1NX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7RPMB2QXPF9RPRVF1NX",
+        "sourceKey": "mixed-01M9M3J7RPMB2QXPF9RPRVF1NX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7S0TQJDRV7GAM3RFGW5",
+        "sourceKey": "mixed-01M9M3J7S0TQJDRV7GAM3RFGW5-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7S0TQJDRV7GAM3RFGW5",
+        "sourceKey": "mixed-01M9M3J7S0TQJDRV7GAM3RFGW5-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7S9A0MV1SKEJ8SVK0C0",
+        "sourceKey": "mixed-01M9M3J7S9A0MV1SKEJ8SVK0C0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7S9A0MV1SKEJ8SVK0C0",
+        "sourceKey": "mixed-01M9M3J7S9A0MV1SKEJ8SVK0C0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J7SN22A18117H3Z11RYG",
+        "sourceKey": "mixed-01M9M3J7SN22A18117H3Z11RYG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J7SN22A18117H3Z11RYG",
+        "sourceKey": "mixed-01M9M3J7SN22A18117H3Z11RYG-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

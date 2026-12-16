@@ -1,0 +1,743 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "c1",
+  "lessonSlug": "c1-inversion-negative",
+  "lessonId": "01M9QYAMVRZ0NY61BDX3KK5D9H",
+  "sourceSha256": "9a53ba08deee1388ed2a31fa36e51ebbfaa94e33860c957327d504d497322f3a",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9QYAMVS7B8K8JFQ0EKPZQ6F",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMVS7B8K8JFQ0EKPZQ6F-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9QYAMVTMAZDZH5T06RNA7H6",
+          "blankStart": 6,
+          "blankEnd": 18,
+          "options": [
+            "I again will",
+            "will again I",
+            "again will I",
+            "again I will"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«I» ở cuối cụm «again will I», sau «will».",
+            "Đặt «again» trước «will» trong cụm «again will I».",
+            "Trong câu này dùng «again will I». Bình thường never đứng giữa câu: I have never seen such a long queue. Muốn nhấn mạnh trong văn viết trang trọng hay khi kể chuyện, ta đưa never lên đầu câu và đảo ngữ. Đảo ngữ là đưa trợ động từ (have, has, had, be) hay động từ khuyết thiếu (will, can, should) lên trước chủ ngữ, giống câu hỏi nhưng cuối câu là dấu chấm: Never have I seen such a long queue. Never again và never before cũng đảo như vậy, trợ động từ đứng sau cả cụm.",
+            "«I» đứng sau «will» theo trật tự «again will I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMVS7B8K8JFQ0EKPZQ6F-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMVX4S5QVDHRMX91D6YH",
+          "blankStart": 6,
+          "blankEnd": 19,
+          "options": [
+            "again we will",
+            "again will we",
+            "we again will",
+            "will again we"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«we» đứng sau «will» theo trật tự «again will we».",
+            "Trong câu này dùng «again will we». Bình thường never đứng giữa câu: I have never seen such a long queue. Muốn nhấn mạnh trong văn viết trang trọng hay khi kể chuyện, ta đưa never lên đầu câu và đảo ngữ. Đảo ngữ là đưa trợ động từ (have, has, had, be) hay động từ khuyết thiếu (will, can, should) lên trước chủ ngữ, giống câu hỏi nhưng cuối câu là dấu chấm: Never have I seen such a long queue. Never again và never before cũng đảo như vậy, trợ động từ đứng sau cả cụm.",
+            "«we» ở cuối cụm «again will we», sau «will».",
+            "Đặt «again» trước «will» trong cụm «again will we»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMVS7B8K8JFQ0EKPZQ6F-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9QYAMVY9XTJ010XKNT71ZNT",
+          "tokens": [
+            "Never",
+            "have",
+            "before",
+            "prices",
+            "risen",
+            "so",
+            "quickly."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "prices before have",
+            "before have prices",
+            "before prices have"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «before» trước «have» trong cụm «before have prices». Bình thường never đứng giữa câu: I have never seen such a long queue. Muốn nhấn mạnh trong văn viết trang trọng hay khi kể chuyện, ta đưa never lên đầu câu và đảo ngữ. Đảo ngữ là đưa trợ động từ (have, has, had, be) hay động từ khuyết thiếu (will, can, should) lên trước chủ ngữ, giống câu hỏi nhưng cuối câu là dấu chấm: Never have I seen such a long queue. Never again và never before cũng đảo như vậy, trợ động từ đứng sau cả cụm."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "never (before / again) + have / be / will / can + S + (V) ↔ S + never + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMVS7B8K8JFQ0EKPZQ6G",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Bình thường never đứng giữa câu: I have never seen such a long queue. Muốn nhấn mạnh trong văn viết trang trọng hay khi kể chuyện, ta đưa never lên đầu câu và đảo ngữ. Đảo ngữ là đưa trợ động từ (have, has, had, be) hay động từ khuyết thiếu (will, can, should) lên trước chủ ngữ, giống câu hỏi nhưng cuối câu là dấu chấm: Never have I seen such a long queue. Never again và never before cũng đảo như vậy, trợ động từ đứng sau cả cụm.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc never (before / again) + have / be / will / can + S + (V) ↔ S + never + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMVTMAZDZH5T06RNA7H6": [
+            {
+              "start": 6,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMW68TTKP1XM2X6KY0H1",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMW68TTKP1XM2X6KY0H1-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMW68TTKP1XM2X6KY0H2",
+          "blankStart": 7,
+          "blankEnd": 18,
+          "options": [
+            "does Lee Mr",
+            "does Mr Lee",
+            "Mr does Lee",
+            "Lee does Mr"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«Lee» đứng sau «Mr» theo trật tự «does Mr Lee».",
+            "Trong câu này dùng «does Mr Lee». Rarely và seldom nghĩa là hiếm khi. Khi đứng đầu câu, chúng cũng kéo theo đảo ngữ. Nếu câu có be, have hay động từ khuyết thiếu thì đưa chính từ đó lên trước chủ ngữ. Nếu câu chỉ có động từ thường ở hiện tại đơn hay quá khứ đơn thì mượn do, does, did và động từ chính quay về dạng gốc: He rarely calls me → Rarely does he call me.",
+            "Đặt «does» trước «Mr» trong cụm «does Mr Lee».",
+            "«Lee» ở cuối cụm «does Mr Lee», sau «Mr»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMW68TTKP1XM2X6KY0H1-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMW76SG1H8E7DE1D2SRD",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "do receive we",
+            "do we receive",
+            "we do receive",
+            "receive do we"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«receive» đứng sau «we» theo trật tự «do we receive».",
+            "Trong câu này dùng «do we receive». Rarely và seldom nghĩa là hiếm khi. Khi đứng đầu câu, chúng cũng kéo theo đảo ngữ. Nếu câu có be, have hay động từ khuyết thiếu thì đưa chính từ đó lên trước chủ ngữ. Nếu câu chỉ có động từ thường ở hiện tại đơn hay quá khứ đơn thì mượn do, does, did và động từ chính quay về dạng gốc: He rarely calls me → Rarely does he call me.",
+            "Đặt «do» trước «we» trong cụm «do we receive».",
+            "«receive» ở cuối cụm «do we receive», sau «we»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMW68TTKP1XM2X6KY0H1-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9QYAMW76SG1H8E7DE1D2SRE",
+          "tokens": [
+            "Rarely",
+            "my",
+            "did",
+            "father",
+            "take",
+            "a",
+            "day",
+            "off",
+            "when",
+            "I",
+            "was",
+            "a",
+            "child."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "father did my",
+            "did my father",
+            "did father my"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «did» trước «my» trong cụm «did my father». Rarely và seldom nghĩa là hiếm khi. Khi đứng đầu câu, chúng cũng kéo theo đảo ngữ. Nếu câu có be, have hay động từ khuyết thiếu thì đưa chính từ đó lên trước chủ ngữ. Nếu câu chỉ có động từ thường ở hiện tại đơn hay quá khứ đơn thì mượn do, does, did và động từ chính quay về dạng gốc: He rarely calls me → Rarely does he call me."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "rarely / seldom + do / does / did + S + V · rarely / seldom + be / have / can + S",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMW68TTKP1XM2X6KY0H2",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Rarely và seldom nghĩa là hiếm khi. Khi đứng đầu câu, chúng cũng kéo theo đảo ngữ. Nếu câu có be, have hay động từ khuyết thiếu thì đưa chính từ đó lên trước chủ ngữ. Nếu câu chỉ có động từ thường ở hiện tại đơn hay quá khứ đơn thì mượn do, does, did và động từ chính quay về dạng gốc: He rarely calls me → Rarely does he call me.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc rarely / seldom + do / does / did + S + V · rarely / seldom + be / have / can + S."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMW68TTKP1XM2X6KY0H2": [
+            {
+              "start": 7,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMW76SG1H8E7DE1D2SRD": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMW76SG1H8E7DE1D2SRE": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMWKSJQ1CQREJJH4NV2P",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMWKSJQ1CQREJJH4NV2P-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMWMQVA65Z7HHV5D2M2D",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "know did I",
+            "did know I",
+            "did I know",
+            "I did know"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«know» ở cuối cụm «did I know», sau «I».",
+            "«know» đứng sau «I» theo trật tự «did I know».",
+            "Trong câu này dùng «did I know». Little đứng đầu câu đảo ngữ mang nghĩa hoàn toàn không, chẳng hề, đâu có ngờ. Nó hầu như luôn đi với động từ chỉ biết hay nghĩ như know, realise, expect, imagine, suspect, think. Vì đây là động từ thường nên ta mượn did cho quá khứ, do hoặc does cho hiện tại, và động từ chính về dạng gốc: Little did I know that the meeting was cancelled.",
+            "Đặt «did» trước «I» trong cụm «did I know»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMWKSJQ1CQREJJH4NV2P-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMWMQVA65Z7HHV5D2M2E",
+          "blankStart": 7,
+          "blankEnd": 20,
+          "options": [
+            "expect did we",
+            "did expect we",
+            "we did expect",
+            "did we expect"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«expect» ở cuối cụm «did we expect», sau «we».",
+            "«expect» đứng sau «we» theo trật tự «did we expect».",
+            "Đặt «did» trước «we» trong cụm «did we expect».",
+            "Trong câu này dùng «did we expect». Little đứng đầu câu đảo ngữ mang nghĩa hoàn toàn không, chẳng hề, đâu có ngờ. Nó hầu như luôn đi với động từ chỉ biết hay nghĩ như know, realise, expect, imagine, suspect, think. Vì đây là động từ thường nên ta mượn did cho quá khứ, do hoặc does cho hiện tại, và động từ chính về dạng gốc: Little did I know that the meeting was cancelled."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMWKSJQ1CQREJJH4NV2P-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9QYAMWMQVA65Z7HHV5D2M2F",
+          "tokens": [
+            "Little",
+            "Sarah",
+            "did",
+            "realise",
+            "that",
+            "her",
+            "flight",
+            "had",
+            "been",
+            "cancelled."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "did realise Sarah",
+            "realise did Sarah",
+            "did Sarah realise"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «did» trước «Sarah» trong cụm «did Sarah realise». Little đứng đầu câu đảo ngữ mang nghĩa hoàn toàn không, chẳng hề, đâu có ngờ. Nó hầu như luôn đi với động từ chỉ biết hay nghĩ như know, realise, expect, imagine, suspect, think. Vì đây là động từ thường nên ta mượn did cho quá khứ, do hoặc does cho hiện tại, và động từ chính về dạng gốc: Little did I know that the meeting was cancelled."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "little + did / do / does + S + know / realise / expect / imagine ↔ V + little (rất ít)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMWMQVA65Z7HHV5D2M2D",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Little đứng đầu câu đảo ngữ mang nghĩa hoàn toàn không, chẳng hề, đâu có ngờ. Nó hầu như luôn đi với động từ chỉ biết hay nghĩ như know, realise, expect, imagine, suspect, think. Vì đây là động từ thường nên ta mượn did cho quá khứ, do hoặc does cho hiện tại, và động từ chính về dạng gốc: Little did I know that the meeting was cancelled.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc little + did / do / does + S + know / realise / expect / imagine ↔ V + little (rất ít)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMWMQVA65Z7HHV5D2M2D": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMWMQVA65Z7HHV5D2M2E": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMWMQVA65Z7HHV5D2M2F": [
+            {
+              "start": 7,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMX0Y0AVTXG125VGVT3T",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMX0Y0AVTXG125VGVT3T-0",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAMX0Y0AVTXG125VGVT3V",
+          "blankStart": 6,
+          "blankEnd": 29,
+          "options": [
+            "no circumstances should",
+            "no should circumstances",
+            "should no circumstances",
+            "circumstances no should"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «no circumstances should». Các cụm under no circumstances (dù thế nào cũng không), on no account (tuyệt đối không), at no time (không lúc nào), in no way (hoàn toàn không), not once (chưa một lần nào), nowhere (không ở đâu) làm cả câu mang nghĩa phủ định. Khi đứng đầu câu, sau chúng là trợ động từ rồi mới đến chủ ngữ: Under no circumstances should you leave the door open. Not a single + danh từ cũng đảo khi nó là tân ngữ được đưa lên đầu: Not a single call did she make.",
+            "«should» đứng sau «circumstances» theo trật tự «no circumstances should».",
+            "«should» ở cuối cụm «no circumstances should», sau «circumstances».",
+            "Đặt «no» trước «circumstances» trong cụm «no circumstances should»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMX0Y0AVTXG125VGVT3T-1",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAMX1N65V2AHGDJ5QY5Y1",
+          "blankStart": 3,
+          "blankEnd": 18,
+          "options": [
+            "no account must",
+            "account no must",
+            "must no account",
+            "no must account"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «no account must». Các cụm under no circumstances (dù thế nào cũng không), on no account (tuyệt đối không), at no time (không lúc nào), in no way (hoàn toàn không), not once (chưa một lần nào), nowhere (không ở đâu) làm cả câu mang nghĩa phủ định. Khi đứng đầu câu, sau chúng là trợ động từ rồi mới đến chủ ngữ: Under no circumstances should you leave the door open. Not a single + danh từ cũng đảo khi nó là tân ngữ được đưa lên đầu: Not a single call did she make.",
+            "Đặt «no» trước «account» trong cụm «no account must».",
+            "«must» ở cuối cụm «no account must», sau «account».",
+            "«must» đứng sau «account» theo trật tự «no account must»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMX0Y0AVTXG125VGVT3T-2",
+          "trap": "PREPOSITION",
+          "exampleId": "01M9QYAMX1N65V2AHGDJ5QY5Y2",
+          "tokens": [
+            "At",
+            "time",
+            "no",
+            "did",
+            "the",
+            "driver",
+            "leave",
+            "the",
+            "vehicle."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "no time did",
+            "did no time",
+            "no did time"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «no» trước «time» trong cụm «no time did». Các cụm under no circumstances (dù thế nào cũng không), on no account (tuyệt đối không), at no time (không lúc nào), in no way (hoàn toàn không), not once (chưa một lần nào), nowhere (không ở đâu) làm cả câu mang nghĩa phủ định. Khi đứng đầu câu, sau chúng là trợ động từ rồi mới đến chủ ngữ: Under no circumstances should you leave the door open. Not a single + danh từ cũng đảo khi nó là tân ngữ được đưa lên đầu: Not a single call did she make."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "under no circumstances / on no account / at no time / in no way / not once / nowhere + aux + S + V · not a single + N + aux + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMX0Y0AVTXG125VGVT3V",
+        "anchorSpans": [
+          {
+            "start": 6,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Các cụm under no circumstances (dù thế nào cũng không), on no account (tuyệt đối không), at no time (không lúc nào), in no way (hoàn toàn không), not once (chưa một lần nào), nowhere (không ở đâu) làm cả câu mang nghĩa phủ định. Khi đứng đầu câu, sau chúng là trợ động từ rồi mới đến chủ ngữ: Under no circumstances should you leave the door open. Not a single + danh từ cũng đảo khi nó là tân ngữ được đưa lên đầu: Not a single call did she make.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc under no circumstances / on no account / at no time / in no way / not once / nowhere + aux + S + V · not a single + N + aux + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMX0Y0AVTXG125VGVT3V": [
+            {
+              "start": 6,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMX1N65V2AHGDJ5QY5Y1": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMX1N65V2AHGDJ5QY5Y2": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMXDN3JPCZFRQ3M843ZB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMXDN3JPCZFRQ3M843ZB-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMXE82GT00EYHY89Y5JA",
+          "blankStart": 43,
+          "blankEnd": 54,
+          "options": [
+            "but also he",
+            "also but he",
+            "he but also",
+            "but he also"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«also» đứng sau «he» theo trật tự «but he also».",
+            "«also» ở cuối cụm «but he also», sau «he».",
+            "Đặt «but» trước «he» trong cụm «but he also».",
+            "Trong câu này dùng «but he also». Not only… but also nghĩa là không chỉ… mà còn. Khi Not only đứng đầu câu, chỉ vế có Not only bị đảo: trợ động từ, be hay động từ khuyết thiếu lên trước chủ ngữ. Vế sau mở bằng but giữ thứ tự bình thường, also đứng sau be hay trợ động từ và trước động từ thường: Not only is the room small, but it is also noisy."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMXDN3JPCZFRQ3M843ZB-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMXF4YTJ34PYXGD44VDS",
+          "blankStart": 47,
+          "blankEnd": 58,
+          "options": [
+            "but also it",
+            "but it also",
+            "it but also",
+            "also but it"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«also» đứng sau «it» theo trật tự «but it also».",
+            "Trong câu này dùng «but it also». Not only… but also nghĩa là không chỉ… mà còn. Khi Not only đứng đầu câu, chỉ vế có Not only bị đảo: trợ động từ, be hay động từ khuyết thiếu lên trước chủ ngữ. Vế sau mở bằng but giữ thứ tự bình thường, also đứng sau be hay trợ động từ và trước động từ thường: Not only is the room small, but it is also noisy.",
+            "Đặt «but» trước «it» trong cụm «but it also».",
+            "«also» ở cuối cụm «but it also», sau «it»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMXDN3JPCZFRQ3M843ZB-2",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAMXJ5N0BPDKMN1HDG2Y8",
+          "tokens": [
+            "Not",
+            "only",
+            "does",
+            "Emma",
+            "speak",
+            "French,",
+            "she",
+            "but",
+            "also",
+            "speaks",
+            "Japanese."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "also but she",
+            "but also she",
+            "but she also"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «but» trước «she» trong cụm «but she also». Not only… but also nghĩa là không chỉ… mà còn. Khi Not only đứng đầu câu, chỉ vế có Not only bị đảo: trợ động từ, be hay động từ khuyết thiếu lên trước chủ ngữ. Vế sau mở bằng but giữ thứ tự bình thường, also đứng sau be hay trợ động từ và trước động từ thường: Not only is the room small, but it is also noisy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "not only + aux / be + S + V, (but) S + aux / be + also + V ↔ S + V + not only… but also…",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMXE82GT00EYHY89Y5J9",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Not only… but also nghĩa là không chỉ… mà còn. Khi Not only đứng đầu câu, chỉ vế có Not only bị đảo: trợ động từ, be hay động từ khuyết thiếu lên trước chủ ngữ. Vế sau mở bằng but giữ thứ tự bình thường, also đứng sau be hay trợ động từ và trước động từ thường: Not only is the room small, but it is also noisy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc not only + aux / be + S + V, (but) S + aux / be + also + V ↔ S + V + not only… but also…."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMXE82GT00EYHY89Y5JA": [
+            {
+              "start": 43,
+              "end": 54,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMXF4YTJ34PYXGD44VDS": [
+            {
+              "start": 47,
+              "end": 58,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9QYAMXTYYQA5C6563EX13EY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9QYAMXTYYQA5C6563EX13EY-0",
+          "trap": "WORD_FAMILY",
+          "exerciseId": "01M9QYAMY0G0AKWHDE8D4DD4TY",
+          "blankStart": 2,
+          "blankEnd": 13,
+          "options": [
+            "be won't in",
+            "won't be in",
+            "in won't be",
+            "won't in be"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «won't» trước «be» trong cụm «won't be in».",
+            "Trong câu này dùng «won't be in». Sau một câu phủ định, nor dùng để thêm một điều không đúng nữa, nghĩa là cũng không. Sau nor là trợ động từ, be hay động từ khuyết thiếu rồi đến chủ ngữ, và không thêm not vì nor đã mang nghĩa phủ định. Nor có thể mở đầu câu mới hoặc đứng sau dấu phẩy: The room wasn't big. Nor was it clean.",
+            "«in» ở cuối cụm «won't be in», sau «be».",
+            "«in» đứng sau «be» theo trật tự «won't be in»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9QYAMXTYYQA5C6563EX13EY-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMXVWZ8C5VQ4FYMC9JY1",
+          "blankStart": 30,
+          "blankEnd": 41,
+          "options": [
+            "Nor does it",
+            "does Nor it",
+            "it Nor does",
+            "Nor it does"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Nor does it». Sau một câu phủ định, nor dùng để thêm một điều không đúng nữa, nghĩa là cũng không. Sau nor là trợ động từ, be hay động từ khuyết thiếu rồi đến chủ ngữ, và không thêm not vì nor đã mang nghĩa phủ định. Nor có thể mở đầu câu mới hoặc đứng sau dấu phẩy: The room wasn't big. Nor was it clean.",
+            "Đặt «Nor» trước «does» trong cụm «Nor does it».",
+            "«it» ở cuối cụm «Nor does it», sau «does».",
+            "«it» đứng sau «does» theo trật tự «Nor does it»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9QYAMXTYYQA5C6563EX13EY-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M9QYAMXWE8PAX12XM7JBFXVH",
+          "tokens": [
+            "I",
+            "haven't",
+            "received",
+            "the",
+            "invoice,",
+            "have",
+            "nor",
+            "I",
+            "heard",
+            "from",
+            "the",
+            "supplier."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "nor I have",
+            "I nor have",
+            "nor have I"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «nor» trước «have» trong cụm «nor have I». Sau một câu phủ định, nor dùng để thêm một điều không đúng nữa, nghĩa là cũng không. Sau nor là trợ động từ, be hay động từ khuyết thiếu rồi đến chủ ngữ, và không thêm not vì nor đã mang nghĩa phủ định. Nor có thể mở đầu câu mới hoặc đứng sau dấu phẩy: The room wasn't big. Nor was it clean."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "câu phủ định + nor + aux / be / modal + S + V · S + V not…, nor + aux + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9QYAMXVWZ8C5VQ4FYMC9JY1",
+        "anchorSpans": [
+          {
+            "start": 30,
+            "end": 41,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Sau một câu phủ định, nor dùng để thêm một điều không đúng nữa, nghĩa là cũng không. Sau nor là trợ động từ, be hay động từ khuyết thiếu rồi đến chủ ngữ, và không thêm not vì nor đã mang nghĩa phủ định. Nor có thể mở đầu câu mới hoặc đứng sau dấu phẩy: The room wasn't big. Nor was it clean.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc câu phủ định + nor + aux / be / modal + S + V · S + V not…, nor + aux + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9QYAMXVWZ8C5VQ4FYMC9JY1": [
+            {
+              "start": 30,
+              "end": 41,
+              "role": "keyword"
+            }
+          ],
+          "01M9QYAMXWE8PAX12XM7JBFXVH": [
+            {
+              "start": 32,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9QYAMVS7B8K8JFQ0EKPZQ6F",
+        "sourceKey": "mixed-01M9QYAMVS7B8K8JFQ0EKPZQ6F-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMVS7B8K8JFQ0EKPZQ6F",
+        "sourceKey": "mixed-01M9QYAMVS7B8K8JFQ0EKPZQ6F-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMW68TTKP1XM2X6KY0H1",
+        "sourceKey": "mixed-01M9QYAMW68TTKP1XM2X6KY0H1-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMW68TTKP1XM2X6KY0H1",
+        "sourceKey": "mixed-01M9QYAMW68TTKP1XM2X6KY0H1-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMWKSJQ1CQREJJH4NV2P",
+        "sourceKey": "mixed-01M9QYAMWKSJQ1CQREJJH4NV2P-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMWKSJQ1CQREJJH4NV2P",
+        "sourceKey": "mixed-01M9QYAMWKSJQ1CQREJJH4NV2P-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMX0Y0AVTXG125VGVT3T",
+        "sourceKey": "mixed-01M9QYAMX0Y0AVTXG125VGVT3T-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMX0Y0AVTXG125VGVT3T",
+        "sourceKey": "mixed-01M9QYAMX0Y0AVTXG125VGVT3T-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMXDN3JPCZFRQ3M843ZB",
+        "sourceKey": "mixed-01M9QYAMXDN3JPCZFRQ3M843ZB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMXDN3JPCZFRQ3M843ZB",
+        "sourceKey": "mixed-01M9QYAMXDN3JPCZFRQ3M843ZB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9QYAMXTYYQA5C6563EX13EY",
+        "sourceKey": "mixed-01M9QYAMXTYYQA5C6563EX13EY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9QYAMXTYYQA5C6563EX13EY",
+        "sourceKey": "mixed-01M9QYAMXTYYQA5C6563EX13EY-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

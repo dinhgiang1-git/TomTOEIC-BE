@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a2",
+  "lessonSlug": "a2-should",
+  "lessonId": "01M9EYZ2283EVKKPVC8HS6KXBC",
+  "sourceSha256": "4833b5c2f7d1de544989e90ecf8b44fabcdadc347f887c92b43890b934ebaeba",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9EYZ229K1D33RESCTAWERXY",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ229K1D33RESCTAWERXY-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ22BH1S0G29T4CE88MHY",
+          "blankStart": 5,
+          "blankEnd": 24,
+          "options": [
+            "should sister apply",
+            "apply sister should",
+            "sister should apply",
+            "sister apply should"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «sister» trước «should» trong cụm «sister should apply».",
+            "«apply» ở cuối cụm «sister should apply», sau «should».",
+            "Trong câu này dùng «sister should apply». Should dùng để khuyên: nói điều bạn thấy là tốt hay đúng cho ai đó. Đó không phải mệnh lệnh, người nghe vẫn tự quyết định. Should là động từ khuyết thiếu nên giữ nguyên với mọi chủ ngữ, và động từ sau nó ở dạng gốc: She should go, không phải She should goes.",
+            "«apply» đứng sau «should» theo trật tự «sister should apply»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ229K1D33RESCTAWERXY-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ22E00XE6FHH5D615A07",
+          "blankStart": 4,
+          "blankEnd": 24,
+          "options": [
+            "children wear should",
+            "wear children should",
+            "children should wear",
+            "should children wear"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«wear» đứng sau «should» theo trật tự «children should wear».",
+            "«wear» ở cuối cụm «children should wear», sau «should».",
+            "Trong câu này dùng «children should wear». Should dùng để khuyên: nói điều bạn thấy là tốt hay đúng cho ai đó. Đó không phải mệnh lệnh, người nghe vẫn tự quyết định. Should là động từ khuyết thiếu nên giữ nguyên với mọi chủ ngữ, và động từ sau nó ở dạng gốc: She should go, không phải She should goes.",
+            "Đặt «children» trước «should» trong cụm «children should wear»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ229K1D33RESCTAWERXY-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ22JFN2Z32CQX2W7EJVG",
+          "tokens": [
+            "Our",
+            "should",
+            "team",
+            "finish",
+            "the",
+            "report",
+            "by",
+            "Friday."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "finish team should",
+            "team finish should",
+            "team should finish"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «team» trước «should» trong cụm «team should finish». Should dùng để khuyên: nói điều bạn thấy là tốt hay đúng cho ai đó. Đó không phải mệnh lệnh, người nghe vẫn tự quyết định. Should là động từ khuyết thiếu nên giữ nguyên với mọi chủ ngữ, và động từ sau nó ở dạng gốc: She should go, không phải She should goes."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + should + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ229K1D33RESCTAWERXZ",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Should dùng để khuyên: nói điều bạn thấy là tốt hay đúng cho ai đó. Đó không phải mệnh lệnh, người nghe vẫn tự quyết định. Should là động từ khuyết thiếu nên giữ nguyên với mọi chủ ngữ, và động từ sau nó ở dạng gốc: She should go, không phải She should goes.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + should + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ22BH1S0G29T4CE88MHY": [
+            {
+              "start": 5,
+              "end": 24,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ22E00XE6FHH5D615A07": [
+            {
+              "start": 4,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ22VMG18W5V6WNBR49FG",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ22VMG18W5V6WNBR49FG-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ22X6Q4Q9X2SGA8GFM96",
+          "blankStart": 4,
+          "blankEnd": 19,
+          "options": [
+            "should not send",
+            "send should not",
+            "should send not",
+            "not should send"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «should not send». Muốn khuyên ai đừng làm một việc, đặt not ngay sau should: should not, viết gọn là shouldn't. Động từ phía sau vẫn ở dạng gốc với mọi chủ ngữ. Shouldn't là dạng hay dùng khi nói và viết thân mật.",
+            "«send» ở cuối cụm «should not send», sau «not».",
+            "«send» đứng sau «not» theo trật tự «should not send».",
+            "Đặt «should» trước «not» trong cụm «should not send»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ22VMG18W5V6WNBR49FG-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9EYZ233BTXHJR65DZXMQ2NA",
+          "blankStart": 7,
+          "blankEnd": 23,
+          "options": [
+            "not should smoke",
+            "should not smoke",
+            "smoke should not",
+            "should smoke not"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «should» trước «not» trong cụm «should not smoke».",
+            "Trong câu này dùng «should not smoke». Muốn khuyên ai đừng làm một việc, đặt not ngay sau should: should not, viết gọn là shouldn't. Động từ phía sau vẫn ở dạng gốc với mọi chủ ngữ. Shouldn't là dạng hay dùng khi nói và viết thân mật.",
+            "«smoke» ở cuối cụm «should not smoke», sau «not».",
+            "«smoke» đứng sau «not» theo trật tự «should not smoke»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ22VMG18W5V6WNBR49FG-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ22VMG18W5V6WNBR49FH",
+          "tokens": [
+            "You",
+            "work",
+            "shouldn't",
+            "so",
+            "late",
+            "every",
+            "day."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "shouldn't so work",
+            "so shouldn't work",
+            "shouldn't work so"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «shouldn't» trước «work» trong cụm «shouldn't work so». Muốn khuyên ai đừng làm một việc, đặt not ngay sau should: should not, viết gọn là shouldn't. Động từ phía sau vẫn ở dạng gốc với mọi chủ ngữ. Shouldn't là dạng hay dùng khi nói và viết thân mật."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + shouldn't / should not + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ22VMG18W5V6WNBR49FH",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Muốn khuyên ai đừng làm một việc, đặt not ngay sau should: should not, viết gọn là shouldn't. Động từ phía sau vẫn ở dạng gốc với mọi chủ ngữ. Shouldn't là dạng hay dùng khi nói và viết thân mật.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + shouldn't / should not + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ22X6Q4Q9X2SGA8GFM96": [
+            {
+              "start": 4,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ22VMG18W5V6WNBR49FH": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ23CBCETX690B1X6D7R8",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ23CBCETX690B1X6D7R8-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ23D5HFXE5V9QXYJWZGC",
+          "blankStart": 7,
+          "blankEnd": 15,
+          "options": [
+            "wear I a",
+            "a I wear",
+            "I a wear",
+            "I wear a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «I» trước «wear» trong cụm «I wear a».",
+            "«a» ở cuối cụm «I wear a», sau «wear».",
+            "«a» đứng sau «wear» theo trật tự «I wear a».",
+            "Trong câu này dùng «I wear a». Khi phân vân có nên làm một việc hay không, đưa Should lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Người ta thường xin lời khuyên cho chính mình nên câu hay bắt đầu bằng Should I hoặc Should we. Câu trả lời ngắn gồm Yes hoặc No, chủ ngữ và should hoặc shouldn't."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ23CBCETX690B1X6D7R8-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ23D5HFXE5V9QXYJWZGD",
+          "blankStart": 7,
+          "blankEnd": 17,
+          "options": [
+            "buy I this",
+            "I this buy",
+            "this I buy",
+            "I buy this"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «I» trước «buy» trong cụm «I buy this».",
+            "«this» đứng sau «buy» theo trật tự «I buy this».",
+            "«this» ở cuối cụm «I buy this», sau «buy».",
+            "Trong câu này dùng «I buy this». Khi phân vân có nên làm một việc hay không, đưa Should lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Người ta thường xin lời khuyên cho chính mình nên câu hay bắt đầu bằng Should I hoặc Should we. Câu trả lời ngắn gồm Yes hoặc No, chủ ngữ và should hoặc shouldn't."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ23CBCETX690B1X6D7R8-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ23E40YKGS0M4SAWJ8AZ",
+          "tokens": [
+            "Should",
+            "invite",
+            "we",
+            "Mr",
+            "Davis",
+            "to",
+            "the",
+            "meeting?",
+            "-",
+            "Yes,",
+            "we",
+            "should."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "Mr we invite",
+            "we invite Mr",
+            "we Mr invite"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «we» trước «invite» trong cụm «we invite Mr». Khi phân vân có nên làm một việc hay không, đưa Should lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Người ta thường xin lời khuyên cho chính mình nên câu hay bắt đầu bằng Should I hoặc Should we. Câu trả lời ngắn gồm Yes hoặc No, chủ ngữ và should hoặc shouldn't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Should + S + V …? → Yes, you should · No, you shouldn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ23D5HFXE5V9QXYJWZGC",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi phân vân có nên làm một việc hay không, đưa Should lên đầu câu, rồi đến chủ ngữ và động từ dạng gốc. Người ta thường xin lời khuyên cho chính mình nên câu hay bắt đầu bằng Should I hoặc Should we. Câu trả lời ngắn gồm Yes hoặc No, chủ ngữ và should hoặc shouldn't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Should + S + V …? → Yes, you should · No, you shouldn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ23D5HFXE5V9QXYJWZGC": [
+            {
+              "start": 7,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ23D5HFXE5V9QXYJWZGD": [
+            {
+              "start": 7,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ23E40YKGS0M4SAWJ8AZ": [
+            {
+              "start": 7,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ23X0PC7Q81QCHGY1FR2",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ23X0PC7Q81QCHGY1FR2-0",
+          "trap": "RELATIVE_CLAUSE",
+          "exampleId": "01M9EYZ23ZJ90K46VAXZ2R9XQ7",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "time I should",
+            "time should I",
+            "I time should",
+            "should time I"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«I» đứng sau «should» theo trật tự «time should I».",
+            "Trong câu này dùng «time should I». Khi chưa biết nên làm gì, đi đâu hay làm lúc nào, đặt từ để hỏi lên đầu câu, sau đó là should, rồi chủ ngữ và động từ dạng gốc. Phần sau từ để hỏi xếp giống câu hỏi Should I…? Người trả lời đưa ra lời khuyên, thường bằng You should…",
+            "«I» ở cuối cụm «time should I», sau «should».",
+            "Đặt «time» trước «should» trong cụm «time should I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ23X0PC7Q81QCHGY1FR2-1",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ248NGTG2AK5TQ9CPDG7",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "we time should",
+            "time we should",
+            "time should we",
+            "should time we"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«we» ở cuối cụm «time should we», sau «should».",
+            "«we» đứng sau «should» theo trật tự «time should we».",
+            "Trong câu này dùng «time should we». Khi chưa biết nên làm gì, đi đâu hay làm lúc nào, đặt từ để hỏi lên đầu câu, sau đó là should, rồi chủ ngữ và động từ dạng gốc. Phần sau từ để hỏi xếp giống câu hỏi Should I…? Người trả lời đưa ra lời khuyên, thường bằng You should…",
+            "Đặt «time» trước «should» trong cụm «time should we»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ23X0PC7Q81QCHGY1FR2-2",
+          "trap": "RELATIVE_CLAUSE",
+          "exerciseId": "01M9EYZ24G2C6VSEXMPTWS1SNM",
+          "tokens": [
+            "What",
+            "should",
+            "time",
+            "we",
+            "leave",
+            "the",
+            "hotel?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "time should we",
+            "time we should",
+            "we time should"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «time» trước «should» trong cụm «time should we». Khi chưa biết nên làm gì, đi đâu hay làm lúc nào, đặt từ để hỏi lên đầu câu, sau đó là should, rồi chủ ngữ và động từ dạng gốc. Phần sau từ để hỏi xếp giống câu hỏi Should I…? Người trả lời đưa ra lời khuyên, thường bằng You should…"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Wh-word (what / where / when / who / how / what time / which + N) + should + S + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ23YBCBGKN148A48Y755",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi chưa biết nên làm gì, đi đâu hay làm lúc nào, đặt từ để hỏi lên đầu câu, sau đó là should, rồi chủ ngữ và động từ dạng gốc. Phần sau từ để hỏi xếp giống câu hỏi Should I…? Người trả lời đưa ra lời khuyên, thường bằng You should…",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Wh-word (what / where / when / who / how / what time / which + N) + should + S + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ23ZJ90K46VAXZ2R9XQ7": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9EYZ24HA5733PYJKSC3YBVS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9EYZ24HA5733PYJKSC3YBVS-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ24JA4FKAA0RZBYBRN5C",
+          "blankStart": 2,
+          "blankEnd": 18,
+          "options": [
+            "you think should",
+            "should think you",
+            "think you should",
+            "think should you"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «think» trước «you» trong cụm «think you should».",
+            "«should» ở cuối cụm «think you should», sau «you».",
+            "Trong câu này dùng «think you should». Nói thẳng You should… đôi khi nghe hơi mạnh. Đặt I think trước câu thì lời khuyên nghe như ý kiến riêng, nhẹ nhàng hơn. Phần sau I think vẫn là một câu đủ: chủ ngữ, should, động từ dạng gốc. Muốn khuyên đừng làm, người ta thường đưa not sang think: I don't think you should go.",
+            "«should» đứng sau «you» theo trật tự «think you should»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9EYZ24HA5733PYJKSC3YBVS-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ24JA4FKAA0RZBYBRN5D",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "we think should",
+            "think should we",
+            "should think we",
+            "think we should"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «think» trước «we» trong cụm «think we should».",
+            "«should» đứng sau «we» theo trật tự «think we should».",
+            "«should» ở cuối cụm «think we should», sau «we».",
+            "Trong câu này dùng «think we should». Nói thẳng You should… đôi khi nghe hơi mạnh. Đặt I think trước câu thì lời khuyên nghe như ý kiến riêng, nhẹ nhàng hơn. Phần sau I think vẫn là một câu đủ: chủ ngữ, should, động từ dạng gốc. Muốn khuyên đừng làm, người ta thường đưa not sang think: I don't think you should go."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9EYZ24HA5733PYJKSC3YBVS-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9EYZ24K18QSKCQEGHQY7CCR",
+          "tokens": [
+            "I",
+            "don't",
+            "you",
+            "think",
+            "should",
+            "buy",
+            "that",
+            "car.",
+            "It's",
+            "too",
+            "old."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "think should you",
+            "should think you",
+            "think you should"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «think» trước «you» trong cụm «think you should». Nói thẳng You should… đôi khi nghe hơi mạnh. Đặt I think trước câu thì lời khuyên nghe như ý kiến riêng, nhẹ nhàng hơn. Phần sau I think vẫn là một câu đủ: chủ ngữ, should, động từ dạng gốc. Muốn khuyên đừng làm, người ta thường đưa not sang think: I don't think you should go."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I think + S + should + V · I don't think + S + should + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9EYZ24JA4FKAA0RZBYBRN5C",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Nói thẳng You should… đôi khi nghe hơi mạnh. Đặt I think trước câu thì lời khuyên nghe như ý kiến riêng, nhẹ nhàng hơn. Phần sau I think vẫn là một câu đủ: chủ ngữ, should, động từ dạng gốc. Muốn khuyên đừng làm, người ta thường đưa not sang think: I don't think you should go.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I think + S + should + V · I don't think + S + should + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9EYZ24JA4FKAA0RZBYBRN5C": [
+            {
+              "start": 2,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ24JA4FKAA0RZBYBRN5D": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9EYZ24K18QSKCQEGHQY7CCR": [
+            {
+              "start": 8,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9EYZ229K1D33RESCTAWERXY",
+        "sourceKey": "mixed-01M9EYZ229K1D33RESCTAWERXY-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ229K1D33RESCTAWERXY",
+        "sourceKey": "mixed-01M9EYZ229K1D33RESCTAWERXY-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ22VMG18W5V6WNBR49FG",
+        "sourceKey": "mixed-01M9EYZ22VMG18W5V6WNBR49FG-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ22VMG18W5V6WNBR49FG",
+        "sourceKey": "mixed-01M9EYZ22VMG18W5V6WNBR49FG-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ23CBCETX690B1X6D7R8",
+        "sourceKey": "mixed-01M9EYZ23CBCETX690B1X6D7R8-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ23CBCETX690B1X6D7R8",
+        "sourceKey": "mixed-01M9EYZ23CBCETX690B1X6D7R8-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ23X0PC7Q81QCHGY1FR2",
+        "sourceKey": "mixed-01M9EYZ23X0PC7Q81QCHGY1FR2-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ23X0PC7Q81QCHGY1FR2",
+        "sourceKey": "mixed-01M9EYZ23X0PC7Q81QCHGY1FR2-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9EYZ24HA5733PYJKSC3YBVS",
+        "sourceKey": "mixed-01M9EYZ24HA5733PYJKSC3YBVS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9EYZ24HA5733PYJKSC3YBVS",
+        "sourceKey": "mixed-01M9EYZ24HA5733PYJKSC3YBVS-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

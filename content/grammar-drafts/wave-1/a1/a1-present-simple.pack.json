@@ -1,0 +1,1113 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "a1",
+  "lessonSlug": "a1-present-simple",
+  "lessonId": "01M94NSKHEK599H0S9KYT629BR",
+  "sourceSha256": "4021b5f06d617e9b4f5adc58e43101855e3760045aec10e749f4cbecce16d73e",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M94NSKHEK599H0S9KYT629BS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKHEK599H0S9KYT629BS-0",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKHF4D1N2AH4DX53EPAS",
+          "blankStart": 2,
+          "blankEnd": 15,
+          "options": [
+            "start at work",
+            "work start at",
+            "at start work",
+            "start work at"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«at» đứng sau «work» theo trật tự «start work at».",
+            "Đặt «start» trước «work» trong cụm «start work at».",
+            "«at» ở cuối cụm «start work at», sau «work».",
+            "Trong câu này dùng «start work at». Ở câu khẳng định thì hiện tại đơn, khi chủ ngữ là I, you, we, they thì động từ thường giữ nguyên dạng gốc, không thêm gì. Danh từ số nhiều (my colleagues, the shops), people, children và hai người nối bằng and cũng theo quy tắc này."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKHEK599H0S9KYT629BS-1",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKHGRY9CXNVX11QXBE51",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "the take bus",
+            "take bus the",
+            "take the bus",
+            "bus take the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «take» trước «the» trong cụm «take the bus».",
+            "«bus» đứng sau «the» theo trật tự «take the bus».",
+            "Trong câu này dùng «take the bus». Ở câu khẳng định thì hiện tại đơn, khi chủ ngữ là I, you, we, they thì động từ thường giữ nguyên dạng gốc, không thêm gì. Danh từ số nhiều (my colleagues, the shops), people, children và hai người nối bằng and cũng theo quy tắc này.",
+            "«bus» ở cuối cụm «take the bus», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKHEK599H0S9KYT629BS-2",
+          "trap": "PRONOUN_CASE",
+          "exampleId": "01M94NSKHGRY9CXNVX11QXBE52",
+          "tokens": [
+            "My",
+            "eat",
+            "colleagues",
+            "lunch",
+            "in",
+            "the",
+            "canteen."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "lunch colleagues eat",
+            "colleagues eat lunch",
+            "colleagues lunch eat"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «colleagues» trước «eat» trong cụm «colleagues eat lunch». Ở câu khẳng định thì hiện tại đơn, khi chủ ngữ là I, you, we, they thì động từ thường giữ nguyên dạng gốc, không thêm gì. Danh từ số nhiều (my colleagues, the shops), people, children và hai người nối bằng and cũng theo quy tắc này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "I / you / we / they / N số nhiều + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKHF4D1N2AH4DX53EPAS",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Ở câu khẳng định thì hiện tại đơn, khi chủ ngữ là I, you, we, they thì động từ thường giữ nguyên dạng gốc, không thêm gì. Danh từ số nhiều (my colleagues, the shops), people, children và hai người nối bằng and cũng theo quy tắc này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc I / you / we / they / N số nhiều + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKHF4D1N2AH4DX53EPAS": [
+            {
+              "start": 2,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKHGRY9CXNVX11QXBE51": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKHGRY9CXNVX11QXBE52": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKHWH1WFPJ7PPXFDGPGM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKHWH1WFPJ7PPXFDGPGM-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKHXJ6JMFB3D1ACXXYBE",
+          "blankStart": 4,
+          "blankEnd": 15,
+          "options": [
+            "for works a",
+            "a works for",
+            "works a for",
+            "works for a"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «works» trước «for» trong cụm «works for a».",
+            "«a» ở cuối cụm «works for a», sau «for».",
+            "«a» đứng sau «for» theo trật tự «works for a».",
+            "Trong câu này dùng «works for a». Khi chủ ngữ là ngôi thứ ba số ít, tức he, she, it hoặc một danh từ thay được bằng ba từ này (Tom, my boss, the bus), động từ ở câu khẳng định phải thêm -s: work → works. Mẹo nhớ: chủ ngữ nào đi với is thì động từ thường đi sau nó cũng thêm -s."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKHWH1WFPJ7PPXFDGPGM-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKHXJ6JMFB3D1ACXXYBG",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "Park speaks three",
+            "speaks Park three",
+            "three Park speaks",
+            "Park three speaks"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Park speaks three». Khi chủ ngữ là ngôi thứ ba số ít, tức he, she, it hoặc một danh từ thay được bằng ba từ này (Tom, my boss, the bus), động từ ở câu khẳng định phải thêm -s: work → works. Mẹo nhớ: chủ ngữ nào đi với is thì động từ thường đi sau nó cũng thêm -s.",
+            "Đặt «Park» trước «speaks» trong cụm «Park speaks three».",
+            "«three» ở cuối cụm «Park speaks three», sau «speaks».",
+            "«three» đứng sau «speaks» theo trật tự «Park speaks three»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKHWH1WFPJ7PPXFDGPGM-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKHXJ6JMFB3D1ACXXYBH",
+          "tokens": [
+            "The",
+            "starts",
+            "meeting",
+            "at",
+            "ten."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "meeting starts at",
+            "at meeting starts",
+            "meeting at starts"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «meeting» trước «starts» trong cụm «meeting starts at». Khi chủ ngữ là ngôi thứ ba số ít, tức he, she, it hoặc một danh từ thay được bằng ba từ này (Tom, my boss, the bus), động từ ở câu khẳng định phải thêm -s: work → works. Mẹo nhớ: chủ ngữ nào đi với is thì động từ thường đi sau nó cũng thêm -s."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "he / she / it / N số ít + V-s",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKHXJ6JMFB3D1ACXXYBE",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi chủ ngữ là ngôi thứ ba số ít, tức he, she, it hoặc một danh từ thay được bằng ba từ này (Tom, my boss, the bus), động từ ở câu khẳng định phải thêm -s: work → works. Mẹo nhớ: chủ ngữ nào đi với is thì động từ thường đi sau nó cũng thêm -s.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc he / she / it / N số ít + V-s."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKHXJ6JMFB3D1ACXXYBE": [
+            {
+              "start": 4,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKHXJ6JMFB3D1ACXXYBG": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKHXJ6JMFB3D1ACXXYBH": [
+            {
+              "start": 4,
+              "end": 21,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKJAHWC4KSFRT5C153GV",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKJAHWC4KSFRT5C153GV-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKJBDNEQMCNY6YMX6XGY",
+          "blankStart": 5,
+          "blankEnd": 21,
+          "options": [
+            "watches the news",
+            "the watches news",
+            "news watches the",
+            "watches news the"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «watches the news». Đuôi của động từ ngôi thứ ba số ít viết gần giống danh từ số nhiều. Phần lớn chỉ thêm -s (work → works, like → likes). Động từ tận cùng bằng s, ss, sh, ch, x, z thêm -es (watch → watches, fix → fixes, buzz → buzzes). Phụ âm + y thì đổi y thành i rồi thêm -es (study → studies, carry → carries).",
+            "Đặt «watches» trước «the» trong cụm «watches the news».",
+            "«news» ở cuối cụm «watches the news», sau «the».",
+            "«news» đứng sau «the» theo trật tự «watches the news»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKJAHWC4KSFRT5C153GV-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKJBDNEQMCNY6YMX6XGZ",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "studies at English",
+            "at studies English",
+            "English studies at",
+            "studies English at"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«at» đứng sau «English» theo trật tự «studies English at».",
+            "«at» ở cuối cụm «studies English at», sau «English».",
+            "Đặt «studies» trước «English» trong cụm «studies English at».",
+            "Trong câu này dùng «studies English at». Đuôi của động từ ngôi thứ ba số ít viết gần giống danh từ số nhiều. Phần lớn chỉ thêm -s (work → works, like → likes). Động từ tận cùng bằng s, ss, sh, ch, x, z thêm -es (watch → watches, fix → fixes, buzz → buzzes). Phụ âm + y thì đổi y thành i rồi thêm -es (study → studies, carry → carries)."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKJAHWC4KSFRT5C153GV-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKJBDNEQMCNY6YMX6XH0",
+          "tokens": [
+            "He",
+            "to",
+            "goes",
+            "the",
+            "gym",
+            "after",
+            "work."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "goes the to",
+            "the goes to",
+            "goes to the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «goes» trước «to» trong cụm «goes to the». Đuôi của động từ ngôi thứ ba số ít viết gần giống danh từ số nhiều. Phần lớn chỉ thêm -s (work → works, like → likes). Động từ tận cùng bằng s, ss, sh, ch, x, z thêm -es (watch → watches, fix → fixes, buzz → buzzes). Phụ âm + y thì đổi y thành i rồi thêm -es (study → studies, carry → carries)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "V + -s · V (s, ss, sh, ch, x, z, o) + -es · phụ âm + y → -ies",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKJBDNEQMCNY6YMX6XGY",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đuôi của động từ ngôi thứ ba số ít viết gần giống danh từ số nhiều. Phần lớn chỉ thêm -s (work → works, like → likes). Động từ tận cùng bằng s, ss, sh, ch, x, z thêm -es (watch → watches, fix → fixes, buzz → buzzes). Phụ âm + y thì đổi y thành i rồi thêm -es (study → studies, carry → carries).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc V + -s · V (s, ss, sh, ch, x, z, o) + -es · phụ âm + y → -ies."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKJBDNEQMCNY6YMX6XGY": [
+            {
+              "start": 5,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKJBDNEQMCNY6YMX6XGZ": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKJBDNEQMCNY6YMX6XH0": [
+            {
+              "start": 3,
+              "end": 14,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKJRHWD2NW5TT6246ZFR",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKJRHWD2NW5TT6246ZFR-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKJRHWD2NW5TT6246ZFT",
+          "blankStart": 3,
+          "blankEnd": 17,
+          "options": [
+            "lives the near",
+            "lives near the",
+            "the lives near",
+            "near lives the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«the» đứng sau «near» theo trật tự «lives near the».",
+            "Trong câu này dùng «lives near the». Đuôi -s, -es đọc theo âm cuối của động từ gốc, không theo chữ viết. Sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/ đọc /ɪz/ và từ dài thêm một âm tiết: watches, uses, changes. Sau các âm vô thanh khác (/p/, /t/, /k/, /f/) đọc /s/: works, stops. Sau âm hữu thanh và nguyên âm đọc /z/: lives, plays.",
+            "«the» ở cuối cụm «lives near the», sau «near».",
+            "Đặt «lives» trước «near» trong cụm «lives near the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKJRHWD2NW5TT6246ZFR-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKJSY0NK3SEFSD2KB8WF",
+          "blankStart": 4,
+          "blankEnd": 18,
+          "options": [
+            "closes shop at",
+            "shop closes at",
+            "at shop closes",
+            "shop at closes"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «shop» trước «closes» trong cụm «shop closes at».",
+            "Trong câu này dùng «shop closes at». Đuôi -s, -es đọc theo âm cuối của động từ gốc, không theo chữ viết. Sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/ đọc /ɪz/ và từ dài thêm một âm tiết: watches, uses, changes. Sau các âm vô thanh khác (/p/, /t/, /k/, /f/) đọc /s/: works, stops. Sau âm hữu thanh và nguyên âm đọc /z/: lives, plays.",
+            "«at» ở cuối cụm «shop closes at», sau «closes».",
+            "«at» đứng sau «closes» theo trật tự «shop closes at»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKJRHWD2NW5TT6246ZFR-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKJT13T48EWEQTHFABYK",
+          "tokens": [
+            "My",
+            "says",
+            "boss",
+            "thank",
+            "you",
+            "a",
+            "lot."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "thank boss says",
+            "boss thank says",
+            "boss says thank"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «boss» trước «says» trong cụm «boss says thank». Đuôi -s, -es đọc theo âm cuối của động từ gốc, không theo chữ viết. Sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/ đọc /ɪz/ và từ dài thêm một âm tiết: watches, uses, changes. Sau các âm vô thanh khác (/p/, /t/, /k/, /f/) đọc /s/: works, stops. Sau âm hữu thanh và nguyên âm đọc /z/: lives, plays."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "-s / -es đọc là /s/ · /z/ · /ɪz/",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKJRHWD2NW5TT6246ZFS",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Đuôi -s, -es đọc theo âm cuối của động từ gốc, không theo chữ viết. Sau /s/, /z/, /ʃ/, /tʃ/, /dʒ/ đọc /ɪz/ và từ dài thêm một âm tiết: watches, uses, changes. Sau các âm vô thanh khác (/p/, /t/, /k/, /f/) đọc /s/: works, stops. Sau âm hữu thanh và nguyên âm đọc /z/: lives, plays.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc -s / -es đọc là /s/ · /z/ · /ɪz/."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKJRHWD2NW5TT6246ZFT": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKJSY0NK3SEFSD2KB8WF": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKJT13T48EWEQTHFABYK": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKK51WMEM6X19P8ABKXE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKK51WMEM6X19P8ABKXE-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKK51WMEM6X19P8ABKXF",
+          "blankStart": 2,
+          "blankEnd": 17,
+          "options": [
+            "your agree with",
+            "with agree your",
+            "agree with your",
+            "agree your with"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«your» ở cuối cụm «agree with your», sau «with».",
+            "Đặt «agree» trước «with» trong cụm «agree with your».",
+            "Trong câu này dùng «agree with your». Trong thì hiện tại đơn, am, is, are dùng khi theo sau là danh từ, tính từ hay nơi chốn (She is tired, He is a doctor, We are at home). Động từ thường như work, like, agree, want tự nó đã nói chủ ngữ làm gì, nên đứng ngay sau chủ ngữ, không có be đi kèm: I agree, She likes tea.",
+            "«your» đứng sau «with» theo trật tự «agree with your»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKK51WMEM6X19P8ABKXE-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKK6FWFV65NP9R1N1DYQ",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "her likes new",
+            "new likes her",
+            "likes her new",
+            "likes new her"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «likes» trước «her» trong cụm «likes her new».",
+            "«new» ở cuối cụm «likes her new», sau «her».",
+            "Trong câu này dùng «likes her new». Trong thì hiện tại đơn, am, is, are dùng khi theo sau là danh từ, tính từ hay nơi chốn (She is tired, He is a doctor, We are at home). Động từ thường như work, like, agree, want tự nó đã nói chủ ngữ làm gì, nên đứng ngay sau chủ ngữ, không có be đi kèm: I agree, She likes tea.",
+            "«new» đứng sau «her» theo trật tự «likes her new»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKK51WMEM6X19P8ABKXE-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKK6FWFV65NP9R1N1DYS",
+          "tokens": [
+            "He",
+            "a",
+            "wants",
+            "window",
+            "seat."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "window wants a",
+            "wants a window",
+            "wants window a"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «wants» trước «a» trong cụm «wants a window». Trong thì hiện tại đơn, am, is, are dùng khi theo sau là danh từ, tính từ hay nơi chốn (She is tired, He is a doctor, We are at home). Động từ thường như work, like, agree, want tự nó đã nói chủ ngữ làm gì, nên đứng ngay sau chủ ngữ, không có be đi kèm: I agree, She likes tea."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + V / V-s (không thêm am / is / are)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKK51WMEM6X19P8ABKXF",
+        "anchorSpans": [
+          {
+            "start": 2,
+            "end": 17,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong thì hiện tại đơn, am, is, are dùng khi theo sau là danh từ, tính từ hay nơi chốn (She is tired, He is a doctor, We are at home). Động từ thường như work, like, agree, want tự nó đã nói chủ ngữ làm gì, nên đứng ngay sau chủ ngữ, không có be đi kèm: I agree, She likes tea.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + V / V-s (không thêm am / is / are)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKK51WMEM6X19P8ABKXF": [
+            {
+              "start": 2,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKK6FWFV65NP9R1N1DYQ": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKK6FWFV65NP9R1N1DYS": [
+            {
+              "start": 3,
+              "end": 17,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKKMC2KBYVAR2NPQTDQC",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKKMC2KBYVAR2NPQTDQC-0",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKKNDJWWHEDWCZ79Z6B2",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "don't on work",
+            "on don't work",
+            "work don't on",
+            "don't work on"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«on» đứng sau «work» theo trật tự «don't work on».",
+            "«on» ở cuối cụm «don't work on», sau «work».",
+            "Đặt «don't» trước «work» trong cụm «don't work on».",
+            "Trong câu này dùng «don't work on». Muốn phủ định câu có động từ thường, đặt don't hoặc doesn't giữa chủ ngữ và động từ, động từ theo sau ở dạng gốc. He, she, it và danh từ số ít dùng doesn't; I, you, we, they và danh từ số nhiều dùng don't. Don't = do not, doesn't = does not."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKKMC2KBYVAR2NPQTDQC-1",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKKP471E16633QCPBHF5",
+          "blankStart": 3,
+          "blankEnd": 20,
+          "options": [
+            "parents don't use",
+            "use parents don't",
+            "parents use don't",
+            "don't parents use"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «parents don't use». Muốn phủ định câu có động từ thường, đặt don't hoặc doesn't giữa chủ ngữ và động từ, động từ theo sau ở dạng gốc. He, she, it và danh từ số ít dùng doesn't; I, you, we, they và danh từ số nhiều dùng don't. Don't = do not, doesn't = does not.",
+            "«use» ở cuối cụm «parents don't use», sau «don't».",
+            "«use» đứng sau «don't» theo trật tự «parents don't use».",
+            "Đặt «parents» trước «don't» trong cụm «parents don't use»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKKMC2KBYVAR2NPQTDQC-2",
+          "trap": "WORD_FAMILY",
+          "exampleId": "01M94NSKKQ23S23MTX807BJJC6",
+          "tokens": [
+            "You",
+            "need",
+            "don't",
+            "a",
+            "ticket",
+            "for",
+            "the",
+            "museum."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "a don't need",
+            "don't a need",
+            "don't need a"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «don't» trước «need» trong cụm «don't need a». Muốn phủ định câu có động từ thường, đặt don't hoặc doesn't giữa chủ ngữ và động từ, động từ theo sau ở dạng gốc. He, she, it và danh từ số ít dùng doesn't; I, you, we, they và danh từ số nhiều dùng don't. Don't = do not, doesn't = does not."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + don't / doesn't + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKKMC2KBYVAR2NPQTDQD",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn phủ định câu có động từ thường, đặt don't hoặc doesn't giữa chủ ngữ và động từ, động từ theo sau ở dạng gốc. He, she, it và danh từ số ít dùng doesn't; I, you, we, they và danh từ số nhiều dùng don't. Don't = do not, doesn't = does not.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + don't / doesn't + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKKNDJWWHEDWCZ79Z6B2": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKKP471E16633QCPBHF5": [
+            {
+              "start": 3,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKKQ23S23MTX807BJJC6": [
+            {
+              "start": 4,
+              "end": 16,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKM2K9Y58TQ9BB5DR0X0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKM2K9Y58TQ9BB5DR0X0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSKM2K9Y58TQ9BB5DR0X1",
+          "blankStart": 5,
+          "blankEnd": 19,
+          "options": [
+            "doesn't have a",
+            "doesn't a have",
+            "a doesn't have",
+            "have doesn't a"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «doesn't have a». Does trong doesn't đã mang dấu hiệu ngôi thứ ba số ít, nên động từ chính đi sau quay về dạng gốc, không còn -s hay -es: He watches TV → He doesn't watch TV. Các dạng riêng cũng trở lại gốc: has → have, goes → go, does → do.",
+            "«a» đứng sau «have» theo trật tự «doesn't have a».",
+            "«a» ở cuối cụm «doesn't have a», sau «have».",
+            "Đặt «doesn't» trước «have» trong cụm «doesn't have a»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKM2K9Y58TQ9BB5DR0X0-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSKM3SVCAAVGT6XEGQGPC",
+          "blankStart": 3,
+          "blankEnd": 16,
+          "options": [
+            "doesn't to go",
+            "doesn't go to",
+            "to doesn't go",
+            "go doesn't to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «go» theo trật tự «doesn't go to».",
+            "Trong câu này dùng «doesn't go to». Does trong doesn't đã mang dấu hiệu ngôi thứ ba số ít, nên động từ chính đi sau quay về dạng gốc, không còn -s hay -es: He watches TV → He doesn't watch TV. Các dạng riêng cũng trở lại gốc: has → have, goes → go, does → do.",
+            "«to» ở cuối cụm «doesn't go to», sau «go».",
+            "Đặt «doesn't» trước «go» trong cụm «doesn't go to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKM2K9Y58TQ9BB5DR0X0-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M94NSKM3SVCAAVGT6XEGQGPE",
+          "tokens": [
+            "She",
+            "do",
+            "doesn't",
+            "the",
+            "cooking."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "doesn't do the",
+            "the doesn't do",
+            "doesn't the do"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «doesn't» trước «do» trong cụm «doesn't do the». Does trong doesn't đã mang dấu hiệu ngôi thứ ba số ít, nên động từ chính đi sau quay về dạng gốc, không còn -s hay -es: He watches TV → He doesn't watch TV. Các dạng riêng cũng trở lại gốc: has → have, goes → go, does → do."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "doesn't + V dạng gốc: has → have · goes → go · does → do",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKM2K9Y58TQ9BB5DR0X1",
+        "anchorSpans": [
+          {
+            "start": 5,
+            "end": 19,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Does trong doesn't đã mang dấu hiệu ngôi thứ ba số ít, nên động từ chính đi sau quay về dạng gốc, không còn -s hay -es: He watches TV → He doesn't watch TV. Các dạng riêng cũng trở lại gốc: has → have, goes → go, does → do.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc doesn't + V dạng gốc: has → have · goes → go · does → do."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKM2K9Y58TQ9BB5DR0X1": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKM3SVCAAVGT6XEGQGPC": [
+            {
+              "start": 3,
+              "end": 16,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKM3SVCAAVGT6XEGQGPE": [
+            {
+              "start": 4,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKMH6W3J3EX5HDWK4SSE",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKMH6W3J3EX5HDWK4SSE-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKMK38TF02G6FP0CWCCF",
+          "blankStart": 3,
+          "blankEnd": 21,
+          "options": [
+            "they accept credit",
+            "they credit accept",
+            "credit they accept",
+            "accept they credit"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «they accept credit». Động từ thường không tự đảo lên trước chủ ngữ được, nên câu hỏi Yes / No cần Do hoặc Does đứng đầu, tiếp theo là chủ ngữ rồi động từ dạng gốc. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại.",
+            "«credit» đứng sau «accept» theo trật tự «they accept credit».",
+            "«credit» ở cuối cụm «they accept credit», sau «accept».",
+            "Đặt «they» trước «accept» trong cụm «they accept credit»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKMH6W3J3EX5HDWK4SSE-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKMMF24VR09VMCWKA90Q",
+          "blankStart": 5,
+          "blankEnd": 18,
+          "options": [
+            "this go train",
+            "train this go",
+            "this train go",
+            "go this train"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«go» đứng sau «train» theo trật tự «this train go».",
+            "Đặt «this» trước «train» trong cụm «this train go».",
+            "Trong câu này dùng «this train go». Động từ thường không tự đảo lên trước chủ ngữ được, nên câu hỏi Yes / No cần Do hoặc Does đứng đầu, tiếp theo là chủ ngữ rồi động từ dạng gốc. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại.",
+            "«go» ở cuối cụm «this train go», sau «train»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKMH6W3J3EX5HDWK4SSE-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKMMF24VR09VMCWKA90R",
+          "tokens": [
+            "Do",
+            "colleagues",
+            "your",
+            "live",
+            "nearby?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "your colleagues live",
+            "your live colleagues",
+            "live your colleagues"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «your» trước «colleagues» trong cụm «your colleagues live». Động từ thường không tự đảo lên trước chủ ngữ được, nên câu hỏi Yes / No cần Do hoặc Does đứng đầu, tiếp theo là chủ ngữ rồi động từ dạng gốc. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Do / Does + S + V …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKMJF54B9S12861TZGTG",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ thường không tự đảo lên trước chủ ngữ được, nên câu hỏi Yes / No cần Do hoặc Does đứng đầu, tiếp theo là chủ ngữ rồi động từ dạng gốc. Does dùng cho he, she, it và danh từ số ít; Do dùng cho các chủ ngữ còn lại.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Do / Does + S + V …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKMK38TF02G6FP0CWCCF": [
+            {
+              "start": 3,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKMMF24VR09VMCWKA90Q": [
+            {
+              "start": 5,
+              "end": 18,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKMMF24VR09VMCWKA90R": [
+            {
+              "start": 3,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M94NSKN06DZJ0TZEHR8192J4",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M94NSKN06DZJ0TZEHR8192J4-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKN06DZJ0TZEHR8192J5",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "you take the",
+            "take you the",
+            "the you take",
+            "you the take"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «you take the». Trả lời ngắn cho câu hỏi Do / Does gồm Yes hoặc No, một đại từ và trợ động từ, không nhắc lại động từ chính. He, she, it đi với does / doesn't; I, you, we, they đi với do / don't.",
+            "Đặt «you» trước «take» trong cụm «you take the».",
+            "«the» ở cuối cụm «you take the», sau «take».",
+            "«the» đứng sau «take» theo trật tự «you take the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M94NSKN06DZJ0TZEHR8192J4-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKN1S1C7NVBC3E1T97J7",
+          "blankStart": 5,
+          "blankEnd": 15,
+          "options": [
+            "he on work",
+            "he work on",
+            "work he on",
+            "on he work"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«on» đứng sau «work» theo trật tự «he work on».",
+            "Trong câu này dùng «he work on». Trả lời ngắn cho câu hỏi Do / Does gồm Yes hoặc No, một đại từ và trợ động từ, không nhắc lại động từ chính. He, she, it đi với does / doesn't; I, you, we, they đi với do / don't.",
+            "Đặt «he» trước «work» trong cụm «he work on».",
+            "«on» ở cuối cụm «he work on», sau «work»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M94NSKN06DZJ0TZEHR8192J4-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M94NSKN1S1C7NVBC3E1T97J8",
+          "tokens": [
+            "Does",
+            "hotel",
+            "the",
+            "have",
+            "a",
+            "gym?",
+            "-",
+            "Yes,",
+            "it",
+            "does."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "the have hotel",
+            "the hotel have",
+            "have the hotel"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «the» trước «hotel» trong cụm «the hotel have». Trả lời ngắn cho câu hỏi Do / Does gồm Yes hoặc No, một đại từ và trợ động từ, không nhắc lại động từ chính. He, she, it đi với does / doesn't; I, you, we, they đi với do / don't."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Yes, S + do / does · No, S + don't / doesn't",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M94NSKN06DZJ0TZEHR8192J5",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trả lời ngắn cho câu hỏi Do / Does gồm Yes hoặc No, một đại từ và trợ động từ, không nhắc lại động từ chính. He, she, it đi với does / doesn't; I, you, we, they đi với do / don't.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Yes, S + do / does · No, S + don't / doesn't."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M94NSKN06DZJ0TZEHR8192J5": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKN1S1C7NVBC3E1T97J7": [
+            {
+              "start": 5,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M94NSKN1S1C7NVBC3E1T97J8": [
+            {
+              "start": 5,
+              "end": 19,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M94NSKHEK599H0S9KYT629BS",
+        "sourceKey": "mixed-01M94NSKHEK599H0S9KYT629BS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKHEK599H0S9KYT629BS",
+        "sourceKey": "mixed-01M94NSKHEK599H0S9KYT629BS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKHWH1WFPJ7PPXFDGPGM",
+        "sourceKey": "mixed-01M94NSKHWH1WFPJ7PPXFDGPGM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKHWH1WFPJ7PPXFDGPGM",
+        "sourceKey": "mixed-01M94NSKHWH1WFPJ7PPXFDGPGM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKJAHWC4KSFRT5C153GV",
+        "sourceKey": "mixed-01M94NSKJAHWC4KSFRT5C153GV-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKJAHWC4KSFRT5C153GV",
+        "sourceKey": "mixed-01M94NSKJAHWC4KSFRT5C153GV-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKJRHWD2NW5TT6246ZFR",
+        "sourceKey": "mixed-01M94NSKJRHWD2NW5TT6246ZFR-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKJRHWD2NW5TT6246ZFR",
+        "sourceKey": "mixed-01M94NSKJRHWD2NW5TT6246ZFR-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKK51WMEM6X19P8ABKXE",
+        "sourceKey": "mixed-01M94NSKK51WMEM6X19P8ABKXE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKK51WMEM6X19P8ABKXE",
+        "sourceKey": "mixed-01M94NSKK51WMEM6X19P8ABKXE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKKMC2KBYVAR2NPQTDQC",
+        "sourceKey": "mixed-01M94NSKKMC2KBYVAR2NPQTDQC-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKKMC2KBYVAR2NPQTDQC",
+        "sourceKey": "mixed-01M94NSKKMC2KBYVAR2NPQTDQC-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKM2K9Y58TQ9BB5DR0X0",
+        "sourceKey": "mixed-01M94NSKM2K9Y58TQ9BB5DR0X0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKM2K9Y58TQ9BB5DR0X0",
+        "sourceKey": "mixed-01M94NSKM2K9Y58TQ9BB5DR0X0-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKMH6W3J3EX5HDWK4SSE",
+        "sourceKey": "mixed-01M94NSKMH6W3J3EX5HDWK4SSE-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKMH6W3J3EX5HDWK4SSE",
+        "sourceKey": "mixed-01M94NSKMH6W3J3EX5HDWK4SSE-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M94NSKN06DZJ0TZEHR8192J4",
+        "sourceKey": "mixed-01M94NSKN06DZJ0TZEHR8192J4-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M94NSKN06DZJ0TZEHR8192J4",
+        "sourceKey": "mixed-01M94NSKN06DZJ0TZEHR8192J4-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

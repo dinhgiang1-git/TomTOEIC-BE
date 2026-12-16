@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-articles-generic",
+  "lessonId": "01M9N7YE0C8CEV7MZQES7ZGVJN",
+  "sourceSha256": "8f9802a57bf6f39e16926c88c16a4a0e7af254fde285298dc037cf99df8d2e29",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YE0EDVP2F3TNF17H8J2V",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE0EDVP2F3TNF17H8J2V-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE0HEXWXNR6M2092Y454",
+          "blankStart": 7,
+          "blankEnd": 25,
+          "options": [
+            "manager to listens",
+            "manager listens to",
+            "listens manager to",
+            "to manager listens"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «listens» theo trật tự «manager listens to».",
+            "Trong câu này dùng «manager listens to». Trong câu nói chung, a / an trước danh từ số ít không chỉ một cá thể cụ thể mà mang nghĩa bất kỳ cái nào thuộc loại đó: A manager needs good people skills = người quản lý nào cũng cần. Cách này hợp với điều đúng cho từng cá thể riêng lẻ (cần gì, làm được gì, trông ra sao) và rất hay dùng trong câu định nghĩa.",
+            "Đặt «manager» trước «listens» trong cụm «manager listens to».",
+            "«to» ở cuối cụm «manager listens to», sau «listens»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE0EDVP2F3TNF17H8J2V-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE0KTWPKY72XDV0MWRJD",
+          "blankStart": 14,
+          "blankEnd": 26,
+          "options": [
+            "a deals with",
+            "deals a with",
+            "deals with a",
+            "with deals a"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«a» ở cuối cụm «deals with a», sau «with».",
+            "«a» đứng sau «with» theo trật tự «deals with a».",
+            "Trong câu này dùng «deals with a». Trong câu nói chung, a / an trước danh từ số ít không chỉ một cá thể cụ thể mà mang nghĩa bất kỳ cái nào thuộc loại đó: A manager needs good people skills = người quản lý nào cũng cần. Cách này hợp với điều đúng cho từng cá thể riêng lẻ (cần gì, làm được gì, trông ra sao) và rất hay dùng trong câu định nghĩa.",
+            "Đặt «deals» trước «with» trong cụm «deals with a»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE0EDVP2F3TNF17H8J2V-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE0PJYWD8ANK31S4C4SP",
+          "tokens": [
+            "A",
+            "giraffe",
+            "go",
+            "can",
+            "for",
+            "days",
+            "without",
+            "water."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "can for go",
+            "can go for",
+            "for can go"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «can» trước «go» trong cụm «can go for». Trong câu nói chung, a / an trước danh từ số ít không chỉ một cá thể cụ thể mà mang nghĩa bất kỳ cái nào thuộc loại đó: A manager needs good people skills = người quản lý nào cũng cần. Cách này hợp với điều đúng cho từng cá thể riêng lẻ (cần gì, làm được gì, trông ra sao) và rất hay dùng trong câu định nghĩa."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "A / An + N số ít + V (nói chung về bất kỳ cái nào)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE0HEXWXNR6M2092Y454",
+        "anchorSpans": [
+          {
+            "start": 7,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Trong câu nói chung, a / an trước danh từ số ít không chỉ một cá thể cụ thể mà mang nghĩa bất kỳ cái nào thuộc loại đó: A manager needs good people skills = người quản lý nào cũng cần. Cách này hợp với điều đúng cho từng cá thể riêng lẻ (cần gì, làm được gì, trông ra sao) và rất hay dùng trong câu định nghĩa.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc A / An + N số ít + V (nói chung về bất kỳ cái nào)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE0HEXWXNR6M2092Y454": [
+            {
+              "start": 7,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE0KTWPKY72XDV0MWRJD": [
+            {
+              "start": 14,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE0PJYWD8ANK31S4C4SP": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE1EEDDERQYWP4QY89ZX",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE1EEDDERQYWP4QY89ZX-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE1FBCZ14YTHP971PARB",
+          "blankStart": 15,
+          "blankEnd": 29,
+          "options": [
+            "is largest the",
+            "is the largest",
+            "largest is the",
+            "the is largest"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«largest» đứng sau «the» theo trật tự «is the largest».",
+            "Trong câu này dùng «is the largest». Đặt the trước danh từ số ít cũng có thể nói về cả một loài cùng lúc: The blue whale is the largest animal on Earth nói về loài cá voi xanh, không phải một con nào. Với động vật, cách này trang trọng, hay gặp trong sách khoa học, bài báo, phim tài liệu và bài đọc. Trò chuyện hằng ngày thường dùng số nhiều: Blue whales are…",
+            "«largest» ở cuối cụm «is the largest», sau «the».",
+            "Đặt «is» trước «the» trong cụm «is the largest»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE1EEDDERQYWP4QY89ZX-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE1KY52BTFW86MVMKA1Z",
+          "blankStart": 8,
+          "blankEnd": 20,
+          "options": [
+            "the take dog",
+            "dog take the",
+            "take dog the",
+            "take the dog"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «take» trước «the» trong cụm «take the dog».",
+            "«dog» ở cuối cụm «take the dog», sau «the».",
+            "«dog» đứng sau «the» theo trật tự «take the dog».",
+            "Trong câu này dùng «take the dog». Đặt the trước danh từ số ít cũng có thể nói về cả một loài cùng lúc: The blue whale is the largest animal on Earth nói về loài cá voi xanh, không phải một con nào. Với động vật, cách này trang trọng, hay gặp trong sách khoa học, bài báo, phim tài liệu và bài đọc. Trò chuyện hằng ngày thường dùng số nhiều: Blue whales are…"
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE1EEDDERQYWP4QY89ZX-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE1QQMT5AGS57S93763C",
+          "tokens": [
+            "The",
+            "cat",
+            "is",
+            "asleep",
+            "the",
+            "on",
+            "sofa",
+            "again."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "sofa on the",
+            "on sofa the",
+            "on the sofa"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «on» trước «the» trong cụm «on the sofa». Đặt the trước danh từ số ít cũng có thể nói về cả một loài cùng lúc: The blue whale is the largest animal on Earth nói về loài cá voi xanh, không phải một con nào. Với động vật, cách này trang trọng, hay gặp trong sách khoa học, bài báo, phim tài liệu và bài đọc. Trò chuyện hằng ngày thường dùng số nhiều: Blue whales are…"
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "The + N số ít + V số ít (nói về cả loài)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE1FBCZ14YTHP971PARB",
+        "anchorSpans": [
+          {
+            "start": 15,
+            "end": 29,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Đặt the trước danh từ số ít cũng có thể nói về cả một loài cùng lúc: The blue whale is the largest animal on Earth nói về loài cá voi xanh, không phải một con nào. Với động vật, cách này trang trọng, hay gặp trong sách khoa học, bài báo, phim tài liệu và bài đọc. Trò chuyện hằng ngày thường dùng số nhiều: Blue whales are…",
+          "Đối chiếu thứ tự các thành phần với cấu trúc The + N số ít + V số ít (nói về cả loài)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE1FBCZ14YTHP971PARB": [
+            {
+              "start": 15,
+              "end": 29,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE1KY52BTFW86MVMKA1Z": [
+            {
+              "start": 8,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE25PV48HK48D099CKKW",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE25PV48HK48D099CKKW-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE27EB6205Q11CP4SDCH",
+          "blankStart": 4,
+          "blankEnd": 22,
+          "options": [
+            "invented the light",
+            "light invented the",
+            "invented light the",
+            "the invented light"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «invented the light». The trước danh từ số ít còn dùng để nói về cả một loại máy móc, thiết bị hay phát minh: the telephone, the car, the printing press. Riêng the internet luôn có the vì chỉ có một internet duy nhất. Who invented the light bulb? hỏi về bóng đèn như một phát minh, không phải một chiếc cụ thể. Khác với động vật, cách nói này dùng cả trong trò chuyện thường ngày.",
+            "«light» ở cuối cụm «invented the light», sau «the».",
+            "«light» đứng sau «the» theo trật tự «invented the light».",
+            "Đặt «invented» trước «the» trong cụm «invented the light»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE25PV48HK48D099CKKW-1",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE28J0MN18EMQXAH8G4A",
+          "blankStart": 8,
+          "blankEnd": 23,
+          "options": [
+            "the changed way",
+            "changed the way",
+            "changed way the",
+            "way changed the"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «changed» trước «the» trong cụm «changed the way».",
+            "Trong câu này dùng «changed the way». The trước danh từ số ít còn dùng để nói về cả một loại máy móc, thiết bị hay phát minh: the telephone, the car, the printing press. Riêng the internet luôn có the vì chỉ có một internet duy nhất. Who invented the light bulb? hỏi về bóng đèn như một phát minh, không phải một chiếc cụ thể. Khác với động vật, cách nói này dùng cả trong trò chuyện thường ngày.",
+            "«way» đứng sau «the» theo trật tự «changed the way».",
+            "«way» ở cuối cụm «changed the way», sau «the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE25PV48HK48D099CKKW-2",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE290K3SGA47H8J9GQD2",
+          "tokens": [
+            "The",
+            "aeroplane",
+            "was",
+            "invented",
+            "the",
+            "in",
+            "early",
+            "twentieth",
+            "century."
+          ],
+          "errorTokenStart": 4,
+          "errorTokenEnd": 7,
+          "correctionOptions": [
+            "in early the",
+            "in the early",
+            "early in the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «in» trước «the» trong cụm «in the early». The trước danh từ số ít còn dùng để nói về cả một loại máy móc, thiết bị hay phát minh: the telephone, the car, the printing press. Riêng the internet luôn có the vì chỉ có một internet duy nhất. Who invented the light bulb? hỏi về bóng đèn như một phát minh, không phải một chiếc cụ thể. Khác với động vật, cách nói này dùng cả trong trò chuyện thường ngày."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "the + N số ít (máy móc / phát minh): invent the telephone",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE27EB6205Q11CP4SDCH",
+        "anchorSpans": [
+          {
+            "start": 4,
+            "end": 22,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "The trước danh từ số ít còn dùng để nói về cả một loại máy móc, thiết bị hay phát minh: the telephone, the car, the printing press. Riêng the internet luôn có the vì chỉ có một internet duy nhất. Who invented the light bulb? hỏi về bóng đèn như một phát minh, không phải một chiếc cụ thể. Khác với động vật, cách nói này dùng cả trong trò chuyện thường ngày.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc the + N số ít (máy móc / phát minh): invent the telephone."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE27EB6205Q11CP4SDCH": [
+            {
+              "start": 4,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE28J0MN18EMQXAH8G4A": [
+            {
+              "start": 8,
+              "end": 23,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YE290K3SGA47H8J9GQD2": [
+            {
+              "start": 27,
+              "end": 39,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YE2X45QSM75GS1RPNA00",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YE2X45QSM75GS1RPNA00-0",
+          "trap": "DETERMINER",
+          "exampleId": "01M9N7YE2YNY0AQHNARDY0QWSB",
+          "blankStart": 14,
+          "blankEnd": 24,
+          "options": [
+            "out the in",
+            "the out in",
+            "out in the",
+            "in out the"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«the» đứng sau «in» theo trật tự «out in the».",
+            "«the» ở cuối cụm «out in the», sau «in».",
+            "Trong câu này dùng «out in the». A / an nói về từng cá thể một, nên không dùng được khi điều được nói chỉ đúng với cả loài gộp lại: tuyệt chủng (die out, be extinct), có nguy cơ biến mất (be endangered, be in danger), nhiều hay hiếm (be common, be rare). Một con riêng lẻ không thể hiếm hay tuyệt chủng. Với các vị ngữ này, dùng danh từ số nhiều hoặc the + danh từ số ít.",
+            "Đặt «out» trước «in» trong cụm «out in the»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YE2X45QSM75GS1RPNA00-1",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE35AV70JRMFFFTXC898",
+          "blankStart": 26,
+          "blankEnd": 36,
+          "options": [
+            "the out in",
+            "out the in",
+            "in out the",
+            "out in the"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«the» ở cuối cụm «out in the», sau «in».",
+            "«the» đứng sau «in» theo trật tự «out in the».",
+            "Đặt «out» trước «in» trong cụm «out in the».",
+            "Trong câu này dùng «out in the». A / an nói về từng cá thể một, nên không dùng được khi điều được nói chỉ đúng với cả loài gộp lại: tuyệt chủng (die out, be extinct), có nguy cơ biến mất (be endangered, be in danger), nhiều hay hiếm (be common, be rare). Một con riêng lẻ không thể hiếm hay tuyệt chủng. Với các vị ngữ này, dùng danh từ số nhiều hoặc the + danh từ số ít."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YE2X45QSM75GS1RPNA00-2",
+          "trap": "DETERMINER",
+          "exerciseId": "01M9N7YE37SYKK4YF3NJZVP6K9",
+          "tokens": [
+            "The",
+            "red",
+            "panda",
+            "is",
+            "becoming",
+            "in",
+            "rare",
+            "the",
+            "wild."
+          ],
+          "errorTokenStart": 5,
+          "errorTokenEnd": 8,
+          "correctionOptions": [
+            "rare the in",
+            "rare in the",
+            "the rare in"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «rare» trước «in» trong cụm «rare in the». A / an nói về từng cá thể một, nên không dùng được khi điều được nói chỉ đúng với cả loài gộp lại: tuyệt chủng (die out, be extinct), có nguy cơ biến mất (be endangered, be in danger), nhiều hay hiếm (be common, be rare). Một con riêng lẻ không thể hiếm hay tuyệt chủng. Với các vị ngữ này, dùng danh từ số nhiều hoặc the + danh từ số ít."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "N số nhiều / the + N số ít + die out · be rare · be common · be in danger",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YE2YNY0AQHNARDY0QWSB",
+        "anchorSpans": [
+          {
+            "start": 14,
+            "end": 24,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "A / an nói về từng cá thể một, nên không dùng được khi điều được nói chỉ đúng với cả loài gộp lại: tuyệt chủng (die out, be extinct), có nguy cơ biến mất (be endangered, be in danger), nhiều hay hiếm (be common, be rare). Một con riêng lẻ không thể hiếm hay tuyệt chủng. Với các vị ngữ này, dùng danh từ số nhiều hoặc the + danh từ số ít.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc N số nhiều / the + N số ít + die out · be rare · be common · be in danger."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YE2YNY0AQHNARDY0QWSB": [
+            {
+              "start": 14,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YE0EDVP2F3TNF17H8J2V",
+        "sourceKey": "mixed-01M9N7YE0EDVP2F3TNF17H8J2V-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE0EDVP2F3TNF17H8J2V",
+        "sourceKey": "mixed-01M9N7YE0EDVP2F3TNF17H8J2V-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE1EEDDERQYWP4QY89ZX",
+        "sourceKey": "mixed-01M9N7YE1EEDDERQYWP4QY89ZX-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE1EEDDERQYWP4QY89ZX",
+        "sourceKey": "mixed-01M9N7YE1EEDDERQYWP4QY89ZX-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE25PV48HK48D099CKKW",
+        "sourceKey": "mixed-01M9N7YE25PV48HK48D099CKKW-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE25PV48HK48D099CKKW",
+        "sourceKey": "mixed-01M9N7YE25PV48HK48D099CKKW-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YE2X45QSM75GS1RPNA00",
+        "sourceKey": "mixed-01M9N7YE2X45QSM75GS1RPNA00-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YE2X45QSM75GS1RPNA00",
+        "sourceKey": "mixed-01M9N7YE2X45QSM75GS1RPNA00-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

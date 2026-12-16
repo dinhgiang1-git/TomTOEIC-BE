@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b2",
+  "lessonSlug": "b2-passive-reporting",
+  "lessonId": "01M9N7YGRCSBNK9N9Q7Y6RTF1G",
+  "sourceSha256": "11333167eb42b267940f0ee0475c0dc9acfd910d83240f678963a07392076c0b",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9N7YGRDFCXMTEQYEJ3GJZ6E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGRDFCXMTEQYEJ3GJZ6E-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YGRDFCXMTEQYEJ3GJZ6F",
+          "blankStart": 3,
+          "blankEnd": 15,
+          "options": [
+            "said is that",
+            "is said that",
+            "is that said",
+            "that is said"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «is» trước «said» trong cụm «is said that».",
+            "Trong câu này dùng «is said that». Khi muốn kể lại điều mọi người nói hay tin mà không cần nêu ai nói, bạn mở đầu bằng It is said that rồi đến một mệnh đề đầy đủ có chủ ngữ và động từ riêng. Đổi said thành believed (người ta tin), thought (người ta cho rằng) hay reported (có tin, báo chí đưa tin). Ví dụ: It is said that the new manager is very strict.",
+            "«that» đứng sau «said» theo trật tự «is said that».",
+            "«that» ở cuối cụm «is said that», sau «said»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGRDFCXMTEQYEJ3GJZ6E-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YGREQ0EJAZFGFHCVBX1R",
+          "blankStart": 3,
+          "blankEnd": 19,
+          "options": [
+            "that is believed",
+            "believed is that",
+            "is that believed",
+            "is believed that"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«that» ở cuối cụm «is believed that», sau «believed».",
+            "Đặt «is» trước «believed» trong cụm «is believed that».",
+            "«that» đứng sau «believed» theo trật tự «is believed that».",
+            "Trong câu này dùng «is believed that». Khi muốn kể lại điều mọi người nói hay tin mà không cần nêu ai nói, bạn mở đầu bằng It is said that rồi đến một mệnh đề đầy đủ có chủ ngữ và động từ riêng. Đổi said thành believed (người ta tin), thought (người ta cho rằng) hay reported (có tin, báo chí đưa tin). Ví dụ: It is said that the new manager is very strict."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGRDFCXMTEQYEJ3GJZ6E-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YGREQ0EJAZFGFHCVBX1S",
+          "tokens": [
+            "It",
+            "thought",
+            "is",
+            "that",
+            "the",
+            "delay",
+            "was",
+            "caused",
+            "by",
+            "a",
+            "technical",
+            "fault."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "is that thought",
+            "that is thought",
+            "is thought that"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «thought» trong cụm «is thought that». Khi muốn kể lại điều mọi người nói hay tin mà không cần nêu ai nói, bạn mở đầu bằng It is said that rồi đến một mệnh đề đầy đủ có chủ ngữ và động từ riêng. Đổi said thành believed (người ta tin), thought (người ta cho rằng) hay reported (có tin, báo chí đưa tin). Ví dụ: It is said that the new manager is very strict."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It + is/was + said/believed/thought/reported + (that) + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGRDFCXMTEQYEJ3GJZ6F",
+        "anchorSpans": [
+          {
+            "start": 3,
+            "end": 15,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi muốn kể lại điều mọi người nói hay tin mà không cần nêu ai nói, bạn mở đầu bằng It is said that rồi đến một mệnh đề đầy đủ có chủ ngữ và động từ riêng. Đổi said thành believed (người ta tin), thought (người ta cho rằng) hay reported (có tin, báo chí đưa tin). Ví dụ: It is said that the new manager is very strict.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It + is/was + said/believed/thought/reported + (that) + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGRDFCXMTEQYEJ3GJZ6F": [
+            {
+              "start": 3,
+              "end": 15,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGREQ0EJAZFGFHCVBX1R": [
+            {
+              "start": 3,
+              "end": 19,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGREQ0EJAZFGFHCVBX1S": [
+            {
+              "start": 3,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGRVN5JNF00MF9DMV9TS",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGRVN5JNF00MF9DMV9TS-0",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YGRVN5JNF00MF9DMV9TT",
+          "blankStart": 17,
+          "blankEnd": 27,
+          "options": [
+            "said is to",
+            "is to said",
+            "to is said",
+            "is said to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «is» trước «said» trong cụm «is said to».",
+            "«to» đứng sau «said» theo trật tự «is said to».",
+            "«to» ở cuối cụm «is said to», sau «said».",
+            "Trong câu này dùng «is said to». Cách thứ hai là đưa người hay vật được nói tới lên làm chủ ngữ, rồi dùng is said to cùng động từ nguyên thể. Dạng này dùng cho trạng thái hay thói quen diễn ra cùng lúc với lúc người ta nói. Sau to luôn là dạng gốc: is thành to be, works thành to work. Ví dụ: The new director is said to be very experienced."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGRVN5JNF00MF9DMV9TS-1",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YGRWBH6KR2JX5X4M0CQX",
+          "blankStart": 11,
+          "blankEnd": 25,
+          "options": [
+            "believed is to",
+            "is to believed",
+            "is believed to",
+            "to is believed"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «is» trước «believed» trong cụm «is believed to».",
+            "«to» đứng sau «believed» theo trật tự «is believed to».",
+            "Trong câu này dùng «is believed to». Cách thứ hai là đưa người hay vật được nói tới lên làm chủ ngữ, rồi dùng is said to cùng động từ nguyên thể. Dạng này dùng cho trạng thái hay thói quen diễn ra cùng lúc với lúc người ta nói. Sau to luôn là dạng gốc: is thành to be, works thành to work. Ví dụ: The new director is said to be very experienced.",
+            "«to» ở cuối cụm «is believed to», sau «believed»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGRVN5JNF00MF9DMV9TS-2",
+          "trap": "SV_AGREEMENT",
+          "exampleId": "01M9N7YGRWBH6KR2JX5X4M0CQY",
+          "tokens": [
+            "Ms",
+            "Lan",
+            "thought",
+            "is",
+            "to",
+            "be",
+            "the",
+            "best",
+            "candidate",
+            "for",
+            "the",
+            "job."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to is thought",
+            "is thought to",
+            "is to thought"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «is» trước «thought» trong cụm «is thought to». Cách thứ hai là đưa người hay vật được nói tới lên làm chủ ngữ, rồi dùng is said to cùng động từ nguyên thể. Dạng này dùng cho trạng thái hay thói quen diễn ra cùng lúc với lúc người ta nói. Sau to luôn là dạng gốc: is thành to be, works thành to work. Ví dụ: The new director is said to be very experienced."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + is/are + said/believed/thought/reported + (not) to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGRVN5JNF00MF9DMV9TT",
+        "anchorSpans": [
+          {
+            "start": 17,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Cách thứ hai là đưa người hay vật được nói tới lên làm chủ ngữ, rồi dùng is said to cùng động từ nguyên thể. Dạng này dùng cho trạng thái hay thói quen diễn ra cùng lúc với lúc người ta nói. Sau to luôn là dạng gốc: is thành to be, works thành to work. Ví dụ: The new director is said to be very experienced.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + is/are + said/believed/thought/reported + (not) to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGRVN5JNF00MF9DMV9TT": [
+            {
+              "start": 17,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGRWBH6KR2JX5X4M0CQX": [
+            {
+              "start": 11,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGRWBH6KR2JX5X4M0CQY": [
+            {
+              "start": 7,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGSAJPPSBEER55HWC5EJ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGSAJPPSBEER55HWC5EJ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGSBWBHWH49FE32RHYP7",
+          "blankStart": 12,
+          "blankEnd": 25,
+          "options": [
+            "to is thought",
+            "is thought to",
+            "thought is to",
+            "is to thought"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» ở cuối cụm «is thought to», sau «thought».",
+            "Trong câu này dùng «is thought to». Khi điều người ta nói là một việc đang diễn ra ngay lúc đó, bạn dùng to be cùng động từ thêm -ing. Dạng này đến từ thì hiện tại tiếp diễn: People think that the company is looking for a director thành The company is thought to be looking for a director.",
+            "Đặt «is» trước «thought» trong cụm «is thought to».",
+            "«to» đứng sau «thought» theo trật tự «is thought to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGSAJPPSBEER55HWC5EJ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGSBWBHWH49FE32RHYP8",
+          "blankStart": 14,
+          "blankEnd": 25,
+          "options": [
+            "said are to",
+            "are to said",
+            "to are said",
+            "are said to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «are» trước «said» trong cụm «are said to».",
+            "«to» đứng sau «said» theo trật tự «are said to».",
+            "«to» ở cuối cụm «are said to», sau «said».",
+            "Trong câu này dùng «are said to». Khi điều người ta nói là một việc đang diễn ra ngay lúc đó, bạn dùng to be cùng động từ thêm -ing. Dạng này đến từ thì hiện tại tiếp diễn: People think that the company is looking for a director thành The company is thought to be looking for a director."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGSAJPPSBEER55HWC5EJ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGSBWBHWH49FE32RHYP9",
+          "tokens": [
+            "Ms",
+            "Hanh",
+            "believed",
+            "is",
+            "to",
+            "be",
+            "working",
+            "from",
+            "home",
+            "this",
+            "week."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "is believed to",
+            "to is believed",
+            "is to believed"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «is» trước «believed» trong cụm «is believed to». Khi điều người ta nói là một việc đang diễn ra ngay lúc đó, bạn dùng to be cùng động từ thêm -ing. Dạng này đến từ thì hiện tại tiếp diễn: People think that the company is looking for a director thành The company is thought to be looking for a director."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + is/are + said/believed/thought/reported + to be + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGSBWBHWH49FE32RHYP7",
+        "anchorSpans": [
+          {
+            "start": 12,
+            "end": 25,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi điều người ta nói là một việc đang diễn ra ngay lúc đó, bạn dùng to be cùng động từ thêm -ing. Dạng này đến từ thì hiện tại tiếp diễn: People think that the company is looking for a director thành The company is thought to be looking for a director.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + is/are + said/believed/thought/reported + to be + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGSBWBHWH49FE32RHYP7": [
+            {
+              "start": 12,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGSBWBHWH49FE32RHYP8": [
+            {
+              "start": 14,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGSBWBHWH49FE32RHYP9": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGSTX3Z040J39H8XFH98",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGSTX3Z040J39H8XFH98-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGSVVZHJBDY9PF8J182V",
+          "blankStart": 10,
+          "blankEnd": 20,
+          "options": [
+            "is to said",
+            "is said to",
+            "to is said",
+            "said is to"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«to» đứng sau «said» theo trật tự «is said to».",
+            "Trong câu này dùng «is said to». Khi việc đó đã xảy ra trước lúc người ta nói, bạn dùng to have cùng quá khứ phân từ (V3), vì sau to không thể dùng dạng quá khứ như to left. Ví dụ: The CEO is believed to have left for Tokyo yesterday. Việc bắt đầu từ trước và vẫn còn, thường có for hay since, cũng dùng dạng này.",
+            "«to» ở cuối cụm «is said to», sau «said».",
+            "Đặt «is» trước «said» trong cụm «is said to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGSTX3Z040J39H8XFH98-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGSWQ9YFTFSW0MM059G2",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "is believed to",
+            "to is believed",
+            "is to believed",
+            "believed is to"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «is believed to». Khi việc đó đã xảy ra trước lúc người ta nói, bạn dùng to have cùng quá khứ phân từ (V3), vì sau to không thể dùng dạng quá khứ như to left. Ví dụ: The CEO is believed to have left for Tokyo yesterday. Việc bắt đầu từ trước và vẫn còn, thường có for hay since, cũng dùng dạng này.",
+            "«to» ở cuối cụm «is believed to», sau «believed».",
+            "«to» đứng sau «believed» theo trật tự «is believed to».",
+            "Đặt «is» trước «believed» trong cụm «is believed to»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGSTX3Z040J39H8XFH98-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGSWQ9YFTFSW0MM059G3",
+          "tokens": [
+            "The",
+            "company",
+            "reported",
+            "is",
+            "to",
+            "have",
+            "lost",
+            "2",
+            "million",
+            "dollars",
+            "last",
+            "year."
+          ],
+          "errorTokenStart": 2,
+          "errorTokenEnd": 5,
+          "correctionOptions": [
+            "to is reported",
+            "is to reported",
+            "is reported to"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «is» trước «reported» trong cụm «is reported to». Khi việc đó đã xảy ra trước lúc người ta nói, bạn dùng to have cùng quá khứ phân từ (V3), vì sau to không thể dùng dạng quá khứ như to left. Ví dụ: The CEO is believed to have left for Tokyo yesterday. Việc bắt đầu từ trước và vẫn còn, thường có for hay since, cũng dùng dạng này."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + is/are + said/believed/thought/reported + (not) to have + V3",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGSVVZHJBDY9PF8J182V",
+        "anchorSpans": [
+          {
+            "start": 10,
+            "end": 20,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi việc đó đã xảy ra trước lúc người ta nói, bạn dùng to have cùng quá khứ phân từ (V3), vì sau to không thể dùng dạng quá khứ như to left. Ví dụ: The CEO is believed to have left for Tokyo yesterday. Việc bắt đầu từ trước và vẫn còn, thường có for hay since, cũng dùng dạng này.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + is/are + said/believed/thought/reported + (not) to have + V3."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGSVVZHJBDY9PF8J182V": [
+            {
+              "start": 10,
+              "end": 20,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGSWQ9YFTFSW0MM059G2": [
+            {
+              "start": 8,
+              "end": 22,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGSWQ9YFTFSW0MM059G3": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9N7YGTAK9AVCAZ9BKA2EMEQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9N7YGTAK9AVCAZ9BKA2EMEQ-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGTAK9AVCAZ9BKA2EMER",
+          "blankStart": 11,
+          "blankEnd": 21,
+          "options": [
+            "to is said",
+            "said is to",
+            "is said to",
+            "is to said"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«to» ở cuối cụm «is said to», sau «said».",
+            "Đặt «is» trước «said» trong cụm «is said to».",
+            "Trong câu này dùng «is said to». Để đổi câu It is said that… sang câu bắt đầu bằng người hay vật, bạn làm ba bước: đưa chủ ngữ sau that lên đầu và bỏ it, that; giữ is hay was nhưng chia theo chủ ngữ mới; đổi động từ thành dạng có to theo thời gian của việc. Nếu động từ sau that là bị động thì giữ be hoặc been: It is said that the bridge was built by the French thành The bridge is said to have been built by the French.",
+            "«to» đứng sau «said» theo trật tự «is said to»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9N7YGTAK9AVCAZ9BKA2EMEQ-1",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGTBFV6KP4S3Y2F0NSMQ",
+          "blankStart": 22,
+          "blankEnd": 34,
+          "options": [
+            "have to been",
+            "to been have",
+            "to have been",
+            "been to have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «to» trước «have» trong cụm «to have been».",
+            "«been» đứng sau «have» theo trật tự «to have been».",
+            "Trong câu này dùng «to have been». Để đổi câu It is said that… sang câu bắt đầu bằng người hay vật, bạn làm ba bước: đưa chủ ngữ sau that lên đầu và bỏ it, that; giữ is hay was nhưng chia theo chủ ngữ mới; đổi động từ thành dạng có to theo thời gian của việc. Nếu động từ sau that là bị động thì giữ be hoặc been: It is said that the bridge was built by the French thành The bridge is said to have been built by the French.",
+            "«been» ở cuối cụm «to have been», sau «have»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9N7YGTAK9AVCAZ9BKA2EMEQ-2",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9N7YGTCTK3KFQFFJC420Q8W",
+          "tokens": [
+            "The",
+            "old",
+            "manager",
+            "said",
+            "was",
+            "to",
+            "work",
+            "twelve",
+            "hours",
+            "a",
+            "day."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "was to said",
+            "was said to",
+            "to was said"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «was» trước «said» trong cụm «was said to». Để đổi câu It is said that… sang câu bắt đầu bằng người hay vật, bạn làm ba bước: đưa chủ ngữ sau that lên đầu và bỏ it, that; giữ is hay was nhưng chia theo chủ ngữ mới; đổi động từ thành dạng có to theo thời gian của việc. Nếu động từ sau that là bị động thì giữ be hoặc been: It is said that the bridge was built by the French thành The bridge is said to have been built by the French."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "It is said that S + V → S + is/are said to … · to be V3 · to have been V3 · was/were said to V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9N7YGTAK9AVCAZ9BKA2EMER",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 21,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Để đổi câu It is said that… sang câu bắt đầu bằng người hay vật, bạn làm ba bước: đưa chủ ngữ sau that lên đầu và bỏ it, that; giữ is hay was nhưng chia theo chủ ngữ mới; đổi động từ thành dạng có to theo thời gian của việc. Nếu động từ sau that là bị động thì giữ be hoặc been: It is said that the bridge was built by the French thành The bridge is said to have been built by the French.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc It is said that S + V → S + is/are said to … · to be V3 · to have been V3 · was/were said to V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9N7YGTAK9AVCAZ9BKA2EMER": [
+            {
+              "start": 11,
+              "end": 21,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGTBFV6KP4S3Y2F0NSMQ": [
+            {
+              "start": 22,
+              "end": 34,
+              "role": "keyword"
+            }
+          ],
+          "01M9N7YGTCTK3KFQFFJC420Q8W": [
+            {
+              "start": 16,
+              "end": 27,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9N7YGRDFCXMTEQYEJ3GJZ6E",
+        "sourceKey": "mixed-01M9N7YGRDFCXMTEQYEJ3GJZ6E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGRDFCXMTEQYEJ3GJZ6E",
+        "sourceKey": "mixed-01M9N7YGRDFCXMTEQYEJ3GJZ6E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGRVN5JNF00MF9DMV9TS",
+        "sourceKey": "mixed-01M9N7YGRVN5JNF00MF9DMV9TS-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGRVN5JNF00MF9DMV9TS",
+        "sourceKey": "mixed-01M9N7YGRVN5JNF00MF9DMV9TS-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGSAJPPSBEER55HWC5EJ",
+        "sourceKey": "mixed-01M9N7YGSAJPPSBEER55HWC5EJ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGSAJPPSBEER55HWC5EJ",
+        "sourceKey": "mixed-01M9N7YGSAJPPSBEER55HWC5EJ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGSTX3Z040J39H8XFH98",
+        "sourceKey": "mixed-01M9N7YGSTX3Z040J39H8XFH98-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGSTX3Z040J39H8XFH98",
+        "sourceKey": "mixed-01M9N7YGSTX3Z040J39H8XFH98-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9N7YGTAK9AVCAZ9BKA2EMEQ",
+        "sourceKey": "mixed-01M9N7YGTAK9AVCAZ9BKA2EMEQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9N7YGTAK9AVCAZ9BKA2EMEQ",
+        "sourceKey": "mixed-01M9N7YGTAK9AVCAZ9BKA2EMEQ-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

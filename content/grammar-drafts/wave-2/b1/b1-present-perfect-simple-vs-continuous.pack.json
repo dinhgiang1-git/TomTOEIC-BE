@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-present-perfect-simple-vs-continuous",
+  "lessonId": "01M9M3J4S9B7607QYHQHSSKR91",
+  "sourceSha256": "53945163df02944323c755b8c1f867e6d2036c8f8fcfe19545fd237e092d0879",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J4S9B7607QYHQHSSKR92",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4S9B7607QYHQHSSKR92-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4SBZCHJ7WJ4VBTMTBKK",
+          "blankStart": 5,
+          "blankEnd": 23,
+          "options": [
+            "has been repairing",
+            "repairing has been",
+            "has repairing been",
+            "been has repairing"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has been repairing». Có những việc làm tới cuối thì có kết quả, như sơn phòng, đọc sách, viết báo cáo. Hoàn thành đơn cho biết việc đã xong và bạn đang nói tới kết quả: I've painted the kitchen. Hoàn thành tiếp diễn chỉ cho biết bạn đã làm việc đó một thời gian tới giờ, có thể xong hoặc chưa: I've been painting the kitchen.",
+            "«repairing» ở cuối cụm «has been repairing», sau «been».",
+            "«repairing» đứng sau «been» theo trật tự «has been repairing».",
+            "Đặt «has» trước «been» trong cụm «has been repairing»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4S9B7607QYHQHSSKR92-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4SGSSMYMF1FC8B4GMDG",
+          "blankStart": 8,
+          "blankEnd": 22,
+          "options": [
+            "has been using",
+            "has using been",
+            "been has using",
+            "using has been"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «has been using». Có những việc làm tới cuối thì có kết quả, như sơn phòng, đọc sách, viết báo cáo. Hoàn thành đơn cho biết việc đã xong và bạn đang nói tới kết quả: I've painted the kitchen. Hoàn thành tiếp diễn chỉ cho biết bạn đã làm việc đó một thời gian tới giờ, có thể xong hoặc chưa: I've been painting the kitchen.",
+            "«using» đứng sau «been» theo trật tự «has been using».",
+            "Đặt «has» trước «been» trong cụm «has been using».",
+            "«using» ở cuối cụm «has been using», sau «been»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4S9B7607QYHQHSSKR92-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4SHNGWAFTM45FBW9VHD",
+          "tokens": [
+            "Hoa",
+            "been",
+            "has",
+            "translating",
+            "the",
+            "contract,",
+            "but",
+            "there",
+            "are",
+            "still",
+            "ten",
+            "pages",
+            "left."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "has translating been",
+            "has been translating",
+            "translating has been"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «has» trước «been» trong cụm «has been translating». Có những việc làm tới cuối thì có kết quả, như sơn phòng, đọc sách, viết báo cáo. Hoàn thành đơn cho biết việc đã xong và bạn đang nói tới kết quả: I've painted the kitchen. Hoàn thành tiếp diễn chỉ cho biết bạn đã làm việc đó một thời gian tới giờ, có thể xong hoặc chưa: I've been painting the kitchen."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has + V3 (đã xong, nói kết quả) ↔ S + have/has + been + V-ing (quá trình, có thể chưa xong)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4SAH6HT96HQHC3FA83N",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Có những việc làm tới cuối thì có kết quả, như sơn phòng, đọc sách, viết báo cáo. Hoàn thành đơn cho biết việc đã xong và bạn đang nói tới kết quả: I've painted the kitchen. Hoàn thành tiếp diễn chỉ cho biết bạn đã làm việc đó một thời gian tới giờ, có thể xong hoặc chưa: I've been painting the kitchen.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has + V3 (đã xong, nói kết quả) ↔ S + have/has + been + V-ing (quá trình, có thể chưa xong)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4SBZCHJ7WJ4VBTMTBKK": [
+            {
+              "start": 5,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4SQCHSNG08J3J7CP00R",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4SQCHSNG08J3J7CP00R-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4SR0C7YDXG9KCCM8Y82",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "long you have",
+            "have long you",
+            "you long have",
+            "long have you"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«you» đứng sau «have» theo trật tự «long have you».",
+            "Đặt «long» trước «have» trong cụm «long have you».",
+            "«you» ở cuối cụm «long have you», sau «have».",
+            "Trong câu này dùng «long have you». Khi muốn nói một việc đã kéo dài bao lâu tính tới bây giờ, ta thường dùng hoàn thành tiếp diễn (have been + V-ing): I've been answering emails all morning. Khi muốn đếm đã làm được bao nhiêu cái, bao nhiêu lần, ta dùng hoàn thành đơn (have + V3), kể cả khi việc đó vẫn còn đang làm tiếp: I've answered thirty emails. Lý do: dạng -ing tả một quá trình kéo dài, còn khi đếm thì ta đếm những phần đã làm xong."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4SQCHSNG08J3J7CP00R-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4SSYAANJXJR3GTP7JMZ",
+          "blankStart": 6,
+          "blankEnd": 24,
+          "options": [
+            "answering has been",
+            "has been answering",
+            "been has answering",
+            "has answering been"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«answering» ở cuối cụm «has been answering», sau «been».",
+            "Trong câu này dùng «has been answering». Khi muốn nói một việc đã kéo dài bao lâu tính tới bây giờ, ta thường dùng hoàn thành tiếp diễn (have been + V-ing): I've been answering emails all morning. Khi muốn đếm đã làm được bao nhiêu cái, bao nhiêu lần, ta dùng hoàn thành đơn (have + V3), kể cả khi việc đó vẫn còn đang làm tiếp: I've answered thirty emails. Lý do: dạng -ing tả một quá trình kéo dài, còn khi đếm thì ta đếm những phần đã làm xong.",
+            "Đặt «has» trước «been» trong cụm «has been answering».",
+            "«answering» đứng sau «been» theo trật tự «has been answering»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4SQCHSNG08J3J7CP00R-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4SWCGHDRVWETECH26EQ",
+          "tokens": [
+            "How",
+            "has",
+            "long",
+            "Tom",
+            "been",
+            "learning",
+            "Japanese?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "long has Tom",
+            "Tom long has",
+            "long Tom has"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «long» trước «has» trong cụm «long has Tom». Khi muốn nói một việc đã kéo dài bao lâu tính tới bây giờ, ta thường dùng hoàn thành tiếp diễn (have been + V-ing): I've been answering emails all morning. Khi muốn đếm đã làm được bao nhiêu cái, bao nhiêu lần, ta dùng hoàn thành đơn (have + V3), kể cả khi việc đó vẫn còn đang làm tiếp: I've answered thirty emails. Lý do: dạng -ing tả một quá trình kéo dài, còn khi đếm thì ta đếm những phần đã làm xong."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has + been + V-ing + for/since … ↔ S + have/has + V3 + số lượng · How long …? ↔ How many + N …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4SR0C7YDXG9KCCM8Y80",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi muốn nói một việc đã kéo dài bao lâu tính tới bây giờ, ta thường dùng hoàn thành tiếp diễn (have been + V-ing): I've been answering emails all morning. Khi muốn đếm đã làm được bao nhiêu cái, bao nhiêu lần, ta dùng hoàn thành đơn (have + V3), kể cả khi việc đó vẫn còn đang làm tiếp: I've answered thirty emails. Lý do: dạng -ing tả một quá trình kéo dài, còn khi đếm thì ta đếm những phần đã làm xong.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has + been + V-ing + for/since … ↔ S + have/has + V3 + số lượng · How long …? ↔ How many + N …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4SR0C7YDXG9KCCM8Y82": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4SSYAANJXJR3GTP7JMZ": [
+            {
+              "start": 6,
+              "end": 24,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4T3HSVYXR97C8D5PQD9",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4T3HSVYXR97C8D5PQD9-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4T45BYZ9RTB81P9RPH9",
+          "blankStart": 29,
+          "blankEnd": 43,
+          "options": [
+            "Hue since last",
+            "since Hue last",
+            "Hue last since",
+            "last Hue since"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «Hue since last». Khi nói đã bao lâu rồi bạn không làm một việc gì, ta thường dùng hoàn thành đơn ở dạng phủ định: I haven't seen my cousins since last summer. Không làm thì không có quá trình nào đang kéo dài, nên dạng -ing ít hợp. Lập câu: haven't/hasn't + V3 + for (khoảng thời gian) hoặc since (mốc thời gian).",
+            "Đặt «Hue» trước «since» trong cụm «Hue since last».",
+            "«last» đứng sau «since» theo trật tự «Hue since last».",
+            "«last» ở cuối cụm «Hue since last», sau «since»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4T3HSVYXR97C8D5PQD9-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4T45BYZ9RTB81P9RPHA",
+          "blankStart": 27,
+          "blankEnd": 43,
+          "options": [
+            "two supplier for",
+            "supplier for two",
+            "supplier two for",
+            "for supplier two"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "«two» ở cuối cụm «supplier for two», sau «for».",
+            "Trong câu này dùng «supplier for two». Khi nói đã bao lâu rồi bạn không làm một việc gì, ta thường dùng hoàn thành đơn ở dạng phủ định: I haven't seen my cousins since last summer. Không làm thì không có quá trình nào đang kéo dài, nên dạng -ing ít hợp. Lập câu: haven't/hasn't + V3 + for (khoảng thời gian) hoặc since (mốc thời gian).",
+            "«two» đứng sau «for» theo trật tự «supplier for two».",
+            "Đặt «supplier» trước «for» trong cụm «supplier for two»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4T3HSVYXR97C8D5PQD9-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4T5XDG0VZQ0ZF4QVGB8",
+          "tokens": [
+            "My",
+            "father",
+            "hasn't",
+            "for",
+            "smoked",
+            "ten",
+            "years."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "ten smoked for",
+            "smoked for ten",
+            "smoked ten for"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «smoked» trước «for» trong cụm «smoked for ten». Khi nói đã bao lâu rồi bạn không làm một việc gì, ta thường dùng hoàn thành đơn ở dạng phủ định: I haven't seen my cousins since last summer. Không làm thì không có quá trình nào đang kéo dài, nên dạng -ing ít hợp. Lập câu: haven't/hasn't + V3 + for (khoảng thời gian) hoặc since (mốc thời gian)."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + haven't/hasn't + V3 + for/since …",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4T45BYZ9RTB81P9RPH9",
+        "anchorSpans": [
+          {
+            "start": 29,
+            "end": 43,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi nói đã bao lâu rồi bạn không làm một việc gì, ta thường dùng hoàn thành đơn ở dạng phủ định: I haven't seen my cousins since last summer. Không làm thì không có quá trình nào đang kéo dài, nên dạng -ing ít hợp. Lập câu: haven't/hasn't + V3 + for (khoảng thời gian) hoặc since (mốc thời gian).",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + haven't/hasn't + V3 + for/since …."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4T45BYZ9RTB81P9RPH9": [
+            {
+              "start": 29,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4T45BYZ9RTB81P9RPHA": [
+            {
+              "start": 27,
+              "end": 43,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4T5XDG0VZQ0ZF4QVGB8": [
+            {
+              "start": 17,
+              "end": 31,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4TF1WTYT7K5YMCAFAWM",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4TF1WTYT7K5YMCAFAWM-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4THWVK139QC6NNCSA6V",
+          "blankStart": 4,
+          "blankEnd": 17,
+          "options": [
+            "have long you",
+            "you long have",
+            "long have you",
+            "long you have"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «long» trước «have» trong cụm «long have you».",
+            "«you» ở cuối cụm «long have you», sau «have».",
+            "Trong câu này dùng «long have you». Động từ trạng thái là động từ không chỉ việc bạn làm, mà chỉ điều bạn biết, tin, hiểu, thích, ghét hay sở hữu, như know, believe, understand, like, love, hate, own, belong. Trạng thái không có quá trình để tả bằng -ing, nên dùng hoàn thành đơn, kể cả khi câu nói bao lâu: I've known Mr Tanaka for six years.",
+            "«you» đứng sau «have» theo trật tự «long have you»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4TF1WTYT7K5YMCAFAWM-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J4TJNNZDN4CPNP5Q8KT4",
+          "blankStart": 5,
+          "blankEnd": 23,
+          "options": [
+            "has house belonged",
+            "belonged house has",
+            "house belonged has",
+            "house has belonged"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «house» trước «has» trong cụm «house has belonged».",
+            "«belonged» ở cuối cụm «house has belonged», sau «has».",
+            "«belonged» đứng sau «has» theo trật tự «house has belonged».",
+            "Trong câu này dùng «house has belonged». Động từ trạng thái là động từ không chỉ việc bạn làm, mà chỉ điều bạn biết, tin, hiểu, thích, ghét hay sở hữu, như know, believe, understand, like, love, hate, own, belong. Trạng thái không có quá trình để tả bằng -ing, nên dùng hoàn thành đơn, kể cả khi câu nói bao lâu: I've known Mr Tanaka for six years."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4TF1WTYT7K5YMCAFAWM-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J4TMABWQRTQEBTD1JF9Y",
+          "tokens": [
+            "How",
+            "have",
+            "long",
+            "you",
+            "known",
+            "your",
+            "business",
+            "partner?"
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "long have you",
+            "you long have",
+            "long you have"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «long» trước «have» trong cụm «long have you». Động từ trạng thái là động từ không chỉ việc bạn làm, mà chỉ điều bạn biết, tin, hiểu, thích, ghét hay sở hữu, như know, believe, understand, like, love, hate, own, belong. Trạng thái không có quá trình để tả bằng -ing, nên dùng hoàn thành đơn, kể cả khi câu nói bao lâu: I've known Mr Tanaka for six years."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "S + have/has + known/liked/owned/believed/belonged … + for/since · How long + have/has + S + known/owned …?",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4THWVK139QC6NNCSA6T",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Động từ trạng thái là động từ không chỉ việc bạn làm, mà chỉ điều bạn biết, tin, hiểu, thích, ghét hay sở hữu, như know, believe, understand, like, love, hate, own, belong. Trạng thái không có quá trình để tả bằng -ing, nên dùng hoàn thành đơn, kể cả khi câu nói bao lâu: I've known Mr Tanaka for six years.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc S + have/has + known/liked/owned/believed/belonged … + for/since · How long + have/has + S + known/owned …?."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4THWVK139QC6NNCSA6V": [
+            {
+              "start": 4,
+              "end": 17,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J4TJNNZDN4CPNP5Q8KT4": [
+            {
+              "start": 5,
+              "end": 23,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J4TTQNTV4H2R75MTCNN0",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J4TTQNTV4H2R75MTCNN0-0",
+          "trap": "TENSE_VOICE",
+          "exampleId": "01M9M3J4TYSEP5RVRC9FMX90ZF",
+          "blankStart": 4,
+          "blankEnd": 20,
+          "options": [
+            "guests have been",
+            "have guests been",
+            "guests been have",
+            "been guests have"
+          ],
+          "correctIndex": 0,
+          "explanations": [
+            "Trong câu này dùng «guests have been». Think và have mỗi từ có hai nghĩa, và thì đi theo nghĩa. Think nghĩa là cho rằng, có ý kiến thì dùng hoàn thành đơn; nghĩa là suy nghĩ, cân nhắc thì dùng được tiếp diễn: I've been thinking about your offer. Have nghĩa là sở hữu, có (have a car, have a sister) thì dùng hoàn thành đơn; khi chỉ một hoạt động như have lunch, have lessons, have problems, have a great time thì dùng được tiếp diễn.",
+            "Đặt «guests» trước «have» trong cụm «guests have been».",
+            "«been» đứng sau «have» theo trật tự «guests have been».",
+            "«been» ở cuối cụm «guests have been», sau «have»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J4TTQNTV4H2R75MTCNN0-1",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4TYSEP5RVRC9FMX90ZP",
+          "blankStart": 5,
+          "blankEnd": 22,
+          "options": [
+            "has thinking been",
+            "thinking has been",
+            "has been thinking",
+            "been has thinking"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«thinking» đứng sau «been» theo trật tự «has been thinking».",
+            "«thinking» ở cuối cụm «has been thinking», sau «been».",
+            "Trong câu này dùng «has been thinking». Think và have mỗi từ có hai nghĩa, và thì đi theo nghĩa. Think nghĩa là cho rằng, có ý kiến thì dùng hoàn thành đơn; nghĩa là suy nghĩ, cân nhắc thì dùng được tiếp diễn: I've been thinking about your offer. Have nghĩa là sở hữu, có (have a car, have a sister) thì dùng hoàn thành đơn; khi chỉ một hoạt động như have lunch, have lessons, have problems, have a great time thì dùng được tiếp diễn.",
+            "Đặt «has» trước «been» trong cụm «has been thinking»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J4TTQNTV4H2R75MTCNN0-2",
+          "trap": "TENSE_VOICE",
+          "exerciseId": "01M9M3J4V5E7JZ80YPDX3A9GSS",
+          "tokens": [
+            "Ms",
+            "has",
+            "Ha",
+            "been",
+            "having",
+            "meetings",
+            "with",
+            "clients",
+            "all",
+            "afternoon."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "Ha been has",
+            "Ha has been",
+            "been Ha has"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «Ha» trước «has» trong cụm «Ha has been». Think và have mỗi từ có hai nghĩa, và thì đi theo nghĩa. Think nghĩa là cho rằng, có ý kiến thì dùng hoàn thành đơn; nghĩa là suy nghĩ, cân nhắc thì dùng được tiếp diễn: I've been thinking about your offer. Have nghĩa là sở hữu, có (have a car, have a sister) thì dùng hoàn thành đơn; khi chỉ một hoạt động như have lunch, have lessons, have problems, have a great time thì dùng được tiếp diễn."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "think (cho rằng) · have (sở hữu) → have/has + V3 ↔ think (cân nhắc) · have lunch/lessons/problems → have/has + been + V-ing",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J4TTQNTV4H2R75MTCNN1",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Think và have mỗi từ có hai nghĩa, và thì đi theo nghĩa. Think nghĩa là cho rằng, có ý kiến thì dùng hoàn thành đơn; nghĩa là suy nghĩ, cân nhắc thì dùng được tiếp diễn: I've been thinking about your offer. Have nghĩa là sở hữu, có (have a car, have a sister) thì dùng hoàn thành đơn; khi chỉ một hoạt động như have lunch, have lessons, have problems, have a great time thì dùng được tiếp diễn.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc think (cho rằng) · have (sở hữu) → have/has + V3 ↔ think (cân nhắc) · have lunch/lessons/problems → have/has + been + V-ing."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J4TYSEP5RVRC9FMX90ZF": [
+            {
+              "start": 4,
+              "end": 20,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J4S9B7607QYHQHSSKR92",
+        "sourceKey": "mixed-01M9M3J4S9B7607QYHQHSSKR92-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4S9B7607QYHQHSSKR92",
+        "sourceKey": "mixed-01M9M3J4S9B7607QYHQHSSKR92-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4SQCHSNG08J3J7CP00R",
+        "sourceKey": "mixed-01M9M3J4SQCHSNG08J3J7CP00R-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4SQCHSNG08J3J7CP00R",
+        "sourceKey": "mixed-01M9M3J4SQCHSNG08J3J7CP00R-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4T3HSVYXR97C8D5PQD9",
+        "sourceKey": "mixed-01M9M3J4T3HSVYXR97C8D5PQD9-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4T3HSVYXR97C8D5PQD9",
+        "sourceKey": "mixed-01M9M3J4T3HSVYXR97C8D5PQD9-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4TF1WTYT7K5YMCAFAWM",
+        "sourceKey": "mixed-01M9M3J4TF1WTYT7K5YMCAFAWM-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4TF1WTYT7K5YMCAFAWM",
+        "sourceKey": "mixed-01M9M3J4TF1WTYT7K5YMCAFAWM-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J4TTQNTV4H2R75MTCNN0",
+        "sourceKey": "mixed-01M9M3J4TTQNTV4H2R75MTCNN0-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J4TTQNTV4H2R75MTCNN0",
+        "sourceKey": "mixed-01M9M3J4TTQNTV4H2R75MTCNN0-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}

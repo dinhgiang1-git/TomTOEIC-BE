@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "bookSlug": "b1",
+  "lessonSlug": "b1-as-since-because-of-due-to",
+  "lessonId": "01M9M3J5WZ0SKCDNWZMB6XXVBA",
+  "sourceSha256": "ea2b5815b49b2be4df7a8588a7f447d7ec98579d8d82d2a198a61168e192312d",
+  "published": false,
+  "verified": false,
+  "editorialReview": {
+    "kind": "draft_only",
+    "notes": "Review focus, trap, uniqueness, plausible distractors and explanations before use."
+  },
+  "patterns": [
+    {
+      "patternId": "01M9M3J5WZ0SKCDNWZMB6XXVBB",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5WZ0SKCDNWZMB6XXVBB-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5X237QNYWQE0FG8ZT0A",
+          "blankStart": 14,
+          "blankEnd": 22,
+          "options": [
+            "as you I",
+            "you as I",
+            "I you as",
+            "you I as"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «you» trước «as» trong cụm «you as I».",
+            "Trong câu này dùng «you as I». Để nói \"vì\", ngoài because bạn còn dùng được as hoặc since. Sau as, since là cả một mệnh đề có chủ ngữ và động từ. Mệnh đề này luôn đi kèm một mệnh đề chính nói kết quả: As it was late, we took a taxi home. Hai từ hay dùng khi lý do đã rõ hoặc người nghe đã biết.",
+            "«I» ở cuối cụm «you as I», sau «as».",
+            "«I» đứng sau «as» theo trật tự «you as I»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5WZ0SKCDNWZMB6XXVBB-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5X237QNYWQE0FG8ZT0G",
+          "blankStart": 11,
+          "blankEnd": 26,
+          "options": [
+            "as pizza nobody",
+            "nobody pizza as",
+            "pizza nobody as",
+            "pizza as nobody"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "Đặt «pizza» trước «as» trong cụm «pizza as nobody».",
+            "«nobody» ở cuối cụm «pizza as nobody», sau «as».",
+            "«nobody» đứng sau «as» theo trật tự «pizza as nobody».",
+            "Trong câu này dùng «pizza as nobody». Để nói \"vì\", ngoài because bạn còn dùng được as hoặc since. Sau as, since là cả một mệnh đề có chủ ngữ và động từ. Mệnh đề này luôn đi kèm một mệnh đề chính nói kết quả: As it was late, we took a taxi home. Hai từ hay dùng khi lý do đã rõ hoặc người nghe đã biết."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5WZ0SKCDNWZMB6XXVBB-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5X237QNYWQE0FG8ZT0K",
+          "tokens": [
+            "David",
+            "took",
+            "the",
+            "as",
+            "stairs",
+            "the",
+            "lift",
+            "wasn't",
+            "working."
+          ],
+          "errorTokenStart": 3,
+          "errorTokenEnd": 6,
+          "correctionOptions": [
+            "the stairs as",
+            "stairs the as",
+            "stairs as the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «stairs» trước «as» trong cụm «stairs as the». Để nói \"vì\", ngoài because bạn còn dùng được as hoặc since. Sau as, since là cả một mệnh đề có chủ ngữ và động từ. Mệnh đề này luôn đi kèm một mệnh đề chính nói kết quả: As it was late, we took a taxi home. Hai từ hay dùng khi lý do đã rõ hoặc người nghe đã biết."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "As / Since + S + V, S + V · S + V + as / since + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5WZ0SKCDNWZMB6XXVBC",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Để nói \"vì\", ngoài because bạn còn dùng được as hoặc since. Sau as, since là cả một mệnh đề có chủ ngữ và động từ. Mệnh đề này luôn đi kèm một mệnh đề chính nói kết quả: As it was late, we took a taxi home. Hai từ hay dùng khi lý do đã rõ hoặc người nghe đã biết.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc As / Since + S + V, S + V · S + V + as / since + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5X237QNYWQE0FG8ZT0A": [
+            {
+              "start": 14,
+              "end": 22,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5X7H63VCDCPWYNA3EKQ",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5X7H63VCDCPWYNA3EKQ-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5X7H63VCDCPWYNA3EKV",
+          "blankStart": 13,
+          "blankEnd": 31,
+          "options": [
+            "hotel it's because",
+            "it's hotel because",
+            "hotel because it's",
+            "because hotel it's"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«it's» đứng sau «because» theo trật tự «hotel because it's».",
+            "«it's» ở cuối cụm «hotel because it's», sau «because».",
+            "Trong câu này dùng «hotel because it's». Khi ai đó hỏi Why…? và bạn trả lời bằng một mệnh đề, hãy dùng because. Lý do lúc đó là tin mới mà người hỏi đang chờ: Why are you late? - Because my bus broke down. Because cũng là lựa chọn hợp nhất ở giữa câu khi bạn muốn nhấn mạnh chính lý do ấy.",
+            "Đặt «hotel» trước «because» trong cụm «hotel because it's»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5X7H63VCDCPWYNA3EKQ-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5X7H63VCDCPWYNA3EKX",
+          "blankStart": 18,
+          "blankEnd": 34,
+          "options": [
+            "because back the",
+            "back because the",
+            "the back because",
+            "back the because"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «back» trước «because» trong cụm «back because the».",
+            "Trong câu này dùng «back because the». Khi ai đó hỏi Why…? và bạn trả lời bằng một mệnh đề, hãy dùng because. Lý do lúc đó là tin mới mà người hỏi đang chờ: Why are you late? - Because my bus broke down. Because cũng là lựa chọn hợp nhất ở giữa câu khi bạn muốn nhấn mạnh chính lý do ấy.",
+            "«the» ở cuối cụm «back because the», sau «because».",
+            "«the» đứng sau «because» theo trật tự «back because the»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5X7H63VCDCPWYNA3EKQ-2",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5X7H63VCDCPWYNA3EM2",
+          "tokens": [
+            "I'm",
+            "because",
+            "calling",
+            "I",
+            "want",
+            "to",
+            "change",
+            "my",
+            "booking."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "calling because I",
+            "calling I because",
+            "I calling because"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «calling» trước «because» trong cụm «calling because I». Khi ai đó hỏi Why…? và bạn trả lời bằng một mệnh đề, hãy dùng because. Lý do lúc đó là tin mới mà người hỏi đang chờ: Why are you late? - Because my bus broke down. Because cũng là lựa chọn hợp nhất ở giữa câu khi bạn muốn nhấn mạnh chính lý do ấy."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "Why + …? - Because + S + V · S + V + because + S + V",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5X7H63VCDCPWYNA3EKR",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Khi ai đó hỏi Why…? và bạn trả lời bằng một mệnh đề, hãy dùng because. Lý do lúc đó là tin mới mà người hỏi đang chờ: Why are you late? - Because my bus broke down. Because cũng là lựa chọn hợp nhất ở giữa câu khi bạn muốn nhấn mạnh chính lý do ấy.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc Why + …? - Because + S + V · S + V + because + S + V."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5X7H63VCDCPWYNA3EKV": [
+            {
+              "start": 13,
+              "end": 31,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5X7H63VCDCPWYNA3EKX": [
+            {
+              "start": 18,
+              "end": 34,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5XMMQHC8EJTSYQMZ680",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5XMMQHC8EJTSYQMZ680-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5XMMQHC8EJTSYQMZ681",
+          "blankStart": 11,
+          "blankEnd": 27,
+          "options": [
+            "sleep of because",
+            "because sleep of",
+            "of sleep because",
+            "sleep because of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» đứng sau «because» theo trật tự «sleep because of».",
+            "Đặt «sleep» trước «because» trong cụm «sleep because of».",
+            "«of» ở cuối cụm «sleep because of», sau «because».",
+            "Trong câu này dùng «sleep because of». Khi lý do chỉ là một sự vật hay sự việc như cơn mưa, tiếng ồn, kẹt xe, bạn dùng because of hoặc due to rồi đặt danh từ ngay sau: We stayed inside because of the rain. Hai cụm này dùng như giới từ, nên phía sau là danh từ hoặc đại từ (me, you, him…), không phải mệnh đề."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5XMMQHC8EJTSYQMZ680-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5XMMQHC8EJTSYQMZ682",
+          "blankStart": 21,
+          "blankEnd": 32,
+          "options": [
+            "to late due",
+            "late to due",
+            "due late to",
+            "late due to"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«to» ở cuối cụm «late due to», sau «due».",
+            "«to» đứng sau «due» theo trật tự «late due to».",
+            "Đặt «late» trước «due» trong cụm «late due to».",
+            "Trong câu này dùng «late due to». Khi lý do chỉ là một sự vật hay sự việc như cơn mưa, tiếng ồn, kẹt xe, bạn dùng because of hoặc due to rồi đặt danh từ ngay sau: We stayed inside because of the rain. Hai cụm này dùng như giới từ, nên phía sau là danh từ hoặc đại từ (me, you, him…), không phải mệnh đề."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5XMMQHC8EJTSYQMZ680-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5XMMQHC8EJTSYQMZ683",
+          "tokens": [
+            "Why",
+            "did",
+            "you",
+            "miss",
+            "the",
+            "meeting?",
+            "-",
+            "of",
+            "Because",
+            "the",
+            "traffic."
+          ],
+          "errorTokenStart": 7,
+          "errorTokenEnd": 10,
+          "correctionOptions": [
+            "the Because of",
+            "Because the of",
+            "Because of the"
+          ],
+          "correctIndex": 2,
+          "explanationVi": "Đặt «Because» trước «of» trong cụm «Because of the». Khi lý do chỉ là một sự vật hay sự việc như cơn mưa, tiếng ồn, kẹt xe, bạn dùng because of hoặc due to rồi đặt danh từ ngay sau: We stayed inside because of the rain. Hai cụm này dùng như giới từ, nên phía sau là danh từ hoặc đại từ (me, you, him…), không phải mệnh đề."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "because of / due to + N / đại từ · S + V + because of / due to + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5XMMQHC8EJTSYQMZ681",
+        "anchorSpans": [
+          {
+            "start": 11,
+            "end": 27,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Khi lý do chỉ là một sự vật hay sự việc như cơn mưa, tiếng ồn, kẹt xe, bạn dùng because of hoặc due to rồi đặt danh từ ngay sau: We stayed inside because of the rain. Hai cụm này dùng như giới từ, nên phía sau là danh từ hoặc đại từ (me, you, him…), không phải mệnh đề.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc because of / due to + N / đại từ · S + V + because of / due to + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5XMMQHC8EJTSYQMZ681": [
+            {
+              "start": 11,
+              "end": 27,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5XMMQHC8EJTSYQMZ682": [
+            {
+              "start": 21,
+              "end": 32,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5XMMQHC8EJTSYQMZ683": [
+            {
+              "start": 32,
+              "end": 46,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5Y2K2S00XBFRXFS9W7E",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5Y2K2S00XBFRXFS9W7E-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5Y2K2S00XBFRXFS9W7G",
+          "blankStart": 10,
+          "blankEnd": 25,
+          "options": [
+            "late of because",
+            "because late of",
+            "late because of",
+            "of late because"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "«of» đứng sau «because» theo trật tự «late because of».",
+            "Đặt «late» trước «because» trong cụm «late because of».",
+            "Trong câu này dùng «late because of». Muốn chọn đúng, hãy nhìn phần lý do. Nếu nó có chủ ngữ và động từ (it was raining, the traffic was terrible) thì dùng because, as hoặc since. Nếu nó chỉ là danh từ (the rain, the terrible traffic) thì dùng because of hoặc due to: I arrived late because the traffic was terrible = I arrived late because of the terrible traffic.",
+            "«of» ở cuối cụm «late because of», sau «because»."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5Y2K2S00XBFRXFS9W7E-1",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5Y2K2S00XBFRXFS9W7J",
+          "blankStart": 12,
+          "blankEnd": 26,
+          "options": [
+            "due stopped to",
+            "stopped to due",
+            "stopped due to",
+            "to stopped due"
+          ],
+          "correctIndex": 2,
+          "explanations": [
+            "Đặt «stopped» trước «due» trong cụm «stopped due to».",
+            "«to» đứng sau «due» theo trật tự «stopped due to».",
+            "Trong câu này dùng «stopped due to». Muốn chọn đúng, hãy nhìn phần lý do. Nếu nó có chủ ngữ và động từ (it was raining, the traffic was terrible) thì dùng because, as hoặc since. Nếu nó chỉ là danh từ (the rain, the terrible traffic) thì dùng because of hoặc due to: I arrived late because the traffic was terrible = I arrived late because of the terrible traffic.",
+            "«to» ở cuối cụm «stopped due to», sau «due»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5Y2K2S00XBFRXFS9W7E-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5Y5Q9T3JS2RP0TG111Q",
+          "tokens": [
+            "We",
+            "had",
+            "no",
+            "internet",
+            "for",
+            "two",
+            "because",
+            "days",
+            "of",
+            "the",
+            "storm."
+          ],
+          "errorTokenStart": 6,
+          "errorTokenEnd": 9,
+          "correctionOptions": [
+            "days because of",
+            "days of because",
+            "of days because"
+          ],
+          "correctIndex": 0,
+          "explanationVi": "Đặt «days» trước «because» trong cụm «days because of». Muốn chọn đúng, hãy nhìn phần lý do. Nếu nó có chủ ngữ và động từ (it was raining, the traffic was terrible) thì dùng because, as hoặc since. Nếu nó chỉ là danh từ (the rain, the terrible traffic) thì dùng because of hoặc due to: I arrived late because the traffic was terrible = I arrived late because of the terrible traffic."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "because / as / since + S + V ↔ because of / due to + N",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5Y2K2S00XBFRXFS9W7F",
+        "anchorSpans": [],
+        "bulletRules": [
+          "Muốn chọn đúng, hãy nhìn phần lý do. Nếu nó có chủ ngữ và động từ (it was raining, the traffic was terrible) thì dùng because, as hoặc since. Nếu nó chỉ là danh từ (the rain, the terrible traffic) thì dùng because of hoặc due to: I arrived late because the traffic was terrible = I arrived late because of the terrible traffic.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc because / as / since + S + V ↔ because of / due to + N."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5Y2K2S00XBFRXFS9W7G": [
+            {
+              "start": 10,
+              "end": 25,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5Y2K2S00XBFRXFS9W7J": [
+            {
+              "start": 12,
+              "end": 26,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5Y5Q9T3JS2RP0TG111Q": [
+            {
+              "start": 27,
+              "end": 42,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "patternId": "01M9M3J5YEAK2D3QS5S3F7FQ5H",
+      "mcq": [
+        {
+          "sourceKey": "mixed-01M9M3J5YEAK2D3QS5S3F7FQ5H-0",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5YEAK2D3QS5S3F7FQ5K",
+          "blankStart": 17,
+          "blankEnd": 33,
+          "options": [
+            "hotel of because",
+            "of hotel because",
+            "because hotel of",
+            "hotel because of"
+          ],
+          "correctIndex": 3,
+          "explanations": [
+            "«of» đứng sau «because» theo trật tự «hotel because of».",
+            "«of» ở cuối cụm «hotel because of», sau «because».",
+            "Đặt «hotel» trước «because» trong cụm «hotel because of».",
+            "Trong câu này dùng «hotel because of». Phần lý do, dù là mệnh đề với as, since hay cụm với because of, due to, đứng đầu hay cuối câu đều được, nghĩa không đổi. Đứng đầu thì đặt dấu phẩy ngay sau nó: Because of the bad weather, we stayed at the hotel. Đứng cuối thì có hay không có dấu phẩy trước nó đều đúng."
+          ]
+        },
+        {
+          "sourceKey": "mixed-01M9M3J5YEAK2D3QS5S3F7FQ5H-1",
+          "trap": "CONJ_VS_PREP",
+          "exerciseId": "01M9M3J5YSTM72XPVTVRC48NCX",
+          "blankStart": 21,
+          "blankEnd": 35,
+          "options": [
+            "since hotel it",
+            "hotel since it",
+            "hotel it since",
+            "it hotel since"
+          ],
+          "correctIndex": 1,
+          "explanations": [
+            "Đặt «hotel» trước «since» trong cụm «hotel since it».",
+            "Trong câu này dùng «hotel since it». Phần lý do, dù là mệnh đề với as, since hay cụm với because of, due to, đứng đầu hay cuối câu đều được, nghĩa không đổi. Đứng đầu thì đặt dấu phẩy ngay sau nó: Because of the bad weather, we stayed at the hotel. Đứng cuối thì có hay không có dấu phẩy trước nó đều đúng.",
+            "«it» đứng sau «since» theo trật tự «hotel since it».",
+            "«it» ở cuối cụm «hotel since it», sau «since»."
+          ]
+        }
+      ],
+      "errorSpots": [
+        {
+          "sourceKey": "mixed-01M9M3J5YEAK2D3QS5S3F7FQ5H-2",
+          "trap": "CONJ_VS_PREP",
+          "exampleId": "01M9M3J5YEAK2D3QS5S3F7FQ5J",
+          "tokens": [
+            "Because",
+            "the",
+            "of",
+            "bad",
+            "weather,",
+            "we",
+            "stayed",
+            "at",
+            "the",
+            "hotel."
+          ],
+          "errorTokenStart": 1,
+          "errorTokenEnd": 4,
+          "correctionOptions": [
+            "of bad the",
+            "of the bad",
+            "bad of the"
+          ],
+          "correctIndex": 1,
+          "explanationVi": "Đặt «of» trước «the» trong cụm «of the bad». Phần lý do, dù là mệnh đề với as, since hay cụm với because of, due to, đứng đầu hay cuối câu đều được, nghĩa không đổi. Đứng đầu thì đặt dấu phẩy ngay sau nó: Because of the bad weather, we stayed at the hotel. Đứng cuối thì có hay không có dấu phẩy trước nó đều đúng."
+        }
+      ],
+      "blueprint": {
+        "formulaTokens": [
+          {
+            "text": "As / Since / Because of + …, S + V · S + V (,) as / because of + … (không thêm so)",
+            "role": "keyword"
+          }
+        ],
+        "anchorExampleId": "01M9M3J5YEAK2D3QS5S3F7FQ5J",
+        "anchorSpans": [
+          {
+            "start": 8,
+            "end": 18,
+            "role": "keyword"
+          }
+        ],
+        "bulletRules": [
+          "Phần lý do, dù là mệnh đề với as, since hay cụm với because of, due to, đứng đầu hay cuối câu đều được, nghĩa không đổi. Đứng đầu thì đặt dấu phẩy ngay sau nó: Because of the bad weather, we stayed at the hotel. Đứng cuối thì có hay không có dấu phẩy trước nó đều đúng.",
+          "Đối chiếu thứ tự các thành phần với cấu trúc As / Since / Because of + …, S + V · S + V (,) as / because of + … (không thêm so)."
+        ],
+        "mistakes": [],
+        "exampleHighlights": {
+          "01M9M3J5YEAK2D3QS5S3F7FQ5K": [
+            {
+              "start": 17,
+              "end": 33,
+              "role": "keyword"
+            }
+          ],
+          "01M9M3J5YEAK2D3QS5S3F7FQ5J": [
+            {
+              "start": 8,
+              "end": 18,
+              "role": "keyword"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "bossQuiz": {
+    "items": [
+      {
+        "patternId": "01M9M3J5WZ0SKCDNWZMB6XXVBB",
+        "sourceKey": "mixed-01M9M3J5WZ0SKCDNWZMB6XXVBB-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5WZ0SKCDNWZMB6XXVBB",
+        "sourceKey": "mixed-01M9M3J5WZ0SKCDNWZMB6XXVBB-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5X7H63VCDCPWYNA3EKQ",
+        "sourceKey": "mixed-01M9M3J5X7H63VCDCPWYNA3EKQ-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5X7H63VCDCPWYNA3EKQ",
+        "sourceKey": "mixed-01M9M3J5X7H63VCDCPWYNA3EKQ-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5XMMQHC8EJTSYQMZ680",
+        "sourceKey": "mixed-01M9M3J5XMMQHC8EJTSYQMZ680-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5XMMQHC8EJTSYQMZ680",
+        "sourceKey": "mixed-01M9M3J5XMMQHC8EJTSYQMZ680-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5Y2K2S00XBFRXFS9W7E",
+        "sourceKey": "mixed-01M9M3J5Y2K2S00XBFRXFS9W7E-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5Y2K2S00XBFRXFS9W7E",
+        "sourceKey": "mixed-01M9M3J5Y2K2S00XBFRXFS9W7E-2",
+        "kind": "error_spot"
+      },
+      {
+        "patternId": "01M9M3J5YEAK2D3QS5S3F7FQ5H",
+        "sourceKey": "mixed-01M9M3J5YEAK2D3QS5S3F7FQ5H-0",
+        "kind": "mcq"
+      },
+      {
+        "patternId": "01M9M3J5YEAK2D3QS5S3F7FQ5H",
+        "sourceKey": "mixed-01M9M3J5YEAK2D3QS5S3F7FQ5H-2",
+        "kind": "error_spot"
+      }
+    ]
+  }
+}
