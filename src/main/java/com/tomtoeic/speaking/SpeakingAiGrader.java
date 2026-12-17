@@ -1,16 +1,14 @@
 package com.tomtoeic.speaking;
 
 import com.fasterxml.jackson.databind.*;
+import com.tomtoeic.common.LlmClient;
 import com.tomtoeic.listening.DictationDiff;
 import java.net.URI;
-import java.net.http.*;
 import java.text.Normalizer;
 import java.time.Duration;
 import java.util.*;
-import java.util.concurrent.CompletableFuture;
-import java.util.concurrent.TimeUnit;
 import java.util.regex.Pattern;
-import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
@@ -70,11 +68,12 @@ public class SpeakingAiGrader {
     private final URI openAiEndpoint;
     private final URI geminiEndpoint;
     private final Duration timeout;
-    private final HttpClient client;
+    private final LlmClient llm;
 
     @Autowired
     public SpeakingAiGrader(
         ObjectMapper json,
+        ObjectProvider<LlmClient> llmProvider,
         @Value("${app.grammar-ai.enabled:false}") boolean enabled,
         @Value("${app.grammar-ai.provider:openai}") String provider,
         @Value("${app.grammar-ai.api-key:}") String openAiKey,
@@ -83,15 +82,36 @@ public class SpeakingAiGrader {
     ) {
         this(
             json,
+            llmProvider.getIfAvailable(LlmClient::sharedDefault),
             enabled,
             provider,
             openAiKey,
             geminiKey,
             model,
-            URI.create("https://api.openai.com/v1/responses"),
-            model != null && model.matches("gemini-[a-zA-Z0-9.-]+")
-                ? URI.create("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent")
-                : null,
+            LlmClient.OPENAI_RESPONSES_URI,
+            LlmClient.geminiGenerateUri(model),
+            Duration.ofSeconds(14)
+        );
+    }
+
+    public SpeakingAiGrader(
+        ObjectMapper json,
+        boolean enabled,
+        String provider,
+        String openAiKey,
+        String geminiKey,
+        String model
+    ) {
+        this(
+            json,
+            LlmClient.newIsolated(),
+            enabled,
+            provider,
+            openAiKey,
+            geminiKey,
+            model,
+            LlmClient.OPENAI_RESPONSES_URI,
+            LlmClient.geminiGenerateUri(model),
             Duration.ofSeconds(14)
         );
     }
@@ -107,7 +127,23 @@ public class SpeakingAiGrader {
         URI geminiEndpoint,
         Duration timeout
     ) {
+        this(json, LlmClient.newIsolated(), enabled, provider, openAiKey, geminiKey, model, openAiEndpoint, geminiEndpoint, timeout);
+    }
+
+    SpeakingAiGrader(
+        ObjectMapper json,
+        LlmClient llm,
+        boolean enabled,
+        String provider,
+        String openAiKey,
+        String geminiKey,
+        String model,
+        URI openAiEndpoint,
+        URI geminiEndpoint,
+        Duration timeout
+    ) {
         this.json = json;
+        this.llm = llm == null ? LlmClient.sharedDefault() : llm;
         this.enabled = enabled;
         this.provider = provider == null ? "openai" : provider.trim().toLowerCase(Locale.ROOT);
         this.openAiKey = openAiKey;
@@ -116,10 +152,6 @@ public class SpeakingAiGrader {
         this.openAiEndpoint = openAiEndpoint;
         this.geminiEndpoint = geminiEndpoint;
         this.timeout = timeout;
-        this.client = HttpClient.newBuilder()
-            .connectTimeout(Duration.ofSeconds(4))
-            .followRedirects(HttpClient.Redirect.NEVER)
-            .build();
     }
 
     @Autowired
@@ -325,7 +357,6 @@ public class SpeakingAiGrader {
     }
 
     private Optional<GradingResult> callOpenAi(PromptRecord prompt, String transcript, int durationSeconds, int wordsPerMinute) {
-        CompletableFuture<HttpResponse<byte[]>> future = null;
         try {
             Map<String, Object> schema = gradingJsonSchema();
             Map<String, Object> payload = Map.of(
@@ -336,31 +367,19 @@ public class SpeakingAiGrader {
                 "input", List.of(Map.of("role", "user", "content", buildUserDataJson(prompt, transcript, durationSeconds, wordsPerMinute))),
                 "text", Map.of("format", Map.of("type", "json_schema", "name", "toeic_speaking_grade", "strict", true, "schema", schema))
             );
-            var request = HttpRequest.newBuilder(openAiEndpoint)
-                .timeout(timeout)
-                .header("Authorization", "Bearer " + openAiKey)
-                .header("Content-Type", "application/json")
-                .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload)))
-                .build();
-            future = client.sendAsync(request, HttpResponse.BodyHandlers.ofByteArray());
-            HttpResponse<byte[]> response = future.get(timeout.toMillis(), TimeUnit.MILLISECONDS);
-            if (response.statusCode() != 200 || response.body().length > 131072) {
-                LoggerFactory.getLogger(getClass()).warn("Speaking OpenAI grading unavailable (HTTP {})", response.statusCode());
-                return Optional.empty();
-            }
-            return parseOpenAiResponse(com.tomtoeic.billing.ProviderMeter.record("SPEAKING",model,json.readTree(response.body())));
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-            return Optional.empty();
+            Optional<byte[]> response = llm.postJson(
+                "openai", "SPEAKING", openAiEndpoint,
+                Map.of("Authorization", "Bearer " + openAiKey),
+                json.writeValueAsBytes(payload), timeout, 131072
+            );
+            if (response.isEmpty()) return Optional.empty();
+            return parseOpenAiResponse(com.tomtoeic.billing.ProviderMeter.record("SPEAKING", model, json.readTree(response.get())));
         } catch (Exception e) {
             return Optional.empty();
-        } finally {
-            if (future != null && !future.isDone()) future.cancel(true);
         }
     }
 
     private Optional<GradingResult> callGemini(PromptRecord prompt, String transcript, int durationSeconds, int wordsPerMinute) {
-        CompletableFuture<HttpResponse<byte[]>> future = null;
         try {
             Map<String, Object> generation = new HashMap<>();
             generation.put("responseMimeType", "application/json");
@@ -374,26 +393,15 @@ public class SpeakingAiGrader {
                 "contents", List.of(Map.of("role", "user", "parts", List.of(Map.of("text", buildUserDataJson(prompt, transcript, durationSeconds, wordsPerMinute))))),
                 "generationConfig", generation
             );
-            var request = HttpRequest.newBuilder(geminiEndpoint)
-                .timeout(timeout)
-                .header("x-goog-api-key", geminiKey)
-                .header("Content-Type", "application/json")
-                .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload)))
-                .build();
-            future = client.sendAsync(request, HttpResponse.BodyHandlers.ofByteArray());
-            HttpResponse<byte[]> response = future.get(timeout.toMillis(), TimeUnit.MILLISECONDS);
-            if (response.statusCode() != 200 || response.body().length > 131072) {
-                LoggerFactory.getLogger(getClass()).warn("Speaking Gemini grading unavailable (HTTP {})", response.statusCode());
-                return Optional.empty();
-            }
-            return parseGeminiResponse(com.tomtoeic.billing.ProviderMeter.record("SPEAKING",model,json.readTree(response.body())));
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-            return Optional.empty();
+            Optional<byte[]> response = llm.postJson(
+                "gemini", "SPEAKING", geminiEndpoint,
+                Map.of("x-goog-api-key", geminiKey),
+                json.writeValueAsBytes(payload), timeout, 131072
+            );
+            if (response.isEmpty()) return Optional.empty();
+            return parseGeminiResponse(com.tomtoeic.billing.ProviderMeter.record("SPEAKING", model, json.readTree(response.get())));
         } catch (Exception e) {
             return Optional.empty();
-        } finally {
-            if (future != null && !future.isDone()) future.cancel(true);
         }
     }
 

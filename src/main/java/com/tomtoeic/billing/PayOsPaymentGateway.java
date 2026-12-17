@@ -15,12 +15,15 @@ import java.util.Map;
 import java.util.TreeMap;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Component;
 import org.springframework.web.server.ResponseStatusException;
 
 @Component
 public class PayOsPaymentGateway implements PaymentGateway {
+    private static final Logger log = LoggerFactory.getLogger(PayOsPaymentGateway.class);
     private static final String HMAC_ALGORITHM = "HmacSHA256";
 
     private final BillingProperties properties;
@@ -100,13 +103,16 @@ public class PayOsPaymentGateway implements PaymentGateway {
 
             HttpResponse<String> response = httpClient.send(httpRequest, HttpResponse.BodyHandlers.ofString(StandardCharsets.UTF_8));
             if (response.statusCode() < 200 || response.statusCode() >= 300) {
+                log.warn("BILLING_AUDIT event=payos_create_link_failed orderCode={} httpStatus={}", request.orderCode(), response.statusCode());
                 throw new ResponseStatusException(
                     HttpStatus.BAD_GATEWAY,
                     "Không thể khởi tạo phiên thanh toán PayOS."
                 );
             }
             JsonNode root = objectMapper.readTree(response.body());
-            if (!"00".equals(root.path("code").asText())) {
+            String payOsCode = root.path("code").asText("");
+            if (!"00".equals(payOsCode)) {
+                log.warn("BILLING_AUDIT event=payos_create_link_rejected orderCode={} payosCode={}", request.orderCode(), payOsCode);
                 throw new ResponseStatusException(
                     HttpStatus.BAD_GATEWAY,
                     "PayOS từ chối tạo đơn thanh toán."
@@ -116,6 +122,7 @@ public class PayOsPaymentGateway implements PaymentGateway {
             String checkoutUrl = data.path("checkoutUrl").asText("");
             String qrCode = data.path("qrCode").asText("");
             if (checkoutUrl.isBlank() && qrCode.isBlank()) {
+                log.warn("BILLING_AUDIT event=payos_create_link_incomplete orderCode={}", request.orderCode());
                 throw new ResponseStatusException(
                     HttpStatus.BAD_GATEWAY,
                     "Phản hồi PayOS thiếu thông tin thanh toán."
@@ -125,6 +132,7 @@ public class PayOsPaymentGateway implements PaymentGateway {
         } catch (ResponseStatusException ex) {
             throw ex;
         } catch (Exception ex) {
+            log.warn("BILLING_AUDIT event=payos_create_link_error orderCode={} errorType={}", request.orderCode(), ex.getClass().getSimpleName());
             throw new ResponseStatusException(
                 HttpStatus.BAD_GATEWAY,
                 "Lỗi kết nối tới cổng thanh toán PayOS."
@@ -136,12 +144,14 @@ public class PayOsPaymentGateway implements PaymentGateway {
     public VerifiedWebhook verifyWebhook(String rawBody, String headerSignature) {
         String secret = properties.effectiveWebhookSecret();
         if (secret == null || secret.isBlank()) {
+            log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=missing_secret");
             throw new ResponseStatusException(
                 HttpStatus.UNAUTHORIZED,
                 "Chưa cấu hình khóa xác thực webhook."
             );
         }
         if (rawBody == null || rawBody.isBlank()) {
+            log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=empty_body");
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nội dung webhook trống.");
         }
 
@@ -149,10 +159,12 @@ public class PayOsPaymentGateway implements PaymentGateway {
         try {
             root = objectMapper.readTree(rawBody);
         } catch (Exception ex) {
+            log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=invalid_json");
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "JSON webhook không hợp lệ.");
         }
 
         if (!root.isObject()) {
+            log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=non_object_json");
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "JSON webhook phải là object.");
         }
 
@@ -160,13 +172,18 @@ public class PayOsPaymentGateway implements PaymentGateway {
         String bodySignature = root.path("signature").asText("").trim();
 
         boolean signatureValid;
+        boolean verifiedByHeaderWholeBody = false;
         if (!bodySignature.isBlank()) {
             if (!data.isObject()) {
+                log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=missing_data_object");
                 throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Chữ ký webhook không hợp lệ.");
             }
             String canonical = canonicalDataString(data);
             String expected = hmacSha256Hex(canonical, secret);
             signatureValid = constantTimeHexEquals(expected, bodySignature);
+            if (!signatureValid) {
+                log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=invalid_body_signature");
+            }
         } else if (headerSignature != null && !headerSignature.isBlank()) {
             String normalizedHeader = headerSignature.trim();
             if (normalizedHeader.toLowerCase(Locale.ROOT).startsWith("sha256=")) {
@@ -174,7 +191,12 @@ public class PayOsPaymentGateway implements PaymentGateway {
             }
             String expected = hmacSha256Hex(rawBody, secret);
             signatureValid = constantTimeHexEquals(expected, normalizedHeader);
+            verifiedByHeaderWholeBody = signatureValid;
+            if (!signatureValid) {
+                log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=invalid_header_signature");
+            }
         } else {
+            log.warn("BILLING_AUDIT event=payos_webhook_rejected reason=missing_signature");
             signatureValid = false;
         }
 
@@ -201,12 +223,18 @@ public class PayOsPaymentGateway implements PaymentGateway {
             amountVnd = amountNode.asInt();
         }
 
-        String rawCode = root.path("code").asText("");
-        if (rawCode.isBlank()) {
-            rawCode = data.path("code").asText("");
+        String dataCode = data.path("code").asText("").trim();
+        String rootCode = root.path("code").asText("").trim();
+        String rawCode = !dataCode.isBlank() ? dataCode : rootCode;
+        boolean paid;
+        if (verifiedByHeaderWholeBody) {
+            boolean successFlag = !root.has("success") || root.path("success").asBoolean(false);
+            paid = successFlag && "00".equals(rawCode);
+        } else {
+            // PayOS body signature signs ONLY canonical `data`.
+            // Strictly derive payment success from signed `data.code`, never letting unsigned root fields promote it.
+            paid = "00".equals(dataCode);
         }
-        boolean successFlag = !root.has("success") || root.path("success").asBoolean(false);
-        boolean paid = successFlag && "00".equals(rawCode);
 
         return new VerifiedWebhook(orderCode, amountVnd, paid, rawCode);
     }

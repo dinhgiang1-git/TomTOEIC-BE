@@ -2,19 +2,15 @@ package com.tomtoeic.writing;
 
 import com.fasterxml.jackson.databind.JsonNode;
 import com.fasterxml.jackson.databind.ObjectMapper;
+import com.tomtoeic.common.LlmClient;
 import com.tomtoeic.listening.DictationDiff;
 import java.net.URI;
-import java.net.http.HttpClient;
-import java.net.http.HttpRequest;
-import java.net.http.HttpResponse;
 import java.text.Normalizer;
 import java.time.Duration;
 import java.util.*;
-import java.util.concurrent.CompletableFuture;
-import java.util.concurrent.TimeUnit;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
@@ -156,11 +152,12 @@ public class WritingAiGrader {
     private final URI openAiEndpoint;
     private final URI geminiEndpoint;
     private final Duration timeout;
-    private final HttpClient client;
+    private final LlmClient llm;
 
     @Autowired
     public WritingAiGrader(
         ObjectMapper json,
+        ObjectProvider<LlmClient> llmProvider,
         @Value("${app.grammar-ai.enabled:false}") boolean enabled,
         @Value("${app.grammar-ai.provider:openai}") String provider,
         @Value("${app.grammar-ai.api-key:}") String openAiKey,
@@ -169,15 +166,36 @@ public class WritingAiGrader {
     ) {
         this(
             json,
+            llmProvider.getIfAvailable(LlmClient::sharedDefault),
             enabled,
             provider,
             openAiKey,
             geminiKey,
             model,
-            URI.create("https://api.openai.com/v1/responses"),
-            model != null && model.matches("gemini-[a-zA-Z0-9.-]+")
-                ? URI.create("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent")
-                : null,
+            LlmClient.OPENAI_RESPONSES_URI,
+            LlmClient.geminiGenerateUri(model),
+            Duration.ofSeconds(14)
+        );
+    }
+
+    public WritingAiGrader(
+        ObjectMapper json,
+        boolean enabled,
+        String provider,
+        String openAiKey,
+        String geminiKey,
+        String model
+    ) {
+        this(
+            json,
+            LlmClient.newIsolated(),
+            enabled,
+            provider,
+            openAiKey,
+            geminiKey,
+            model,
+            LlmClient.OPENAI_RESPONSES_URI,
+            LlmClient.geminiGenerateUri(model),
             Duration.ofSeconds(14)
         );
     }
@@ -193,7 +211,23 @@ public class WritingAiGrader {
         URI geminiEndpoint,
         Duration timeout
     ) {
+        this(json, LlmClient.newIsolated(), enabled, provider, openAiKey, geminiKey, model, openAiEndpoint, geminiEndpoint, timeout);
+    }
+
+    WritingAiGrader(
+        ObjectMapper json,
+        LlmClient llm,
+        boolean enabled,
+        String provider,
+        String openAiKey,
+        String geminiKey,
+        String model,
+        URI openAiEndpoint,
+        URI geminiEndpoint,
+        Duration timeout
+    ) {
         this.json = json;
+        this.llm = llm == null ? LlmClient.sharedDefault() : llm;
         this.enabled = enabled;
         this.provider = provider == null ? "openai" : provider.trim().toLowerCase(Locale.ROOT);
         this.openAiKey = openAiKey;
@@ -202,10 +236,6 @@ public class WritingAiGrader {
         this.openAiEndpoint = openAiEndpoint;
         this.geminiEndpoint = geminiEndpoint;
         this.timeout = timeout;
-        this.client = HttpClient.newBuilder()
-            .connectTimeout(Duration.ofSeconds(4))
-            .followRedirects(HttpClient.Redirect.NEVER)
-            .build();
     }
 
     @Autowired
@@ -458,7 +488,6 @@ public class WritingAiGrader {
         int wordCount,
         String wordCountStatus
     ) {
-        CompletableFuture<HttpResponse<byte[]>> future = null;
         try {
             Map<String, Object> schema = gradingJsonSchema();
             Map<String, Object> payload = Map.of(
@@ -477,26 +506,15 @@ public class WritingAiGrader {
                     "schema", schema
                 ))
             );
-            var request = HttpRequest.newBuilder(openAiEndpoint)
-                .timeout(timeout)
-                .header("Authorization", "Bearer " + openAiKey)
-                .header("Content-Type", "application/json")
-                .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload)))
-                .build();
-            future = client.sendAsync(request, HttpResponse.BodyHandlers.ofByteArray());
-            HttpResponse<byte[]> response = future.get(timeout.toMillis(), TimeUnit.MILLISECONDS);
-            if (response.statusCode() != 200 || response.body().length > 131072) {
-                LoggerFactory.getLogger(getClass()).warn("Writing OpenAI grading unavailable (HTTP {})", response.statusCode());
-                return Optional.empty();
-            }
-            return parseOpenAiResponse(com.tomtoeic.billing.ProviderMeter.record("WRITING",model,json.readTree(response.body())), wordCount, wordCountStatus);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-            return Optional.empty();
+            Optional<byte[]> response = llm.postJson(
+                "openai", "WRITING", openAiEndpoint,
+                Map.of("Authorization", "Bearer " + openAiKey),
+                json.writeValueAsBytes(payload), timeout, 131072
+            );
+            if (response.isEmpty()) return Optional.empty();
+            return parseOpenAiResponse(com.tomtoeic.billing.ProviderMeter.record("WRITING", model, json.readTree(response.get())), wordCount, wordCountStatus);
         } catch (Exception e) {
             return Optional.empty();
-        } finally {
-            if (future != null && !future.isDone()) future.cancel(true);
         }
     }
 
@@ -507,7 +525,6 @@ public class WritingAiGrader {
         int wordCount,
         String wordCountStatus
     ) {
-        CompletableFuture<HttpResponse<byte[]>> future = null;
         try {
             Map<String, Object> generation = new HashMap<>();
             generation.put("responseMimeType", "application/json");
@@ -524,26 +541,15 @@ public class WritingAiGrader {
                 )),
                 "generationConfig", generation
             );
-            var request = HttpRequest.newBuilder(geminiEndpoint)
-                .timeout(timeout)
-                .header("x-goog-api-key", geminiKey)
-                .header("Content-Type", "application/json")
-                .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload)))
-                .build();
-            future = client.sendAsync(request, HttpResponse.BodyHandlers.ofByteArray());
-            HttpResponse<byte[]> response = future.get(timeout.toMillis(), TimeUnit.MILLISECONDS);
-            if (response.statusCode() != 200 || response.body().length > 131072) {
-                LoggerFactory.getLogger(getClass()).warn("Writing Gemini grading unavailable (HTTP {})", response.statusCode());
-                return Optional.empty();
-            }
-            return parseGeminiResponse(com.tomtoeic.billing.ProviderMeter.record("WRITING",model,json.readTree(response.body())), wordCount, wordCountStatus);
-        } catch (InterruptedException e) {
-            Thread.currentThread().interrupt();
-            return Optional.empty();
+            Optional<byte[]> response = llm.postJson(
+                "gemini", "WRITING", geminiEndpoint,
+                Map.of("x-goog-api-key", geminiKey),
+                json.writeValueAsBytes(payload), timeout, 131072
+            );
+            if (response.isEmpty()) return Optional.empty();
+            return parseGeminiResponse(com.tomtoeic.billing.ProviderMeter.record("WRITING", model, json.readTree(response.get())), wordCount, wordCountStatus);
         } catch (Exception e) {
             return Optional.empty();
-        } finally {
-            if (future != null && !future.isDone()) future.cancel(true);
         }
     }
 

@@ -1,6 +1,8 @@
 package com.tomtoeic.vocabulary;
 
+import com.fasterxml.jackson.databind.ObjectMapper;
 import java.util.*;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
@@ -26,8 +28,9 @@ public class DistractorPoolController {
     public record Candidate(String id,String term,String part,String ipa,String meaning,List<AdditionalMeaning> additionalMeanings) {}
     @Service @Transactional(readOnly=true)
     public static class Pool {
-        private final JdbcClient db;private final VocabularyQueryService queries;
-        public Pool(JdbcClient db,VocabularyQueryService queries) {this.db=db;this.queries=queries;}
+        private final JdbcClient db;private final VocabularyQueryService queries;private final ObjectMapper json;
+        @Autowired public Pool(JdbcClient db,VocabularyQueryService queries,ObjectMapper json) {this.db=db;this.queries=queries;this.json=json;}
+        public Pool(JdbcClient db,VocabularyQueryService queries) {this(db,queries,new ObjectMapper());}
         public List<Candidate> candidates(String slug,String unitSlug) {
             var book=queries.book(slug);var unit=queries.unit(slug,unitSlug);
             var levels=List.of("A1","A2","B1","B2","C1","C2");int level=levels.indexOf(book.level());
@@ -70,7 +73,7 @@ public class DistractorPoolController {
                 AND EXISTS(SELECT 1 FROM vocabulary.unit_words uw WHERE uw.unit_id=:unit AND uw.word_id=e.content_id)
                 ORDER BY e.occurred_at DESC,e.id DESC LIMIT 2000
                 """).param("user",user).param("unit",unit).query(Event.class).list();
-            Map<String,Long> counts=new TreeMap<>();var json=new com.fasterxml.jackson.databind.ObjectMapper();
+            Map<String,Long> counts=new TreeMap<>();
             for(var event:events) try {
                 var payload=json.readTree(event.payload());if(payload.isTextual())payload=json.readTree(payload.asText());
                 String id=payload.path("selectedOptionId").asText("");

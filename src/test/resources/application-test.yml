@@ -18,6 +18,12 @@ app:
     enabled: false
     provider: openai
 
+  rate-limit:
+    enabled: false
+
+  leaderboard:
+    cache-ttl: 0s
+
 billing:
   cohort-from: 1970-01-01T00:00:00Z
   cohort-percent: 100

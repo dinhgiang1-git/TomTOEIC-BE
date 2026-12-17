@@ -1,6 +1,8 @@
 package com.tomtoeic;
 
 import com.tomtoeic.auth.AuthService;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.web.bind.annotation.*;
@@ -20,6 +22,7 @@ import org.springframework.jdbc.core.simple.JdbcClient;
 @RestController
 @RequestMapping("/api/admin")
 public class AdminController {
+    private static final Logger log = LoggerFactory.getLogger(AdminController.class);
     private final JdbcClient db;
     private final AuthService auth;
     private final AdminMonitoringService monitoring;
@@ -36,12 +39,21 @@ public class AdminController {
     @PutMapping("/accounts/{id}/role")
     @ResponseStatus(NO_CONTENT)
     void changeRole(@AuthenticationPrincipal Jwt principal, @PathVariable String id, @RequestBody RoleChange change) {
-        if (!"OWNER".equals(auth.user(principal.getSubject()).role())) throw new ResponseStatusException(FORBIDDEN);
+        if (!"OWNER".equals(auth.user(principal.getSubject()).role())) {
+            log.warn("admin.role_change.denied actorId={} targetId={}", principal.getSubject(), id);
+            throw new ResponseStatusException(FORBIDDEN);
+        }
         if (change.role() == null || change.previous() == null) throw new ResponseStatusException(BAD_REQUEST);
         int updated = db.sql("""
             UPDATE auth.users SET role=:next WHERE id=:id AND role=:previous AND deactivated_at IS NULL
             """).param("next", change.role().name()).param("previous", change.previous().name()).param("id", id).update();
-        if (updated != 1) throw new ResponseStatusException(CONFLICT);
+        if (updated != 1) {
+            log.warn("admin.role_change.conflict actorId={} targetId={} previousRole={} nextRole={}",
+                principal.getSubject(), id, change.previous(), change.role());
+            throw new ResponseStatusException(CONFLICT);
+        }
+        log.info("admin.role_change.success actorId={} targetId={} previousRole={} nextRole={}",
+            principal.getSubject(), id, change.previous(), change.role());
     }
 
     @GetMapping("/monitoring")
@@ -80,102 +92,101 @@ public class AdminController {
             WHERE sessions.revoked_at IS NULL AND sessions.expires_at > :now AND users.deactivated_at IS NULL
             """).param("now", now).query(Long.class).single();
 
-        StringBuilder where = new StringBuilder(" WHERE 1=1 ");
-        Map<String, Object> params = new HashMap<>();
-        params.put("ownerEmail", auth.ownerEmail());
-        params.put("now", now);
-        params.put("since30d", since30d);
+        StringBuilder baseWhere = new StringBuilder(" WHERE 1=1 ");
+        Map<String, Object> baseParams = new HashMap<>();
+        baseParams.put("ownerEmail", auth.ownerEmail());
 
         if (q != null && !q.isBlank()) {
-            where.append(" AND (LOWER(u.display_name) LIKE :q OR LOWER(u.email) LIKE :q) ");
-            params.put("q", "%" + q.trim().toLowerCase(Locale.ROOT) + "%");
+            baseWhere.append(" AND (LOWER(u.display_name) LIKE :q ESCAPE '!' OR LOWER(u.email) LIKE :q ESCAPE '!') ");
+            String escaped = q.trim().toLowerCase(Locale.ROOT)
+                .replace("!", "!!")
+                .replace("%", "!%")
+                .replace("_", "!_");
+            baseParams.put("q", "%" + escaped + "%");
         }
         if (status != null && !status.isBlank()) {
             String normalizedStatus = status.trim().toUpperCase(Locale.ROOT);
             if ("ACTIVE".equals(normalizedStatus)) {
-                where.append(" AND u.deactivated_at IS NULL ");
+                baseWhere.append(" AND u.deactivated_at IS NULL ");
             } else if ("DEACTIVATED".equals(normalizedStatus)) {
-                where.append(" AND u.deactivated_at IS NOT NULL ");
+                baseWhere.append(" AND u.deactivated_at IS NOT NULL ");
             }
         }
         if (role != null && !role.isBlank()) {
             String normalizedRole = role.trim().toUpperCase(Locale.ROOT);
             if ("OWNER".equals(normalizedRole)) {
-                where.append(" AND u.role = 'ADMIN' AND u.google_subject IS NOT NULL AND u.email = :ownerEmail ");
+                baseWhere.append(" AND u.role = 'ADMIN' AND u.google_subject IS NOT NULL AND u.email = :ownerEmail ");
             } else if ("ADMIN".equals(normalizedRole)) {
-                where.append(" AND u.role = 'ADMIN' AND NOT (u.google_subject IS NOT NULL AND u.email = :ownerEmail) ");
+                baseWhere.append(" AND u.role = 'ADMIN' AND NOT (u.google_subject IS NOT NULL AND u.email = :ownerEmail) ");
             } else if (List.of("USER", "EDITOR", "SUPPORT").contains(normalizedRole)) {
-                where.append(" AND u.role = :roleFilter ");
-                params.put("roleFilter", normalizedRole);
-            }
-        }
-        if (tier != null && !tier.isBlank()) {
-            String normalizedTier = tier.trim().toUpperCase(Locale.ROOT);
-            if ("PAID".equals(normalizedTier)) {
-                where.append("""
-                     AND EXISTS (
-                         SELECT 1 FROM billing.subscriptions s
-                         WHERE s.user_id = u.id AND s.status = 'ACTIVE' AND s.starts_at <= :now AND s.ends_at > :now
-                     )
-                    """);
-            } else if ("FREE".equals(normalizedTier)) {
-                where.append("""
-                     AND NOT EXISTS (
-                         SELECT 1 FROM billing.subscriptions s
-                         WHERE s.user_id = u.id AND s.status = 'ACTIVE' AND s.starts_at <= :now AND s.ends_at > :now
-                     )
-                    """);
+                baseWhere.append(" AND u.role = :roleFilter ");
+                baseParams.put("roleFilter", normalizedRole);
             }
         }
 
-        String countSql = "SELECT COUNT(*) FROM auth.users u " + where;
-        var countSpec = db.sql(countSql);
-        for (Map.Entry<String, Object> entry : params.entrySet()) {
-            countSpec = countSpec.param(entry.getKey(), entry.getValue());
+        String normalizedTier = tier == null ? "" : tier.trim().toUpperCase(Locale.ROOT);
+        StringBuilder fullWhere = new StringBuilder(baseWhere);
+        if ("PAID".equals(normalizedTier)) {
+            fullWhere.append("""
+                 AND EXISTS (
+                     SELECT 1 FROM billing.subscriptions s
+                     WHERE s.user_id = u.id AND s.status = 'ACTIVE' AND s.starts_at <= :now AND s.ends_at > :now
+                 )
+                """);
+        } else if ("FREE".equals(normalizedTier)) {
+            fullWhere.append("""
+                 AND NOT EXISTS (
+                     SELECT 1 FROM billing.subscriptions s
+                     WHERE s.user_id = u.id AND s.status = 'ACTIVE' AND s.starts_at <= :now AND s.ends_at > :now
+                 )
+                """);
         }
-        long totalFiltered = countSpec.query(Long.class).single();
 
-        String selectSql = """
-            SELECT u.id,
-                   u.display_name,
-                   u.email,
-                   """ + AuthService.EFFECTIVE_ROLE + """
-                   , u.created_at,
-                   CASE WHEN u.deactivated_at IS NULL THEN 'ACTIVE' ELSE 'DEACTIVATED' END AS status,
-                   (u.google_subject IS NOT NULL) AS google_linked,
-                   COALESCE((
-                       SELECT CASE
-                           WHEN MAX(CASE WHEN s.tier = 'INTENSIVE' THEN 2 WHEN s.tier = 'PRO' THEN 1 ELSE 0 END) = 2 THEN 'INTENSIVE'
-                           WHEN MAX(CASE WHEN s.tier = 'INTENSIVE' THEN 2 WHEN s.tier = 'PRO' THEN 1 ELSE 0 END) = 1 THEN 'PRO'
-                           ELSE 'FREE'
-                       END
-                       FROM billing.subscriptions s
-                       WHERE s.user_id = u.id AND s.status = 'ACTIVE' AND s.starts_at <= :now AND s.ends_at > :now
-                   ), 'FREE') AS tier,
-                   COALESCE((
-                       SELECT COUNT(*) FROM analytics.learning_events e
-                       WHERE e.user_id = u.id AND e.occurred_at >= :since30d
-                   ), 0) AS events_30d,
-                   (
-                       SELECT MAX(e.occurred_at) FROM analytics.learning_events e
-                       WHERE e.user_id = u.id
-                   ) AS last_active_at
-            FROM auth.users u
-            """ + where + """
-            ORDER BY u.created_at DESC, u.id DESC
-            LIMIT :limit OFFSET :offset
-            """;
+        Map<String, Object> fullParams = new HashMap<>(baseParams);
+        fullParams.put("now", now);
+        fullParams.put("since30d", since30d);
 
-        params.put("limit", size);
-        params.put("offset", (long) size * page);
-
+        long totalFiltered;
         List<RecentAccount> recent;
         try {
-            var listSpec = db.sql(selectSql);
-            for (Map.Entry<String, Object> entry : params.entrySet()) {
-                listSpec = listSpec.param(entry.getKey(), entry.getValue());
-            }
-            recent = listSpec.query((rs, rowNum) -> new RecentAccount(
+            var countSpec = bindParams(db.sql("SELECT COUNT(*) FROM auth.users u " + fullWhere), fullParams);
+            totalFiltered = countSpec.query(Long.class).single();
+
+            String selectSql = """
+                SELECT u.id,
+                       u.display_name,
+                       u.email,
+                       """ + AuthService.EFFECTIVE_ROLE + """
+                       , u.created_at,
+                       CASE WHEN u.deactivated_at IS NULL THEN 'ACTIVE' ELSE 'DEACTIVATED' END AS status,
+                       (u.google_subject IS NOT NULL) AS google_linked,
+                       COALESCE((
+                           SELECT CASE
+                               WHEN MAX(CASE WHEN s.tier = 'INTENSIVE' THEN 2 WHEN s.tier = 'PRO' THEN 1 ELSE 0 END) = 2 THEN 'INTENSIVE'
+                               WHEN MAX(CASE WHEN s.tier = 'INTENSIVE' THEN 2 WHEN s.tier = 'PRO' THEN 1 ELSE 0 END) = 1 THEN 'PRO'
+                               ELSE 'FREE'
+                           END
+                           FROM billing.subscriptions s
+                           WHERE s.user_id = u.id AND s.status = 'ACTIVE' AND s.starts_at <= :now AND s.ends_at > :now
+                       ), 'FREE') AS tier,
+                       COALESCE((
+                           SELECT COUNT(*) FROM analytics.learning_events e
+                           WHERE e.user_id = u.id AND e.occurred_at >= :since30d
+                       ), 0) AS events_30d,
+                       (
+                           SELECT MAX(e.occurred_at) FROM analytics.learning_events e
+                           WHERE e.user_id = u.id
+                       ) AS last_active_at
+                FROM auth.users u
+                """ + fullWhere + """
+                ORDER BY u.created_at DESC, u.id DESC
+                LIMIT :limit OFFSET :offset
+                """;
+
+            Map<String, Object> listParams = new HashMap<>(fullParams);
+            listParams.put("limit", size);
+            listParams.put("offset", (long) size * page);
+            recent = bindParams(db.sql(selectSql), listParams).query((rs, rowNum) -> new RecentAccount(
                 rs.getString("id"),
                 rs.getString("display_name"),
                 rs.getString("email"),
@@ -188,35 +199,52 @@ public class AdminController {
                 AdminMonitoringService.readOffsetDateTime(rs.getObject("last_active_at"))
             )).list();
         } catch (DataAccessException fallback) {
-            // Minimal fallback if auxiliary schemas are not present
-            recent = db.sql("""
-                SELECT id, display_name, email, """ + AuthService.EFFECTIVE_ROLE + """
-                       , created_at,
-                       CASE WHEN deactivated_at IS NULL THEN 'ACTIVE' ELSE 'DEACTIVATED' END AS status,
-                       (google_subject IS NOT NULL) AS google_linked
-                FROM auth.users ORDER BY created_at DESC, id DESC LIMIT :limit OFFSET :offset
-                """)
-                .param("ownerEmail", auth.ownerEmail())
-                .param("limit", size)
-                .param("offset", (long) size * page)
-                .query((rs, rowNum) -> new RecentAccount(
-                    rs.getString("id"),
-                    rs.getString("display_name"),
-                    rs.getString("email"),
-                    rs.getString("role"),
-                    AdminMonitoringService.readOffsetDateTime(rs.getObject("created_at")),
-                    rs.getString("status"),
-                    rs.getBoolean("google_linked"),
-                    "FREE",
-                    0L,
-                    null
-                ))
-                .list();
+            log.warn("Admin overview auxiliary query failed; falling back to auth-only filtered view: {}", fallback.getMessage());
+            if ("PAID".equals(normalizedTier)) {
+                totalFiltered = 0L;
+                recent = List.of();
+            } else {
+                totalFiltered = bindParams(db.sql("SELECT COUNT(*) FROM auth.users u " + baseWhere), baseParams)
+                    .query(Long.class).single();
+                Map<String, Object> fallbackParams = new HashMap<>(baseParams);
+                fallbackParams.put("limit", size);
+                fallbackParams.put("offset", (long) size * page);
+                recent = bindParams(db.sql("""
+                    SELECT u.id, u.display_name, u.email, """ + AuthService.EFFECTIVE_ROLE + """
+                           , u.created_at,
+                           CASE WHEN u.deactivated_at IS NULL THEN 'ACTIVE' ELSE 'DEACTIVATED' END AS status,
+                           (u.google_subject IS NOT NULL) AS google_linked
+                    FROM auth.users u
+                    """ + baseWhere + """
+                    ORDER BY u.created_at DESC, u.id DESC LIMIT :limit OFFSET :offset
+                    """), fallbackParams)
+                    .query((rs, rowNum) -> new RecentAccount(
+                        rs.getString("id"),
+                        rs.getString("display_name"),
+                        rs.getString("email"),
+                        rs.getString("role"),
+                        AdminMonitoringService.readOffsetDateTime(rs.getObject("created_at")),
+                        rs.getString("status"),
+                        rs.getBoolean("google_linked"),
+                        "FREE",
+                        0L,
+                        null
+                    ))
+                    .list();
+            }
         }
 
         return ResponseEntity.ok()
             .cacheControl(CacheControl.noStore())
             .body(new Overview(accounts, signedIn, recent, totalFiltered, page, size));
+    }
+
+    private static JdbcClient.StatementSpec bindParams(JdbcClient.StatementSpec spec, Map<String, Object> params) {
+        JdbcClient.StatementSpec current = spec;
+        for (Map.Entry<String, Object> entry : params.entrySet()) {
+            current = current.param(entry.getKey(), entry.getValue());
+        }
+        return current;
     }
 
     public record AccountCounts(long total, long newThisWeek, long google, long deactivated) {}

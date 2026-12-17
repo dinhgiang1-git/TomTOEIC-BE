@@ -1,5 +1,6 @@
 package com.tomtoeic;
 
+import com.tomtoeic.common.DatabaseDialect;
 import java.math.BigDecimal;
 import java.sql.Timestamp;
 import java.time.Clock;
@@ -10,10 +11,11 @@ import java.time.OffsetDateTime;
 import java.time.ZoneId;
 import java.time.ZoneOffset;
 import java.util.ArrayList;
-import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.dao.DataAccessException;
 import org.springframework.jdbc.core.simple.JdbcClient;
@@ -21,14 +23,21 @@ import org.springframework.stereotype.Service;
 
 @Service
 public class AdminMonitoringService {
+    private static final Logger log = LoggerFactory.getLogger(AdminMonitoringService.class);
     private static final ZoneId MONITOR_ZONE = ZoneId.of("Asia/Ho_Chi_Minh");
 
     private final JdbcClient db;
     private final Clock clock;
+    private final DatabaseDialect dialect;
 
-    public AdminMonitoringService(JdbcClient db, @Qualifier("learningClock") Clock clock) {
+    public AdminMonitoringService(
+        JdbcClient db,
+        @Qualifier("learningClock") Clock clock,
+        DatabaseDialect dialect
+    ) {
         this.db = db;
         this.clock = clock;
+        this.dialect = dialect;
     }
 
     public MonitoringSnapshot snapshot(int rawDays) {
@@ -62,6 +71,12 @@ public class AdminMonitoringService {
         );
     }
 
+    private String localDayExpr(String column) {
+        return dialect.postgres()
+            ? "TO_CHAR(" + column + " AT TIME ZONE 'Asia/Ho_Chi_Minh', 'YYYY-MM-DD')"
+            : "FORMATDATETIME(" + column + ", 'yyyy-MM-dd', 'en', 'Asia/Ho_Chi_Minh')";
+    }
+
     private AccountSummary loadAccountSummary(OffsetDateTime now, OffsetDateTime sinceWindow, OffsetDateTime sinceWeek) {
         record RawCounts(long total, long newInWindow, long newThisWeek, long googleLinked, long deactivated) {}
         RawCounts raw = db.sql("""
@@ -87,7 +102,7 @@ public class AdminMonitoringService {
             .query(Long.class)
             .single();
 
-        long activePremium = safeLong("""
+        long activePremium = safeLong("active_premium", """
             SELECT COUNT(DISTINCT user_id)
             FROM billing.subscriptions
             WHERE status = 'ACTIVE' AND starts_at <= :now AND ends_at > :now
@@ -109,49 +124,49 @@ public class AdminMonitoringService {
         OffsetDateTime sinceWeek,
         OffsetDateTime sinceWindow
     ) {
-        long dau = safeLong("""
+        long dau = safeLong("dau", """
             SELECT COUNT(DISTINCT user_id)
             FROM analytics.learning_events
             WHERE occurred_at >= :since
             """, Map.of("since", sinceToday));
 
-        long wau = safeLong("""
+        long wau = safeLong("wau", """
             SELECT COUNT(DISTINCT user_id)
             FROM analytics.learning_events
             WHERE occurred_at >= :since
             """, Map.of("since", sinceWeek));
 
-        long activeInWindow = safeLong("""
+        long activeInWindow = safeLong("active_in_window", """
             SELECT COUNT(DISTINCT user_id)
             FROM analytics.learning_events
             WHERE occurred_at >= :since
             """, Map.of("since", sinceWindow));
 
-        long totalEvents = safeLong("""
+        long totalEvents = safeLong("total_events", """
             SELECT COUNT(*)
             FROM analytics.learning_events
             WHERE occurred_at >= :since
             """, Map.of("since", sinceWindow));
 
-        long examAttempts = safeLong("""
+        long examAttempts = safeLong("exam_attempts", """
             SELECT COUNT(*)
             FROM exam.attempts
             WHERE started_at >= :since
             """, Map.of("since", sinceWindow));
 
-        long writingAttempts = safeLong("""
+        long writingAttempts = safeLong("writing_attempts", """
             SELECT COUNT(*)
             FROM writing.attempts
             WHERE started_at >= :since
             """, Map.of("since", sinceWindow));
 
-        long speakingAttempts = safeLong("""
+        long speakingAttempts = safeLong("speaking_attempts", """
             SELECT COUNT(*)
             FROM speaking.attempts
             WHERE created_at >= :since
             """, Map.of("since", sinceWindow));
 
-        long workplaceSessions = safeLong("""
+        long workplaceSessions = safeLong("workplace_sessions", """
             SELECT COUNT(*)
             FROM workplace.sessions
             WHERE created_at >= :since
@@ -171,86 +186,107 @@ public class AdminMonitoringService {
 
     private List<DailyPoint> loadDailySeries(LocalDate startLocal, int days, OffsetDateTime sinceWindow) {
         Map<LocalDate, long[]> buckets = new LinkedHashMap<>();
-        // index 0: signups, 1: learningEvents, 2: paidOrders, 3: revenueVnd
-        Map<LocalDate, java.util.Set<String>> activeUsersByDay = new HashMap<>();
+        // index 0: signups, 1: activeLearners, 2: learningEvents, 3: paidOrders, 4: revenueVnd
         for (int i = 0; i < days; i++) {
-            LocalDate day = startLocal.plusDays(i);
-            buckets.put(day, new long[4]);
-            activeUsersByDay.put(day, new java.util.HashSet<>());
+            buckets.put(startLocal.plusDays(i), new long[5]);
         }
 
-        // Signups
+        // Signups aggregated in SQL by local day
         try {
-            List<OffsetDateTime> signupTimes = db.sql("""
-                SELECT created_at FROM auth.users WHERE created_at >= :since
-                """)
+            String dayExpr = localDayExpr("created_at");
+            record SignupBucket(String dayKey, long count) {}
+            List<SignupBucket> rows = db.sql(
+                "SELECT " + dayExpr + " AS day_key, COUNT(*) AS cnt "
+                    + "FROM auth.users WHERE created_at >= :since GROUP BY " + dayExpr
+            )
                 .param("since", sinceWindow)
-                .query((rs, rowNum) -> readOffsetDateTime(rs.getObject("created_at")))
+                .query((rs, rowNum) -> new SignupBucket(rs.getString("day_key"), rs.getLong("cnt")))
                 .list();
-            for (OffsetDateTime ts : signupTimes) {
-                if (ts == null) continue;
-                LocalDate day = ts.atZoneSameInstant(MONITOR_ZONE).toLocalDate();
-                long[] b = buckets.get(day);
-                if (b != null) b[0]++;
+            for (SignupBucket row : rows) {
+                LocalDate day = parseDayKey(row.dayKey());
+                long[] b = day == null ? null : buckets.get(day);
+                if (b != null) b[0] = row.count();
             }
-        } catch (DataAccessException ignored) {}
+        } catch (DataAccessException e) {
+            log.warn("Admin monitoring daily signups query failed: {}", e.getMessage());
+        }
 
-        // Learning events & daily active learners
+        // Learning events & daily active learners aggregated in SQL by local day
         try {
-            record EventRow(String userId, OffsetDateTime occurredAt) {}
-            List<EventRow> events = db.sql("""
-                SELECT user_id, occurred_at FROM analytics.learning_events WHERE occurred_at >= :since
-                """)
+            String dayExpr = localDayExpr("occurred_at");
+            record EventBucket(String dayKey, long events, long learners) {}
+            List<EventBucket> rows = db.sql(
+                "SELECT " + dayExpr + " AS day_key, COUNT(*) AS events_cnt, COUNT(DISTINCT user_id) AS learners_cnt "
+                    + "FROM analytics.learning_events WHERE occurred_at >= :since GROUP BY " + dayExpr
+            )
                 .param("since", sinceWindow)
-                .query((rs, rowNum) -> new EventRow(rs.getString("user_id"), readOffsetDateTime(rs.getObject("occurred_at"))))
+                .query((rs, rowNum) -> new EventBucket(
+                    rs.getString("day_key"),
+                    rs.getLong("events_cnt"),
+                    rs.getLong("learners_cnt")
+                ))
                 .list();
-            for (EventRow ev : events) {
-                if (ev.occurredAt() == null) continue;
-                LocalDate day = ev.occurredAt().atZoneSameInstant(MONITOR_ZONE).toLocalDate();
-                long[] b = buckets.get(day);
+            for (EventBucket row : rows) {
+                LocalDate day = parseDayKey(row.dayKey());
+                long[] b = day == null ? null : buckets.get(day);
                 if (b != null) {
-                    b[1]++;
-                    activeUsersByDay.get(day).add(ev.userId());
+                    b[1] = row.learners();
+                    b[2] = row.events();
                 }
             }
-        } catch (DataAccessException ignored) {}
+        } catch (DataAccessException e) {
+            log.warn("Admin monitoring daily learning events query failed: {}", e.getMessage());
+        }
 
-        // Paid orders & revenue
+        // Paid orders & revenue aggregated in SQL by local day
         try {
-            record OrderRow(OffsetDateTime paidAt, long amountVnd) {}
-            List<OrderRow> orders = db.sql("""
-                SELECT paid_at, amount_vnd
-                FROM billing.orders
-                WHERE status = 'PAID' AND paid_at >= :since
-                """)
+            String dayExpr = localDayExpr("paid_at");
+            record OrderBucket(String dayKey, long orders, long revenueVnd) {}
+            List<OrderBucket> rows = db.sql(
+                "SELECT " + dayExpr + " AS day_key, COUNT(*) AS orders_cnt, COALESCE(SUM(amount_vnd), 0) AS revenue_vnd "
+                    + "FROM billing.orders WHERE status = 'PAID' AND paid_at >= :since GROUP BY " + dayExpr
+            )
                 .param("since", sinceWindow)
-                .query((rs, rowNum) -> new OrderRow(readOffsetDateTime(rs.getObject("paid_at")), rs.getLong("amount_vnd")))
+                .query((rs, rowNum) -> new OrderBucket(
+                    rs.getString("day_key"),
+                    rs.getLong("orders_cnt"),
+                    rs.getLong("revenue_vnd")
+                ))
                 .list();
-            for (OrderRow o : orders) {
-                if (o.paidAt() == null) continue;
-                LocalDate day = o.paidAt().atZoneSameInstant(MONITOR_ZONE).toLocalDate();
-                long[] b = buckets.get(day);
+            for (OrderBucket row : rows) {
+                LocalDate day = parseDayKey(row.dayKey());
+                long[] b = day == null ? null : buckets.get(day);
                 if (b != null) {
-                    b[2]++;
-                    b[3] += o.amountVnd();
+                    b[3] = row.orders();
+                    b[4] = row.revenueVnd();
                 }
             }
-        } catch (DataAccessException ignored) {}
+        } catch (DataAccessException e) {
+            log.warn("Admin monitoring daily paid orders query failed: {}", e.getMessage());
+        }
 
         List<DailyPoint> series = new ArrayList<>(days);
         for (Map.Entry<LocalDate, long[]> entry : buckets.entrySet()) {
-            LocalDate day = entry.getKey();
             long[] b = entry.getValue();
             series.add(new DailyPoint(
-                day.toString(),
+                entry.getKey().toString(),
                 b[0],
-                activeUsersByDay.get(day).size(),
                 b[1],
                 b[2],
-                b[3]
+                b[3],
+                b[4]
             ));
         }
         return series;
+    }
+
+    private static LocalDate parseDayKey(String raw) {
+        if (raw == null || raw.isBlank()) return null;
+        try {
+            return LocalDate.parse(raw.trim());
+        } catch (Exception ex) {
+            return null;
+        }
     }
 
     private List<DomainActivity> loadDomainActivity(OffsetDateTime sinceWindow) {
@@ -280,29 +316,30 @@ public class AdminMonitoringService {
                 })
                 .list();
         } catch (DataAccessException e) {
+            log.warn("Admin monitoring domain activity query failed: {}", e.getMessage());
             return List.of();
         }
     }
 
     private ContentInventory loadContentInventory() {
         return new ContentInventory(
-            safeLong("SELECT COUNT(*) FROM vocabulary.books", Map.of()),
-            safeLong("SELECT COUNT(*) FROM vocabulary.words", Map.of()),
-            safeLong("SELECT COUNT(*) FROM grammar.books", Map.of()),
-            safeLong("SELECT COUNT(*) FROM grammar.patterns", Map.of()),
-            safeLong("SELECT COUNT(*) FROM grammar.exercises", Map.of()),
-            safeLong("SELECT COUNT(*) FROM grammar.mcq_questions WHERE published = true", Map.of()),
-            safeLong("SELECT COUNT(*) FROM listening.videos", Map.of()),
-            safeLong("SELECT COUNT(*) FROM listening.video_cues WHERE active = true", Map.of()),
-            safeLong("SELECT COUNT(*) FROM listening.video_cue_flags", Map.of())
-                + safeLong("SELECT COUNT(*) FROM listening.audio_cue_flags", Map.of()),
-            safeLong("SELECT COUNT(*) FROM exam.tests WHERE published = true AND archived_at IS NULL", Map.of()),
-            safeLong("SELECT COUNT(*) FROM exam.tests WHERE archived_at IS NULL", Map.of()),
-            safeLong("SELECT COUNT(*) FROM exam.questions", Map.of()),
-            safeLong("SELECT COUNT(*) FROM writing.prompts WHERE published = true AND archived_at IS NULL", Map.of()),
-            safeLong("SELECT COUNT(*) FROM speaking.prompts WHERE published = true", Map.of()),
-            safeLong("SELECT COUNT(*) FROM workplace.scenarios WHERE active = true", Map.of()),
-            safeLong("SELECT COUNT(*) FROM assessment.diagnostic_questions WHERE active = true AND archived_at IS NULL", Map.of())
+            safeLong("vocab_books", "SELECT COUNT(*) FROM vocabulary.books", Map.of()),
+            safeLong("vocab_words", "SELECT COUNT(*) FROM vocabulary.words", Map.of()),
+            safeLong("grammar_books", "SELECT COUNT(*) FROM grammar.books", Map.of()),
+            safeLong("grammar_patterns", "SELECT COUNT(*) FROM grammar.patterns", Map.of()),
+            safeLong("grammar_exercises", "SELECT COUNT(*) FROM grammar.exercises", Map.of()),
+            safeLong("grammar_mcq", "SELECT COUNT(*) FROM grammar.mcq_questions WHERE published = true", Map.of()),
+            safeLong("listening_videos", "SELECT COUNT(*) FROM listening.videos", Map.of()),
+            safeLong("listening_cues", "SELECT COUNT(*) FROM listening.video_cues WHERE active = true", Map.of()),
+            safeLong("listening_video_flags", "SELECT COUNT(*) FROM listening.video_cue_flags", Map.of())
+                + safeLong("listening_audio_flags", "SELECT COUNT(*) FROM listening.audio_cue_flags", Map.of()),
+            safeLong("exam_tests_published", "SELECT COUNT(*) FROM exam.tests WHERE published = true AND archived_at IS NULL", Map.of()),
+            safeLong("exam_tests_total", "SELECT COUNT(*) FROM exam.tests WHERE archived_at IS NULL", Map.of()),
+            safeLong("exam_questions", "SELECT COUNT(*) FROM exam.questions", Map.of()),
+            safeLong("writing_prompts", "SELECT COUNT(*) FROM writing.prompts WHERE published = true AND archived_at IS NULL", Map.of()),
+            safeLong("speaking_prompts", "SELECT COUNT(*) FROM speaking.prompts WHERE published = true", Map.of()),
+            safeLong("workplace_scenarios", "SELECT COUNT(*) FROM workplace.scenarios WHERE active = true", Map.of()),
+            safeLong("diagnostic_questions", "SELECT COUNT(*) FROM assessment.diagnostic_questions WHERE active = true AND archived_at IS NULL", Map.of())
         );
     }
 
@@ -341,6 +378,7 @@ public class AdminMonitoringService {
                 ))
                 .list();
         } catch (DataAccessException e) {
+            log.warn("Admin monitoring recent orders query failed: {}", e.getMessage());
             return List.of();
         }
     }
@@ -381,11 +419,12 @@ public class AdminMonitoringService {
                 ))
                 .list();
         } catch (DataAccessException e) {
+            log.warn("Admin monitoring top learners query failed: {}", e.getMessage());
             return List.of();
         }
     }
 
-    private long safeLong(String sql, Map<String, Object> params) {
+    private long safeLong(String metric, String sql, Map<String, Object> params) {
         try {
             var spec = db.sql(sql);
             for (Map.Entry<String, Object> entry : params.entrySet()) {
@@ -394,6 +433,7 @@ public class AdminMonitoringService {
             Long value = spec.query(Long.class).single();
             return value == null ? 0L : value;
         } catch (DataAccessException e) {
+            log.warn("Admin monitoring metric '{}' query failed: {}", metric, e.getMessage());
             return 0L;
         }
     }

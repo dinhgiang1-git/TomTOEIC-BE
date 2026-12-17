@@ -52,6 +52,23 @@ app:
     api-key: ${GRAMMAR_AI_API_KEY:${OPENAI_API_KEY:}}
     model: ${GRAMMAR_AI_MODEL:}
 
+  security:
+    hmac-secret: ${APP_SECURITY_HMAC_SECRET:}
+
+  dictionary-ai:
+    enabled: ${APP_DICTIONARY_AI_ENABLED:false}
+    provider: ${APP_DICTIONARY_AI_PROVIDER:}
+    model: ${APP_DICTIONARY_AI_MODEL:}
+    api-key: ${APP_DICTIONARY_AI_API_KEY:}
+
+  rate-limit:
+    enabled: ${APP_RATE_LIMIT_ENABLED:true}
+    auth-per-minute: ${APP_RATE_LIMIT_AUTH_PER_MINUTE:20}
+    public-per-minute: ${APP_RATE_LIMIT_PUBLIC_PER_MINUTE:60}
+
+  leaderboard:
+    cache-ttl: ${APP_LEADERBOARD_CACHE_TTL:30s}
+
   analytics:
     strict: false
 
@@ -61,7 +78,7 @@ app:
     payos-checksum-key: ${PAYOS_CHECKSUM_KEY:}
     payos-base-url: ${PAYOS_BASE_URL:https://api-merchant.payos.vn}
     webhook-secret: ${BILLING_WEBHOOK_SECRET:}
-    stub-mode: ${BILLING_STUB_MODE:}
+    stub-mode: ${BILLING_STUB_MODE:false}
     return-url: ${BILLING_RETURN_URL:http://localhost:3000/nang-cap?status=success}
     cancel-url: ${BILLING_CANCEL_URL:http://localhost:3000/nang-cap?status=cancel}
     order-expiry-minutes: ${BILLING_ORDER_EXPIRY_MINUTES:30}
@@ -77,3 +94,15 @@ billing:
   credits-v3: ${BILLING_CREDITS_V3:true}
   content-v2: ${BILLING_CONTENT_V2:true}
   require-ai-login: ${BILLING_REQUIRE_AI_LOGIN:true}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+  endpoint:
+    health:
+      show-details: when_authorized
+  health:
+    mail:
+      enabled: false

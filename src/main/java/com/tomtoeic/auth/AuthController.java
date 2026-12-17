@@ -38,7 +38,8 @@ public class AuthController {
     User me(@AuthenticationPrincipal Jwt jwt,HttpServletResponse res) { res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store"); return service.user(jwt.getSubject()); }
     @PostMapping("/password") @ResponseStatus(HttpStatus.NO_CONTENT)
     void password(@Valid @RequestBody Password body,@AuthenticationPrincipal Jwt jwt,HttpServletResponse res) {
-        service.setPassword(jwt.getSubject(),body); res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");
+        service.setPassword(jwt.getSubject(),body); res.addHeader(HttpHeaders.SET_COOKIE,cookie("",0));
+        res.setHeader(HttpHeaders.CACHE_CONTROL,"no-store");
     }
     @PostMapping("/deactivate") @ResponseStatus(HttpStatus.NO_CONTENT)
     void deactivate(@AuthenticationPrincipal Jwt jwt,HttpServletResponse res) {

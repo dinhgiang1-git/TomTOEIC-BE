@@ -2,9 +2,11 @@ package com.tomtoeic.grammar;
 
 import com.fasterxml.jackson.databind.*;
 import com.tomtoeic.common.DecisionClient;
+import com.tomtoeic.common.LlmClient;
 import java.net.URI;
 import java.time.Duration;
 import java.util.*;
+import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.*;
 import org.springframework.boot.autoconfigure.condition.ConditionalOnProperty;
 import org.springframework.stereotype.Component;
@@ -28,6 +30,7 @@ public class GeminiDecisionGrammarTranslationAi implements GrammarTranslationAi 
 
     @Autowired
     public GeminiDecisionGrammarTranslationAi(ObjectMapper json, DecisionClient client,
+            ObjectProvider<LlmClient> llmProvider,
             @Value("${app.grammar-ai.enabled:false}") boolean enabled,
             @Value("${app.grammar-ai.gemini-api-key:}") String key,
             @Value("${app.grammar-ai.model:}") String model,
@@ -38,8 +41,8 @@ public class GeminiDecisionGrammarTranslationAi implements GrammarTranslationAi 
             @Value("${app.grammar-ai.reject:0.05}") double reject) {
         this(client, model, provider, secondary, accept, reject,
             switch (provider) {
-                case "gemini" -> new GeminiGrammarTranslationAi(json, enabled, key, secondary);
-                case "openai" -> new OpenAiGrammarTranslationAi(json, enabled, openAiKey, secondary);
+                case "gemini" -> new GeminiGrammarTranslationAi(json, llmProvider.getIfAvailable(LlmClient::sharedDefault), enabled, key, secondary, LlmClient.geminiGenerateUri(secondary), Duration.ofSeconds(12));
+                case "openai" -> new OpenAiGrammarTranslationAi(json, llmProvider.getIfAvailable(LlmClient::sharedDefault), enabled, openAiKey, secondary, LlmClient.OPENAI_RESPONSES_URI, Duration.ofSeconds(12));
                 case "none" -> null;
                 default -> throw new IllegalArgumentException("Unknown grammar decision fallback");
             });

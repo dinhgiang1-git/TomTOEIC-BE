@@ -10,15 +10,22 @@ import java.time.ZoneOffset;
 import java.util.List;
 import java.util.Locale;
 import java.util.Optional;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.dao.DuplicateKeyException;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.stereotype.Service;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.TransactionDefinition;
 import org.springframework.transaction.annotation.Transactional;
+import org.springframework.transaction.support.TransactionTemplate;
 import org.springframework.web.server.ResponseStatusException;
 
 @Service
 public class GrowthService {
+    private static final Logger log = LoggerFactory.getLogger(GrowthService.class);
     public static final int REFERRER_REWARD_DAYS = 7;
     public static final int REFEREE_REWARD_DAYS = 3;
     public static final int REFERRER_ANNUAL_CAP_DAYS = 90;
@@ -28,12 +35,23 @@ public class GrowthService {
 
     private final JdbcClient db;
     private final BillingService billing;
+    private final BillingAccountLedger ledger;
     private final Clock clock;
+    private final TransactionTemplate nestedTx;
 
-    public GrowthService(JdbcClient db, BillingService billing, @Qualifier("learningClock") Clock clock) {
+    public GrowthService(
+        JdbcClient db,
+        BillingService billing,
+        BillingAccountLedger ledger,
+        @Qualifier("learningClock") Clock clock,
+        PlatformTransactionManager txManager
+    ) {
         this.db = db;
         this.billing = billing;
+        this.ledger = ledger;
         this.clock = clock;
+        this.nestedTx = new TransactionTemplate(txManager);
+        this.nestedTx.setPropagationBehavior(TransactionDefinition.PROPAGATION_NESTED);
     }
 
     public record MyReferralView(
@@ -115,7 +133,7 @@ public class GrowthService {
             .param("u", userId).query(String.class).optional();
         if (existing.isPresent()) return existing.get();
 
-        db.sql("SELECT id FROM auth.users WHERE id = :u FOR UPDATE").param("u", userId).query(String.class).single();
+        ledger.lockUser(userId);
         existing = db.sql("SELECT code FROM billing.referral_codes WHERE user_id = :u")
             .param("u", userId).query(String.class).optional();
         if (existing.isPresent()) return existing.get();
@@ -123,12 +141,12 @@ public class GrowthService {
         Instant now = clock.instant();
         for (int attempt = 0; attempt < 10; attempt++) {
             String candidate = randomCode("TOM");
-            Integer taken = db.sql("SELECT count(*) FROM billing.referral_codes WHERE code = :c")
-                .param("c", candidate).query(Integer.class).single();
-            if (taken == 0) {
-                db.sql("INSERT INTO billing.referral_codes(user_id, code, created_at) VALUES(:u, :c, :at)")
-                    .param("u", userId).param("c", candidate).param("at", now.atOffset(ZoneOffset.UTC)).update();
+            try {
+                nestedTx.executeWithoutResult(status -> db.sql("INSERT INTO billing.referral_codes(user_id, code, created_at) VALUES(:u, :c, :at)")
+                    .param("u", userId).param("c", candidate).param("at", now.atOffset(ZoneOffset.UTC)).update());
                 return candidate;
+            } catch (DuplicateKeyException dup) {
+                log.warn("BILLING_AUDIT event=referral_code_collision userId={} attempt={}", userId, attempt + 1);
             }
         }
         throw new IllegalStateException("Không thể tạo mã giới thiệu duy nhất.");
@@ -227,7 +245,23 @@ public class GrowthService {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Vui lòng nhập mã giới thiệu.");
         }
         String code = rawCode.trim().toUpperCase(Locale.ROOT);
-        db.sql("SELECT id FROM auth.users WHERE id = :u FOR UPDATE").param("u", refereeId).query(String.class).single();
+
+        // Non-locking lookup of referrerId first so BOTH auth.users rows are locked in ascending id order
+        // BEFORE locking/modifying billing.referrals or computing referrer's 90-day annual cap.
+        Optional<String> referrerOpt = db.sql("""
+                SELECT rc.user_id FROM billing.referral_codes rc
+                JOIN auth.users u ON u.id = rc.user_id
+                WHERE rc.code = :c AND u.deactivated_at IS NULL
+                """).param("c", code).query(String.class).optional();
+        if (referrerOpt.isEmpty()) {
+            throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Mã giới thiệu không tồn tại.");
+        }
+        String referrerId = referrerOpt.get();
+        if (referrerId.equals(refereeId)) {
+            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Bạn không thể tự nhập mã giới thiệu của chính mình.");
+        }
+
+        ledger.lockUsersInOrder(refereeId, referrerId);
 
         Optional<String> existing = db.sql("SELECT status FROM billing.referrals WHERE referee_user_id = :u")
             .param("u", refereeId).query(String.class).optional();
@@ -245,17 +279,10 @@ public class GrowthService {
             );
         }
 
-        Optional<String> referrerOpt = db.sql("""
-                SELECT rc.user_id FROM billing.referral_codes rc
-                JOIN auth.users u ON u.id = rc.user_id
-                WHERE rc.code = :c AND u.deactivated_at IS NULL
-                """).param("c", code).query(String.class).optional();
-        if (referrerOpt.isEmpty()) {
+        Long referrerActive = db.sql("SELECT COUNT(*) FROM auth.users WHERE id = :u AND deactivated_at IS NULL")
+            .param("u", referrerId).query(Long.class).single();
+        if (referrerActive == 0) {
             throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Mã giới thiệu không tồn tại.");
-        }
-        String referrerId = referrerOpt.get();
-        if (referrerId.equals(refereeId)) {
-            throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Bạn không thể tự nhập mã giới thiệu của chính mình.");
         }
 
         db.sql("""
@@ -278,7 +305,15 @@ public class GrowthService {
 
     @Transactional
     public ReferralActionResponse qualifyReferral(String refereeId) {
-        db.sql("SELECT id FROM auth.users WHERE id = :u FOR UPDATE").param("u", refereeId).query(String.class).single();
+        // Non-locking lookup of referrerId first so BOTH auth.users rows are locked in ascending id order
+        // BEFORE locking billing.referrals and reading earnedLastYear against the 90-day annual cap.
+        String referrerId = db.sql("SELECT referrer_user_id FROM billing.referrals WHERE referee_user_id = :u")
+            .param("u", refereeId)
+            .query(String.class)
+            .optional()
+            .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Bạn chưa áp dụng mã giới thiệu nào."));
+
+        ledger.lockUsersInOrder(refereeId, referrerId);
         return qualifyIfEligible(refereeId, clock.instant());
     }
 
@@ -313,7 +348,7 @@ public class GrowthService {
             );
         }
 
-        // Check referrer's annual cap (90 days / 365 days)
+        // Referrer's auth.users row is already locked in ascending id order before reading earnedLastYear.
         Instant yearAgo = now.minus(Duration.ofDays(365));
         int earnedLastYear = db.sql("""
                 SELECT COALESCE(SUM(referrer_reward_days), 0)
@@ -337,6 +372,11 @@ public class GrowthService {
         if (grantReferrerDays > 0) {
             billing.grantBonusSubscription(ref.referrerId(), "INTENSIVE", 60, grantReferrerDays, now);
         }
+
+        log.info(
+            "BILLING_AUDIT event=referral_qualified referralId={} refereeId={} referrerId={} refereeDays={} referrerDays={}",
+            ref.id(), refereeId, ref.referrerId(), ref.refereeDays(), grantReferrerDays
+        );
 
         return new ReferralActionResponse(
             "QUALIFIED", true, ref.refereeDays(), grantReferrerDays,
@@ -390,7 +430,7 @@ public class GrowthService {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Vui lòng nhập mã quà tặng.");
         }
         String code = rawCode.trim().toUpperCase(Locale.ROOT);
-        db.sql("SELECT id FROM auth.users WHERE id = :u FOR UPDATE").param("u", userId).query(String.class).single();
+        ledger.lockUser(userId);
 
         record LockedGift(String id, String ownerId, String passType, int durationDays, String status, Instant expiresAt) {}
         LockedGift gift = db.sql("""
@@ -445,6 +485,10 @@ public class GrowthService {
                 """).param("u", userId).param("at", now.atOffset(ZoneOffset.UTC)).param("id", gift.id()).update();
 
         var sub = billing.grantBonusSubscription(userId, "INTENSIVE", 60, gift.durationDays(), now);
+        log.info(
+            "BILLING_AUDIT event=gift_pass_redeemed giftId={} userId={} ownerId={} passType={} durationDays={}",
+            gift.id(), userId, gift.ownerId(), gift.passType(), gift.durationDays()
+        );
         return new RedeemGiftResponse(code, gift.passType(), gift.durationDays(), sub, billing.entitlementOf(userId));
     }
 }

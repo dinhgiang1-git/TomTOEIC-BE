@@ -1,16 +1,14 @@
 package com.tomtoeic.workplace;
 
 import com.fasterxml.jackson.databind.*;
+import com.tomtoeic.common.LlmClient;
 import com.tomtoeic.listening.DictationDiff;
 import java.net.URI;
-import java.net.http.*;
 import java.text.Normalizer;
 import java.time.Duration;
 import java.util.*;
-import java.util.concurrent.CompletableFuture;
-import java.util.concurrent.TimeUnit;
 import java.util.regex.Pattern;
-import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.ObjectProvider;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
@@ -72,7 +70,7 @@ public class WorkplaceAiEngine {
     private final URI openAiEndpoint;
     private final URI geminiEndpoint;
     private final Duration timeout;
-    private final HttpClient client;
+    private final LlmClient llm;
 
     @Autowired
     private com.tomtoeic.common.DecisionClient decisions;
@@ -80,6 +78,7 @@ public class WorkplaceAiEngine {
     @Autowired
     public WorkplaceAiEngine(
         ObjectMapper json,
+        ObjectProvider<LlmClient> llmProvider,
         @Value("${app.grammar-ai.enabled:false}") boolean enabled,
         @Value("${app.grammar-ai.provider:openai}") String provider,
         @Value("${app.grammar-ai.api-key:}") String openAiKey,
@@ -88,15 +87,36 @@ public class WorkplaceAiEngine {
     ) {
         this(
             json,
+            llmProvider.getIfAvailable(LlmClient::sharedDefault),
             enabled,
             "gemini-decision".equals(provider) ? "gemini" : provider,
             openAiKey,
             geminiKey,
-            generationModel(provider,model),
-            URI.create("https://api.openai.com/v1/responses"),
-            model != null && model.matches("gemini-[a-zA-Z0-9.-]+")
-                ? URI.create("https://generativelanguage.googleapis.com/v1beta/models/" + generationModel(provider,model) + ":generateContent")
-                : null,
+            generationModel(provider, model),
+            LlmClient.OPENAI_RESPONSES_URI,
+            LlmClient.geminiGenerateUri(generationModel(provider, model)),
+            Duration.ofSeconds(14)
+        );
+    }
+
+    public WorkplaceAiEngine(
+        ObjectMapper json,
+        boolean enabled,
+        String provider,
+        String openAiKey,
+        String geminiKey,
+        String model
+    ) {
+        this(
+            json,
+            LlmClient.newIsolated(),
+            enabled,
+            "gemini-decision".equals(provider) ? "gemini" : provider,
+            openAiKey,
+            geminiKey,
+            generationModel(provider, model),
+            LlmClient.OPENAI_RESPONSES_URI,
+            LlmClient.geminiGenerateUri(generationModel(provider, model)),
             Duration.ofSeconds(14)
         );
     }
@@ -112,7 +132,23 @@ public class WorkplaceAiEngine {
         URI geminiEndpoint,
         Duration timeout
     ) {
+        this(json, LlmClient.newIsolated(), enabled, provider, openAiKey, geminiKey, model, openAiEndpoint, geminiEndpoint, timeout);
+    }
+
+    WorkplaceAiEngine(
+        ObjectMapper json,
+        LlmClient llm,
+        boolean enabled,
+        String provider,
+        String openAiKey,
+        String geminiKey,
+        String model,
+        URI openAiEndpoint,
+        URI geminiEndpoint,
+        Duration timeout
+    ) {
         this.json = json;
+        this.llm = llm == null ? LlmClient.sharedDefault() : llm;
         this.enabled = enabled;
         this.provider = provider == null ? "openai" : provider.trim().toLowerCase(Locale.ROOT);
         this.openAiKey = openAiKey;
@@ -121,10 +157,6 @@ public class WorkplaceAiEngine {
         this.openAiEndpoint = openAiEndpoint;
         this.geminiEndpoint = geminiEndpoint;
         this.timeout = timeout;
-        this.client = HttpClient.newBuilder()
-            .connectTimeout(Duration.ofSeconds(4))
-            .followRedirects(HttpClient.Redirect.NEVER)
-            .build();
     }
 
     // Decisions scores the completed conversation. Intermediate turns and exam
@@ -437,9 +469,10 @@ public class WorkplaceAiEngine {
     }
 
     private Optional<String> invokeProvider(String instructions, String userJson, String schemaName, Map<String, Object> schema, int maxTokens) {
-        CompletableFuture<HttpResponse<byte[]>> future = null;
         try {
-            HttpRequest request;
+            URI endpoint;
+            Map<String, String> headers;
+            Map<String, Object> payload;
             if ("gemini".equals(provider)) {
                 Map<String, Object> generation = new HashMap<>();
                 generation.put("responseMimeType", "application/json");
@@ -448,19 +481,15 @@ public class WorkplaceAiEngine {
                 if (!model.startsWith("gemini-2.")) {
                     generation.put("thinkingConfig", Map.of("thinkingLevel", "MINIMAL"));
                 }
-                var payload = Map.of(
+                payload = Map.of(
                     "systemInstruction", Map.of("parts", List.of(Map.of("text", instructions))),
                     "contents", List.of(Map.of("role", "user", "parts", List.of(Map.of("text", userJson)))),
                     "generationConfig", generation
                 );
-                request = HttpRequest.newBuilder(geminiEndpoint)
-                    .timeout(timeout)
-                    .header("x-goog-api-key", geminiKey)
-                    .header("Content-Type", "application/json")
-                    .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload)))
-                    .build();
+                endpoint = geminiEndpoint;
+                headers = Map.of("x-goog-api-key", geminiKey);
             } else {
-                var payload = Map.of(
+                payload = Map.of(
                     "model", model,
                     "store", false,
                     "max_output_tokens", maxTokens,
@@ -468,28 +497,17 @@ public class WorkplaceAiEngine {
                     "input", List.of(Map.of("role", "user", "content", userJson)),
                     "text", Map.of("format", Map.of("type", "json_schema", "name", schemaName, "strict", true, "schema", schema))
                 );
-                request = HttpRequest.newBuilder(openAiEndpoint)
-                    .timeout(timeout)
-                    .header("Authorization", "Bearer " + openAiKey)
-                    .header("Content-Type", "application/json")
-                    .POST(HttpRequest.BodyPublishers.ofString(json.writeValueAsString(payload)))
-                    .build();
+                endpoint = openAiEndpoint;
+                headers = Map.of("Authorization", "Bearer " + openAiKey);
             }
-            future = client.sendAsync(request, HttpResponse.BodyHandlers.ofByteArray());
-            HttpResponse<byte[]> response = future.get(timeout.toMillis(), TimeUnit.MILLISECONDS);
-            if (response.statusCode() != 200 || response.body().length > 131072) {
-                LoggerFactory.getLogger(getClass()).warn("Workplace AI provider unavailable (HTTP {})", response.statusCode());
-                return Optional.empty();
-            }
-            JsonNode tree = com.tomtoeic.billing.ProviderMeter.record(schemaName,model,json.readTree(response.body()));
+            Optional<byte[]> response = llm.postJson(
+                provider, schemaName, endpoint, headers, json.writeValueAsBytes(payload), timeout, 131072
+            );
+            if (response.isEmpty()) return Optional.empty();
+            JsonNode tree = com.tomtoeic.billing.ProviderMeter.record(schemaName, model, json.readTree(response.get()));
             return "gemini".equals(provider) ? extractGeminiText(tree) : extractOpenAiText(tree);
-        } catch (InterruptedException ex) {
-            Thread.currentThread().interrupt();
-            return Optional.empty();
         } catch (Exception ex) {
             return Optional.empty();
-        } finally {
-            if (future != null && !future.isDone()) future.cancel(true);
         }
     }
 

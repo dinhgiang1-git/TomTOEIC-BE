@@ -133,4 +133,26 @@ class ListeningApiIntegrationTest {
 
     @Test void hintIsOneWordNoReferenceAndValidatesContentVersionMembership()throws Exception{String v=version();var request=json.createObjectNode().put("contentVersion",v).put("answer","My wrong");String url=segmentPath()+"/hint";var hint=body(mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isOk()).andReturn());assertThat(hint.path("position").asInt()).isEqualTo(1);assertThat(hint.path("nextWord").asText()).isEqualTo("friend");assertThat(hint.toString()).doesNotContain("referenceText","translation","words","My friend is here");request.put("answer","My friend is here.");mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isOk()).andExpect(jsonPath("$.nextWord").doesNotExist());request.put("contentVersion","0".repeat(64));mvc.perform(post(url).contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isConflict());request.put("contentVersion",v);mvc.perform(post("/api/listening/lessons/"+otherUnit+"/segments/"+word+"/hint").contentType(MediaType.APPLICATION_JSON).content(request.toString())).andExpect(status().isNotFound());}
 
+    @Test void batchLessonsPageMatchesDetailContentVersionsExactly() throws Exception {
+        String word2 = id();
+        db.sql("INSERT INTO vocabulary.words(id,term,meaning_vi,example_en,example_vi) VALUES(:id,'team','nhóm','Our team met today.','Nhóm chúng tôi đã họp hôm nay.')")
+            .param("id", word2).update();
+        db.sql("INSERT INTO vocabulary.unit_words(id,unit_id,word_id,sort_order) VALUES(:id,:u,:w,0)")
+            .param("id", id()).param("u", otherUnit).param("w", word2).update();
+        db.sql("INSERT INTO vocabulary.word_audio(id,word_id,audio_kind,locale,voice_gender,audio_url) VALUES(:id,:w,'EXAMPLE','und','UNKNOWN','https://example.com/team.mp3')")
+            .param("id", id()).param("w", word2).update();
+        db.sql("INSERT INTO listening.audio_segment_words(word_id,source_text,words_json,provenance) VALUES(:id,'Our team met today.','[{\"text\":\"Our\"}]','qa')")
+            .param("id", word2).update();
+
+        JsonNode page = body(mvc.perform(get("/api/listening/lessons").param("channel", "TOEIC").param("level", "A1"))
+            .andExpect(status().isOk()).andReturn());
+        assertThat(page.path("total").asInt()).isEqualTo(2);
+        for (JsonNode item : page.path("items")) {
+            String lessonId = item.path("id").asText();
+            JsonNode detail = body(mvc.perform(get("/api/listening/lessons/" + lessonId)).andExpect(status().isOk()).andReturn());
+            assertThat(item.path("contentVersion").asText()).isEqualTo(detail.path("contentVersion").asText());
+            assertThat(item.path("segmentCount").asInt()).isEqualTo(detail.path("segmentCount").asInt());
+        }
+    }
+
 }

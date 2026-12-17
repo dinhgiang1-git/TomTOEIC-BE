@@ -43,11 +43,73 @@ public class ListeningContentService {
         from+=" AND lower(u.title) LIKE :q ESCAPE '!'";
         String search="%"+q.strip().toLowerCase(Locale.ROOT).replace("!","!!").replace("%","!%").replace("_","!_")+"%";
         var count=db.sql("SELECT count(*)"+from).param("q",search);
-        var query=db.sql("SELECT u.id"+from+" ORDER BY c.sort_order,b.sort_order,u.sort_order,u.id LIMIT :size OFFSET :offset")
+        var query=db.sql("SELECT u.id,u.slug,u.title,c.code AS channel,b.level_code AS level,b.slug AS book_slug"+from+" ORDER BY c.sort_order,b.sort_order,u.sort_order,u.id LIMIT :size OFFSET :offset")
             .param("q",search).param("size",size).param("offset",(long)page*size);
         if (channel!=null) {count.param("channel",channel);query.param("channel",channel);}
         if (level!=null) {count.param("level",level);query.param("level",level);}
-        return new Page<>(query.query(String.class).list().stream().map(id -> summary(content(id))).toList(),page,size,count.query(Long.class).single());
+        long total = count.query(Long.class).single();
+        List<LessonRow> lessonRows = query.query(LessonRow.class).list();
+        if (lessonRows.isEmpty()) {
+            return new Page<>(List.of(), page, size, total);
+        }
+
+        // Batch-fetch segments, audios, and prepared words across all lessons on the page (eliminates 4*N N+1 queries).
+        List<String> unitIds = lessonRows.stream().map(LessonRow::id).toList();
+        record UnitSegmentRow(String unitId, String id, int position, String textEn, String textVi) {}
+        var allSegmentRows = db.sql("""
+            SELECT uw.unit_id, w.id, uw.sort_order AS position, w.example_en AS text_en, w.example_vi AS text_vi
+            FROM vocabulary.unit_words uw JOIN vocabulary.words w ON w.id=uw.word_id
+            WHERE uw.unit_id IN (:unitIds) AND length(trim(coalesce(w.example_en,'')))>0 AND length(w.example_en)<=2000
+            AND EXISTS(SELECT 1 FROM vocabulary.word_audio a WHERE a.word_id=w.id AND a.audio_kind='EXAMPLE' AND length(trim(a.audio_url))>0)
+            ORDER BY uw.unit_id, uw.sort_order, uw.id
+            """).param("unitIds", unitIds).query(UnitSegmentRow.class).list();
+
+        Map<String, List<SegmentRow>> segmentsByUnit = new HashMap<>();
+        Set<String> allWordIds = new LinkedHashSet<>();
+        for (var r : allSegmentRows) {
+            segmentsByUnit.computeIfAbsent(r.unitId(), k -> new ArrayList<>())
+                .add(new SegmentRow(r.id(), r.position(), r.textEn(), r.textVi()));
+            allWordIds.add(r.id());
+        }
+
+        Map<String, List<Audio>> audiosByWord = new HashMap<>();
+        Map<String, List<List<String>>> preparedByWord = new HashMap<>();
+        if (!allWordIds.isEmpty()) {
+            List<String> wordIdList = List.copyOf(allWordIds);
+            var audios = db.sql("SELECT word_id,id,audio_url AS url,voice_gender AS gender,locale FROM vocabulary.word_audio WHERE word_id IN (:ids) AND audio_kind='EXAMPLE' AND length(trim(audio_url))>0 ORDER BY word_id,voice_gender,locale,id")
+                .param("ids", wordIdList).query(AudioRow.class).list();
+            for (var a : audios) {
+                audiosByWord.computeIfAbsent(a.wordId(), k -> new ArrayList<>())
+                    .add(new Audio(a.id(), a.url(), a.gender(), a.locale()));
+            }
+            var preparedRows = db.sql("SELECT word_id,source_text,words_json FROM listening.audio_segment_words WHERE word_id IN (:ids) ORDER BY word_id")
+                .param("ids", wordIdList)
+                .query((rs, i) -> List.of(rs.getString("word_id"), rs.getString("source_text"), rs.getString("words_json")))
+                .list();
+            for (var p : preparedRows) {
+                preparedByWord.computeIfAbsent(p.get(0), k -> new ArrayList<>()).add(p);
+            }
+        }
+
+        List<Lesson> summaries = new ArrayList<>(lessonRows.size());
+        for (LessonRow lesson : lessonRows) {
+            List<SegmentRow> rows = segmentsByUnit.getOrDefault(lesson.id(), List.of());
+            List<Segment> segments = new ArrayList<>(rows.size());
+            TreeSet<String> lessonWordIds = new TreeSet<>();
+            for (int i = 0; i < rows.size(); i++) {
+                String wordId = rows.get(i).id();
+                lessonWordIds.add(wordId);
+                segments.add(new Segment(wordId, i, List.copyOf(audiosByWord.getOrDefault(wordId, List.of()))));
+            }
+            List<List<String>> prepared = new ArrayList<>();
+            for (String wordId : lessonWordIds) {
+                List<List<String>> entries = preparedByWord.get(wordId);
+                if (entries != null) prepared.addAll(entries);
+            }
+            Content built = new Content(lesson, hash(List.of(rows, segments, prepared)), rows, List.copyOf(segments));
+            summaries.add(summary(built));
+        }
+        return new Page<>(summaries, page, size, total);
     }
     public Content content(String id) {
         LessonRow lesson=db.sql("""

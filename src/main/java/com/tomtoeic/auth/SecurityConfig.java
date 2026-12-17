@@ -4,7 +4,10 @@ import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.List;
 import javax.crypto.spec.SecretKeySpec;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.boot.web.servlet.FilterRegistrationBean;
 import org.springframework.context.annotation.*;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.http.HttpMethod;
@@ -19,10 +22,12 @@ import org.springframework.security.oauth2.jwt.*;
 import org.springframework.security.oauth2.server.resource.authentication.JwtAuthenticationToken;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.access.intercept.AuthorizationFilter;
+import org.springframework.security.web.authentication.logout.LogoutFilter;
 import org.springframework.web.cors.*;
 
 @Configuration
 public class SecurityConfig {
+    private static final Logger log = LoggerFactory.getLogger(SecurityConfig.class);
     @Bean SecretKeySpec jwtKey(AuthProperties p) {
         byte[] bytes = p.jwtSecret().getBytes(StandardCharsets.UTF_8);
         if (bytes.length < 32) throw new IllegalStateException("JWT_SECRET phải có ít nhất 32 byte.");
@@ -52,17 +57,28 @@ public class SecurityConfig {
         source.registerCorsConfiguration("/**", c); return source;
     }
     private boolean staffAccess(JdbcClient db, JwtAuthenticationToken jwt, String areaRole) {
-        return db.sql("""
+        boolean allowed = db.sql("""
             SELECT COUNT(*) FROM auth.users WHERE id=:id AND deactivated_at IS NULL
             AND role IN ('ADMIN', :areaRole)
             """).param("id", jwt.getToken().getSubject()).param("areaRole", areaRole)
             .query(Long.class).single() == 1;
+        if (!allowed) {
+            log.warn("auth.role.denied userId={} requiredRole={}", jwt.getToken().getSubject(), areaRole);
+        }
+        return allowed;
     }
 
-    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, JdbcClient db, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
+    @Bean FilterRegistrationBean<RateLimitFilter> rateLimitFilterRegistration(RateLimitFilter filter) {
+        FilterRegistrationBean<RateLimitFilter> reg = new FilterRegistrationBean<>(filter);
+        reg.setEnabled(false);
+        return reg;
+    }
+
+    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, JdbcClient db, RateLimitFilter rateLimitFilter, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
         return http.cors(c -> c.configurationSource(corsSource)).csrf(c -> c.disable())
             .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .requestCache(c -> c.disable())
+            .addFilterBefore(rateLimitFilter, LogoutFilter.class)
             // All cookie-changing requests must originate from the configured frontend.
             // This also blocks login CSRF; CORS alone does not reject simple cross-origin POSTs.
             .addFilterBefore(new TrustedOriginFilter(p), AuthorizationFilter.class)
@@ -88,7 +104,9 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.POST,"/api/billing/webhooks/payos").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/speaking/prompts","/api/speaking/prompts/*").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/workplace/scenarios").permitAll()
-                .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/error").permitAll()
+                .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/actuator/health", "/error").permitAll()
+                .requestMatchers("/actuator/**").access((authentication, request) -> new AuthorizationDecision(
+                    authentication.get() instanceof JwtAuthenticationToken jwt && staffAccess(db, jwt, "ADMIN")))
                 .requestMatchers("/api/admin/support/**").access((authentication, request) -> new AuthorizationDecision(
                     authentication.get() instanceof JwtAuthenticationToken jwt && staffAccess(db, jwt, "SUPPORT")))
                 .requestMatchers("/api/admin/assessment/questions/**", "/api/admin/exams/**",

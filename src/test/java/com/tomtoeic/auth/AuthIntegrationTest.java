@@ -30,24 +30,33 @@ class AuthIntegrationTest {
     private String token(MvcResult result) throws Exception { return json.readTree(result.getResponse().getContentAsString()).get("accessToken").asText(); }
     private Cookie cookie(MvcResult result) { return result.getResponse().getCookie("tomtoeic_refresh"); }
 
-    @Test void fourCharacterMinimumForRegistrationAndPasswordChange() throws Exception {
+    @Test void eightCharacterMinimumForRegistrationAndPasswordChange() throws Exception {
         String email = UUID.randomUUID() + "@example.com";
-        for (String password : new String[]{"123", "1211"}) {
-            var result = mvc.perform(post("/api/auth/register").header("Origin", ORIGIN)
-                .contentType(MediaType.APPLICATION_JSON)
-                .content(json.writeValueAsString(new AuthModels.Register(email, password, "Demo"))));
-            if (password.length() == 3) {
-                result.andExpect(status().isBadRequest());
-                continue;
-            }
-            String bearer = "Bearer " + token(result.andExpect(status().isCreated()).andReturn());
-            for (String next : new String[]{"456", "4567"}) {
-                mvc.perform(post("/api/auth/password").header("Origin", ORIGIN).header("Authorization", bearer)
-                    .contentType(MediaType.APPLICATION_JSON)
-                    .content(json.writeValueAsString(new AuthModels.Password(next, password))))
-                    .andExpect(next.length() == 3 ? status().isBadRequest() : status().isNoContent());
-            }
-        }
+        mvc.perform(post("/api/auth/register").header("Origin", ORIGIN)
+            .contentType(MediaType.APPLICATION_JSON)
+            .content(json.writeValueAsString(new AuthModels.Register(email, "1234567", "Demo"))))
+            .andExpect(status().isBadRequest())
+            .andExpect(jsonPath("$.detail").value(org.hamcrest.Matchers.containsString("8 ký tự")));
+
+        MvcResult created = mvc.perform(post("/api/auth/register").header("Origin", ORIGIN)
+            .contentType(MediaType.APPLICATION_JSON)
+            .content(json.writeValueAsString(new AuthModels.Register(email, "12345678", "Demo"))))
+            .andExpect(status().isCreated()).andReturn();
+        String bearer = "Bearer " + token(created);
+
+        mvc.perform(post("/api/auth/password").header("Origin", ORIGIN).header("Authorization", bearer)
+            .contentType(MediaType.APPLICATION_JSON)
+            .content(json.writeValueAsString(new AuthModels.Password("7654321", "12345678"))))
+            .andExpect(status().isBadRequest());
+
+        mvc.perform(post("/api/auth/password").header("Origin", ORIGIN).header("Authorization", bearer)
+            .contentType(MediaType.APPLICATION_JSON)
+            .content(json.writeValueAsString(new AuthModels.Password("87654321", "12345678"))))
+            .andExpect(status().isNoContent());
+
+        // Session must be revoked immediately on password change.
+        mvc.perform(get("/api/auth/me").header("Authorization", bearer)).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/refresh").header("Origin", ORIGIN).cookie(cookie(created))).andExpect(status().isUnauthorized());
     }
 
     @Test void adminOverviewRequiresCurrentDatabaseRole() throws Exception {
@@ -109,9 +118,41 @@ class AuthIntegrationTest {
         mvc.perform(post("/api/auth/password").header("Origin",ORIGIN).header("Authorization","Bearer "+token(account))
             .contentType(MediaType.APPLICATION_JSON).content("{\"password\":\"new-password-123\",\"currentPassword\":\"password-123\"}"))
             .andExpect(status().isNoContent());
+        mvc.perform(get("/api/auth/me").header("Authorization","Bearer "+token(account))).andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/refresh").header("Origin",ORIGIN).cookie(cookie(account))).andExpect(status().isUnauthorized());
         mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON).content(payload(email))).andExpect(status().isUnauthorized());
         mvc.perform(post("/api/auth/login").header("Origin",ORIGIN).contentType(MediaType.APPLICATION_JSON)
             .content(payload(email).replace("password-123","new-password-123"))).andExpect(status().isOk());
+    }
+    @Test void refreshTokenReuseRevokesActiveSession() throws Exception {
+        String email = UUID.randomUUID() + "@example.com";
+        MvcResult first = register(email);
+        MvcResult second = mvc.perform(post("/api/auth/refresh").header("Origin", ORIGIN).cookie(cookie(first)))
+            .andExpect(status().isOk()).andReturn();
+        // Replaying the already-rotated first refresh token must revoke the active session.
+        mvc.perform(post("/api/auth/refresh").header("Origin", ORIGIN).cookie(cookie(first)))
+            .andExpect(status().isUnauthorized());
+        mvc.perform(get("/api/auth/me").header("Authorization", "Bearer " + token(second)))
+            .andExpect(status().isUnauthorized());
+        mvc.perform(post("/api/auth/refresh").header("Origin", ORIGIN).cookie(cookie(second)))
+            .andExpect(status().isUnauthorized());
+    }
+    @Test void actuatorHealthIsPublicAndMetricsRequireAdmin() throws Exception {
+        mvc.perform(get("/actuator/health")).andExpect(status().isOk()).andExpect(jsonPath("$.status").value("UP"));
+        mvc.perform(get("/actuator/metrics")).andExpect(status().isUnauthorized());
+        String email = "act-" + UUID.randomUUID() + "@example.com";
+        String bearer = "Bearer " + token(register(email));
+        mvc.perform(get("/actuator/metrics").header("Authorization", bearer)).andExpect(status().isForbidden());
+        db.sql("UPDATE auth.users SET role='ADMIN' WHERE email=:email").param("email", email).update();
+        mvc.perform(get("/actuator/metrics").header("Authorization", bearer)).andExpect(status().isOk());
+    }
+    @Test void globalApiErrorsDoesNotLeakAuthMessagesToOtherDomains() throws Exception {
+        var result = mvc.perform(post("/api/dictionary/translate")
+            .contentType(MediaType.APPLICATION_JSON)
+            .content("{\"text\":\"\",\"direction\":\"invalid\"}"))
+            .andExpect(status().isBadRequest())
+            .andReturn();
+        assertThat(result.getResponse().getContentAsString()).doesNotContain("mật khẩu", "email");
     }
     @Test void googleAccountCanSetItsFirstPassword() throws Exception {
         String email=UUID.randomUUID()+"@example.com";

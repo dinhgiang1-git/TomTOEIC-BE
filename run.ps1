@@ -1,4 +1,4 @@
-param([switch]$Package,[switch]$Public,[switch]$GrammarDecision,[switch]$GrammarFlash)
+﻿param([switch]$Package,[switch]$Public,[switch]$GrammarDecision,[switch]$GrammarFlash)
 $ErrorActionPreference = 'Stop'
 Push-Location $PSScriptRoot
 try {
@@ -16,10 +16,14 @@ try {
         if ([string]::IsNullOrWhiteSpace($env:GEMINI_API_KEY)) { throw "Missing GEMINI_API_KEY" }
     }
     if ($Public) {
-        # Same-origin HTTPS Cloudflare profile; local .env.local remains suitable for LAN HTTP.
-        $env:ALLOWED_ORIGINS='https://dinhgiang1.xyz'
-        $env:COOKIE_SECURE='true'
-        $env:COOKIE_SAME_SITE='Lax'
+        # Same-origin HTTPS tunnel/reverse-proxy profile; local .env.local remains suitable for localhost/LAN HTTP.
+        $publicOrigin = if ($env:DEV_PUBLIC_ORIGIN) { $env:DEV_PUBLIC_ORIGIN.Trim().TrimEnd('/') } else { '' }
+        if ([string]::IsNullOrWhiteSpace($publicOrigin) -or $publicOrigin -notmatch '^https://') {
+            throw 'Set DEV_PUBLIC_ORIGIN (e.g. https://your-domain.example) in backend/.env.local or environment before using -Public.'
+        }
+        $env:ALLOWED_ORIGINS = $publicOrigin
+        $env:COOKIE_SECURE = 'true'
+        $env:COOKIE_SAME_SITE = 'Lax'
     }
     if (-not $env:DB_PASSWORD -or -not $env:JWT_SECRET) { throw 'Cần DB_PASSWORD và JWT_SECRET trong backend/.env.local hoặc biến môi trường.' }
     $taskMaven = Join-Path $PSScriptRoot 'mvnw.cmd'

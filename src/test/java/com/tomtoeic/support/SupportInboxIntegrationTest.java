@@ -71,4 +71,27 @@ class SupportInboxIntegrationTest {
         verify(sender).send(argThat((SimpleMailMessage message)->message.getText().contains(first) && message.getTo()[0].equals("tomtoeic.work@gmail.com")));
         assertThat(db.sql("SELECT COUNT(*) FROM support.email_outbox WHERE message_id=:id AND sent_at IS NOT NULL").param("id",first).query(Long.class).single()).isEqualTo(1);
     }
+
+    @Test void deliverRunsSmtpOutsideDbTransactionAndCapsRetriesAtMaxAttempts() throws Exception {
+        String learner = user("USER");
+        String msgId = send(learner, "Kiểm tra ngoài transaction", UUID.randomUUID().toString());
+        var txActiveDuringSmtp = new java.util.concurrent.atomic.AtomicBoolean(true);
+        doAnswer(inv -> {
+            txActiveDuringSmtp.set(org.springframework.transaction.support.TransactionSynchronizationManager.isActualTransactionActive());
+            return null;
+        }).when(sender).send(any(SimpleMailMessage.class));
+
+        db.sql("UPDATE support.email_outbox SET next_attempt_at=CURRENT_TIMESTAMP WHERE message_id=:id").param("id", msgId).update();
+        mail.deliver();
+        assertThat(txActiveDuringSmtp.get()).isFalse();
+        assertThat(db.sql("SELECT COUNT(*) FROM support.email_outbox WHERE message_id=:id AND sent_at IS NOT NULL").param("id", msgId).query(Long.class).single()).isEqualTo(1);
+
+        // Once attempts reach MAX_ATTEMPTS (10), deliver() must not retry again.
+        reset(sender);
+        String exhaustedId = send(learner, "Hết lượt thử lại", UUID.randomUUID().toString());
+        db.sql("UPDATE support.email_outbox SET attempts=:max, next_attempt_at=CURRENT_TIMESTAMP WHERE message_id=:id")
+            .param("max", SupportMail.MAX_ATTEMPTS).param("id", exhaustedId).update();
+        mail.deliver();
+        verify(sender, never()).send(any(SimpleMailMessage.class));
+    }
 }

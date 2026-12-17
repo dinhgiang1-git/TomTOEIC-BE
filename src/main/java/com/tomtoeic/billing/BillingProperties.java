@@ -32,10 +32,7 @@ public record BillingProperties(
     }
 
     public boolean isStubModeEnabled() {
-        if (stubMode != null) {
-            return stubMode;
-        }
-        return !isLivePayOsConfigured();
+        return Boolean.TRUE.equals(stubMode);
     }
 
     public String effectiveWebhookSecret() {

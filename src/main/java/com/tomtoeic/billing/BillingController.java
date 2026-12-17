@@ -7,14 +7,17 @@ import org.springframework.http.HttpStatus;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
 import org.springframework.security.oauth2.jwt.Jwt;
 import org.springframework.web.bind.annotation.*;
+import org.springframework.web.server.ResponseStatusException;
 
 @RestController
 @RequestMapping("/api/billing")
 public class BillingController {
     private final BillingService billing;
+    private final BillingProperties properties;
 
-    public BillingController(BillingService billing) {
+    public BillingController(BillingService billing, BillingProperties properties) {
         this.billing = billing;
+        this.properties = properties;
     }
 
     @ModelAttribute
@@ -50,6 +53,12 @@ public class BillingController {
 
     @PostMapping("/orders/{id}/simulate-pay")
     public OrderView simulatePay(@AuthenticationPrincipal Jwt jwt, @PathVariable String id) {
+        if (!properties.isStubModeEnabled()) {
+            throw new ResponseStatusException(
+                HttpStatus.FORBIDDEN,
+                "Chức năng thanh toán thử chỉ khả dụng ở chế độ stub."
+            );
+        }
         return billing.simulatePay(jwt.getSubject(), id);
     }
 

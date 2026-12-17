@@ -1,11 +1,15 @@
 package com.tomtoeic.grammar;
 
 import com.fasterxml.jackson.databind.*;
+import com.tomtoeic.dictionary.DictionaryIdentity;
 import java.util.*;
 import java.nio.charset.StandardCharsets;
 import javax.crypto.Mac;
 import javax.crypto.spec.SecretKeySpec;
 import jakarta.servlet.http.HttpServletResponse;
+import org.springframework.beans.factory.ObjectProvider;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.jdbc.BadSqlGrammarException;
 import org.springframework.web.bind.annotation.*;
@@ -17,17 +21,52 @@ import static com.tomtoeic.grammar.GrammarStudioValidator.*;
 @RestController
 @Transactional(readOnly=true,isolation=org.springframework.transaction.annotation.Isolation.REPEATABLE_READ)
 public class GrammarBossController {
-    @org.springframework.beans.factory.annotation.Autowired(required=false) private com.tomtoeic.billing.ContentAccess access;
+    private static final String KEY_DOMAIN = "tomtoeic:hmac-key:v1:grammar-boss";
+    private final com.tomtoeic.billing.ContentAccess access;
     private final JdbcClient db;
     private final ObjectMapper json;
     private final GrammarStudioController studio;
     private final GrammarStudioSources sources;
-    @org.springframework.beans.factory.annotation.Autowired private GrammarBossProgress progress;
-    @org.springframework.beans.factory.annotation.Autowired private SecretKeySpec key;
-    public GrammarBossController(JdbcClient db,ObjectMapper json,GrammarStudioController studio,GrammarStudioSources sources){
-        this.db=db;this.json=json;this.studio=studio;this.sources=sources;
+    private final GrammarMcqController mcq;
+    private final GrammarBossProgress progress;
+    private final SecretKeySpec key;
+
+    @Autowired
+    public GrammarBossController(
+        JdbcClient db,
+        ObjectMapper json,
+        GrammarStudioController studio,
+        GrammarStudioSources sources,
+        GrammarMcqController mcq,
+        GrammarBossProgress progress,
+        SecretKeySpec jwtKey,
+        ObjectProvider<com.tomtoeic.billing.ContentAccess> accessProvider,
+        @Value("${app.security.hmac-secret:}") String hmacSecret
+    ) {
+        this.db = db;
+        this.json = json;
+        this.studio = studio;
+        this.sources = sources;
+        this.mcq = mcq;
+        this.progress = progress;
+        this.access = accessProvider.getIfAvailable();
+        byte[] baseSecret = (hmacSecret != null && !hmacSecret.isBlank())
+            ? hmacSecret.getBytes(StandardCharsets.UTF_8)
+            : jwtKey.getEncoded();
+        this.key = DictionaryIdentity.deriveKey(baseSecret, KEY_DOMAIN);
+    }
+
+    /** Standalone offline audit constructor (GrammarMixedAudit, GrammarStudioTool). */
+    public GrammarBossController(JdbcClient db, ObjectMapper json, GrammarStudioController studio, GrammarStudioSources sources) {
+        this.db = db;
+        this.json = json;
+        this.studio = studio;
+        this.sources = sources;
+        this.mcq = new GrammarMcqController(db, json);
+        this.progress = null;
+        this.access = null;
         // Standalone offline audit instances never issue reusable app sessions.
-        this.key=new SecretKeySpec(UUID.randomUUID().toString().getBytes(StandardCharsets.UTF_8),"HmacSHA256");
+        this.key = new SecretKeySpec(UUID.randomUUID().toString().getBytes(StandardCharsets.UTF_8), "HmacSHA256");
     }
     @ModelAttribute public void noStore(HttpServletResponse response){response.setHeader("Cache-Control","no-store");}
     @ExceptionHandler(BadSqlGrammarException.class) public org.springframework.http.ResponseEntity<Map<String,String>> unavailable(){return org.springframework.http.ResponseEntity.status(503).body(Map.of("detail","Grammar Studio is not available yet."));}
@@ -103,7 +142,7 @@ public class GrammarBossController {
                 SELECT EXISTS(SELECT 1 FROM grammar.mcq_questions WHERE pattern_id=:p AND published=true)
                     OR EXISTS(SELECT 1 FROM grammar.error_spot_questions WHERE pattern_id=:p AND published=true)
                 """).param("p",id).query(Boolean.class).single()){
-            var mcqs=new ArrayList<>(new GrammarMcqController(db,json).list(id));
+            var mcqs=new ArrayList<>(mcq.list(id));
             var errors=new ArrayList<>(studio.errors(id));
             if(rotate){Collections.shuffle(mcqs,rng);Collections.shuffle(errors,rng);}
             for(var q:mcqs){
@@ -249,7 +288,7 @@ public class GrammarBossController {
         switch(item.kind()){
             case "mcq" -> {
                 var q=(GrammarMcqController.Question)item.question();int i=number(a,"selectedIndex",0,3);
-                var r=new GrammarMcqController(db,json).check(q.id(),new GrammarMcqController.Check(q.revision(),i));
+                var r=mcq.check(q.id(),new GrammarMcqController.Check(q.revision(),i));
                 ok=r.correct();mine=q.options().get(i).text();expected=q.options().get(r.correctIndex()).text();
                 explanation=r.explanations().get(i)+(ok?"":" "+r.explanations().get(r.correctIndex()));
             }
