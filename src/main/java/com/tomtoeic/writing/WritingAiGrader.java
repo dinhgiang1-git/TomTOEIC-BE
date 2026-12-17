@@ -123,8 +123,13 @@ public class WritingAiGrader {
         String instructions,
         int minWords,
         int maxWords,
-        String sampleAnswer
-    ) {}
+        String sampleAnswer,
+        String imageUrl
+    ) {
+        public PromptContext(String slug,String taskType,String title,String instructions,int minWords,int maxWords,String sampleAnswer) {
+            this(slug,taskType,title,instructions,minWords,maxWords,sampleAnswer,null);
+        }
+    }
 
     public record GradingResult(
         int taskScore,
@@ -203,7 +208,11 @@ public class WritingAiGrader {
             .build();
     }
 
+    @Autowired
+    private com.tomtoeic.common.DecisionClient decisions;
+
     public boolean aiAvailable() {
+        if ("gemini-decision".equals(provider)) return decisions != null && decisions.available();
         if (!enabled || model == null || model.isBlank()) return false;
         if ("gemini".equals(provider)) {
             return geminiKey != null && !geminiKey.isBlank()
@@ -219,6 +228,17 @@ public class WritingAiGrader {
         String wordCountStatus = computeWordCountStatus(wordCount, prompt.minWords(), prompt.maxWords());
 
         if (allowAi && aiAvailable()) {
+            if ("gemini-decision".equals(provider)) {
+                var scores = decisions.scores("WRITING", Map.of("task",prompt.taskType(),
+                    "instructions",prompt.instructions(),"wordCount",wordCount,"min",prompt.minWords(),
+                    "max",prompt.maxWords(),"studentAnswer",safeText),
+                    "PHOTO_SENTENCE".equals(prompt.taskType()) ? prompt.imageUrl() : null,
+                    Map.of("task","Rate completion of all instructions, relevance, required words, length and accuracy against any attached picture.",
+                        "grammar","Rate English sentence structure, agreement, tense, articles and punctuation.",
+                        "vocabulary","Rate precise and natural vocabulary and register for this task.",
+                        "organization","Rate clarity, logical flow and appropriate structure given the task length."));
+                return assess(prompt,safeText,locale,scores.orElse(Map.of()));
+            }
             Optional<GradingResult> aiResult = "gemini".equals(provider)
                 ? callGemini(prompt, safeText, locale, wordCount, wordCountStatus)
                 : callOpenAi(prompt, safeText, locale, wordCount, wordCountStatus);
@@ -230,6 +250,10 @@ public class WritingAiGrader {
     }
 
     public GradingResult gradeHeuristic(PromptContext prompt, String learnerText, String locale) {
+        return assess(prompt, learnerText, locale, Map.of());
+    }
+
+    private GradingResult assess(PromptContext prompt, String learnerText, String locale, Map<String,Integer> scores) {
         String safeText = learnerText == null ? "" : learnerText.trim();
         List<String> tokens = DictationDiff.tokens(safeText);
         int wordCount = tokens.size();
@@ -374,6 +398,14 @@ public class WritingAiGrader {
             96
         );
 
+        if (!scores.isEmpty()) {
+            taskScore = scores.get("task");
+            if ("PHOTO_SENTENCE".equals(taskType) && !missingTargets.isEmpty()) taskScore = Math.min(taskScore, 50);
+            grammarScore = scores.get("grammar");
+            vocabularyScore = scores.get("vocabulary");
+            organizationScore = scores.get("organization");
+        }
+
         // Severe floor cap for ultra-short / low-effort responses so spam never clears 100/200
         if (wordCount < Math.max(5, minWords / 4)) {
             taskScore = Math.min(taskScore, 42);
@@ -399,6 +431,7 @@ public class WritingAiGrader {
             connectorHits, paragraphCount, endsWithPunctuation, immediateRepeats, vnL1Tips
         );
         String feedbackVi = buildSummaryFeedback(overallScore, cefrLevel, wordCount, wordCountStatus, minWords, maxWords, taskType);
+        if (!scores.isEmpty()) feedbackVi = "Mức độ đáp ứng đề bài: " + taskScore + "/100. " + feedbackVi;
         String improvedSample = buildImprovedSample(prompt, taskType);
 
         return new GradingResult(
@@ -414,7 +447,7 @@ public class WritingAiGrader {
             strengths,
             improvements,
             improvedSample,
-            "heuristic"
+            scores.isEmpty() ? "heuristic" : "ai"
         );
     }
 
@@ -456,7 +489,7 @@ public class WritingAiGrader {
                 LoggerFactory.getLogger(getClass()).warn("Writing OpenAI grading unavailable (HTTP {})", response.statusCode());
                 return Optional.empty();
             }
-            return parseOpenAiResponse(json.readTree(response.body()), wordCount, wordCountStatus);
+            return parseOpenAiResponse(com.tomtoeic.billing.ProviderMeter.record("WRITING",model,json.readTree(response.body())), wordCount, wordCountStatus);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             return Optional.empty();
@@ -503,7 +536,7 @@ public class WritingAiGrader {
                 LoggerFactory.getLogger(getClass()).warn("Writing Gemini grading unavailable (HTTP {})", response.statusCode());
                 return Optional.empty();
             }
-            return parseGeminiResponse(json.readTree(response.body()), wordCount, wordCountStatus);
+            return parseGeminiResponse(com.tomtoeic.billing.ProviderMeter.record("WRITING",model,json.readTree(response.body())), wordCount, wordCountStatus);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             return Optional.empty();

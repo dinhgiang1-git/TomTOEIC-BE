@@ -75,6 +75,9 @@ public class WorkplaceAiEngine {
     private final HttpClient client;
 
     @Autowired
+    private com.tomtoeic.common.DecisionClient decisions;
+
+    @Autowired
     public WorkplaceAiEngine(
         ObjectMapper json,
         @Value("${app.grammar-ai.enabled:false}") boolean enabled,
@@ -86,13 +89,13 @@ public class WorkplaceAiEngine {
         this(
             json,
             enabled,
-            provider,
+            "gemini-decision".equals(provider) ? "gemini" : provider,
             openAiKey,
             geminiKey,
-            model,
+            generationModel(provider,model),
             URI.create("https://api.openai.com/v1/responses"),
             model != null && model.matches("gemini-[a-zA-Z0-9.-]+")
-                ? URI.create("https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent")
+                ? URI.create("https://generativelanguage.googleapis.com/v1beta/models/" + generationModel(provider,model) + ":generateContent")
                 : null,
             Duration.ofSeconds(14)
         );
@@ -124,6 +127,12 @@ public class WorkplaceAiEngine {
             .build();
     }
 
+    // Decisions scores the completed conversation. Intermediate turns and exam
+    // explanations still need a text model.
+    private static String generationModel(String provider,String model) {
+        return "gemini-decision".equals(provider) ? "gemini-2.5-flash-lite" : model;
+    }
+
     public boolean aiAvailable() {
         if (!enabled || model == null || model.isBlank()) return false;
         if ("gemini".equals(provider)) {
@@ -153,6 +162,26 @@ public class WorkplaceAiEngine {
         boolean allowAi
     ) {
         if (allowAi && aiAvailable()) {
+            if (isFinalTurn && decisions!=null && decisions.available()) {
+                var turns=history.stream().map(t -> Map.of("speaker",t.speaker(),"text",t.messageEn())).toList();
+                var data=Map.of("situation",scenario.situationVi(),"goal",scenario.goalVi(),
+                    "userRole",scenario.roleUser(),"history",turns,"lastUserMessage",userMessage);
+                var result=decisions.scores("TOMWORK",data,null,Map.of(
+                    "goal","Rate how fully the learner achieved the stated goal over the conversation. Count learner contributions only.",
+                    "clarity","Rate clarity and concrete next steps in the learner's final message.",
+                    "tone","Rate professionalism for this role.",
+                    "words","Rate precision and naturalness of the learner's business English."));
+                var local=evaluateAndReplyHeuristic(scenario,userMessage,nextUserTurnNumber,true);
+                if (result.isEmpty()) return local;
+                var scores=result.get();
+                int goal=scores.get("goal"), clarity=scores.get("clarity"), tone=scores.get("tone"), words=scores.get("words");
+                int overall=(int)Math.round(goal*.4 + clarity*.2 + tone*.2 + words*.2);
+                String feedback="Mức độ hoàn thành mục tiêu hội thoại: "+goal+"/100. "
+                    +(goal<75 ? "Hãy đối chiếu các ý đã trao đổi với mục tiêu và xác nhận bước tiếp theo." :
+                       "Bạn đã giải quyết được phần lớn yêu cầu của tình huống.");
+                return new RoleplayEvaluation(clarity,tone,words,overall,feedback,local.betterVersionEn(),
+                    local.partnerReplyEn(),"ai");
+            }
             Optional<RoleplayEvaluation> aiEval = callAiRoleplay(scenario, history, userMessage, nextUserTurnNumber, isFinalTurn);
             if (aiEval.isPresent()) {
                 return aiEval.get();
@@ -452,7 +481,7 @@ public class WorkplaceAiEngine {
                 LoggerFactory.getLogger(getClass()).warn("Workplace AI provider unavailable (HTTP {})", response.statusCode());
                 return Optional.empty();
             }
-            JsonNode tree = json.readTree(response.body());
+            JsonNode tree = com.tomtoeic.billing.ProviderMeter.record(schemaName,model,json.readTree(response.body()));
             return "gemini".equals(provider) ? extractGeminiText(tree) : extractOpenAiText(tree);
         } catch (InterruptedException ex) {
             Thread.currentThread().interrupt();

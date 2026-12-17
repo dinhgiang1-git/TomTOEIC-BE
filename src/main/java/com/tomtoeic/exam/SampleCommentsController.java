@@ -15,7 +15,23 @@ import org.springframework.web.server.ResponseStatusException;
 @RequestMapping("/api/exams/sample/{paper}/comments")
 public class SampleCommentsController {
     private final JdbcClient db;
-    public SampleCommentsController(JdbcClient db) { this.db = db; }
+    private final com.tomtoeic.common.DecisionClient decisions;
+    private final com.tomtoeic.grammar.GrammarAiBudget moderation = new com.tomtoeic.grammar.GrammarAiBudget();
+
+    public SampleCommentsController(JdbcClient db,com.tomtoeic.common.DecisionClient decisions) {
+        this.db=db;
+        this.decisions=decisions;
+    }
+
+    private void moderate(String author,String body) {
+        if (!decisions.available() || !moderation.enter("comment:"+author,false)) return;
+        try {
+            var p=decisions.probability("COMMENT",java.util.Map.of("comment",body),"abuse",
+                "Is this clearly spam, unsolicited advertising, or targeted harassment? Allow criticism, exam discussion and quoted language examples.");
+            if (p.isPresent() && p.getAsDouble()>=0.98)
+                throw new ResponseStatusException(HttpStatus.UNPROCESSABLE_ENTITY,"Hãy kiểm tra nội dung bình luận.");
+        } finally { moderation.exit(); }
+    }
 
     public record Draft(UUID requestId, Long parentId, String body, Long replyToId) {}
     public record Comment(long id, Long parentId, String name, String body, OffsetDateTime createdAt, long replies, Long replyToId, String replyToName) {}
@@ -67,6 +83,9 @@ public class SampleCommentsController {
                 throw new ResponseStatusException(HttpStatus.NOT_FOUND);
         }
         String token = draft.requestId().toString();
+        if (decisions.available() && db.sql("SELECT COUNT(*) FROM exam.sample_comments WHERE user_id=:u AND request_id=:r")
+                .param("u",user.getSubject()).param("r",token).query(Long.class).single()==0)
+            moderate(user.getSubject(),body);
         try {
             db.sql("INSERT INTO exam.sample_comments(paper,parent_id,user_id,request_id,body,reply_to_id) VALUES(:paper,:parent,:user,:token,:body,:target)")
               .param("paper", paper).param("parent", parent, java.sql.Types.BIGINT)

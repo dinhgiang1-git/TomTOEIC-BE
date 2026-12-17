@@ -69,7 +69,7 @@ public class GeminiGrammarTranslationAi implements GrammarTranslationAi {
                 org.slf4j.LoggerFactory.getLogger(getClass()).warn("Gemini grading unavailable (HTTP {})",response.statusCode());
                 return Optional.empty();
             }
-            return parse(json.readTree(response.body()));
+            return parse(com.tomtoeic.billing.ProviderMeter.record("GRAMMAR",model,json.readTree(response.body())));
         } catch (InterruptedException e) {Thread.currentThread().interrupt();return Optional.empty();}
         catch (Exception e) {return Optional.empty();}
         finally {if (future!=null && !future.isDone()) future.cancel(true);}

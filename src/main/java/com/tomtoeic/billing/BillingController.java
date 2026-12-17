@@ -23,8 +23,13 @@ public class BillingController {
     }
 
     @GetMapping("/plans")
-    public PlansResponse plans() {
-        return billing.listPlans();
+    public PlansResponse plans(@AuthenticationPrincipal Jwt jwt) {
+        return billing.listPlans(jwt == null ? null : jwt.getSubject());
+    }
+
+    @GetMapping("/usage")
+    public LearningPolicy.Usage usage(@AuthenticationPrincipal Jwt jwt) {
+        return billing.usage(jwt.getSubject());
     }
 
     @GetMapping("/me")
@@ -46,6 +51,11 @@ public class BillingController {
     @PostMapping("/orders/{id}/simulate-pay")
     public OrderView simulatePay(@AuthenticationPrincipal Jwt jwt, @PathVariable String id) {
         return billing.simulatePay(jwt.getSubject(), id);
+    }
+
+    @PostMapping("/orders/{id}/cancel")
+    public OrderView cancelOrder(@AuthenticationPrincipal Jwt jwt, @PathVariable String id) {
+        return billing.cancelOrder(jwt.getSubject(), id);
     }
 
     @PostMapping("/webhooks/payos")

@@ -17,6 +17,7 @@ import static com.tomtoeic.grammar.GrammarStudioValidator.*;
 @RestController
 @Transactional(readOnly=true,isolation=org.springframework.transaction.annotation.Isolation.REPEATABLE_READ)
 public class GrammarBossController {
+    @org.springframework.beans.factory.annotation.Autowired(required=false) private com.tomtoeic.billing.ContentAccess access;
     private final JdbcClient db;
     private final ObjectMapper json;
     private final GrammarStudioController studio;
@@ -228,6 +229,14 @@ public class GrammarBossController {
             }
             for(var p:patterns(" WHERE b.slug=:id",book))if(allowed==null||allowed.contains(p.id()))ids.add(p.id());
             Collections.shuffle(ids,new Random(seed.hashCode()));
+        }
+        if(access!=null) {
+            var locked=access.locked(user,"grammar");
+            if(!locked.isEmpty()) {
+                var allowed=patterns(" WHERE b.slug=:id",book).stream().filter(p->!locked.contains(p.lessonId()))
+                    .map(Pattern::id).collect(java.util.stream.Collectors.toSet());
+                ids.removeIf(id->!allowed.contains(id));
+            }
         }
         return bank(new Spec(book,mode,seed,ids.stream().limit(count).toList(),trap,count),user).quiz();
     }

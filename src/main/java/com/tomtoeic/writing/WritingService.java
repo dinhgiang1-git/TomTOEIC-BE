@@ -371,121 +371,125 @@ public class WritingService {
             promptNode.path("instructions").asText(""),
             promptNode.path("minWords").asInt(0),
             promptNode.path("maxWords").asInt(300),
-            sampleAnswer
+            sampleAnswer,
+            promptNode.path("imageUrl").asText(null)
         );
 
         // Phase 2: external AI / deterministic heuristic grading strictly OUTSIDE any DB transaction.
-        boolean aiPermit = grader.aiAvailable() && aiBudget.enter("user:" + user, true);
-        WritingAiGrader.GradingResult gradedOutsideTx;
-        try {
-            gradedOutsideTx = grader.grade(promptCtx, candidateText, locale, aiPermit);
-        } finally {
-            if (aiPermit) {
-                aiBudget.exit();
-            }
-        }
-
-        // Phase 3: atomic commit of attempt, completed job, rewards, and telemetry under user lock.
-        return tx.execute(status -> {
-            users.lockUser(user);
-            Attempt latest = owned(user, id);
-            if ("SUBMITTED".equals(latest.status())) {
-                if (!hash.equals(latest.submitHash())) {
-                    throw conflict("Bài đã nộp, không thay đổi nội dung.");
+        try (var ticket = aiBudget.reserve(user, "WRITING", id, input.path("useAi").asBoolean(true) && grader.aiAvailable())) {
+            boolean aiPermit = ticket.allowed() && aiBudget.enter("user:" + user, true);
+            WritingAiGrader.GradingResult gradedOutsideTx;
+            try {
+                gradedOutsideTx = grader.grade(promptCtx, candidateText, locale, aiPermit);
+            } finally {
+                if (aiPermit) {
+                    aiBudget.exit();
                 }
-                return (ObjectNode) json.parse(latest.submitReceipt());
             }
-            if (rev != latest.revision()) {
-                throw conflict("Bài viết đã thay đổi. Tải lại trước khi nộp.");
-            }
-            String finalText = expired(latest) ? latest.text() : rawText;
-            require(!finalText.isBlank(), "Bài viết trống. Không thể nộp nội dung mới sau khi hết giờ.");
 
-            WritingAiGrader.GradingResult finalGraded = finalText.equals(candidateText)
-                ? gradedOutsideTx
-                : grader.gradeHeuristic(promptCtx, finalText, locale);
+            // Phase 3: atomic commit of attempt, completed job, rewards, and telemetry under user lock.
+            return tx.execute(status -> {
+                users.lockUser(user);
+                Attempt latest = owned(user, id);
+                if ("SUBMITTED".equals(latest.status())) {
+                    if (!hash.equals(latest.submitHash())) {
+                        throw conflict("Bài đã nộp, không thay đổi nội dung.");
+                    }
+                    return (ObjectNode) json.parse(latest.submitReceipt());
+                }
+                if (rev != latest.revision()) {
+                    throw conflict("Bài viết đã thay đổi. Tải lại trước khi nộp.");
+                }
+                String finalText = expired(latest) ? latest.text() : rawText;
+                require(!finalText.isBlank(), "Bài viết trống. Không thể nộp nội dung mới sau khi hết giờ.");
 
-            Instant now = clock.instant();
-            OffsetDateTime nowUtc = now.atOffset(ZoneOffset.UTC);
+                WritingAiGrader.GradingResult finalGraded = finalText.equals(candidateText)
+                    ? gradedOutsideTx
+                    : grader.gradeHeuristic(promptCtx, finalText, locale);
 
-            int pointsAwarded = finalGraded.overallScore() >= 100
-                ? rewards.verifiedCorrect(user, LeaderboardModels.Kind.WRITING, latest.promptId())
-                : 0;
+                Instant now = clock.instant();
+                OffsetDateTime nowUtc = now.atOffset(ZoneOffset.UTC);
 
-            ObjectNode resultNode = json.object()
-                .put("taskScore", finalGraded.taskScore())
-                .put("grammarScore", finalGraded.grammarScore())
-                .put("vocabularyScore", finalGraded.vocabularyScore())
-                .put("organizationScore", finalGraded.organizationScore())
-                .put("overallScore", finalGraded.overallScore())
-                .put("cefrLevel", finalGraded.cefrLevel())
-                .put("wordCount", finalGraded.wordCount())
-                .put("wordCountStatus", finalGraded.wordCountStatus())
-                .put("feedbackVi", finalGraded.feedbackVi())
-                .put("improvedSample", finalGraded.improvedSample())
-                .put("gradingMode", finalGraded.gradingMode())
-                .put("pointsAwarded", pointsAwarded);
-            var strengthsArr = resultNode.putArray("strengthsVi");
-            finalGraded.strengthsVi().forEach(strengthsArr::add);
-            var improvementsArr = resultNode.putArray("improvementsVi");
-            finalGraded.improvementsVi().forEach(improvementsArr::add);
+                int pointsAwarded = finalGraded.overallScore() >= 100
+                    ? rewards.verifiedCorrect(user, LeaderboardModels.Kind.WRITING, latest.promptId())
+                    : 0;
 
-            db.sql("UPDATE writing.attempts SET status='SUBMITTED',revision=revision+1,text=:text,submit_hash=:hash WHERE id=:id")
-                .param("id", id)
-                .param("text", finalText)
-                .param("hash", hash)
-                .update();
+                ObjectNode resultNode = json.object()
+                    .put("taskScore", finalGraded.taskScore())
+                    .put("grammarScore", finalGraded.grammarScore())
+                    .put("vocabularyScore", finalGraded.vocabularyScore())
+                    .put("organizationScore", finalGraded.organizationScore())
+                    .put("overallScore", finalGraded.overallScore())
+                    .put("cefrLevel", finalGraded.cefrLevel())
+                    .put("wordCount", finalGraded.wordCount())
+                    .put("wordCountStatus", finalGraded.wordCountStatus())
+                    .put("feedbackVi", finalGraded.feedbackVi())
+                    .put("improvedSample", finalGraded.improvedSample())
+                    .put("gradingMode", finalGraded.gradingMode())
+                    .put("pointsAwarded", pointsAwarded);
+                var strengthsArr = resultNode.putArray("strengthsVi");
+                finalGraded.strengthsVi().forEach(strengthsArr::add);
+                var improvementsArr = resultNode.putArray("improvementsVi");
+                finalGraded.improvementsVi().forEach(improvementsArr::add);
 
-            String jobId = id();
-            db.sql("""
-                    INSERT INTO writing.jobs (
-                        id, attempt_id, user_id, status, locale,
-                        overall_score, cefr_level, grading_mode, result_json, completed_at, created_at
-                    ) VALUES (
-                        :id, :attempt, :user, 'COMPLETED', :locale,
-                        :overallScore, :cefrLevel, :gradingMode, """ + cast("resultJson") + ", :completedAt, :createdAt)")
-                .param("id", jobId)
-                .param("attempt", id)
-                .param("user", user)
-                .param("locale", locale)
-                .param("overallScore", finalGraded.overallScore())
-                .param("cefrLevel", finalGraded.cefrLevel())
-                .param("gradingMode", finalGraded.gradingMode())
-                .param("resultJson", resultNode.toString())
-                .param("completedAt", nowUtc)
-                .param("createdAt", nowUtc)
-                .update();
+                db.sql("UPDATE writing.attempts SET status='SUBMITTED',revision=revision+1,text=:text,submit_hash=:hash WHERE id=:id")
+                    .param("id", id)
+                    .param("text", finalText)
+                    .param("hash", hash)
+                    .update();
 
-            int durationMs = (int) Math.clamp(
-                Duration.between(latest.startedAt().toInstant(), now).toMillis(),
-                0L,
-                3_600_000L
-            );
-            String taskTag = promptCtx.taskType() == null
-                ? "writing"
-                : "writing_" + promptCtx.taskType().toLowerCase(Locale.ROOT);
-            events.record(new EventInput(
-                user,
-                Type.WRITING_SUBMIT,
-                Domain.WRITING,
-                latest.promptId(),
-                taskTag,
-                finalGraded.overallScore() >= 100,
-                BigDecimal.valueOf(finalGraded.overallScore()),
-                durationMs,
-                Map.of(
-                    "mode", finalGraded.gradingMode(),
-                    "verdict", finalGraded.wordCountStatus(),
-                    "source", "server"
-                )
-            ));
+                String jobId = id();
+                db.sql("""
+                        INSERT INTO writing.jobs (
+                            id, attempt_id, user_id, status, locale,
+                            overall_score, cefr_level, grading_mode, result_json, completed_at, created_at
+                        ) VALUES (
+                            :id, :attempt, :user, 'COMPLETED', :locale,
+                            :overallScore, :cefrLevel, :gradingMode, """ + cast("resultJson") + ", :completedAt, :createdAt)")
+                    .param("id", jobId)
+                    .param("attempt", id)
+                    .param("user", user)
+                    .param("locale", locale)
+                    .param("overallScore", finalGraded.overallScore())
+                    .param("cefrLevel", finalGraded.cefrLevel())
+                    .param("gradingMode", finalGraded.gradingMode())
+                    .param("resultJson", resultNode.toString())
+                    .param("completedAt", nowUtc)
+                    .param("createdAt", nowUtc)
+                    .update();
 
-            var receipt = get(user, id);
-            db.sql("UPDATE writing.attempts SET submit_receipt=" + cast("receipt") + " WHERE id=:id")
-                .param("id", id)
-                .param("receipt", receipt.toString())
-                .update();
-            return receipt;
-        });
+                int durationMs = (int) Math.clamp(
+                    Duration.between(latest.startedAt().toInstant(), now).toMillis(),
+                    0L,
+                    3_600_000L
+                );
+                String taskTag = promptCtx.taskType() == null
+                    ? "writing"
+                    : "writing_" + promptCtx.taskType().toLowerCase(Locale.ROOT);
+                events.record(new EventInput(
+                    user,
+                    Type.WRITING_SUBMIT,
+                    Domain.WRITING,
+                    latest.promptId(),
+                    taskTag,
+                    finalGraded.overallScore() >= 100,
+                    BigDecimal.valueOf(finalGraded.overallScore()),
+                    durationMs,
+                    Map.of(
+                        "mode", finalGraded.gradingMode(),
+                        "verdict", finalGraded.wordCountStatus(),
+                        "source", "server"
+                    )
+                ));
+
+                var receipt = get(user, id);
+                db.sql("UPDATE writing.attempts SET submit_receipt=" + cast("receipt") + " WHERE id=:id")
+                    .param("id", id)
+                    .param("receipt", receipt.toString())
+                    .update();
+                ticket.complete(finalGraded.gradingMode());
+                return receipt;
+            });
+        }
     }
 }

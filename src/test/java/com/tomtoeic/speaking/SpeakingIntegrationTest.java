@@ -164,12 +164,12 @@ class SpeakingIntegrationTest {
             new SpeakingModels.SubmitAttemptRequest("Good afternoon passengers", 15)
         ).andExpect(status().isNotFound());
 
-        // Valid attempt 1: READ_ALOUD
+        // Valid submission 1: READ_ALOUD
         String readAloudTranscript = "Good afternoon, passengers on Flight 408 to Singapore. We are now ready to begin boarding at Gate 14. Please have your boarding pass and passport ready for inspection. Families with young children and priority members may board first. Once inside the cabin, please place large bags in the overhead bins and keep the aisles clear.";
         MvcResult firstRes = performPost(
             "/api/speaking/prompts/read-aloud-flight-boarding/attempts",
             user,
-            new SpeakingModels.SubmitAttemptRequest(readAloudTranscript, 28)
+            new SpeakingModels.SubmitAttemptRequest(readAloudTranscript, 28,false,"retry-1")
         )
             .andExpect(status().isCreated())
             .andExpect(header().string("Cache-Control", "no-store"))
@@ -182,6 +182,12 @@ class SpeakingIntegrationTest {
             .andExpect(jsonPath("$.improvementsVi").isArray())
             .andExpect(jsonPath("$.improvedSample").isNotEmpty())
             .andReturn();
+        performPost("/api/speaking/prompts/read-aloud-flight-boarding/attempts",user,
+            new SpeakingModels.SubmitAttemptRequest(readAloudTranscript,28,false,"retry-1"))
+            .andExpect(status().isCreated()).andExpect(jsonPath("$.gradingMode").value("heuristic"));
+        performPost("/api/speaking/prompts/read-aloud-flight-boarding/attempts",user,
+            new SpeakingModels.SubmitAttemptRequest("Changed text",28,false,"retry-1"))
+            .andExpect(status().isConflict());
 
         JsonNode firstAttempt = parseBody(firstRes);
         assertThat(firstAttempt.path("overallScore").asInt()).isBetween(160, 200);

@@ -25,11 +25,28 @@ public class GrammarGradingService {
         String reference=target.equals("vi") ? exercise.sentenceVi() : exercise.sentenceEn();
         var expected=DictationDiff.tokens(reference);var actual=DictationDiff.tokens(input.answer());
         if (!expected.isEmpty() && expected.equals(actual)) return new Result("correct","Bạn dịch đúng và đủ ý rồi!",reference,"exact");
+        String user=signedIn?identity.substring(5):null;
+        String key=exerciseId+"|"+input.language()+"|"+reference+"|"+input.answer();
+        String version=ai.cacheVersion();
+        if (version!=null && !version.isEmpty()) {
+            key=version+"|"+exerciseId+"|"+input.language()+"|"+exercise.sentenceEn()+"|"
+                +exercise.sentenceVi()+"|"+exercise.structure()+"|"+java.text.Normalizer.normalize(
+                    input.answer().strip().replaceAll("\\s+"," "),java.text.Normalizer.Form.NFC);
+        }
+        var previous=budget.cached(user,key);
+        if(previous.isPresent()) return new Result(previous.get().verdict(),previous.get().feedback(),reference,"ai");
         if (!ai.available()) return unavailable(reference);
-        if (!budget.enter(identity,signedIn)) return new Result("unavailable","AI đang bận hoặc đã đạt hạn mức. Bạn hãy tự đối chiếu câu tham khảo nhé.",reference,"unavailable");
-        try {
-            return ai.grade(exercise,input.answer(),input.language()).map(d -> new Result(d.verdict(),d.feedback(),reference,"ai")).orElseGet(() -> unavailable(reference));
-        } finally {budget.exit();}
+        try(var ticket=budget.reserve(user,"GRAMMAR",key,true)) {
+            if (!ticket.allowed()) return new Result("unavailable",signedIn?
+                "Đã hết lượt AI. Bạn vẫn có thể đối chiếu đáp án.":"Đăng nhập để dùng AI. Bạn vẫn có thể đối chiếu đáp án.",reference,"unavailable");
+            if (!budget.enter(identity,signedIn)) return new Result("unavailable","AI đang bận. Bạn hãy tự đối chiếu câu tham khảo nhé.",reference,"unavailable");
+            try {
+                Result result=ai.grade(exercise,input.answer(),input.language())
+                    .map(d -> new Result(d.verdict(),d.feedback(),reference,"ai")).orElseGet(() -> unavailable(reference));
+                if("ai".equals(result.source()))ticket.completeGrade(result.verdict(),result.feedback());
+                return result;
+            } finally {budget.exit();}
+        }
     }
     private Result unavailable(String reference) {return new Result("unavailable","Chưa chấm được bằng AI. Bạn có thể đối chiếu câu tham khảo, chưa cần tính là sai nhé.",reference,"unavailable");}
 }

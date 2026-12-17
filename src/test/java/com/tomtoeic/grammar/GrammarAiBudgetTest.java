@@ -19,7 +19,14 @@ class GrammarAiBudgetTest {
         assertThat(budget.allow("another",false,now.plusSeconds(86400))).isTrue();
     }
     @Test void limitsConcurrentRequests() {
-        var budget=new GrammarAiBudget();assertThat(budget.enter("one",true)).isTrue();assertThat(budget.enter("two",true)).isTrue();
-        assertThat(budget.enter("three",true)).isFalse();budget.exit();assertThat(budget.enter("three",true)).isTrue();budget.exit();budget.exit();
+        var budget=new GrammarAiBudget();
+        assertThat(budget.enter("one",true)).isTrue();
+        assertThat(budget.enter("two",true)).isTrue();
+        assertThat(budget.enter("three",true)).isTrue();
+        assertThat(budget.enter("four",true)).isTrue();
+        assertThat(budget.enter("five",true)).isFalse();
+        budget.exit();
+        assertThat(budget.enter("five",true)).isTrue();
+        for (int i=0;i<4;i++) budget.exit();
     }
 }

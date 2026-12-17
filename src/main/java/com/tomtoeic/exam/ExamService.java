@@ -29,6 +29,7 @@ import static com.tomtoeic.analytics.LearningEventModels.*;
 
 @Service @Transactional
 public class ExamService {
+    @org.springframework.beans.factory.annotation.Autowired(required=false) private com.tomtoeic.billing.ContentAccess access;
     private final JdbcClient db;private final JdbcTemplate jdbc;private final AssessmentJson json;private final ExamStore store;private final VocabularyReviewQueue users;
     private final LearningEventService events;private final LearningRewards rewards;private final EntitlementService entitlements;private final Clock clock;private final boolean postgres;
     @Autowired
@@ -57,6 +58,7 @@ public class ExamService {
     }
     public ObjectNode current(String user,String slug) {require(slug!=null && slug.length()<=120,"slug không hợp lệ.");var out=json.object();var id=db.sql("SELECT a.id FROM exam.attempts a JOIN exam.tests t ON t.id=a.test_id WHERE a.user_id=:user AND t.slug=:slug AND a.status='IN_PROGRESS' AND a.expires_at>:now ORDER BY a.started_at DESC,a.id DESC LIMIT 1").param("user",user).param("slug",slug).param("now",clock.instant().atOffset(ZoneOffset.UTC)).query(String.class).optional();if(id.isPresent()) out.set("attempt",view(owned(user,id.get())));else out.putNull("attempt");return out;}
     public ObjectNode catalog(String user) {
+        var restricted=access==null?java.util.Set.<String>of():access.locked(user,"exam");
         boolean canAccessPremium=entitlements.of(user).canAccessPremiumExams();
         var out=json.object();var items=out.putArray("items");
         record CatalogRow(String id,String slug,String title,String testType,int durationMinutes,boolean isPremium,String contentVersion,long questionCount,Integer bestScore,long attemptCount) {}
@@ -97,7 +99,7 @@ public class ExamService {
             var item=items.addObject()
                 .put("id",r.id()).put("slug",r.slug()).put("title",r.title()).put("testType",r.testType())
                 .put("durationMinutes",r.durationMinutes()).put("isPremium",r.isPremium()).put("contentVersion",r.contentVersion())
-                .put("questionCount",(int)r.questionCount()).put("locked",r.isPremium() && !canAccessPremium).put("attemptCount",r.attemptCount());
+                .put("questionCount",(int)r.questionCount()).put("locked",restricted.contains(r.id()) || r.isPremium() && !canAccessPremium).put("attemptCount",r.attemptCount());
             if(latest.containsKey(r.id())){var checkpoint=latest.get(r.id());checkpoint.put("contentChanged",!checkpoint.path("contentVersion").asText().equals(r.contentVersion()));item.set("latestAttempt",checkpoint);}
             var p=item.putArray("parts");
             partsByTest.getOrDefault(r.id(),Set.of()).forEach(p::add);
@@ -114,7 +116,7 @@ public class ExamService {
         var test = store.published(slug);
         var out = json.object().put("slug", slug).put("title", test.path("title").asText())
             .put("durationMinutes", test.path("durationMinutes").asInt())
-            .put("locked", test.path("isPremium").asBoolean() && !entitlements.of(user).canAccessPremiumExams());
+            .put("locked", access!=null && access.locked(user,"exam").contains(test.path("id").asText()) || test.path("isPremium").asBoolean() && !entitlements.of(user).canAccessPremiumExams());
         Map<Integer, Integer> counts = new TreeMap<>();
         test.path("groups").forEach(g -> counts.merge(g.path("part").asInt(), g.path("questions").size(), Integer::sum));
         var parts = out.putArray("parts");
@@ -163,7 +165,8 @@ public class ExamService {
             }
             if(!configured.equals(saved)) throw conflict("requestId đã dùng với cấu hình thi khác.");
             return get(user,old.get());}
-        var test=store.published(slug);if(test.path("isPremium").asBoolean() && !entitlements.of(user).canAccessPremiumExams()) throw new ResponseStatusException(HttpStatus.FORBIDDEN,"Đề này dành cho gói Pro/Intensive. Hãy nâng cấp để mở khóa.");store.normalize(test);
+        if(access!=null)access.check(user,"exam",slug,false);
+        var test=store.published(slug);if(test.path("isPremium").asBoolean() && !entitlements.of(user).canAccessPremiumExams()) throw new ResponseStatusException(HttpStatus.FORBIDDEN,"Đề này dành cho gói Premium. Hãy nâng cấp để mở khóa.");store.normalize(test);
         if(!input.path("newAttempt").asBoolean() && current(user,slug).path("attempt").isObject()) throw conflict("Bạn đã có lượt đang làm cho đề này. Hãy tiếp tục lượt cũ.");
         test=configureAttempt(test,input);
         String id=id();Instant now=clock.instant();db.sql("INSERT INTO exam.attempts(id,user_id,test_id,status,content_snapshot,request_id,started_at,expires_at) VALUES(:id,:user,:test,'IN_PROGRESS',"+cast("snapshot")+",:request,:now,:expires)")

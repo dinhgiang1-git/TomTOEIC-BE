@@ -74,54 +74,64 @@ public class ExamTutorService {
         ExamQuestionContext ctx = loadQuestionContext(attempt, questionId.trim());
 
         Optional<CachedExplanation> cached = findCached(attempt.id(), ctx.questionId());
-        if (cached.isPresent()) {
+        if (cached.isPresent() && ("ai".equals(cached.get().mode()) || !ai.aiAvailable())) {
             return toResponse(ctx, cached.get(), true);
         }
 
-        boolean aiPermit = ai.aiAvailable() && aiBudget.enter("user:" + userId, true);
-        TutorExplanationDraft draft;
-        try {
-            draft = ai.explainExamQuestion(ctx, aiPermit);
-        } finally {
-            if (aiPermit) {
-                aiBudget.exit();
+        try (var ticket = aiBudget.reserve(userId, "TUTOR", attempt.id()+"|"+ctx.questionId(), ai.aiAvailable())) {
+            boolean aiPermit = ticket.allowed() && aiBudget.enter("user:" + userId, true);
+            TutorExplanationDraft draft;
+            try {
+                draft = ai.explainExamQuestion(ctx, aiPermit);
+            } finally {
+                if (aiPermit) {
+                    aiBudget.exit();
+                }
             }
-        }
 
-        String id = AssessmentJson.id();
-        OffsetDateTime now = clock.instant().atOffset(ZoneOffset.UTC);
-        try {
-            tx.executeWithoutResult(status -> db.sql("""
-                INSERT INTO workplace.exam_explanations (
-                    id, attempt_id, question_id, user_id,
-                    trap_analysis_vi, correct_reason_vi, grammar_tip_vi, memory_hook_vi,
-                    mode, created_at
-                ) VALUES (
-                    :id, :attemptId, :questionId, :userId,
-                    :trap, :reason, :tip, :hook,
-                    :mode, :createdAt
-                )
-                """)
-                .param("id", id)
-                .param("attemptId", attempt.id())
-                .param("questionId", ctx.questionId())
-                .param("userId", userId)
-                .param("trap", draft.trapAnalysisVi())
-                .param("reason", draft.correctReasonVi())
-                .param("tip", draft.grammarTipVi())
-                .param("hook", draft.memoryHookVi())
-                .param("mode", draft.mode())
-                .param("createdAt", now)
-                .update());
-            return toResponse(
-                ctx,
-                new CachedExplanation(id, draft.trapAnalysisVi(), draft.correctReasonVi(), draft.grammarTipVi(), draft.memoryHookVi(), draft.mode(), now),
-                false
-            );
-        } catch (DataIntegrityViolationException duplicate) {
-            CachedExplanation winner = findCached(attempt.id(), ctx.questionId())
-                .orElseThrow(() -> duplicate);
-            return toResponse(ctx, winner, true);
+            if(cached.isPresent() && !"ai".equals(draft.mode())) return toResponse(ctx,cached.get(),true);
+            String id = AssessmentJson.id();
+            OffsetDateTime now = clock.instant().atOffset(ZoneOffset.UTC);
+            try {
+                tx.executeWithoutResult(status -> {
+                    if(cached.isPresent()) {
+                        db.sql("DELETE FROM workplace.exam_explanations WHERE id=:id AND mode='heuristic'")
+                            .param("id",cached.get().id()).update();
+                    }
+                    ticket.complete(draft.mode());
+                    db.sql("""
+                    INSERT INTO workplace.exam_explanations (
+                        id, attempt_id, question_id, user_id,
+                        trap_analysis_vi, correct_reason_vi, grammar_tip_vi, memory_hook_vi,
+                        mode, created_at
+                    ) VALUES (
+                        :id, :attemptId, :questionId, :userId,
+                        :trap, :reason, :tip, :hook,
+                        :mode, :createdAt
+                    )
+                    """)
+                    .param("id", id)
+                    .param("attemptId", attempt.id())
+                    .param("questionId", ctx.questionId())
+                    .param("userId", userId)
+                    .param("trap", draft.trapAnalysisVi())
+                    .param("reason", draft.correctReasonVi())
+                    .param("tip", draft.grammarTipVi())
+                    .param("hook", draft.memoryHookVi())
+                    .param("mode", draft.mode())
+                    .param("createdAt", now)
+                    .update();
+                });
+                return toResponse(
+                    ctx,
+                    new CachedExplanation(id, draft.trapAnalysisVi(), draft.correctReasonVi(), draft.grammarTipVi(), draft.memoryHookVi(), draft.mode(), now),
+                    false
+                );
+            } catch (DataIntegrityViolationException duplicate) {
+                CachedExplanation winner = findCached(attempt.id(), ctx.questionId())
+                    .orElseThrow(() -> duplicate);
+                return toResponse(ctx, winner, true);
+            }
         }
     }
 

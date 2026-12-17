@@ -2,6 +2,8 @@ package com.tomtoeic.billing;
 
 import com.tomtoeic.billing.BillingModels.AdminGrantRequest;
 import com.tomtoeic.billing.BillingModels.AdminGrantResponse;
+import com.tomtoeic.billing.BillingModels.AdminGrowthAnalytics;
+import com.tomtoeic.billing.BillingModels.AdminRevokeWalletResponse;
 import com.tomtoeic.billing.BillingModels.BillingMeResponse;
 import jakarta.servlet.http.HttpServletResponse;
 import jakarta.validation.Valid;
@@ -28,8 +30,23 @@ public class AdminBillingController {
         return billing.adminGrant(request);
     }
 
+    @GetMapping("/analytics")
+    public AdminGrowthAnalytics analytics(@RequestParam(defaultValue = "30") int days) {
+        return billing.adminGrowthAnalytics(days);
+    }
+
     @GetMapping("/users/{userId}")
     public BillingMeResponse inspectUser(@PathVariable String userId) {
         return billing.me(userId);
+    }
+
+    @PostMapping("/subscriptions/{id}/revoke")
+    public AdminGrantResponse revokeSubscription(@PathVariable String id) {
+        return billing.adminRevokeSubscription(id);
+    }
+
+    @PostMapping("/wallets/{id}/revoke")
+    public AdminRevokeWalletResponse revokeWallet(@PathVariable String id) {
+        return billing.adminRevokeWallet(id);
     }
 }

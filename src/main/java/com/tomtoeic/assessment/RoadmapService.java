@@ -19,11 +19,12 @@ import static com.tomtoeic.assessment.AssessmentJson.*;
 @Service
 @Transactional
 public class RoadmapService {
+    @org.springframework.beans.factory.annotation.Autowired(required=false) private com.tomtoeic.billing.ContentAccess access;
     private final JdbcClient db;private final AssessmentJson json;private final Clock clock;private final VocabularyReviewQueue users;private final boolean postgres;private final String weakCast;
     public RoadmapService(JdbcClient db,AssessmentJson json,@Qualifier("learningClock") Clock clock,VocabularyReviewQueue users,DatabaseDialect dialect) {this.db=db;this.json=json;this.clock=clock;this.users=users;this.postgres=dialect.postgres();this.weakCast=postgres?"CAST(:weak AS jsonb)":":weak";}
     public record Activation(String planId,boolean activated) {}
     private record Candidate(String unitId,String bookSlug,String slug,String title,String level,String collection,long wordCount,long knownCount) {}
-    private record Grammar(String slug,String level,String title,String bookSlug) {}
+    private record Grammar(String lessonId,String slug,String level,String title,String bookSlug) {}
     private record TaskSource(String type,String title,String route) {}
     private ObjectNode plan(java.sql.ResultSet rs,int row) throws java.sql.SQLException {
         var n=json.object().put("id",rs.getString("id")).put("diagnosticAttemptId",rs.getString("diagnostic_attempt_id")).put("currentScore",rs.getInt("current_score")).put("targetScore",rs.getInt("target_score")).put("targetDays",rs.getInt("target_days")).put("dailyMinutes",rs.getInt("daily_minutes")).put("createdAt",rs.getObject("created_at",OffsetDateTime.class).toString());n.set("weakSkills",json.parse(rs.getString("weak_skills")));return n;
@@ -42,6 +43,9 @@ public class RoadmapService {
     private static int band(String level) {return switch(level) {case "A1" -> 0;case "A2" -> 1;case "B1" -> 2;case "B2" -> 3;case "C1" -> 4;default -> 5;};}
     private static int scoreBand(int score) {return score<350?0:score<550?1:score<750?2:score<900?3:score<970?4:5;}
     private List<TaskSource> sources(String user,ObjectNode plan) {
+        var lockedUnits=access==null?java.util.Set.<String>of():access.locked(user,"vocabulary");
+        var lockedGrammar=access==null?java.util.Set.<String>of():access.locked(user,"grammar");
+        var lockedVideo=access==null?java.util.Set.<String>of():access.locked(user,"video");
         int wanted=scoreBand(plan.path("currentScore").asInt());List<TaskSource> out=new ArrayList<>();
         LocalDate recentCutoff=today().minusDays(7);
         Set<String> recentRefs=new HashSet<>(db.sql("SELECT DISTINCT target_ref FROM assessment.daily_tasks WHERE user_id=:user AND (task_date>=:since OR completed_at IS NOT NULL)")
@@ -52,21 +56,21 @@ public class RoadmapService {
             (SELECT count(*) FROM vocabulary.word_learning_state s WHERE s.unit_id=u.id AND s.user_id=:user AND s.known=true) AS known_count
             FROM vocabulary.units u JOIN vocabulary.books b ON b.id=u.book_id JOIN vocabulary.collections c ON c.id=b.collection_id
             WHERE EXISTS(SELECT 1 FROM vocabulary.unit_words uw WHERE uw.unit_id=u.id)
-            """).param("user",user).query(Candidate.class).list().stream()
+            """).param("user",user).query(Candidate.class).list().stream().filter(c->!lockedUnits.contains(c.unitId()))
             .sorted(Comparator.comparingInt((Candidate c) -> recentRefs.contains(vocabRoute(c))?1:0)
                 .thenComparingInt(c -> Math.abs(band(c.level())-wanted))
                 .thenComparingInt(c -> c.collection().equals("TOEIC")?0:1)
                 .thenComparingDouble(c -> (double)c.knownCount()/c.wordCount())
                 .thenComparing(Candidate::unitId)).toList();
         if(!units.isEmpty()) {var c=units.getFirst();out.add(new TaskSource("VOCAB_UNIT","Học từ: "+c.title(),vocabRoute(c)));}
-        var grammar=db.sql("SELECT l.slug,b.level_code AS level,l.title_vi AS title,b.slug AS book_slug FROM grammar.lessons l JOIN grammar.books b ON b.id=l.book_id WHERE l.available=true AND EXISTS(SELECT 1 FROM grammar.patterns p WHERE p.lesson_id=l.id AND p.details_loaded=true) ORDER BY b.position,l.position,l.id")
-            .query(Grammar.class).list().stream()
+        var grammar=db.sql("SELECT l.id AS lesson_id,l.slug,b.level_code AS level,l.title_vi AS title,b.slug AS book_slug FROM grammar.lessons l JOIN grammar.books b ON b.id=l.book_id WHERE l.available=true AND EXISTS(SELECT 1 FROM grammar.patterns p WHERE p.lesson_id=l.id AND p.details_loaded=true) ORDER BY b.position,l.position,l.id")
+            .query(Grammar.class).list().stream().filter(g->!lockedGrammar.contains(g.lessonId()))
             .min(Comparator.comparingInt((Grammar g) -> recentRefs.contains(grammarRoute(g))?1:0)
                 .thenComparingInt(g -> Math.abs(band(g.level())-wanted)));
         grammar.ifPresent(g -> out.add(new TaskSource("GRAMMAR_LESSON","Ngữ pháp: "+Objects.toString(g.title(),g.slug()),grammarRoute(g))));
         record VideoRow(String id,String title,String level) {}
         var video=db.sql("SELECT id,title,level FROM listening.videos WHERE catalog_active=true ORDER BY slug,id")
-            .query(VideoRow.class).list().stream()
+            .query(VideoRow.class).list().stream().filter(v->!lockedVideo.contains(v.id()))
             .min(Comparator.comparingInt((VideoRow v) -> recentRefs.contains("/luyen-nghe/?video="+v.id())?1:0)
                 .thenComparingInt(v -> Math.abs(band(v.level())-wanted)));
         video.ifPresent(v -> out.add(new TaskSource("LISTENING_VIDEO","Luyện nghe: "+v.title(),"/luyen-nghe/?video="+v.id())));

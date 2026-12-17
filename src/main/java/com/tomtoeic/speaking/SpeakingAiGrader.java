@@ -122,7 +122,11 @@ public class SpeakingAiGrader {
             .build();
     }
 
+    @Autowired
+    private com.tomtoeic.common.DecisionClient decisions;
+
     public boolean aiAvailable() {
+        if ("gemini-decision".equals(provider)) return decisions != null && decisions.available();
         if (!enabled || model == null || model.isBlank()) return false;
         if ("gemini".equals(provider)) {
             return geminiKey != null && !geminiKey.isBlank()
@@ -134,6 +138,15 @@ public class SpeakingAiGrader {
 
     public GradingResult grade(PromptRecord prompt, String transcript, int durationSeconds, int wordsPerMinute, boolean allowAi) {
         if (allowAi && aiAvailable()) {
+            if ("gemini-decision".equals(provider)) {
+                var scores = decisions.scores("SPEAKING", Map.of("task",prompt.taskType(),
+                    "prompt",prompt.promptText(),"studentAnswer",transcript),
+                    prompt.taskType()==TaskType.DESCRIBE_PICTURE ? prompt.imageUrl() : null,
+                    Map.of("content","Rate whether spoken English addresses the task accurately and coherently. For reading, rate fidelity to the passage. Use the image when attached.",
+                        "grammar","Rate spoken English grammar ignoring transcription punctuation.",
+                        "vocabulary","Rate accurate and appropriate English word usage for this task."));
+                return assess(prompt,transcript,durationSeconds,wordsPerMinute,scores.orElse(Map.of()));
+            }
             Optional<GradingResult> aiResult = "gemini".equals(provider)
                 ? callGemini(prompt, transcript, durationSeconds, wordsPerMinute)
                 : callOpenAi(prompt, transcript, durationSeconds, wordsPerMinute);
@@ -145,6 +158,10 @@ public class SpeakingAiGrader {
     }
 
     public GradingResult gradeHeuristic(PromptRecord prompt, String transcript, int durationSeconds, int wordsPerMinute) {
+        return assess(prompt, transcript, durationSeconds, wordsPerMinute, Map.of());
+    }
+
+    private GradingResult assess(PromptRecord prompt, String transcript, int durationSeconds, int wordsPerMinute, Map<String,Integer> scores) {
         List<String> actualTokens = DictationDiff.tokens(transcript);
         int wordCount = actualTokens.size();
         String normalizedLower = normalizeText(transcript);
@@ -272,6 +289,13 @@ public class SpeakingAiGrader {
             );
         }
 
+        if (!scores.isEmpty()) {
+            coherenceScore = scores.get("content");
+            if (prompt.taskType() != TaskType.READ_ALOUD) {
+                grammarScore = scores.get("grammar");
+                vocabularyScore = scores.get("vocabulary");
+            }
+        }
         double weighted = switch (prompt.taskType()) {
             case READ_ALOUD -> pronunciationScore * 0.40 + coherenceScore * 0.25 + vocabularyScore * 0.20 + grammarScore * 0.15;
             case DESCRIBE_PICTURE -> vocabularyScore * 0.30 + grammarScore * 0.25 + coherenceScore * 0.25 + pronunciationScore * 0.20;
@@ -284,6 +308,8 @@ public class SpeakingAiGrader {
         List<String> improvements = buildImprovements(prompt, wordsPerMinute, wordCount, durationSeconds, droppedEndings, missingVocab, fillerCount, immediateRepeats, normalizedLower);
         String feedbackVi = buildSummaryFeedback(prompt, wordsPerMinute, overallScore, cefr, readAloudSimilarity, matchedVocab.size());
 
+        if (!scores.isEmpty()) feedbackVi = "Nội dung theo bản chép lời: " + coherenceScore
+            + "/100. Điểm phát âm chỉ là ước tính từ văn bản và tốc độ nói. " + feedbackVi;
         return new GradingResult(
             pronunciationScore,
             grammarScore,
@@ -294,7 +320,7 @@ public class SpeakingAiGrader {
             strengths,
             improvements,
             prompt.sampleAnswer(),
-            "heuristic"
+            scores.isEmpty() ? "heuristic" : "ai"
         );
     }
 
@@ -322,7 +348,7 @@ public class SpeakingAiGrader {
                 LoggerFactory.getLogger(getClass()).warn("Speaking OpenAI grading unavailable (HTTP {})", response.statusCode());
                 return Optional.empty();
             }
-            return parseOpenAiResponse(json.readTree(response.body()));
+            return parseOpenAiResponse(com.tomtoeic.billing.ProviderMeter.record("SPEAKING",model,json.readTree(response.body())));
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             return Optional.empty();
@@ -360,7 +386,7 @@ public class SpeakingAiGrader {
                 LoggerFactory.getLogger(getClass()).warn("Speaking Gemini grading unavailable (HTTP {})", response.statusCode());
                 return Optional.empty();
             }
-            return parseGeminiResponse(json.readTree(response.body()));
+            return parseGeminiResponse(com.tomtoeic.billing.ProviderMeter.record("SPEAKING",model,json.readTree(response.body())));
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             return Optional.empty();

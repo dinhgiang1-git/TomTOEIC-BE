@@ -518,3 +518,92 @@ WHERE NOT EXISTS (
 ALTER TABLE support.messages ADD COLUMN IF NOT EXISTS admin_read_at timestamp with time zone;
 ALTER TABLE support.messages ADD COLUMN IF NOT EXISTS learner_read_at timestamp with time zone;
 CREATE TABLE IF NOT EXISTS support.email_outbox (message_id varchar(26) PRIMARY KEY REFERENCES support.messages(id) ON DELETE CASCADE, attempts integer NOT NULL DEFAULT 0, next_attempt_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP, sent_at timestamp with time zone);
+
+CREATE TABLE IF NOT EXISTS billing.order_policy (
+ order_id varchar(26) PRIMARY KEY REFERENCES billing.orders(id) ON DELETE CASCADE,
+ version integer NOT NULL, plan_code varchar(32) NOT NULL,
+ duration_days integer NOT NULL, tier varchar(16) NOT NULL, daily_limit integer NOT NULL
+);
+CREATE TABLE IF NOT EXISTS billing.ai_usage (
+ id varchar(36) PRIMARY KEY, user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ feature varchar(24) NOT NULL, bucket varchar(12) NOT NULL,
+ request_hash varchar(64) NOT NULL, state varchar(12) NOT NULL,
+ started_at timestamp with time zone NOT NULL, expires_at timestamp with time zone NOT NULL,
+ period_key varchar(64) NOT NULL, over_preview boolean NOT NULL,
+ CHECK (state IN ('HELD','USED','RELEASED'))
+);
+CREATE INDEX IF NOT EXISTS ai_usage_user_time ON billing.ai_usage(user_id,bucket,started_at);
+CREATE INDEX IF NOT EXISTS ai_usage_request ON billing.ai_usage(user_id,request_hash,started_at);
+CREATE TABLE IF NOT EXISTS billing.content_access (
+ kind varchar(20) NOT NULL, content_id varchar(26) NOT NULL, slug varchar(350) NOT NULL,
+ locked boolean NOT NULL, free_alternative varchar(350), PRIMARY KEY(kind,content_id)
+);
+CREATE INDEX IF NOT EXISTS content_access_slug ON billing.content_access(kind,slug);
+CREATE TABLE IF NOT EXISTS billing.learning_sessions (
+ user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ kind varchar(20) NOT NULL, content_id varchar(26) NOT NULL, until_at timestamp with time zone NOT NULL,
+ PRIMARY KEY(user_id,kind,content_id)
+);
+CREATE TABLE IF NOT EXISTS billing.ai_receipts (
+ user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ feature varchar(24) NOT NULL, request_id varchar(64) NOT NULL, request_hash varchar(64) NOT NULL,
+ result_id varchar(26) NOT NULL, PRIMARY KEY(user_id,feature,request_id)
+);
+ALTER TABLE billing.plans ADD COLUMN IF NOT EXISTS plan_type varchar(16) NOT NULL DEFAULT 'SUBSCRIPTION';
+ALTER TABLE billing.plans ADD COLUMN IF NOT EXISTS credit_amount integer NOT NULL DEFAULT 0;
+ALTER TABLE billing.plans ADD COLUMN IF NOT EXISTS seat_count integer NOT NULL DEFAULT 1;
+ALTER TABLE billing.plans ADD COLUMN IF NOT EXISTS gift_pass_count integer NOT NULL DEFAULT 0;
+ALTER TABLE billing.orders ADD COLUMN IF NOT EXISTS discount_vnd integer NOT NULL DEFAULT 0;
+ALTER TABLE billing.orders ADD COLUMN IF NOT EXISTS credit_from_order_id varchar(26);
+ALTER TABLE billing.ai_usage ADD COLUMN IF NOT EXISTS verdict varchar(24);
+ALTER TABLE billing.ai_usage ADD COLUMN IF NOT EXISTS feedback text;
+ALTER TABLE billing.ai_usage ADD COLUMN IF NOT EXISTS points integer NOT NULL DEFAULT 1;
+ALTER TABLE billing.ai_usage ADD COLUMN IF NOT EXISTS wallet_id varchar(26);
+CREATE TABLE IF NOT EXISTS billing.ai_credit_wallets (
+ id varchar(26) PRIMARY KEY, user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ order_id varchar(26) UNIQUE, source varchar(24) NOT NULL DEFAULT 'TOPUP',
+ initial_points integer NOT NULL CHECK (initial_points > 0),
+ remaining_points integer NOT NULL CHECK (remaining_points >= 0),
+ expires_at timestamp with time zone NOT NULL,
+ created_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS ai_credit_wallets_user_exp ON billing.ai_credit_wallets(user_id,expires_at);
+CREATE TABLE IF NOT EXISTS billing.daily_pass_redemptions (
+ id varchar(26) PRIMARY KEY, user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ pass_day date NOT NULL, kind varchar(20) NOT NULL, content_id varchar(26) NOT NULL,
+ unlocked_until timestamp with time zone NOT NULL,
+ created_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS daily_pass_user_day ON billing.daily_pass_redemptions(user_id,pass_day);
+CREATE TABLE IF NOT EXISTS billing.referral_codes (
+ user_id varchar(26) PRIMARY KEY REFERENCES auth.users(id) ON DELETE CASCADE,
+ code varchar(24) NOT NULL UNIQUE,
+ created_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE TABLE IF NOT EXISTS billing.referrals (
+ id varchar(26) PRIMARY KEY,
+ referrer_user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ referee_user_id varchar(26) NOT NULL UNIQUE REFERENCES auth.users(id) ON DELETE CASCADE,
+ referral_code varchar(24) NOT NULL,
+ status varchar(16) NOT NULL CHECK (status IN ('PENDING','QUALIFIED')),
+ referrer_reward_days integer NOT NULL DEFAULT 7,
+ referee_reward_days integer NOT NULL DEFAULT 3,
+ qualified_at timestamp with time zone,
+ created_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP,
+ CHECK (referrer_user_id <> referee_user_id)
+);
+CREATE INDEX IF NOT EXISTS referrals_referrer_idx ON billing.referrals(referrer_user_id,created_at DESC);
+CREATE TABLE IF NOT EXISTS billing.gift_passes (
+ id varchar(26) PRIMARY KEY,
+ code varchar(24) NOT NULL UNIQUE,
+ owner_user_id varchar(26) NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
+ source_order_id varchar(26),
+ pass_type varchar(24) NOT NULL CHECK (pass_type IN ('FRIEND_GIFT_7D','SQUAD_SEAT')),
+ duration_days integer NOT NULL CHECK (duration_days > 0),
+ status varchar(16) NOT NULL CHECK (status IN ('AVAILABLE','REDEEMED','REVOKED')),
+ redeemed_by_user_id varchar(26) REFERENCES auth.users(id),
+ redeemed_at timestamp with time zone,
+ expires_at timestamp with time zone NOT NULL,
+ created_at timestamp with time zone NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+CREATE INDEX IF NOT EXISTS gift_passes_owner_idx ON billing.gift_passes(owner_user_id,created_at DESC);

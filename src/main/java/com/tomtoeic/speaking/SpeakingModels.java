@@ -69,8 +69,10 @@ public final class SpeakingModels {
 
     public record SubmitAttemptRequest(
         String transcript,
-        Integer durationSeconds
-    ) {}
+        Integer durationSeconds, Boolean useAi, String requestId
+    ) {
+        public SubmitAttemptRequest(String transcript,Integer durationSeconds) {this(transcript,durationSeconds,null,null);}
+    }
 
     public record GradingResult(
         int pronunciationScore,

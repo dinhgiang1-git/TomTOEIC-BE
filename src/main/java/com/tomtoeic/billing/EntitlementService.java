@@ -26,47 +26,57 @@ public class EntitlementService {
         this.properties = properties;
     }
 
-    private record ActiveSubRow(String tier, int aiDailyLimit, Instant endsAt) {}
+    private record SubRow(String tier, int aiDailyLimit, Instant startsAt, Instant endsAt) {}
 
     public Entitlement of(String userId) {
         if (userId == null || userId.isBlank()) {
             return Entitlement.free(properties.freeAiDailyLimit());
         }
-        OffsetDateTime now = clock.instant().atOffset(ZoneOffset.UTC);
-        List<ActiveSubRow> rows = db.sql("""
-                SELECT tier, ai_daily_limit, ends_at
+        Instant instant = clock.instant();
+        OffsetDateTime now = instant.atOffset(ZoneOffset.UTC);
+        List<SubRow> allUnexpired = db.sql("""
+                SELECT tier, ai_daily_limit, starts_at, ends_at
                 FROM billing.subscriptions
-                WHERE user_id = :userId AND status = 'ACTIVE' AND starts_at <= :now AND ends_at > :now
+                WHERE user_id = :userId AND status = 'ACTIVE' AND ends_at > :now
                 ORDER BY ends_at DESC
                 """)
             .param("userId", userId)
             .param("now", now)
-            .query((rs, rowNum) -> new ActiveSubRow(
+            .query((rs, rowNum) -> new SubRow(
                 rs.getString("tier"),
                 rs.getInt("ai_daily_limit"),
+                rs.getObject("starts_at", OffsetDateTime.class).toInstant(),
                 rs.getObject("ends_at", OffsetDateTime.class).toInstant()
             ))
             .list();
 
-        if (rows.isEmpty()) {
+        List<SubRow> activeNow = allUnexpired.stream()
+            .filter(r -> !r.startsAt().isAfter(instant))
+            .toList();
+
+        if (activeNow.isEmpty()) {
             return Entitlement.free(properties.freeAiDailyLimit());
         }
 
         String bestTier = "PRO";
         int maxAiDailyLimit = properties.freeAiDailyLimit();
-        Instant maxEndsAt = rows.getFirst().endsAt();
-        for (ActiveSubRow row : rows) {
+        Instant maxActiveEndsAt = activeNow.getFirst().endsAt();
+        for (SubRow row : activeNow) {
             if (tierRank(row.tier()) > tierRank(bestTier)) {
                 bestTier = row.tier();
             }
             if (row.aiDailyLimit() > maxAiDailyLimit) {
                 maxAiDailyLimit = row.aiDailyLimit();
             }
-            if (row.endsAt().isAfter(maxEndsAt)) {
-                maxEndsAt = row.endsAt();
+            if (row.endsAt().isAfter(maxActiveEndsAt)) {
+                maxActiveEndsAt = row.endsAt();
             }
         }
-        return new Entitlement(bestTier, maxEndsAt, maxAiDailyLimit, true);
+        Instant paidThrough = allUnexpired.stream()
+            .map(SubRow::endsAt)
+            .max(Instant::compareTo)
+            .orElse(maxActiveEndsAt);
+        return new Entitlement(bestTier, maxActiveEndsAt, paidThrough, maxAiDailyLimit, true);
     }
 
     private static int tierRank(String tier) {

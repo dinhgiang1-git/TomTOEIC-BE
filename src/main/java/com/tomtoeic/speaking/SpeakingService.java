@@ -24,6 +24,7 @@ import static com.tomtoeic.speaking.SpeakingModels.*;
 
 @Service
 public class SpeakingService {
+    @org.springframework.beans.factory.annotation.Autowired private com.tomtoeic.billing.SubmissionReceipts receipts;
     private static final int MAX_TRANSCRIPT_LENGTH = 6000;
     private static final int MIN_DURATION_SECONDS = 1;
     private static final int MAX_DURATION_SECONDS = 300;
@@ -96,103 +97,116 @@ public class SpeakingService {
         int durationSeconds = request.durationSeconds();
         int wordsPerMinute = Math.clamp(Math.round((tokens.size() * 60.0f) / durationSeconds), 0, 400);
 
+        var receipt=receipts.key(userId,"SPEAKING",request.requestId(),
+            slug+"|"+durationSeconds+"|"+request.useAi()+"|"+transcript);
+        String previous=receipts.find(receipt);
+        if(previous!=null) return db.sql("""
+            SELECT a.*,p.slug AS prompt_slug,p.title AS prompt_title,p.title_vi AS prompt_title_vi,p.task_type
+            FROM speaking.attempts a JOIN speaking.prompts p ON p.id=a.prompt_id
+            WHERE a.id=:id AND a.user_id=:u
+            """).param("id",previous).param("u",userId).query(this::mapAttempt).single();
+
         PromptRecord prompt = prompts.findPublishedRecord(slug);
 
         // Enforce GrammarAiBudget before any external AI provider call; keep external HTTP I/O outside DB tx.
-        boolean aiPermit = grader.aiAvailable() && aiBudget.enter("user:" + userId, true);
-        GradingResult graded;
-        try {
-            graded = grader.grade(prompt, transcript, durationSeconds, wordsPerMinute, aiPermit);
-        } finally {
-            if (aiPermit) {
-                aiBudget.exit();
+        try (var ticket = aiBudget.reserve(userId, "SPEAKING", slug+"|"+transcript+"|"+durationSeconds, !Boolean.FALSE.equals(request.useAi()) && grader.aiAvailable())) {
+            boolean aiPermit = ticket.allowed() && aiBudget.enter("user:" + userId, true);
+            GradingResult graded;
+            try {
+                graded = grader.grade(prompt, transcript, durationSeconds, wordsPerMinute, aiPermit);
+            } finally {
+                if (aiPermit) {
+                    aiBudget.exit();
+                }
             }
-        }
 
-        String attemptId = AssessmentJson.id();
-        OffsetDateTime createdAt = clock.instant().atOffset(ZoneOffset.UTC);
-        String strengthsJson = writeJsonList(graded.strengthsVi());
-        String improvementsJson = writeJsonList(graded.improvementsVi());
+            String attemptId = AssessmentJson.id();
+            OffsetDateTime createdAt = clock.instant().atOffset(ZoneOffset.UTC);
+            String strengthsJson = writeJsonList(graded.strengthsVi());
+            String improvementsJson = writeJsonList(graded.improvementsVi());
 
-        tx.executeWithoutResult(status -> {
-            long activeUser = db.sql("SELECT count(*) FROM auth.users WHERE id = :id AND deactivated_at IS NULL")
-                .param("id", userId)
-                .query(Long.class)
-                .single();
-            if (activeUser != 1) {
-                throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Tài khoản không hợp lệ hoặc đã bị khóa.");
-            }
-            String sql = """
-                INSERT INTO speaking.attempts (
-                    id, user_id, prompt_id, transcript, duration_seconds, words_per_minute,
-                    pronunciation_score, grammar_score, vocabulary_score, coherence_score, overall_score,
-                    feedback_vi, strengths_vi, improvements_vi, improved_sample, grading_mode, created_at
-                ) VALUES (
-                    :id, :userId, :promptId, :transcript, :durationSeconds, :wordsPerMinute,
-                    :pronunciationScore, :grammarScore, :vocabularyScore, :coherenceScore, :overallScore,
-                    :feedbackVi, %s, %s, :improvedSample, :gradingMode, :createdAt
-                )
-                """.formatted(jsonParam("strengthsVi"), jsonParam("improvementsVi"));
-            db.sql(sql)
-                .param("id", attemptId)
-                .param("userId", userId)
-                .param("promptId", prompt.id())
-                .param("transcript", transcript)
-                .param("durationSeconds", durationSeconds)
-                .param("wordsPerMinute", wordsPerMinute)
-                .param("pronunciationScore", graded.pronunciationScore())
-                .param("grammarScore", graded.grammarScore())
-                .param("vocabularyScore", graded.vocabularyScore())
-                .param("coherenceScore", graded.coherenceScore())
-                .param("overallScore", graded.overallScore())
-                .param("feedbackVi", graded.feedbackVi())
-                .param("strengthsVi", strengthsJson)
-                .param("improvementsVi", improvementsJson)
-                .param("improvedSample", graded.improvedSample())
-                .param("gradingMode", graded.gradingMode())
-                .param("createdAt", createdAt)
-                .update();
+            tx.executeWithoutResult(status -> {
+                receipts.save(receipt,attemptId);
+                ticket.complete(graded.gradingMode());
+                long activeUser = db.sql("SELECT count(*) FROM auth.users WHERE id = :id AND deactivated_at IS NULL")
+                    .param("id", userId)
+                    .query(Long.class)
+                    .single();
+                if (activeUser != 1) {
+                    throw new ResponseStatusException(HttpStatus.UNAUTHORIZED, "Tài khoản không hợp lệ hoặc đã bị khóa.");
+                }
+                String sql = """
+                    INSERT INTO speaking.attempts (
+                        id, user_id, prompt_id, transcript, duration_seconds, words_per_minute,
+                        pronunciation_score, grammar_score, vocabulary_score, coherence_score, overall_score,
+                        feedback_vi, strengths_vi, improvements_vi, improved_sample, grading_mode, created_at
+                    ) VALUES (
+                        :id, :userId, :promptId, :transcript, :durationSeconds, :wordsPerMinute,
+                        :pronunciationScore, :grammarScore, :vocabularyScore, :coherenceScore, :overallScore,
+                        :feedbackVi, %s, %s, :improvedSample, :gradingMode, :createdAt
+                    )
+                    """.formatted(jsonParam("strengthsVi"), jsonParam("improvementsVi"));
+                db.sql(sql)
+                    .param("id", attemptId)
+                    .param("userId", userId)
+                    .param("promptId", prompt.id())
+                    .param("transcript", transcript)
+                    .param("durationSeconds", durationSeconds)
+                    .param("wordsPerMinute", wordsPerMinute)
+                    .param("pronunciationScore", graded.pronunciationScore())
+                    .param("grammarScore", graded.grammarScore())
+                    .param("vocabularyScore", graded.vocabularyScore())
+                    .param("coherenceScore", graded.coherenceScore())
+                    .param("overallScore", graded.overallScore())
+                    .param("feedbackVi", graded.feedbackVi())
+                    .param("strengthsVi", strengthsJson)
+                    .param("improvementsVi", improvementsJson)
+                    .param("improvedSample", graded.improvedSample())
+                    .param("gradingMode", graded.gradingMode())
+                    .param("createdAt", createdAt)
+                    .update();
 
-            boolean passed = graded.overallScore() >= 100;
-            if (passed) {
-                rewards.verifiedCorrect(userId, LeaderboardModels.Kind.SPEAKING, prompt.id());
-            }
-            events.record(new LearningEventModels.EventInput(
-                userId,
-                LearningEventModels.Type.SPEAKING_ATTEMPT,
-                LearningEventModels.Domain.SPEAKING,
+                boolean passed = graded.overallScore() >= 100;
+                if (passed) {
+                    rewards.verifiedCorrect(userId, LeaderboardModels.Kind.SPEAKING, prompt.id());
+                }
+                events.record(new LearningEventModels.EventInput(
+                    userId,
+                    LearningEventModels.Type.SPEAKING_ATTEMPT,
+                    LearningEventModels.Domain.SPEAKING,
+                    prompt.id(),
+                    "speaking_" + prompt.taskType().name().toLowerCase(Locale.ROOT),
+                    passed,
+                    BigDecimal.valueOf(graded.overallScore()),
+                    durationSeconds * 1000,
+                    Map.of("mode", graded.gradingMode(), "source", "server")
+                ));
+            });
+
+            return new AttemptResponse(
+                attemptId,
                 prompt.id(),
-                "speaking_" + prompt.taskType().name().toLowerCase(Locale.ROOT),
-                passed,
-                BigDecimal.valueOf(graded.overallScore()),
-                durationSeconds * 1000,
-                Map.of("mode", graded.gradingMode(), "source", "server")
-            ));
-        });
-
-        return new AttemptResponse(
-            attemptId,
-            prompt.id(),
-            prompt.slug(),
-            prompt.title(),
-            prompt.titleVi(),
-            prompt.taskType().name(),
-            transcript,
-            durationSeconds,
-            wordsPerMinute,
-            graded.pronunciationScore(),
-            graded.grammarScore(),
-            graded.vocabularyScore(),
-            graded.coherenceScore(),
-            graded.overallScore(),
-            cefrForOverallScore(graded.overallScore()),
-            graded.feedbackVi(),
-            graded.strengthsVi(),
-            graded.improvementsVi(),
-            graded.improvedSample(),
-            graded.gradingMode(),
-            createdAt.toInstant().toString()
-        );
+                prompt.slug(),
+                prompt.title(),
+                prompt.titleVi(),
+                prompt.taskType().name(),
+                transcript,
+                durationSeconds,
+                wordsPerMinute,
+                graded.pronunciationScore(),
+                graded.grammarScore(),
+                graded.vocabularyScore(),
+                graded.coherenceScore(),
+                graded.overallScore(),
+                cefrForOverallScore(graded.overallScore()),
+                graded.feedbackVi(),
+                graded.strengthsVi(),
+                graded.improvementsVi(),
+                graded.improvedSample(),
+                graded.gradingMode(),
+                createdAt.toInstant().toString()
+            );
+        }
     }
 
     public AttemptHistoryResponse listMyAttempts(String userId, String slugFilter, Integer limit) {

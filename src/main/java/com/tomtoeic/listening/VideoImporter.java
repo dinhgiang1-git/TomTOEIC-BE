@@ -21,8 +21,11 @@ public class VideoImporter {
     private static void url(String value) {URI uri=URI.create(value);require("https".equals(uri.getScheme()) && uri.getHost()!=null && uri.getUserInfo()==null,"HTTPS source required");}
     static final Map<String, List<String>> CHANNELS = Map.of(
         "voa-learning-english", List.of("VOA Learning English", "https://www.youtube.com/@voalearningenglish"),
+        "elia-english-podcast", List.of("Elia English · Hội thoại nền tảng", "https://www.youtube.com/@EliaEnglishChannel"),
+        "thirty-minute-everyday", List.of("30-Minute Everyday · Giao tiếp thực tế", "https://www.youtube.com/@30-minuteeveryday"),
+        "twenty-five-minute-everyday", List.of("25-Minute Everyday · Hội thoại nâng cao", "https://www.youtube.com/@25-minute-everyday"),
         "workplace-office", List.of("Tiếng Anh công sở", "https://www.youtube.com/@bbclearningenglish"),
-        "everyday-conversations", List.of("Giao tiếp hằng ngày", "https://www.youtube.com/@easyenglish551"),
+        "everyday-conversations", List.of("Giao tiếp hằng ngày", "https://www.youtube.com/@bbclearningenglish"),
         "bbc-6-minute-english", List.of("BBC 6 Minute English", "https://www.youtube.com/@bbclearningenglish"),
         "ted-ed-ideas", List.of("TED-Ed · Khoa học & Tư duy", "https://www.youtube.com/@TEDEd")
     );

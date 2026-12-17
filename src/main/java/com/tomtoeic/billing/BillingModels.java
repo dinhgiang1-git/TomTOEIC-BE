@@ -16,22 +16,57 @@ public final class BillingModels {
         int priceVnd,
         int durationDays,
         String tier,
-        int aiDailyLimit
+        int aiDailyLimit,
+        LearningPolicy.Terms terms,
+        boolean dictionaryAvailable,
+        boolean studyAvailable,
+        String planType,
+        int creditAmount,
+        int upgradeDiscountVnd,
+        int effectivePriceVnd,
+        int seatCount,
+        int giftPassCount
     ) {}
+
+    public record SprintCreditStatus(
+        boolean eligible,
+        int discountVnd,
+        Instant expiresAt,
+        String sourceOrderId
+    ) {}
+
+    public record EarlyRenewalStatus(
+        boolean eligible,
+        Instant expiresAt,
+        int quarterlyBonusDays,
+        int yearlyBonusDays
+    ) {}
+
+    public record LibraryCount(String kind, int premium, int free) {}
 
     public record PlansResponse(
         List<PlanView> plans,
-        boolean stubMode
+        List<LibraryCount> library,
+        LearningPolicy.Terms freeTerms,
+        boolean stubMode,
+        SprintCreditStatus sprintCredit,
+        boolean sprintOfferEligible,
+        EarlyRenewalStatus earlyRenewal
     ) {}
 
     public record Entitlement(
         String tier,
         Instant activeUntil,
+        Instant paidThrough,
         int aiDailyLimit,
         boolean canAccessPremiumExams
     ) {
+        public Entitlement(String tier, Instant activeUntil, int aiDailyLimit, boolean canAccessPremiumExams) {
+            this(tier, activeUntil, activeUntil, aiDailyLimit, canAccessPremiumExams);
+        }
+
         public static Entitlement free(int freeAiDailyLimit) {
-            return new Entitlement("FREE", null, freeAiDailyLimit, false);
+            return new Entitlement("FREE", null, null, freeAiDailyLimit, false);
         }
     }
 
@@ -43,6 +78,9 @@ public final class BillingModels {
         String tier,
         int durationDays,
         int amountVnd,
+        int discountVnd,
+        String planType,
+        int creditAmount,
         String provider,
         String providerOrderCode,
         String checkoutUrl,
@@ -69,7 +107,11 @@ public final class BillingModels {
         Entitlement entitlement,
         List<SubscriptionView> subscriptions,
         List<OrderView> orders,
-        boolean stubMode
+        LearningPolicy.Usage usage,
+        boolean stubMode,
+        ContentAccess.DailyPassStatus dailyPass,
+        SprintCreditStatus sprintCredit,
+        EarlyRenewalStatus earlyRenewal
     ) {}
 
     public record CreateOrderRequest(
@@ -87,6 +129,53 @@ public final class BillingModels {
     public record AdminGrantResponse(
         SubscriptionView subscription,
         Entitlement entitlement
+    ) {}
+
+    public record AdminRevokeWalletResponse(
+        String walletId,
+        String userId,
+        int revokedPoints,
+        int remainingTopupPoints
+    ) {}
+
+    public record PlanRevenueRow(
+        String planCode,
+        String planNameVi,
+        String planType,
+        long paidOrders,
+        long grossVnd,
+        long discountVnd
+    ) {}
+
+    public record FeatureUsageRow(
+        String feature,
+        long usedCalls,
+        long releasedCalls,
+        long pointsUsed,
+        long estimatedVnd
+    ) {}
+
+    public record AdminGrowthAnalytics(
+        int windowDays,
+        long totalPaidOrders,
+        long totalGrossVnd,
+        long totalDiscountVnd,
+        long activePremiumUsers,
+        long sprintBuyers,
+        long sprintUpgraders,
+        long dailyPassRedemptions,
+        long dailyPassLearners,
+        long referralsTotal,
+        long referralsQualified,
+        long referralRewardDays,
+        long giftPassesMinted,
+        long giftPassesRedeemed,
+        long squadSeatsMinted,
+        long squadSeatsRedeemed,
+        long estimatedAiCostVnd,
+        double estimatedGrossMarginPct,
+        List<PlanRevenueRow> revenueByPlan,
+        List<FeatureUsageRow> aiUsageByFeature
     ) {}
 
     public record WebhookAck(

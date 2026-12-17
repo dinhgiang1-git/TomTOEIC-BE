@@ -97,7 +97,9 @@ public final class WorkplaceModels {
 
     public record StartSessionRequest(String scenarioSlug) {}
 
-    public record RespondRequest(String message, Boolean finish) {}
+    public record RespondRequest(String message, Boolean finish, String requestId) {
+        public RespondRequest(String message,Boolean finish){this(message,finish,null);}
+    }
 
     public record TurnView(
         String id,

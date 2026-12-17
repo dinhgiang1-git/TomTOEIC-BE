@@ -68,7 +68,7 @@ public class OpenAiGrammarTranslationAi implements GrammarTranslationAi {
             future=client.sendAsync(request,HttpResponse.BodyHandlers.ofByteArray());
             HttpResponse<byte[]> response=future.get(timeout.toMillis(),TimeUnit.MILLISECONDS);
             if (response.statusCode()!=200 || response.body().length>65536) return Optional.empty();
-            return parse(json.readTree(response.body()));
+            return parse(com.tomtoeic.billing.ProviderMeter.record("GRAMMAR",model,json.readTree(response.body())));
         } catch (InterruptedException e) {Thread.currentThread().interrupt();return Optional.empty();}
         catch (Exception e) {return Optional.empty();} // Do not log provider body, key, or learner content.
         finally {if (future!=null && !future.isDone()) future.cancel(true);}

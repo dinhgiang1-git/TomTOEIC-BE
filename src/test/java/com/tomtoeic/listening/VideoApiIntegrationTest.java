@@ -124,10 +124,10 @@ class VideoApiIntegrationTest {
     @Test void curatedMultiChannelBundleReplacesLegacyVoaCatalogCleanly() throws Exception {
         var curated = json.readTree(getClass().getResourceAsStream("/listening/curated-videos.json"));
         int imported = importer.importBundle(curated, true);
-        assertThat(imported).isEqualTo(20);
+        assertThat(imported).isEqualTo(23);
         mvc.perform(get("/api/listening/videos").param("size", "50"))
             .andExpect(status().isOk())
-            .andExpect(jsonPath("$.total").value(20))
+            .andExpect(jsonPath("$.total").value(23))
             .andExpect(jsonPath("$.items[0].media.youtubeId").value("m2UD0-IC7iY"))
             .andExpect(jsonPath("$.items[0].channel.code").value("workplace-office"));
         mvc.perform(get("/api/listening/videos").param("channel", "voa-learning-english"))
@@ -138,13 +138,22 @@ class VideoApiIntegrationTest {
             .andExpect(jsonPath("$.total").value(5));
         mvc.perform(get("/api/listening/videos").param("channel", "everyday-conversations"))
             .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(3));
+        mvc.perform(get("/api/listening/videos").param("channel", "elia-english-podcast"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(5));
+        mvc.perform(get("/api/listening/videos").param("channel", "thirty-minute-everyday"))
+            .andExpect(status().isOk())
+            .andExpect(jsonPath("$.total").value(5));
+        mvc.perform(get("/api/listening/videos").param("channel", "twenty-five-minute-everyday"))
+            .andExpect(status().isOk())
             .andExpect(jsonPath("$.total").value(5));
         mvc.perform(get("/api/listening/videos").param("channel", "bbc-6-minute-english"))
             .andExpect(status().isOk())
-            .andExpect(jsonPath("$.total").value(5));
+            .andExpect(jsonPath("$.total").value(0));
         mvc.perform(get("/api/listening/videos").param("channel", "ted-ed-ideas"))
             .andExpect(status().isOk())
-            .andExpect(jsonPath("$.total").value(5));
+            .andExpect(jsonPath("$.total").value(0));
     }
 
     @Test void retiringCatalogEntryPreservesVideoIdentityCueAndOwnerProgress() throws Exception {

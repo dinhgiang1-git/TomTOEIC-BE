@@ -19,6 +19,8 @@ import static com.tomtoeic.workplace.WorkplaceModels.*;
 
 @Service
 public class WorkplaceService {
+    @org.springframework.beans.factory.annotation.Autowired private com.tomtoeic.billing.SubmissionReceipts receipts;
+    @org.springframework.beans.factory.annotation.Autowired(required=false) private com.tomtoeic.billing.ContentAccess access;
     private static final TypeReference<List<String>> STRING_LIST = new TypeReference<>() {};
     private static final int MAX_MESSAGE_LENGTH = 2500;
     private static final int DEFAULT_HISTORY_LIMIT = 20;
@@ -84,6 +86,7 @@ public class WorkplaceService {
         if (request == null || request.scenarioSlug() == null || request.scenarioSlug().isBlank() || request.scenarioSlug().length() > 120) {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Vui lòng chọn tình huống hợp lệ.");
         }
+        if(access!=null) access.check(userId,"workplace",request.scenarioSlug().trim(),false);
         ScenarioView scenario = findActiveScenarioBySlug(request.scenarioSlug().trim());
 
         String sessionId = AssessmentJson.id();
@@ -141,6 +144,14 @@ public class WorkplaceService {
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST, "Nội dung phản hồi cần chứa ít nhất một từ hợp lệ.");
         }
 
+        var receipt=receipts.key(userId,"TOMWORK",request.requestId(),sessionId+"|"+request.finish()+"|"+message);
+        String previous=receipts.find(receipt);
+        if(previous!=null) {
+            var detail=getSession(userId,sessionId);
+            var sent=detail.turns().stream().filter(t->t.id().equals(previous)).findFirst().orElseThrow();
+            var reply=detail.turns().stream().filter(t->t.turnIndex()==sent.turnIndex()+1).findFirst().orElseThrow();
+            return new RespondResponse(detail,sent,reply);
+        }
         SessionRow session = loadOwnedSession(userId, sessionId);
         if (!"ACTIVE".equals(session.status())) {
             throw new ResponseStatusException(HttpStatus.CONFLICT, "Phiên hội thoại này đã kết thúc. Hãy bắt đầu phiên mới.");
@@ -153,122 +164,126 @@ public class WorkplaceService {
         boolean isFinalTurn = finishRequested || nextUserTurnNumber >= MAX_USER_TURNS;
 
         // Keep external AI HTTP call outside DB transaction.
-        boolean aiPermit = ai.aiAvailable() && aiBudget.enter("user:" + userId, true);
-        RoleplayEvaluation eval;
-        try {
-            eval = ai.evaluateAndReply(scenario, history, message, nextUserTurnNumber, isFinalTurn, aiPermit);
-        } finally {
-            if (aiPermit) {
-                aiBudget.exit();
+        try (var ticket = aiBudget.reserve(userId, "TOMWORK", sessionId+"|"+nextUserTurnNumber, ai.aiAvailable())) {
+            boolean aiPermit = ticket.allowed() && aiBudget.enter("user:" + userId, true);
+            RoleplayEvaluation eval;
+            try {
+                eval = ai.evaluateAndReply(scenario, history, message, nextUserTurnNumber, isFinalTurn, aiPermit);
+            } finally {
+                if (aiPermit) {
+                    aiBudget.exit();
+                }
             }
+
+            String userTurnId = AssessmentJson.id();
+            String partnerTurnId = AssessmentJson.id();
+            OffsetDateTime userTime = clock.instant().atOffset(ZoneOffset.UTC);
+            OffsetDateTime partnerTime = userTime.plusSeconds(1);
+
+            return tx.execute(status -> {
+                SessionRow locked = db.sql("""
+                    SELECT id, user_id, scenario_id, status, turn_count, avg_score, created_at, updated_at
+                    FROM workplace.sessions
+                    WHERE id = :id
+                    FOR UPDATE
+                    """)
+                    .param("id", session.id())
+                    .query(this::mapSessionRow)
+                    .optional()
+                    .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Không tìm thấy phiên hội thoại."));
+
+                if (!locked.userId().equals(userId)) {
+                    throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Bạn không có quyền truy cập phiên hội thoại này.");
+                }
+                if (!"ACTIVE".equals(locked.status())) {
+                    throw new ResponseStatusException(HttpStatus.CONFLICT, "Phiên hội thoại này đã kết thúc. Hãy bắt đầu phiên mới.");
+                }
+
+                Integer maxIndex = db.sql("SELECT COALESCE(MAX(turn_index), -1) FROM workplace.turns WHERE session_id = :id")
+                    .param("id", locked.id())
+                    .query(Integer.class)
+                    .single();
+                int userTurnIndex = maxIndex + 1;
+                int partnerTurnIndex = maxIndex + 2;
+
+                db.sql("""
+                    INSERT INTO workplace.turns (
+                        id, session_id, turn_index, speaker, message_en,
+                        clarity_score, tone_score, vocab_score, overall_score,
+                        feedback_vi, better_version_en, grading_mode, created_at
+                    ) VALUES (
+                        :id, :sessionId, :turnIndex, 'USER', :message,
+                        :clarity, :tone, :vocab, :overall,
+                        :feedback, :better, :mode, :createdAt
+                    )
+                    """)
+                    .param("id", userTurnId)
+                    .param("sessionId", locked.id())
+                    .param("turnIndex", userTurnIndex)
+                    .param("message", message)
+                    .param("clarity", eval.clarityScore())
+                    .param("tone", eval.toneScore())
+                    .param("vocab", eval.vocabScore())
+                    .param("overall", eval.overallScore())
+                    .param("feedback", eval.feedbackVi())
+                    .param("better", eval.betterVersionEn())
+                    .param("mode", eval.gradingMode())
+                    .param("createdAt", userTime)
+                    .update();
+
+                db.sql("""
+                    INSERT INTO workplace.turns (id, session_id, turn_index, speaker, message_en, created_at)
+                    VALUES (:id, :sessionId, :turnIndex, 'PARTNER', :message, :createdAt)
+                    """)
+                    .param("id", partnerTurnId)
+                    .param("sessionId", locked.id())
+                    .param("turnIndex", partnerTurnIndex)
+                    .param("message", eval.partnerReplyEn())
+                    .param("createdAt", partnerTime)
+                    .update();
+
+                int newTurnCount = locked.turnCount() + 1;
+                int newAvgScore = db.sql("""
+                    SELECT COALESCE(CAST(ROUND(AVG(overall_score)) AS integer), 0)
+                    FROM workplace.turns
+                    WHERE session_id = :id AND speaker = 'USER' AND overall_score IS NOT NULL
+                    """)
+                    .param("id", locked.id())
+                    .query(Integer.class)
+                    .single();
+                String newStatus = (finishRequested || newTurnCount >= MAX_USER_TURNS) ? "COMPLETED" : "ACTIVE";
+
+                db.sql("""
+                    UPDATE workplace.sessions
+                    SET status = :status, turn_count = :turnCount, avg_score = :avgScore, updated_at = :updatedAt
+                    WHERE id = :id
+                    """)
+                    .param("status", newStatus)
+                    .param("turnCount", newTurnCount)
+                    .param("avgScore", newAvgScore)
+                    .param("updatedAt", partnerTime)
+                    .param("id", locked.id())
+                    .update();
+
+                List<TurnView> allTurns = loadTurns(locked.id());
+                TurnView userTurn = allTurns.stream().filter(t -> t.id().equals(userTurnId)).findFirst().orElseThrow();
+                TurnView partnerTurn = allTurns.stream().filter(t -> t.id().equals(partnerTurnId)).findFirst().orElseThrow();
+                SessionDetailResponse detail = new SessionDetailResponse(
+                    locked.id(),
+                    scenario,
+                    newStatus,
+                    newTurnCount,
+                    MAX_USER_TURNS,
+                    newAvgScore,
+                    allTurns,
+                    locked.createdAt().toInstant().toString(),
+                    partnerTime.toInstant().toString()
+                );
+                receipts.save(receipt,userTurnId);
+                ticket.complete(eval.gradingMode());
+                return new RespondResponse(detail, userTurn, partnerTurn);
+            });
         }
-
-        String userTurnId = AssessmentJson.id();
-        String partnerTurnId = AssessmentJson.id();
-        OffsetDateTime userTime = clock.instant().atOffset(ZoneOffset.UTC);
-        OffsetDateTime partnerTime = userTime.plusSeconds(1);
-
-        return tx.execute(status -> {
-            SessionRow locked = db.sql("""
-                SELECT id, user_id, scenario_id, status, turn_count, avg_score, created_at, updated_at
-                FROM workplace.sessions
-                WHERE id = :id
-                FOR UPDATE
-                """)
-                .param("id", session.id())
-                .query(this::mapSessionRow)
-                .optional()
-                .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND, "Không tìm thấy phiên hội thoại."));
-
-            if (!locked.userId().equals(userId)) {
-                throw new ResponseStatusException(HttpStatus.FORBIDDEN, "Bạn không có quyền truy cập phiên hội thoại này.");
-            }
-            if (!"ACTIVE".equals(locked.status())) {
-                throw new ResponseStatusException(HttpStatus.CONFLICT, "Phiên hội thoại này đã kết thúc. Hãy bắt đầu phiên mới.");
-            }
-
-            Integer maxIndex = db.sql("SELECT COALESCE(MAX(turn_index), -1) FROM workplace.turns WHERE session_id = :id")
-                .param("id", locked.id())
-                .query(Integer.class)
-                .single();
-            int userTurnIndex = maxIndex + 1;
-            int partnerTurnIndex = maxIndex + 2;
-
-            db.sql("""
-                INSERT INTO workplace.turns (
-                    id, session_id, turn_index, speaker, message_en,
-                    clarity_score, tone_score, vocab_score, overall_score,
-                    feedback_vi, better_version_en, grading_mode, created_at
-                ) VALUES (
-                    :id, :sessionId, :turnIndex, 'USER', :message,
-                    :clarity, :tone, :vocab, :overall,
-                    :feedback, :better, :mode, :createdAt
-                )
-                """)
-                .param("id", userTurnId)
-                .param("sessionId", locked.id())
-                .param("turnIndex", userTurnIndex)
-                .param("message", message)
-                .param("clarity", eval.clarityScore())
-                .param("tone", eval.toneScore())
-                .param("vocab", eval.vocabScore())
-                .param("overall", eval.overallScore())
-                .param("feedback", eval.feedbackVi())
-                .param("better", eval.betterVersionEn())
-                .param("mode", eval.gradingMode())
-                .param("createdAt", userTime)
-                .update();
-
-            db.sql("""
-                INSERT INTO workplace.turns (id, session_id, turn_index, speaker, message_en, created_at)
-                VALUES (:id, :sessionId, :turnIndex, 'PARTNER', :message, :createdAt)
-                """)
-                .param("id", partnerTurnId)
-                .param("sessionId", locked.id())
-                .param("turnIndex", partnerTurnIndex)
-                .param("message", eval.partnerReplyEn())
-                .param("createdAt", partnerTime)
-                .update();
-
-            int newTurnCount = locked.turnCount() + 1;
-            int newAvgScore = db.sql("""
-                SELECT COALESCE(CAST(ROUND(AVG(overall_score)) AS integer), 0)
-                FROM workplace.turns
-                WHERE session_id = :id AND speaker = 'USER' AND overall_score IS NOT NULL
-                """)
-                .param("id", locked.id())
-                .query(Integer.class)
-                .single();
-            String newStatus = (finishRequested || newTurnCount >= MAX_USER_TURNS) ? "COMPLETED" : "ACTIVE";
-
-            db.sql("""
-                UPDATE workplace.sessions
-                SET status = :status, turn_count = :turnCount, avg_score = :avgScore, updated_at = :updatedAt
-                WHERE id = :id
-                """)
-                .param("status", newStatus)
-                .param("turnCount", newTurnCount)
-                .param("avgScore", newAvgScore)
-                .param("updatedAt", partnerTime)
-                .param("id", locked.id())
-                .update();
-
-            List<TurnView> allTurns = loadTurns(locked.id());
-            TurnView userTurn = allTurns.stream().filter(t -> t.id().equals(userTurnId)).findFirst().orElseThrow();
-            TurnView partnerTurn = allTurns.stream().filter(t -> t.id().equals(partnerTurnId)).findFirst().orElseThrow();
-            SessionDetailResponse detail = new SessionDetailResponse(
-                locked.id(),
-                scenario,
-                newStatus,
-                newTurnCount,
-                MAX_USER_TURNS,
-                newAvgScore,
-                allTurns,
-                locked.createdAt().toInstant().toString(),
-                partnerTime.toInstant().toString()
-            );
-            return new RespondResponse(detail, userTurn, partnerTurn);
-        });
     }
 
     public SessionHistoryResponse listMySessions(String userId, Integer limit) {

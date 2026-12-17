@@ -11,7 +11,11 @@ CREATE TABLE IF NOT EXISTS billing.plans (
     tier varchar(16) NOT NULL CHECK (tier IN ('PRO', 'INTENSIVE')),
     ai_daily_limit integer NOT NULL CHECK (ai_daily_limit > 0),
     sort_order integer NOT NULL DEFAULT 0,
-    active boolean NOT NULL DEFAULT true
+    active boolean NOT NULL DEFAULT true,
+    plan_type varchar(16) NOT NULL DEFAULT 'SUBSCRIPTION',
+    credit_amount integer NOT NULL DEFAULT 0,
+    seat_count integer NOT NULL DEFAULT 1,
+    gift_pass_count integer NOT NULL DEFAULT 0
 );
 
 INSERT INTO billing.plans (code, name_vi, name_en, description_vi, description_en, price_vnd, duration_days, tier, ai_daily_limit, sort_order, active)
@@ -42,7 +46,9 @@ CREATE TABLE IF NOT EXISTS billing.orders (
     status varchar(16) NOT NULL CHECK (status IN ('PENDING', 'PAID', 'CANCELLED', 'EXPIRED')),
     paid_at timestamp with time zone,
     created_at timestamp with time zone NOT NULL DEFAULT now(),
-    expires_at timestamp with time zone NOT NULL
+    expires_at timestamp with time zone NOT NULL,
+    discount_vnd integer NOT NULL DEFAULT 0,
+    credit_from_order_id varchar(26)
 );
 
 CREATE INDEX IF NOT EXISTS orders_user_created_idx

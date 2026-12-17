@@ -43,6 +43,10 @@ app:
 
   grammar-ai:
     provider: ${GRAMMAR_AI_PROVIDER:openai}
+    decision-fallback: ${GRAMMAR_AI_DECISION_FALLBACK:gemini}
+    fallback-model: ${GRAMMAR_AI_FALLBACK_MODEL:gemini-2.5-flash-lite}
+    accept: ${GRAMMAR_AI_ACCEPT:0.95}
+    reject: ${GRAMMAR_AI_REJECT:0.05}
     gemini-api-key: ${GEMINI_API_KEY:}
     enabled: ${GRAMMAR_AI_ENABLED:false}
     api-key: ${GRAMMAR_AI_API_KEY:${OPENAI_API_KEY:}}
@@ -62,3 +66,14 @@ app:
     cancel-url: ${BILLING_CANCEL_URL:http://localhost:3000/nang-cap?status=cancel}
     order-expiry-minutes: ${BILLING_ORDER_EXPIRY_MINUTES:30}
     free-ai-daily-limit: ${BILLING_FREE_AI_DAILY_LIMIT:5}
+
+# Content limits protect new cohorts without retroactively locking existing Free learners.
+# Weighted AI credits (v3) unify study & translation into one fair credit pool with Top-up wallet support.
+billing:
+  cohort-from: ${BILLING_COHORT_FROM:2026-12-17T00:00:00Z}
+  cohort-percent: ${BILLING_COHORT_PERCENT:100}
+  enforce-v2: ${BILLING_ENFORCE_V2:false}
+  sell-v2: ${BILLING_SELL_V2:false}
+  credits-v3: ${BILLING_CREDITS_V3:true}
+  content-v2: ${BILLING_CONTENT_V2:true}
+  require-ai-login: ${BILLING_REQUIRE_AI_LOGIN:true}

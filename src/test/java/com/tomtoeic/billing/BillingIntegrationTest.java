@@ -41,6 +41,158 @@ import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.
 class BillingIntegrationTest {
     private static final String WEBHOOK_SECRET = "test-payos-webhook-secret-32bytes";
 
+    @Test
+    @org.springframework.transaction.annotation.Transactional
+    @Sql("/db/migration/V38__premium_periods.sql")
+    void versionIsPurchasedOnceAndResetsAtActivationTime() throws Exception {
+        policy.sellNew=true;
+        policy.enforce=true;
+        try {
+            var start=now;
+            var order=readBody(call("POST","/api/billing/orders",user,json.createObjectNode().put("planCode","PREMIUM_YEARLY"))
+                .andExpect(status().isCreated()).andReturn());
+            policy.sellNew=false;
+            call("POST","/api/billing/orders/"+order.path("id").asText()+"/simulate-pay",user,null).andExpect(status().isOk());
+            var usage=policy.usage(user);
+            assertThat(usage.policyVersion()).isEqualTo(2);
+            assertThat(usage.study().periodLimit()).isEqualTo(600);
+            assertThat(usage.translation().periodLimit()).isEqualTo(360);
+            try(var t=ledger.reserve(user,"GRAMMAR","same")){t.completeGrade("partial","Tip");}
+            assertThat(ledger.grade(user,"same")).isPresent();
+            assertThat(ledger.grade(other,"same")).isEmpty();
+            assertThat(policy.usage(user).study().periodUsed()).isOne();
+            now=start.plus(Duration.ofDays(30));
+            assertThat(policy.usage(user).study().periodUsed()).isZero();
+            assertThat(ledger.grade(user,"same")).isEmpty();
+            now=start.plus(Duration.ofDays(360));
+            assertThat(policy.usage(user).study().periodLimit()).isEqualTo(100);
+            assertThat(policy.usage(user).translation().periodLimit()).isEqualTo(60);
+            now=start.plus(Duration.ofDays(365));
+            assertThat(policy.usage(user).planCode()).isEqualTo("FREE");
+        } finally {policy.sellNew=false;policy.enforce=false;}
+    }
+
+    @Test void usageEndpointOnlyShowsOwnBalances() throws Exception {
+        mvc.perform(get("/api/billing/usage")).andExpect(status().isUnauthorized());
+        try(var t=ledger.reserve(user,"SPEAKING","a")){t.complete("ai");}
+        call("GET","/api/billing/usage",user,null).andExpect(status().isOk())
+            .andExpect(jsonPath("$.study.remaining").value(4))
+            .andExpect(jsonPath("$.translation.remaining").value(80))
+            .andExpect(jsonPath("$.orders").doesNotExist());
+        call("GET","/api/billing/usage",other,null).andExpect(status().isOk())
+            .andExpect(jsonPath("$.study.remaining").value(5));
+    }
+
+    @Autowired ContentAccess content;
+
+    @Test void contentDefaultsProtectVideoAndAllowContinuationOnlyForOpenedContent() throws Exception {
+        db.sql("INSERT INTO billing.content_access(kind,content_id,slug,locked) VALUES('video','paid-video','lesson',true)").update();
+        try {
+            String path="/api/listening/videos/paid-video";
+            mvc.perform(get(path)).andExpect(status().isForbidden());
+            mvc.perform(get(path+"/transcript").with(jwt().jwt(j->j.subject(user)))).andExpect(status().isForbidden());
+            mvc.perform(post(path+"/cues/one/hint")).andExpect(status().isForbidden());
+            call("POST","/api/admin/billing/grant",admin,json.createObjectNode()
+                .put("userId",user).put("planCode","PRO_MONTHLY")).andExpect(status().isCreated());
+            now=now.plus(Duration.ofDays(30)).minusSeconds(60);
+            content.check(user,"video","paid-video",true);
+            now=now.plusSeconds(60);
+            assertThat(entitlements.of(user).canAccessPremiumExams()).isFalse();
+            content.check(user,"video","paid-video",false);
+            assertThat(content.locked(user,"video")).isEmpty();
+            assertThat(content.locked(other,"video")).contains("paid-video");
+            now=now.plus(Duration.ofHours(24));
+            assertThat(content.locked(user,"video")).contains("paid-video");
+            mvc.perform(get(path).with(jwt().jwt(j->j.subject(user)))).andExpect(status().isForbidden());
+        } finally {
+            db.sql("DELETE FROM billing.content_access WHERE content_id='paid-video'").update();
+        }
+    }
+
+    @Test void contentRolloutHonorsCohortAndDirectUrls() throws Exception {
+        var from=policy.from;
+        int percent=policy.percent;
+        boolean enabled=content.enabled;
+        db.sql("INSERT INTO billing.content_access(kind,content_id,slug,locked,free_alternative) VALUES('grammar','test-rule','b1/locked',true,'b1/free')").update();
+        try {
+            content.enabled=true;
+            policy.from="2020-01-01T00:00:00Z";
+            policy.percent=100;
+            call("GET","/api/billing/plans",user,null).andExpect(status().isOk())
+                .andExpect(jsonPath("$.library[0].premium").value(1))
+                .andExpect(jsonPath("$.library[0].free").value(0))
+                .andExpect(jsonPath("$.freeTerms.studyDaily").value(5));
+            content.enabled=false;
+            call("GET","/api/billing/plans",user,null)
+                .andExpect(jsonPath("$.library[0].free").value(1));
+            content.enabled=true;
+            mvc.perform(get("/api/billing/access").with(jwt().jwt(j->j.subject(user))))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.items[0].freeAlternative").value("b1/free"));
+            mvc.perform(get("/api/grammar/books/b1/lessons/locked/patterns").with(jwt().jwt(j->j.subject(user))))
+                .andExpect(status().isForbidden());
+            mvc.perform(get("/api/grammar/books/b1/lessons/locked")).andExpect(status().isForbidden());
+            policy.percent=0;
+            mvc.perform(get("/api/billing/access").with(jwt().jwt(j->j.subject(user))))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.enabled").value(false));
+        } finally {
+            policy.from=from;
+            content.enabled=enabled;
+            policy.percent=percent;
+            db.sql("DELETE FROM billing.content_access WHERE content_id='test-rule'").update();
+        }
+    }
+
+    @Autowired AiUsage ledger;
+    @Autowired LearningPolicy policy;
+
+    @Test void previewAndAnnualBoundaries() {
+        var start=Instant.parse("2026-01-01T03:00:00Z");
+        var end=start.plus(Duration.ofDays(365));
+        for(int day:new int[]{0,29,30,89,90,359,360,364}) {
+            var p=LearningPolicy.period("sub",start,end,start.plus(Duration.ofDays(day)));
+            assertThat(p.key()).isEqualTo("sub-"+day/30);
+            var terms=LearningPolicy.terms("PREMIUM_YEARLY",60,true,p.days());
+            assertThat(terms.studyPeriod()).isEqualTo(day>=360?100:600);
+            assertThat(terms.translationPeriod()).isEqualTo(day>=360?60:360);
+        }
+        assertThat(LearningPolicy.terms("PREMIUM_QUARTERLY",60,true,30).translationPeriod()).isEqualTo(270);
+        assertThat(LearningPolicy.terms("PREMIUM_MONTHLY",60,true,30).translationPeriod()).isEqualTo(180);
+        assertThat(LearningPolicy.terms("PREMIUM_YEARLY",60,false,30).translationDaily()).isEqualTo(80);
+    }
+
+    @Test void successfulOnlySeparateBucketsAndVietnamMidnight() {
+        try(var ticket=ledger.reserve(user,"GRAMMAR","x")){
+            assertThat(policy.usage(user).study().remaining()).isEqualTo(4);
+            assertThatThrownBy(()->ledger.reserve(user,"GRAMMAR","x"))
+                .isInstanceOf(org.springframework.web.server.ResponseStatusException.class);
+            ticket.complete("heuristic");
+        }
+        assertThat(policy.usage(user).study().remaining()).isEqualTo(5);
+        for(int i=0;i<4;i++)try(var t=ledger.reserve(user,"TRANSLATE","d"+i)){ t.complete("ai"); }
+        assertThat(policy.usage(user).translation().remaining()).isEqualTo(76);
+        assertThat(db.sql("SELECT count(*) FROM billing.ai_usage WHERE user_id=:u AND over_preview=true")
+            .param("u",user).query(Integer.class).single()).isOne();
+        now=Instant.parse("2026-12-10T16:59:59Z");
+        assertThat(policy.usage(user).translation().remaining()).isEqualTo(76);
+        now=now.plusSeconds(1);
+        assertThat(policy.usage(user).translation().remaining()).isEqualTo(80);
+    }
+
+    @Test void twoTabsCannotSpendLastTurnTwice() throws Exception {
+        for(int i=0;i<4;i++)try(var t=ledger.reserve(user,"GRAMMAR","x"+i)){t.complete("ai");}
+        try(var pool=java.util.concurrent.Executors.newFixedThreadPool(2)){
+            var first=pool.submit(()->ledger.reserve(user,"WRITING","a"));
+            var second=pool.submit(()->ledger.reserve(user,"SPEAKING","b"));
+            try(var one=first.get();var two=second.get()){
+                assertThat(one.allowed()).isNotEqualTo(two.allowed());
+                one.complete("ai");
+                two.complete("ai");
+            }
+        }
+        assertThat(policy.usage(user).study().remaining()).isZero();
+        assertThat(policy.usage(other).study().remaining()).isEqualTo(5);
+    }
+
     @Autowired MockMvc mvc;
     @Autowired JdbcClient db;
     @Autowired ObjectMapper json;

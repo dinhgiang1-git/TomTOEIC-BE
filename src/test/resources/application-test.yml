@@ -17,3 +17,9 @@ app:
   grammar-ai:
     enabled: false
     provider: openai
+
+billing:
+  cohort-from: 1970-01-01T00:00:00Z
+  cohort-percent: 100
+  credits-v3: false
+  require-ai-login: false

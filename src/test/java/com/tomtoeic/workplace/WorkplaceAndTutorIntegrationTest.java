@@ -271,7 +271,7 @@ class WorkplaceAndTutorIntegrationTest {
         for (int i = 0; i < replies.length; i++) {
             now = now.plusSeconds(30);
             String expectedStatus = (i == 3) ? "COMPLETED" : "ACTIVE";
-            performPost("/api/workplace/sessions/" + sessionId + "/respond", user, new WorkplaceModels.RespondRequest(replies[i], false))
+            performPost("/api/workplace/sessions/" + sessionId + "/respond", user, new WorkplaceModels.RespondRequest(replies[i], false,"retry-"+i))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.session.status").value(expectedStatus))
                 .andExpect(jsonPath("$.session.turnCount").value(i + 1))
@@ -285,6 +285,9 @@ class WorkplaceAndTutorIntegrationTest {
         }
 
         // 5th turn on completed session -> 409 Conflict
+        performPost("/api/workplace/sessions/" + sessionId + "/respond", user,
+            new WorkplaceModels.RespondRequest(replies[3],false,"retry-3"))
+            .andExpect(status().isOk()).andExpect(jsonPath("$.session.turnCount").value(4));
         performPost("/api/workplace/sessions/" + sessionId + "/respond", user, new WorkplaceModels.RespondRequest("One more message", false))
             .andExpect(status().isConflict());
 
