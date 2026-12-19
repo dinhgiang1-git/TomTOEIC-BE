@@ -12,7 +12,7 @@ import org.springframework.web.bind.annotation.*;
 import org.springframework.web.server.ResponseStatusException;
 
 @RestController
-@RequestMapping("/api/exams/sample/{paper}/comments")
+@RequestMapping("/api/exams")
 public class SampleCommentsController {
     private final JdbcClient db;
     private final com.tomtoeic.common.DecisionClient decisions;
@@ -47,15 +47,38 @@ public class SampleCommentsController {
         WHERE c.paper=:paper
         """;
 
+    // Stable IDs keep a discussion attached to its test when the slug changes.
+    private String discussionKey(String slug) {
+        return "exam:" + db.sql("SELECT id FROM exam.tests WHERE slug=:slug AND published=true AND archived_at IS NULL")
+            .param("slug", slug).query(String.class).optional()
+            .orElseThrow(() -> new ResponseStatusException(HttpStatus.NOT_FOUND));
+    }
+
+    @GetMapping("/{slug}/comments")
+    public Page listExam(@PathVariable String slug, @RequestParam(required=false) Long parentId,
+                         @RequestParam(defaultValue="9223372036854775807") long before,
+                         @RequestParam(defaultValue="0") long after) {
+        return listFor(discussionKey(slug), parentId, before, after);
+    }
+
+    @PostMapping("/{slug}/comments")
+    public Comment postExam(@PathVariable String slug, @AuthenticationPrincipal Jwt user, @RequestBody Draft draft) {
+        return postFor(discussionKey(slug), user, draft);
+    }
+
     private void checkPaper(int paper) {
         if (paper < 1 || paper > 10) throw new ResponseStatusException(HttpStatus.NOT_FOUND);
     }
 
-    @GetMapping
+    @GetMapping("/sample/{paper}/comments")
     public Page list(@PathVariable int paper, @RequestParam(required=false) Long parentId,
                      @RequestParam(defaultValue="9223372036854775807") long before,
                      @RequestParam(defaultValue="0") long after) {
         checkPaper(paper);
+        return listFor(String.valueOf(paper), parentId, before, after);
+    }
+
+    private Page listFor(String paper, Long parentId, long before, long after) {
         String thread = parentId == null
             ? " AND c.parent_id IS NULL AND c.id<:cursor ORDER BY c.id DESC LIMIT 21"
             : " AND (c.reply_to_id=:parent OR (c.parent_id=:parent AND c.reply_to_id IS NULL)) AND c.id>:cursor ORDER BY c.id ASC LIMIT 21";
@@ -66,9 +89,13 @@ public class SampleCommentsController {
         return new Page(rows.stream().limit(20).toList(), rows.size() > 20);
     }
 
-    @PostMapping
+    @PostMapping("/sample/{paper}/comments")
     public Comment post(@PathVariable int paper, @AuthenticationPrincipal Jwt user, @RequestBody Draft draft) {
         checkPaper(paper);
+        return postFor(String.valueOf(paper), user, draft);
+    }
+
+    private Comment postFor(String paper, Jwt user, Draft draft) {
         String body = draft.body() == null ? "" : draft.body().strip();
         if (draft.requestId() == null || body.isBlank() || body.length() > 2000)
             throw new ResponseStatusException(HttpStatus.BAD_REQUEST);

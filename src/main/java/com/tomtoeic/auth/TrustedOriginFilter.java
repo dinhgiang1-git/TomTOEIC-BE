@@ -10,7 +10,7 @@ final class TrustedOriginFilter extends OncePerRequestFilter {
     TrustedOriginFilter(AuthProperties properties) { this.properties = properties; }
     @Override protected void doFilterInternal(HttpServletRequest req, HttpServletResponse res, FilterChain chain) throws ServletException, IOException {
         String path = req.getRequestURI().substring(req.getContextPath().length());
-        if (req.getMethod().equals("POST") && path.startsWith("/api/auth/")) {
+        if (req.getMethod().equals("POST") && (path.startsWith("/api/auth/") || path.equals("/api/security/handshake"))) {
             String origin = req.getHeader("Origin");
             if (origin == null || !properties.allowedOrigins().contains(origin)) {
                 res.sendError(403, "Origin không được phép."); return;

@@ -1,5 +1,6 @@
 package com.tomtoeic.auth;
 
+import com.tomtoeic.security.PayloadEncryptionFilter;
 import java.nio.charset.StandardCharsets;
 import java.time.Instant;
 import java.util.List;
@@ -52,7 +53,8 @@ public class SecurityConfig {
         CorsConfiguration c = new CorsConfiguration();
         c.setAllowedOrigins(p.allowedOrigins()); c.setAllowCredentials(true);
         c.setAllowedMethods(List.of("GET", "POST", "PUT", "DELETE", "OPTIONS"));
-        c.setAllowedHeaders(List.of("Authorization", "Content-Type"));
+        c.setAllowedHeaders(List.of("Authorization", "Content-Type", PayloadEncryptionFilter.HEADER_SESSION, PayloadEncryptionFilter.HEADER_ACCEPT));
+        c.setExposedHeaders(List.of(PayloadEncryptionFilter.HEADER_ENCRYPTED, PayloadEncryptionFilter.HEADER_SESSION_EXPIRED));
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", c); return source;
     }
@@ -74,11 +76,18 @@ public class SecurityConfig {
         return reg;
     }
 
-    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, JdbcClient db, RateLimitFilter rateLimitFilter, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
+    @Bean FilterRegistrationBean<PayloadEncryptionFilter> payloadEncryptionFilterRegistration(PayloadEncryptionFilter filter) {
+        FilterRegistrationBean<PayloadEncryptionFilter> reg = new FilterRegistrationBean<>(filter);
+        reg.setEnabled(false);
+        return reg;
+    }
+
+    @Bean SecurityFilterChain security(HttpSecurity http, AuthProperties p, JdbcClient db, RateLimitFilter rateLimitFilter, PayloadEncryptionFilter payloadEncryptionFilter, @Qualifier("cors") CorsConfigurationSource corsSource) throws Exception {
         return http.cors(c -> c.configurationSource(corsSource)).csrf(c -> c.disable())
             .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.STATELESS))
             .requestCache(c -> c.disable())
             .addFilterBefore(rateLimitFilter, LogoutFilter.class)
+            .addFilterAfter(payloadEncryptionFilter, RateLimitFilter.class)
             // All cookie-changing requests must originate from the configured frontend.
             // This also blocks login CSRF; CORS alone does not reject simple cross-origin POSTs.
             .addFilterBefore(new TrustedOriginFilter(p), AuthorizationFilter.class)
@@ -104,6 +113,9 @@ public class SecurityConfig {
                 .requestMatchers(HttpMethod.POST,"/api/billing/webhooks/payos").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/speaking/prompts","/api/speaking/prompts/*").permitAll()
                 .requestMatchers(HttpMethod.GET,"/api/workplace/scenarios").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/exams/samples/*").permitAll()
+                .requestMatchers(HttpMethod.GET,"/api/public/site-effects").permitAll()
+                .requestMatchers(HttpMethod.POST,"/api/security/handshake").permitAll()
                 .requestMatchers("/api/auth/providers", "/api/auth/register", "/api/auth/login", "/api/auth/google", "/api/auth/refresh", "/api/auth/logout", "/api/health", "/actuator/health", "/error").permitAll()
                 .requestMatchers("/actuator/**").access((authentication, request) -> new AuthorizationDecision(
                     authentication.get() instanceof JwtAuthenticationToken jwt && staffAccess(db, jwt, "ADMIN")))

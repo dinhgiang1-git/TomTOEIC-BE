@@ -12,7 +12,7 @@ class VideoBundleFilesTest {
   var retired=java.util.stream.StreamSupport.stream(all.spliterator(),false).filter(n->!n.path("catalogActive").asBoolean(true)).toList();
   assertThat(active).hasSize(23);assertThat(retired).hasSize(16);
   var timed=active.stream().filter(n->n.path("cues").size()>0).toList();
-  assertThat(timed).hasSize(8);
+  assertThat(timed).hasSize(23);
   assertThat(timed).allSatisfy(n->assertThat(n.path("captions").path("timingVerified").asBoolean()).isTrue());
   assertThat(retired).allSatisfy(n->assertThat(n.path("cues").size()).isZero());
  }

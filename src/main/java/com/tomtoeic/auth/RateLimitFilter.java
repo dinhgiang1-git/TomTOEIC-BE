@@ -119,6 +119,9 @@ public class RateLimitFilter extends OncePerRequestFilter {
         if ("POST".equalsIgnoreCase(method) && AUTH_PATHS.contains(path)) {
             return new LimitRule("auth:" + path, authPerMinute);
         }
+        if ("POST".equalsIgnoreCase(method) && "/api/security/handshake".equals(path)) {
+            return new LimitRule("security:handshake", publicPerMinute);
+        }
         if ("GET".equalsIgnoreCase(method)) {
             if ("/api/leaderboard".equals(path)) {
                 return new LimitRule("public:leaderboard", publicPerMinute);

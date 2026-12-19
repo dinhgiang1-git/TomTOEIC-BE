@@ -154,6 +154,36 @@ class ExamIntegrationTest {
         assertThat(totals.path("1").asLong()).isEqualTo(before + 2);
         send("POST", path, user, json.readTree("[{\"paper\":11,\"start\":1000}]")).andExpect(status().isBadRequest());
     }
+    @Test void publishedTestsHaveIsolatedDiscussionsIncludingPremiumTests() throws Exception {
+        store.create(fixture("qa-discussion"));
+        store.create(fixture("qa-discussion-premium").put("isPremium",true));
+        store.create(fixture("qa-discussion-draft").put("published",false));
+        String path = "/api/exams/qa-discussion/comments";
+        String premium = "/api/exams/qa-discussion-premium/comments";
+        var draft = json.createObjectNode().put("body","Question about this test").put("requestId",UUID.randomUUID().toString());
+        send("GET",path,null,null).andExpect(status().isUnauthorized());
+        send("POST",path,null,draft).andExpect(status().isUnauthorized());
+        long root = body(send("POST",path,user,draft).andExpect(status().isOk()).andReturn()).path("id").asLong();
+        send("POST",path,user,draft).andExpect(jsonPath("$.id").value((int)root));
+        send("POST",premium,user,draft).andExpect(status().isConflict());
+        send("POST",path,user,draft.deepCopy().put("body","Changed")).andExpect(status().isConflict());
+        var reply = json.createObjectNode().put("body","An explanation").put("parentId",root).put("requestId",UUID.randomUUID().toString());
+        send("POST",premium,other,reply).andExpect(status().isNotFound());
+        send("POST","/api/exams/sample/2/comments",other,reply).andExpect(status().isNotFound());
+        send("POST",path,other,reply).andExpect(status().isOk());
+        send("GET",path,user,null).andExpect(jsonPath("$.items[0].replies").value(1));
+        send("GET",path+"?parentId="+root,user,null).andExpect(jsonPath("$.items[0].body").value("An explanation"));
+        send("GET",premium,user,null).andExpect(jsonPath("$.items").isEmpty());
+        send("POST",premium,user,draft.deepCopy().put("requestId",UUID.randomUUID().toString())).andExpect(status().isOk());
+        send("GET","/api/exams/qa-discussion-draft/comments",user,null).andExpect(status().isNotFound());
+        send("POST","/api/exams/qa-discussion-draft/comments",user,draft).andExpect(status().isNotFound());
+        send("GET","/api/exams/qa-missing/comments",user,null).andExpect(status().isNotFound());
+        db.sql("UPDATE exam.tests SET slug='qa-discussion-renamed' WHERE slug='qa-discussion'").update();
+        send("GET","/api/exams/qa-discussion-renamed/comments",user,null).andExpect(jsonPath("$.items[0].id").value((int)root));
+        db.sql("UPDATE exam.tests SET archived_at=CURRENT_TIMESTAMP WHERE slug='qa-discussion-renamed'").update();
+        send("GET","/api/exams/qa-discussion-renamed/comments",user,null).andExpect(status().isNotFound());
+    }
+
     @Test void learnersDiscussOnlyTheSelectedPaperAndCanRetrySafely() throws Exception {
         String path = "/api/exams/sample/2/comments";
         var draft = json.createObjectNode().put("body", "Why is B correct?").put("requestId", UUID.randomUUID().toString());
@@ -271,9 +301,9 @@ class ExamIntegrationTest {
     }
 
     @Test void importedCollectionTestsUseTheExistingApiWithoutLeakingAnswers() throws Exception {
-        var slugs = new ArrayList<String>(List.of("toeic-lr-collection-1-test-2", "toeic-lr-collection-1-test-3"));
-        for (int i=4;i<=10;i++) slugs.add("toeic-lr-collection-3-test-"+i);
-        for (int i=1;i<=10;i++) slugs.add("toeic-lr-collection-4-test-"+i);
+        var slugs = new ArrayList<String>();
+        for (int i=2;i<=10;i++) slugs.add("toeic-lr-collection-1-test-"+i);
+        for (int c=2;c<=4;c++) for (int i=1;i<=10;i++) slugs.add("toeic-lr-collection-"+c+"-test-"+i);
         for (String sourceSlug : slugs) {
             var raw=(ObjectNode)json.readTree(java.nio.file.Path.of("content/exams",sourceSlug,"exam.json").toFile());
             String slug="qa-"+sourceSlug;
@@ -283,7 +313,7 @@ class ExamIntegrationTest {
             send("GET","/api/exams/"+slug+"/setup",user,null).andExpect(status().isOk())
                 .andExpect(jsonPath("$.questionCount").value(200)).andExpect(jsonPath("$.parts.length()").value(7));
             var attempt=start(slug);
-            assertThat(attempt.toString()).doesNotContain("correctKey","explanationVi","transcript");
+            assertThat(attempt.toString()).doesNotContain("\"correctKey\":","\"explanationVi\":","\"transcript\":","\"clipAudioUrl\":");
             int count=0; var audio=new HashSet<String>();
             for(var group:attempt.path("groups")) {
                 count+=group.path("questions").size();
@@ -301,6 +331,38 @@ class ExamIntegrationTest {
                 .andExpect(jsonPath("$.correctCount").value(1)).andExpect(jsonPath("$.questionCount").value(200));
             send("GET","/api/exams/attempts/"+id+"/review",user,null).andExpect(status().isOk());
         }
+    }
+
+    @Test void partModeSwitchesListeningGroupsToLocalClipsWhileFullAndListeningKeepSharedTrack() throws Exception {
+        var raw=(ObjectNode)json.readTree(java.nio.file.Path.of("content/exams/toeic-lr-collection-1-test-2/exam.json").toFile());
+        String slug="qa-mode-audio";
+        raw.put("slug",slug);
+        store.imports(raw);
+        String endpoint="/api/exams/"+slug+"/attempts";
+
+        var partsReq=json.createObjectNode().put("requestId",UUID.randomUUID().toString())
+            .put("durationMinutes",30).put("mode","parts").put("newAttempt",true);
+        partsReq.putArray("parts").add(1).add(2);
+        var partsAttempt=body(send("POST",endpoint,user,partsReq).andExpect(status().isOk()).andReturn());
+        assertThat(partsAttempt.toString()).doesNotContain("clipAudioUrl");
+        var partAudios=new HashSet<String>();
+        for (var g : partsAttempt.path("groups")) partAudios.add(g.path("audioUrl").asText());
+        assertThat(partAudios).hasSize(31);
+        assertThat(partAudios).allMatch(u -> u.startsWith("/exam-media/toeic-lr-collection-1-test-2/") && u.endsWith(".mp3"));
+        send("POST",endpoint,user,partsReq).andExpect(status().isOk()).andExpect(jsonPath("$.id").value(partsAttempt.path("id").asText()));
+        send("POST",endpoint,user,partsReq.deepCopy().put("mode","full")).andExpect(status().isConflict());
+
+        var listeningReq=json.createObjectNode().put("requestId",UUID.randomUUID().toString())
+            .put("durationMinutes",45).put("mode","listening").put("newAttempt",true);
+        listeningReq.putArray("parts").add(1).add(2).add(3).add(4);
+        var listeningAttempt=body(send("POST",endpoint,user,listeningReq).andExpect(status().isOk()).andReturn());
+        var listeningAudios=new HashSet<String>();
+        for (var g : listeningAttempt.path("groups")) listeningAudios.add(g.path("audioUrl").asText());
+        assertThat(listeningAudios).hasSize(1);
+        assertThat(listeningAudios.iterator().next()).startsWith("https://s4-media1.study4.com/");
+
+        var invalidReq=json.createObjectNode().put("requestId",UUID.randomUUID().toString()).put("mode","invalid").put("newAttempt",true);
+        send("POST",endpoint,user,invalidReq).andExpect(status().isBadRequest());
     }
 
 }

@@ -51,6 +51,36 @@ class PrepareAsrCaptionsTest(unittest.TestCase):
         self.assertIn("Welcome back to the show today I'm talking about daily habits", xml_out)
         self.assertIn("I think small steps really matter", xml_out)
 
+    def test_drops_punctuation_only_asr_fragments(self):
+        vtt = """WEBVTT
+
+00:00:01.000 --> 00:00:02.000
+Hello world.
+
+00:00:03.000 --> 00:00:04.000
+.
+
+00:00:05.000 --> 00:00:06.000
+How are you?
+"""
+        xml_out, report = normalize_asr_captions(vtt, duration_ms=10000)
+        self.assertEqual(report["normalizedCueCount"], 2)
+        self.assertNotIn(">.<", xml_out)
+
+    def test_preserves_youtube_space_padded_first_cue_timing(self):
+        vtt = (
+            "WEBVTT\nKind: captions\nLanguage: en\n\n"
+            "00:00:00.200 --> 00:00:03.090 align:start position:0%\n"
+            " \n"
+            "Hello<00:00:00.800><c> everyone.</c>\n\n"
+            "00:00:03.090 --> 00:00:03.100 align:start position:0%\n"
+            "Hello everyone.\n"
+            " \n\n"
+        )
+        xml_out, report = normalize_asr_captions(vtt, duration_ms=10000)
+        self.assertEqual(report["normalizedCueCount"], 1)
+        self.assertIn('t="200" d="2900"', xml_out)
+
     def test_asr_xml_resolves_rolling_overlaps_and_passes_build_candidate(self):
         xml_out, report = normalize_asr_captions(SAMPLE_ASR_XML, duration_ms=20000)
         self.assertEqual(report["inputFormat"], "xml")

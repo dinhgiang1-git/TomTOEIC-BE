@@ -4,9 +4,9 @@
 
 | File bundle | Kệ hiển thị | Số video | Trình độ | Trạng thái phụ đề |
 | :--- | :--- | :---: | :---: | :--- |
-| `03-elia-english-podcast.json` | Elia English · Hội thoại nền tảng (`@EliaEnglishChannel`) | 5 | A2–B1 | Chờ file ASR cục bộ (`cues: []`) |
-| `04-thirty-minute-everyday.json` | 30-Minute Everyday · Giao tiếp thực tế (`@30-minuteeveryday`) | 5 | A2–B1 | Chờ file ASR cục bộ (`cues: []`) |
-| `05-twenty-five-minute-everyday.json` | 25-Minute Everyday · Hội thoại nâng cao (`@25-minute-everyday`) | 5 | B2–C1 | Chờ file ASR cục bộ (`cues: []`) |
+| `03-elia-english-podcast.json` | Elia English · Hội thoại nền tảng (`@EliaEnglishChannel`) | 5 | A2–B1 | **Đã đủ cues + IPA + Dịch VI** |
+| `04-thirty-minute-everyday.json` | 30-Minute Everyday · Giao tiếp thực tế (`@30-minuteeveryday`) | 5 | A2–B1 | **Đã đủ cues + IPA + Dịch VI** |
+| `05-twenty-five-minute-everyday.json` | 25-Minute Everyday · Hội thoại nâng cao (`@25-minute-everyday`) | 5 | B2–C1 | **Đã đủ cues + IPA + Dịch VI** |
 | `01-workplace-office.json` | Tiếng Anh công sở (`@bbclearningenglish`) | 5 | A2–B2 | **Đã đủ cues + IPA + Dịch VI** |
 | `02-everyday-conversations.json` | Giao tiếp hằng ngày A1 (`@bbclearningenglish`) | 3 | A1 | **Đã đủ cues + IPA + Dịch VI** |
 | `99-retired-videos.json` | Video đã loại bỏ (`catalogActive: false`) | 16 | — | Ẩn khỏi kệ, giữ nguyên lịch sử DB |

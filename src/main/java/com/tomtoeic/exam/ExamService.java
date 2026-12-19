@@ -150,6 +150,17 @@ public class ExamService {
             var groups = snapshot.putArray("groups");
             test.path("groups").forEach(g -> { if (parts.contains(g.path("part").asInt())) groups.add(g.deepCopy()); });
         }
+        if (input.has("mode") && !input.get("mode").isNull()) {
+            String mode = text(input, "mode", 16, true);
+            require(Set.of("parts", "full", "listening", "reading").contains(mode), "mode không hợp lệ.");
+            snapshot.put("audioMode", mode);
+            if ("parts".equals(mode)) {
+                for (var g : snapshot.path("groups")) {
+                    String clip = g.path("clipAudioUrl").asText(null);
+                    if (clip != null && !clip.isBlank()) ((ObjectNode) g).put("audioUrl", clip);
+                }
+            }
+        }
         if (input.has("durationMinutes"))
             snapshot.put("durationMinutes", integer(input, "durationMinutes", 5, 150));
         return snapshot;

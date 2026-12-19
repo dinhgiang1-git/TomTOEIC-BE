@@ -55,6 +55,11 @@ app:
   security:
     hmac-secret: ${APP_SECURITY_HMAC_SECRET:}
 
+  payload-encryption:
+    enabled: ${APP_PAYLOAD_ENCRYPTION_ENABLED:true}
+    required: ${APP_PAYLOAD_ENCRYPTION_REQUIRED:false}
+    session-ttl: ${APP_PAYLOAD_ENCRYPTION_SESSION_TTL:30m}
+
   dictionary-ai:
     enabled: ${APP_DICTIONARY_AI_ENABLED:false}
     provider: ${APP_DICTIONARY_AI_PROVIDER:}

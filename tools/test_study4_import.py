@@ -36,5 +36,31 @@ class Study4ImportTests(unittest.TestCase):
                 root=Path(tmp);source=self.fixture(root,url)
                 with self.assertRaises(ValueError):convert(source,root/'out.json',root/'media')
                 self.assertFalse((root/'out.json').exists())
+    def test_attaches_per_group_clip_audio_from_listening_json(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);url='https://s4-media1.study4.com/example.mp3';source=self.fixture(root,url)
+            data=json.loads(source.read_text(encoding='utf-8'))
+            assets={}
+            idx=0
+            for part in data['parts']:
+                if part['part']<=4:
+                    for group in part['groups']:
+                        idx+=1
+                        key=f'media/clip_{idx}.mp3'
+                        group['audio']=[key]
+                        assets[key]={'type':'audio','base64':base64.b64encode(b'ID3'+str(idx).encode()).decode()}
+            listening_dir=root/'Listening-JSON';listening_dir.mkdir()
+            (listening_dir/'reading-only.json').write_text(json.dumps({'title':'Listening','parts':data['parts'],'assets':assets,'missingMedia':[]}),encoding='utf-8')
+            with contextlib.redirect_stdout(io.StringIO()):convert(source,root/'out.json',root/'media')
+            out=json.loads((root/'out.json').read_text(encoding='utf-8'))
+            listening_groups=[g for g in out['groups'] if g['part']<=4]
+            self.assertEqual(len(listening_groups),54)
+            self.assertEqual({g['audioUrl'] for g in listening_groups},{url})
+            clips=[g['clipAudioUrl'] for g in listening_groups]
+            self.assertEqual(len(set(clips)),54)
+            self.assertTrue(all(c.startswith('/exam-media/fixture/') and c.endswith('.mp3') for c in clips))
+            for g in out['groups']:
+                if g['part']>4:self.assertNotIn('clipAudioUrl',g)
+            self.assertEqual(len(list((root/'media'/'fixture').glob('*.mp3'))),54)
 
 if __name__=='__main__':unittest.main()

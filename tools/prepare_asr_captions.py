@@ -82,7 +82,11 @@ def _clean_line(line: str) -> str:
         return ""
     # Remove inline standalone [Music] markers if present alongside speech
     line = re.sub(r"\s*\[(?:music|applause|laughter)\]\s*", " ", line, flags=re.I)
-    return " ".join(line.split())
+    line = " ".join(line.split())
+    # Drop punctuation-only / non-spoken fragments (0 alphanumeric grader tokens)
+    if not re.search(r"[^\W_]", line):
+        return ""
+    return line
 
 
 def _parse_vtt_or_srt(raw: str, fmt: str) -> list[RawSegment]:
@@ -99,7 +103,7 @@ def _parse_vtt_or_srt(raw: str, fmt: str) -> list[RawSegment]:
             rest.pop(0)
         raw = "\n".join(rest)
     segments: list[RawSegment] = []
-    for block in re.split(r"\n[ \t]*\n", raw):
+    for block in re.split(r"\n\n+", raw):
         lines = [ln.strip() for ln in block.strip().splitlines() if ln.strip()]
         if not lines:
             continue

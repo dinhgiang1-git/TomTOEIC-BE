@@ -1,0 +1,3380 @@
+{
+  "title": "Sample TOEIC Test 4 - STUDY4",
+  "totalQuestions": 200,
+  "parts": [
+    {
+      "part": 1,
+      "count": 6,
+      "groups": [
+        {
+          "groupId": 1,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/9241edaf8f901fc2f1794909186baa8b07bffe3c00779fcbda06b0522dbb4638.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-1.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24325",
+              "correctAnswer": "B",
+              "number": "1",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C.",
+                "D."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 2,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/4ae4b1e47a0edfa95e562a0a68336c007b9370b8c167c743a7cc3527b24e83f9.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-2.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24326",
+              "correctAnswer": "C",
+              "number": "2",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C.",
+                "D."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 3,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/ab57a1d0d12a214cf8c182135a7afe215b238f3bd44707a3351d90257424996d.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-3.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24327",
+              "correctAnswer": "A",
+              "number": "3",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C.",
+                "D."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 4,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/7a2880b824bc2481e687db148e3beb34e57cf4eb47445aaa82e5e5a8d5468032.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-4.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24328",
+              "correctAnswer": "A",
+              "number": "4",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C.",
+                "D."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 5,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/585c21f6b76afaac60565c7356980565a526fb22060655198e3ca86cfc7417dd.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-5.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24329",
+              "correctAnswer": "B",
+              "number": "5",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C.",
+                "D."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 6,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/7652aed6d0bef385305072aeb0b8967e718a99753f43689485e8d60e2acd795e.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-6.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24330",
+              "correctAnswer": "C",
+              "number": "6",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C.",
+                "D."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 2,
+      "count": 25,
+      "groups": [
+        {
+          "groupId": 7,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/ac6604d2b53240796574196708b75e4b901521b92ee1e4ad16a9a820c75160b4.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24356",
+              "correctAnswer": "A",
+              "number": "7",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 8,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/871f341d284584b852b069dcfb5d4a204e59d5add494ac63462e5327432b0946.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24357",
+              "correctAnswer": "B",
+              "number": "8",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 9,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/bbb5008565cc1e75ff8fdda39d903aa33be94a3a5ac97c4a348dac1a23a938d1.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24358",
+              "correctAnswer": "C",
+              "number": "9",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 10,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/9c9af92731b6ac540b3e54fe78a48fb7beb3583b7642dbc78cbdb18226616447.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24359",
+              "correctAnswer": "B",
+              "number": "10",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 11,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/190451598234b18552a3f38d55828d00de10a0e97eccc20e4534b238fa2c5c7c.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24360",
+              "correctAnswer": "C",
+              "number": "11",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 12,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/e13d437f7183abe9967a20d84fbf45f6840bbd0861c521938a57d22bc68d4fe3.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24361",
+              "correctAnswer": "A",
+              "number": "12",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 13,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/d6bf766af0b863cb89166c0c8b8b97684cb55e95edfe0ffac3f1017f0dc8c3ec.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24362",
+              "correctAnswer": "C",
+              "number": "13",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 14,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/f6eb010e868a11ee46fa48c13f8eca3041b51b0629f84a907597a403006fb118.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24363",
+              "correctAnswer": "A",
+              "number": "14",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 15,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/e77a122599d0ebf7520d9856d526989605dde3a254480b7ea2e3ae8a5bfffb16.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24364",
+              "correctAnswer": "B",
+              "number": "15",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 16,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/5033c82972a32eaa64ba2333ad91d3954f5ffe7f69683d39548517766e554c6a.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24365",
+              "correctAnswer": "A",
+              "number": "16",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 17,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/e5fd19e5be86906e14feb4b4a40b687736aae7592546020e5b484081793b6f81.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24366",
+              "correctAnswer": "B",
+              "number": "17",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 18,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/3d274a365a99f56c3a15c8b5c0cc4455211ba086d5df7f12fed55105d6a37dad.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24367",
+              "correctAnswer": "B",
+              "number": "18",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 19,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/968f9e04ef108a68404042bc2f26c900e4f31ab344a697eb25c538bf27e7a3d8.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24368",
+              "correctAnswer": "C",
+              "number": "19",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 20,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/55cb39e516e2ad253938556ac72b10a7cd3384a366ca44412a105b63b2e57cd6.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24369",
+              "correctAnswer": "B",
+              "number": "20",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 21,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/2478639003ca19309aa9e38292a22afc1d4d23deb58b2bf5f4d1a2870e11f20e.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24370",
+              "correctAnswer": "B",
+              "number": "21",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 22,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/7239f93657ac8ecadd5c636912d781555ea3d7f83e1ac9c3f65672cb6dfde5dc.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24371",
+              "correctAnswer": "B",
+              "number": "22",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 23,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/72bbfa52c6b248ea1403a7b572ac9e2b765962b65c05f3abb06bbaa6d3a82e06.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24372",
+              "correctAnswer": "B",
+              "number": "23",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 24,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/e573a86e34edff0f90f7efbdabb6ae32abad88420c000234eef686aa03cedad4.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24373",
+              "correctAnswer": "C",
+              "number": "24",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 25,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/67f6bdda19a574c9f4077a2e403dcfe43994501a44ebe86982c255f82a409646.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24374",
+              "correctAnswer": "B",
+              "number": "25",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 26,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/3747914fdaeb78d98c6c21a80f9e5e253d8cce9004fae5c0d6acce5861733971.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24375",
+              "correctAnswer": "C",
+              "number": "26",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 27,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/c5d2267098ca9041bffbda2c0b1b05721edf6da27d9a8c78bb50980d8ba0e4d5.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24376",
+              "correctAnswer": "A",
+              "number": "27",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 28,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/33bdd2bf4807a6e1b4ca0a0edd37266bcb1fab2145b655161a56fbbe3e3b7fb1.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24377",
+              "correctAnswer": "B",
+              "number": "28",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 29,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/d7d524fe3d644e67f0826a74c1356925014e84cddd09d00b865ec09c19c03047.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24378",
+              "correctAnswer": "A",
+              "number": "29",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 30,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/6567881361a1eb58f623f24ca36bb617ac343c657e896b0c2ee7070d88d57551.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24379",
+              "correctAnswer": "B",
+              "number": "30",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 31,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/f440faa2003cd3cd1f37c9e3c3a958b6ff4b5e6e632b7a2c0f8a091c9a7958e2.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24380",
+              "correctAnswer": "A",
+              "number": "31",
+              "text": "",
+              "choices": [
+                "A.",
+                "B.",
+                "C."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 3,
+      "count": 39,
+      "groups": [
+        {
+          "groupId": 32,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/437c3ca60412f8328b5ea692428cbf7d84d6d75e528b9c262619d8c37490504b.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24049",
+              "correctAnswer": "C",
+              "number": "32",
+              "text": "What does the woman ask the man to do?",
+              "choices": [
+                "A. Introduce a new client",
+                "B. Help to prepare a presentation",
+                "C. Repair malfunctioning equipment",
+                "D. Look for an instruction manual"
+              ]
+            },
+            {
+              "questionId": "24050",
+              "correctAnswer": "A",
+              "number": "33",
+              "text": "Why is the man unable to help?",
+              "choices": [
+                "A. He has to meet a major client soon.",
+                "B. He finds the problem too complicated.",
+                "C. He isn't nearby at the moment.",
+                "D. He doesn't have the necessary tools."
+              ]
+            },
+            {
+              "questionId": "24051",
+              "correctAnswer": "A",
+              "number": "34",
+              "text": "What will the woman do next?",
+              "choices": [
+                "A. Attempt to solve the problem herself",
+                "B. Cancel an appointment",
+                "C. Print out a document",
+                "D. Have a meeting with a client"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 33,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/078c8cc59e669c392717d01bb39e9970b89231668cb10bb8eadfd466ed04b232.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24052",
+              "correctAnswer": "B",
+              "number": "35",
+              "text": "What problem does the woman mention?",
+              "choices": [
+                "A. The advertisements are not widely circulated.",
+                "B. The store inventory is inadequate.",
+                "C. The discounted price is not competitive.",
+                "D. The product is not selling well."
+              ]
+            },
+            {
+              "questionId": "24053",
+              "correctAnswer": "C",
+              "number": "36",
+              "text": "What does the woman say about this month's sales figures?",
+              "choices": [
+                "A. They are beginning to decrease.",
+                "B. They are similar to last month's figures.",
+                "C. They are unusually high.",
+                "D. They are impossible to predict."
+              ]
+            },
+            {
+              "questionId": "24054",
+              "correctAnswer": "A",
+              "number": "37",
+              "text": "What does the man ask the woman to do?",
+              "choices": [
+                "A. Extend the length of the promotion",
+                "B. Direct customers to the online store",
+                "C. Secure more advertising space",
+                "D. Offer customers a bigger discount"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 34,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/1928d4331e5ebb84be3a25e32fdec8d7722cb3288b03011f2d2b75d3fe36d2a4.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24055",
+              "correctAnswer": "C",
+              "number": "38",
+              "text": "Where most likely does the man work?",
+              "choices": [
+                "A. At a hospital",
+                "B. At a factory",
+                "C. At a clothing store",
+                "D. At a restaurant"
+              ]
+            },
+            {
+              "questionId": "24056",
+              "correctAnswer": "C",
+              "number": "39",
+              "text": "Why does the woman think she is qualified for the job?",
+              "choices": [
+                "A. She completed a training course.",
+                "B. She has worked similar jobs before.",
+                "C. She likes interacting with people.",
+                "D. She majored in a related field."
+              ]
+            },
+            {
+              "questionId": "24057",
+              "correctAnswer": "A",
+              "number": "40",
+              "text": "What will the speakers discuss next?",
+              "choices": [
+                "A. Work hours",
+                "B. An annual salary",
+                "C. Job qualifications",
+                "D. Previous jobs"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 35,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/58a7061dabed9c5f8ce16aa7956c7f136f5b19e937f397364db6de65d64b3888.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24058",
+              "correctAnswer": "B",
+              "number": "41",
+              "text": "Where most likely does the woman work?",
+              "choices": [
+                "A. At a wedding hall",
+                "B. At a bakery",
+                "C. At a clothing store",
+                "D. At a shipping company"
+              ]
+            },
+            {
+              "questionId": "24059",
+              "correctAnswer": "A",
+              "number": "42",
+              "text": "Why is the man unable to visit the woman's workplace?",
+              "choices": [
+                "A. He has urgent arrangements to make.",
+                "B. He must attend a wedding today.",
+                "C. He is not feeling well.",
+                "D. He has to prepare an order."
+              ]
+            },
+            {
+              "questionId": "24060",
+              "correctAnswer": "B",
+              "number": "43",
+              "text": "What information will the man probably provide?",
+              "choices": [
+                "A. Directions to a location",
+                "B. An individual's name",
+                "C. His home address",
+                "D. His phone number"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 36,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/449a4a43e94e7fdde9034a8836a26dbf4f0bc825b605a63d8ea429661ad5cfad.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24061",
+              "correctAnswer": "C",
+              "number": "44",
+              "text": "Where most likely do the speakers work?",
+              "choices": [
+                "A. At a souvenir shop",
+                "B. At a language school",
+                "C. At a restaurant",
+                "D. At a travel agency"
+              ]
+            },
+            {
+              "questionId": "24062",
+              "correctAnswer": "A",
+              "number": "45",
+              "text": "What does the man recommend doing?",
+              "choices": [
+                "A. Hiring bilingual staff",
+                "B. Opening a second location",
+                "C. Taking language classes",
+                "D. Planning a vacation"
+              ]
+            },
+            {
+              "questionId": "24063",
+              "correctAnswer": "B",
+              "number": "46",
+              "text": "What has the woman done?",
+              "choices": [
+                "A. Contacted a translation agency",
+                "B. Scheduled job interviews",
+                "C. Extended operating hours",
+                "D. Hired new emp loyees"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 37,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/9d7e0bad7b0b0ac4553b747f7329882727ed7e6b2a8aabab26241f6133d15fc5.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24064",
+              "correctAnswer": "B",
+              "number": "47",
+              "text": "Why did Jessica leave work early?",
+              "choices": [
+                "A. She had a prior engagement.",
+                "B. She wasn't feel ing well.",
+                "C. Her doctor called.",
+                "D. She had to attend a wedding."
+              ]
+            },
+            {
+              "questionId": "24065",
+              "correctAnswer": "A",
+              "number": "48",
+              "text": "What does the man ask the woman to do?",
+              "choices": [
+                "A. Work an additional shift",
+                "B. Clean the store tomorrow morning",
+                "C. Deliver a presentation at a meeting",
+                "D. Calculate sales figures"
+              ]
+            },
+            {
+              "questionId": "24066",
+              "correctAnswer": "D",
+              "number": "49",
+              "text": "What will the woman do next?",
+              "choices": [
+                "A. Fill out a form",
+                "B. Distribute paychecks",
+                "C. Go to the hospital",
+                "D. Call her co-workers"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 38,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/65e0647524e2b2e01b803234c2cb487a3c4c87ea8e582514312c374da352c6a0.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24067",
+              "correctAnswer": "C",
+              "number": "50",
+              "text": "What problem does the man mention?",
+              "choices": [
+                "A. The fridge is not working.",
+                "B. The temperature is too low.",
+                "C. The freezer temperature is too high.",
+                "D. Water is leaking from the fridge."
+              ]
+            },
+            {
+              "questionId": "24068",
+              "correctAnswer": "B",
+              "number": "51",
+              "text": "What does the woman mention about the fridge?",
+              "choices": [
+                "A. It is a very old model.",
+                "B. It is no longer manufactured.",
+                "C. It is not from their company.",
+                "D. It is a popular model."
+              ]
+            },
+            {
+              "questionId": "24069",
+              "correctAnswer": "D",
+              "number": "52",
+              "text": "What does the woman offer to do?",
+              "choices": [
+                "A. Give him a new manual",
+                "B. Give him a link to a website",
+                "C. Let him get a replacement",
+                "D. Sent a technician"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 39,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/5a8cde9a4428ce022f1d5b49424c909aae65bd8b26cd6740dee90d780f2bd81a.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24070",
+              "correctAnswer": "A",
+              "number": "53",
+              "text": "Where do the speakers most likely work?",
+              "choices": [
+                "A. A plumbing company",
+                "B. An electrical company",
+                "C. A construction company",
+                "D. In an office"
+              ]
+            },
+            {
+              "questionId": "24071",
+              "correctAnswer": "C",
+              "number": "54",
+              "text": "What does the woman mean when she says \"I intended to call them today\"?",
+              "choices": [
+                "A. She wasn't going to call her.",
+                "B. They were going to call her back.",
+                "C. She was going to call them that day.",
+                "D. She was going to send them an e-mail."
+              ]
+            },
+            {
+              "questionId": "24072",
+              "correctAnswer": "D",
+              "number": "55",
+              "text": "What is the problem?",
+              "choices": [
+                "A. They can't install the electrical.",
+                "B. The plumbing is already installed.",
+                "C. There is some problems with the payment.",
+                "D. They may need to dig deeper to install the plumbing."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 40,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/1ef76a8d2eed2be5d43249eb95c28da148f3fd33052c7c57fed5c7f50b0a234f.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24073",
+              "correctAnswer": "B",
+              "number": "56",
+              "text": "What does the man mean when he says Are you serious?",
+              "choices": [
+                "A. He believes the woman is correct.",
+                "B. He doesn't believe she is correct.",
+                "C. He is going to pay by card.",
+                "D. He will pay with cash."
+              ]
+            },
+            {
+              "questionId": "24074",
+              "correctAnswer": "B",
+              "number": "57",
+              "text": "What does the woman want to know?",
+              "choices": [
+                "A. How much room service he ordered",
+                "B. She wants to clarify what room he stayed in.",
+                "C. She wants to confirm his credit card number.",
+                "D. To negotiate a better price"
+              ]
+            },
+            {
+              "questionId": "24075",
+              "correctAnswer": "B",
+              "number": "58",
+              "text": "What does the woman offer to do?",
+              "choices": [
+                "A. Give him his room for free",
+                "B. Give him a discount on his next visit",
+                "C. Give him free room service",
+                "D. Give him a gift certificate"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 41,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/7ac0f07368c67aaaf00cf4797489e8c9a0840bc6a93f8685adaf21c528dc40da.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24076",
+              "correctAnswer": "B",
+              "number": "59",
+              "text": "What is Robert Porter's position?",
+              "choices": [
+                "A. Lead Repairer",
+                "B. Head Engineer",
+                "C. Main Engineer",
+                "D. Main Repairer"
+              ]
+            },
+            {
+              "questionId": "24077",
+              "correctAnswer": "C",
+              "number": "60",
+              "text": "What problem does Susan Sherman describe?",
+              "choices": [
+                "A. Some of the measurements weren't done.",
+                "B. All of their equipment is missing.",
+                "C. Some of their equipment is missing.",
+                "D. A piece of equipment is still in the office."
+              ]
+            },
+            {
+              "questionId": "24078",
+              "correctAnswer": "B",
+              "number": "61",
+              "text": "Why did Robert take the equipment away?",
+              "choices": [
+                "A. To review it further",
+                "B. For special repairs",
+                "C. For replacement",
+                "D. To evaluate its condition"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 42,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/b3995ea3926a5b84de4311969f36cf9c75cfcaf3b8774e1b3ee55a8300d109cd.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-62.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24079",
+              "correctAnswer": "C",
+              "number": "62",
+              "text": "Where most likely are the speakers?",
+              "choices": [
+                "A. The hospital",
+                "B. A cafe",
+                "C. A restaurant",
+                "D. The airport"
+              ]
+            },
+            {
+              "questionId": "24080",
+              "correctAnswer": "A",
+              "number": "63",
+              "text": "Look at the graphic. Why is the voucher invalid?",
+              "choices": [
+                "A. Their bill is under $100.",
+                "B. The food was not good.",
+                "C. Their bill was over $100.",
+                "D. The voucher is expired."
+              ]
+            },
+            {
+              "questionId": "24081",
+              "correctAnswer": "B",
+              "number": "64",
+              "text": "What does the man ask the woman?",
+              "choices": [
+                "A. If they can have more food",
+                "B. If they can have more drinks",
+                "C. If they can have a refund",
+                "D. If they can come back another time"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 43,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/9018764dc4b9d278601e0e82262df88e12432c56fcb575b4d480a86447696405.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-65.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24082",
+              "correctAnswer": "A",
+              "number": "65",
+              "text": "According to the man, why are people arriving late to work?",
+              "choices": [
+                "A. Swan Street parking lot was closed.",
+                "B. The Franklin Avenue parking lot was closed.",
+                "C. Everyone was feeling sick.",
+                "D. The traffic was bad."
+              ]
+            },
+            {
+              "questionId": "24083",
+              "correctAnswer": "B",
+              "number": "66",
+              "text": "Look at the graphic. Where is the sign most likely located?",
+              "choices": [
+                "A. Franklin Avenue",
+                "B. Swan Street",
+                "C. Front of the building",
+                "D. Swanson Avenue"
+              ]
+            },
+            {
+              "questionId": "24084",
+              "correctAnswer": "B",
+              "number": "67",
+              "text": "What does the woman recommend to the man?",
+              "choices": [
+                "A. Take the subway",
+                "B. Take a bus",
+                "C. Take a taxi",
+                "D. Drive his car"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 44,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/0ef9731125da61a585c89fb55423bcfd1edfc964ba3e11deb91c2b02f6d53624.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-68.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24085",
+              "correctAnswer": "D",
+              "number": "68",
+              "text": "Where does the woman most likely work?",
+              "choices": [
+                "A. Hardware store",
+                "B. Furniture store",
+                "C. Home appliance store",
+                "D. Electronics store"
+              ]
+            },
+            {
+              "questionId": "24086",
+              "correctAnswer": "B",
+              "number": "69",
+              "text": "Look at the graphic. What is the man missing?",
+              "choices": [
+                "A. Office software",
+                "B. 8 Gigabyte USB Stick",
+                "C. Wireless Keyboard",
+                "D. Wireless mouse"
+              ]
+            },
+            {
+              "questionId": "24087",
+              "correctAnswer": "A",
+              "number": "70",
+              "text": "What does the woman offer to do?",
+              "choices": [
+                "A. Send a delivery driver the next day",
+                "B. Send it by post",
+                "C. Have him come and pick it up",
+                "D. Deliver it in person"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 4,
+      "count": 30,
+      "groups": [
+        {
+          "groupId": 45,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/ada13726fdc679dd24bfc56e583c31be330755f058cd481ae49fb9e12a7fdecd.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24088",
+              "correctAnswer": "A",
+              "number": "71",
+              "text": "What is the advertisement about?",
+              "choices": [
+                "A. A martial arts class",
+                "B. An athletic contest",
+                "C. A city tour bus",
+                "D. A downtown festival"
+              ]
+            },
+            {
+              "questionId": "24089",
+              "correctAnswer": "B",
+              "number": "72",
+              "text": "Who is the special offer directed at?",
+              "choices": [
+                "A. Senior citizens",
+                "B. Beginners",
+                "C. Children",
+                "D. Local residents"
+              ]
+            },
+            {
+              "questionId": "24090",
+              "correctAnswer": "A",
+              "number": "73",
+              "text": "What does the speaker say about the advertised location?",
+              "choices": [
+                "A. It is accessible by public transportation.",
+                "B. It has no parking space available.",
+                "C. It is near a train station.",
+                "D. It is in the same building as Geller Bank."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 46,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/dd749ed6198f0e7a8f0ac823d6ca8e829887bb7d90adbd2748ade20ac146e38a.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24091",
+              "correctAnswer": "B",
+              "number": "74",
+              "text": "Where is the introduction taking place?",
+              "choices": [
+                "A. At a school",
+                "B. At a museum",
+                "C. At a radio station",
+                "D. At a community center"
+              ]
+            },
+            {
+              "questionId": "24092",
+              "correctAnswer": "D",
+              "number": "75",
+              "text": "Who is George Butler?",
+              "choices": [
+                "A. A computer technician",
+                "B. A mechanical engineer",
+                "C. An electrician",
+                "D. A technology expert"
+              ]
+            },
+            {
+              "questionId": "24093",
+              "correctAnswer": "A",
+              "number": "76",
+              "text": "What is offered for teenage students?",
+              "choices": [
+                "A. A hands-on experience",
+                "B. A weekly after-school class",
+                "C. A complimentary souvenir",
+                "D. A discounted ticket price"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 47,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/a6551e783539d51eb483003bf6d2f02568eaedaa9a4f1fb1b5025352e0120993.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24094",
+              "correctAnswer": "C",
+              "number": "77",
+              "text": "What has caused the change in plans?",
+              "choices": [
+                "A. Broken kitchen equipment",
+                "B. The absence of some clients",
+                "C. A late delivery",
+                "D. Traffic congestion"
+              ]
+            },
+            {
+              "questionId": "24095",
+              "correctAnswer": "B",
+              "number": "78",
+              "text": "What will listeners receive?",
+              "choices": [
+                "A. A conference schedule",
+                "B. A meal voucher",
+                "C. A lunch menu",
+                "D. A name tag"
+              ]
+            },
+            {
+              "questionId": "24096",
+              "correctAnswer": "A",
+              "number": "79",
+              "text": "What will begin at 1:00 P.M.?",
+              "choices": [
+                "A. A software demonstration",
+                "B. A leadership workshop",
+                "C. A luncheon",
+                "D. A client meeting"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 48,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/7e5b0fe65c5f155922175001435e4c675f636a919054bcd11e596ea92789c8fa.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24097",
+              "correctAnswer": "B",
+              "number": "80",
+              "text": "What is the purpose of the planning committee?",
+              "choices": [
+                "A. To tighten some regulations",
+                "B. To supervise a construction project",
+                "C. To review employee performance",
+                "D. To develop a new curriculum"
+              ]
+            },
+            {
+              "questionId": "24098",
+              "correctAnswer": "C",
+              "number": "81",
+              "text": "What does the volunteer need to do?",
+              "choices": [
+                "A. Pick up a client",
+                "B. Introduce a guest",
+                "C. Write down an agenda",
+                "D. Give a presentation"
+              ]
+            },
+            {
+              "questionId": "24099",
+              "correctAnswer": "C",
+              "number": "82",
+              "text": "What will listeners do next?",
+              "choices": [
+                "A. Go on a business trip",
+                "B. Participate in a workshop",
+                "C. Introduce themselves",
+                "D. Select a group leader"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 49,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/4459150b5b5c648a37954055634b9cbeb300fd81f380f2fd9bdaa9a03eeea0ae.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24100",
+              "correctAnswer": "A",
+              "number": "83",
+              "text": "Who most likely are the listeners?",
+              "choices": [
+                "A. Factory workers",
+                "B. Lawyers",
+                "C. Accountants",
+                "D. Web developers"
+              ]
+            },
+            {
+              "questionId": "24101",
+              "correctAnswer": "A",
+              "number": "84",
+              "text": "What does the woman mean when she says, I know that you are all overworked?",
+              "choices": [
+                "A. She recognizes the listeners concerns.",
+                "B. She doesn't really mind what they think.",
+                "C. She wants them to work less.",
+                "D. She is inviting them to a meeting."
+              ]
+            },
+            {
+              "questionId": "24102",
+              "correctAnswer": "A",
+              "number": "85",
+              "text": "What task does the speaker assign to the listeners?",
+              "choices": [
+                "A. Prepare some instructions",
+                "B. Prepare a new budget",
+                "C. Revise some training materials",
+                "D. Hire new staff"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 50,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/05d6df3698e73ca34db4fdb9775a5cf175ce1ada583682529434e0b458ee1b4a.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24103",
+              "correctAnswer": "B",
+              "number": "86",
+              "text": "What is Beyond the Blue about?",
+              "choices": [
+                "A. Online bullying",
+                "B. The ocean",
+                "C. Whales and sharks",
+                "D. Mountains"
+              ]
+            },
+            {
+              "questionId": "24104",
+              "correctAnswer": "A",
+              "number": "87",
+              "text": "Why does the speaker say, \"Remember, this is the first film Mr. Harris has made\"?",
+              "choices": [
+                "A. To suggest that he is an impressive director",
+                "B. To suggest the film will be poor",
+                "C. To recommend him as a good worker",
+                "D. To suggest they shouldn't watch the film"
+              ]
+            },
+            {
+              "questionId": "24105",
+              "correctAnswer": "C",
+              "number": "88",
+              "text": "What is going to happen after the film?",
+              "choices": [
+                "A. They will give away free DVDs.",
+                "B. They will watch it again.",
+                "C. The director will have a short Q&A.",
+                "D. An actor will sign autographs."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 51,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/56ce0262fd68910ed140a255b9cac4f6cfe1cf3fad232a66650134b569db0d1f.mp3"
+          ],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24106",
+              "correctAnswer": "A",
+              "number": "89",
+              "text": "According to the speaker what has happened to the company in the last year?",
+              "choices": [
+                "A. Their products have gained global success.",
+                "B. Their sales are down.",
+                "C. The product is low quality.",
+                "D. Their CEO is upset."
+              ]
+            },
+            {
+              "questionId": "24107",
+              "correctAnswer": "B",
+              "number": "90",
+              "text": "What most likely are the GNU reporters doing on Wednesday?",
+              "choices": [
+                "A. Interviewing some office workers",
+                "B. Interviewing the President",
+                "C. Making a music video",
+                "D. Promoting their new web series"
+              ]
+            },
+            {
+              "questionId": "24108",
+              "correctAnswer": "C",
+              "number": "91",
+              "text": "Why does the man say, You realize what this means?",
+              "choices": [
+                "A. To discuss future renovations",
+                "B. To make a point clear",
+                "C. To highlight that the company will grow",
+                "D. To give staff some bonuses"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 52,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/5d687e705138284b482cbbbc613111c9a367af818eb6c3789ebeef194968b3ce.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-92.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24109",
+              "correctAnswer": "B",
+              "number": "92",
+              "text": "What is indicated in the article?",
+              "choices": [
+                "A. Sam's Salon is just starting to interact with the homeless.",
+                "B. Sam's Salon has been involved with improving the lives of homeless people.",
+                "C. Sam's Salon employs a high quality manicurist.",
+                "D. Sam's Salon is trying to make extra money for coloring and perms."
+              ]
+            },
+            {
+              "questionId": "24110",
+              "correctAnswer": "A",
+              "number": "93",
+              "text": "Look at the graphic. What is true about the benefit?",
+              "choices": [
+                "A. People should get their hair colored another time.",
+                "B. Women's trim is expensive.",
+                "C. Most men will choose a trim.",
+                "D. Homeless people need to shave."
+              ]
+            },
+            {
+              "questionId": "24111",
+              "correctAnswer": "D",
+              "number": "94",
+              "text": "How much does Sam's Salon charge the homeless for a shampoo, shave, and a haircut?",
+              "choices": [
+                "A. $25",
+                "B. $45",
+                "C. $10",
+                "D. Nothing, its free"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 53,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/43d3cdc860fefe4a5722f9ea90bbaea75b44da017d5ec633d4fec103fbfe134e.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-95.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24112",
+              "correctAnswer": "B",
+              "number": "95",
+              "text": "Where does the talk most likely take place?",
+              "choices": [
+                "A. The cafeteria",
+                "B. The conference room",
+                "C. The new break room",
+                "D. The new foyer"
+              ]
+            },
+            {
+              "questionId": "24113",
+              "correctAnswer": "A",
+              "number": "96",
+              "text": "Look at the graphic. Which option does the speaker recommend?",
+              "choices": [
+                "A. Option 1",
+                "B. Option 2",
+                "C. Option 3",
+                "D. Option 4"
+              ]
+            },
+            {
+              "questionId": "24114",
+              "correctAnswer": "C",
+              "number": "97",
+              "text": "Why is Option 4 more expensive than the others?",
+              "choices": [
+                "A. It has state of the art surveillance.",
+                "B. It has video cameras.",
+                "C. It includes a one year data archive.",
+                "D. It offers a back-up system."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 54,
+          "passage": "",
+          "audio": [
+            "/toeic-samples/audio/4/c1e8ed317c761b8c52a7074f3a85d0963ad3dba6a02e96effbc1d4f69e60f670.mp3"
+          ],
+          "images": [
+            "/toeic-samples/4-98.jpg"
+          ],
+          "questions": [
+            {
+              "questionId": "24115",
+              "correctAnswer": "A",
+              "number": "98",
+              "text": "Who is speaking to the staff?",
+              "choices": [
+                "A. Millie",
+                "B. The manager",
+                "C. The chef",
+                "D. Jerome Simmons"
+              ]
+            },
+            {
+              "questionId": "24116",
+              "correctAnswer": "B",
+              "number": "99",
+              "text": "Look at the letter. What do you think Millie's Diner prides itself on?",
+              "choices": [
+                "A. Customer service",
+                "B. Pies",
+                "C. Decorations",
+                "D. Steaks"
+              ]
+            },
+            {
+              "questionId": "24117",
+              "correctAnswer": "D",
+              "number": "100",
+              "text": "What effect did Jerome's letter have?",
+              "choices": [
+                "A. The staff will get a day off.",
+                "B. Everyone will get to take home pie.",
+                "C. Everyone will get holiday gift cards.",
+                "D. The staff will receive an extra holiday bonus."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 5,
+      "count": 30,
+      "groups": [
+        {
+          "groupId": 55,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24574",
+              "correctAnswer": "A",
+              "number": "101",
+              "text": "Recyclable materials such as glass and plastic are collected ------- weekly on Mondays and Thursdays.",
+              "choices": [
+                "A. twice",
+                "B. much",
+                "C. yet",
+                "D. far"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 56,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24575",
+              "correctAnswer": "C",
+              "number": "102",
+              "text": "Due to congestion on the roads, an increasing number of manufacturers ------- transport their goods by train.",
+              "choices": [
+                "A. either",
+                "B. very",
+                "C. now",
+                "D. rather"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 57,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24576",
+              "correctAnswer": "A",
+              "number": "103",
+              "text": "When customers have a complaint, employees have been instructed ------- the supervisor on duty.",
+              "choices": [
+                "A. to inform",
+                "B. to have informed",
+                "C. to informing",
+                "D. to be informed"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 58,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24577",
+              "correctAnswer": "B",
+              "number": "104",
+              "text": "Old furniture, vintage jewelry, and other ------- are available for sale at this market.",
+              "choices": [
+                "A. quantities",
+                "B. antiques",
+                "C. compartments",
+                "D. statements"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 59,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24578",
+              "correctAnswer": "B",
+              "number": "105",
+              "text": "------- the necessary safety precautions are not taken, there could be a higher risk of injury.",
+              "choices": [
+                "A. Just",
+                "B. If",
+                "C. That",
+                "D. From"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 60,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24579",
+              "correctAnswer": "C",
+              "number": "106",
+              "text": "Dissatisfied customers of Maple Housekeeping may terminate the contract ------- three days of the first cleaning session.",
+              "choices": [
+                "A. as",
+                "B. by",
+                "C. within",
+                "D. unless"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 61,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24580",
+              "correctAnswer": "B",
+              "number": "107",
+              "text": "The free clinic on Warren Street is------- by volunteer doctors and nurses.",
+              "choices": [
+                "A. retained",
+                "B. staffed",
+                "C. founded",
+                "D. produced"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 62,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24581",
+              "correctAnswer": "D",
+              "number": "108",
+              "text": "Ms. Fox extended the operating hours of the store because she agreed ------- Mr. Arbor that they were not long enough.",
+              "choices": [
+                "A. for",
+                "B. against",
+                "C. to",
+                "D. with"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 63,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24582",
+              "correctAnswer": "D",
+              "number": "109",
+              "text": "Investigators visited the site to ensure that it complied with the ------- regulations in the field.",
+              "choices": [
+                "A. applicability",
+                "B. apply",
+                "C. applies",
+                "D. applicable"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 64,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24583",
+              "correctAnswer": "D",
+              "number": "110",
+              "text": "The majority of occupants ------- live in Regal Towers are upset about the ongoing problems with their air conditioning systems.",
+              "choices": [
+                "A. what",
+                "B. where",
+                "C. they",
+                "D. who"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 65,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24584",
+              "correctAnswer": "A",
+              "number": "111",
+              "text": "Mr. Hughes broke up the staff into small discussion groups to improve ------- in meetings.",
+              "choices": [
+                "A. participation",
+                "B. participates",
+                "C. participant",
+                "D. participated"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 66,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24585",
+              "correctAnswer": "B",
+              "number": "112",
+              "text": "The exchange rate has increased by 3.2% compared to the ------- month of the previous year.",
+              "choices": [
+                "A. only",
+                "B. same",
+                "C. later",
+                "D. true"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 67,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24586",
+              "correctAnswer": "D",
+              "number": "113",
+              "text": "Brenda Tipton is ------- to win the race for mayor because she has the most experience of all the candidates.",
+              "choices": [
+                "A. predictable",
+                "B. predict",
+                "C. predicts",
+                "D. predicted"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 68,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24587",
+              "correctAnswer": "D",
+              "number": "114",
+              "text": "Those who attend the creative writing workshop will learn a variety of useful methods ------- the next two days.",
+              "choices": [
+                "A. above",
+                "B. at",
+                "C. toward",
+                "D. over"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 69,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24588",
+              "correctAnswer": "A",
+              "number": "115",
+              "text": "By ------- planning the relocation in advance, we can minimize unexpected expenses and increase efficiency.",
+              "choices": [
+                "A. carefully",
+                "B. cares",
+                "C. to care",
+                "D. cared"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 70,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24589",
+              "correctAnswer": "C",
+              "number": "116",
+              "text": "According to company policy, ------- requests for reimbursement of business expenses must be accompanied by a receipt.",
+              "choices": [
+                "A. since",
+                "B. every",
+                "C. all",
+                "D. much"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 71,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24590",
+              "correctAnswer": "C",
+              "number": "117",
+              "text": "Safe-Co has ------- home security products since its founding in 2008.",
+              "choices": [
+                "A. corresponded",
+                "B. functioned",
+                "C. manufactured",
+                "D. enrolled"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 72,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24591",
+              "correctAnswer": "A",
+              "number": "118",
+              "text": "------- of an error on the order form, some of the construction materials were never shipped.",
+              "choices": [
+                "A. Because",
+                "B. Even if",
+                "C. In spite",
+                "D. Instead"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 73,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24592",
+              "correctAnswer": "A",
+              "number": "119",
+              "text": "The new policies were implemented in an effort to encourage better ------- among the corporation's departments.",
+              "choices": [
+                "A. communication",
+                "B. communicative",
+                "C. communicate",
+                "D. communicator"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 74,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24593",
+              "correctAnswer": "A",
+              "number": "120",
+              "text": "The size of private tours of the old castle will be limited ------- ten people.",
+              "choices": [
+                "A. to",
+                "B. during",
+                "C. than",
+                "D. of"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 75,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24594",
+              "correctAnswer": "D",
+              "number": "121",
+              "text": "Please do not use metal utensils when cooking with the pan ------- its surface doesn't get scratched.",
+              "choices": [
+                "A. since",
+                "B. in order to",
+                "C. while",
+                "D. so that"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 76,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24595",
+              "correctAnswer": "D",
+              "number": "122",
+              "text": "To ------- the monthly payment for the mortgage, Mr. Tyler would need a substantial salary increase.",
+              "choices": [
+                "A. admit",
+                "B. suppose",
+                "C. convene",
+                "D. afford"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 77,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24596",
+              "correctAnswer": "B",
+              "number": "123",
+              "text": "Environmentalists were pleased with the community's ------- in increasing recycling in the area.",
+              "choices": [
+                "A. indifference",
+                "B. cooperation",
+                "C. allocation",
+                "D. separation"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 78,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24597",
+              "correctAnswer": "D",
+              "number": "124",
+              "text": "The National Health Organization reported on the ------- cases of the disease.",
+              "choices": [
+                "A. confirmation",
+                "B. confirms",
+                "C. confirm",
+                "D. confirmed"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 79,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24598",
+              "correctAnswer": "A",
+              "number": "125",
+              "text": "Due to a------- in his political position, the senator no longer supported the proposed law on immigration.",
+              "choices": [
+                "A. shift",
+                "B. compliment",
+                "C. shortage",
+                "D. description"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 80,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24599",
+              "correctAnswer": "C",
+              "number": "126",
+              "text": "------- buildings in a neighborhood can lead to a net loss of property values for nearby homeowners.",
+              "choices": [
+                "A. Fertile",
+                "B. Mandatory",
+                "C. Vacant",
+                "D. Compliant"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 81,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24600",
+              "correctAnswer": "C",
+              "number": "127",
+              "text": "Rather than decorating each conference room -------, the owner of Norris Hall bought furnishings in bulk and gave the spaces the same appearance.",
+              "choices": [
+                "A. differing",
+                "B. difference",
+                "C. differently",
+                "D. differs"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 82,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24601",
+              "correctAnswer": "C",
+              "number": "128",
+              "text": "The director attributed the success of the film ------- to the experience and talent of the actor in the lead role.",
+              "choices": [
+                "A. punctually",
+                "B. attentively",
+                "C. primarily",
+                "D. importantly"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 83,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24602",
+              "correctAnswer": "D",
+              "number": "129",
+              "text": "The company's new software for online banking is ------- with most smartphone models.",
+              "choices": [
+                "A. tangible",
+                "B. extensive",
+                "C. mechanical",
+                "D. compatible"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 84,
+          "passage": "",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24603",
+              "correctAnswer": "D",
+              "number": "130",
+              "text": "Employees are allowed to use vacation time whenever they want ------- it does not disrupt their assignments.",
+              "choices": [
+                "A. except for",
+                "B. as well as",
+                "C. depending on",
+                "D. so long as"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 6,
+      "count": 16,
+      "groups": [
+        {
+          "groupId": 85,
+          "passage": "From: Vice President Donna Johnson\n\nTo: Helio Tech Employees\n\nDate: July 5th\n\nSubject: Lobby Renovation\n\nReceiving the federal grant money last month 131_____ us to invest in upgrading a few areas of our building. 132______ We will be remodeling the lobby starting July 12th. It should take approximately two weeks. 133_____ that time, if you have a meeting with anyone from outside the company, please schedule to have it at the Rose Street Café on the corner. We have set up a special account that anyone from the company can use over those two weeks.\n\nPlease, just sign and date your check and return it to your server. We are 134_____ that this is a bit of an inconvenience, and we thank you for your cooperation.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24604",
+              "correctAnswer": "B",
+              "number": "131",
+              "text": "",
+              "choices": [
+                "A. did allow",
+                "B. has allowed",
+                "C. allows",
+                "D. are allowing"
+              ]
+            },
+            {
+              "questionId": "24605",
+              "correctAnswer": "D",
+              "number": "132",
+              "text": "",
+              "choices": [
+                "A. Construction will begin when the building permits are received.",
+                "B. This celebration will last for most of the month of July.",
+                "C. Considering the cost, the renovation might be postponed.",
+                "D. The first area that will benefit from this is the lobby."
+              ]
+            },
+            {
+              "questionId": "24606",
+              "correctAnswer": "B",
+              "number": "133",
+              "text": "",
+              "choices": [
+                "A. Upon",
+                "B. During",
+                "C. Around",
+                "D. Until"
+              ]
+            },
+            {
+              "questionId": "24607",
+              "correctAnswer": "A",
+              "number": "134",
+              "text": "",
+              "choices": [
+                "A. aware",
+                "B. disciplined",
+                "C. reluctant",
+                "D. content"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 86,
+          "passage": "Part Time Cook Needed\n\nParadise Café is looking 135_____ a part-time line cook. Applicants must be able to work in a fast-paced environment and be familiar with all standard breakfast fare. 136_____ This weekend schedule could change in the future. Ideally we are looking for an applicant that has 137_____ one year of experience working as a short-order cook. Paradise Café is located right next to the post office in downtown Millstown. Please apply in person with a resume and be prepared to cook an egg dish to order. We 138_____ forward to welcoming you to our team!",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24608",
+              "correctAnswer": "C",
+              "number": "135",
+              "text": "",
+              "choices": [
+                "A. hiring",
+                "B. hire",
+                "C. to hire",
+                "D. to hiring"
+              ]
+            },
+            {
+              "questionId": "24609",
+              "correctAnswer": "D",
+              "number": "136",
+              "text": "",
+              "choices": [
+                "A. Applicants should know how to make scrambled eggs.",
+                "B. People applying should know how to wash dishes.",
+                "C. Anyone applying should be able to work nights.",
+                "D. Currently, we can only offer weekday shifts but the applicant must be willing to work weekends if required"
+              ]
+            },
+            {
+              "questionId": "24610",
+              "correctAnswer": "C",
+              "number": "137",
+              "text": "",
+              "choices": [
+                "A. at most",
+                "B. below",
+                "C. at least",
+                "D. the least"
+              ]
+            },
+            {
+              "questionId": "24611",
+              "correctAnswer": "A",
+              "number": "138",
+              "text": "",
+              "choices": [
+                "A. look",
+                "B. looking",
+                "C. looked",
+                "D. looks"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 87,
+          "passage": "City Realty\n\nCity Realty is Washington’s number one real estate company, serving the state for over 50 years. We 139_____ recognized as the state’s leading experts in the industry and many of our agents have been awarded for their excellence in service by Forbes Property Magazine. Our agents are 140_____ to bringing their best knowledge and expertise to the table, and they have extensive know-how about the housing market dos and don’ts. Our agents specialize in different areas of the industry including corporate real estate, residential real estate, and rental properties. 141____\n\nOur headquarters is located in the central downtown area where you can meet with one of our agents 142_____ a free consultation. You can also visit our website www.cityrealty.com for property listings and further information.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24612",
+              "correctAnswer": "D",
+              "number": "139",
+              "text": "",
+              "choices": [
+                "A. been",
+                "B. had be",
+                "C. are being",
+                "D. have been"
+              ]
+            },
+            {
+              "questionId": "24613",
+              "correctAnswer": "C",
+              "number": "140",
+              "text": "",
+              "choices": [
+                "A. attached",
+                "B. faithful",
+                "C. committed",
+                "D. loyal"
+              ]
+            },
+            {
+              "questionId": "24614",
+              "correctAnswer": "A",
+              "number": "141",
+              "text": "",
+              "choices": [
+                "A. You can be confident that they serve your specific needs.",
+                "B. You can rent hundreds of properties from our listings.",
+                "C. The agents in corporate real estate make the most earnings.",
+                "D. The residential agents are very busy with the rising housing market."
+              ]
+            },
+            {
+              "questionId": "24615",
+              "correctAnswer": "B",
+              "number": "142",
+              "text": "",
+              "choices": [
+                "A. with",
+                "B. for",
+                "C. to",
+                "D. from"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 88,
+          "passage": "Employee Message Board\n\nHoliday Office Party’s Success and Appreciation\n\nPosted by Julie Norton\n\nI want to thank everyone who 143_____ make this party a success. 144___ We had some ups and downs as we started preparing for this but the final result has been extraordinary. In fact, the 145_____ consensus seems to be that this year’s party was the best yet. We had the highest turnout ever and many seem to agree that this year’s activities contributed to the party’s success. It was a joy to see everyone get along so well and participate in all the events. We even 146_____ our children’s charity fundraising goals by over $1000. Once again, I would like to thank everyone.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24616",
+              "correctAnswer": "B",
+              "number": "143",
+              "text": "",
+              "choices": [
+                "A. helps",
+                "B. helped",
+                "C. helping",
+                "D. had help"
+              ]
+            },
+            {
+              "questionId": "24617",
+              "correctAnswer": "C",
+              "number": "144",
+              "text": "",
+              "choices": [
+                "A. I really enjoyed all the food and chatting with everyone.",
+                "B. I worked really hard to plan this event.",
+                "C. Special thanks to Keith, Grant, Vanessa, and Melissa who spent many hours outside of work to help plan everything.",
+                "D. I'm glad to see that everyone made it to work today."
+              ]
+            },
+            {
+              "questionId": "24618",
+              "correctAnswer": "D",
+              "number": "145",
+              "text": "",
+              "choices": [
+                "A. regular",
+                "B. familiar",
+                "C. different",
+                "D. general"
+              ]
+            },
+            {
+              "questionId": "24619",
+              "correctAnswer": "C",
+              "number": "146",
+              "text": "",
+              "choices": [
+                "A. overstepped",
+                "B. surrendered",
+                "C. exceeded",
+                "D. overwhelmed"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "part": 7,
+      "count": 54,
+      "groups": [
+        {
+          "groupId": 89,
+          "passage": "April 3\n\nLarry Martin\n\nKansas Neat & Tidy\n\n5448 Lakeside Drive\n\nArlington, Kansas 67514\n\nDear Mr. Martin,\n\nWe are interested in using your company's cleaning services for this year's Halley Valley Rock Festival. The festival will begin on Friday, June 14, and last the entire\n\nweekend, ending on the night of Sunday, June 16. However, unlike previous years, this year we would like your company to clean the festival grounds intermittently throughout the festival. Therefore, we will be providing your company with a temporary office trailer where your workers can take breaks from the heat. We look forward to working with your company again this year.\n\nSincerely,\n\nKaren Johnson\n\nFestival Coordinator, Halley Valley Foundation",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24620",
+              "correctAnswer": "C",
+              "number": "147",
+              "text": "Who most likely is Mr. Martin?",
+              "choices": [
+                "A. A musical performer",
+                "B. A truck driver",
+                "C. A cleaning company's representative",
+                "D. A festival coordinator"
+              ]
+            },
+            {
+              "questionId": "24621",
+              "correctAnswer": "B",
+              "number": "148",
+              "text": "According to the letter, what will be provided?",
+              "choices": [
+                "A. Food and water",
+                "B. A sheltered area",
+                "C. Musical equipment",
+                "D. Cleaning supplies"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 90,
+          "passage": "LAURA BURKE 5:09\n\nAre you back in the city Monday?\n\nADVIK SHAN 5:15\n\nI might be.\n\nLAURA BURK 5:16\n\nSo, you're undecided?\n\nADVIK SHAN 5:17\n\nYeah. This factory is running into all kinds of problems. Fix one thing and then something else comes up.\n\nLAURA BURKE 5:17\n\nI heard. Well, at least it's nice not to be stuck in the office.\n\nADVIK SHAN 5:18\n\nThat's true.\n\nADVIK SHAN 5:19\n\nWhat's going on Monday?\n\nLAURA BURKE 5:20\n\nMs. Harris wants to have a meeting with you when you get back. Nothing urgent.\n\nADVIK SHAN 5:22\n\nOkay. I’ll let you know when I get my schedule set.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24622",
+              "correctAnswer": "D",
+              "number": "149",
+              "text": "What is suggested about Mr. Shan?",
+              "choices": [
+                "A. He has missed a meeting.",
+                "B. He is considering a transfer.",
+                "C. He has recently taken over the operations of a manufacturing facility.",
+                "D. He doesn't know when he will be returning to his office."
+              ]
+            },
+            {
+              "questionId": "24623",
+              "correctAnswer": "B",
+              "number": "150",
+              "text": "At 5:18, what does Mr. Shan mean when he writes, \"That's true\"?",
+              "choices": [
+                "A. He is worried about the conditions of the factory.",
+                "B. He agrees that being out of the office is enjoyable.",
+                "C. He has discovered an error.",
+                "D. He is positive he will be back on Monday"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 91,
+          "passage": "To: Pat Blackburn <[email protected]>\n\nFrom: Go Natural Health Products <[email protected]>\n\nDate: February 4, 3:34 P.M.\n\nSubject: Product Order\n\nWe appreciate that you have chosen Go Natural Health Products for your vitamin and mineral supplements. All of our products are carefully inspected for quality and meet all government regulations. Additionally, during the month of February, customers making purchases over $100.00 do not have to pay any shipping fees.\n\nOrder number: 4330XM21\n\nOrder date: February 4, 3:31 P.M.\n\nShipping address: Pat Blackburn, 2709 Michigan Ave., Clinton WI\n\nDetails: 6 bottles of Green Source multivitamin pills.\n\nTotal: $180.00, paid with credit card (XXXX XXXX XXXX 8766)\n\nAll our products come with a 100% customer satisfaction guarantee. If you are dissatisfied, please call our customer service center at 987-555-3427 for a full refund within a week of the order.\n\nGo Natural Health Products",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24624",
+              "correctAnswer": "D",
+              "number": "151",
+              "text": "What is indicated about Ms. Blackburn 's order?",
+              "choices": [
+                "A. It has been insured against loss.",
+                "B. It is out of stock.",
+                "C. It has been placed by her husband.",
+                "D. It will be delivered free of charge."
+              ]
+            },
+            {
+              "questionId": "24625",
+              "correctAnswer": "C",
+              "number": "152",
+              "text": "Why might Ms. Blackburn call the customer service center by February 11?",
+              "choices": [
+                "A. To revise her order",
+                "B. To change payment options",
+                "C. To get a payment back",
+                "D. To apply for a membership"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 92,
+          "passage": "Midnight Moon, the new jazz album by guitarist Nick Stanton, will start being sold in stores this Thursday. Midnight Mon is Mr. Stanton's first album in five years and has received praise from numerous music critics. Mr. Stanton wil be signing copies of his new album at Emerson Department Store, located at 4532 Main Street, this Saturday, March 12. An autograph is free with the purchase of the new album.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24626",
+              "correctAnswer": "B",
+              "number": "153",
+              "text": "Who is Nick Stanton?",
+              "choices": [
+                "A. A department store employee",
+                "B. A recording artist",
+                "C. A music critic",
+                "D. A real estate agent"
+              ]
+            },
+            {
+              "questionId": "24627",
+              "correctAnswer": "C",
+              "number": "154",
+              "text": "According to the article, what will happen on March 12?",
+              "choices": [
+                "A. A concert will be held.",
+                "B. A book will be released.",
+                "C. An autograph session will take place.",
+                "D. Some tickets will go on sale."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 93,
+          "passage": "MEMO\n\nTo: All Employees\n\nFrom: Betty Franklin, General Manager\n\nDate: August 19\n\nSubject: Receptionist\n\nTo all employees:\n\n– [1] – Greta Jones, the receptionist at our studio will be taking some time off to deal with a personal matter. She will be gone from August 21st to September 5th. – [2] – Ms. Blanche will take care of the regular responsibilities that Ms. Jones usually handles including taking phone calls, handling appointments, organizing schedules, and dealing with clients. Please welcome Ms. Blanche to the studio and be available for her to ask questions if she has any.\n\nFurthermore, if you have any long time clients that you give special prices and discounts to, please let Ms. Blanche know ahead of time. – [3] – She will charge the fees that are programmed into the computer system.\n\nIf you have any urgent concerns you need to discuss with Ms. Jones, or if you need to purchase any special hair dyes, treatment shampoos, or other requests that customers have, please do so today and tomorrow before she leaves. – [4] – You can contact me at any time if you have any further questions.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24628",
+              "correctAnswer": "B",
+              "number": "155",
+              "text": "Where do the recipients of the email most likely work?",
+              "choices": [
+                "A. At a department store",
+                "B. At a hair salon",
+                "C. At a movie studio",
+                "D. At a photography studio"
+              ]
+            },
+            {
+              "questionId": "24629",
+              "correctAnswer": "C",
+              "number": "156",
+              "text": "What is indicated about Greta Jones?",
+              "choices": [
+                "A. She is retiring.",
+                "B. She is going on vacation.",
+                "C. She will take some time off work.",
+                "D. She will work only temporarily."
+              ]
+            },
+            {
+              "questionId": "24630",
+              "correctAnswer": "A",
+              "number": "157",
+              "text": "By when should employees contact Ms. Jones with urgent business?",
+              "choices": [
+                "A. Before she leaves",
+                "B. After she leaves",
+                "C. Anytime",
+                "D. When she gets back"
+              ]
+            },
+            {
+              "questionId": "24631",
+              "correctAnswer": "B",
+              "number": "158",
+              "text": "In which of the positions marked [1], [2], [3] and [4] does the following sentence belong? \"During this time, we have hired a temporary replacement, Judith Blanche.\"",
+              "choices": [
+                "A. [1]",
+                "B. [2]",
+                "C. [3]",
+                "D. [4]"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 94,
+          "passage": "Shoe Shine\n\nYour number one source for sneakers\n\nWe see that you are currently registered as a basic member at our Web site.\n\nClick here to upgrade to our premium membership.\n\nOnce you become a premium member, you will enjoy the following benefits:\n\nExpedited shipping for $3 ($5 for a basic member)\n\nExchanges on all items within 60 days of purchase at no extra charge (30 days for a basic member)\n\nReturns on all items within 30 days of purchase at no extra charge (7 days for a basic member)\n\nUpgrading your service from basic to premium takes just one click.\n\nTo welcome customers to our new online store, this month we are offering the upgrade to annual premium membership at a discounted rate of just $50.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24632",
+              "correctAnswer": "C",
+              "number": "159",
+              "text": "What is the purpose of the Web page?",
+              "choices": [
+                "A. To advertise a new line of shoes",
+                "B. To confirm an order",
+                "C. To recommend a service upgrade",
+                "D. To solicit donations"
+              ]
+            },
+            {
+              "questionId": "24633",
+              "correctAnswer": "A",
+              "number": "160",
+              "text": "What is NOT mentioned as a benefit of premium membership?",
+              "choices": [
+                "A. Discounts on new items",
+                "B. Faster shipping at a reduced price",
+                "C. A longer period of free returns",
+                "D. A longer period of free exchanges"
+              ]
+            },
+            {
+              "questionId": "24634",
+              "correctAnswer": "C",
+              "number": "161",
+              "text": "What is indicated about Shoe Shine?",
+              "choices": [
+                "A. It has been in business for decades.",
+                "B. It was founded by a local entrepreneur.",
+                "C. Its merchandise is available through the Internet.",
+                "D. It has three membership types."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 95,
+          "passage": "Lisa Hancock 9:39\n\nI’m stopping by a coffee shop on my way to work. What does everyone want? It’s on me.\n\nNick Morton 9:39\n\nWow thanks! I’ll have just black coffee.\n\nLilly Smith 9:40\n\nThanks. I’d like a latte. Can you also bring some sugar?\n\nLisa Hancock 9:41\n\nSure, I’ll bring a couple of the sugar packets.\n\nRichard Park 9:42\n\nI can never turn down coffee. I’ll also have a latte with some sugar.\n\nEmily Jordan 9:42\n\nI’d like a herbal tea if they have any. I don’t drink anything caffeinated so any tea without caffeine would be great. Thanks.\n\nLisa Hancock 9:43\n\nAlright then. I’ll be there in about 20 minutes with your drinks. See you soon. Oh and before I forget, please make sure that our orders from Cindy’s Boutique get set up in our showroom for our clients.\n\nRichard Park 9:44\n\nThe boxes arrived this morning and our interns are working on unpacking them now. However, the order from Chantelle seems to have gone missing.\n\nLisa Hancock 9:45\n\nWhat do you mean?\n\nNick Morton 9:45\n\nWe’re trying to locate the package. We contacted Chantelle and they sent it to the wrong address.\n\nLisa Hancock 9:46\n\nThat’s a disaster. Please try to find out where those dresses went.\n\nRichard Park 9:47\n\nGood news. I just got a message from the shipping company and they found the Chantelle order. They’re redirecting the shipment to us.\n\nLisa Hancock 9:48\n\nI almost had a panic attack. When will it get here?\n\nRichard Park 9:48\n\nThis afternoon.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24635",
+              "correctAnswer": "A",
+              "number": "162",
+              "text": "What type of business do the speakers probably work at?",
+              "choices": [
+                "A. A fashion company",
+                "B. A clothing shop",
+                "C. A costume company",
+                "D. A coffee shop"
+              ]
+            },
+            {
+              "questionId": "24636",
+              "correctAnswer": "B",
+              "number": "163",
+              "text": "At 9:39, what does Lisa Hancock mean when she says, it's on me?",
+              "choices": [
+                "A. She'll bring the coffee.",
+                "B. She'll buy the drinks.",
+                "C. She'll remember everyone's orders.",
+                "D. It's her turn to get drinks."
+              ]
+            },
+            {
+              "questionId": "24637",
+              "correctAnswer": "C",
+              "number": "164",
+              "text": "What is indicated about one of their shipments?",
+              "choices": [
+                "A. It was overcharged.",
+                "B. It was returned to the boutique.",
+                "C. It will arrive later in the day.",
+                "D. It hasn't been located yet."
+              ]
+            },
+            {
+              "questionId": "24638",
+              "correctAnswer": "D",
+              "number": "165",
+              "text": "What kind of business is Chantelle?",
+              "choices": [
+                "A. A fabric company",
+                "B. A magazine company",
+                "C. A shipping company",
+                "D. A boutique"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 96,
+          "passage": "To: All [email protected]\n\nFrom: Eric Nixon [email protected]\n\nDate: January 5, 10:00 A.M.\n\nSubject: Shipping Error\n\nHello everyone,\n\nLilia Kent, the head of the shipping department, has informed me that yesterday our customer database experienced a system error and, as a result, many orders were sent to the wrong addresses. This morning, our department has already received multiple calls from customers complaining that they received the wrong package. Ms. Kent’s department has been working hard to locate the cause of the mistake. Therefore, any customer that calls with a wrong delivery should be asked to return the package. Additionally, please inform the customers that they will be given a 10 percent discount on their next purchase.\n\nEric Nixon",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24639",
+              "correctAnswer": "C",
+              "number": "166",
+              "text": "Who most likely received the e-mail?",
+              "choices": [
+                "A. Employees in the shipping department",
+                "B. Dissatisfied customers",
+                "C. Customer service representatives",
+                "D. Internet technology specialists"
+              ]
+            },
+            {
+              "questionId": "24640",
+              "correctAnswer": "B",
+              "number": "167",
+              "text": "According to the e-mail, what is Ms. Kent's staff trying to do?",
+              "choices": [
+                "A. Create a customer database",
+                "B. Fix a system malfunction",
+                "C. Locate a lost package",
+                "D. Take calls from customers"
+              ]
+            },
+            {
+              "questionId": "24641",
+              "correctAnswer": "D",
+              "number": "168",
+              "text": "What are recipients of the e-mail advised to do?",
+              "choices": [
+                "A. Update their personal information",
+                "B. Deliver a package in person",
+                "C. Enter data into a customer database",
+                "D. Offer a price reduction to some customers"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 97,
+          "passage": "Dear Mr. Hurst,\n\nAs a loyal customer with a family membership at the Tate Community Center, you have sponsored us with your continued donations. We really appreciate your support.\n\nThe following table provides information on upcoming family events this month. We welcome your participation.\n\nCrafts Day, June 7\n\nPaul Simpson, June 15\n\nSummer Picnic, June 22\n\nA variety of craft supplies will be available for kids to make their own unique creations.\n\nCome and listen to the beautiful music of local singer and songwriter Paul Simpson.\n\nEveryone needs to bring a tasty dish to share with others. Free beverages will be provided.\n\nFor members, no purchase of tickets is necessary for participation in these events. We encourage you to attend these events and spend quality time with your family.\n\nWe look forward to seeing you.\n\nMinnie Winters\n\nProgram Coordinator\n\nTate Community Center",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24642",
+              "correctAnswer": "C",
+              "number": "169",
+              "text": "What is suggested about Mr. Hurst?",
+              "choices": [
+                "A. He is a local musician.",
+                "B. He donates to an orphanage.",
+                "C. He supports a public organization.",
+                "D. He works at a community center."
+              ]
+            },
+            {
+              "questionId": "24643",
+              "correctAnswer": "C",
+              "number": "170",
+              "text": "Why was the e-mail sent?",
+              "choices": [
+                "A. To announce a community board meeting",
+                "B. To apply for a family membership",
+                "C. To publicize upcoming events.",
+                "D. To give information about a local election"
+              ]
+            },
+            {
+              "questionId": "24644",
+              "correctAnswer": "A",
+              "number": "171",
+              "text": "What is indicated about Tate Community Center?",
+              "choices": [
+                "A. Its members gain free admission to the events.",
+                "B. It offers regular music classes.",
+                "C. It takes reservations by phone.",
+                "D. It will serve beverages at all events."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 98,
+          "passage": "J&P Industries\n\n1462 Swinton Street\n\nCameron, GL 10288\n\nMarch 29\n\nMr. Grant Lee\n\n287 Silver Plains Road\n\nCameron, GL 18729\n\nDear Mr. Lee,\n\nWe thank you for your continued work and your dedication to your job at J&P Industries. – [1] – We are sending all employees information about the new changes that have been made to your health insurance benefits at our company. You will continue to be covered by the same insurance company, but because of the new state regulations that have been put forth, all employees must now undergo a basic medical check-up at a local clinic or hospital. This check-up will be covered by your health insurance, so you do not need to pay any extra fees and this by no means will affect the monthly insurance deductions. – [2] – Included in the envelope is the detailed information about the new medical program for employees.\n\nThe medical check-ups will include a blood test, urine test, eye test, height and weight measurements, hearing test, and chest X-rays. – [3] – Please make an appointment with a local clinic. You should have your results given to Karen Leigh at Human Resources by December 30th at the latest. If you fail to get a medical exam, then you may be subject to a fine up to $2000. – [4] – We thank you for your cooperation and hope you abide by the new changes.\n\nIf you have any further questions or concerns, please contact Karen at [email protected].\n\nSincerely,\n\nJohn Black\n\nExecutive Manager\n\nJ&P Industries",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24645",
+              "correctAnswer": "A",
+              "number": "172",
+              "text": "What is the purpose of the letter?",
+              "choices": [
+                "A. To inform an employee about a mandatory exam",
+                "B. To encourage employees to donate blood to the hospital",
+                "C. To discuss the changes made to the health insurance coverage",
+                "D. To advertise the services of a new clinic"
+              ]
+            },
+            {
+              "questionId": "24646",
+              "correctAnswer": "D",
+              "number": "173",
+              "text": "What did Mr. Black send with the letter?",
+              "choices": [
+                "A. An application form",
+                "B. An insurance document",
+                "C. A contract",
+                "D. Extra information about the changes"
+              ]
+            },
+            {
+              "questionId": "24647",
+              "correctAnswer": "B",
+              "number": "174",
+              "text": "The term \"subject to\" at the end of the third paragraph is closest in meaning to:",
+              "choices": [
+                "A. Dependent on",
+                "B. Responsible for",
+                "C. Withdrawn from",
+                "D. Added to"
+              ]
+            },
+            {
+              "questionId": "24648",
+              "correctAnswer": "C",
+              "number": "175",
+              "text": "In which of the positions marked [1], [2], [3] and [4] does the sentence best belong? \"The appointments should take no longer than 30 minutes.\"",
+              "choices": [
+                "A. [1]",
+                "B. [2]",
+                "C. [3]",
+                "D. [4]"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 99,
+          "passage": "Summer Yoga Classes:\n\nThis summer we will be offering a variety of summer yoga classes for all age groups and skill levels.\n\nSummer Class Schedule and Prices (registration fee):\n\nBeginner class, twice a week for two months ($150)\n\nIntermediate and advanced class, twice a week for two months ($200)\n\nYoga for senior citizens, once a week for two months ($100)\n\nHot power yoga, three times a week for two months ($250)\n\nAll necessary supplies will be provided by the Blooming Flower Yoga Studio.\n\nMembers should wear comfortable clothes that allow for free movement.\n\nAddress:\n\n45 Clark Street\n\nIndianapolis, IN 46202\n\n715-555-5832\n\nwww.bloomingfloweryoga.com\n\n----------------------\n\nTo: Tammy Glenn [email protected]\n\nFrom: Dwayne Moore [email protected]\n\nDate: May 23\n\nSubject: New Student\n\nAttachment: New member form\n\nDear Ms. Glenn,\n\nI’m writing to let you know that you have one more student who has signed up for your class. Your new student is Jane Meyers and she will bring the $100 registration fee with her to the first class on Monday.\n\nAlso, on Monday, please give Ms. Meyers and any other new members the form they will need to fill out. I have attached the necessary paperwork to this e-mail. All you have to do is to print out copies and hand them out.\n\nYour class now has nine members that will attend and is, therefore, almost at full capacity. In fact, all of the classes this summer have proved very popular, and I anticipate they will all fill up by the end of the month. Thank you so much for your many years of hard work as a teacher here at Blooming Flower Yoga Studio. If you have any questions, let me know.\n\nDwayne Moore",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24649",
+              "correctAnswer": "C",
+              "number": "176",
+              "text": "What is stated about the summer classes?",
+              "choices": [
+                "A. They started last week.",
+                "B. They will be held outdoors.",
+                "C. They are available to both children and adults.",
+                "D. They are being offered at a discounted price."
+              ]
+            },
+            {
+              "questionId": "24650",
+              "correctAnswer": "B",
+              "number": "177",
+              "text": "What is suggested about Ms. Meyers?",
+              "choices": [
+                "A. She has never learned yoga before.",
+                "B. She is an elderly person.",
+                "C. She wants to become a yoga instructor.",
+                "D. She is a long-time member."
+              ]
+            },
+            {
+              "questionId": "24651",
+              "correctAnswer": "D",
+              "number": "178",
+              "text": "What is Ms. Glenn asked to do?",
+              "choices": [
+                "A. Develop a new curriculum",
+                "B. Attend a training seminar",
+                "C. Sign a work contract",
+                "D. Distribute some documents"
+              ]
+            },
+            {
+              "questionId": "24652",
+              "correctAnswer": "A",
+              "number": "179",
+              "text": "In the e-mail, the word capacity in paragraph 3, line 1, is closest in meaning to",
+              "choices": [
+                "A. volume",
+                "B. ability",
+                "C. vacancy",
+                "D. role"
+              ]
+            },
+            {
+              "questionId": "24653",
+              "correctAnswer": "B",
+              "number": "180",
+              "text": "What is indicated about Ms. Glenn?",
+              "choices": [
+                "A. She works well with children.",
+                "B. She is a long-term employee.",
+                "C. She will be retiring soon.",
+                "D. She will be receiving a pay raise."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 100,
+          "passage": "Issue with the Blackbeard’s Pirate Ship Model\n\nPost by John Taylor\n\nAugust 3, 10:55 A.M.\n\nI recently purchased a model kit from the Mega Hobby online store. I bought the Blackbeard’s Pirate Ship model to put together with my son, and I am having a problem. After carefully reading the instruction manual, I noticed that a few essential parts have been left out of the box. Specifically, some parts that make up the mast and sail seem to be absent from the kit. I have bought many models from Mega Hobby for years and have always been happy with the products I received.\n\nHas anyone else had the same problem with this kit? My son and I were planning to submit our finished model to a local model building contest at the end of the month, and we are very disappointed with this setback. If anyone else has any experience with this problem and solved it, I would greatly appreciate your advice.\n\n----------------\n\nMega Hobby Models Community Forum\n\nRE: Issue with the Blackbeard’s Pirate Ship Model\n\nPost by Catherine Maxwell\n\nAugust 3, 4:24 P.M.\n\nHi John,\n\nI also recently purchased the Blackbeard’s Pirate Ship model from the Mega Hobby online store for my son and had the same problem that you did. At first, I thought I must have been mistaken, but after checking the list of all parts in the instruction manual, I determined that several parts must have been missing from the kit at the time of sale. I took the kit back to my local Mega Hobby store and a staff member confirmed my suspicion. The Mega Hobby employee was nice enough to exchange my model kit for one that had all of the parts. With the new kit, my son and I were able to put together the model exactly like the picture on the box. I suggest that you go to the Mega Hobby store closest to your home and ask them to exchange your defective product. Be sure to make a note of the order number when you go there.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24654",
+              "correctAnswer": "A",
+              "number": "181",
+              "text": "What is the subject of the first post?",
+              "choices": [
+                "A. A defect with a purchased product",
+                "B. Mistakes in the instruction manual",
+                "C. A discrepancy with an advertised price",
+                "D. Registration for a competition"
+              ]
+            },
+            {
+              "questionId": "24655",
+              "correctAnswer": "D",
+              "number": "182",
+              "text": "What is suggested about Mr. Taylor?",
+              "choices": [
+                "A. He knows Ms. Maxwell personally.",
+                "B. He is a product designer at Mega Hobby.",
+                "C. He owns a sailboat.",
+                "D. He will enter a competition with his son."
+              ]
+            },
+            {
+              "questionId": "24656",
+              "correctAnswer": "C",
+              "number": "183",
+              "text": "How did both Mr. Taylor and Ms. Maxwell realize there was a problem?",
+              "choices": [
+                "A. By talking with a customer service agent",
+                "B. By watching an instructional video",
+                "C. Be consulting a user manual",
+                "D. By looking at a photograph"
+              ]
+            },
+            {
+              "questionId": "24657",
+              "correctAnswer": "C",
+              "number": "184",
+              "text": "What is indicated about Ms. Maxwell?",
+              "choices": [
+                "A. She is a regular customer of Mega Hobby.",
+                "B. She works with Mr. Taylor at Mega Hobby.",
+                "C. She successfully completed the model kit.",
+                "D. She received a full refund."
+              ]
+            },
+            {
+              "questionId": "24658",
+              "correctAnswer": "A",
+              "number": "185",
+              "text": "What does Ms. Maxwell recommend?",
+              "choices": [
+                "A. Visiting a nearby store",
+                "B. Canceling a membership",
+                "C. Downloading a new instruction manual",
+                "D. Purchasing replacement parts"
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 101,
+          "passage": "Dreamspace Bed Emporium\n\nBeds, Bedding, and Furniture\n\n3600 Wilshire Road, Springfield, IL 62751\n\nwww.dreamspacebeds.com\n\nDon’t let yourself suffer tossing and turning, not getting a good night’s sleep.\n\nCome down to Dreamspace Bed Emporium and treat yourself to a comfortable bed catered to your exact needs. Customers are welcome to lie on any bed in the store.\n\nFirst Floor: Beds (single, double, queen, king, etc.)\n\nSecond Floor: Bedding (sheets, pillows, blankets, cushions, etc.)\n\nThird Floor: Furniture (chairs, sofas, tables, etc.)\n\nIn response to customer suggestions, our store now stays open two hours later to accommodate those who may work irregular shifts.\n\nDo you need express delivery for a bed? Simply ask one of our staff members at the checkout and it can be easily arranged.\n\nIf you have any comments or suggestions for our store, a comment box can be found inside the main entrance.\n\n--------------------\n\nComment and Suggestion Form\n\nDreamspace Bed Emporium\n\nField\n\nDetails\n\nCustomer name\n\nWilly M. King\n\nDate\n\nAugust 9\n\nContact number\n\n456-555-6123\n\nComment: Last week, I came into your store to shop for a new pillow, sheet, and blanket set for my bed at home. However, when I went to that section, I couldn't find any available staff members to assist me. I waited for about half an hour, but no one came to me. I needed help determining what sheet and blanket set would fit the dimensions of my bed, but ended up just leaving the store frustrated. I hope you can provide better service to customers so something like this doesn't happen again in the future. I have been a loyal customer of yours for years. If you don't explain why no one helped me, I may have to start shopping at one of your competitors' stores.\n\n-----------------------\n\nHello everybody, I have called this meeting to talk about some of the problems that our new store policy of staying open later has caused. At first, this seemed like a great idea to help customers who worked all day. I know it can be hard to find time to do chores and your shopping when you work from 9 to 5. Unfortunately, this means that we have had to spread our staff too thin until we have hired and trained enough people.\n\nAs a result, we have been neglecting some of our customers lately. The photocopied Comment and Suggestion Form I have passed out to you all from Willy King sums up our shortcomings better than I ever could. Please give it a read and think about ways we can be made aware of a customer in need, even in a store as large as ours.\n\nI understand that with our thin staff, we have to cover more space than we used to, so this meeting isn’t about punishment or blame, it’s just about solutions. Please do some brainstorming on this and drop in on me in my office if you think you have an idea; I have to go call Willy King.",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24659",
+              "correctAnswer": "D",
+              "number": "186",
+              "text": "What is NOT mentioned about beds at Dreamspace Bed Emporium?",
+              "choices": [
+                "A. They come in a variety of sizes.",
+                "B. They can be tested by customers.",
+                "C. They are displayed on the first floor.",
+                "D. They come with a lifetime warranty."
+              ]
+            },
+            {
+              "questionId": "24660",
+              "correctAnswer": "D",
+              "number": "187",
+              "text": "According to the advertisement, what is true about Dreamspace Bed Emporium?",
+              "choices": [
+                "A. It is located in a department store.",
+                "B. It sells home appliances.",
+                "C. It is hiring additional staff.",
+                "D. It extended its operation hours."
+              ]
+            },
+            {
+              "questionId": "24661",
+              "correctAnswer": "B",
+              "number": "188",
+              "text": "Where did Mr. King most likely search for the products he wanted?",
+              "choices": [
+                "A. On the first floor",
+                "B. On the second floor",
+                "C. On the third floor",
+                "D. Near the main entrance"
+              ]
+            },
+            {
+              "questionId": "24662",
+              "correctAnswer": "A",
+              "number": "189",
+              "text": "Who do you believe is speaking at the meeting?",
+              "choices": [
+                "A. The Dreamspace Bed Emporium manager",
+                "B. Willy King",
+                "C. A district manager from another city",
+                "D. A check out clerk"
+              ]
+            },
+            {
+              "questionId": "24663",
+              "correctAnswer": "C",
+              "number": "190",
+              "text": "What is most likely true based upon the information from the meeting the meeting?",
+              "choices": [
+                "A. Dreamspace Bed Emporium will change their hours back to what they used to be.",
+                "B. Dreamspace Bed Emporium will extend their hours to serve more customers like Willy King.",
+                "C. Dreamspace Bed Emporium will hire more employees so there are enough people to cover the size of their store.",
+                "D. Dreamspace Bed Emporium will hold a raffle event and invite Willy King."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 102,
+          "passage": "http://www.acetraining.com\n\nHome\n\nContact Us\n\nLocation\n\nAbout Ace\n\nAce Training is a company that offers developmental courses for the employees of your store or business. You can rely on our team of successful professionals to improve the quality of your staff and help your company achieve its goals. We provide effective and results-oriented programs. Below are the training courses available:\n\nLeadership\n\nSales\n\nThis program helps staff members develop strategic planning and management skills. It also enhances the supervisory skills of the employees in leadership positions.\n\nWe teach innovative strategies to increase sales and market share. This class is suitable for both salespeople in a store and employees who work over the phone.\n\nCustomer Service\n\nTechnologies\n\nNever undervalue the importance of your customers’ satisfaction. Your employees need the skills to become helpful and efficient when working directly with customers.\n\nIn rapidly changing work environments, staff members should keep up with new trends and developments in the technological field. Your staff members will learn how to research and master new technologies quickly and accurately.\n\nTo enroll staff members for a program, contact Joshua York at [email protected].\n\n---------------------\n\nFrom: Tiffany Tran [email protected]\n\nTo: Joshua York [email protected]\n\nSubject: Staff Training for Our Employees\n\nDate: October 9\n\nEmail Body:\n\nDear Mr. York,\n\nI’m contacting you about running a training program for some of our employees here at Zellen Gifts. We are planning on expanding our telemarketing department next month, but we don’t have enough properly trained employees to fill these new positions. Therefore, we will be transferring some employees from the customer service department to the telemarketing department to solve this problem. As our products are mainly targeted towards children, we are hoping to increase our profits as much as possible for this Christmas season. Please let me know the maximum number of students that you can accommodate at one time.\n\nThank you,\n\nTiffany Tran\n\nZellen Gifts\n\n---------------------\n\nPROPOSED ACE TRAINING SCHEDULE FOR ZELLEN GIFTS\n\nNovember 1–5\n\nGroup Code and Student Numbers\n\nMonday Sales Strategies\n\nTuesday Successful Negotiation\n\nWednesday Customers First!\n\nThursday Closing The Deal\n\nFriday Start Polite, Stay Polite\n\nRed Team (10 people)\n\n9:00–11:00\n\n9:00–11:30\n\n8:00–10:30\n\n8:00–11:00\n\n9:00–11:00\n\nBlue Team (10 people)\n\n1:00–3:00\n\n1:00–3:00\n\n1:00–3:00\n\n1:00–3:00\n\n1:00–3:00\n\nGreen Team (10 people)\n\n3:00–5:00\n\n3:00–5:00\n\n3:00–5:00\n\n3:00–5:00\n\n3:00–5:00\n\nWhite Team (10 people)\n\n5:00–7:00\n\n5:00–7:00\n\n5:00–7:00\n\n5:00–7:00\n\n5:00–7:00\n\nHere is our proposed schedule for transitioning your customer service staff into successful telemarketers. You can see that we have an ambitious amount of material to cover, but I am confident it will be a success. We have tried to balance your need for a swift transition with your need to continue running Zellen Gifts while the training is in session. Therefore, we divided your staff into groups and staggered them throughout the day. This will result in better student-to-trainer numbers for your staff, and it should cause minimal disruptions in your business.\n\nWe look forward to a great week of training!\n\nJoshua York\n\nAce Training Coordinator",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24664",
+              "correctAnswer": "C",
+              "number": "191",
+              "text": "Where does Mr. York work?",
+              "choices": [
+                "A. At a accounting firm",
+                "B. At a sports management agency",
+                "C. At a skill development institution",
+                "D. At an advertising agency"
+              ]
+            },
+            {
+              "questionId": "24665",
+              "correctAnswer": "D",
+              "number": "192",
+              "text": "What is stated about the program on technologies?",
+              "choices": [
+                "A. It is open to the public.",
+                "B. It introduces recent Web programming skills.",
+                "C. It teaches environmental protection.",
+                "D. It keeps employees up-to-date."
+              ]
+            },
+            {
+              "questionId": "24666",
+              "correctAnswer": "B",
+              "number": "193",
+              "text": "It what program is Ms. Tran most likely interested?",
+              "choices": [
+                "A. Leadership",
+                "B. Sales",
+                "C. Customer Service",
+                "D. Technologies"
+              ]
+            },
+            {
+              "questionId": "24667",
+              "correctAnswer": "B",
+              "number": "194",
+              "text": "What is indicated by the proposed training schedule and accompanying memo?",
+              "choices": [
+                "A. It is an easy course to complete",
+                "B. There are 5 key topics that will be covered",
+                "C. 50 employees will take part",
+                "D. Joshua York will be one of the trainers"
+              ]
+            },
+            {
+              "questionId": "24668",
+              "correctAnswer": "B",
+              "number": "195",
+              "text": "Based upon the proposed training schedule and accompanying memo, what can be inferred about Zellen Gifts?",
+              "choices": [
+                "A. They are trying to become better at customer relations.",
+                "B. They are trying to conduct business as normal during their training period.",
+                "C. They have a small customer service staff.",
+                "D. They want to finish their training before the end of October."
+              ]
+            }
+          ]
+        },
+        {
+          "groupId": 103,
+          "passage": "Midcity Performing Arts Hall\n\nSupport the Midcity Performing Arts Hall in downtown Brenton by becoming a member. You can choose from the following membership plans:\n\nGeneral – For only $100, you can get a full-year membership to attend any two performing arts shows that have available seats in the D area of the theater.\n\nSilver – For a fee of $200, you can attend any two performing arts shows that have available seats in the B area of the theater.\n\nGold – For a fee of $500, you will receive early alerts of popular programs with a ticket to any two performing arts shows with seats in the B area, and a guaranteed seat for any show of your choice within a one-year period in the front row section.\n\nDiamond – For a fee of $1000, you will have exclusive access to signed autographs with performing arts stars, invitations to two exclusive pre-showings of popular programs, and a guaranteed seat for any show of your choice within a one-year period in the VIP section.\n\n*Some restrictions do apply.\n\n*Admissions to orchestral performances excluded\n\n------------------------\n\nTo: [email protected]\n\nFrom: Alicia Norton\n\nDate: January 16\n\nSubject: Membership\n\nThank you for the e-mail about the Midcity Performing Arts Hall membership. I have attached a fee of $1000. I was a general member last year and I enjoyed a couple of the musicals that were performed. I have become a theater enthusiast since the experience and I look forward to the benefits of the new membership plan.\n\nBy the way, the Art Hall has done a phenomenal job on the renovations to the building. I’m excited to come back this year.\n\n-------------------\n\nBelow is the tentative schedule for shows at the Midcity Performing Arts Hall in the coming months. Please have a look and call anytime if you wish to get seats.\n\nShow Title\n\nDates\n\nBrenton Philharmonic Orchestra\n\nJanuary 28 to January 30\n\nDancing Princess\n\nFebruary 3 to February 23\n\nJazz that Dance\n\nMarch 1 to March 26\n\nOpera Ghost\n\nApril 3 to April 29",
+          "audio": [],
+          "images": [],
+          "questions": [
+            {
+              "questionId": "24669",
+              "correctAnswer": "D",
+              "number": "196",
+              "text": "Which membership did Alicia Norton most likely purchase?",
+              "choices": [
+                "A. General",
+                "B. Silver",
+                "C. Gold",
+                "D. Diamond"
+              ]
+            },
+            {
+              "questionId": "24670",
+              "correctAnswer": "B",
+              "number": "197",
+              "text": "What is suggested about the Midcity Performing Arts Hall?",
+              "choices": [
+                "A. It hosts various sports programs.",
+                "B. It had some changes made to the building.",
+                "C. It is a place popular among celebrities.",
+                "D. It is an old museum."
+              ]
+            },
+            {
+              "questionId": "24671",
+              "correctAnswer": "A",
+              "number": "198",
+              "text": "When is a performance not free to members?",
+              "choices": [
+                "A. January",
+                "B. February",
+                "C. March",
+                "D. April"
+              ]
+            },
+            {
+              "questionId": "24672",
+              "correctAnswer": "D",
+              "number": "199",
+              "text": "What is implied about the schedule?",
+              "choices": [
+                "A. The shows have sold out.",
+                "B. More shows may be available.",
+                "C. It is fixed.",
+                "D. It may change."
+              ]
+            },
+            {
+              "questionId": "24673",
+              "correctAnswer": "C",
+              "number": "200",
+              "text": "What is meant by the expression \"some restrictions may apply?\"",
+              "choices": [
+                "A. Only certain people will be considered for membership.",
+                "B. The membership plans may change without notice.",
+                "C. Not all performances are available to members.",
+                "D. Admissions will not be allowed non- members."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "audio": "https://s4-media1.study4.com/media/economy1000/test7_audios/Test7.mp3"
+}
